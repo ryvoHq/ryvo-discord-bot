@@ -328,32 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1002,
+ "laeufe": 1003,
  "lagebrief_stand": 1795879800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795889385.4745023
+  ],
   "stunde": [
-   {
-    "dauer": 45.35406160354614,
-    "ersteller_verkauft": true,
-    "kaeufer": 149,
-    "mint": "5EsaNeYX2wD5qTk87SGnv62JHz7nFWSwu18Dj2Ujpump",
-    "name": "Cat In Pain",
-    "sol": 71.44444913799998,
-    "spaet": false,
-    "symbol": "CIP",
-    "t": 1795885586.8423774
-   },
-   {
-    "mint": "28HRYDrhSZCk1W57X5r5wT9e1fNLtMRbHqXJefhcpump",
-    "spaet": true,
-    "t": 1795885641.1472447
-   },
-   {
-    "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
-    "spaet": true,
-    "t": 1795885728.8293817
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -525,6 +506,28 @@
     "spaet": false,
     "symbol": "EXEN",
     "t": 1795888882.428178
+   },
+   {
+    "dauer": 4.679637432098389,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "A9FM8qdxu1Z6W5fc2WKE4EGf7XRTd9ZbdUE8iRLRpump",
+    "name": "Mona Lisa",
+    "sol": 85.00535908299999,
+    "spaet": false,
+    "symbol": "$Mona",
+    "t": 1795889231.184339
+   },
+   {
+    "dauer": 200.01415848731995,
+    "ersteller_verkauft": true,
+    "kaeufer": 312,
+    "mint": "5c1aMnJYGfqPsGr5pZxrWTX4K7SttGhNdooAmWUXpump",
+    "name": "Cage Is All I Know",
+    "sol": 70.55972891899997,
+    "spaet": false,
+    "symbol": "CAGE",
+    "t": 1795889269.2864318
    }
   ],
   "uebersicht": 1795887840.9356823
