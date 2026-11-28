@@ -331,7 +331,7 @@
  "lab_log_tag": "2026-11-28",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1077,
+ "laeufe": 1078,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -339,11 +339,6 @@
    1795909153.4791632
   ],
   "stunde": [
-   {
-    "mint": "EisyHePpE6YRbynKKeapUajDnKMKC7eSivsKNN64pump",
-    "spaet": true,
-    "t": 1795906221.8261616
-   },
    {
     "dauer": 110.03095889091492,
     "ersteller_verkauft": false,
@@ -741,6 +736,55 @@
     "spaet": false,
     "symbol": "solana",
     "t": 1795909736.2115345
+   },
+   {
+    "dauer": 38.87173628807068,
+    "ersteller_verkauft": true,
+    "kaeufer": 200,
+    "mint": "HxXxghqMFeT1Sy9NNFjSeq9d9TvkxkQqWd5KGwDSpump",
+    "name": "titter",
+    "sol": 85.34266922400002,
+    "spaet": false,
+    "symbol": "titter",
+    "t": 1795909934.4946227
+   },
+   {
+    "dauer": 0.0012392997741699219,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "BrDuw2bnipaeWZcyXmBgknpXX8t6hvRbELYZKhsapump",
+    "name": "BTCButtCoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTCButt",
+    "t": 1795909962.2628546
+   },
+   {
+    "dauer": 105.70449900627136,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "HcXRz2NwubcURiZKxcjg4p7nwJWDyxqMawvcxR8Kpump",
+    "name": "DOOBIE",
+    "sol": 0.3846222690000002,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1795909967.6978722
+   },
+   {
+    "dauer": 58.539220094680786,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "6CnRusyaAoJNiJVHSwUD7E4uSrcYsaHjPBp3ipnzpump",
+    "name": "cat cow",
+    "sol": 1.3591462349999996,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1795910012.7484999
+   },
+   {
+    "mint": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+    "spaet": true,
+    "t": 1795910081.2610896
    }
   ],
   "uebersicht": 1795907352.978982
