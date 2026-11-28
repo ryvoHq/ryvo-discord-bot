@@ -328,22 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1040,
+ "laeufe": 1041,
  "lagebrief_stand": 1795879800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795900011.597363
+  ],
   "stunde": [
-   {
-    "dauer": 130.2148895263672,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "8qeh7yLnBbD5jvrLM2pQeLabfnrZW5ug8HjDLFaHpump",
-    "name": "MAX",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MAX",
-    "t": 1795896224.404197
-   },
    {
     "dauer": 4.947413682937622,
     "ersteller_verkauft": false,
@@ -548,6 +539,28 @@
     "mint": "HeWNw5m3Jy8nToo8Xy5y33BYkLRyxCir6niaM7xrpump",
     "spaet": true,
     "t": 1795899576.5899408
+   },
+   {
+    "dauer": 605.3142366409302,
+    "ersteller_verkauft": true,
+    "kaeufer": 948,
+    "mint": "B7f1NRQeVwo9reU31K1hGDNLx9sveA3vjwdSS2Wt9mVt",
+    "name": "Pepmas",
+    "sol": 91.95482247399946,
+    "spaet": false,
+    "symbol": "PEPMAS",
+    "t": 1795899972.7291598
+   },
+   {
+    "dauer": 92.7214343547821,
+    "ersteller_verkauft": true,
+    "kaeufer": 379,
+    "mint": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+    "name": "buy the dip",
+    "sol": 82.31080785099992,
+    "spaet": false,
+    "symbol": "DIP",
+    "t": 1795899978.9612997
    }
   ],
   "uebersicht": 1795899111.6218827
