@@ -331,34 +331,14 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1073,
+ "laeufe": 1074,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
-   1795907953.1909604
+   1795907953.1909604,
+   1795909153.4791632
   ],
   "stunde": [
-   {
-    "mint": "C1h49Wf19UeCJwaDdkuzZwFyAnBhsf61hwCcBnMapump",
-    "spaet": true,
-    "t": 1795905362.7347114
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-    "name": "KarenBench",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "KarenBench",
-    "t": 1795905425.994271
-   },
-   {
-    "mint": "EXMbHJjiTcYWRU2R5s5NhCLGJZEHpJM9k7RRHBJwpump",
-    "spaet": true,
-    "t": 1795905487.0421035
-   },
    {
     "mint": "7CWcxWcLASwZrVQD3r5w1UKkVyib7PyTpdG2iZSJpump",
     "spaet": true,
@@ -679,6 +659,71 @@
     "mint": "ByyXXegdmdS6ZdbL3XFdJmMAueLjB4Kb2QLewPhXpump",
     "spaet": true,
     "t": 1795908849.759218
+   },
+   {
+    "dauer": 27.121917247772217,
+    "ersteller_verkauft": false,
+    "kaeufer": 158,
+    "mint": "6nePuHfwuEvW2Dbkn7AnuhMEPmhnBbWCtp9NSEmpump",
+    "name": "Karkerkar Kurkur",
+    "sol": 80.37400961499993,
+    "spaet": false,
+    "symbol": "KARKERKAR",
+    "t": 1795908889.0905623
+   },
+   {
+    "dauer": 570.3935880661011,
+    "ersteller_verkauft": true,
+    "kaeufer": 548,
+    "mint": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+    "name": "QuantBot",
+    "sol": 81.12317604899987,
+    "spaet": false,
+    "symbol": "QUANT",
+    "t": 1795908903.7141368
+   },
+   {
+    "mint": "3NNzD2MHkBfnqRQ5RGCBRuNpjAyxBHJHjFy2vk3opump",
+    "spaet": true,
+    "t": 1795908918.3352854
+   },
+   {
+    "dauer": 32.127126932144165,
+    "ersteller_verkauft": true,
+    "kaeufer": 85,
+    "mint": "8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump",
+    "name": "23/5",
+    "sol": 50.49366709399998,
+    "spaet": false,
+    "symbol": "23/5",
+    "t": 1795908999.520924
+   },
+   {
+    "dauer": 303.3575396537781,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "8dBegwKLEzH1p8M21fiMNXWAMRy4CegsXLYHb67opump",
+    "name": "Tucker2028",
+    "sol": 0.28586528900000047,
+    "spaet": false,
+    "symbol": "Tucker28",
+    "t": 1795909011.1026175
+   },
+   {
+    "dauer": 173.21864342689514,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6HvNpAPENjiWtyDm6ctfA2miZD5Ziq7CqNZrUNqipump",
+    "name": "AREA51",
+    "sol": 1.128657350000001,
+    "spaet": false,
+    "symbol": "$AREA",
+    "t": 1795909039.1861784
+   },
+   {
+    "mint": "FwwGvGtiPy5iSRk34Ckc3QocNPj1JCVK4W5x6Hpdpump",
+    "spaet": true,
+    "t": 1795909073.7980206
    }
   ],
   "uebersicht": 1795907352.978982
