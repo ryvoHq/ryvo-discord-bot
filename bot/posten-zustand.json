@@ -328,27 +328,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1036,
+ "laeufe": 1037,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "uGyYBXZ8tK7zyLXMugyNdMskHCaFYtmN4T5Tu5fpump",
-    "spaet": true,
-    "t": 1795895050.5584257
-   },
-   {
-    "dauer": 66.53495192527771,
-    "ersteller_verkauft": true,
-    "kaeufer": 436,
-    "mint": "EQ4WZChkaX6sH7aNyitSnK1nZ9YsAxeeEjrzHZ2Ppump",
-    "name": "Island, 2026",
-    "sol": 79.7455226059996,
-    "spaet": false,
-    "symbol": "ISLAND",
-    "t": 1795895116.185392
-   },
    {
     "dauer": 124.70211982727051,
     "ersteller_verkauft": true,
@@ -488,6 +472,33 @@
     "spaet": false,
     "symbol": "BRAINROT",
     "t": 1795898429.6827793
+   },
+   {
+    "mint": "9mBrvYYbqYWsYAHJqJmeUM4m6Fi5bdPgrp1gZPgbpump",
+    "spaet": true,
+    "t": 1795898624.2987213
+   },
+   {
+    "dauer": 0.0005447864532470703,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump",
+    "name": "Karen Language Model",
+    "sol": 85.005359068,
+    "spaet": false,
+    "symbol": "KLM",
+    "t": 1795898734.1498604
+   },
+   {
+    "dauer": 390.3405570983887,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HxR2UqgiM6nXwsFJunLgvbVLne7nEQcvPLzxtspTpump",
+    "name": "Karen Language Model",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KLM",
+    "t": 1795898777.285388
    }
   ],
   "uebersicht": 1795895469.7705033
