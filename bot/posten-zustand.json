@@ -328,38 +328,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1037,
+ "laeufe": 1038,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 124.70211982727051,
-    "ersteller_verkauft": true,
-    "kaeufer": 136,
-    "mint": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
-    "name": "Tokenized Movement",
-    "sol": 40.74066822100001,
-    "spaet": false,
-    "symbol": "Movement",
-    "t": 1795895300.019147
-   },
-   {
-    "mint": "B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump",
-    "spaet": true,
-    "t": 1795895439.179806
-   },
-   {
-    "dauer": 488.00055408477783,
-    "ersteller_verkauft": false,
-    "kaeufer": 104,
-    "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-    "name": "XRP1000",
-    "sol": 43.437959132999985,
-    "spaet": false,
-    "symbol": "XRP1000",
-    "t": 1795895474.4715354
-   },
    {
     "dauer": 0.0070095062255859375,
     "ersteller_verkauft": false,
@@ -499,9 +472,31 @@
     "spaet": false,
     "symbol": "KLM",
     "t": 1795898777.285388
+   },
+   {
+    "dauer": 57.684505224227905,
+    "ersteller_verkauft": true,
+    "kaeufer": 97,
+    "mint": "BxmpZDQ5yhefSYboMmvzFe596w4Rosx3ofACm1pKpump",
+    "name": "Justice For Bambi",
+    "sol": 61.86097451300002,
+    "spaet": false,
+    "symbol": "BAMBI",
+    "t": 1795898861.6577454
+   },
+   {
+    "dauer": 1363.9179706573486,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "41BDkTSprBfA2yGhE9Z3GyKgPGJprDXH1dFdaJEspump",
+    "name": "bebecoin",
+    "sol": -0.6391408569999995,
+    "spaet": false,
+    "symbol": "tonii",
+    "t": 1795898927.2642121
    }
   ],
-  "uebersicht": 1795895469.7705033
+  "uebersicht": 1795899111.6218827
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
