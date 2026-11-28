@@ -328,24 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1018,
+ "laeufe": 1019,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795893625.3174438
   ],
   "stunde": [
-   {
-    "dauer": 85.21085262298584,
-    "ersteller_verkauft": true,
-    "kaeufer": 316,
-    "mint": "CUKvDBEAtR32Xzwt1NStRGawPGma2eeVPPmpmW2Qpump",
-    "name": "Girlon",
-    "sol": 85.00535943599982,
-    "spaet": false,
-    "symbol": "GIRLON",
-    "t": 1795890280.1670437
-   },
    {
     "dauer": 518.0860674381256,
     "ersteller_verkauft": false,
@@ -446,6 +435,38 @@
     "mint": "AsocRKAY6wiGcd12JDDhrpJFmLxiABuzMx1JmyvZpump",
     "spaet": true,
     "t": 1795893507.607734
+   },
+   {
+    "dauer": 93.75158667564392,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "J3BpbXG1fXN3mZPNjdsdNqBZzAheybh4asv2VvcTpump",
+    "name": "DERPCAT",
+    "sol": 1.095755539,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1795893692.6345813
+   },
+   {
+    "dauer": 21.922263145446777,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "5Bmm4TLN4FFaJMyNtMRwRbNNsrPfCo68UxTsGEu7pump",
+    "name": "The Orange Pill",
+    "sol": 85.00535908200003,
+    "spaet": false,
+    "symbol": "ORANGE",
+    "t": 1795893738.9130034
+   },
+   {
+    "mint": "GGYD8GfFEVVpqT3nrQobo5oXfMR3ZZ93htoXK8pepump",
+    "spaet": true,
+    "t": 1795893891.8384845
+   },
+   {
+    "mint": "7RQPEqCi6d5WvCviJtgZ7gyig3fZazCB27bgjTBmpump",
+    "spaet": true,
+    "t": 1795893918.4267716
    }
   ],
   "uebersicht": 1795891826.4631732
