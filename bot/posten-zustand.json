@@ -331,16 +331,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1055,
+ "laeufe": 1056,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "FUSK2Rxm41upduQJ9zWod6vmseSvvu378wj96HDSpump",
-    "spaet": true,
-    "t": 1795900402.5439363
-   },
    {
     "mint": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
     "spaet": true,
@@ -568,6 +563,27 @@
     "mint": "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump",
     "spaet": true,
     "t": 1795903615.3954077
+   },
+   {
+    "mint": "24fX96RRnLtchpepshHFtRy6qFXDzt4WKMubLzHMwe5r",
+    "spaet": true,
+    "t": 1795903762.3537717
+   },
+   {
+    "dauer": 45.29263615608215,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+    "name": "Van Gogh Pikachu",
+    "sol": 81.62879012100001,
+    "spaet": false,
+    "symbol": "VGP",
+    "t": 1795903767.038061
+   },
+   {
+    "mint": "H8sXPyLngdk9Wu29sxnKQckpEpu2jH787uncShBCpump",
+    "spaet": true,
+    "t": 1795903792.395409
    }
   ],
   "uebersicht": 1795902776.9469762
@@ -575,6 +591,7 @@
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
   "ETH": 1795791003.9843273,
+  "FARTCOIN": 1795904017.6188014,
   "HYPE": 1795801340.5389876,
   "MOODENG": 1795682429.2791297,
   "SOL": 1795791003.9843273,
