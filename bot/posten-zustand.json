@@ -331,34 +331,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1053,
+ "laeufe": 1054,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795900011.597363
   ],
   "stunde": [
-   {
-    "dauer": 57.5601282119751,
-    "ersteller_verkauft": true,
-    "kaeufer": 247,
-    "mint": "ApBxsyP7Baco1zmb2HLvX2ou1ifoURpvaT48SFjLpump",
-    "name": "Billie Brightpaw",
-    "sol": 85.00535942299996,
-    "spaet": false,
-    "symbol": "BILLIE",
-    "t": 1795899549.2615223
-   },
-   {
-    "mint": "96KRBho9BNtvQYX8dDcUtNe14RQafTGZqHtBBjUipump",
-    "spaet": true,
-    "t": 1795899569.3321888
-   },
-   {
-    "mint": "HeWNw5m3Jy8nToo8Xy5y33BYkLRyxCir6niaM7xrpump",
-    "spaet": true,
-    "t": 1795899576.5899408
-   },
    {
     "dauer": 605.3142366409302,
     "ersteller_verkauft": true,
@@ -587,6 +566,11 @@
     "mint": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
     "spaet": true,
     "t": 1795903035.1822343
+   },
+   {
+    "mint": "5bSuPEktaNmXu2hvxH73gasYsY5syipDQ14t5N1npump",
+    "spaet": true,
+    "t": 1795903378.2611399
    }
   ],
   "uebersicht": 1795902776.9469762
@@ -639,7 +623,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-11-27",
+ "swing_tag": "2026-11-28",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-11-28"
