@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1024,
+ "laeufe": 1025,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -493,9 +493,25 @@
     "spaet": false,
     "symbol": "ISLAND",
     "t": 1795895116.185392
+   },
+   {
+    "dauer": 124.70211982727051,
+    "ersteller_verkauft": true,
+    "kaeufer": 136,
+    "mint": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+    "name": "Tokenized Movement",
+    "sol": 40.74066822100001,
+    "spaet": false,
+    "symbol": "Movement",
+    "t": 1795895300.019147
+   },
+   {
+    "mint": "B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump",
+    "spaet": true,
+    "t": 1795895439.179806
    }
   ],
-  "uebersicht": 1795891826.4631732
+  "uebersicht": 1795895469.7705033
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
