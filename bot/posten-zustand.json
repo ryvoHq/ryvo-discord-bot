@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1005,
+ "laeufe": 1006,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,28 +336,6 @@
    1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 100.89109468460083,
-    "ersteller_verkauft": false,
-    "kaeufer": 107,
-    "mint": "EEu3jgLndetNFygLH412zNCVf8KFmBpYgRrydaZzpump",
-    "name": "Anthropic Coin",
-    "sol": 84.98461539400003,
-    "spaet": false,
-    "symbol": "ANT",
-    "t": 1795886535.9098516
-   },
-   {
-    "dauer": 514.2140336036682,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "ErWB4aW7W1Dj58xjA6v5wSAiTJ17K21FND6fu9rJpump",
-    "name": "WOKE3",
-    "sol": 84.978511352,
-    "spaet": false,
-    "symbol": "WOKE3",
-    "t": 1795886647.1089897
-   },
    {
     "mint": "SCd1rd1zNoo6mPNS1DpydRZuzLZUnbxwizCdgc6pump",
     "spaet": true,
@@ -545,6 +523,17 @@
     "spaet": false,
     "symbol": "GRUKBOT",
     "t": 1795889735.6890464
+   },
+   {
+    "dauer": 85.21085262298584,
+    "ersteller_verkauft": true,
+    "kaeufer": 316,
+    "mint": "CUKvDBEAtR32Xzwt1NStRGawPGma2eeVPPmpmW2Qpump",
+    "name": "Girlon",
+    "sol": 85.00535943599982,
+    "spaet": false,
+    "symbol": "GIRLON",
+    "t": 1795890280.1670437
    }
   ],
   "uebersicht": 1795887840.9356823
