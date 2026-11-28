@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 990,
+ "laeufe": 991,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -337,22 +337,6 @@
    1795884482.4202523
   ],
   "stunde": [
-   {
-    "dauer": 167.09768509864807,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "81zuXS2NQtGEsksNUW2bX8HLPCozadWWGL9VDEhPpump",
-    "name": "AURACOIN",
-    "sol": 0.06121121799999963,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1795882291.4935243
-   },
-   {
-    "mint": "7JvDioz1dP5UqoPTiBt1412fAZQKyfznpxSYFPbfpump",
-    "spaet": true,
-    "t": 1795882372.7216003
-   },
    {
     "dauer": 190.02216410636902,
     "ersteller_verkauft": true,
@@ -671,6 +655,17 @@
     "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
     "spaet": true,
     "t": 1795885728.8293817
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8RbqPU5KTSTQiW1cKpiEM5yQM7ToTsiJzYkhD1K6pump",
+    "name": "MoonBoy",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MoonBoy",
+    "t": 1795885842.9594014
    }
   ],
   "uebersicht": 1795884182.2414935
