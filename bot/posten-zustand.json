@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1014,
+ "laeufe": 1015,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,17 +336,6 @@
    1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "42xwMx6PQ4PCRZqj9bozaSEsL7JQMFLPLyBqnuvmpump",
-    "name": "Exxon Energy Network",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EXEN",
-    "t": 1795888882.428178
-   },
    {
     "dauer": 4.679637432098389,
     "ersteller_verkauft": false,
@@ -454,6 +443,27 @@
     "mint": "BU5W6hUHfpWBKB6JMoAMLFab3DZwPZ1kRKChBaDgpump",
     "spaet": true,
     "t": 1795892132.5964794
+   },
+   {
+    "mint": "3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump",
+    "spaet": true,
+    "t": 1795892523.7408671
+   },
+   {
+    "dauer": 104.98245692253113,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "9U5prQq76vbGKRhrFd2tVfqGdqJDVQgwszZECe1Cpump",
+    "name": "Binaig Coin",
+    "sol": 2.438896658,
+    "spaet": false,
+    "symbol": "BC",
+    "t": 1795892533.5803378
+   },
+   {
+    "mint": "A6Nzr1zQxU1L2kgKkSLmU2imGyWE27aiwWY957B6pump",
+    "spaet": true,
+    "t": 1795892682.0947793
    }
   ],
   "uebersicht": 1795891826.4631732
