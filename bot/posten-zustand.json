@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 992,
+ "laeufe": 993,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,22 +336,6 @@
    1795884482.4202523
   ],
   "stunde": [
-   {
-    "dauer": 159.03619146347046,
-    "ersteller_verkauft": false,
-    "kaeufer": 129,
-    "mint": "y24gxGqakfwjd3Z1apTUkG45Rd3QEXqV9yhM3jFpump",
-    "name": "TikTok | Official Team",
-    "sol": 85.00535929399992,
-    "spaet": false,
-    "symbol": "TikTok US",
-    "t": 1795882768.5871446
-   },
-   {
-    "mint": "GGE3JUzPWcuFNEe3zyhRBqMNUmoqivRv4iUrBtDSpump",
-    "spaet": true,
-    "t": 1795882873.1272917
-   },
    {
     "mint": "DtfvSxPxP7RvmJLfHzcHZq1ZrXL7HBsuEhigd45npump",
     "spaet": true,
@@ -654,6 +638,17 @@
     "spaet": false,
     "symbol": "UNAWARE",
     "t": 1795886212.4673848
+   },
+   {
+    "dauer": 100.89109468460083,
+    "ersteller_verkauft": false,
+    "kaeufer": 107,
+    "mint": "EEu3jgLndetNFygLH412zNCVf8KFmBpYgRrydaZzpump",
+    "name": "Anthropic Coin",
+    "sol": 84.98461539400003,
+    "spaet": false,
+    "symbol": "ANT",
+    "t": 1795886535.9098516
    }
   ],
   "uebersicht": 1795884182.2414935
