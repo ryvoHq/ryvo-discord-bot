@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1009,
+ "laeufe": 1010,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,17 +336,6 @@
    1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 81.59106373786926,
-    "ersteller_verkauft": true,
-    "kaeufer": 214,
-    "mint": "5sBwvcYGGbppkAwCdLd6qp7yGUYJxnbsRej3fmqNpump",
-    "name": "Tesla Inu",
-    "sol": 51.806331557000036,
-    "spaet": false,
-    "symbol": "TI",
-    "t": 1795887469.9828975
-   },
    {
     "dauer": 810.6395847797394,
     "ersteller_verkauft": false,
@@ -525,6 +514,16 @@
     "spaet": false,
     "symbol": "Claude AI",
     "t": 1795890505.1261685
+   },
+   {
+    "mint": "7YCbUyQMyNvpyedqcS6Rw8Jg15gu9bVR8gyRr6Etpump",
+    "spaet": true,
+    "t": 1795890933.5932136
+   },
+   {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "spaet": true,
+    "t": 1795891145.377849
    }
   ],
   "uebersicht": 1795887840.9356823
