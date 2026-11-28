@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 988,
+ "laeufe": 989,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -337,17 +337,6 @@
    1795884482.4202523
   ],
   "stunde": [
-   {
-    "dauer": 174.55105090141296,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "28HNZChCkC775dYZ5uhWSHAzP4dW6ERENLTLbpwEpump",
-    "name": "MoonSbiba",
-    "sol": 0.44841712200000006,
-    "spaet": false,
-    "symbol": "MoonShiba",
-    "t": 1795881594.1510847
-   },
    {
     "dauer": 167.09768509864807,
     "ersteller_verkauft": false,
@@ -634,6 +623,33 @@
     "mint": "AgTUSeyZDowry8NdPw7c9d1mprK6CiiUCfTUsrDNpump",
     "spaet": true,
     "t": 1795885073.209101
+   },
+   {
+    "mint": "CN8pajasY5HmK9iDJ4mCEjGk9YQYXb8pDToR1h8fpump",
+    "spaet": true,
+    "t": 1795885208.3443015
+   },
+   {
+    "dauer": 202.91842007637024,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "DrzJY9W1mUVrUNzZpJoXuj5RJbyDBWbCh8S1i6xopump",
+    "name": "The Night Trader",
+    "sol": 63.97004725999999,
+    "spaet": false,
+    "symbol": "Night",
+    "t": 1795885259.995227
+   },
+   {
+    "dauer": 151.69120931625366,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "HnCCptZ7ukeu5NXspCPBJDxYGKdU6JT5sLCySHwHpump",
+    "name": "LoLcoin",
+    "sol": 0.6132222190000004,
+    "spaet": false,
+    "symbol": "LoL",
+    "t": 1795885401.0572553
    }
   ],
   "uebersicht": 1795884182.2414935
