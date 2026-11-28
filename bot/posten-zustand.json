@@ -331,32 +331,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1067,
+ "laeufe": 1068,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 159.76715421676636,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "EwHFbWymefHif9daNqi6SNZueg9ZMqo3npPePn2Kpump",
-    "name": "DICE",
-    "sol": -0.09686710799999956,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1795903468.307962
-   },
-   {
-    "mint": "BawKtqbzandwx4RLFVtkjqsbrNiMF9CHGJih3UsVpump",
-    "spaet": true,
-    "t": 1795903500.562495
-   },
-   {
-    "mint": "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump",
-    "spaet": true,
-    "t": 1795903615.3954077
-   },
    {
     "mint": "24fX96RRnLtchpepshHFtRy6qFXDzt4WKMubLzHMwe5r",
     "spaet": true,
@@ -566,9 +545,67 @@
     "spaet": false,
     "symbol": "BPAPA",
     "t": 1795907021.4629095
+   },
+   {
+    "dauer": 100.35894751548767,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "CTw29ah8H5rVuzrrc5Gjj3FvYWxnSktJDhNBfpAQpump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.16701921099999986,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1795907055.0149505
+   },
+   {
+    "dauer": 73.30235886573792,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "FCkquHjYpfRHZkbwrpxgCHKzYBVfDXucqJ8KtuVbpump",
+    "name": "SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1795907066.0680056
+   },
+   {
+    "dauer": 70.7144684791565,
+    "ersteller_verkauft": true,
+    "kaeufer": 302,
+    "mint": "3zczDXxduwP5srLuT7zPupuJFdvU8maquxqo5yPxpump",
+    "name": "Nietzchean Elon",
+    "sol": 86.47743395999987,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1795907071.3060193
+   },
+   {
+    "mint": "28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump",
+    "spaet": true,
+    "t": 1795907078.0400887
+   },
+   {
+    "mint": "2jecDj4cW9wKMvhRUTsu6a4L3bMdZ4u9qwQLYK5tpump",
+    "spaet": true,
+    "t": 1795907137.935467
+   },
+   {
+    "mint": "HM77oPsQm1tAbWXWWjdcB1fpgW7ZJ3Nn5ijgVrs3pump",
+    "spaet": true,
+    "t": 1795907201.7778125
+   },
+   {
+    "mint": "3EgrZhUNKoJEh8wthqZ8bNSwjFwTqcj8jVtLHCF2pump",
+    "spaet": true,
+    "t": 1795907243.2466521
+   },
+   {
+    "mint": "545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump",
+    "spaet": true,
+    "t": 1795907258.0425162
    }
   ],
-  "uebersicht": 1795902776.9469762
+  "uebersicht": 1795907352.978982
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
