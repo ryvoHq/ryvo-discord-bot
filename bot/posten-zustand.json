@@ -331,24 +331,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1070,
+ "laeufe": 1071,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795907953.1909604
   ],
   "stunde": [
-   {
-    "dauer": 76.7868881225586,
-    "ersteller_verkauft": true,
-    "kaeufer": 271,
-    "mint": "8V2S14VerXSCXnBnDt8mEv9VjUFMA8eXLEzeBFqDpump",
-    "name": "HALL MONITOR 2.0",
-    "sol": 68.90574695599996,
-    "spaet": false,
-    "symbol": "HMON",
-    "t": 1795904617.7290912
-   },
    {
     "dauer": 1074.6306264400482,
     "ersteller_verkauft": false,
@@ -675,6 +664,22 @@
     "mint": "JCR4HD2q5ZfLvpUxGB2Cx7AYMc5UJPLocZWDk5bvpump",
     "spaet": true,
     "t": 1795907866.7570274
+   },
+   {
+    "mint": "3DigiUEEojUueeGhMjQtQ8pHvnB7n9YpyjFozmaRpump",
+    "spaet": true,
+    "t": 1795908003.8433657
+   },
+   {
+    "dauer": 223.09655928611755,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "EV7i6AGPVRMwzFJCX3t2Qu4RSxf58KnqmphWUS22pump",
+    "name": "AIChad",
+    "sol": 0.5664654359999999,
+    "spaet": false,
+    "symbol": "$ACHAD",
+    "t": 1795908126.4674578
    }
   ],
   "uebersicht": 1795907352.978982
