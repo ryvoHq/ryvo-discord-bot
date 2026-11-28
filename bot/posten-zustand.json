@@ -331,24 +331,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1050,
+ "laeufe": 1051,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795900011.597363
   ],
   "stunde": [
-   {
-    "dauer": 1363.9179706573486,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "41BDkTSprBfA2yGhE9Z3GyKgPGJprDXH1dFdaJEspump",
-    "name": "bebecoin",
-    "sol": -0.6391408569999995,
-    "spaet": false,
-    "symbol": "tonii",
-    "t": 1795898927.2642121
-   },
    {
     "dauer": 46.9879093170166,
     "ersteller_verkauft": true,
@@ -617,9 +606,30 @@
     "spaet": false,
     "symbol": "house",
     "t": 1795902354.1501305
+   },
+   {
+    "mint": "DsLMWCr6yqnBdZoUxD4SfATMkPsQnR8E9EKKprZpump",
+    "spaet": true,
+    "t": 1795902554.2097964
+   },
+   {
+    "dauer": 105.22299218177795,
+    "ersteller_verkauft": false,
+    "kaeufer": 87,
+    "mint": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
+    "name": "NEW WORLD ORDER",
+    "sol": 86.8439220360001,
+    "spaet": false,
+    "symbol": "NWO",
+    "t": 1795902568.1183717
+   },
+   {
+    "mint": "FjnGkXAvhwQ2L5vAfHrSU8pwfXN86yyWyU8hZQiZpump",
+    "spaet": true,
+    "t": 1795902678.738063
    }
   ],
-  "uebersicht": 1795899111.6218827
+  "uebersicht": 1795902776.9469762
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
