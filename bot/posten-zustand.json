@@ -331,33 +331,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1062,
+ "laeufe": 1063,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 30.35155463218689,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "GdM5ruAypaXq1YwPQ9CcJo2TFjy5Sc6PyTJRrdSUpump",
-    "name": "TRUMP",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1795902225.0880039
-   },
-   {
-    "dauer": 93.19575691223145,
-    "ersteller_verkauft": true,
-    "kaeufer": 273,
-    "mint": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
-    "name": "housecoin",
-    "sol": 71.09121812399997,
-    "spaet": false,
-    "symbol": "house",
-    "t": 1795902354.1501305
-   },
    {
     "mint": "DsLMWCr6yqnBdZoUxD4SfATMkPsQnR8E9EKKprZpump",
     "spaet": true,
@@ -559,6 +537,33 @@
     "spaet": false,
     "symbol": "Benchode",
     "t": 1795905683.3899512
+   },
+   {
+    "dauer": 236.16555666923523,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "E1NpNiTGhkiYsmRYN9ugrdpxWy2Cfjkwn5kDu2t1pump",
+    "name": "Lucia",
+    "sol": 0.061857657999999704,
+    "spaet": false,
+    "symbol": "LCA",
+    "t": 1795905873.1961021
+   },
+   {
+    "mint": "5UVWRP8ahPC8hAyrDMgRTimYRPNGG8PVyPPWex7MCKHT",
+    "spaet": true,
+    "t": 1795905964.1937594
+   },
+   {
+    "dauer": 26.995515823364258,
+    "ersteller_verkauft": true,
+    "kaeufer": 123,
+    "mint": "AezB1Widi3ygzbDb5Lh5tbd4YTzvPNLTuMFb3rYTpump",
+    "name": "Gato Processing Unit",
+    "sol": 73.47394112699996,
+    "spaet": false,
+    "symbol": "GPU",
+    "t": 1795906020.8257554
    }
   ],
   "uebersicht": 1795902776.9469762
