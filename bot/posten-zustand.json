@@ -328,46 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 996,
+ "laeufe": 997,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795884482.4202523
   ],
   "stunde": [
-   {
-    "dauer": 119.47209310531616,
-    "ersteller_verkauft": true,
-    "kaeufer": 264,
-    "mint": "EeZ7k4dDZigMXqJqsoj9BvkedbZkoE5ZQ81cdst6pump",
-    "name": "BOTCOIN",
-    "sol": 85.00257379499999,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1795884089.0260468
-   },
-   {
-    "dauer": 629.5478775501251,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "DhjygAr4zg7WSSGRRzsVtKtgJ1eXrQDd5iAFzmKepump",
-    "name": "Moon Pepe",
-    "sol": -0.03407710699999994,
-    "spaet": false,
-    "symbol": "MPEPE",
-    "t": 1795884152.5068707
-   },
-   {
-    "dauer": 15.353863000869751,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "C7KmDLcfwnXbxgNZ7H9CQrDMJYhqH8jUnppNm9Mhpump",
-    "name": "SELL",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SELL",
-    "t": 1795884194.4805167
-   },
    {
     "dauer": 308.8938035964966,
     "ersteller_verkauft": true,
@@ -565,9 +532,20 @@
     "spaet": false,
     "symbol": "TI",
     "t": 1795887469.9828975
+   },
+   {
+    "dauer": 810.6395847797394,
+    "ersteller_verkauft": false,
+    "kaeufer": 87,
+    "mint": "UrakqnSoBR2zWT2A9F1aZR65LfiT2bsATooq3Bppump",
+    "name": "NVIDIA Newsroom",
+    "sol": 86.77487952599998,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1795887666.2418637
    }
   ],
-  "uebersicht": 1795884182.2414935
+  "uebersicht": 1795887840.9356823
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
