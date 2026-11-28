@@ -328,27 +328,15 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 987,
+ "laeufe": 988,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
-   1795881437.611222,
    1795882682.5676491,
    1795883283.491524,
    1795884482.4202523
   ],
   "stunde": [
-   {
-    "dauer": 59.25012803077698,
-    "ersteller_verkauft": true,
-    "kaeufer": 286,
-    "mint": "HLSreoB6RNByRWJTTqRaYhXj389vJHEgkVq8CQ4Hpump",
-    "name": "Selfvalue",
-    "sol": 84.88684094600004,
-    "spaet": false,
-    "symbol": "Selfvalue",
-    "t": 1795881364.8517318
-   },
    {
     "dauer": 174.55105090141296,
     "ersteller_verkauft": false,
@@ -620,6 +608,32 @@
     "spaet": false,
     "symbol": "MAX",
     "t": 1795884538.07702
+   },
+   {
+    "mint": "3kJUGt16L9dkKmuonEBEu7q2jJRB2Hsu1cgTcjrNpump",
+    "spaet": true,
+    "t": 1795884862.688625
+   },
+   {
+    "mint": "wQm6kpKNC7kcAy1ZtAyQmQdHqHkTi7uQCPAbcTBpump",
+    "spaet": true,
+    "t": 1795884990.7987912
+   },
+   {
+    "dauer": 4.59592342376709,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "AobqWHcshJ6wp9gWeiQtHJpPi8SHJ5EjyAJPVwFApump",
+    "name": "Dumb Money",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Zcoin",
+    "t": 1795885066.6302652
+   },
+   {
+    "mint": "AgTUSeyZDowry8NdPw7c9d1mprK6CiiUCfTUsrDNpump",
+    "spaet": true,
+    "t": 1795885073.209101
    }
   ],
   "uebersicht": 1795884182.2414935
