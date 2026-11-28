@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1004,
+ "laeufe": 1005,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,17 +336,6 @@
    1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 99.19393062591553,
-    "ersteller_verkauft": true,
-    "kaeufer": 161,
-    "mint": "7APFrueRcJTRnaV6C2HEBo4yBNb5iqCcQGkvHGecpump",
-    "name": "Situational Unawareness",
-    "sol": 74.08141002199996,
-    "spaet": false,
-    "symbol": "UNAWARE",
-    "t": 1795886212.4673848
-   },
    {
     "dauer": 100.89109468460083,
     "ersteller_verkauft": false,
@@ -534,6 +523,28 @@
     "spaet": false,
     "symbol": "www",
     "t": 1795889627.4790258
+   },
+   {
+    "dauer": 55.80786871910095,
+    "ersteller_verkauft": true,
+    "kaeufer": 298,
+    "mint": "NPfq3PNbhozc6tBEcoXMKQtKdGG2HapWCeTJCjjpump",
+    "name": "Prilius",
+    "sol": 84.33846912699995,
+    "spaet": false,
+    "symbol": "PRILIUS",
+    "t": 1795889723.660543
+   },
+   {
+    "dauer": 4.447422504425049,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "87UqGQw3sCjFteapz8of5jYKZqWTFJE1xpEgDEmTpump",
+    "name": "gruk bot",
+    "sol": 85.00535908100002,
+    "spaet": false,
+    "symbol": "GRUKBOT",
+    "t": 1795889735.6890464
    }
   ],
   "uebersicht": 1795887840.9356823
