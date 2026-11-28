@@ -331,22 +331,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1058,
+ "laeufe": 1059,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 78.62315821647644,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "yYfBcg5AiPpyzqFJF39yJSdFPGEfDqWCj9gJCnQpump",
-    "name": "Anthropic | Official Team",
-    "sol": 106.31733880600001,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1795901281.5265076
-   },
    {
     "mint": "2pKRLvnkzmPf2oyW2MT9faqLRDvn7VMj9C8iHip9fkoH",
     "spaet": true,
@@ -580,6 +569,28 @@
     "spaet": false,
     "symbol": "TRUMP",
     "t": 1795904142.792816
+   },
+   {
+    "dauer": 76.7868881225586,
+    "ersteller_verkauft": true,
+    "kaeufer": 271,
+    "mint": "8V2S14VerXSCXnBnDt8mEv9VjUFMA8eXLEzeBFqDpump",
+    "name": "HALL MONITOR 2.0",
+    "sol": 68.90574695599996,
+    "spaet": false,
+    "symbol": "HMON",
+    "t": 1795904617.7290912
+   },
+   {
+    "dauer": 1074.6306264400482,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "HrB6ZjDNX3iSm9dTX5k8nzifDrDrBVokjXi7qsf5pump",
+    "name": "WIF",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WIF",
+    "t": 1795904840.002025
    }
   ],
   "uebersicht": 1795902776.9469762
