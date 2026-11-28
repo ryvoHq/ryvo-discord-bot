@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-11-27",
+ "aktien_tag": "2026-11-28",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-11-28",
  "ebenen_krypto": "2026-11-28",
@@ -328,22 +328,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1039,
+ "laeufe": 1040,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 8.384554862976074,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "EVk6GYuotVBzK4q9qpTmXXqviR1ARx19uC8Rm4Stpump",
-    "name": "Good morning America",
-    "sol": 39.644046915000004,
-    "spaet": false,
-    "symbol": "trump",
-    "t": 1795895957.381221
-   },
    {
     "dauer": 130.2148895263672,
     "ersteller_verkauft": true,
@@ -516,6 +505,49 @@
     "spaet": false,
     "symbol": "$AREA",
     "t": 1795899390.3773415
+   },
+   {
+    "dauer": 47.887197971343994,
+    "ersteller_verkauft": true,
+    "kaeufer": 243,
+    "mint": "8WF3vU735HX7T3TqP2MK6d5XaFzzYW4SaVtQ6Rjxpump",
+    "name": "Pepmas",
+    "sol": 83.84365448699995,
+    "spaet": false,
+    "symbol": "PEPMAS",
+    "t": 1795899454.0255468
+   },
+   {
+    "dauer": 46.10434579849243,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8ci5EUKFHf9KKcY5xvN52P9Ko7Mo27pQqQvecDQXpump",
+    "name": "CASHR",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CASHR",
+    "t": 1795899500.624169
+   },
+   {
+    "dauer": 57.5601282119751,
+    "ersteller_verkauft": true,
+    "kaeufer": 247,
+    "mint": "ApBxsyP7Baco1zmb2HLvX2ou1ifoURpvaT48SFjLpump",
+    "name": "Billie Brightpaw",
+    "sol": 85.00535942299996,
+    "spaet": false,
+    "symbol": "BILLIE",
+    "t": 1795899549.2615223
+   },
+   {
+    "mint": "96KRBho9BNtvQYX8dDcUtNe14RQafTGZqHtBBjUipump",
+    "spaet": true,
+    "t": 1795899569.3321888
+   },
+   {
+    "mint": "HeWNw5m3Jy8nToo8Xy5y33BYkLRyxCir6niaM7xrpump",
+    "spaet": true,
+    "t": 1795899576.5899408
    }
   ],
   "uebersicht": 1795899111.6218827
