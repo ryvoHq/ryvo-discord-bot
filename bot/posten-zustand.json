@@ -328,22 +328,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1038,
+ "laeufe": 1039,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0070095062255859375,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump",
-    "name": "tremps",
-    "sol": 85.005359075,
-    "spaet": false,
-    "symbol": "tremps",
-    "t": 1795895521.8617299
-   },
    {
     "dauer": 8.384554862976074,
     "ersteller_verkauft": false,
@@ -494,6 +483,39 @@
     "spaet": false,
     "symbol": "tonii",
     "t": 1795898927.2642121
+   },
+   {
+    "dauer": 46.9879093170166,
+    "ersteller_verkauft": true,
+    "kaeufer": 251,
+    "mint": "2ZGCn7KQPufeWnFtTpoVpAsP2BPgheNKPzmubzgJpump",
+    "name": "DEBTCAT",
+    "sol": 81.75574578599999,
+    "spaet": false,
+    "symbol": "DEBTCAT",
+    "t": 1795899222.7050433
+   },
+   {
+    "dauer": 941.5534238815308,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "CS4akD7gotSSuMscxPuyFmdRHxfwNpZHB67Ji2N7pump",
+    "name": "desr",
+    "sol": -0.0631493640000003,
+    "spaet": false,
+    "symbol": "D",
+    "t": 1795899320.9100728
+   },
+   {
+    "dauer": 326.9071698188782,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "21AV5URKcHN6cWCfjoq3xEV8fJpJV7nNAfgjxbhhpump",
+    "name": "AREA51",
+    "sol": 0.10920544600000018,
+    "spaet": false,
+    "symbol": "$AREA",
+    "t": 1795899390.3773415
    }
   ],
   "uebersicht": 1795899111.6218827
