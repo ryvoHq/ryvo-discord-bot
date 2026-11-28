@@ -328,24 +328,14 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1003,
+ "laeufe": 1004,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
-   1795889385.4745023
+   1795889385.4745023,
+   1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8RbqPU5KTSTQiW1cKpiEM5yQM7ToTsiJzYkhD1K6pump",
-    "name": "MoonBoy",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MoonBoy",
-    "t": 1795885842.9594014
-   },
    {
     "dauer": 99.19393062591553,
     "ersteller_verkauft": true,
@@ -528,6 +518,22 @@
     "spaet": false,
     "symbol": "CAGE",
     "t": 1795889269.2864318
+   },
+   {
+    "mint": "AGx6Prb1GpA6Q8aquSqv5WH7GsJxGDRYyq2uc7C9pump",
+    "spaet": true,
+    "t": 1795889419.29625
+   },
+   {
+    "dauer": 482.44689774513245,
+    "ersteller_verkauft": false,
+    "kaeufer": 509,
+    "mint": "Ch111huHLVw5HyHQsy7KqMDLbHq2TwhoUdb7Q9VVpump",
+    "name": "we will win",
+    "sol": 69.08261670299999,
+    "spaet": false,
+    "symbol": "www",
+    "t": 1795889627.4790258
    }
   ],
   "uebersicht": 1795887840.9356823
