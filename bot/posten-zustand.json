@@ -328,16 +328,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1034,
+ "laeufe": 1035,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
-    "spaet": true,
-    "t": 1795894566.8030152
-   },
    {
     "dauer": 30.796528816223145,
     "ersteller_verkauft": false,
@@ -460,6 +455,28 @@
     "mint": "D1e6Hfp5X1QWT65yix5gW6FxzLfRQzbHXoHficVKpump",
     "spaet": true,
     "t": 1795897728.6990333
+   },
+   {
+    "dauer": 59.14771819114685,
+    "ersteller_verkauft": true,
+    "kaeufer": 201,
+    "mint": "71keenW3gbUaHGRV21scwV4jztexSh7CHw6C8aubpump",
+    "name": "USAID",
+    "sol": 85.00535934799997,
+    "spaet": false,
+    "symbol": "USAID",
+    "t": 1795898042.1353967
+   },
+   {
+    "dauer": 164.7262477874756,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "FA46QSjTZpcDuaS2jKCWTVZTQvBWgzN36Q183Lopump",
+    "name": "DICE",
+    "sol": 0.3539688100000001,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1795898079.3537815
    }
   ],
   "uebersicht": 1795895469.7705033
