@@ -331,16 +331,11 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1056,
+ "laeufe": 1057,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
-    "spaet": true,
-    "t": 1795900691.6845555
-   },
    {
     "mint": "5wNThqSw7Nw4GQzua8z89oCxaEfsr5NE62aFzViK1uKx",
     "spaet": true,
@@ -584,6 +579,28 @@
     "mint": "H8sXPyLngdk9Wu29sxnKQckpEpu2jH787uncShBCpump",
     "spaet": true,
     "t": 1795903792.395409
+   },
+   {
+    "dauer": 63.559386253356934,
+    "ersteller_verkauft": true,
+    "kaeufer": 188,
+    "mint": "CxPBRg9RfnZWmpdqzrxTKrgT2jhKy3Fa11Bu763npump",
+    "name": "Karen AI",
+    "sol": 54.064884449999994,
+    "spaet": false,
+    "symbol": "KAREN",
+    "t": 1795904133.3900194
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3WwsVwW99LgWXL5gjBTqMbUcDxnXG3Xb5EVsxH1rpump",
+    "name": "OFFICIAL TRUMP",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1795904142.792816
    }
   ],
   "uebersicht": 1795902776.9469762
