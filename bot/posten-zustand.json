@@ -328,7 +328,7 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1013,
+ "laeufe": 1014,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -336,27 +336,6 @@
    1795889685.438022
   ],
   "stunde": [
-   {
-    "dauer": 0.0010564327239990234,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
-    "name": "CLAUDIO",
-    "sol": 85.005359071,
-    "spaet": false,
-    "symbol": "CLAUDIO",
-    "t": 1795888720.6800778
-   },
-   {
-    "mint": "9An9c2vBiJyRD6p2rpZhuHKC42GE5yRQ342Md7wCpump",
-    "spaet": true,
-    "t": 1795888807.4694643
-   },
-   {
-    "mint": "GEBDXm97wbVkVZoDD2s4VnoSue1PX6uXPeHBDeBfpump",
-    "spaet": true,
-    "t": 1795888808.2581346
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -470,6 +449,11 @@
     "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
     "spaet": true,
     "t": 1795891145.377849
+   },
+   {
+    "mint": "BU5W6hUHfpWBKB6JMoAMLFab3DZwPZ1kRKChBaDgpump",
+    "spaet": true,
+    "t": 1795892132.5964794
    }
   ],
   "uebersicht": 1795891826.4631732
@@ -517,8 +501,8 @@
    "zeit": 1795759262.4776418
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1795788000000,
-   "zeit": 1795791600.8939805
+   "t": 1795888800000,
+   "zeit": 1795892424.3688931
   }
  },
  "status_nachricht": "1575110333385801839",
