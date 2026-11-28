@@ -328,18 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1025,
+ "laeufe": 1026,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795893625.3174438
   ],
   "stunde": [
-   {
-    "mint": "BU5W6hUHfpWBKB6JMoAMLFab3DZwPZ1kRKChBaDgpump",
-    "spaet": true,
-    "t": 1795892132.5964794
-   },
    {
     "mint": "3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump",
     "spaet": true,
@@ -509,6 +504,28 @@
     "mint": "B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump",
     "spaet": true,
     "t": 1795895439.179806
+   },
+   {
+    "dauer": 488.00055408477783,
+    "ersteller_verkauft": false,
+    "kaeufer": 104,
+    "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+    "name": "XRP1000",
+    "sol": 43.437959132999985,
+    "spaet": false,
+    "symbol": "XRP1000",
+    "t": 1795895474.4715354
+   },
+   {
+    "dauer": 0.0070095062255859375,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump",
+    "name": "tremps",
+    "sol": 85.005359075,
+    "spaet": false,
+    "symbol": "tremps",
+    "t": 1795895521.8617299
    }
   ],
   "uebersicht": 1795895469.7705033
