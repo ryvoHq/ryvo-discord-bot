@@ -328,22 +328,13 @@
  "lab_log_tag": "2026-11-27",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1017,
+ "laeufe": 1018,
  "lagebrief_stand": 1795879800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795893625.3174438
+  ],
   "stunde": [
-   {
-    "dauer": 4.447422504425049,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "87UqGQw3sCjFteapz8of5jYKZqWTFJE1xpEgDEmTpump",
-    "name": "gruk bot",
-    "sol": 85.00535908100002,
-    "spaet": false,
-    "symbol": "GRUKBOT",
-    "t": 1795889735.6890464
-   },
    {
     "dauer": 85.21085262298584,
     "ersteller_verkauft": true,
@@ -428,6 +419,33 @@
     "mint": "Grz2vfwH51rFD7esWcM6Aq5jppUA66NUkVm6Dbwfpump",
     "spaet": true,
     "t": 1795893211.2140548
+   },
+   {
+    "dauer": 380.02234745025635,
+    "ersteller_verkauft": false,
+    "kaeufer": 104,
+    "mint": "xXUaVTbeBHjahogs2U7rGpR7ZA457mXnqNLJyyApump",
+    "name": "Google | Official Team",
+    "sol": 92.62303307700003,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1795893384.5176299
+   },
+   {
+    "dauer": 334.7582929134369,
+    "ersteller_verkauft": false,
+    "kaeufer": 404,
+    "mint": "C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump",
+    "name": "Moon Monkey",
+    "sol": 80.41781414399988,
+    "spaet": false,
+    "symbol": "BUZZ",
+    "t": 1795893463.3256392
+   },
+   {
+    "mint": "AsocRKAY6wiGcd12JDDhrpJFmLxiABuzMx1JmyvZpump",
+    "spaet": true,
+    "t": 1795893507.607734
    }
   ],
   "uebersicht": 1795891826.4631732
