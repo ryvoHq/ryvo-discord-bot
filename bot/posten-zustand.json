@@ -341,7 +341,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1148,
+ "laeufe": 1149,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -349,22 +349,6 @@
    1795928685.912789
   ],
   "stunde": [
-   {
-    "mint": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
-    "spaet": true,
-    "t": 1795926006.389126
-   },
-   {
-    "dauer": 205.7921814918518,
-    "ersteller_verkauft": false,
-    "kaeufer": 159,
-    "mint": "134CkQgSrbgdtrr5besXsrKrnvdavsHaakqZobKbpump",
-    "name": "Commodities",
-    "sol": 76.88323707199993,
-    "spaet": false,
-    "symbol": "COMM",
-    "t": 1795926063.9583771
-   },
    {
     "dauer": 438.7616477012634,
     "ersteller_verkauft": false,
@@ -552,6 +536,17 @@
     "spaet": false,
     "symbol": "WIN",
     "t": 1795929445.9392707
+   },
+   {
+    "dauer": 243.61902952194214,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "DbH5yBkYScGf98b7bkAYgGhxuaweZboUzkWE4Qdypump",
+    "name": "MEOW",
+    "sol": 0.1028500889999998,
+    "spaet": false,
+    "symbol": "MEOW",
+    "t": 1795929842.3140361
    }
   ],
   "uebersicht": 1795929585.3575451
