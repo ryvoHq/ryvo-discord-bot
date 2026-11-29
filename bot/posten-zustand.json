@@ -341,7 +341,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1167,
+ "laeufe": 1168,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -351,22 +351,6 @@
    1795934801.0210252
   ],
   "stunde": [
-   {
-    "mint": "6EMGdx3cMaAHFAzC77zJzSGQkCtJ5ppx1YbS39sKpump",
-    "spaet": true,
-    "t": 1795931216.6887906
-   },
-   {
-    "dauer": 141.4649612903595,
-    "ersteller_verkauft": false,
-    "kaeufer": 168,
-    "mint": "76cG5NQAX6UDP37rQh3MG8VH3bKoy9dMFhMzZ8ctpump",
-    "name": "Tesla",
-    "sol": 85.10773488000007,
-    "spaet": false,
-    "symbol": "TESLA",
-    "t": 1795931409.5392506
-   },
    {
     "mint": "JByQ3gvJ3gV418PpPG2J3kcgoACTn8432Wg9KQSgpump",
     "spaet": true,
@@ -507,6 +491,17 @@
     "spaet": false,
     "symbol": "USDC",
     "t": 1795934659.3263702
+   },
+   {
+    "dauer": 990.7805044651031,
+    "ersteller_verkauft": false,
+    "kaeufer": 245,
+    "mint": "BfzqSghTjKKvFh6oUW6KoBVqbkUtQzZ2onEFNkU9pump",
+    "name": "SpaceX",
+    "sol": 84.65685988200005,
+    "spaet": false,
+    "symbol": "SpaceX",
+    "t": 1795935086.7403822
    }
   ],
   "uebersicht": 1795933262.7894194
