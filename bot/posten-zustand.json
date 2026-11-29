@@ -372,7 +372,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1357,
+ "laeufe": 1358,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -381,32 +381,6 @@
    1795987738.5135663
   ],
   "stunde": [
-   {
-    "dauer": 497.40122294425964,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "3kTKfpTHEytXhG4kwha1sy2opg8Uufvr69ipNcsqpump",
-    "name": "STENKS",
-    "sol": -0.17257071000000032,
-    "spaet": false,
-    "symbol": "STENKS",
-    "t": 1795984145.048627
-   },
-   {
-    "mint": "2PtSNiX89hqYUGBJenHD5waEysh7BgHpsbT8VSecpump",
-    "spaet": true,
-    "t": 1795984257.8694494
-   },
-   {
-    "mint": "3HsT7ue9QJ3jJKpG6odVW9U3PFnq86HjMQ1hxUqRpump",
-    "spaet": true,
-    "t": 1795984269.2972448
-   },
-   {
-    "mint": "HX4sJnULdBkJg4nRSf22WxEne1Y4dby8KJGBDUoppump",
-    "spaet": true,
-    "t": 1795984340.7137141
-   },
    {
     "mint": "3b6P3EBnaxZz9HQ3ibSirmJdoKyxRzqRFDRwnuidpump",
     "spaet": true,
@@ -626,6 +600,39 @@
     "spaet": false,
     "symbol": "RSA",
     "t": 1795987625.0115337
+   },
+   {
+    "dauer": 10.538159847259521,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EraVwfpGaDY6zj491rCXEmeAS7NuPSBTANkG5QCvpump",
+    "name": "Elysium Bro",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ELY",
+    "t": 1795987770.1266153
+   },
+   {
+    "dauer": 496.9395110607147,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "BfVdHchXTXqExPZ3hZuH7DHbu66QT3ocSeiNaguTpump",
+    "name": "purple",
+    "sol": 0.18644500099999983,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1795987799.7037365
+   },
+   {
+    "dauer": 95.75704550743103,
+    "ersteller_verkauft": true,
+    "kaeufer": 239,
+    "mint": "MU2tgBHU6UxEUFESWu2QYyUgCzYvYSZRGrfmGropump",
+    "name": "Markipliers latest upload",
+    "sol": 68.450696022,
+    "spaet": false,
+    "symbol": "MARKIPLIER",
+    "t": 1795988030.620329
    }
   ],
   "uebersicht": 1795987139.3423235
