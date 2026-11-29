@@ -341,28 +341,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1144,
+ "laeufe": 1145,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795926845.6629086
+   1795926845.6629086,
+   1795928685.912789
   ],
   "stunde": [
-   {
-    "mint": "8456Poj2TYpX5mrHCdeYFTQZT8WLYSsjLpCsLEVHpump",
-    "spaet": true,
-    "t": 1795924787.3907542
-   },
-   {
-    "mint": "fhK1avs8pRcG4N3pFSJrrhnfycVkdTegK5n9JNnpump",
-    "spaet": true,
-    "t": 1795924822.6971018
-   },
-   {
-    "mint": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump",
-    "spaet": true,
-    "t": 1795924900.6265337
-   },
    {
     "dauer": 268.9671063423157,
     "ersteller_verkauft": false,
@@ -507,6 +493,22 @@
     "mint": "Fqis7wWh4F2uRpfexyuxMK4vfF2pbdjnZkP6C1AUpump",
     "spaet": true,
     "t": 1795928070.9496167
+   },
+   {
+    "mint": "CPAS1uj49S5Lx2WoGHVguyGfNGJjqW2grPGgg8nvpump",
+    "spaet": true,
+    "t": 1795928550.2812612
+   },
+   {
+    "dauer": 636.7711343765259,
+    "ersteller_verkauft": true,
+    "kaeufer": 613,
+    "mint": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+    "name": "United States Dog Coin",
+    "sol": 82.02307019199986,
+    "spaet": false,
+    "symbol": "USDC",
+    "t": 1795928620.0279968
    }
   ],
   "uebersicht": 1795925945.7819388
@@ -563,5 +565,5 @@
  "swing_tag": "2026-11-28",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-11-28"
+ "thread_tag": "2026-11-29"
 }
