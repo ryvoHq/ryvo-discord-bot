@@ -367,26 +367,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1291,
+ "laeufe": 1292,
  "lagebrief_stand": 1795966200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795969791.4922621
+  ],
   "stunde": [
-   {
-    "mint": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
-    "spaet": true,
-    "t": 1795965975.2157278
-   },
-   {
-    "mint": "B5zJnPuZ11kbo6NHiNK237gd3vG2onxPM37UeziJpump",
-    "spaet": true,
-    "t": 1795966097.769348
-   },
-   {
-    "mint": "A3ajB2wqs2KDGiRQqgu2vaj5unTboViJ47FJ9sEmpump",
-    "spaet": true,
-    "t": 1795966099.9805775
-   },
    {
     "dauer": 105.28586649894714,
     "ersteller_verkauft": true,
@@ -590,6 +577,22 @@
     "spaet": false,
     "symbol": "ABR",
     "t": 1795969434.795628
+   },
+   {
+    "dauer": 337.83170557022095,
+    "ersteller_verkauft": true,
+    "kaeufer": 544,
+    "mint": "3M26msBkokfckpvkbkRWP9m2ypo9jkx7hJz8mDc2pump",
+    "name": "Shrek",
+    "sol": 43.88590609200004,
+    "spaet": false,
+    "symbol": "SHREK",
+    "t": 1795969613.294166
+   },
+   {
+    "mint": "AUwgTrqPsiRZL8ng5cvN4bwWKQKJQcxyypvSC13dpump",
+    "spaet": true,
+    "t": 1795969635.8474827
    }
   ],
   "uebersicht": 1795968591.571402
