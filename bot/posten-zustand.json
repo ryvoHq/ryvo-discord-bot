@@ -359,18 +359,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1273,
+ "laeufe": 1274,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795961269.1705663
   ],
   "stunde": [
-   {
-    "mint": "G4dg198B2bZE2TBiqmhn3bZg8RRBoWf7yp3jCTcfpump",
-    "spaet": true,
-    "t": 1795960968.9897246
-   },
    {
     "dauer": 368.16332817077637,
     "ersteller_verkauft": false,
@@ -685,6 +680,28 @@
     "spaet": false,
     "symbol": "Apple",
     "t": 1795964208.4590805
+   },
+   {
+    "dauer": 72.52283716201782,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "85ysXNnVbEBDKYo2moPM7LJQVTFGsfkkP1FaGZtFpump",
+    "name": "Universe Coin",
+    "sol": 5.430181725999995,
+    "spaet": false,
+    "symbol": "UC69COIN",
+    "t": 1795964567.84199
+   },
+   {
+    "dauer": 163.31867384910583,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "28K8YfmuYqQxHqQGPowXucmPmKF8mVYbJaFKUz1Ypump",
+    "name": "Btc",
+    "sol": 0.8158494950000003,
+    "spaet": false,
+    "symbol": "Btc",
+    "t": 1795964620.7934344
    }
   ],
   "uebersicht": 1795964307.7010982
@@ -705,12 +722,12 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1795942800000,
-   "zeit": 1795946689.954042
+   "t": 1795960800000,
+   "zeit": 1795964647.4971695
   },
   "fvg:ETH": {
-   "t": 1795942800000,
-   "zeit": 1795946689.954042
+   "t": 1795960800000,
+   "zeit": 1795964647.4971695
   },
   "fvg:SOL": {
    "t": 1795953600000,
@@ -729,8 +746,8 @@
    "zeit": 1795957323.3794627
   },
   "smt:BTC:ETH": {
-   "t": 1795755600000,
-   "zeit": 1795759262.4776418
+   "t": 1795960800000,
+   "zeit": 1795964647.4971695
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1795935600000,
