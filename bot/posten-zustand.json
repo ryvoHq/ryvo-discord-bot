@@ -368,11 +368,12 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1313,
+ "laeufe": 1314,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795973131.431263
+   1795973131.431263,
+   1795975872.5164852
   ],
   "stunde": [
    {
@@ -573,9 +574,31 @@
     "mint": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
     "spaet": true,
     "t": 1795975556.1148937
+   },
+   {
+    "dauer": 741.7059736251831,
+    "ersteller_verkauft": false,
+    "kaeufer": 535,
+    "mint": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+    "name": "Groktimus",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795975661.1620035
+   },
+   {
+    "dauer": 86.09244561195374,
+    "ersteller_verkauft": true,
+    "kaeufer": 246,
+    "mint": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+    "name": "Chief Executive Cat",
+    "sol": 68.39970086299994,
+    "spaet": false,
+    "symbol": "CEO",
+    "t": 1795975860.34601
    }
   ],
-  "uebersicht": 1795972231.4130647
+  "uebersicht": 1795975872.5164852
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
