@@ -359,46 +359,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1266,
+ "laeufe": 1267,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795961269.1705663
   ],
   "stunde": [
-   {
-    "dauer": 378.8992564678192,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "7CgUMVBad57uDX61ydtuPMBj5vXi5ZtqE43PvZWdpump",
-    "name": "YouTube",
-    "sol": 83.51947837900002,
-    "spaet": false,
-    "symbol": "YouTube",
-    "t": 1795958982.0606802
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "fiKHDyFdFwY8CwSA9iuFF8EwjemW88bUbFJJ4jEpump",
-    "name": "United States Oil Index",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1795959126.3682985
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "cPbL9disAb6ykWdEMxpJ5CFAJo4gk3kx9kXh8hEpump",
-    "name": "UBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBR",
-    "t": 1795959140.1672766
-   },
    {
     "dauer": 410.5052750110626,
     "ersteller_verkauft": false,
@@ -637,6 +604,44 @@
     "mint": "Binbid2VVjq5Eu2YA9AtgEyw9jWuUmj2Eoh5dbYPpump",
     "spaet": true,
     "t": 1795962502.7897809
+   },
+   {
+    "dauer": 455.510865688324,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "BB2eHPvLshjD8ssDJpZq5WFo9rESTH2m81JpUh8gpump",
+    "name": "Money Business",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CLAUDIO",
+    "t": 1795962508.1475232
+   },
+   {
+    "mint": "FJfbnnTaNzwTMo3SAvgXsCmnEEdXqAtDf4rUW11rpump",
+    "spaet": true,
+    "t": 1795962552.3403919
+   },
+   {
+    "dauer": 33.021857500076294,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "7d5MXmCenTKqJiZMiL5xkzEb2KHVXEdGpWm2jHr4pump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY ",
+    "t": 1795962577.0690184
+   },
+   {
+    "dauer": 44.53111124038696,
+    "ersteller_verkauft": true,
+    "kaeufer": 123,
+    "mint": "33u6dy4RAc2YBYyF1vyAZNQ3p9wbhtH3dRqsuYh8pump",
+    "name": "Ada",
+    "sol": 59.25411055199994,
+    "spaet": false,
+    "symbol": "Ada",
+    "t": 1795962745.242702
    }
   ],
   "uebersicht": 1795960667.1462176
