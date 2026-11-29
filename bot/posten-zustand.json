@@ -359,55 +359,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1276,
+ "laeufe": 1277,
  "lagebrief_stand": 1795923000,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795965548.0751424
+  ],
   "stunde": [
-   {
-    "dauer": 116.7638566493988,
-    "ersteller_verkauft": false,
-    "kaeufer": 167,
-    "mint": "FHrcq5Sd1fvccGtZRtEeFBjp6C2gBMeDfHGFCPc1pump",
-    "name": "Reina",
-    "sol": 84.19543778100002,
-    "spaet": false,
-    "symbol": "REINA",
-    "t": 1795961710.5747595
-   },
-   {
-    "dauer": 0.00729823112487793,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "3YJe52i3MkykSbHUxdt6jdLAbwsMLYACE5PwFBhtpump",
-    "name": "Nvidia 6900 Index",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "NVDA6900",
-    "t": 1795961732.7465365
-   },
-   {
-    "dauer": 50.29361367225647,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "5MQiCPRGR6naARevbXPkPHzzPDk94Wmkwxbk7VLPpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1795961747.1339655
-   },
-   {
-    "dauer": 45.72424936294556,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "FcTPX6Yd5sj7ceeuDEqt4XoJaDFvTM3LQQLcMf73pump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1795961890.1387715
-   },
    {
     "dauer": 59.953535318374634,
     "ersteller_verkauft": false,
@@ -732,6 +690,44 @@
     "spaet": false,
     "symbol": "ADA",
     "t": 1795965231.0524747
+   },
+   {
+    "dauer": 171.98566126823425,
+    "ersteller_verkauft": true,
+    "kaeufer": 286,
+    "mint": "6jYoDE3gaTCQzMvQafZixNYZL6Fi1BCe8h46Jdvkpump",
+    "name": "Mary Pat",
+    "sol": 75.78019607199997,
+    "spaet": false,
+    "symbol": "MARY",
+    "t": 1795965249.532346
+   },
+   {
+    "mint": "BUVmRiWuHVzRFrQdnPcKunvB1rFh4Szm4z2G19QGpump",
+    "spaet": true,
+    "t": 1795965343.209642
+   },
+   {
+    "dauer": 405.18268394470215,
+    "ersteller_verkauft": true,
+    "kaeufer": 393,
+    "mint": "5SegmKjCfMGn4REhF51PkXQoS43V4e5rp4Gk6iPTPr6b",
+    "name": "Crackcoin",
+    "sol": 83.01936248799984,
+    "spaet": false,
+    "symbol": "Crack",
+    "t": 1795965428.5308475
+   },
+   {
+    "dauer": 118.20284485816956,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "EQz3zQzfxZUQ9ojaxFTbx9S75JT6PXNeGNrbFTkgpump",
+    "name": "Chase bug",
+    "sol": 14.632617717,
+    "spaet": false,
+    "symbol": "CHASER",
+    "t": 1795965538.7186983
    }
   ],
   "uebersicht": 1795964307.7010982
