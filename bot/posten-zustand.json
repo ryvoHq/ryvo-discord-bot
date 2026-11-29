@@ -347,12 +347,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1178,
+ "laeufe": 1179,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795934801.0210252,
-   1795937872.1890066
+   1795937872.1890066,
+   1795938172.452293
   ],
   "stunde": [
    {
@@ -561,6 +562,17 @@
     "spaet": false,
     "symbol": "COMM",
     "t": 1795937821.5269136
+   },
+   {
+    "dauer": 294.22986602783203,
+    "ersteller_verkauft": true,
+    "kaeufer": 492,
+    "mint": "8nr6X5Xg27vDCtDMRGZjf45L6eVUvXz4kc2iYVeMpump",
+    "name": "cyber",
+    "sol": 82.19052967699997,
+    "spaet": false,
+    "symbol": "cyber",
+    "t": 1795938149.7507582
    }
   ],
   "uebersicht": 1795937872.1890066
