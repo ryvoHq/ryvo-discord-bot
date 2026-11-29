@@ -329,9 +329,11 @@
  "indizes_tag": "2026-11-28",
  "krypto_tag": "2026-11-28",
  "lab_log_tag": "2026-11-28",
- "lab_scan": "2026-11-28",
- "lab_tageslog": [],
- "laeufe": 1081,
+ "lab_scan": "2026-11-29",
+ "lab_tageslog": [
+  "Short TRUMP 00:15 UTC, open at 0.7504"
+ ],
+ "laeufe": 1082,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -339,59 +341,6 @@
    1795909153.4791632
   ],
   "stunde": [
-   {
-    "dauer": 136.36238861083984,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "5j7vWrjNt6PfMtvdCJe9hau25fwz7pwMwDGvhVeppump",
-    "name": "$CHIMPSHOT",
-    "sol": 0.1465725770000004,
-    "spaet": false,
-    "symbol": "CHIMP",
-    "t": 1795907428.8788998
-   },
-   {
-    "dauer": 35.08165764808655,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "9XDdeqYKMBydH4kSmaFSzWZBKWQPogEgffRui4c3pump",
-    "name": "TEST",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TEST",
-    "t": 1795907543.9155505
-   },
-   {
-    "mint": "3wDbPpY4Vj3p7VDoAaToWMBF44omUBYUc18476vtpump",
-    "spaet": true,
-    "t": 1795907599.8270018
-   },
-   {
-    "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
-    "spaet": true,
-    "t": 1795907616.9351692
-   },
-   {
-    "mint": "5sP7AeJytGWtyPnhNxihthfV2RuWhzXXVC4uRSVfpump",
-    "spaet": true,
-    "t": 1795907625.8885279
-   },
-   {
-    "dauer": 232.07590794563293,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7QcDcHSJn8iMqaCfabJYPBzDL3ekPKCPuu7jvRvqpump",
-    "name": "GIGACAT",
-    "sol": -0.39469833499999984,
-    "spaet": false,
-    "symbol": "GIGACAT",
-    "t": 1795907634.561818
-   },
-   {
-    "mint": "9vojPFbQYqnzwG9D587BSSGgftSQLeYBkxN3J12wpump",
-    "spaet": true,
-    "t": 1795907643.3683338
-   },
    {
     "dauer": 32.88218712806702,
     "ersteller_verkauft": false,
@@ -738,6 +687,28 @@
     "spaet": false,
     "symbol": "Bully",
     "t": 1795910967.6880786
+   },
+   {
+    "dauer": 78.7048032283783,
+    "ersteller_verkauft": true,
+    "kaeufer": 403,
+    "mint": "5fTBD6bFiwNApF53UD4arZz2wWNLXPeVavsZ9wAgpump",
+    "name": "Artificial Super Insemination",
+    "sol": 85.00535960300003,
+    "spaet": false,
+    "symbol": "ASI",
+    "t": 1795911180.2188063
+   },
+   {
+    "dauer": 199.8357856273651,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "7b7dxoCd6Hb7vU6SHmLSEnJG1qsRAnz1LibuqCyHnJ6B",
+    "name": "Cevin Lomet",
+    "sol": 1.8885340050000008,
+    "spaet": false,
+    "symbol": "LOME",
+    "t": 1795911186.902972
    }
   ],
   "uebersicht": 1795910996.6992924
