@@ -347,7 +347,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1180,
+ "laeufe": 1181,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -355,17 +355,6 @@
    1795938172.452293
   ],
   "stunde": [
-   {
-    "dauer": 990.7805044651031,
-    "ersteller_verkauft": false,
-    "kaeufer": 245,
-    "mint": "BfzqSghTjKKvFh6oUW6KoBVqbkUtQzZ2onEFNkU9pump",
-    "name": "SpaceX",
-    "sol": 84.65685988200005,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1795935086.7403822
-   },
    {
     "dauer": 931.2373948097229,
     "ersteller_verkauft": true,
@@ -572,6 +561,11 @@
     "spaet": false,
     "symbol": "KLM",
     "t": 1795938357.0184746
+   },
+   {
+    "mint": "GS526yYyKR14PghyEZMxB81N9ozNRVVwKQmyMpCNpump",
+    "spaet": true,
+    "t": 1795938487.4209034
    }
   ],
   "uebersicht": 1795937872.1890066
