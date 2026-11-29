@@ -372,46 +372,14 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1337,
+ "laeufe": 1338,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795979512.5801108
+   1795979512.5801108,
+   1795982555.5914474
   ],
   "stunde": [
-   {
-    "dauer": 152.5800130367279,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "EepaLLGYhYRZfP4go7euA6ipBGD9qjyHWV4MXA1Upump",
-    "name": "Peeps",
-    "sol": 0.8683020150000001,
-    "spaet": false,
-    "symbol": "WETH",
-    "t": 1795978669.0499897
-   },
-   {
-    "dauer": 367.7012686729431,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "wcEqkrnoWVH3btP64VquQDJx9qtpz4hnRWKy729pump",
-    "name": "Google | Official Team",
-    "sol": 85.59482920099998,
-    "spaet": false,
-    "symbol": "Gemini",
-    "t": 1795978885.0236769
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump",
-    "name": "inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "inu",
-    "t": 1795978900.0942605
-   },
    {
     "dauer": 141.17466616630554,
     "ersteller_verkauft": true,
@@ -642,6 +610,33 @@
     "spaet": false,
     "symbol": "UGOS",
     "t": 1795982243.7165577
+   },
+   {
+    "mint": "H8YLqLr6dVADBaLGxnRcd3PZdvZb1czFHVFTZaNcpump",
+    "spaet": true,
+    "t": 1795982538.9038477
+   },
+   {
+    "dauer": 585.6164927482605,
+    "ersteller_verkauft": false,
+    "kaeufer": 627,
+    "mint": "EpDr5PWKM14k9BJdgcFs4bAdSMWej7kjCki4RpoYYcbB",
+    "name": "aura",
+    "sol": 63.18252903299985,
+    "spaet": false,
+    "symbol": "aura",
+    "t": 1795982539.8250391
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump",
+    "name": "Groktimus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795982551.6935942
    }
   ],
   "uebersicht": 1795979512.5801108
