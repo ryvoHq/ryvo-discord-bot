@@ -341,7 +341,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1145,
+ "laeufe": 1146,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -349,17 +349,6 @@
    1795928685.912789
   ],
   "stunde": [
-   {
-    "dauer": 268.9671063423157,
-    "ersteller_verkauft": false,
-    "kaeufer": 238,
-    "mint": "RsxynZM3xKj6mEKbhUDLgbfZvf1yotycebnKQ8Vpump",
-    "name": "SAMSUNG",
-    "sol": 84.96397721499949,
-    "spaet": false,
-    "symbol": "Samsung",
-    "t": 1795925207.6694255
-   },
    {
     "dauer": 137.59409379959106,
     "ersteller_verkauft": true,
@@ -509,6 +498,22 @@
     "spaet": false,
     "symbol": "USDC",
     "t": 1795928620.0279968
+   },
+   {
+    "dauer": 88.12606406211853,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "FGiLMH3GdM7UFaSxT3ZAE2afEyAZ8pcbcFjPJxNYpump",
+    "name": "Jensen Is Back",
+    "sol": 85.00535932899996,
+    "spaet": false,
+    "symbol": "JENSEN",
+    "t": 1795928819.9985843
+   },
+   {
+    "mint": "2AgVWAhWRQi3eb8jnerTLTp31HtVnYtefdKdAcN9pump",
+    "spaet": true,
+    "t": 1795928960.4327068
    }
   ],
   "uebersicht": 1795925945.7819388
