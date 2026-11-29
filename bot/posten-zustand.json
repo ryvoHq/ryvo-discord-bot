@@ -356,22 +356,11 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1229,
+ "laeufe": 1230,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 376.6658253669739,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "GDng5i3Za5966nhJA4vYx7tNGWMUF6uw8n7XeUhNpump",
-    "name": "Good Luck Seal",
-    "sol": 0.0935046319999998,
-    "spaet": false,
-    "symbol": "GLS",
-    "t": 1795948590.9499054
-   },
    {
     "dauer": 116.55889415740967,
     "ersteller_verkauft": false,
@@ -497,6 +486,11 @@
     "spaet": false,
     "symbol": "BLP",
     "t": 1795951830.904107
+   },
+   {
+    "mint": "6KDTg2fr9U3NjE2VKqdBVjWj6zCzZe7nmM7H8ZuHpump",
+    "spaet": true,
+    "t": 1795952234.8861716
    }
   ],
   "uebersicht": 1795948790.9964836
