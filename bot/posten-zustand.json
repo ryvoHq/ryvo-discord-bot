@@ -368,25 +368,15 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1314,
+ "laeufe": 1315,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795973131.431263,
-   1795975872.5164852
+   1795975872.5164852,
+   1795976172.1017706
   ],
   "stunde": [
-   {
-    "dauer": 101.74409818649292,
-    "ersteller_verkauft": false,
-    "kaeufer": 270,
-    "mint": "9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd",
-    "name": "pup",
-    "sol": 64.8362126049999,
-    "spaet": false,
-    "symbol": "pup",
-    "t": 1795972290.772691
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -596,6 +586,33 @@
     "spaet": false,
     "symbol": "CEO",
     "t": 1795975860.34601
+   },
+   {
+    "dauer": 568.4682765007019,
+    "ersteller_verkauft": false,
+    "kaeufer": 331,
+    "mint": "sJtWifk5VAnipXkvVm8YQwCXAWGuYBACJ5KueB6pump",
+    "name": "Groktimus",
+    "sol": 89.98611093799987,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795975910.8510442
+   },
+   {
+    "mint": "9cWsDTYBBh2sAZZTLdmvvBmUJKSzoF9c9Y3vwWHapump",
+    "spaet": true,
+    "t": 1795976074.6679049
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "26zqXatyUKWbLEN8UzAnXz7XkwV9stdHzVh4MnEfpump",
+    "name": "USOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOF",
+    "t": 1795976121.1552792
    }
   ],
   "uebersicht": 1795975872.5164852
