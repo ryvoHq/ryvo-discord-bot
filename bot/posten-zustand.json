@@ -367,24 +367,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1303,
+ "laeufe": 1304,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795969791.4922621
+   1795969791.4922621,
+   1795973131.431263
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EDFnVC4rAtfprrc9hVp2soCToyQbNPs7RCRnLxdpump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1795969434.795628
-   },
    {
     "dauer": 337.83170557022095,
     "ersteller_verkauft": true,
@@ -589,6 +579,28 @@
     "spaet": false,
     "symbol": "pup",
     "t": 1795972290.772691
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1795973103.1819253
+   },
+   {
+    "dauer": 426.3983724117279,
+    "ersteller_verkauft": false,
+    "kaeufer": 345,
+    "mint": "7qzMPycKWiE4jz4UjjqHT4SuEdTZE4Bc1az63tvfrGod",
+    "name": "capy",
+    "sol": 81.53838934300003,
+    "spaet": false,
+    "symbol": "capy",
+    "t": 1795973127.9007366
    }
   ],
   "uebersicht": 1795972231.4130647
