@@ -359,29 +359,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1271,
+ "laeufe": 1272,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795961269.1705663
   ],
   "stunde": [
-   {
-    "mint": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
-    "spaet": true,
-    "t": 1795960452.5586078
-   },
-   {
-    "dauer": 0.0017552375793457031,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "CdrivH8NMEYGMo7bJoQUpP41zYJvnnPxZrvVsPgApump",
-    "name": "Singularity INU",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1795960607.1663065
-   },
    {
     "mint": "G4dg198B2bZE2TBiqmhn3bZg8RRBoWf7yp3jCTcfpump",
     "spaet": true,
@@ -663,9 +647,47 @@
     "spaet": false,
     "symbol": "UC69",
     "t": 1795963957.5207467
+   },
+   {
+    "dauer": 121.99558973312378,
+    "ersteller_verkauft": false,
+    "kaeufer": 386,
+    "mint": "8FD5zmvXb6xYnSkDhnegpetBNK5aRKSy2rceianspump",
+    "name": "SpaceX",
+    "sol": 85.00552141100002,
+    "spaet": false,
+    "symbol": "SpaceX",
+    "t": 1795964030.9608264
+   },
+   {
+    "mint": "2xiCjWJpMc5c9aBtLGSadtcrTiwbWzLjSzb1kf7tpump",
+    "spaet": true,
+    "t": 1795964061.045737
+   },
+   {
+    "dauer": 98.53676509857178,
+    "ersteller_verkauft": true,
+    "kaeufer": 353,
+    "mint": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+    "name": "DeepMind Gemini",
+    "sol": 86.77506891099998,
+    "spaet": false,
+    "symbol": "Genmini",
+    "t": 1795964196.167643
+   },
+   {
+    "dauer": 387.80619263648987,
+    "ersteller_verkauft": false,
+    "kaeufer": 134,
+    "mint": "55VsyCWSShsPBnW1pNQ4t5JaCmsSeAYLfno3DkQspump",
+    "name": "Apple official",
+    "sol": 82.78383901800002,
+    "spaet": false,
+    "symbol": "Apple",
+    "t": 1795964208.4590805
    }
   ],
-  "uebersicht": 1795960667.1462176
+  "uebersicht": 1795964307.7010982
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
