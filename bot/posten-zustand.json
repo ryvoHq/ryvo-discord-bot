@@ -347,7 +347,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1176,
+ "laeufe": 1177,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -355,17 +355,6 @@
    1795934801.0210252
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HW4HPMHwUE6j45YesgvsX9sAqrSG4UBGscGx7mmupump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1795933967.914103
-   },
    {
     "dauer": 429.461177110672,
     "ersteller_verkauft": false,
@@ -517,6 +506,39 @@
     "spaet": false,
     "symbol": "GTA 6 Coin",
     "t": 1795937191.9578145
+   },
+   {
+    "dauer": 367.29574394226074,
+    "ersteller_verkauft": true,
+    "kaeufer": 144,
+    "mint": "D2DCaYn3vfTQKJJkgRA4ShWoCfPTkZi3szkJTdZQpump",
+    "name": "nelson",
+    "sol": 85.00986088699996,
+    "spaet": false,
+    "symbol": "nelson",
+    "t": 1795937296.8758667
+   },
+   {
+    "dauer": 233.59397768974304,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "9u6NB6QFMyRq357SQhqwtJvQgfLFiykihXikv8HEpump",
+    "name": "DOOM INU",
+    "sol": 0.49822688,
+    "spaet": false,
+    "symbol": "$ddinu",
+    "t": 1795937381.1864674
+   },
+   {
+    "dauer": 526.4444487094879,
+    "ersteller_verkauft": false,
+    "kaeufer": 146,
+    "mint": "14rpNkVu3yAmaKFChZ6cwLVcfVva7wivCU77F5kkpump",
+    "name": "Twitter | Official Team",
+    "sol": 85.05340927599993,
+    "spaet": false,
+    "symbol": "X",
+    "t": 1795937535.0460672
    }
   ],
   "uebersicht": 1795933262.7894194
