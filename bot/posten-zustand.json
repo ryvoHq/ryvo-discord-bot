@@ -341,7 +341,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1134,
+ "laeufe": 1135,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [],
@@ -562,9 +562,31 @@
     "spaet": false,
     "symbol": "Samsung",
     "t": 1795925207.6694255
+   },
+   {
+    "dauer": 137.59409379959106,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "6DTiqgGfTn66AbHsEA5eFQGNCYQoYnUmEycggVkTpump",
+    "name": "USMS",
+    "sol": 0.1712063909999998,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1795925758.7464883
+   },
+   {
+    "dauer": 490.84002232551575,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "G9xcBFbfbP73azkNb6JkpzepnAt2ybXjByrmGFVzpump",
+    "name": "Dog Think",
+    "sol": 0.03772545299999999,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1795925787.1938062
    }
   ],
-  "uebersicht": 1795922303.9877517
+  "uebersicht": 1795925945.7819388
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
