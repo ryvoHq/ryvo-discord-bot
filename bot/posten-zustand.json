@@ -347,59 +347,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1207,
+ "laeufe": 1208,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795942410.7912524,
    1795943651.1741312,
    1795945451.4453223
   ],
   "stunde": [
-   {
-    "dauer": 1157.381557226181,
-    "ersteller_verkauft": false,
-    "kaeufer": 811,
-    "mint": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
-    "name": "Linglong",
-    "sol": 86.51540660300046,
-    "spaet": false,
-    "symbol": "凌龙",
-    "t": 1795942324.312404
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HdB9nEUWFJyf4K7dKHtFMddCJuKWC24ZCppfL55pump",
-    "name": "ETH ONE 0 HOLDERS DUMB FKS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DCTY",
-    "t": 1795942342.5524805
-   },
-   {
-    "dauer": 2.9725797176361084,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Z4ZxJo31mH4KqsjCx951RbGbZcYGJ2ZSVvem275B4bm",
-    "name": "coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "COIN",
-    "t": 1795942352.7428162
-   },
-   {
-    "dauer": 177.58711051940918,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "EsVoHKbwQCU6jsHLUvz4Ex6bF8h5WUTbsUWra2pKpump",
-    "name": "goku coin",
-    "sol": 5.559221630999998,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1795942455.0209935
-   },
    {
     "dauer": 1287.1645364761353,
     "ersteller_verkauft": true,
@@ -535,6 +490,11 @@
     "spaet": false,
     "symbol": "HAKIMI",
     "t": 1795945385.0374308
+   },
+   {
+    "mint": "HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump",
+    "spaet": true,
+    "t": 1795945949.0512269
    }
   ],
   "uebersicht": 1795945151.4256148
