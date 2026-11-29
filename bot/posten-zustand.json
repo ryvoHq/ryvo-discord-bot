@@ -341,26 +341,15 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1164,
+ "laeufe": 1165,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795930485.5097008,
    1795932962.8058891,
-   1795933262.7894194
+   1795933262.7894194,
+   1795934200.8726313
   ],
   "stunde": [
-   {
-    "dauer": 612.2591435909271,
-    "ersteller_verkauft": false,
-    "kaeufer": 620,
-    "mint": "2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump",
-    "name": "Take a Chance",
-    "sol": 86.85519515699988,
-    "spaet": false,
-    "symbol": "CHANCE",
-    "t": 1795930308.0953176
-   },
    {
     "mint": "J1ob5EDAoBkwZR5y3Ev8Znx6c54BhY6bwPEXHf2wpump",
     "spaet": true,
@@ -510,6 +499,28 @@
     "mint": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump",
     "spaet": true,
     "t": 1795933601.4970236
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HW4HPMHwUE6j45YesgvsX9sAqrSG4UBGscGx7mmupump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1795933967.914103
+   },
+   {
+    "dauer": 429.461177110672,
+    "ersteller_verkauft": false,
+    "kaeufer": 393,
+    "mint": "5sFFVBjM7NiUt9Q3dJwCnro16ubwCFXSytVfa93Ppump",
+    "name": "Worlds First Memecoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "lolcoin",
+    "t": 1795934164.789991
    }
   ],
   "uebersicht": 1795933262.7894194
