@@ -372,47 +372,14 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1326,
+ "laeufe": 1327,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795975872.5164852,
-   1795976172.1017706
+   1795976172.1017706,
+   1795979512.5801108
   ],
   "stunde": [
-   {
-    "dauer": 741.7059736251831,
-    "ersteller_verkauft": false,
-    "kaeufer": 535,
-    "mint": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
-    "name": "Groktimus",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795975661.1620035
-   },
-   {
-    "dauer": 86.09244561195374,
-    "ersteller_verkauft": true,
-    "kaeufer": 246,
-    "mint": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
-    "name": "Chief Executive Cat",
-    "sol": 68.39970086299994,
-    "spaet": false,
-    "symbol": "CEO",
-    "t": 1795975860.34601
-   },
-   {
-    "dauer": 568.4682765007019,
-    "ersteller_verkauft": false,
-    "kaeufer": 331,
-    "mint": "sJtWifk5VAnipXkvVm8YQwCXAWGuYBACJ5KueB6pump",
-    "name": "Groktimus",
-    "sol": 89.98611093799987,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795975910.8510442
-   },
    {
     "mint": "9cWsDTYBBh2sAZZTLdmvvBmUJKSzoF9c9Y3vwWHapump",
     "spaet": true,
@@ -704,9 +671,41 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1795979184.267943
+   },
+   {
+    "dauer": 488.08503317832947,
+    "ersteller_verkauft": false,
+    "kaeufer": 554,
+    "mint": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+    "name": "redex",
+    "sol": 73.03260045999988,
+    "spaet": false,
+    "symbol": "REDEX",
+    "t": 1795979219.170901
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6YRYdBDwvuiG9qawXaswHspR2TrzU6ctUkr1EWqxpump",
+    "name": "uni",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "uni",
+    "t": 1795979238.1572356
+   },
+   {
+    "mint": "3YAQNTb8cHjEMSD1Boni5A2fBbdiaKgS4LTs2574pump",
+    "spaet": true,
+    "t": 1795979328.6758435
+   },
+   {
+    "mint": "GtCK6BkuSM7iFCjtQXZLE5tKo2gn4snHN9GFevPDpump",
+    "spaet": true,
+    "t": 1795979342.7228065
    }
   ],
-  "uebersicht": 1795975872.5164852
+  "uebersicht": 1795979512.5801108
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
