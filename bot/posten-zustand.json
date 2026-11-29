@@ -372,29 +372,13 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1341,
+ "laeufe": 1342,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795982555.5914474
   ],
   "stunde": [
-   {
-    "dauer": 87.53940916061401,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "NVg9gdvYoECjpidq7k2hBKDjukEvc7cQp44bppnpump",
-    "name": "Benz",
-    "sol": 85.027010263,
-    "spaet": false,
-    "symbol": "Mercedes",
-    "t": 1795979832.2707903
-   },
-   {
-    "mint": "J7nYPz1yXjDbm3SXAZRZTuFuAS1arNuAPYoP78wMpump",
-    "spaet": true,
-    "t": 1795979887.7926223
-   },
    {
     "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump",
     "spaet": true,
@@ -615,9 +599,20 @@
     "mint": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
     "spaet": true,
     "t": 1795983079.2959843
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "TbT3TycCqgLdjJiyEXt8BpCFsHeiJsgPtwbZPU1pump",
+    "name": "United States Oil Index",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1795983471.2131343
    }
   ],
-  "uebersicht": 1795979512.5801108
+  "uebersicht": 1795983496.4046288
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
