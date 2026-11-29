@@ -373,7 +373,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1381,
+ "laeufe": 1382,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -382,39 +382,6 @@
    1795992920.4590487
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ESJ8wMWGpSR5KSFiEE91pQNU7k2n3Gz515EsyvNUpump",
-    "name": "Groktimus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795990888.7462032
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-    "name": "Groktimus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795990928.9441483
-   },
-   {
-    "dauer": 83.43169951438904,
-    "ersteller_verkauft": true,
-    "kaeufer": 298,
-    "mint": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
-    "name": "INF MONEY GLITCH",
-    "sol": 85.24613426699987,
-    "spaet": false,
-    "symbol": "IMG",
-    "t": 1795991036.1003923
-   },
    {
     "dauer": 296.57309651374817,
     "ersteller_verkauft": false,
@@ -696,6 +663,11 @@
     "mint": "9NYhw2cV8zwaHPZCxpKXp58XMArVXV7eJrZtbyzwpump",
     "spaet": true,
     "t": 1795994285.1854477
+   },
+   {
+    "mint": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+    "spaet": true,
+    "t": 1795994460.838897
    }
   ],
   "uebersicht": 1795994419.8025713
