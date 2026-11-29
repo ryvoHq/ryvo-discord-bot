@@ -373,7 +373,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1376,
+ "laeufe": 1377,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -713,6 +713,50 @@
     "mint": "6X326krPqPsrx7zniHNyowgPckX6WQ1kc11rqBG9pump",
     "spaet": true,
     "t": 1795992753.268277
+   },
+   {
+    "dauer": 87.8857409954071,
+    "ersteller_verkauft": true,
+    "kaeufer": 274,
+    "mint": "Cpgn9pkjjzf1RfwjnpLm3vT5CMqhpSQZyXoZdiEpump",
+    "name": "Announcement economy in shambles",
+    "sol": 85.00535945599998,
+    "spaet": false,
+    "symbol": "SHAMBLES",
+    "t": 1795992947.7476258
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
+    "name": "Project Kimchi",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Kimchi",
+    "t": 1795992958.337134
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FiBBVrzWxpsxbc9rdvCcfsisjGKB6jEZZa46p7Dkpump",
+    "name": "Groktimus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795993007.6867468
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6g7xiNANAjqbjH5RB5bKa2BQSVfj3hDQEvpsyedmpump",
+    "name": "Groktimus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795993062.4714775
    }
   ],
   "uebersicht": 1795990777.9093144
@@ -733,28 +777,28 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1795960800000,
-   "zeit": 1795964647.4971695
+   "t": 1795989600000,
+   "zeit": 1795993219.270768
   },
   "fvg:ETH": {
-   "t": 1795960800000,
-   "zeit": 1795964647.4971695
+   "t": 1795989600000,
+   "zeit": 1795993219.270768
   },
   "fvg:SOL": {
-   "t": 1795953600000,
-   "zeit": 1795957323.3794627
+   "t": 1795989600000,
+   "zeit": 1795993219.270768
   },
   "fvg:xyz:GOLD": {
-   "t": 1795957200000,
-   "zeit": 1795961266.989754
+   "t": 1795989600000,
+   "zeit": 1795993219.270768
   },
   "fvg:xyz:SP500": {
    "t": 1795953600000,
    "zeit": 1795957323.3794627
   },
   "fvg:xyz:XYZ100": {
-   "t": 1795953600000,
-   "zeit": 1795957323.3794627
+   "t": 1795989600000,
+   "zeit": 1795993219.270768
   },
   "smt:BTC:ETH": {
    "t": 1795960800000,
