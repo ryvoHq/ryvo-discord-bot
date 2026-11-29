@@ -359,7 +359,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1251,
+ "laeufe": 1252,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -367,39 +367,6 @@
    1795958224.498039
   ],
   "stunde": [
-   {
-    "dauer": 522.4705512523651,
-    "ersteller_verkauft": false,
-    "kaeufer": 157,
-    "mint": "BZK45zQnGi5tTG7VjJ9tSuou5pGmeabpj91cEM5jpump",
-    "name": "NVIDIA Newsroom",
-    "sol": 84.78032312899994,
-    "spaet": false,
-    "symbol": "NVIDIA",
-    "t": 1795954694.8041239
-   },
-   {
-    "dauer": 448.8060269355774,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "J2ee8t4Yqt1MkbPFUkr3KVXkwEuK9dW81RwZXqzpump",
-    "name": "Google | Official Team",
-    "sol": 79.74358134099998,
-    "spaet": false,
-    "symbol": "Gemini",
-    "t": 1795954750.666994
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wiN6qdEVK2KejysJK9SeUHW3grGk3UsjrrgnxtKpump",
-    "name": "Steady",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "STEADY",
-    "t": 1795954827.0989454
-   },
    {
     "dauer": 140.8691668510437,
     "ersteller_verkauft": false,
@@ -712,6 +679,48 @@
     "spaet": false,
     "symbol": "ATX",
     "t": 1795958132.1854513
+   },
+   {
+    "mint": "44SEWeszJtQF9c1cMU7ivfL5mnzpuZmTWGGJyKCcpump",
+    "spaet": true,
+    "t": 1795958329.060926
+   },
+   {
+    "mint": "4uRMpSwPkJGByqdCnp2BRj7kKoXevY6HFPHJ7ZX3pump",
+    "spaet": true,
+    "t": 1795958377.0543323
+   },
+   {
+    "dauer": 0.009633302688598633,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "BTQAuAvWyNiWSpU9Lisi1SBkAHftXtDK5w6499Q2pump",
+    "name": "Tribe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Tribe",
+    "t": 1795958479.2985754
+   },
+   {
+    "mint": "HtHydaqFVVpwaFpAwUeFzqK6UxjULEEnB5qJJK73pump",
+    "spaet": true,
+    "t": 1795958498.0380175
+   },
+   {
+    "mint": "HMF1M76wr4HxkPssgZ4sHtNrSe9ow73E3tu91pWopump",
+    "spaet": true,
+    "t": 1795958519.2429957
+   },
+   {
+    "dauer": 272.30646443367004,
+    "ersteller_verkauft": false,
+    "kaeufer": 222,
+    "mint": "9uqxjPNNT4VB6ujWjGL6s4936v6Li6Y3ikSz7A6Bpump",
+    "name": "JIMMYJAK",
+    "sol": 86.99675573800005,
+    "spaet": false,
+    "symbol": "JIMMYJAK",
+    "t": 1795958560.3762095
    }
   ],
   "uebersicht": 1795957025.2314153
