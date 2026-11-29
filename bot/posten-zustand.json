@@ -368,7 +368,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1324,
+ "laeufe": 1325,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -376,17 +376,6 @@
    1795976172.1017706
   ],
   "stunde": [
-   {
-    "dauer": 137.06168389320374,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "BvJmfsc8fqFryiDPSJd9ZNQxY22mYSEBPXW8F74ppump",
-    "name": "moon coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "moon coin",
-    "t": 1795975218.5410883
-   },
    {
     "mint": "7c7HyW3u9U9JABKZNNtdo96g3ac6g7TcnjdmwqHZpump",
     "spaet": true,
@@ -628,6 +617,61 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1795978381.1099372
+   },
+   {
+    "dauer": 151.78379368782043,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "4K6cZuPZoHRogRLXurL3i4CGWGZnKKaF7hjB6F2wpump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1795978626.974421
+   },
+   {
+    "dauer": 204.21813249588013,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "7Q8T4mtNzD931U5emj4osSHyxJhXm55WFuDDwsFmpump",
+    "name": "COSMIC JASON",
+    "sol": 0.20840746399999996,
+    "spaet": false,
+    "symbol": "$COSMOJ",
+    "t": 1795978630.9142368
+   },
+   {
+    "dauer": 152.5800130367279,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "EepaLLGYhYRZfP4go7euA6ipBGD9qjyHWV4MXA1Upump",
+    "name": "Peeps",
+    "sol": 0.8683020150000001,
+    "spaet": false,
+    "symbol": "WETH",
+    "t": 1795978669.0499897
+   },
+   {
+    "dauer": 367.7012686729431,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "wcEqkrnoWVH3btP64VquQDJx9qtpz4hnRWKy729pump",
+    "name": "Google | Official Team",
+    "sol": 85.59482920099998,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1795978885.0236769
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump",
+    "name": "inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "inu",
+    "t": 1795978900.0942605
    }
   ],
   "uebersicht": 1795975872.5164852
@@ -676,8 +720,8 @@
    "zeit": 1795964647.4971695
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1795935600000,
-   "zeit": 1795939371.3300428
+   "t": 1795975200000,
+   "zeit": 1795978911.08446
   }
  },
  "status_nachricht": "1575110333385801839",
