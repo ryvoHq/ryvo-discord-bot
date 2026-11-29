@@ -341,29 +341,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1159,
+ "laeufe": 1160,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795930485.5097008
+   1795930485.5097008,
+   1795932962.8058891
   ],
   "stunde": [
-   {
-    "mint": "AMGFM9YUaFGhWAXCPu3s6F79QmyVcbtvaLc8Q6xrpump",
-    "spaet": true,
-    "t": 1795929239.6124384
-   },
-   {
-    "dauer": 97.32075500488281,
-    "ersteller_verkauft": false,
-    "kaeufer": 147,
-    "mint": "5AH4sf6BkJ7KKSv1CvvLyGgod8h43TppUfUTPzUmpump",
-    "name": "Artcoin",
-    "sol": 85.00535932800005,
-    "spaet": false,
-    "symbol": "Artcoin",
-    "t": 1795929249.6937103
-   },
    {
     "dauer": 79.77683472633362,
     "ersteller_verkauft": false,
@@ -503,6 +488,17 @@
     "spaet": false,
     "symbol": "TFLX",
     "t": 1795932569.856094
+   },
+   {
+    "dauer": 619.1257469654083,
+    "ersteller_verkauft": true,
+    "kaeufer": 562,
+    "mint": "34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump",
+    "name": "Internet Coin",
+    "sol": 86.65022061,
+    "spaet": false,
+    "symbol": "INTERNET",
+    "t": 1795932706.0601313
    }
   ],
   "uebersicht": 1795929585.3575451
