@@ -359,7 +359,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1252,
+ "laeufe": 1253,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -367,61 +367,6 @@
    1795958224.498039
   ],
   "stunde": [
-   {
-    "dauer": 140.8691668510437,
-    "ersteller_verkauft": false,
-    "kaeufer": 199,
-    "mint": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
-    "name": "Nemu",
-    "sol": 86.28902969100004,
-    "spaet": false,
-    "symbol": "NEMU",
-    "t": 1795954970.6724827
-   },
-   {
-    "dauer": 108.81260204315186,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "6RQrLgHNPcgjgn4LvaqcytvtUFGQAmXuah4SHvdxobc2",
-    "name": "The Wojak",
-    "sol": 4.475655651999999,
-    "spaet": false,
-    "symbol": "THEWO",
-    "t": 1795954983.394206
-   },
-   {
-    "dauer": 369.8986146450043,
-    "ersteller_verkauft": false,
-    "kaeufer": 149,
-    "mint": "1XnevLqfqatZRQgXABtx8HY89Ahr7gVbAeFq4s1pump",
-    "name": "Commodities",
-    "sol": 74.25964837699998,
-    "spaet": false,
-    "symbol": "COMM",
-    "t": 1795955041.206918
-   },
-   {
-    "dauer": 151.6973841190338,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "CaaRwhovWjWmeLLjgRP9yNCB8WmBznKddUfJhYWApump",
-    "name": "DICE",
-    "sol": 0.1840308209999995,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1795955165.3481243
-   },
-   {
-    "dauer": 69.69628739356995,
-    "ersteller_verkauft": true,
-    "kaeufer": 258,
-    "mint": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
-    "name": "Prilius",
-    "sol": 85.02098071699997,
-    "spaet": false,
-    "symbol": "PRILIUS",
-    "t": 1795955185.7946992
-   },
    {
     "mint": "2UUJorVDKtmvvihJz1R3BqyCaC7Hb65MPf15q8hJpump",
     "spaet": true,
@@ -721,6 +666,27 @@
     "spaet": false,
     "symbol": "JIMMYJAK",
     "t": 1795958560.3762095
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ti6587ruA2LAtxW37kNqvyrGfmDYDyqzYn72Et2pump",
+    "name": "UODF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UODF",
+    "t": 1795958647.0535755
+   },
+   {
+    "mint": "5GXkgynN494KqUFxVx1MQ1VJoNA9xq9PtW4R6cxNpump",
+    "spaet": true,
+    "t": 1795958729.6807022
+   },
+   {
+    "mint": "7GNju3yxoNikeHK5iTjy8FASpFuRTyD2VF4PznVVpump",
+    "spaet": true,
+    "t": 1795958740.3055708
    }
   ],
   "uebersicht": 1795957025.2314153
