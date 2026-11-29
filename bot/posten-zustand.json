@@ -373,7 +373,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1367,
+ "laeufe": 1368,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -382,11 +382,6 @@
    1795990477.1043375
   ],
   "stunde": [
-   {
-    "mint": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
-    "spaet": true,
-    "t": 1795986927.5751836
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -691,9 +686,31 @@
     "spaet": false,
     "symbol": "FOMOCAT",
     "t": 1795990467.8192503
+   },
+   {
+    "dauer": 61.68739342689514,
+    "ersteller_verkauft": true,
+    "kaeufer": 222,
+    "mint": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+    "name": "Effective Altruism cult",
+    "sol": 85.00535954200001,
+    "spaet": false,
+    "symbol": "ALTRUISM",
+    "t": 1795990665.4385085
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B9cZZTJtAHU8nJSKKsb57FhzePTmgWPsv5XoFJ5Kpump",
+    "name": "Groktimus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1795990772.1335642
    }
   ],
-  "uebersicht": 1795987139.3423235
+  "uebersicht": 1795990777.9093144
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
