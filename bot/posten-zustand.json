@@ -347,7 +347,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1199,
+ "laeufe": 1200,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -356,11 +356,6 @@
    1795943651.1741312
   ],
   "stunde": [
-   {
-    "mint": "5okkA6LnXNWjQ33RuqyRaKDxoy8hLByqS6Q9qozPpump",
-    "spaet": true,
-    "t": 1795940339.5137475
-   },
    {
     "mint": "C33aeWkgFX1ksxMWRPNVEZfko7Gcbjphr7XbbiAPpB1u",
     "spaet": true,
@@ -545,6 +540,17 @@
     "spaet": false,
     "symbol": "T>M",
     "t": 1795943627.0267525
+   },
+   {
+    "dauer": 199.0650610923767,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "2UKqeaVb1ngaxomrtpt85NTSmqaBKQRLksge64NVpump",
+    "name": "Minecraft > Terraria",
+    "sol": 0.595266694000002,
+    "spaet": false,
+    "symbol": "M>T",
+    "t": 1795943782.0952485
    }
   ],
   "uebersicht": 1795941510.801597
