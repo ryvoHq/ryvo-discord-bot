@@ -373,33 +373,13 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1385,
+ "laeufe": 1386,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795992920.4590487
   ],
   "stunde": [
-   {
-    "mint": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
-    "spaet": true,
-    "t": 1795991819.9033551
-   },
-   {
-    "mint": "ENU1szyhE6SBPwx9n8UL3QZRv7rkB9oACeyutojMpump",
-    "spaet": true,
-    "t": 1795991821.7796934
-   },
-   {
-    "mint": "2oquYLvQ1fY29o3hnbbc6icje1K8mW4nBhqWeiWXpump",
-    "spaet": true,
-    "t": 1795991822.028287
-   },
-   {
-    "mint": "ptVGdF1RGS4MhkzVWMLEHHXscrxRJ9mAjsftAf7pump",
-    "spaet": true,
-    "t": 1795991961.820734
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -605,6 +585,22 @@
     "spaet": false,
     "symbol": "🙈 ",
     "t": 1795995184.3714213
+   },
+   {
+    "dauer": 0.0022072792053222656,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "13upyq2JdzHwEbsMLcwDcnHPuU8rNBaSHxhmpD1Ppump",
+    "name": "Battle Pass 2",
+    "sol": 85.005359067,
+    "spaet": false,
+    "symbol": "BPASS2",
+    "t": 1795995411.4355361
+   },
+   {
+    "mint": "6dFHYwHRKrkD8YadJHm7mwJpb8fw9dJmDBqfyY4Vpump",
+    "spaet": true,
+    "t": 1795995575.401201
    }
   ],
   "uebersicht": 1795994419.8025713
