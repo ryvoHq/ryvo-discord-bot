@@ -372,7 +372,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1361,
+ "laeufe": 1362,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -381,27 +381,6 @@
    1795988338.4213715
   ],
   "stunde": [
-   {
-    "mint": "C2M8EeAowPAp2tjur9fkG2Zz559Tg5UMMq1Ej2KJpump",
-    "spaet": true,
-    "t": 1795985087.314694
-   },
-   {
-    "mint": "BjJVmYRLecJPaod4DY876Tq6pcQHe7aCjCUSfigdpump",
-    "spaet": true,
-    "t": 1795985128.0971828
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "REHWorfuzN7BKU9mJg5nbtCgKFtZeg5kkyoSb1opump",
-    "name": "USOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOF",
-    "t": 1795985366.6045039
-   },
    {
     "mint": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
     "spaet": true,
@@ -638,6 +617,38 @@
     "mint": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
     "spaet": true,
     "t": 1795988544.764057
+   },
+   {
+    "mint": "VH9KiYFAhMbf4PEgqhvLMguZFmmUDL438gmAPzpbQYw",
+    "spaet": true,
+    "t": 1795988699.427596
+   },
+   {
+    "mint": "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump",
+    "spaet": true,
+    "t": 1795988805.7986495
+   },
+   {
+    "dauer": 48.68691563606262,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "DortbY9N4hQqyuHWKmUKdPos294sxvJQ46s9ajJCpump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1795988828.201458
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
+    "name": "Fortnite 2",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Fortnite2",
+    "t": 1795988852.1995814
    }
   ],
   "uebersicht": 1795987139.3423235
