@@ -356,22 +356,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1247,
+ "laeufe": 1248,
  "lagebrief_stand": 1795923000,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795957623.7738404
+  ],
   "stunde": [
-   {
-    "dauer": 76.49865579605103,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "9bJ9ttkiEGLnENy1KeQgFZESuX1p24Cz3HuvYGZ2pump",
-    "name": "Jensen Is Back",
-    "sol": 85.05474203199994,
-    "spaet": false,
-    "symbol": "JENSEN",
-    "t": 1795953879.1105952
-   },
    {
     "dauer": 522.4705512523651,
     "ersteller_verkauft": false,
@@ -602,6 +593,66 @@
     "mint": "DMN6LSgX31dqSQQU4eJavj6TrRMQsKuQJJzkdGfHwsJW",
     "spaet": true,
     "t": 1795957259.1420882
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "x9rKy2yZajzNMFxPWcLA2ELgzRHPvrhbvxeGksqpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1795957335.3017364
+   },
+   {
+    "dauer": 0.0006744861602783203,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+    "name": "Tribe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Tribe",
+    "t": 1795957364.5265546
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sGiF6WKS7xUBPxqoqt2msBkZHpfN5ahuB7bvDHNpump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1795957401.0000553
+   },
+   {
+    "dauer": 871.8703093528748,
+    "ersteller_verkauft": false,
+    "kaeufer": 588,
+    "mint": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+    "name": "Fug",
+    "sol": 85.52891479600017,
+    "spaet": false,
+    "symbol": "Fug",
+    "t": 1795957536.0323927
+   },
+   {
+    "mint": "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p",
+    "spaet": true,
+    "t": 1795957555.199112
+   },
+   {
+    "dauer": 57.77694821357727,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "B5ABZh5A2WhUNCKckDxcKHYeZA7kQTCmt6yji6oopump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY ",
+    "t": 1795957564.833909
    }
   ],
   "uebersicht": 1795957025.2314153
