@@ -334,41 +334,15 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1099,
+ "laeufe": 1100,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
    1795912877.6135585,
-   1795915277.4790204
+   1795915277.4790204,
+   1795916221.6469388
   ],
   "stunde": [
-   {
-    "dauer": 0.001800537109375,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
-    "name": "BTCButtCoin",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "BTCButt",
-    "t": 1795912446.031914
-   },
-   {
-    "dauer": 49.14108085632324,
-    "ersteller_verkauft": true,
-    "kaeufer": 260,
-    "mint": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
-    "name": "UndoCat",
-    "sol": 85.00535938600002,
-    "spaet": false,
-    "symbol": "UndoCat",
-    "t": 1795912514.6076155
-   },
-   {
-    "mint": "G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump",
-    "spaet": true,
-    "t": 1795912592.7180216
-   },
    {
     "dauer": 66.86030173301697,
     "ersteller_verkauft": true,
@@ -553,6 +527,50 @@
     "mint": "9vRtJJoUKTnXoNX6LKdiPeX32Z3EFFUb5Bzr1bFDpump",
     "spaet": true,
     "t": 1795915809.2006874
+   },
+   {
+    "dauer": 227.78730821609497,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "AVTnXDWrx1r2t7by41oqNWNmpC8ui1kGrq6jPN13pump",
+    "name": "emo Elon",
+    "sol": -0.008104586999999892,
+    "spaet": false,
+    "symbol": "$EMOELON",
+    "t": 1795916002.4441662
+   },
+   {
+    "dauer": 392.02623772621155,
+    "ersteller_verkauft": false,
+    "kaeufer": 584,
+    "mint": "5HqGNkuRnpWKBtbFaV48EC4Kdk8LfRM1tsS2Brm7pump",
+    "name": "capytrade",
+    "sol": 85.02521279799983,
+    "spaet": false,
+    "symbol": "capytrade",
+    "t": 1795916074.921988
+   },
+   {
+    "dauer": 259.48332476615906,
+    "ersteller_verkauft": false,
+    "kaeufer": 138,
+    "mint": "JcYPranp5VozXJVupKZpkNvCHufwCdP7Gqjo5F1pump",
+    "name": "Benz",
+    "sol": 85.00535943599989,
+    "spaet": false,
+    "symbol": "Mercedes",
+    "t": 1795916116.7645032
+   },
+   {
+    "dauer": 75.19460844993591,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "oqWPRKdECfo7Hvfft6Sp6L7GgbXJX4Jvc2xaySWpump",
+    "name": "LMAO",
+    "sol": 0.5712301560000002,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1795916118.9955876
    }
   ],
   "uebersicht": 1795914677.5518951
