@@ -372,30 +372,13 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1328,
+ "laeufe": 1329,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795976172.1017706,
    1795979512.5801108
   ],
   "stunde": [
-   {
-    "mint": "9cWsDTYBBh2sAZZTLdmvvBmUJKSzoF9c9Y3vwWHapump",
-    "spaet": true,
-    "t": 1795976074.6679049
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "26zqXatyUKWbLEN8UzAnXz7XkwV9stdHzVh4MnEfpump",
-    "name": "USOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOF",
-    "t": 1795976121.1552792
-   },
    {
     "mint": "FNH42k6GwY7m7VKJxaqhoqn7jUuEw7GsTfk38YuDLVQh",
     "spaet": true,
@@ -703,6 +686,17 @@
     "mint": "GtCK6BkuSM7iFCjtQXZLE5tKo2gn4snHN9GFevPDpump",
     "spaet": true,
     "t": 1795979342.7228065
+   },
+   {
+    "dauer": 87.53940916061401,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "NVg9gdvYoECjpidq7k2hBKDjukEvc7cQp44bppnpump",
+    "name": "Benz",
+    "sol": 85.027010263,
+    "spaet": false,
+    "symbol": "Mercedes",
+    "t": 1795979832.2707903
    }
   ],
   "uebersicht": 1795979512.5801108
