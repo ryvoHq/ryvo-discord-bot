@@ -373,7 +373,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1380,
+ "laeufe": 1381,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -382,33 +382,6 @@
    1795992920.4590487
   ],
   "stunde": [
-   {
-    "dauer": 61.68739342689514,
-    "ersteller_verkauft": true,
-    "kaeufer": 222,
-    "mint": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
-    "name": "Effective Altruism cult",
-    "sol": 85.00535954200001,
-    "spaet": false,
-    "symbol": "ALTRUISM",
-    "t": 1795990665.4385085
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B9cZZTJtAHU8nJSKKsb57FhzePTmgWPsv5XoFJ5Kpump",
-    "name": "Groktimus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795990772.1335642
-   },
-   {
-    "mint": "MvEwin572uC2G8V58epAUerhproVv2Y9PCXSHawpump",
-    "spaet": true,
-    "t": 1795990778.2130296
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -696,9 +669,36 @@
     "spaet": false,
     "symbol": "SBB",
     "t": 1795993992.922571
+   },
+   {
+    "dauer": 38.49745321273804,
+    "ersteller_verkauft": true,
+    "kaeufer": 183,
+    "mint": "4Z971qUFggNaYGu3CnYuGn4H2dn959w9SphAAq1Hpump",
+    "name": "BCOIN",
+    "sol": 71.99917080599994,
+    "spaet": false,
+    "symbol": "B",
+    "t": 1795994161.4366894
+   },
+   {
+    "dauer": 336.20744705200195,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "6LkD3WBPY9GfN81gHr8eQBuCqjC2q5gWdhWmQc6Ypump",
+    "name": "PEPPA",
+    "sol": 0.11131238600000047,
+    "spaet": false,
+    "symbol": "PEPPA",
+    "t": 1795994203.52771
+   },
+   {
+    "mint": "9NYhw2cV8zwaHPZCxpKXp58XMArVXV7eJrZtbyzwpump",
+    "spaet": true,
+    "t": 1795994285.1854477
    }
   ],
-  "uebersicht": 1795990777.9093144
+  "uebersicht": 1795994419.8025713
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
