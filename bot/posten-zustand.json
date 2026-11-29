@@ -359,7 +359,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1258,
+ "laeufe": 1259,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -367,11 +367,6 @@
    1795958224.498039
   ],
   "stunde": [
-   {
-    "mint": "7DZ15JKgzcpZL6JnXSqCMF5Pyz5TyVkvm2PLmVkNpump",
-    "spaet": true,
-    "t": 1795956954.2910435
-   },
    {
     "mint": "5ok6MgdX1qc2f2ehX54zNAZZijZe7m2iSCDGYZPvpump",
     "spaet": true,
@@ -715,9 +710,25 @@
     "spaet": false,
     "symbol": "SOL",
     "t": 1795960176.0851197
+   },
+   {
+    "mint": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
+    "spaet": true,
+    "t": 1795960452.5586078
+   },
+   {
+    "dauer": 0.0017552375793457031,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "CdrivH8NMEYGMo7bJoQUpP41zYJvnnPxZrvVsPgApump",
+    "name": "Singularity INU",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1795960607.1663065
    }
   ],
-  "uebersicht": 1795957025.2314153
+  "uebersicht": 1795960667.1462176
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
