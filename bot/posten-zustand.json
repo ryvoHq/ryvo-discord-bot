@@ -347,25 +347,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1177,
+ "laeufe": 1178,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795934200.8726313,
-   1795934801.0210252
+   1795934801.0210252,
+   1795937872.1890066
   ],
   "stunde": [
-   {
-    "dauer": 429.461177110672,
-    "ersteller_verkauft": false,
-    "kaeufer": 393,
-    "mint": "5sFFVBjM7NiUt9Q3dJwCnro16ubwCFXSytVfa93Ppump",
-    "name": "Worlds First Memecoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "lolcoin",
-    "t": 1795934164.789991
-   },
    {
     "dauer": 640.7608969211578,
     "ersteller_verkauft": true,
@@ -539,9 +528,42 @@
     "spaet": false,
     "symbol": "X",
     "t": 1795937535.0460672
+   },
+   {
+    "dauer": 165.34316062927246,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "ATigy2F64Bo4EtcPYhdkZrkaCkUh67JPxgCb1Cu5pump",
+    "name": "Oh My Goon",
+    "sol": 0.6667665169999999,
+    "spaet": false,
+    "symbol": "OMG",
+    "t": 1795937599.9600255
+   },
+   {
+    "dauer": 589.0799472332001,
+    "ersteller_verkauft": false,
+    "kaeufer": 541,
+    "mint": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+    "name": "Fountain of Wisdom",
+    "sol": 82.42619355299951,
+    "spaet": false,
+    "symbol": "FOW",
+    "t": 1795937743.2338378
+   },
+   {
+    "dauer": 420.56809759140015,
+    "ersteller_verkauft": false,
+    "kaeufer": 171,
+    "mint": "BNEP64G7suA19SvUZQk38TA83ppfAPBGjSKQzDTcpump",
+    "name": "Commodities",
+    "sol": 84.94945487900011,
+    "spaet": false,
+    "symbol": "COMM",
+    "t": 1795937821.5269136
    }
   ],
-  "uebersicht": 1795933262.7894194
+  "uebersicht": 1795937872.1890066
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
