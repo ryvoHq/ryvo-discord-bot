@@ -341,24 +341,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1141,
+ "laeufe": 1142,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795926845.6629086
   ],
   "stunde": [
-   {
-    "dauer": 145.2602777481079,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "9av8i5QGqnTPEU6zPxVdcUBNktbi8LTUZTNZ9SkRpump",
-    "name": "Hippie Hippos ",
-    "sol": 1.0406924929999999,
-    "spaet": false,
-    "symbol": "HH",
-    "t": 1795924050.3189723
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -498,6 +487,16 @@
     "spaet": false,
     "symbol": "LBTC",
     "t": 1795927233.9353201
+   },
+   {
+    "mint": "D4NWW5Lu15Wzy7uDrCD4PZJYvik7Hgjm7vSKPmWgpump",
+    "spaet": true,
+    "t": 1795927518.136767
+   },
+   {
+    "mint": "82CpUeBZQz3mGGHRFWKiwziLE7RKgvP6dPjdNmWvpump",
+    "spaet": true,
+    "t": 1795927768.654257
    }
   ],
   "uebersicht": 1795925945.7819388
