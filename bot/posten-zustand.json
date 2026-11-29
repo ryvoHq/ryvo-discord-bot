@@ -372,7 +372,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1354,
+ "laeufe": 1355,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -380,17 +380,6 @@
    1795986238.8101704
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "TbT3TycCqgLdjJiyEXt8BpCFsHeiJsgPtwbZPU1pump",
-    "name": "United States Oil Index",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1795983471.2131343
-   },
    {
     "mint": "qBbkAug84Vib25KHk2ojoFgw9mC7tkdidDs53Nypump",
     "spaet": true,
@@ -587,9 +576,25 @@
     "mint": "8QUUD6YtFdxg9G3Xd1SDczQYGYVNaLss4jjV7MBpump",
     "spaet": true,
     "t": 1795986721.4213943
+   },
+   {
+    "dauer": 119.61291885375977,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "AUrNPXfu9jbNhjf2XFvGpKiB5Ldr554cC7t5bhXCpump",
+    "name": "Dog Think",
+    "sol": 0.03061460799999964,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1795986847.1843243
+   },
+   {
+    "mint": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+    "spaet": true,
+    "t": 1795986927.5751836
    }
   ],
-  "uebersicht": 1795983496.4046288
+  "uebersicht": 1795987139.3423235
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
