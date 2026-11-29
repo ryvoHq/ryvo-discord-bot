@@ -341,7 +341,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1168,
+ "laeufe": 1169,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -351,16 +351,6 @@
    1795934801.0210252
   ],
   "stunde": [
-   {
-    "mint": "JByQ3gvJ3gV418PpPG2J3kcgoACTn8432Wg9KQSgpump",
-    "spaet": true,
-    "t": 1795931520.1252599
-   },
-   {
-    "mint": "5RsFTPXnCfQhVkD5pHwJTGwzcwaw2UTcMpoateA2pump",
-    "spaet": true,
-    "t": 1795931700.469705
-   },
    {
     "dauer": 230.8883719444275,
     "ersteller_verkauft": false,
@@ -502,6 +492,17 @@
     "spaet": false,
     "symbol": "SpaceX",
     "t": 1795935086.7403822
+   },
+   {
+    "dauer": 931.2373948097229,
+    "ersteller_verkauft": true,
+    "kaeufer": 64,
+    "mint": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+    "name": "Catyo",
+    "sol": 85.00535937399998,
+    "spaet": false,
+    "symbol": "Catyo",
+    "t": 1795935282.3253057
    }
   ],
   "uebersicht": 1795933262.7894194
