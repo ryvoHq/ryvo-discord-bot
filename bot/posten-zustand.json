@@ -367,52 +367,17 @@
  ],
  "indizes_tag": "2026-11-29",
  "krypto_tag": "2026-11-29",
- "lab_log_tag": "2026-11-28",
+ "lab_log_tag": "2026-11-29",
  "lab_scan": "2026-11-29",
- "lab_tageslog": [
-  "Short TRUMP 00:15 UTC, open at 0.7504"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1387,
+ "laeufe": 1388,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795992920.4590487
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Gw9jPeWMjQ1MwKN3xzWyD5FvwyhU2UJBYz9NGUAnpump",
-    "name": "Groktimus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795992408.4254582
-   },
-   {
-    "dauer": 0.011238813400268555,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
-    "name": "Dogetimus",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "Dogetimus",
-    "t": 1795992505.9073071
-   },
-   {
-    "dauer": 111.7467827796936,
-    "ersteller_verkauft": true,
-    "kaeufer": 267,
-    "mint": "9yZbx7i5Hrv7k2WQUje7csFQ49bc8nd9H5WzroWepump",
-    "name": "Nadecoin",
-    "sol": 85.00535948599989,
-    "spaet": false,
-    "symbol": "Nade",
-    "t": 1795992637.19527
-   },
    {
     "dauer": 246.51870012283325,
     "ersteller_verkauft": true,
@@ -634,6 +599,17 @@
     "spaet": false,
     "symbol": "Hackat",
     "t": 1795995873.2606292
+   },
+   {
+    "dauer": 168.06654143333435,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "7z6FY1CmsDq5eJcrxncJjZxHvZv6MnjQ8zFY5NpGpump",
+    "name": "dev coin",
+    "sol": 0.15867681999999997,
+    "spaet": false,
+    "symbol": "Dec",
+    "t": 1795995974.915567
    }
   ],
   "uebersicht": 1795994419.8025713
