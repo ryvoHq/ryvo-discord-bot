@@ -372,7 +372,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1348,
+ "laeufe": 1349,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -380,22 +380,6 @@
    1795984696.1511083
   ],
   "stunde": [
-   {
-    "dauer": 94.08143258094788,
-    "ersteller_verkauft": true,
-    "kaeufer": 162,
-    "mint": "J4zxVh6KLw168a7ZyTtFJc76dw8nyJxb4aAE52KCpump",
-    "name": "big orange dot",
-    "sol": 43.244007633,
-    "spaet": false,
-    "symbol": "BOD",
-    "t": 1795981708.5305524
-   },
-   {
-    "mint": "DtRru5gC53VwTM6piGHBcKMFJyDkPZuaqZpyoeNopump",
-    "spaet": true,
-    "t": 1795981939.0462096
-   },
    {
     "dauer": 56.38871908187866,
     "ersteller_verkauft": true,
@@ -633,6 +617,17 @@
     "mint": "BjJVmYRLecJPaod4DY876Tq6pcQHe7aCjCUSfigdpump",
     "spaet": true,
     "t": 1795985128.0971828
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "REHWorfuzN7BKU9mJg5nbtCgKFtZeg5kkyoSb1opump",
+    "name": "USOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOF",
+    "t": 1795985366.6045039
    }
   ],
   "uebersicht": 1795983496.4046288
