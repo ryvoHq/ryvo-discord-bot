@@ -347,7 +347,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1202,
+ "laeufe": 1203,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -355,17 +355,6 @@
    1795943651.1741312
   ],
   "stunde": [
-   {
-    "dauer": 650.7579638957977,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5fKizNqeZeWUgJjqkBbD31BU8ooSZMq28zL5xU1rpump",
-    "name": "FLYWHEEL",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FLYWHEEL",
-    "t": 1795941050.8402507
-   },
    {
     "dauer": 73.56893229484558,
     "ersteller_verkauft": true,
@@ -507,6 +496,22 @@
     "mint": "HFV9cN1prY8KkEZDmkJvEiZxyyDp9EywtNmCkPEFpump",
     "spaet": true,
     "t": 1795944116.8615935
+   },
+   {
+    "dauer": 3.378340244293213,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6uwzFzFGw42HDRxkT7krpfbrookacfmKJeAey1LZpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1795944726.7325444
+   },
+   {
+    "mint": "3PqFsHWwJkpy282qLkZhfSb7SjZUt3ovdSn14d6bpump",
+    "spaet": true,
+    "t": 1795944803.4729242
    }
   ],
   "uebersicht": 1795941510.801597
