@@ -367,29 +367,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1296,
+ "laeufe": 1297,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795969791.4922621
   ],
   "stunde": [
-   {
-    "mint": "6fi58GPD1dUtLSyjxgUT1Ketc7ryUEQuHzwnUfUJpump",
-    "spaet": true,
-    "t": 1795967138.3341036
-   },
-   {
-    "dauer": 148.00504207611084,
-    "ersteller_verkauft": true,
-    "kaeufer": 281,
-    "mint": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
-    "name": "Dominus Ani Companion",
-    "sol": 84.80817430699994,
-    "spaet": false,
-    "symbol": "Dominus",
-    "t": 1795967229.7050977
-   },
    {
     "dauer": 145.7723696231842,
     "ersteller_verkauft": true,
@@ -614,6 +598,39 @@
     "spaet": false,
     "symbol": "HUP",
     "t": 1795970726.2918074
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B5w4aRhgocDdS3kmq4uuTm5zzCYWzAULXwqKkuX6pump",
+    "name": "Tetsuo",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Tetsuo",
+    "t": 1795970741.7914762
+   },
+   {
+    "dauer": 90.05166745185852,
+    "ersteller_verkauft": true,
+    "kaeufer": 305,
+    "mint": "6hfajf1uTqtQAkhbuxN9JUFAHAtE5vVoKPygpXT9pump",
+    "name": "blockade",
+    "sol": 77.5321660269999,
+    "spaet": false,
+    "symbol": "BLOCKADE",
+    "t": 1795970847.187709
+   },
+   {
+    "dauer": 133.31903767585754,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "DsEQCKLrxzCtr3zaWMbj67323HkKefLRrwZ1CBkWpump",
+    "name": "Bully",
+    "sol": 0.24606657099999996,
+    "spaet": false,
+    "symbol": "Bully",
+    "t": 1795970855.7393327
    }
   ],
   "uebersicht": 1795968591.571402
