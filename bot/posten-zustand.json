@@ -359,11 +359,12 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1249,
+ "laeufe": 1250,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795957623.7738404
+   1795957623.7738404,
+   1795958224.498039
   ],
   "stunde": [
    {
@@ -678,6 +679,39 @@
     "spaet": false,
     "symbol": "COMM",
     "t": 1795957895.4769132
+   },
+   {
+    "dauer": 325.5402133464813,
+    "ersteller_verkauft": true,
+    "kaeufer": 306,
+    "mint": "J7i3NcNmY43QbtaSJDMGj6eEPpPgcnyUKzX1P6ek9azX",
+    "name": "Open Goat",
+    "sol": 85.45239654599993,
+    "spaet": false,
+    "symbol": "opengoat",
+    "t": 1795958032.9654462
+   },
+   {
+    "dauer": 282.27097940444946,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "3fHkZCce7N2mpS8kRQuSUFpZSf9MGKLUwpZH5ikDpump",
+    "name": "Money Business",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CLAUDIO",
+    "t": 1795958127.3943481
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CRqHcUzm9EJTXoyW4p5p5yBRfpwrGVmW4wd6EB9pump",
+    "name": "ATX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ATX",
+    "t": 1795958132.1854513
    }
   ],
   "uebersicht": 1795957025.2314153
