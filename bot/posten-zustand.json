@@ -341,25 +341,16 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1166,
+ "laeufe": 1167,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795932962.8058891,
    1795933262.7894194,
-   1795934200.8726313
+   1795934200.8726313,
+   1795934801.0210252
   ],
   "stunde": [
-   {
-    "mint": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
-    "spaet": true,
-    "t": 1795930904.428631
-   },
-   {
-    "mint": "AXsW3eom2Yee7fq2VqrfLWUNcQNP4w2YrRZ3G3Pwpump",
-    "spaet": true,
-    "t": 1795930921.5786567
-   },
    {
     "mint": "6EMGdx3cMaAHFAzC77zJzSGQkCtJ5ppx1YbS39sKpump",
     "spaet": true,
@@ -505,6 +496,17 @@
     "spaet": false,
     "symbol": "lolcoin",
     "t": 1795934164.789991
+   },
+   {
+    "dauer": 640.7608969211578,
+    "ersteller_verkauft": true,
+    "kaeufer": 655,
+    "mint": "GuPKdBTzzt8yofrGjgfpNBYT9JCJgTe35Lw3Ndiypump",
+    "name": "United States Dog Coin",
+    "sol": 85.00535951000002,
+    "spaet": false,
+    "symbol": "USDC",
+    "t": 1795934659.3263702
    }
   ],
   "uebersicht": 1795933262.7894194
