@@ -347,41 +347,15 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1198,
+ "laeufe": 1199,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795940910.6275563,
-   1795942410.7912524
+   1795942410.7912524,
+   1795943651.1741312
   ],
   "stunde": [
-   {
-    "dauer": 35.20715117454529,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "DPzfwtKmwZkTuR2Tx4zaNPmdyP9bRy5hq43k38RAnCqB",
-    "name": "Flywheel",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FLYWHEEL",
-    "t": 1795939759.4865193
-   },
-   {
-    "dauer": 136.0027449131012,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "GMKaAisjcj1LgnzgPYKAoAc8MwPsXuaCxXytykhqdM8o",
-    "name": "coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "COIN",
-    "t": 1795939854.955832
-   },
-   {
-    "mint": "UBvmYN39TixM43uwCRovrgmdGf8m6i1D2Mg3oWxpump",
-    "spaet": true,
-    "t": 1795939998.3923557
-   },
    {
     "mint": "5okkA6LnXNWjQ33RuqyRaKDxoy8hLByqS6Q9qozPpump",
     "spaet": true,
@@ -538,6 +512,39 @@
     "mint": "NRVoHK8N32mX1zBgUgPedZ53hQfyF61iUTTFgmfpump",
     "spaet": true,
     "t": 1795943199.6138394
+   },
+   {
+    "dauer": 128.1329939365387,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "2W41xM1zhVkyukGUM3CPs4kboKQH1GTwNYe6pefRpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1795943455.4007192
+   },
+   {
+    "dauer": 181.90442299842834,
+    "ersteller_verkauft": true,
+    "kaeufer": 391,
+    "mint": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+    "name": "The Greedy Cat",
+    "sol": 85.00536014299992,
+    "spaet": false,
+    "symbol": "HAKIMI",
+    "t": 1795943564.8016164
+   },
+   {
+    "dauer": 42.33485150337219,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "DSQzwsgpPvnjzefjEEm1GGZbgmEMdA4Ymb7499TBpump",
+    "name": "Terraria > Minecraft",
+    "sol": 9.689849769000004,
+    "spaet": false,
+    "symbol": "T>M",
+    "t": 1795943627.0267525
    }
   ],
   "uebersicht": 1795941510.801597
