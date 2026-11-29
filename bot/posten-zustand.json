@@ -356,24 +356,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1216,
+ "laeufe": 1217,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
    1795945451.4453223
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BLfMYuBCMnTu8xvPivKzsoD8JbibwTUhupyD1LAipump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1795944922.520887
-   },
    {
     "dauer": 1039.495151758194,
     "ersteller_verkauft": true,
@@ -487,9 +476,31 @@
     "spaet": false,
     "symbol": "GTAVI",
     "t": 1795947798.881107
+   },
+   {
+    "dauer": 237.6543517112732,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "CsVEBDHyXh38JSoteiRnagVQ5whp6qkzRXizhYfspump",
+    "name": "DICE",
+    "sol": -0.022934691999999868,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1795948504.7332175
+   },
+   {
+    "dauer": 376.6658253669739,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "GDng5i3Za5966nhJA4vYx7tNGWMUF6uw8n7XeUhNpump",
+    "name": "Good Luck Seal",
+    "sol": 0.0935046319999998,
+    "spaet": false,
+    "symbol": "GLS",
+    "t": 1795948590.9499054
    }
   ],
-  "uebersicht": 1795945151.4256148
+  "uebersicht": 1795948790.9964836
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
