@@ -339,33 +339,11 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1131,
+ "laeufe": 1132,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 1083.4836764335632,
-    "ersteller_verkauft": false,
-    "kaeufer": 154,
-    "mint": "F4BLXve4ZW2x85WKqcALBt1K831azb3n1AAYTuMWpump",
-    "name": "Commodities",
-    "sol": 86.31498597699999,
-    "spaet": false,
-    "symbol": "COMM",
-    "t": 1795921307.206264
-   },
-   {
-    "dauer": 1240.642144203186,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "Dbp91XSEKoyPRgzUiZK83Lbo4scqb6Et2ShDh7aSpump",
-    "name": "Bron Goat",
-    "sol": 0.3797814310000004,
-    "spaet": false,
-    "symbol": "Goat",
-    "t": 1795921362.5432928
-   },
    {
     "dauer": 135.5194890499115,
     "ersteller_verkauft": true,
@@ -582,6 +560,21 @@
     "mint": "4BEQ4RJb3bPgrW4BNVpyZGPSu1hU29QpreqYM7z7pump",
     "spaet": true,
     "t": 1795924390.4973197
+   },
+   {
+    "mint": "8456Poj2TYpX5mrHCdeYFTQZT8WLYSsjLpCsLEVHpump",
+    "spaet": true,
+    "t": 1795924787.3907542
+   },
+   {
+    "mint": "fhK1avs8pRcG4N3pFSJrrhnfycVkdTegK5n9JNnpump",
+    "spaet": true,
+    "t": 1795924822.6971018
+   },
+   {
+    "mint": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump",
+    "spaet": true,
+    "t": 1795924900.6265337
    }
   ],
   "uebersicht": 1795922303.9877517
@@ -618,12 +611,12 @@
    "zeit": 1795791600.8939805
   },
   "fvg:xyz:SP500": {
-   "t": 1795744800000,
-   "zeit": 1795748635.7522614
+   "t": 1795921200000,
+   "zeit": 1795925044.628931
   },
   "fvg:xyz:XYZ100": {
-   "t": 1795744800000,
-   "zeit": 1795748635.7522614
+   "t": 1795921200000,
+   "zeit": 1795925044.628931
   },
   "smt:BTC:ETH": {
    "t": 1795755600000,
