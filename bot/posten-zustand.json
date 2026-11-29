@@ -334,7 +334,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1110,
+ "laeufe": 1111,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -342,16 +342,6 @@
    1795918021.1891656
   ],
   "stunde": [
-   {
-    "mint": "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump",
-    "spaet": true,
-    "t": 1795915432.6084838
-   },
-   {
-    "mint": "4ap6xNcyzZSUXNwiENFnACDqjZst5fCGKRtrexMcRckU",
-    "spaet": true,
-    "t": 1795915536.2465544
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -720,6 +710,28 @@
     "mint": "4nE1MAdLSW6pABc3k7HKt2A9NGTcpFvV9RyCW8CLpump",
     "spaet": true,
     "t": 1795918888.1194346
+   },
+   {
+    "dauer": 199.78982663154602,
+    "ersteller_verkauft": false,
+    "kaeufer": 70,
+    "mint": "vaVV2A3tgwm14epXamF8oeDLN3uSGhhjpawTZAqpump",
+    "name": "GTA 7 VII",
+    "sol": 85.00535916499997,
+    "spaet": false,
+    "symbol": "GTA 7 VII",
+    "t": 1795918998.9124434
+   },
+   {
+    "dauer": 90.07235050201416,
+    "ersteller_verkauft": true,
+    "kaeufer": 170,
+    "mint": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+    "name": "Faucet",
+    "sol": 85.005359334,
+    "spaet": false,
+    "symbol": "FAUCET",
+    "t": 1795919094.5246942
    }
   ],
   "uebersicht": 1795918320.9881806
