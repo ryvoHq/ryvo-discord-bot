@@ -367,24 +367,13 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1307,
+ "laeufe": 1308,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795973131.431263
   ],
   "stunde": [
-   {
-    "dauer": 29.157171487808228,
-    "ersteller_verkauft": false,
-    "kaeufer": 163,
-    "mint": "2G4vA1FGL2AuzP7V7zBLuv135KqinKqbRzCX92XxS6Py",
-    "name": "SI Ani",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ANI",
-    "t": 1795970293.0637827
-   },
    {
     "mint": "S8JDZJWoRzzPjSm6WNxcfQYhzsdLd9uR6xNSZ8hpump",
     "spaet": true,
@@ -609,6 +598,17 @@
     "spaet": false,
     "symbol": "ABR",
     "t": 1795973705.2156372
+   },
+   {
+    "dauer": 41.466689109802246,
+    "ersteller_verkauft": true,
+    "kaeufer": 91,
+    "mint": "7JbikaDNWG58LtoNk4yqFv4VGJj8Zsu7vDYoMwNRpump",
+    "name": "cashcat",
+    "sol": 47.31492161899999,
+    "spaet": false,
+    "symbol": "CASHCAT",
+    "t": 1795973806.5038092
    }
   ],
   "uebersicht": 1795972231.4130647
