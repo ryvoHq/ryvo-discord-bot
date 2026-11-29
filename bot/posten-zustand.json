@@ -372,7 +372,7 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1359,
+ "laeufe": 1360,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -381,36 +381,6 @@
    1795988338.4213715
   ],
   "stunde": [
-   {
-    "mint": "EV9aPjrfXGAzLu5UcTQ2Y3UrFhz5h4UugDVrW6bgpump",
-    "spaet": true,
-    "t": 1795984745.922047
-   },
-   {
-    "mint": "6wc2sJfWGLbogfw48z16T6HQf99nmf42cuTS8o9Lpump",
-    "spaet": true,
-    "t": 1795984760.877224
-   },
-   {
-    "mint": "9A816RRk28HgX415KqYq3y8xLTGvVotRu1LkQVkrpump",
-    "spaet": true,
-    "t": 1795984788.0285084
-   },
-   {
-    "mint": "AsCTux7Uik4SLEu1NjKx3hdqWx2hZ7Z1vTzNys16pump",
-    "spaet": true,
-    "t": 1795984843.6189146
-   },
-   {
-    "mint": "28GwKiWo1jspumF9kNujvy2QW2WgKDgTJeTRov9npump",
-    "spaet": true,
-    "t": 1795984886.96157
-   },
-   {
-    "mint": "8pzZJRsM73X1xxfuzPrv3gjJQFk7JnbAUY1pQp8bpump",
-    "spaet": true,
-    "t": 1795985025.2806797
-   },
    {
     "mint": "5NRGvHrxZXHoBPCNedorJ56e2tvFYdWKg5t6hKf2pump",
     "spaet": true,
@@ -624,6 +594,55 @@
     "spaet": false,
     "symbol": "CwWb5iP+ETyAT",
     "t": 1795988300.2481456
+   },
+   {
+    "dauer": 98.9950680732727,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "4rC7uqJGzqKDrZCm64JfnVzy3GQnXPUF7PgnymdDpump",
+    "name": "trump coin",
+    "sol": 1.4460245219999996,
+    "spaet": false,
+    "symbol": "trump",
+    "t": 1795988409.5941222
+   },
+   {
+    "dauer": 68.93189239501953,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "EnqFqd6E8xQ84nbn7NqWKdRmwoMi52XBzE7Fi9SUpump",
+    "name": "SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1795988421.1523504
+   },
+   {
+    "dauer": 114.23255467414856,
+    "ersteller_verkauft": false,
+    "kaeufer": 391,
+    "mint": "17PsQKfGj34JjTqPgBkmFyb8n4JCTAqgvB1SiUGpump",
+    "name": "sm/SuXDoNcr0kWCz8FJt12D/78sJhmDA",
+    "sol": 81.39150777500006,
+    "spaet": false,
+    "symbol": "INUCRYPTED",
+    "t": 1795988521.759431
+   },
+   {
+    "dauer": 60.50143885612488,
+    "ersteller_verkauft": true,
+    "kaeufer": 282,
+    "mint": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+    "name": "lean",
+    "sol": 85.00535943499996,
+    "spaet": false,
+    "symbol": "lean",
+    "t": 1795988536.4014227
+   },
+   {
+    "mint": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+    "spaet": true,
+    "t": 1795988544.764057
    }
   ],
   "uebersicht": 1795987139.3423235
