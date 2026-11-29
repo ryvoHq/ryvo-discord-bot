@@ -331,7 +331,7 @@
  "lab_log_tag": "2026-11-28",
  "lab_scan": "2026-11-28",
  "lab_tageslog": [],
- "laeufe": 1080,
+ "laeufe": 1081,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -339,37 +339,6 @@
    1795909153.4791632
   ],
   "stunde": [
-   {
-    "mint": "2jecDj4cW9wKMvhRUTsu6a4L3bMdZ4u9qwQLYK5tpump",
-    "spaet": true,
-    "t": 1795907137.935467
-   },
-   {
-    "mint": "HM77oPsQm1tAbWXWWjdcB1fpgW7ZJ3Nn5ijgVrs3pump",
-    "spaet": true,
-    "t": 1795907201.7778125
-   },
-   {
-    "mint": "3EgrZhUNKoJEh8wthqZ8bNSwjFwTqcj8jVtLHCF2pump",
-    "spaet": true,
-    "t": 1795907243.2466521
-   },
-   {
-    "mint": "545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump",
-    "spaet": true,
-    "t": 1795907258.0425162
-   },
-   {
-    "dauer": 61.31908202171326,
-    "ersteller_verkauft": true,
-    "kaeufer": 272,
-    "mint": "C5D6RNiz9zLwPQY6SAKz2U8qy4haHoLwN6f9gJ7kpump",
-    "name": "The Long Dog",
-    "sol": 85.79549326099998,
-    "spaet": false,
-    "symbol": "LOOOONG",
-    "t": 1795907367.798687
-   },
    {
     "dauer": 136.36238861083984,
     "ersteller_verkauft": true,
@@ -742,9 +711,36 @@
     "spaet": false,
     "symbol": "ASI",
     "t": 1795910676.3113203
+   },
+   {
+    "mint": "2wE9T3Lhef3LAjF9xiJYhqN4hwWYhiWJUvf7gjRUpump",
+    "spaet": true,
+    "t": 1795910801.482583
+   },
+   {
+    "dauer": 160.20349860191345,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "Eaf7JjKRPDFbW1SGMoaZu4NhWPUDzzgTgfY68hu1pump",
+    "name": "PUBG 2",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PUBG2",
+    "t": 1795910867.573112
+   },
+   {
+    "dauer": 131.1111125946045,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "AxfjRenirr5wWxpC2BnTdDt4w8AEwcUBQHK9t89Vpump",
+    "name": "Bully",
+    "sol": 0.09660314200000003,
+    "spaet": false,
+    "symbol": "Bully",
+    "t": 1795910967.6880786
    }
   ],
-  "uebersicht": 1795907352.978982
+  "uebersicht": 1795910996.6992924
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
