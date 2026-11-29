@@ -347,7 +347,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1209,
+ "laeufe": 1210,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
@@ -495,6 +495,28 @@
     "spaet": false,
     "symbol": "$DOG",
     "t": 1795946181.4650025
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RpZXCSjoVHm4kx9dHZKch85tUG4dA72pUkCHJrLpump",
+    "name": "MoonBoy",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MoonBoy",
+    "t": 1795946413.1866882
+   },
+   {
+    "dauer": 0.032253265380859375,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "BsqZq7gw7DcoS6fcQ1Th2kgLFNzpKmBoGv4KwvyLpump",
+    "name": "XRP Comma",
+    "sol": 85.005359071,
+    "spaet": false,
+    "symbol": "XRPCOMMA",
+    "t": 1795946441.7546632
    }
   ],
   "uebersicht": 1795945151.4256148
@@ -515,20 +537,20 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1795863600000,
-   "zeit": 1795867450.2924542
+   "t": 1795942800000,
+   "zeit": 1795946689.954042
   },
   "fvg:ETH": {
-   "t": 1795791600000,
-   "zeit": 1795795246.890649
+   "t": 1795942800000,
+   "zeit": 1795946689.954042
   },
   "fvg:SOL": {
    "t": 1795932000000,
    "zeit": 1795935698.9927177
   },
   "fvg:xyz:GOLD": {
-   "t": 1795788000000,
-   "zeit": 1795791600.8939805
+   "t": 1795942800000,
+   "zeit": 1795946689.954042
   },
   "fvg:xyz:SP500": {
    "t": 1795921200000,
