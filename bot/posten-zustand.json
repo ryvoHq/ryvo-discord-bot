@@ -373,13 +373,14 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1375,
+ "laeufe": 1376,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795990477.1043375,
    1795991377.380314,
-   1795991677.0939257
+   1795991677.0939257,
+   1795992920.4590487
   ],
   "stunde": [
    {
@@ -685,6 +686,33 @@
     "spaet": false,
     "symbol": "Dogetimus",
     "t": 1795992505.9073071
+   },
+   {
+    "dauer": 111.7467827796936,
+    "ersteller_verkauft": true,
+    "kaeufer": 267,
+    "mint": "9yZbx7i5Hrv7k2WQUje7csFQ49bc8nd9H5WzroWepump",
+    "name": "Nadecoin",
+    "sol": 85.00535948599989,
+    "spaet": false,
+    "symbol": "Nade",
+    "t": 1795992637.19527
+   },
+   {
+    "dauer": 246.51870012283325,
+    "ersteller_verkauft": true,
+    "kaeufer": 480,
+    "mint": "6uqQakG3wdEkZiZYjtLUAMj3DHVrWcBXZDsNiC4kpump",
+    "name": "BULL",
+    "sol": 83.80420768900001,
+    "spaet": false,
+    "symbol": "BULL",
+    "t": 1795992746.3397048
+   },
+   {
+    "mint": "6X326krPqPsrx7zniHNyowgPckX6WQ1kc11rqBG9pump",
+    "spaet": true,
+    "t": 1795992753.268277
    }
   ],
   "uebersicht": 1795990777.9093144
