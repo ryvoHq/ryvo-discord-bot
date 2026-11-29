@@ -339,7 +339,7 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1113,
+ "laeufe": 1114,
  "lagebrief_stand": 1795879800,
  "meme": {
   "sofort": [
@@ -347,28 +347,6 @@
    1795919563.3804612
   ],
   "stunde": [
-   {
-    "dauer": 179.9767348766327,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "5yizZ3qurADd92PJ2Zs3dFmPSxViG6aPfcJfCJYDpump",
-    "name": "Dead Solana",
-    "sol": 0.08005842900000032,
-    "spaet": false,
-    "symbol": "DS",
-    "t": 1795916367.0196495
-   },
-   {
-    "dauer": 256.3708782196045,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "BsTtDU61kBwcNVUav1Z2HJtkFLwcLKt4uT1oFJ64pump",
-    "name": "Chaotic Rocket",
-    "sol": 6.1371213760000005,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1795916528.4645946
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -693,6 +671,22 @@
     "spaet": false,
     "symbol": "DICE",
     "t": 1795919702.6935549
+   },
+   {
+    "dauer": 201.1025218963623,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "BUShKc4VRGZD43BSHedGmjBpoNWDAsABrZMrzCqUpump",
+    "name": "VICE CITY",
+    "sol": 0.26022386499999983,
+    "spaet": false,
+    "symbol": "$VICE",
+    "t": 1795919953.3897736
+   },
+   {
+    "mint": "A8ygpRDcKHxMTretX6nmNnhKaU19GiPu8snwqJ4Cpump",
+    "spaet": true,
+    "t": 1795920093.7122366
    }
   ],
   "uebersicht": 1795918320.9881806
