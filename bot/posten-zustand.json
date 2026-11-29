@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-11-29",
  "ebenen_krypto": "2026-11-29",
- "ebenen_trad": "2026-11-28",
+ "ebenen_trad": "2026-11-29",
  "ezb_tag": "2026-11-27",
  "gesehen": [
   "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/ai-agents-could-help-traditional-institutions-overcome-24/7-crypto-trading-challenges-catherine-chen/articleshow/136263757.cms",
@@ -356,38 +356,11 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1233,
+ "laeufe": 1234,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 116.55889415740967,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "8ZGwQiAmnDAnjrGD8ZUdcpc22ew5vGFCBCpcKmc7pump",
-    "name": "Official Grand Theft Auto VI",
-    "sol": 85.28508497199991,
-    "spaet": false,
-    "symbol": "GTAVI",
-    "t": 1795949822.9289434
-   },
-   {
-    "mint": "CLHEBvM1QQrdK1SDBGwdfqpHqzz8RPMAqCkhoVmspump",
-    "spaet": true,
-    "t": 1795949980.185483
-   },
-   {
-    "dauer": 683.6426792144775,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "24Zdwrhw6Z1VaB4d79RyiVY3abKPmQE7cm6zDrCCpump",
-    "name": "SpaceX",
-    "sol": 85.00492326600005,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1795950004.689861
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -539,6 +512,17 @@
     "mint": "HZD2hiLmJnKsyXZG6ZnDmbEeXmx37zqprWT9cmGYpump",
     "spaet": true,
     "t": 1795953101.271402
+   },
+   {
+    "dauer": 68.0363142490387,
+    "ersteller_verkauft": true,
+    "kaeufer": 347,
+    "mint": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+    "name": "Helihush",
+    "sol": 85.00536003799992,
+    "spaet": false,
+    "symbol": "HELIHUSH",
+    "t": 1795953547.9642801
    }
   ],
   "uebersicht": 1795953387.6500006
