@@ -359,63 +359,14 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1260,
+ "laeufe": 1261,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [
-   1795957623.7738404,
-   1795958224.498039
+   1795958224.498039,
+   1795961269.1705663
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "sGiF6WKS7xUBPxqoqt2msBkZHpfN5ahuB7bvDHNpump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1795957401.0000553
-   },
-   {
-    "dauer": 871.8703093528748,
-    "ersteller_verkauft": false,
-    "kaeufer": 588,
-    "mint": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
-    "name": "Fug",
-    "sol": 85.52891479600017,
-    "spaet": false,
-    "symbol": "Fug",
-    "t": 1795957536.0323927
-   },
-   {
-    "mint": "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p",
-    "spaet": true,
-    "t": 1795957555.199112
-   },
-   {
-    "dauer": 57.77694821357727,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "B5ABZh5A2WhUNCKckDxcKHYeZA7kQTCmt6yji6oopump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY ",
-    "t": 1795957564.833909
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AcPnnNVuQifprGdp3rEYMhv7V9KsyehydXFvfr9pump",
-    "name": "USAR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1795957651.2675726
-   },
    {
     "dauer": 245.59631752967834,
     "ersteller_verkauft": true,
@@ -674,6 +625,44 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1795960607.1663065
+   },
+   {
+    "mint": "G4dg198B2bZE2TBiqmhn3bZg8RRBoWf7yp3jCTcfpump",
+    "spaet": true,
+    "t": 1795960968.9897246
+   },
+   {
+    "dauer": 368.16332817077637,
+    "ersteller_verkauft": false,
+    "kaeufer": 592,
+    "mint": "CJgHWSL3Vy4Jagibu1vjjRhE3VQUT6CdbYKmEwYkSbcC",
+    "name": "I'll Be Rich Later",
+    "sol": 88.69150172099941,
+    "spaet": false,
+    "symbol": "IBRL",
+    "t": 1795961120.0957708
+   },
+   {
+    "dauer": 233.50114178657532,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "9bXDJF3sv1MiwFEniR6EYS8iRDArYsTDmBXvKgabpump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1795961241.490852
+   },
+   {
+    "dauer": 1067.2887513637543,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "MGc2nZr819M6Rs5ncarJwMXsChate9ziH3Axtp6pump",
+    "name": "100k DUMP",
+    "sol": 1.125036894,
+    "spaet": false,
+    "symbol": "BUGS",
+    "t": 1795961265.215644
    }
   ],
   "uebersicht": 1795960667.1462176
@@ -706,8 +695,8 @@
    "zeit": 1795957323.3794627
   },
   "fvg:xyz:GOLD": {
-   "t": 1795942800000,
-   "zeit": 1795946689.954042
+   "t": 1795957200000,
+   "zeit": 1795961266.989754
   },
   "fvg:xyz:SP500": {
    "t": 1795953600000,
