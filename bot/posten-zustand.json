@@ -368,35 +368,13 @@
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1312,
+ "laeufe": 1313,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795973131.431263
   ],
   "stunde": [
-   {
-    "dauer": 579.3874011039734,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "FPQz1FkcCvpeukt6BSNu3mWY9WCC2NRDjQvPYyrnpump",
-    "name": "trump$",
-    "sol": 0.5021878379999997,
-    "spaet": false,
-    "symbol": "trump$",
-    "t": 1795971753.982443
-   },
-   {
-    "dauer": 22.401514053344727,
-    "ersteller_verkauft": true,
-    "kaeufer": 169,
-    "mint": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
-    "name": "Kurocoin",
-    "sol": 84.56402117099996,
-    "spaet": false,
-    "symbol": "KURO",
-    "t": 1795971846.7689188
-   },
    {
     "dauer": 101.74409818649292,
     "ersteller_verkauft": false,
@@ -574,6 +552,27 @@
     "spaet": false,
     "symbol": "moon coin",
     "t": 1795975218.5410883
+   },
+   {
+    "mint": "7c7HyW3u9U9JABKZNNtdo96g3ac6g7TcnjdmwqHZpump",
+    "spaet": true,
+    "t": 1795975462.443587
+   },
+   {
+    "dauer": 0.012340784072875977,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "4P8bjg1jKoX11EuMrxqPJ7C18bg42SzmauJYhYcupump",
+    "name": "NPC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NPC",
+    "t": 1795975473.1557927
+   },
+   {
+    "mint": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+    "spaet": true,
+    "t": 1795975556.1148937
    }
   ],
   "uebersicht": 1795972231.4130647
