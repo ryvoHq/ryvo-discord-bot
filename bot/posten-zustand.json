@@ -356,16 +356,11 @@
  "lab_tageslog": [
   "Short TRUMP 00:15 UTC, open at 0.7504"
  ],
- "laeufe": 1242,
+ "laeufe": 1243,
  "lagebrief_stand": 1795923000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6KDTg2fr9U3NjE2VKqdBVjWj6zCzZe7nmM7H8ZuHpump",
-    "spaet": true,
-    "t": 1795952234.8861716
-   },
    {
     "dauer": 170.3515055179596,
     "ersteller_verkauft": true,
@@ -550,6 +545,28 @@
     "spaet": false,
     "symbol": "BLP",
     "t": 1795955587.0319312
+   },
+   {
+    "dauer": 0.0009779930114746094,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "AXgyAH26c5k6bEcoWtRWMB7FCDNhCH8VhitnSwwDpump",
+    "name": "Taurus",
+    "sol": 85.005359068,
+    "spaet": false,
+    "symbol": "Taurus",
+    "t": 1795955873.1111429
+   },
+   {
+    "dauer": 211.82036519050598,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "CJdE9bqCtSWByoKBjFoQU2XQryVSRhNwwJREqeLspump",
+    "name": "green cat",
+    "sol": -0.009248726000000554,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1795956016.6118345
    }
   ],
   "uebersicht": 1795953387.6500006
