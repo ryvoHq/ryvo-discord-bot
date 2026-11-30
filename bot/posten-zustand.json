@@ -444,21 +444,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1615,
+ "laeufe": 1616,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796059367.017218
+  ],
   "stunde": [
-   {
-    "mint": "FwMhbNtFbttkXRzDBoGBrCcVF9mttfgFFezNzpkWpump",
-    "spaet": true,
-    "t": 1796055727.5157826
-   },
-   {
-    "mint": "4xnXByJzYhyCqpe5w8mw7kvwkW8nBdvehWShFLcGpump",
-    "spaet": true,
-    "t": 1796055742.309355
-   },
    {
     "mint": "C8JsvFw4XyJzNyRTgrZXKbLTZeABygRATTEQetWe6HqA",
     "spaet": true,
@@ -670,6 +662,28 @@
     "mint": "9gfaN59VWqYhTQxCtxsKu41ozkswrRf2wqmCbDZJpump",
     "spaet": true,
     "t": 1796058990.7851906
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "xieNGL4SZsvWqjqiPj5KrBE2KSCx8WcHUhQdfXJpump",
+    "name": "American Bitcoin Reserve",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796059167.3758276
+   },
+   {
+    "dauer": 400.1037874221802,
+    "ersteller_verkauft": false,
+    "kaeufer": 322,
+    "mint": "C75dWVMz5Wzu31d5gYxhMzkuhYH1ivGeo5sQZsE3ESEh",
+    "name": "Oh Shit Coin",
+    "sol": 70.37769316499981,
+    "spaet": false,
+    "symbol": "OHSHIT",
+    "t": 1796059337.9536107
    }
   ],
   "uebersicht": 1796055660.0327156
