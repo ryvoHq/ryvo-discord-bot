@@ -389,30 +389,15 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1455,
+ "laeufe": 1456,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
    1796013021.154045,
-   1796014578.03003
+   1796014578.03003,
+   1796015178.065056
   ],
   "stunde": [
-   {
-    "mint": "8G4zKptxSX72dQV24FxpxWTRj4JgpWsZ3mD5xiZSpump",
-    "spaet": true,
-    "t": 1796011474.2238102
-   },
-   {
-    "dauer": 252.87730264663696,
-    "ersteller_verkauft": false,
-    "kaeufer": 75,
-    "mint": "6suyh5fsTQcewrTQudrQznjamPBDCP9NyrsC4fT7pump",
-    "name": "ni hao cat",
-    "sol": 54.957085492999994,
-    "spaet": false,
-    "symbol": "mihao",
-    "t": 1796011523.9561858
-   },
    {
     "dauer": 349.13334441185,
     "ersteller_verkauft": false,
@@ -645,6 +630,55 @@
     "spaet": false,
     "symbol": "DCTY",
     "t": 1796014739.6614711
+   },
+   {
+    "dauer": 1133.8126380443573,
+    "ersteller_verkauft": true,
+    "kaeufer": 578,
+    "mint": "CJwwWYcTx7SsjHQGG62AGQEnUCd2Yk25d3meAcdgpump",
+    "name": "mas",
+    "sol": 87.60511694699994,
+    "spaet": false,
+    "symbol": "mas",
+    "t": 1796014915.2681432
+   },
+   {
+    "dauer": 74.9375422000885,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "AoGtSLfHeQX9CDkHSkfHjP26nXpnsBy7s93x3zkRpump",
+    "name": "mayhem",
+    "sol": 46.55793697199999,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1796015004.9345157
+   },
+   {
+    "dauer": 859.8912045955658,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "3iUNZcycQqpzbgwzhg8pwEJLrjDVQpNNLJwUxtaopump",
+    "name": "Ginger Bread",
+    "sol": 0.08201873699999991,
+    "spaet": false,
+    "symbol": "$GINGER",
+    "t": 1796015040.7519498
+   },
+   {
+    "mint": "2RFAZzztknFhpgKVLL6uhMoxuEYqVhDPoQycTJACpump",
+    "spaet": true,
+    "t": 1796015088.423563
+   },
+   {
+    "dauer": 171.06035256385803,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "GrA5SzkzWftCLxwDYADpVU6YjNe8bTCqMAG2CsvUpump",
+    "name": "LEIF ERIKSON",
+    "sol": 0.3662993740000002,
+    "spaet": false,
+    "symbol": "LEIF",
+    "t": 1796015107.4173665
    }
   ],
   "uebersicht": 1796013978.1973557
