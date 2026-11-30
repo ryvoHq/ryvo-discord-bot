@@ -389,10 +389,12 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1447,
+ "laeufe": 1448,
  "lagebrief_stand": 1796009400,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796013021.154045
+  ],
   "stunde": [
    {
     "dauer": 213.07692003250122,
@@ -647,6 +649,17 @@
     "spaet": false,
     "symbol": "vicki",
     "t": 1796012613.4563367
+   },
+   {
+    "dauer": 1339.292815208435,
+    "ersteller_verkauft": false,
+    "kaeufer": 685,
+    "mint": "CPcLVe4mttshtzJkidp4h6duNE1RK5XjjwtVbjU1pump",
+    "name": "The Calloor",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Calloor",
+    "t": 1796012951.89961
    }
   ],
   "uebersicht": 1796009645.6683767
