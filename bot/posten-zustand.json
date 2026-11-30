@@ -378,24 +378,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1435,
+ "laeufe": 1436,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1796006903.562982
   ],
   "stunde": [
-   {
-    "dauer": 174.40995383262634,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "GS6xz5qsdD4hkwdWkVHRNSL2G1ydEMMtQY4xYRmbpump",
-    "name": "Feral Specter",
-    "sol": 0.18564601700000002,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1796005766.0956807
-   },
    {
     "mint": "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
     "spaet": true,
@@ -557,9 +546,64 @@
     "spaet": false,
     "symbol": "EXEN",
     "t": 1796008947.2772224
+   },
+   {
+    "dauer": 213.07692003250122,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "BqgwwmXEe9rPuGggLXWcn4mDkatkPwopaGuKquBppump",
+    "name": "The Toad Cat",
+    "sol": -0.2698871099999993,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1796009454.4002175
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5zyzQDBwGE65hMnHqPurcpDHzekegRX5mNXjoetPpump",
+    "name": "BullishCat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BULLISHCAT",
+    "t": 1796009470.2961662
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "bVmqbm8JzGRCwpDFzFfcavwL1LJuCFU6fuwnLYopump",
+    "name": "United States Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOF",
+    "t": 1796009515.7699637
+   },
+   {
+    "dauer": 927.3490834236145,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "5iQV7VdgDTvNDNpvKagHq6aaxKdqLArfhWami8zbpump",
+    "name": "puzzquad",
+    "sol": 73.616895739,
+    "spaet": false,
+    "symbol": "puzzquad",
+    "t": 1796009530.3192396
+   },
+   {
+    "dauer": 302.6271140575409,
+    "ersteller_verkauft": true,
+    "kaeufer": 155,
+    "mint": "3qksaVnJ1bDzyTbTucyyvvaXTNdnnRBPwja32ziMpump",
+    "name": "Official Grand Theft Auto VI",
+    "sol": 84.99206080900012,
+    "spaet": false,
+    "symbol": "GTAVI",
+    "t": 1796009587.7976623
    }
   ],
-  "uebersicht": 1796006003.8309915
+  "uebersicht": 1796009645.6683767
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
