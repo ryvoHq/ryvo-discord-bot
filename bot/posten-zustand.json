@@ -444,24 +444,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1609,
+ "laeufe": 1610,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796054460.6595166
   ],
   "stunde": [
-   {
-    "dauer": 83.7689220905304,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
-    "name": "Biscuit",
-    "sol": 85.49730624000001,
-    "spaet": false,
-    "symbol": "Biscuit",
-    "t": 1796054003.4275184
-   },
    {
     "dauer": 494.67974519729614,
     "ersteller_verkauft": false,
@@ -644,6 +633,16 @@
     "spaet": false,
     "symbol": "PUMP",
     "t": 1796057493.8178284
+   },
+   {
+    "mint": "9aLu6gB5iAW2xkbrGfRJUDDuN3ujhmcpa3vATfHhpump",
+    "spaet": true,
+    "t": 1796057602.9607594
+   },
+   {
+    "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+    "spaet": true,
+    "t": 1796057681.5465508
    }
   ],
   "uebersicht": 1796055660.0327156
