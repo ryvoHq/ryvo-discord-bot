@@ -462,42 +462,17 @@
  ],
  "indizes_tag": "2026-11-30",
  "krypto_tag": "2026-11-30",
- "lab_log_tag": "2026-11-29",
+ "lab_log_tag": "2026-11-30",
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1699,
+ "laeufe": 1700,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796082832.9983525
+  ],
   "stunde": [
-   {
-    "dauer": 111.69191145896912,
-    "ersteller_verkauft": false,
-    "kaeufer": 50,
-    "mint": "6tLsXneKfCn8VYQqQNxxwmGZzraVhueHXoHPjzDx5Vn7",
-    "name": "Post Quantum Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796078967.6452582
-   },
-   {
-    "mint": "AztvZYPB86X9wVHmMpqiwfgFyHX9VXj8y8UcSmnFJ2HL",
-    "spaet": true,
-    "t": 1796079089.6090086
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
-    "name": "Winston",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Winston",
-    "t": 1796079197.82594
-   },
    {
     "dauer": 296.89028573036194,
     "ersteller_verkauft": false,
@@ -621,6 +596,17 @@
     "mint": "7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump",
     "spaet": true,
     "t": 1796082437.6635287
+   },
+   {
+    "dauer": 198.19962334632874,
+    "ersteller_verkauft": false,
+    "kaeufer": 337,
+    "mint": "4j88Rr7X9BR9BMjDJa96JnVQNFBd3HWykTh5XDyXpump",
+    "name": "Minerva Short Fund",
+    "sol": 39.22465592399996,
+    "spaet": false,
+    "symbol": "MINERVA",
+    "t": 1796082701.1653297
    }
   ],
   "uebersicht": 1796082533.433312
