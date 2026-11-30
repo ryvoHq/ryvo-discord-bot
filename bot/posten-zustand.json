@@ -427,22 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1590,
+ "laeufe": 1591,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 472.60841131210327,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "EFaoanBrnHB6EioUr5bkVqkKb8GBCQ7cjZVtkvbpump",
-    "name": "Mini",
-    "sol": 0.1645427180000001,
-    "spaet": false,
-    "symbol": "King",
-    "t": 1796048932.0427237
-   },
    {
     "mint": "FbSSYYvCi6p3nSfWV3aB3XiaB9niKBL5GA5rXPpqpump",
     "spaet": true,
@@ -639,6 +628,27 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1796052102.4361656
+   },
+   {
+    "dauer": 227.45610404014587,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "GH64dQqNnifqAqHcdsGeVaqjhwzyEDe5Uejwvraapump",
+    "name": "SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1796052564.0279505
+   },
+   {
+    "mint": "FZvoSWtr7LmCQHbowcurf2gaZXsQn8ik5WwQkiBhpump",
+    "spaet": true,
+    "t": 1796052602.9344032
+   },
+   {
+    "mint": "7x5tFNen3ZStAFzhaaHjdpGoWKNaXyfboKENRWEwpump",
+    "spaet": true,
+    "t": 1796052603.0112891
    }
   ],
   "uebersicht": 1796052012.2381227
