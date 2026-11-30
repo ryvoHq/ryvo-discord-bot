@@ -378,7 +378,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1407,
+ "laeufe": 1408,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -387,22 +387,6 @@
    1796000813.6683352
   ],
   "stunde": [
-   {
-    "mint": "7M4fdMFjAiWYVdBWMygNC9yPpbiEEFbcxHzojjQYpump",
-    "spaet": true,
-    "t": 1795997910.156142
-   },
-   {
-    "dauer": 103.72751045227051,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "Eqea4BFxX4rv2iET8JzguBZgJ3BeowzmSJjhYfH2pump",
-    "name": "Object",
-    "sol": 0.299424501,
-    "spaet": false,
-    "symbol": "OBJECT",
-    "t": 1795997934.2879264
-   },
    {
     "dauer": 279.6766929626465,
     "ersteller_verkauft": false,
@@ -651,6 +635,33 @@
     "spaet": false,
     "symbol": "PNC",
     "t": 1796001338.556539
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "fi5HFfja7J8bTtia8LgbxQicybeLP6FGiUqSxdjpump",
+    "name": "Exxon Energy Network",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "EXEN",
+    "t": 1796001522.9845252
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "eMdbuSoXNgLEwi2Z8DkgswhCgwQhnrr5C8Mm6mepump",
+    "name": "USMS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796001567.9404664
+   },
+   {
+    "mint": "H9bQBBWEPynmXpfepPtwCxME33xWymtj5W7AeUL7pump",
+    "spaet": true,
+    "t": 1796001718.5887914
    }
   ],
   "uebersicht": 1795998713.7465177
