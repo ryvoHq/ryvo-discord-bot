@@ -371,7 +371,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1402,
+ "laeufe": 1403,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -661,6 +661,33 @@
     "spaet": false,
     "symbol": "SATINU",
     "t": 1796000132.0174127
+   },
+   {
+    "dauer": 736.1820967197418,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "FpvxXeKrzbS9azJBt36gjbCB73rTxdn6W5kHdg1tpump",
+    "name": "SISSYGASM",
+    "sol": 0.10854129400000001,
+    "spaet": false,
+    "symbol": "SISSY",
+    "t": 1796000228.5127473
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4nTd5yajwEZxmQ9KBWBBScpcEoo6r4SX6gymRWnipump",
+    "name": "Memes Into Money",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MIM",
+    "t": 1796000354.060407
+   },
+   {
+    "mint": "ApNFzqcZDZwgoV6saYbqRrN7BV8mZpTxAyG18xXspump",
+    "spaet": true,
+    "t": 1796000368.2849717
    }
   ],
   "uebersicht": 1795998713.7465177
@@ -709,8 +736,8 @@
    "zeit": 1795964647.4971695
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1795975200000,
-   "zeit": 1795978911.08446
+   "t": 1795996800000,
+   "zeit": 1796000513.156734
   }
  },
  "status_nachricht": "1575110333385801839",
