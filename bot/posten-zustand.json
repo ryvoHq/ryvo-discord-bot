@@ -410,24 +410,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1532,
+ "laeufe": 1533,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
    1796036177.8591347
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "RtL3cm4H7v4GE1p4j4eHoiQqbGYg2B9NbUqgGMmpump",
-    "name": "United Dividend Trust Fund",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "UDTF",
-    "t": 1796032637.0746837
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -501,6 +490,17 @@
     "spaet": false,
     "symbol": "Smug",
     "t": 1796036170.730798
+   },
+   {
+    "dauer": 523.7892730236053,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "6z2eusEhuj85uupn6dR4gDEHA8ST75SXoWeBqKL3pump",
+    "name": "HIJACK",
+    "sol": 1.0471034950000004,
+    "spaet": false,
+    "symbol": "HIJACK",
+    "t": 1796036367.1971757
    }
   ],
   "uebersicht": 1796033133.8012116
