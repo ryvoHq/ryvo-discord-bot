@@ -456,23 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1675,
+ "laeufe": 1676,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796073991.4714842
   ],
   "stunde": [
-   {
-    "mint": "6cE5hACAcsJhpPJ4pwxVtYLbC1P8sv942PVypLKSpump",
-    "spaet": true,
-    "t": 1796072411.868515
-   },
-   {
-    "mint": "J5NsMV2BPb9nPdguk4yJ7PW3kjwCyQ69FThBrGgRpump",
-    "spaet": true,
-    "t": 1796072452.7489185
-   },
    {
     "mint": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
     "spaet": true,
@@ -675,6 +665,17 @@
     "mint": "8vmCwfKy1AF7fkCzPMf7DoP2jiM7YDDk7zgG1FhXpump",
     "spaet": true,
     "t": 1796075605.3911145
+   },
+   {
+    "dauer": 221.85579204559326,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "8bBrUdThYN2kseynPNyJ92PnwmWScNH1zJwhQVnbpump",
+    "name": "TEST",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TEST",
+    "t": 1796076072.688057
    }
   ],
   "uebersicht": 1796075241.9272873
@@ -728,7 +729,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-11-29",
+ "swing_tag": "2026-11-30",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-11-30"
