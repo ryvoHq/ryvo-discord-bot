@@ -389,33 +389,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1446,
+ "laeufe": 1447,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 125.12372303009033,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "2HrjiBZD3JWah7D7QV1Q4jcMdN5oRciiEsy3KEpKpump",
-    "name": "ni hao cat",
-    "sol": 81.095676645,
-    "spaet": false,
-    "symbol": "mihao",
-    "t": 1796008925.2454984
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wQbxdT7QDbpztnwR2QE4XKpCUaDv9SwQpUpvFZmpump",
-    "name": "Exxon Energy Network",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EXEN",
-    "t": 1796008947.2772224
-   },
    {
     "dauer": 213.07692003250122,
     "ersteller_verkauft": true,
@@ -626,6 +604,49 @@
     "spaet": false,
     "symbol": "TESLA",
     "t": 1796012377.139587
+   },
+   {
+    "dauer": 401.8086757659912,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "TeCLErRRXXTVvZVUoPpoziQZJtPqMtx9XkDK4uTpump",
+    "name": "BATNIGHT",
+    "sol": 85.005359101,
+    "spaet": false,
+    "symbol": "Batman",
+    "t": 1796012441.6819906
+   },
+   {
+    "mint": "4MMTdGVmFtYWaTSUgcFYWpG6sfPoz7KdSpkbwUsjpump",
+    "spaet": true,
+    "t": 1796012456.3357646
+   },
+   {
+    "mint": "5ZWWCJz2QNMYPFWXra3tCpxy3r4aTkP8jw75Aq49pump",
+    "spaet": true,
+    "t": 1796012563.6937377
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AusPWR78M2GqeLBrH9SaaCoZnNH28ijYdhR9pR1pump",
+    "name": "US bitcoin reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USBR",
+    "t": 1796012577.0870945
+   },
+   {
+    "dauer": 145.76890325546265,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "7wzGujb6UFpApC1oMiQ5162Y1JuE2MH3MntLBDyupump",
+    "name": "to",
+    "sol": 0.17157711400000014,
+    "spaet": false,
+    "symbol": "vicki",
+    "t": 1796012613.4563367
    }
   ],
   "uebersicht": 1796009645.6683767
