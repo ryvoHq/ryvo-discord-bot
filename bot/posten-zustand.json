@@ -389,20 +389,14 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1466,
+ "laeufe": 1467,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
-   1796014578.03003,
    1796015178.065056,
    1796015478.1213274
   ],
   "stunde": [
-   {
-    "mint": "6qHYXXB1UnbcF688FSivzue2AJ3SvFJn3GCHWmQDpump",
-    "spaet": true,
-    "t": 1796014478.0469284
-   },
    {
     "dauer": 0.0007686614990234375,
     "ersteller_verkauft": false,
@@ -754,6 +748,55 @@
     "spaet": false,
     "symbol": "BULLISHCAT",
     "t": 1796017867.1039844
+   },
+   {
+    "dauer": 77.51474070549011,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "66RLybwQRQpuUYyLwJaQNptkbRrmVPVZzc4fWMtRpump",
+    "name": "Peeps",
+    "sol": 2.5807381160000005,
+    "spaet": false,
+    "symbol": "WETH",
+    "t": 1796017925.8541741
+   },
+   {
+    "dauer": 214.39482402801514,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "G15UsaULSUuVTVY4mGj1e5og4G4UexBo3CkELCVZpump",
+    "name": "Alien Shiba Inux",
+    "sol": 3.443116627,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1796018003.3575137
+   },
+   {
+    "dauer": 254.44634747505188,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "6qA15nxJvi6X4vVNs8DG7DVz3KHuk1nuT52dnbtpump",
+    "name": "HULK FUCKS",
+    "sol": 85.005359081,
+    "spaet": false,
+    "symbol": "HULKED",
+    "t": 1796018053.5125954
+   },
+   {
+    "dauer": 177.0613911151886,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "CvH7PSnYge9ttMtHHKXbxYEVA2cFXe45GiYXi6sHpump",
+    "name": "cat cow",
+    "sol": 0.123577747,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796018087.3308587
+   },
+   {
+    "mint": "3q8xrn8HrVWetwKN3FKDfFmHLSrXVJUZBLTDbdtzpump",
+    "spaet": true,
+    "t": 1796018134.6070013
    }
   ],
   "uebersicht": 1796017615.995577
