@@ -371,12 +371,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1395,
+ "laeufe": 1396,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795997172.1247413,
-   1795997472.1864989
+   1795997472.1864989,
+   1795998413.5721486
   ],
   "stunde": [
    {
@@ -609,6 +610,17 @@
     "spaet": false,
     "symbol": "OBJECT",
     "t": 1795997934.2879264
+   },
+   {
+    "dauer": 279.6766929626465,
+    "ersteller_verkauft": false,
+    "kaeufer": 256,
+    "mint": "HZ4agvoEnZABj3NztLgx6xtk4ee1ib3iAdod9XtDpump",
+    "name": "4sol",
+    "sol": 89.33875323199995,
+    "spaet": false,
+    "symbol": "4SOL",
+    "t": 1795998213.8871987
    }
   ],
   "uebersicht": 1795994419.8025713
