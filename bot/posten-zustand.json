@@ -427,27 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1562,
+ "laeufe": 1563,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6mBZey3xEqAazsxXsrWyWoV8d5oJ4kXtDuHiU8e6pump",
-    "spaet": true,
-    "t": 1796040959.0929444
-   },
-   {
-    "dauer": 95.95940899848938,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "5onkjRzP5vwTddNL6MjEkTxmjZf8xLBf2pib9f23pump",
-    "name": "goat coin",
-    "sol": 2.4657883309999997,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1796041058.839226
-   },
    {
     "mint": "8EtoVEXqVaTefstSaYN5PNhh6mqCWkBTTDy7SaZ5pump",
     "spaet": true,
@@ -603,9 +587,30 @@
     "mint": "HMU2sMakozBgRhvrXzmEH3R3TGC1xCvmKXrxdhrfpump",
     "spaet": true,
     "t": 1796044408.9625812
+   },
+   {
+    "mint": "Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k",
+    "spaet": true,
+    "t": 1796044585.6621392
+   },
+   {
+    "dauer": 3.5339605808258057,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3LXBmvxNwpQPt1zBNqduSmDDHXWRoV6eKntzFD88pump",
+    "name": "red",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RED",
+    "t": 1796044614.5598466
+   },
+   {
+    "mint": "BGN4mLCo6JrTZAh8oTgRBev9FR1jFBfgEFP1nBKzpump",
+    "spaet": true,
+    "t": 1796044619.7138944
    }
   ],
-  "uebersicht": 1796040419.6303828
+  "uebersicht": 1796044710.2433355
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
