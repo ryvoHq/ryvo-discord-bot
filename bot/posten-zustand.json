@@ -410,24 +410,14 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1533,
+ "laeufe": 1534,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
-   1796036177.8591347
+   1796036177.8591347,
+   1796036777.7912314
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "xBqCjK9mDLSJ7cTrsnawBeRWoMHiumDzF1hbtkcpump",
-    "name": "りくくん",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "RIKU",
-    "t": 1796033152.0485468
-   },
    {
     "mint": "GkTYjhY5QK5Evan74LSoKuMPyX2ZFkQFct3Erp8Zpump",
     "spaet": true,
@@ -501,9 +491,36 @@
     "spaet": false,
     "symbol": "HIJACK",
     "t": 1796036367.1971757
+   },
+   {
+    "mint": "3jtcmnFnMX8CA9cxmd8ZcDPpnZqevAyW4hDVx6N1pump",
+    "spaet": true,
+    "t": 1796036497.3623686
+   },
+   {
+    "dauer": 159.7759017944336,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "EEk5wtJRPXAfAYfnLLcSHeCx8oGb8wTW5nRFD4gVpump",
+    "name": "JUMP COIN",
+    "sol": 1.4714530069999996,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1796036662.8093467
+   },
+   {
+    "dauer": 1590.3080878257751,
+    "ersteller_verkauft": false,
+    "kaeufer": 429,
+    "mint": "H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump",
+    "name": "What If",
+    "sol": 83.34807696699983,
+    "spaet": false,
+    "symbol": "If",
+    "t": 1796036679.5573506
    }
   ],
-  "uebersicht": 1796033133.8012116
+  "uebersicht": 1796036777.7912314
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
