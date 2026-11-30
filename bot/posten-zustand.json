@@ -371,25 +371,16 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1396,
+ "laeufe": 1397,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1795997172.1247413,
    1795997472.1864989,
-   1795998413.5721486
+   1795998413.5721486,
+   1795998713.7465177
   ],
   "stunde": [
-   {
-    "mint": "rfjWcTMdsCL54Wy9wpu6Gm17NcQHx4EiA95RyU6pump",
-    "spaet": true,
-    "t": 1795995021.777816
-   },
-   {
-    "mint": "HPFrWyUcoCvvQrArrD7jUUyK6HoQ4nNW9VdftwUUpump",
-    "spaet": true,
-    "t": 1795995084.2658033
-   },
    {
     "dauer": 130.48954796791077,
     "ersteller_verkauft": false,
@@ -621,9 +612,31 @@
     "spaet": false,
     "symbol": "4SOL",
     "t": 1795998213.8871987
+   },
+   {
+    "dauer": 245.94515371322632,
+    "ersteller_verkauft": false,
+    "kaeufer": 389,
+    "mint": "28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump",
+    "name": "ben",
+    "sol": 85.72460574100013,
+    "spaet": false,
+    "symbol": "ben",
+    "t": 1795998539.9321482
+   },
+   {
+    "dauer": 0.00022459030151367188,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "4gkLqf6ZNFyb9LwacTyAiCEMuEYUDzuDGQdGm1NRpump",
+    "name": "Auspicious Blaze Rebirth",
+    "sol": 85.00535905999999,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1795998589.921279
    }
   ],
-  "uebersicht": 1795994419.8025713
+  "uebersicht": 1795998713.7465177
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
