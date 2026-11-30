@@ -378,24 +378,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1427,
+ "laeufe": 1428,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
    1796006903.562982
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BFdEqZx5AjnTgBSEuVyCh51KjZA1pS66ihcSDJ21pump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1796003546.8577917
-   },
    {
     "dauer": 69.33892607688904,
     "ersteller_verkauft": false,
@@ -607,6 +596,26 @@
     "spaet": false,
     "symbol": "TripleT",
     "t": 1796006749.6113365
+   },
+   {
+    "mint": "2KESM6BM739gQnF3cubiZ4xfafGLePjrkCEgJQEHpump",
+    "spaet": true,
+    "t": 1796007002.9112523
+   },
+   {
+    "mint": "LzBtWnBTsbDzA1Xtpxq1yKQUfGKQrj419bwUeS6pump",
+    "spaet": true,
+    "t": 1796007107.0049508
+   },
+   {
+    "mint": "EtVBTdJ2Tmd1xFviHUwzUtvQ7KiX5dbbanK84JgLpump",
+    "spaet": true,
+    "t": 1796007129.2310662
+   },
+   {
+    "mint": "E7bLZzVD9zBiLxcs3Zkn7JMuWpvY6Z143vW4RSEyh5gM",
+    "spaet": true,
+    "t": 1796007152.6480706
    }
   ],
   "uebersicht": 1796006003.8309915
