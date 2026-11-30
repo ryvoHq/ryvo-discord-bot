@@ -371,7 +371,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1398,
+ "laeufe": 1399,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -381,22 +381,6 @@
    1795998713.7465177
   ],
   "stunde": [
-   {
-    "mint": "6dFHYwHRKrkD8YadJHm7mwJpb8fw9dJmDBqfyY4Vpump",
-    "spaet": true,
-    "t": 1795995575.401201
-   },
-   {
-    "dauer": 310.12319803237915,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "J6K9wcTR3ncNQ4wxtUh9t9GDj9ZhuSJAAQjHLYeCpump",
-    "name": "CATECOIN",
-    "sol": 0.44463986100000025,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1795995688.7539902
-   },
    {
     "dauer": 0.027538776397705078,
     "ersteller_verkauft": false,
@@ -645,6 +629,33 @@
     "spaet": false,
     "symbol": "MIM",
     "t": 1795998982.5989056
+   },
+   {
+    "dauer": 25.227823734283447,
+    "ersteller_verkauft": true,
+    "kaeufer": 237,
+    "mint": "CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump",
+    "name": "Toycoin",
+    "sol": 82.52164023400022,
+    "spaet": false,
+    "symbol": "TOYS",
+    "t": 1795999080.0154266
+   },
+   {
+    "dauer": 403.66613578796387,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "6thiV8MN3hbeLLbpcb8AZavHvJWqLzJtmMKxsXcRpump",
+    "name": "One Last Order ",
+    "sol": 0.8962725149999999,
+    "spaet": false,
+    "symbol": "$Shift",
+    "t": 1795999170.9762163
+   },
+   {
+    "mint": "tDahRz2aB1wqVmL26fjEpnZzPRXTitFTcuadU8npump",
+    "spaet": true,
+    "t": 1795999265.199464
    }
   ],
   "uebersicht": 1795998713.7465177
