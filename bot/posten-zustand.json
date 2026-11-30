@@ -444,23 +444,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1622,
+ "laeufe": 1623,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796059367.017218
   ],
   "stunde": [
-   {
-    "mint": "9aLu6gB5iAW2xkbrGfRJUDDuN3ujhmcpa3vATfHhpump",
-    "spaet": true,
-    "t": 1796057602.9607594
-   },
-   {
-    "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
-    "spaet": true,
-    "t": 1796057681.5465508
-   },
    {
     "dauer": 66.31418418884277,
     "ersteller_verkauft": true,
@@ -681,6 +671,55 @@
     "spaet": false,
     "symbol": "COOKED",
     "t": 1796061163.573595
+   },
+   {
+    "dauer": 404.4290826320648,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump",
+    "name": "Amazon Intelligence ",
+    "sol": 84.88363327300002,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1796061209.9793408
+   },
+   {
+    "dauer": 110.69124627113342,
+    "ersteller_verkauft": true,
+    "kaeufer": 280,
+    "mint": "BjaK5wvRncP9MeDesWMtC5bz9qbC3DRf13hnKy5Kpump",
+    "name": "candlecat",
+    "sol": 76.53720136599992,
+    "spaet": false,
+    "symbol": "candlecat",
+    "t": 1796061234.870165
+   },
+   {
+    "dauer": 500.008189201355,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "6ebm77RDk3Z19jXMah8WCsGR78drsJVFRFipQxwQpump",
+    "name": "USAID",
+    "sol": 0.040628397000000496,
+    "spaet": false,
+    "symbol": "USAID",
+    "t": 1796061246.6699083
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "F8NCMc3HxCu3kfKCA73n3R9tRnuFTNYxnZtZuTXdpump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796061275.3348823
+   },
+   {
+    "mint": "8VicsUrvoMQHYERiZ3TFtKPSGrkueBhvcGoc7HwGpump",
+    "spaet": true,
+    "t": 1796061290.880449
    }
   ],
   "uebersicht": 1796059967.001963
