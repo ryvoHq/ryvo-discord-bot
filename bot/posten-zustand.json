@@ -368,54 +368,17 @@
  "indizes_tag": "2026-11-29",
  "krypto_tag": "2026-11-29",
  "lab_log_tag": "2026-11-29",
- "lab_scan": "2026-11-29",
+ "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1391,
+ "laeufe": 1392,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
-   1795997172.1247413
+   1795997172.1247413,
+   1795997472.1864989
   ],
   "stunde": [
-   {
-    "mint": "14N2nf6GNQCDWhtQizjyp7FAovNZJrDEAKRwbhVXpump",
-    "spaet": true,
-    "t": 1795993615.7941933
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8Gz1pLBWRhS6yft9b2ATcukFoeaNS81vWQxVQbYppump",
-    "name": "Groktimus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1795993654.857478
-   },
-   {
-    "dauer": 547.9756987094879,
-    "ersteller_verkauft": false,
-    "kaeufer": 434,
-    "mint": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
-    "name": "Sigma",
-    "sol": 94.16814616400015,
-    "spaet": false,
-    "symbol": "Sigma",
-    "t": 1795993696.8095312
-   },
-   {
-    "dauer": 1676.552003145218,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "DuZPfXqEbbjCTjs2jS9HuRt9XQmdmkVxEp9zYf9vpump",
-    "name": "cow + duck",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "cuck",
-    "t": 1795993868.1161416
-   },
    {
     "dauer": 46.182759046554565,
     "ersteller_verkauft": true,
@@ -608,6 +571,44 @@
     "mint": "BiiqUAVhCL43SHC22s3YqFTZmYVGy8JrwyUpzQF2pump",
     "spaet": true,
     "t": 1795997085.4015276
+   },
+   {
+    "dauer": 201.65507006645203,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "4EczfDKoMDC2HPhVY9QjM4aZ3hedf6KnhD7fLuNXpump",
+    "name": "oalgo",
+    "sol": 85.00535907700001,
+    "spaet": false,
+    "symbol": "oalgo",
+    "t": 1795997195.6534827
+   },
+   {
+    "mint": "bs3auoXgo9aksKHuKW15pMK98VrjicaY1rkjxwHpump",
+    "spaet": true,
+    "t": 1795997374.1611233
+   },
+   {
+    "dauer": 149.17544293403625,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "FRHd5r3XsjVZMpZcceWHSUNERryZgx8Ee8bqN7nCpump",
+    "name": "Soljack",
+    "sol": 0.25484622799999956,
+    "spaet": false,
+    "symbol": "$SLJK",
+    "t": 1795997375.5775025
+   },
+   {
+    "dauer": 311.34131121635437,
+    "ersteller_verkauft": false,
+    "kaeufer": 461,
+    "mint": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+    "name": "Xiao Bai",
+    "sol": 86.20702615299997,
+    "spaet": false,
+    "symbol": "小白",
+    "t": 1795997386.0728154
    }
   ],
   "uebersicht": 1795994419.8025713
