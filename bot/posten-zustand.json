@@ -389,7 +389,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1476,
+ "laeufe": 1477,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -398,27 +398,6 @@
    1796020355.418907
   ],
   "stunde": [
-   {
-    "dauer": 105.30179166793823,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "Ed9mUoPfAwfoCVAkMeNgr2DNPmTarYsDcwmXoDSrpump",
-    "name": "beer",
-    "sol": 0.24863613700000006,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1796017225.4026573
-   },
-   {
-    "mint": "9pEExMrpqwqFb4KMuWX1BeoW3i79UYUkk6CvQVqpump",
-    "spaet": true,
-    "t": 1796017245.0884335
-   },
-   {
-    "mint": "BZBhGrMBL7dXTyncgjwuu1UAfbReRzhKtSKgvd19pump",
-    "spaet": true,
-    "t": 1796017334.6046698
-   },
    {
     "dauer": 119.16482043266296,
     "ersteller_verkauft": false,
@@ -701,6 +680,38 @@
     "mint": "E81ys7Sd2eYKN7EF8Wh9nd8zHNcKv5RxhU1JjqHkpump",
     "spaet": true,
     "t": 1796020607.0533953
+   },
+   {
+    "mint": "BwPQhW8h318dCBDJEJz3kuKxJzRPNNpnduJNAuogpump",
+    "spaet": true,
+    "t": 1796020664.2059174
+   },
+   {
+    "dauer": 299.5947206020355,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "6AKzm76JxE8EV4cXm2WTcY5v1rTdyPFD3XC5ozApump",
+    "name": "National Geographic",
+    "sol": 85.005359066,
+    "spaet": false,
+    "symbol": "NatGeo",
+    "t": 1796020798.581324
+   },
+   {
+    "mint": "DYL36JzwYQTnJYvyNYWqYjJG6vuagt4KZorWbmGqpump",
+    "spaet": true,
+    "t": 1796020949.2634566
+   },
+   {
+    "dauer": 103.03939533233643,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "2hN7B4gyhkrR69E7kiJBpVSGCcodZkrJsdUD9TSupump",
+    "name": "OTTERPRENEUR",
+    "sol": 6.781029114000001,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1796020951.2766402
    }
   ],
   "uebersicht": 1796017615.995577
