@@ -456,18 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1641,
+ "laeufe": 1642,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796064218.6107488
   ],
   "stunde": [
-   {
-    "mint": "BC6VykNfsc6N4BfQ1hFn4oeAsgzXXpaoTQHb3UZypump",
-    "spaet": true,
-    "t": 1796062898.1772244
-   },
    {
     "mint": "GT8rZKrYFvF5W4uYqRbP8uHPT9FYvHUQ7rRPqKNzpump",
     "spaet": true,
@@ -630,6 +625,17 @@
     "spaet": false,
     "symbol": "TOAD",
     "t": 1796066336.3943262
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+    "name": "Dogcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1796066613.845831
    }
   ],
   "uebersicht": 1796063619.4527125
