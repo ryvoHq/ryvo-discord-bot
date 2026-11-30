@@ -410,7 +410,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1541,
+ "laeufe": 1542,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -418,17 +418,6 @@
    1796036777.7912314
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Q8skhG6TBmoF8pFtEGuFn8h6zXugsJT8av1imLHpump",
-    "name": "りくくん",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "RIKU",
-    "t": 1796035036.540556
-   },
    {
     "mint": "5epuoxYBYLHLBuoBXrQUmFAvUqQjiF4jEaYk4F5cpump",
     "spaet": true,
@@ -566,6 +555,27 @@
     "spaet": false,
     "symbol": "PUMPGASM",
     "t": 1796038463.5723915
+   },
+   {
+    "mint": "BMytkUQkwvUNi31K3v7gWZPv2swhmgojwdaWMhT3pump",
+    "spaet": true,
+    "t": 1796038663.3285968
+   },
+   {
+    "mint": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+    "spaet": true,
+    "t": 1796038713.4545162
+   },
+   {
+    "dauer": 146.13296175003052,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+    "name": "X Strategy",
+    "sol": 85.005359065,
+    "spaet": false,
+    "symbol": "XSTR",
+    "t": 1796038892.7266262
    }
   ],
   "uebersicht": 1796036777.7912314
