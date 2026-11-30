@@ -389,27 +389,15 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1461,
+ "laeufe": 1462,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
-   1796013021.154045,
    1796014578.03003,
    1796015178.065056,
    1796015478.1213274
   ],
   "stunde": [
-   {
-    "dauer": 1339.292815208435,
-    "ersteller_verkauft": false,
-    "kaeufer": 685,
-    "mint": "CPcLVe4mttshtzJkidp4h6duNE1RK5XjjwtVbjU1pump",
-    "name": "The Calloor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Calloor",
-    "t": 1796012951.89961
-   },
    {
     "mint": "FFWzhmiNr4sxZRDEg8EmJabxEANmTRGNVvpefeT6pump",
     "spaet": true,
@@ -729,6 +717,33 @@
     "spaet": false,
     "symbol": "WIN",
     "t": 1796016405.7047806
+   },
+   {
+    "mint": "GcSKFEhiqG1JVdBCtMsU9xTidpYCsGPu1YhVrDm3pump",
+    "spaet": true,
+    "t": 1796016435.799976
+   },
+   {
+    "dauer": 24.61257028579712,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "xszdDdJCHUjTvwje9pxG4NvkBSTM95VYT2fcT64pump",
+    "name": "MM Coin",
+    "sol": 86.75805460699999,
+    "spaet": false,
+    "symbol": "MetaMask",
+    "t": 1796016470.4425375
+   },
+   {
+    "dauer": 293.27684903144836,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Bhj3hRB6W4PQUBzqy4hLbW6V819Q6xDGZcL98AFApump",
+    "name": "MichaelJacksom",
+    "sol": 1.1097185669999998,
+    "spaet": false,
+    "symbol": "jackson5",
+    "t": 1796016612.2108395
    }
   ],
   "uebersicht": 1796013978.1973557
