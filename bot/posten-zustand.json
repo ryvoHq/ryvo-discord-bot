@@ -398,7 +398,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1508,
+ "laeufe": 1509,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -406,17 +406,6 @@
    1796027351.4501615
   ],
   "stunde": [
-   {
-    "dauer": 176.78946447372437,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "578uLJb1VFtrYpTPJabKDZTwUEge48dCyhUuJbqYpump",
-    "name": "Cosmic Jak",
-    "sol": 4.129199189999998,
-    "spaet": false,
-    "symbol": "Cosmic",
-    "t": 1796025938.5725317
-   },
    {
     "dauer": 1070.2421164512634,
     "ersteller_verkauft": true,
@@ -616,6 +605,28 @@
     "mint": "EKww2gBLuZUA4J4SJugF84WfWYmKiVEGuXBqNu81pump",
     "spaet": true,
     "t": 1796029193.0028918
+   },
+   {
+    "dauer": 651.3069524765015,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "5of5B2gJgWwNpnQFuLroMxvJWUHMF8jXjpykW9EHpump",
+    "name": "Eat Shit and PEPE",
+    "sol": 0.13007542499999925,
+    "spaet": false,
+    "symbol": "SHITPEPE",
+    "t": 1796029504.7716649
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JyQ8UVWfCzZYuRGj4b6QTbjYJpez9U1F33CpM6Zpump",
+    "name": "US bitcoin reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USBR",
+    "t": 1796029765.5616608
    }
   ],
   "uebersicht": 1796029492.486399
