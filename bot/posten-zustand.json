@@ -389,7 +389,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1457,
+ "laeufe": 1458,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -399,17 +399,6 @@
    1796015478.1213274
   ],
   "stunde": [
-   {
-    "dauer": 349.13334441185,
-    "ersteller_verkauft": false,
-    "kaeufer": 134,
-    "mint": "3Fg5FfZEVozX3Ya2RmvJtr46yrJ9rT6e94tUQ1sqpump",
-    "name": "NVIDIA AI",
-    "sol": 85.00535910699999,
-    "spaet": false,
-    "symbol": "NVIDIA",
-    "t": 1796012086.3550704
-   },
    {
     "dauer": 304.28901648521423,
     "ersteller_verkauft": false,
@@ -729,6 +718,44 @@
     "spaet": false,
     "symbol": "PNK",
     "t": 1796015451.6002843
+   },
+   {
+    "dauer": 127.97790312767029,
+    "ersteller_verkauft": false,
+    "kaeufer": 134,
+    "mint": "HzAa6i8t6wQRKrtb6SFoiMVUCknFmaCLsg55xPmSpump",
+    "name": "Basket",
+    "sol": 85.44962034900001,
+    "spaet": false,
+    "symbol": "BASKET",
+    "t": 1796015484.6276577
+   },
+   {
+    "dauer": 116.33551692962646,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "FMTWuRb7AhifCdrZdPR6hciQp5YFZ6KAMExdTCDGpump",
+    "name": "GOOP HEAD",
+    "sol": 2.5235566419999995,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1796015540.5499947
+   },
+   {
+    "mint": "BXGhyEoHMYstb8vcY7abHcoVwvHajcXHX97xNnWEpump",
+    "spaet": true,
+    "t": 1796015590.9743974
+   },
+   {
+    "dauer": 577.5002851486206,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "6BCSkv9AJt5DzdAqfF4YFVAWHfxbASK9S3gWxeqMpump",
+    "name": "The final Inu",
+    "sol": 7.369697707,
+    "spaet": false,
+    "symbol": "inu",
+    "t": 1796015669.0086026
    }
   ],
   "uebersicht": 1796013978.1973557
