@@ -444,24 +444,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1610,
+ "laeufe": 1611,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [
-   1796054460.6595166
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 494.67974519729614,
-    "ersteller_verkauft": false,
-    "kaeufer": 379,
-    "mint": "97LoWNkB5chKAGDq7BuXQpXBmaqgVaZfcQC6u8mVbckt",
-    "name": "Bucket",
-    "sol": 60.700222812,
-    "spaet": false,
-    "symbol": "BUCKET",
-    "t": 1796054267.9061422
-   },
    {
     "mint": "2VvXCY8Hhsm4ZBDKWWRzFWVouLCij5dLkY8xEcwMq6yE",
     "spaet": true,
@@ -643,6 +630,17 @@
     "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
     "spaet": true,
     "t": 1796057681.5465508
+   },
+   {
+    "dauer": 66.31418418884277,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "3WosiydwC8MvRBdwbj5ixer3nqiYKCniEBN41z3Hpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796058051.4011931
    }
   ],
   "uebersicht": 1796055660.0327156
