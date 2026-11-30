@@ -427,33 +427,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1597,
+ "laeufe": 1598,
  "lagebrief_stand": 1796009400,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796054460.6595166
+  ],
   "stunde": [
-   {
-    "dauer": 201.58145332336426,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "8aM2SdM6eQV1PuRvv2cUmUzTNvQfLy3kBQgQsy6Vpump",
-    "name": "Screaming Vandal",
-    "sol": -0.071409688,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1796050687.0483308
-   },
-   {
-    "dauer": 85.99941611289978,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "Cmk44ykW7MzWTGkdY6bEDsKjfiN5mTa8gsUZPsQVpump",
-    "name": "FreakHouse",
-    "sol": 1.3720211549999994,
-    "spaet": false,
-    "symbol": "FHC",
-    "t": 1796050818.5935054
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -652,6 +632,17 @@
     "spaet": false,
     "symbol": "Biscuit",
     "t": 1796054003.4275184
+   },
+   {
+    "dauer": 494.67974519729614,
+    "ersteller_verkauft": false,
+    "kaeufer": 379,
+    "mint": "97LoWNkB5chKAGDq7BuXQpXBmaqgVaZfcQC6u8mVbckt",
+    "name": "Bucket",
+    "sol": 60.700222812,
+    "spaet": false,
+    "symbol": "BUCKET",
+    "t": 1796054267.9061422
    }
   ],
   "uebersicht": 1796052012.2381227
