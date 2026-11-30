@@ -463,22 +463,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1688,
+ "laeufe": 1689,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 221.85579204559326,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "8bBrUdThYN2kseynPNyJ92PnwmWScNH1zJwhQVnbpump",
-    "name": "TEST",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TEST",
-    "t": 1796076072.688057
-   },
    {
     "dauer": 156.59857082366943,
     "ersteller_verkauft": false,
@@ -595,6 +584,27 @@
     "spaet": false,
     "symbol": "Pegu",
     "t": 1796079334.7352045
+   },
+   {
+    "mint": "HW2gsgBK3vQdKTw7YpDgAnTPEi5FPZByeYswdT6hpump",
+    "spaet": true,
+    "t": 1796079662.9269729
+   },
+   {
+    "mint": "4xH4fLBTHre4KkHpiXzK4EZQTgTLtKZPLhBZT7jopump",
+    "spaet": true,
+    "t": 1796079691.2187269
+   },
+   {
+    "dauer": 1802.0732386112213,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "BNEZJMKEFimSz3ihhfDwQZHfdBchvkvLhvYbNdAZpump",
+    "name": "funny frog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "frogy",
+    "t": 1796079715.7118688
    }
   ],
   "uebersicht": 1796078892.0647802
@@ -619,12 +629,12 @@
    "zeit": 1796068839.4174323
   },
   "fvg:ETH": {
-   "t": 1795989600000,
-   "zeit": 1795993219.270768
+   "t": 1796076000000,
+   "zeit": 1796079788.9805243
   },
   "fvg:SOL": {
-   "t": 1795989600000,
-   "zeit": 1795993219.270768
+   "t": 1796076000000,
+   "zeit": 1796079788.9805243
   },
   "fvg:xyz:GOLD": {
    "t": 1795989600000,
