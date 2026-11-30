@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-11-29",
+ "aktien_tag": "2026-11-30",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-11-30",
  "ebenen_krypto": "2026-11-30",
@@ -456,24 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1662,
+ "laeufe": 1663,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796069440.8100247
   ],
   "stunde": [
-   {
-    "dauer": 95.44771218299866,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "GEcH2TcGkcPojBEUBdFvcdUZMgwZ5a6zSZCB5hdSpump",
-    "name": "Solana Queen",
-    "sol": 2.49749248,
-    "spaet": false,
-    "symbol": "$Queen",
-    "t": 1796068724.582481
-   },
    {
     "dauer": 363.1575472354889,
     "ersteller_verkauft": false,
@@ -581,6 +570,16 @@
     "mint": "32qxMKo3QqotdyCvqZvwMZadTtRbLjLioNuXWHu9pump",
     "spaet": true,
     "t": 1796071716.2162132
+   },
+   {
+    "mint": "6cE5hACAcsJhpPJ4pwxVtYLbC1P8sv942PVypLKSpump",
+    "spaet": true,
+    "t": 1796072411.868515
+   },
+   {
+    "mint": "J5NsMV2BPb9nPdguk4yJ7PW3kjwCyQ69FThBrGgRpump",
+    "spaet": true,
+    "t": 1796072452.7489185
    }
   ],
   "uebersicht": 1796070941.2865646
@@ -629,8 +628,8 @@
    "zeit": 1796050811.53725
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796022000000,
-   "zeit": 1796025850.514597
+   "t": 1796068800000,
+   "zeit": 1796072490.414124
   }
  },
  "status_nachricht": "1575110333385801839",
