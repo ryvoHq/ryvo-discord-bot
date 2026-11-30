@@ -389,22 +389,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1445,
+ "laeufe": 1446,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 227.34973812103271,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "62v75UoX6XQBUkdit8fAfdWsFd6xtSU6WHbgxZh4pump",
-    "name": "Jack",
-    "sol": 0.1594794739999999,
-    "spaet": false,
-    "symbol": "Jack",
-    "t": 1796008781.6308672
-   },
    {
     "dauer": 125.12372303009033,
     "ersteller_verkauft": false,
@@ -610,6 +599,33 @@
     "spaet": false,
     "symbol": "NVIDIA",
     "t": 1796012086.3550704
+   },
+   {
+    "dauer": 304.28901648521423,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CV1LiEiTekg4Dbrrofm4hGVuiNzTmA9jPMGcwi4apump",
+    "name": "inu taped wall",
+    "sol": -0.01643045500000008,
+    "spaet": false,
+    "symbol": "ITW",
+    "t": 1796012183.8535886
+   },
+   {
+    "mint": "EJosNVkAruLKKSofAmchVSCVu2kK35FLVcjV3stVpump",
+    "spaet": true,
+    "t": 1796012317.769013
+   },
+   {
+    "dauer": 115.14392971992493,
+    "ersteller_verkauft": false,
+    "kaeufer": 141,
+    "mint": "4VS8RFzQWw8T7FPGkAx9G2qbVjfT8dCU183QBCcPpump",
+    "name": "Tesla",
+    "sol": 84.09994493600001,
+    "spaet": false,
+    "symbol": "TESLA",
+    "t": 1796012377.139587
    }
   ],
   "uebersicht": 1796009645.6683767
