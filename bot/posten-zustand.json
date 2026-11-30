@@ -410,21 +410,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1552,
+ "laeufe": 1553,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "FzrxVjGX7QuywDh28BtFivYYK9rU1PhCpSyJrXQpump",
-    "spaet": true,
-    "t": 1796038109.6480448
-   },
-   {
-    "mint": "6Be232VF9KLVGEVdGdXZqpqZ5fEeCG1mSxVrrXJX3N9o",
-    "spaet": true,
-    "t": 1796038246.6776614
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -602,6 +592,22 @@
     "spaet": false,
     "symbol": "DOOYET",
     "t": 1796041545.928193
+   },
+   {
+    "dauer": 178.41044855117798,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "314xcVn79adtgngcbzFca4caA4bysDidAYFotdAdpump",
+    "name": "DOGE PAID",
+    "sol": 1.0385852520000003,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1796041676.5008652
+   },
+   {
+    "mint": "CjonBwprnHNrZSYt7MoLTr8tfmLiqcEmufGnN7c7pump",
+    "spaet": true,
+    "t": 1796041822.4154706
    }
   ],
   "uebersicht": 1796040419.6303828
