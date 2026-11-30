@@ -389,7 +389,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1460,
+ "laeufe": 1461,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -399,33 +399,6 @@
    1796015478.1213274
   ],
   "stunde": [
-   {
-    "mint": "5ZWWCJz2QNMYPFWXra3tCpxy3r4aTkP8jw75Aq49pump",
-    "spaet": true,
-    "t": 1796012563.6937377
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AusPWR78M2GqeLBrH9SaaCoZnNH28ijYdhR9pR1pump",
-    "name": "US bitcoin reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USBR",
-    "t": 1796012577.0870945
-   },
-   {
-    "dauer": 145.76890325546265,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7wzGujb6UFpApC1oMiQ5162Y1JuE2MH3MntLBDyupump",
-    "name": "to",
-    "sol": 0.17157711400000014,
-    "spaet": false,
-    "symbol": "vicki",
-    "t": 1796012613.4563367
-   },
    {
     "dauer": 1339.292815208435,
     "ersteller_verkauft": false,
@@ -735,6 +708,27 @@
     "spaet": false,
     "symbol": "FOMO",
     "t": 1796015875.5099525
+   },
+   {
+    "mint": "FgT5wY5fyhUVKXP6aAq8kPw7eA1mPMtHtaRs6poZpump",
+    "spaet": true,
+    "t": 1796016236.589842
+   },
+   {
+    "mint": "HFiXcVYpxH6QfAx6Ysd1YkrjGDWDHW4Rg7UuVDRSpump",
+    "spaet": true,
+    "t": 1796016367.2474957
+   },
+   {
+    "dauer": 73.46164894104004,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "8Q9iP6abETQdd7dWbPV9y5LDB7xhdoDXTrh7WtaSpump",
+    "name": "MAKE MAYHEM GREAT AGAIN",
+    "sol": 21.940871988999998,
+    "spaet": false,
+    "symbol": "WIN",
+    "t": 1796016405.7047806
    }
   ],
   "uebersicht": 1796013978.1973557
