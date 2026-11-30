@@ -371,10 +371,12 @@
  "lab_scan": "2026-11-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1390,
+ "laeufe": 1391,
  "lagebrief_stand": 1795966200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1795997172.1247413
+  ],
   "stunde": [
    {
     "mint": "14N2nf6GNQCDWhtQizjyp7FAovNZJrDEAKRwbhVXpump",
@@ -568,6 +570,44 @@
     "mint": "3Kpqta9YZF7voUffopZ1CoJh9FZBRGrVWWVoHxLnpump",
     "spaet": true,
     "t": 1795996552.472267
+   },
+   {
+    "dauer": 246.58648586273193,
+    "ersteller_verkauft": true,
+    "kaeufer": 416,
+    "mint": "GSiRurmtgvq1jW2RzouAqoYkBecoEfJCgmpjf44Kpump",
+    "name": "USAID",
+    "sol": 92.82261216199993,
+    "spaet": false,
+    "symbol": "USAID",
+    "t": 1795997032.7532115
+   },
+   {
+    "dauer": 0.00021314620971679688,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+    "name": "MoonWojak",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "MoonJak",
+    "t": 1795997058.387097
+   },
+   {
+    "dauer": 219.75501894950867,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "Eu3QRqTcca5HmwJWcK9Fc7ArZdhEtcwY24hk7p5Hpump",
+    "name": "PIKAMOON",
+    "sol": 0.4992077090000002,
+    "spaet": false,
+    "symbol": "PIKAMOON",
+    "t": 1795997062.4662056
+   },
+   {
+    "mint": "BiiqUAVhCL43SHC22s3YqFTZmYVGy8JrwyUpzQF2pump",
+    "spaet": true,
+    "t": 1795997085.4015276
    }
   ],
   "uebersicht": 1795994419.8025713
