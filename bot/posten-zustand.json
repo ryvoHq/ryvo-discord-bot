@@ -398,23 +398,14 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1499,
+ "laeufe": 1500,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
-   1796026751.5016873
+   1796026751.5016873,
+   1796027351.4501615
   ],
   "stunde": [
-   {
-    "mint": "AHSwjYzJjqVYrmE2qzQMNDyxfjmkS4UVpPA933dapump",
-    "spaet": true,
-    "t": 1796023620.281361
-   },
-   {
-    "mint": "4CcypwwpjtszXWBRG2VHNcXbs4Hro7ySKNAMqBoqpump",
-    "spaet": true,
-    "t": 1796023689.0506468
-   },
    {
     "dauer": 238.91137623786926,
     "ersteller_verkauft": false,
@@ -613,6 +604,39 @@
     "mint": "BGEXK8k5JJcQP4WpkpETD1pT9V7cSZBWiureaHWopump",
     "spaet": true,
     "t": 1796026967.3623245
+   },
+   {
+    "dauer": 400.83513164520264,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "J24hDj3yqRig7tzZpYfzhtERFApVoZErKguDVGu9pump",
+    "name": "Light Titty Cat",
+    "sol": 0.06489605200000012,
+    "spaet": false,
+    "symbol": "LTC",
+    "t": 1796027057.0666547
+   },
+   {
+    "dauer": 115.21134448051453,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "2UUyJ44tB6ZDdHhPdvxuVLxwWrz34XmzuADyyFLUpump",
+    "name": "VENOM",
+    "sol": 1.2017332390000002,
+    "spaet": false,
+    "symbol": "MAYHEM",
+    "t": 1796027062.0314336
+   },
+   {
+    "dauer": 446.75108313560486,
+    "ersteller_verkauft": true,
+    "kaeufer": 293,
+    "mint": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+    "name": "AI BUBBLE",
+    "sol": 76.26387214300003,
+    "spaet": false,
+    "symbol": "BUBBLE",
+    "t": 1796027336.9380822
    }
   ],
   "uebersicht": 1796024909.7340367
