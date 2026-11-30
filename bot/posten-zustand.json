@@ -444,16 +444,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1611,
+ "laeufe": 1612,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "2VvXCY8Hhsm4ZBDKWWRzFWVouLCij5dLkY8xEcwMq6yE",
-    "spaet": true,
-    "t": 1796054607.9685369
-   },
    {
     "mint": "7LY5hYiSMm72vwXcEbMvtYvcu9NFuocshP54pm7jpump",
     "spaet": true,
@@ -641,6 +636,28 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796058051.4011931
+   },
+   {
+    "dauer": 0.00042700767517089844,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "JBgf9LC7B5eQseEdJ8R5Be1366awCrNCu3wkkdNTpump",
+    "name": "Fortnite Inu",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "FI",
+    "t": 1796058226.694244
+   },
+   {
+    "dauer": 437.6709487438202,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "DvenQdb7TNC69GX7g8XKR7uqyzoeV14KjXjqTCypump",
+    "name": "FROG LOL",
+    "sol": 1.0697745159999998,
+    "spaet": false,
+    "symbol": "FLOL",
+    "t": 1796058396.433872
    }
   ],
   "uebersicht": 1796055660.0327156
