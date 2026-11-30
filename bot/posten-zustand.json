@@ -398,29 +398,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1515,
+ "laeufe": 1516,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
    1796030992.7346969
   ],
   "stunde": [
-   {
-    "dauer": 196.79224300384521,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "shUMmKQ4Ym7K7zzZpPJV5fHp2P7R16QngTqma9gpump",
-    "name": "The last coin",
-    "sol": 0.14313389300000035,
-    "spaet": false,
-    "symbol": "Coin",
-    "t": 1796027756.868188
-   },
-   {
-    "mint": "GC8hobjNy2QUqJKSCZanpk7Wqagbmz95ocfPkfXFpump",
-    "spaet": true,
-    "t": 1796028032.3996527
-   },
    {
     "dauer": 15.584885835647583,
     "ersteller_verkauft": false,
@@ -534,6 +518,22 @@
     "spaet": false,
     "symbol": "USA1",
     "t": 1796030835.1519961
+   },
+   {
+    "mint": "9NST85hhu1Uma6F34253zEyAnGVYGYtLxfLGTnrcpump",
+    "spaet": true,
+    "t": 1796031431.864337
+   },
+   {
+    "dauer": 93.32954668998718,
+    "ersteller_verkauft": false,
+    "kaeufer": 188,
+    "mint": "FHKVknpf1mjfiNPreKw7XT7dQpfYmFAeFkTj5f5bpump",
+    "name": "FLOAT",
+    "sol": 85.23537682499989,
+    "spaet": false,
+    "symbol": "FLOAT",
+    "t": 1796031578.8551223
    }
   ],
   "uebersicht": 1796029492.486399
