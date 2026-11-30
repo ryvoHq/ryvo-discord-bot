@@ -444,35 +444,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1621,
+ "laeufe": 1622,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796059367.017218
   ],
   "stunde": [
-   {
-    "dauer": 3.5476772785186768,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "FsXksXceHV1f6icsbnykvMu4ZHnkevrEgFtYieLcpump",
-    "name": "LETS GO ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LETS GO ",
-    "t": 1796057445.0905519
-   },
-   {
-    "dauer": 108.50285243988037,
-    "ersteller_verkauft": true,
-    "kaeufer": 162,
-    "mint": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
-    "name": "PUMP",
-    "sol": 50.42814698699999,
-    "spaet": false,
-    "symbol": "PUMP",
-    "t": 1796057493.8178284
-   },
    {
     "mint": "9aLu6gB5iAW2xkbrGfRJUDDuN3ujhmcpa3vATfHhpump",
     "spaet": true,
@@ -676,6 +654,33 @@
     "spaet": false,
     "symbol": "hlp ",
     "t": 1796060559.240713
+   },
+   {
+    "dauer": 40.0920524597168,
+    "ersteller_verkauft": false,
+    "kaeufer": 100,
+    "mint": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+    "name": "Beni",
+    "sol": 65.87371751199998,
+    "spaet": false,
+    "symbol": "BENI",
+    "t": 1796061110.1848364
+   },
+   {
+    "mint": "EURnbz1wNDQJnZrmwcmq4u93Y1YpatgQQGJapUFApump",
+    "spaet": true,
+    "t": 1796061143.8894722
+   },
+   {
+    "dauer": 0.0007157325744628906,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+    "name": "COOKED",
+    "sol": 85.00535906100001,
+    "spaet": false,
+    "symbol": "COOKED",
+    "t": 1796061163.573595
    }
   ],
   "uebersicht": 1796059967.001963
