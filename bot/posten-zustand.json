@@ -427,26 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1574,
+ "laeufe": 1575,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump",
-    "spaet": true,
-    "t": 1796044312.2669828
-   },
-   {
-    "mint": "FnHoZV5RaHwfBy4x7bYV63uPBavbZKyjkT82mUfGpump",
-    "spaet": true,
-    "t": 1796044314.3723073
-   },
-   {
-    "mint": "HMU2sMakozBgRhvrXzmEH3R3TGC1xCvmKXrxdhrfpump",
-    "spaet": true,
-    "t": 1796044408.9625812
-   },
    {
     "mint": "Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k",
     "spaet": true,
@@ -670,6 +655,17 @@
     "spaet": false,
     "symbol": "INFINITE",
     "t": 1796047466.6977282
+   },
+   {
+    "dauer": 0.0019049644470214844,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "wHGvE1yt2j4H633JKHYram51KhMtQNnbeSL5qDnpump",
+    "name": "MEOW DAY",
+    "sol": 85.005359065,
+    "spaet": false,
+    "symbol": "MEOWDAY",
+    "t": 1796048060.3509405
    }
   ],
   "uebersicht": 1796044710.2433355
