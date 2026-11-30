@@ -410,16 +410,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1551,
+ "laeufe": 1552,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6oTZcbBQMP7a2PCDGzstUjgwQ6U1QCH672xSra6xpump",
-    "spaet": true,
-    "t": 1796037834.275085
-   },
    {
     "mint": "FzrxVjGX7QuywDh28BtFivYYK9rU1PhCpSyJrXQpump",
     "spaet": true,
@@ -580,6 +575,33 @@
     "spaet": false,
     "symbol": "$GOAT",
     "t": 1796041058.839226
+   },
+   {
+    "mint": "8EtoVEXqVaTefstSaYN5PNhh6mqCWkBTTDy7SaZ5pump",
+    "spaet": true,
+    "t": 1796041404.7651687
+   },
+   {
+    "dauer": 101.60815596580505,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "EJzKnVKP2WFVL85wVGpJ94gpKxwPrCe2NKMKzdhNpump",
+    "name": "Weird Cat",
+    "sol": 1.2512603249999996,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1796041510.952995
+   },
+   {
+    "dauer": 50.63793659210205,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "BsQkZEpCh11tXGdQwzc5ruyGbArw2rBdQKLCr2wjpump",
+    "name": "Doomed Yeti",
+    "sol": 2.531550403999999,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1796041545.928193
    }
   ],
   "uebersicht": 1796040419.6303828
