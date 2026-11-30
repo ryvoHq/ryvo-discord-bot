@@ -410,44 +410,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1531,
+ "laeufe": 1532,
  "lagebrief_stand": 1796009400,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796036177.8591347
+  ],
   "stunde": [
-   {
-    "dauer": 622.1345648765564,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "3BKtAAAvPHCBF2SXtRJ9pnFgz6pNRVXnMEdGFA4Vpump",
-    "name": "TOONE",
-    "sol": 0.05193676100000037,
-    "spaet": false,
-    "symbol": "TOONE",
-    "t": 1796032447.7981641
-   },
-   {
-    "dauer": 385.81839084625244,
-    "ersteller_verkauft": false,
-    "kaeufer": 139,
-    "mint": "7WfR7epgZCbeeSfQ3Tw3Mm48QBNBb1vFAxA1D1fcpump",
-    "name": "GTA 6 Intel",
-    "sol": 85.00535911699995,
-    "spaet": false,
-    "symbol": "GTA 6",
-    "t": 1796032509.0334907
-   },
-   {
-    "dauer": 180.17466831207275,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "B68Eg5Ew6U33B7nC7jTfjNoQtsqmiebh27tDsDGSpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796032545.8479974
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -521,6 +490,17 @@
     "mint": "5epuoxYBYLHLBuoBXrQUmFAvUqQjiF4jEaYk4F5cpump",
     "spaet": true,
     "t": 1796035813.7531915
+   },
+   {
+    "dauer": 1146.677214384079,
+    "ersteller_verkauft": false,
+    "kaeufer": 502,
+    "mint": "9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump",
+    "name": "Smug",
+    "sol": 85.12385286799962,
+    "spaet": false,
+    "symbol": "Smug",
+    "t": 1796036170.730798
    }
   ],
   "uebersicht": 1796033133.8012116
