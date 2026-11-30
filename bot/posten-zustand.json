@@ -427,22 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1567,
+ "laeufe": 1568,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 301.5908935070038,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "9JfdU8tkvFCqpBmoYAXY5yisfKMyb2tVygunSN3ypump",
-    "name": "ELON PUMPSK",
-    "sol": -0.07965697800000036,
-    "spaet": false,
-    "symbol": "$PUMPSK",
-    "t": 1796042435.7647054
-   },
    {
     "mint": "6goz7G1YtT1mbAshMwfN9hUWJeGP8H2pepvnSuDcpump",
     "spaet": true,
@@ -624,6 +613,22 @@
     "mint": "5UZSw9aqh623kKKwceojg6V774y4i8f2XgATEzNYpump",
     "spaet": true,
     "t": 1796045820.3434212
+   },
+   {
+    "dauer": 29.519664764404297,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6DjRdoNSDjT7U18hZ5yHcQwMzSsUqQwbrKNUT6jUpump",
+    "name": "Blade of Bitcoin",
+    "sol": 85.00535907399998,
+    "spaet": false,
+    "symbol": "Blade",
+    "t": 1796045917.6856937
+   },
+   {
+    "mint": "mDtXU4nSKFmgVfrZvZMXxKa8zcGKV9fJzNHzaR5pump",
+    "spaet": true,
+    "t": 1796046019.588869
    }
   ],
   "uebersicht": 1796044710.2433355
