@@ -456,7 +456,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1649,
+ "laeufe": 1650,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
@@ -606,6 +606,17 @@
     "mint": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
     "spaet": true,
     "t": 1796068535.7730277
+   },
+   {
+    "dauer": 95.44771218299866,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "GEcH2TcGkcPojBEUBdFvcdUZMgwZ5a6zSZCB5hdSpump",
+    "name": "Solana Queen",
+    "sol": 2.49749248,
+    "spaet": false,
+    "symbol": "$Queen",
+    "t": 1796068724.582481
    }
   ],
   "uebersicht": 1796067296.1033924
@@ -626,8 +637,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1795989600000,
-   "zeit": 1795993219.270768
+   "t": 1796065200000,
+   "zeit": 1796068839.4174323
   },
   "fvg:ETH": {
    "t": 1795989600000,
