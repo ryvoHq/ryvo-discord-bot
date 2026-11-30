@@ -463,16 +463,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1687,
+ "laeufe": 1688,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8vmCwfKy1AF7fkCzPMf7DoP2jiM7YDDk7zgG1FhXpump",
-    "spaet": true,
-    "t": 1796075605.3911145
-   },
    {
     "dauer": 221.85579204559326,
     "ersteller_verkauft": true,
@@ -578,6 +573,28 @@
     "mint": "AztvZYPB86X9wVHmMpqiwfgFyHX9VXj8y8UcSmnFJ2HL",
     "spaet": true,
     "t": 1796079089.6090086
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+    "name": "Winston",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Winston",
+    "t": 1796079197.82594
+   },
+   {
+    "dauer": 296.89028573036194,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "AFcz15sB6ME46A3p2bo1NTDDn7j7QYjDWYVBun61pump",
+    "name": "pegu",
+    "sol": -1.0503529799999993,
+    "spaet": false,
+    "symbol": "Pegu",
+    "t": 1796079334.7352045
    }
   ],
   "uebersicht": 1796078892.0647802
