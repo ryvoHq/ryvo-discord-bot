@@ -371,7 +371,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1401,
+ "laeufe": 1402,
  "lagebrief_stand": 1795966200,
  "meme": {
   "sofort": [
@@ -381,21 +381,6 @@
    1795998713.7465177
   ],
   "stunde": [
-   {
-    "mint": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
-    "spaet": true,
-    "t": 1795996357.4388106
-   },
-   {
-    "mint": "9BADLCimdmPqKPHbTrpsrkJsvNTSpppNbTSB2smgpump",
-    "spaet": true,
-    "t": 1795996488.1745698
-   },
-   {
-    "mint": "3Kpqta9YZF7voUffopZ1CoJh9FZBRGrVWWVoHxLnpump",
-    "spaet": true,
-    "t": 1795996552.472267
-   },
    {
     "dauer": 246.58648586273193,
     "ersteller_verkauft": true,
@@ -649,6 +634,33 @@
     "mint": "3tbiPxz4ZruCbohw4SZ1L7wqUzRZV14bmHeao2roLLaC",
     "spaet": true,
     "t": 1795999831.4366236
+   },
+   {
+    "mint": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+    "spaet": true,
+    "t": 1796000019.734972
+   },
+   {
+    "dauer": 300.82108521461487,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "2319hfZoyk1Hp1g1ewYiUJe4w7owatNFx5THFbRwpump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.05830990500000007,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1796000087.1064584
+   },
+   {
+    "dauer": 192.09188985824585,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "6WUG7ktFYBxtsnptwK7yVvN6nu36aM7Zy1JQCAq3pump",
+    "name": "SATINU",
+    "sol": 0.2906618960000001,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796000132.0174127
    }
   ],
   "uebersicht": 1795998713.7465177
