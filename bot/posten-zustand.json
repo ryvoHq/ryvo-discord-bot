@@ -389,7 +389,7 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1478,
+ "laeufe": 1479,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
@@ -398,39 +398,6 @@
    1796020355.418907
   ],
   "stunde": [
-   {
-    "dauer": 413.92098665237427,
-    "ersteller_verkauft": false,
-    "kaeufer": 42,
-    "mint": "Fmd4gwcaDpvKsRVo7Bt34QAagrbhgQrbVQ5ar5B7pump",
-    "name": "φάκαφ",
-    "sol": 0.6873689179999991,
-    "spaet": false,
-    "symbol": "FCK",
-    "t": 1796017773.4612498
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "62dBdXhX3PZD6H3Pm9u4zCCrFVYbKBtFmUjcJDjGpump",
-    "name": "BullishCat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BULLISHCAT",
-    "t": 1796017867.1039844
-   },
-   {
-    "dauer": 77.51474070549011,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "66RLybwQRQpuUYyLwJaQNptkbRrmVPVZzc4fWMtRpump",
-    "name": "Peeps",
-    "sol": 2.5807381160000005,
-    "spaet": false,
-    "symbol": "WETH",
-    "t": 1796017925.8541741
-   },
    {
     "dauer": 214.39482402801514,
     "ersteller_verkauft": true,
@@ -712,6 +679,22 @@
     "spaet": false,
     "symbol": "cap",
     "t": 1796021055.6568184
+   },
+   {
+    "dauer": 1178.5114920139313,
+    "ersteller_verkauft": false,
+    "kaeufer": 169,
+    "mint": "DvjG4PAfbWUG4rWSYADTsTGnifNap48S8G3LgzAqpump",
+    "name": "Cash Inu",
+    "sol": 85.00535935800004,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1796021526.7083292
+   },
+   {
+    "mint": "DxEY9HSRoscQGNeXS48e1xXqWRy9taWYVHiiR33wpump",
+    "spaet": true,
+    "t": 1796021530.0032692
    }
   ],
   "uebersicht": 1796021255.5320992
