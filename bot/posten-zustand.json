@@ -463,27 +463,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1684,
+ "laeufe": 1685,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 118.05110955238342,
-    "ersteller_verkauft": true,
-    "kaeufer": 156,
-    "mint": "GUnbinjQakGusPYFTmiPE9gWwqPDAjr8uXzuuhUDpump",
-    "name": "DEBTCOIN",
-    "sol": 81.30900389799996,
-    "spaet": false,
-    "symbol": "DTC",
-    "t": 1796074833.8571768
-   },
-   {
-    "mint": "ExHYD7QfYysXbZgRoEwb4qNu7q3spgGayoCyjSgQpump",
-    "spaet": true,
-    "t": 1796074845.4706447
-   },
    {
     "dauer": 92.44189476966858,
     "ersteller_verkauft": true,
@@ -628,6 +612,11 @@
     "spaet": false,
     "symbol": "MOG",
     "t": 1796078137.9560237
+   },
+   {
+    "mint": "3j5Gxk12DjhVSxbZsiWbuAAMFx43DkXwSTYeo62CVorn",
+    "spaet": true,
+    "t": 1796078414.5443366
    }
   ],
   "uebersicht": 1796075241.9272873
