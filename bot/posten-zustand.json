@@ -389,13 +389,14 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1456,
+ "laeufe": 1457,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
    1796013021.154045,
    1796014578.03003,
-   1796015178.065056
+   1796015178.065056,
+   1796015478.1213274
   ],
   "stunde": [
    {
@@ -679,6 +680,55 @@
     "spaet": false,
     "symbol": "LEIF",
     "t": 1796015107.4173665
+   },
+   {
+    "dauer": 2022.8819720745087,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "D49BvXoCtkkKdR6EpWEdqJS8kLsBBRfjDeFiunzWpump",
+    "name": "MichaelJacksom",
+    "sol": 0.16140689600000055,
+    "spaet": false,
+    "symbol": "jackson5",
+    "t": 1796015207.702016
+   },
+   {
+    "mint": "DAG2XMXweyBMpLwxusXHYEBNz1gnUAJzpYGKjUPqpump",
+    "spaet": true,
+    "t": 1796015258.204619
+   },
+   {
+    "dauer": 1504.2503626346588,
+    "ersteller_verkauft": true,
+    "kaeufer": 534,
+    "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+    "name": "Rubber Duck",
+    "sol": 81.26994635899985,
+    "spaet": false,
+    "symbol": "DUCK",
+    "t": 1796015324.5568504
+   },
+   {
+    "dauer": 110.54263424873352,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "GZhjvV6qh4LiB1GgCAoxTKDvHqu26gLvG5QuwsJapump",
+    "name": "BREAD CAT",
+    "sol": 4.653899955999998,
+    "spaet": false,
+    "symbol": "$BREAD",
+    "t": 1796015394.7672791
+   },
+   {
+    "dauer": 274.48868441581726,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "DQ9hzAmHhCdv6bydRgQL4tcWECLRBTAM3venUAPKpump",
+    "name": "PHUNK",
+    "sol": 0.266160478,
+    "spaet": false,
+    "symbol": "PNK",
+    "t": 1796015451.6002843
    }
   ],
   "uebersicht": 1796013978.1973557
