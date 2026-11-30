@@ -456,18 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1652,
+ "laeufe": 1653,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796069440.8100247
   ],
   "stunde": [
-   {
-    "mint": "EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3",
-    "spaet": true,
-    "t": 1796065957.399413
-   },
    {
     "dauer": 463.4597964286804,
     "ersteller_verkauft": false,
@@ -638,6 +633,22 @@
     "spaet": false,
     "symbol": "WINSTON",
     "t": 1796069436.1914258
+   },
+   {
+    "mint": "9qX1yYAccrLZPW7mtSTaecBgE3gyEQvyH1itvZQwpump",
+    "spaet": true,
+    "t": 1796069695.4224932
+   },
+   {
+    "dauer": 0.00662994384765625,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+    "name": "Derp Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796069699.9418821
    }
   ],
   "uebersicht": 1796067296.1033924
