@@ -389,24 +389,14 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1453,
+ "laeufe": 1454,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [
-   1796013021.154045
+   1796013021.154045,
+   1796014578.03003
   ],
   "stunde": [
-   {
-    "dauer": 96.33268213272095,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "C8SPgTDdiWGRXmgUv55bGTTRAqJLjp84C8T8BRmXpump",
-    "name": "Megan Fox",
-    "sol": 0.447102029,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1796010769.90351
-   },
    {
     "mint": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
     "spaet": true,
@@ -605,6 +595,22 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1796014275.013779
+   },
+   {
+    "dauer": 593.5653114318848,
+    "ersteller_verkauft": false,
+    "kaeufer": 328,
+    "mint": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+    "name": "Bear In Bear",
+    "sol": 78.92133704800001,
+    "spaet": false,
+    "symbol": "BIB",
+    "t": 1796014287.059027
+   },
+   {
+    "mint": "6qHYXXB1UnbcF688FSivzue2AJ3SvFJn3GCHWmQDpump",
+    "spaet": true,
+    "t": 1796014478.0469284
    }
   ],
   "uebersicht": 1796013978.1973557
