@@ -463,29 +463,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1678,
+ "laeufe": 1679,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796073991.4714842
   ],
   "stunde": [
-   {
-    "mint": "AunDPSMgpRHKCqi1iQXHiHtAjgSZ7sEQz1nrLJAzpump",
-    "spaet": true,
-    "t": 1796073418.9581661
-   },
-   {
-    "dauer": 220.47745490074158,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "EAHury5fwMqKDzq9bcf8hYQoVvf4th2CwPg7RxEHpump",
-    "name": "PQC Wallet",
-    "sol": 0.0019144170000001594,
-    "spaet": false,
-    "symbol": "PQCWALLET",
-    "t": 1796073438.7239227
-   },
    {
     "dauer": 575.5821335315704,
     "ersteller_verkauft": true,
@@ -673,6 +657,27 @@
     "mint": "4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump",
     "spaet": true,
     "t": 1796076492.929225
+   },
+   {
+    "mint": "J7CKQucXL6yeocx6bewYb4VKBibjPDoHKXLcAWiPjSDx",
+    "spaet": true,
+    "t": 1796076809.2337713
+   },
+   {
+    "mint": "GxoB2JYn3k9B46z9SEYaD8m9cYwEuHbWAKjUGdtbpump",
+    "spaet": true,
+    "t": 1796076809.5122187
+   },
+   {
+    "dauer": 0.0019426345825195312,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+    "name": "Infinite Llama",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "ILLAMA",
+    "t": 1796076852.999508
    }
   ],
   "uebersicht": 1796075241.9272873
