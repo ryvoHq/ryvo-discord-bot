@@ -427,16 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1581,
+ "laeufe": 1582,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "mDtXU4nSKFmgVfrZvZMXxKa8zcGKV9fJzNHzaR5pump",
-    "spaet": true,
-    "t": 1796046019.588869
-   },
    {
     "dauer": 2855.8473088741302,
     "ersteller_verkauft": true,
@@ -601,6 +596,17 @@
     "mint": "FbSSYYvCi6p3nSfWV3aB3XiaB9niKBL5GA5rXPpqpump",
     "spaet": true,
     "t": 1796049467.1560295
+   },
+   {
+    "dauer": 0.0022780895233154297,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "ckBHNWPaobDmTV99G3ntR3f258g5m9Lr2Lin9mxpump",
+    "name": "JAM CAT",
+    "sol": 85.005359066,
+    "spaet": false,
+    "symbol": "JAMCAT",
+    "t": 1796049846.6148014
    }
   ],
   "uebersicht": 1796048367.8125374
@@ -614,7 +620,7 @@
   "SOL": 1795791003.9843273,
   "TRUMP": 1795842503.0793285,
   "XRP": 1795791003.9843273,
-  "xyz:NVDA": 1796032536.4715006,
+  "xyz:NVDA": 1796049915.3018303,
   "xyz:SILVER": 1795757465.3953183,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
