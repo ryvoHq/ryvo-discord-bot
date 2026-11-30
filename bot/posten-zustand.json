@@ -456,26 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1651,
+ "laeufe": 1652,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796069440.8100247
+  ],
   "stunde": [
-   {
-    "mint": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
-    "spaet": true,
-    "t": 1796065610.4170973
-   },
-   {
-    "mint": "CAzWeAB3YYPiqDwMxvsqU7hzH5tLnEjDBuVw9ocPpump",
-    "spaet": true,
-    "t": 1796065806.7950203
-   },
-   {
-    "mint": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
-    "spaet": true,
-    "t": 1796065817.5102034
-   },
    {
     "mint": "EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3",
     "spaet": true,
@@ -618,6 +605,39 @@
     "spaet": false,
     "symbol": "GTA VI PC",
     "t": 1796069084.0858824
+   },
+   {
+    "dauer": 97.94630336761475,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4CArkRUEaYYneT441mSdunxuoXhV4uL5wvLXtLeKpump",
+    "name": "Suits",
+    "sol": 0.851150622999999,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796069244.2651935
+   },
+   {
+    "dauer": 61.42095351219177,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "Hz3scvmiUyZer3eMCuSW7X1e5sBd4RiPdLbdJ98Epump",
+    "name": "Soljack",
+    "sol": 1.2015106260000001,
+    "spaet": false,
+    "symbol": "$SLJK",
+    "t": 1796069334.3248398
+   },
+   {
+    "dauer": 562.5730357170105,
+    "ersteller_verkauft": false,
+    "kaeufer": 672,
+    "mint": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+    "name": "Winston",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WINSTON",
+    "t": 1796069436.1914258
    }
   ],
   "uebersicht": 1796067296.1033924
