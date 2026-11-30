@@ -456,18 +456,13 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1676,
+ "laeufe": 1677,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796073991.4714842
   ],
   "stunde": [
-   {
-    "mint": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
-    "spaet": true,
-    "t": 1796072821.8534982
-   },
    {
     "mint": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
     "spaet": true,
@@ -676,6 +671,17 @@
     "spaet": false,
     "symbol": "TEST",
     "t": 1796076072.688057
+   },
+   {
+    "dauer": 156.59857082366943,
+    "ersteller_verkauft": false,
+    "kaeufer": 316,
+    "mint": "5wC7BNGHnbCti6grvUy2BFqoS1yjBEkRQ6VgQp5LKpmr",
+    "name": "Slopaganda",
+    "sol": 35.03622482099998,
+    "spaet": false,
+    "symbol": "Slopaganda",
+    "t": 1796076401.986588
    }
   ],
   "uebersicht": 1796075241.9272873
