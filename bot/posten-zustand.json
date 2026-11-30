@@ -4,7 +4,7 @@
  "chart_tag": "2026-11-30",
  "ebenen_krypto": "2026-11-30",
  "ebenen_trad": "2026-11-30",
- "ezb_tag": "2026-11-27",
+ "ezb_tag": "2026-11-30",
  "gesehen": [
   "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets",
   "https://www.businesstimes.com.sg/opinion-features/diesel-prices-are-thing-watch-signs-hidden-inflation",
@@ -427,27 +427,11 @@
  "lab_scan": "2026-11-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 1584,
+ "laeufe": 1585,
  "lagebrief_stand": 1796009400,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 211.4094135761261,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "9sMSZuVKfzXYG5NoA2fPF5SE1FAXaSmxozuqMoDqpump",
-    "name": "Wazzup",
-    "sol": 0.9907966019999999,
-    "spaet": false,
-    "symbol": " Cats ",
-    "t": 1796046958.0225346
-   },
-   {
-    "mint": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
-    "spaet": true,
-    "t": 1796047107.170493
-   },
    {
     "mint": "F2c5FCf7V6bDo3syRrgPYo2D6PX52s6HZBfigXmgpump",
     "spaet": true,
@@ -618,6 +602,17 @@
     "mint": "MJJSRyjnJN9dnude8ptJQve25jYHRyUKiZ8pv4upump",
     "spaet": true,
     "t": 1796050496.5968535
+   },
+   {
+    "dauer": 201.58145332336426,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "8aM2SdM6eQV1PuRvv2cUmUzTNvQfLy3kBQgQsy6Vpump",
+    "name": "Screaming Vandal",
+    "sol": -0.071409688,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796050687.0483308
    }
   ],
   "uebersicht": 1796048367.8125374
@@ -662,8 +657,8 @@
    "zeit": 1795993219.270768
   },
   "smt:BTC:ETH": {
-   "t": 1796007600000,
-   "zeit": 1796011220.2474055
+   "t": 1796047200000,
+   "zeit": 1796050811.53725
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796022000000,
