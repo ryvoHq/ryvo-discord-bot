@@ -511,18 +511,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1846,
+ "laeufe": 1847,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796122618.3440409
   ],
   "stunde": [
-   {
-    "mint": "7P3bEJZvrBRzDpM7Ddf8xByMKfYREYHQ9nX9wrxApump",
-    "spaet": true,
-    "t": 1796119683.364597
-   },
    {
     "mint": "Gsex8ZfMSyseJ8Yex8ub29YZoT4qvNgkFanrMtuTpump",
     "spaet": true,
@@ -598,6 +593,17 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796122914.10534
+   },
+   {
+    "dauer": 235.58634185791016,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "DGdkbtBKiPyiBSAokVvScjMZRCnRb44e8ZhGMvhupump",
+    "name": "Green Santa",
+    "sol": 0.20887893300000018,
+    "spaet": false,
+    "symbol": "GSANTA",
+    "t": 1796123542.075455
    }
   ],
   "uebersicht": 1796120820.4252458
