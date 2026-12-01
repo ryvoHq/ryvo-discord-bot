@@ -500,38 +500,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1807,
+ "laeufe": 1808,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 370.25209498405457,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "JFkG36gcFitGrmT9kfaK7954WHZoAd2B76TTJLEpump",
-    "name": "Minecraft > Terraria",
-    "sol": 0.10080771699999966,
-    "spaet": false,
-    "symbol": "M>T",
-    "t": 1796108860.6386838
-   },
-   {
-    "dauer": 138.70069885253906,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "aWFBv8R63rKxiP7tG5cGUAaRpGBVt7ZCa1CvYzYpump",
-    "name": "The Toad Cat",
-    "sol": 0.4203994339999999,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1796108964.8967998
-   },
-   {
-    "mint": "J2XHSfXGGxCH33HQsY4iSWniQCQombq2iUKoebZRpump",
-    "spaet": true,
-    "t": 1796109023.5831072
-   },
    {
     "mint": "FKNF3rB8Wmr2pPoxQmEzBwDsyF5Z2nxRqf74VPcPpump",
     "spaet": true,
@@ -720,9 +693,25 @@
     "mint": "Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8",
     "spaet": true,
     "t": 1796112412.2102349
+   },
+   {
+    "mint": "5zmpk3WsgScm4DDjxaYxDFTwZkzTdTxTmZAFjaWJpump",
+    "spaet": true,
+    "t": 1796112586.2365518
+   },
+   {
+    "dauer": 80.32462763786316,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5oV5ruRP1voP9MPHmBMgNbqhXb4JHpXtsH1hTA3Apump",
+    "name": "Fighters",
+    "sol": 0.20627369000000015,
+    "spaet": false,
+    "symbol": "Fighters",
+    "t": 1796112705.3763814
    }
   ],
-  "uebersicht": 1796109069.3337712
+  "uebersicht": 1796112712.3853536
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
