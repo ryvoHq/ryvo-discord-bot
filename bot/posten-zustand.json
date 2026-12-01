@@ -511,46 +511,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1837,
+ "laeufe": 1838,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796119107.7833242
   ],
   "stunde": [
-   {
-    "dauer": 118.35761284828186,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "GCzLCqoGRWdezq94RE5LkCiyrytbztAdLyL33X1Kpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796117274.0641172
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "X5brGBfAPinrN32k8bF4sFfoBMi9ZXYKUrRXs33pump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1796117386.4646342
-   },
-   {
-    "dauer": 52.98133420944214,
-    "ersteller_verkauft": false,
-    "kaeufer": 93,
-    "mint": "AFa2AgSxdGSvQkpNEA3P6YuDJsdS33KuPkSQUaUYpump",
-    "name": "Kitty",
-    "sol": 85.00535917100004,
-    "spaet": false,
-    "symbol": "Kitty",
-    "t": 1796117398.8035192
-   },
    {
     "dauer": 621.4308495521545,
     "ersteller_verkauft": true,
@@ -652,6 +619,22 @@
     "mint": "7P3bEJZvrBRzDpM7Ddf8xByMKfYREYHQ9nX9wrxApump",
     "spaet": true,
     "t": 1796119683.364597
+   },
+   {
+    "mint": "Gsex8ZfMSyseJ8Yex8ub29YZoT4qvNgkFanrMtuTpump",
+    "spaet": true,
+    "t": 1796120976.1010098
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YwnxyZWWoS4e5QVu7tjBtPJ67MH1k4oSFLeBJ7jpump",
+    "name": "City of Miramar Community Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCC",
+    "t": 1796120987.2632966
    }
   ],
   "uebersicht": 1796120820.4252458
