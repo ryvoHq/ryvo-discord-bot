@@ -500,7 +500,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1797,
+ "laeufe": 1798,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -508,27 +508,6 @@
    1796107225.4229455
   ],
   "stunde": [
-   {
-    "mint": "AKYxCgsaYduvr4vYtSeSFaTYu9Qg49BgHPnJ1G9Gpump",
-    "spaet": true,
-    "t": 1796106110.1882792
-   },
-   {
-    "mint": "F3qCmpj8pqzm5ymjTXRisn5ddzyebSxM7EYdaiG9pump",
-    "spaet": true,
-    "t": 1796106223.470897
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4HBzGFUY8UKwEoaE2Fh6w2aLsmNcAf9ohSqAyJtQpump",
-    "name": "VIDA",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VIDA",
-    "t": 1796106340.0859962
-   },
    {
     "dauer": 168.74999380111694,
     "ersteller_verkauft": false,
@@ -755,6 +734,55 @@
     "spaet": false,
     "symbol": "PORKI",
     "t": 1796109619.1905377
+   },
+   {
+    "dauer": 346.7739727497101,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "GBgTzm64NCU43DnE2aNVf3E2obeDQJ1wiLFKBfrRpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796109670.0251756
+   },
+   {
+    "dauer": 137.0523407459259,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "6mRAK2eWnwZbyGUGh7rEprmqubAC6idMsrjoTm8Qpump",
+    "name": "Sip coin",
+    "sol": 0.6456268349999995,
+    "spaet": false,
+    "symbol": "SIPS",
+    "t": 1796109818.6594212
+   },
+   {
+    "dauer": 83.76370882987976,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "9LhKm4BMC4JTakwWnmuUsCjoZC357ezQni3rG9Rvpump",
+    "name": "Lego",
+    "sol": 0.6410053390000001,
+    "spaet": false,
+    "symbol": "Lego",
+    "t": 1796109820.1134343
+   },
+   {
+    "dauer": 89.87686729431152,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BDAV6cChhM13SrpBGFse3xcJWn7RRRAf8SxVdzDbpump",
+    "name": "Green Breast",
+    "sol": 1.3666109840000011,
+    "spaet": false,
+    "symbol": "Green",
+    "t": 1796109926.681819
+   },
+   {
+    "mint": "5jE2B8wVZ1yb3ZCtmKJ5eZTZ8idmgFXaRoHkFLGgpump",
+    "spaet": true,
+    "t": 1796109938.0312448
    }
   ],
   "uebersicht": 1796109069.3337712
