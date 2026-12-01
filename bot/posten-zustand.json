@@ -536,44 +536,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1875,
+ "laeufe": 1876,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 591.3599894046783,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "G4MGWGoAx2yBSCZ74AXRxsHdwRh5XchwLhgdgzNtpump",
-    "name": "shakira",
-    "sol": 0.06659022899999983,
-    "spaet": false,
-    "symbol": "SOLANA",
-    "t": 1796128115.869624
-   },
-   {
-    "dauer": 529.2038326263428,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "E79PnZMfGqDYNWcvXJV3fPMJCtEBVGgvuK8yWRyipump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796128228.2003791
-   },
-   {
-    "dauer": 183.37237286567688,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8mM8iLoTGryBX3Ws3CzHEjPCm6N3ryBsqqtbK6Ftpump",
-    "name": "PORKI",
-    "sol": -0.06134487399999994,
-    "spaet": false,
-    "symbol": "PORKI",
-    "t": 1796128305.1414425
-   },
    {
     "dauer": 57.305416107177734,
     "ersteller_verkauft": true,
@@ -843,9 +810,47 @@
     "spaet": false,
     "symbol": "VIDA",
     "t": 1796131420.3153644
+   },
+   {
+    "dauer": 108.66822028160095,
+    "ersteller_verkauft": false,
+    "kaeufer": 558,
+    "mint": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+    "name": "Pepe",
+    "sol": 90.52080248499946,
+    "spaet": false,
+    "symbol": "페페",
+    "t": 1796131679.3849857
+   },
+   {
+    "mint": "A7wjZp7LnPZYb8APpFPoxxEa81G3terq6hsVvCVFpump",
+    "spaet": true,
+    "t": 1796131695.2923882
+   },
+   {
+    "dauer": 306.70706605911255,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "6FDBFS5PbSqwG595gixL1Tiu9oURGFrx1YSfudEBpump",
+    "name": "猫宝贝",
+    "sol": 0.015026266999998653,
+    "spaet": false,
+    "symbol": "猫宝贝",
+    "t": 1796131852.963666
+   },
+   {
+    "dauer": 1442.1568472385406,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Cf4FkvTnCttD1j8ACj21App4dotTQ4tSHQ6799PNpump",
+    "name": "Megans Fox",
+    "sol": 0.08687383400000001,
+    "spaet": false,
+    "symbol": "MFox",
+    "t": 1796131909.9104168
    }
   ],
-  "uebersicht": 1796128116.796185
+  "uebersicht": 1796131942.2616434
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
