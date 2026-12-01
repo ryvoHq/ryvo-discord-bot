@@ -525,7 +525,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1864,
+ "laeufe": 1865,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -533,17 +533,6 @@
    1796127517.4012482
   ],
   "stunde": [
-   {
-    "dauer": 204.30550479888916,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "F4XD3Zgckksn9SghA2d2eHrBPkzDXTyKRFutKtkWpump",
-    "name": "Groktimus",
-    "sol": 74.34066800200002,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1796124971.5490675
-   },
    {
     "dauer": 1088.185917854309,
     "ersteller_verkauft": false,
@@ -759,6 +748,22 @@
     "spaet": false,
     "symbol": "PORKI",
     "t": 1796128305.1414425
+   },
+   {
+    "dauer": 57.305416107177734,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "ENxn7zoE3uEhmQKSQhMzsBzNxptHzi7dkYpzTSRVpump",
+    "name": "Soljack",
+    "sol": 1.9504301159999997,
+    "spaet": false,
+    "symbol": "$SLJK",
+    "t": 1796128555.9030538
+   },
+   {
+    "mint": "CXZuZpaSSPDsKXrjbbmtNhdEBzrQrXYvhZ9ibW1SQk5",
+    "spaet": true,
+    "t": 1796128634.4800365
    }
   ],
   "uebersicht": 1796128116.796185
