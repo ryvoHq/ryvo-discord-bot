@@ -542,7 +542,7 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1919,
+ "laeufe": 1920,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
@@ -550,43 +550,6 @@
    1796142988.4069963
   ],
   "stunde": [
-   {
-    "mint": "EATc4Z9xxVm8zSZDeioifHMdqW4d9wkYTyJsm4vapump",
-    "spaet": true,
-    "t": 1796140631.1693006
-   },
-   {
-    "dauer": 1401.1128821372986,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "6Q1FRVLc2tR2tFhEkA7htEzaVS8p7uXMw53Dwnc9pump",
-    "name": "SpaceX",
-    "sol": 15.86139816,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1796140685.019303
-   },
-   {
-    "mint": "HXxgycxJuZHkicnkKYi6skMTGRFycCmMi2n8kCDtpump",
-    "spaet": true,
-    "t": 1796140695.4310322
-   },
-   {
-    "dauer": 500.110714673996,
-    "ersteller_verkauft": true,
-    "kaeufer": 94,
-    "mint": "8XrAFaTAtpwaMz1dTwKqXC4fXUJyWrY6gjwcXzdNpump",
-    "name": "Justice For Kota",
-    "sol": 82.21043520499997,
-    "spaet": false,
-    "symbol": "Kota",
-    "t": 1796140751.6100821
-   },
-   {
-    "mint": "Bo51V9auooZwYA9qsFiF3FipLbMV2JxakmdTvkoApump",
-    "spaet": true,
-    "t": 1796140854.2739933
-   },
    {
     "dauer": 998.7437543869019,
     "ersteller_verkauft": false,
@@ -773,6 +736,17 @@
     "spaet": false,
     "symbol": "NAME",
     "t": 1796144152.6335864
+   },
+   {
+    "dauer": 101.16291427612305,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "ER1TFxRDL7bfysUsNY8RFKSkuWzUenhsB2mkLtRwpump",
+    "name": "The Chosen",
+    "sol": 4.515374970000001,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796144477.0483844
    }
   ],
   "uebersicht": 1796143888.5555966
@@ -806,8 +780,8 @@
    "zeit": 1796097790.1719975
   },
   "fvg:xyz:GOLD": {
-   "t": 1795989600000,
-   "zeit": 1795993219.270768
+   "t": 1796140800000,
+   "zeit": 1796144487.3198729
   },
   "fvg:xyz:SP500": {
    "t": 1796029200000,
