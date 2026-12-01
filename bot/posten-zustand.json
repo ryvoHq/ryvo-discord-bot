@@ -482,24 +482,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1759,
+ "laeufe": 1760,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796097793.8087158
+   1796097793.8087158,
+   1796099341.7549386
   ],
   "stunde": [
-   {
-    "dauer": 143.58879160881042,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "6DL42jF1Yj8FsKiKbhRRmbdqJLCFHAjRXGt7yNXkpump",
-    "name": "GTAAAA66666666666666666",
-    "sol": 0.3349963180000004,
-    "spaet": false,
-    "symbol": "GT$$$$$AA",
-    "t": 1796095634.0097277
-   },
    {
     "mint": "EhMyqUL4aTgGo1GxdPj8mTYCZSTtj8SPBjsQGiRKpump",
     "spaet": true,
@@ -607,6 +597,17 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796098061.8843586
+   },
+   {
+    "dauer": 615.555428981781,
+    "ersteller_verkauft": true,
+    "kaeufer": 914,
+    "mint": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
+    "name": "Shawty Gyatt Coin",
+    "sol": 66.52689143899956,
+    "spaet": false,
+    "symbol": "Shawty",
+    "t": 1796099260.728953
    }
   ],
   "uebersicht": 1796097491.4374228
