@@ -482,30 +482,15 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1761,
+ "laeufe": 1762,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796097793.8087158,
-   1796099341.7549386
+   1796099341.7549386,
+   1796099941.742361
   ],
   "stunde": [
-   {
-    "mint": "EhMyqUL4aTgGo1GxdPj8mTYCZSTtj8SPBjsQGiRKpump",
-    "spaet": true,
-    "t": 1796096290.6796362
-   },
-   {
-    "dauer": 102.23762726783752,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "3Q5jKuhGZqhyzedSMa8a2NfoKVAc78TE2bmT1dTjpump",
-    "name": "GTAAAA66666666666666666",
-    "sol": 0.9980809729999989,
-    "spaet": false,
-    "symbol": "GT$$$$$AA",
-    "t": 1796096327.6273894
-   },
    {
     "dauer": 396.2461497783661,
     "ersteller_verkauft": true,
@@ -619,6 +604,33 @@
     "spaet": false,
     "symbol": "att",
     "t": 1796099634.5547557
+   },
+   {
+    "mint": "H8ycXRhrqU1AJutxSkHv5LTPNa5BoZyxPJEsV7Zkpump",
+    "spaet": true,
+    "t": 1796099642.7801514
+   },
+   {
+    "dauer": 450.66427302360535,
+    "ersteller_verkauft": false,
+    "kaeufer": 553,
+    "mint": "2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump",
+    "name": "Billie",
+    "sol": 86.52878246299954,
+    "spaet": false,
+    "symbol": "Billie",
+    "t": 1796099885.969171
+   },
+   {
+    "dauer": 94.40888619422913,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "HcjSjkHBzodqnNfHpm54ioG8dHBRZ9ipvY1KTuappump",
+    "name": "uinhim",
+    "sol": 0.6718129779999997,
+    "spaet": false,
+    "symbol": "uinhim",
+    "t": 1796099934.7766569
    }
   ],
   "uebersicht": 1796097491.4374228
