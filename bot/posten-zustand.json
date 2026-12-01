@@ -469,28 +469,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1706,
+ "laeufe": 1707,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
-   1796082832.9983525
+   1796082832.9983525,
+   1796084703.8033156
   ],
   "stunde": [
-   {
-    "mint": "CYzYJvAdUr3QVrxp37UdNZyR82Hwxr6BvhVHcZeoSSoL",
-    "spaet": true,
-    "t": 1796080898.7997298
-   },
-   {
-    "mint": "Hp6aDJsMShdTB9qWC3zaBnDKcCESBpidfx8GzKcipump",
-    "spaet": true,
-    "t": 1796080905.7719667
-   },
-   {
-    "mint": "7YeTTQjBaLgX4osmk7MzhiuZRcNzsj1a1gMcTZCQpump",
-    "spaet": true,
-    "t": 1796080980.6513329
-   },
    {
     "mint": "GekWGTvvQmAVHXixEBeZkSQbMKyq8c3pao4aUJ33pump",
     "spaet": true,
@@ -621,6 +607,39 @@
     "mint": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
     "spaet": true,
     "t": 1796084306.8300898
+   },
+   {
+    "dauer": 138.90702724456787,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "3soaFrH9M7wsRVTmfTUzSaV9wTXyUL9bodJpt45Zpump",
+    "name": "Loneliness",
+    "sol": -4.673727209999994,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1796084443.698441
+   },
+   {
+    "dauer": 130.4639971256256,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "BQBXQykfAkLxk7Ph5DS1CZgrQFUtM8mHwnNpFT9wVHuq",
+    "name": "burncoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BURNCOIN",
+    "t": 1796084479.991567
+   },
+   {
+    "dauer": 400.3083567619324,
+    "ersteller_verkauft": false,
+    "kaeufer": 276,
+    "mint": "W2ZJevpmQvfdLNdNxpZFxxxGEJwc8yD7HD6rSDvpump",
+    "name": "Burncoin",
+    "sol": 61.70603757400004,
+    "spaet": false,
+    "symbol": "Burncoin",
+    "t": 1796084703.5697045
    }
   ],
   "uebersicht": 1796082533.433312
