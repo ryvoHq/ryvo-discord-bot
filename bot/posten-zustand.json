@@ -482,11 +482,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1787,
+ "laeufe": 1788,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796105725.6753333
+   1796105725.6753333,
+   1796107225.4229455,
+   1796107225.4229455
   ],
   "stunde": [
    {
@@ -663,6 +665,39 @@
     "spaet": false,
     "symbol": "SpaceX",
     "t": 1796106924.3087897
+   },
+   {
+    "dauer": 98.30819463729858,
+    "ersteller_verkauft": false,
+    "kaeufer": 153,
+    "mint": "FpkjqwybUxRfTWb278j79nrtJ4zKRA2up9UTzvFMpump",
+    "name": "Groktimus",
+    "sol": 85.00535929999997,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1796106995.9158268
+   },
+   {
+    "dauer": 1158.9895596504211,
+    "ersteller_verkauft": true,
+    "kaeufer": 686,
+    "mint": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
+    "name": "OrangeCoin",
+    "sol": 82.88646885499979,
+    "spaet": false,
+    "symbol": "Orange",
+    "t": 1796107071.3433812
+   },
+   {
+    "dauer": 686.0690155029297,
+    "ersteller_verkauft": false,
+    "kaeufer": 263,
+    "mint": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+    "name": "PIGOGO",
+    "sol": 85.09070321999995,
+    "spaet": false,
+    "symbol": "PIGOGO",
+    "t": 1796107200.910653
    }
   ],
   "uebersicht": 1796105425.6416736
