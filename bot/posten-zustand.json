@@ -463,27 +463,19 @@
  "indizes_tag": "2026-11-30",
  "krypto_tag": "2026-11-30",
  "lab_log_tag": "2026-11-30",
- "lab_scan": "2026-11-30",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-01",
+ "lab_tageslog": [
+  "Short EUR/USD 00:10 UTC, open at 1.0887",
+  "Long TSLA 00:10 UTC, open at 412.4"
+ ],
  "lab_woche": "2026-W48",
- "laeufe": 1703,
+ "laeufe": 1704,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796082832.9983525
   ],
   "stunde": [
-   {
-    "dauer": 82.56739139556885,
-    "ersteller_verkauft": true,
-    "kaeufer": 142,
-    "mint": "8mhSLBoatFv7ukD4VA1vZ7CJU7vBKjSWPjVgjM9ppump",
-    "name": "Doomerism",
-    "sol": 41.907850241999995,
-    "spaet": false,
-    "symbol": "Doomerism",
-    "t": 1796079910.4590518
-   },
    {
     "mint": "D4XUBLYkRWGRVkAxwzuhvqPM5pyaxVjm1LqY666npump",
     "spaet": true,
@@ -613,6 +605,22 @@
     "spaet": false,
     "symbol": "pork",
     "t": 1796083487.1246526
+   },
+   {
+    "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw",
+    "spaet": true,
+    "t": 1796083539.6660929
+   },
+   {
+    "dauer": 116.51163029670715,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump",
+    "name": "STARNET",
+    "sol": 0.20539996300000007,
+    "spaet": false,
+    "symbol": "STARNET",
+    "t": 1796083695.5894556
    }
   ],
   "uebersicht": 1796082533.433312
