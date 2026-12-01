@@ -500,27 +500,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1806,
+ "laeufe": 1807,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 215.09386277198792,
-    "ersteller_verkauft": true,
-    "kaeufer": 184,
-    "mint": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
-    "name": "Grinch Monkey",
-    "sol": 85.00535931799995,
-    "spaet": false,
-    "symbol": "GRINKEY",
-    "t": 1796108519.4835837
-   },
-   {
-    "mint": "H1LHrjic6riE1ykeKoUb8morSjMYspTCvzhBof65pump",
-    "spaet": true,
-    "t": 1796108548.0149524
-   },
    {
     "dauer": 370.25209498405457,
     "ersteller_verkauft": true,
@@ -704,6 +688,38 @@
     "spaet": false,
     "symbol": "Grinch",
     "t": 1796112025.6612067
+   },
+   {
+    "dauer": 365.2208528518677,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "EuRmbY4x5yPPhSYSnUmNEJrF8n6byrQEJCbU5U1Kpump",
+    "name": "POP",
+    "sol": 0.6985883190000001,
+    "spaet": false,
+    "symbol": "P",
+    "t": 1796112218.4931498
+   },
+   {
+    "dauer": 182.32589650154114,
+    "ersteller_verkauft": false,
+    "kaeufer": 141,
+    "mint": "AbVVga6MZPEVGZWUdKbgBhX52XbpyWU9h7yvAJcUpump",
+    "name": "Groktimus",
+    "sol": 84.92535931999987,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1796112256.455913
+   },
+   {
+    "mint": "6sqHcAPjCzqykogtHUvLnhUKWNTfFLL2bXjjhzNDpump",
+    "spaet": true,
+    "t": 1796112355.1075299
+   },
+   {
+    "mint": "Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8",
+    "spaet": true,
+    "t": 1796112412.2102349
    }
   ],
   "uebersicht": 1796109069.3337712
