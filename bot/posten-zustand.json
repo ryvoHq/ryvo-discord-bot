@@ -470,10 +470,12 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1753,
+ "laeufe": 1754,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796097793.8087158
+  ],
   "stunde": [
    {
     "mint": "GnEkqxsCqECVmwzfQKVQu1Lh3Akbn2XvFMtLtysHpump",
@@ -602,6 +604,17 @@
     "mint": "7tc1djphP3cQszL9sqr45TAvawYMsLfNrua5db2Jpump",
     "spaet": true,
     "t": 1796097401.4211576
+   },
+   {
+    "dauer": 671.1856598854065,
+    "ersteller_verkauft": true,
+    "kaeufer": 658,
+    "mint": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
+    "name": "Condom Inu",
+    "sol": 76.73750998899976,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1796097750.7033265
    }
   ],
   "uebersicht": 1796097491.4374228
@@ -622,16 +635,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796065200000,
-   "zeit": 1796068839.4174323
+   "t": 1796094000000,
+   "zeit": 1796097790.1719975
   },
   "fvg:ETH": {
-   "t": 1796076000000,
-   "zeit": 1796079788.9805243
+   "t": 1796094000000,
+   "zeit": 1796097790.1719975
   },
   "fvg:SOL": {
-   "t": 1796076000000,
-   "zeit": 1796079788.9805243
+   "t": 1796094000000,
+   "zeit": 1796097790.1719975
   },
   "fvg:xyz:GOLD": {
    "t": 1795989600000,
