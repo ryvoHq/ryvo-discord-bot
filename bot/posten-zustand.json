@@ -511,29 +511,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1851,
+ "laeufe": 1852,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796122618.3440409
   ],
   "stunde": [
-   {
-    "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
-    "spaet": true,
-    "t": 1796121335.662314
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "sSR1ayXk69Y5Afxe8frqUmfik2tuqQBAN82poKspump",
-    "name": "United Bitcoin Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBR",
-    "t": 1796121402.1860487
-   },
    {
     "dauer": 123.06017327308655,
     "ersteller_verkauft": false,
@@ -653,6 +637,22 @@
     "spaet": false,
     "symbol": "ASTRALIS",
     "t": 1796124718.4800096
+   },
+   {
+    "mint": "9RaU5NFf7qPiiMVANXS2oZQpmDwmRN5dzyTDKiw2pump",
+    "spaet": true,
+    "t": 1796124778.5809176
+   },
+   {
+    "dauer": 204.30550479888916,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "F4XD3Zgckksn9SghA2d2eHrBPkzDXTyKRFutKtkWpump",
+    "name": "Groktimus",
+    "sol": 74.34066800200002,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1796124971.5490675
    }
   ],
   "uebersicht": 1796124475.328955
