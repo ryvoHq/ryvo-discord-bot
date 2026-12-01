@@ -536,27 +536,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1881,
+ "laeufe": 1882,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "GJGson2Thjozu8zEL9u44HvY3ggHeyKBrNYa2pLkPugZ",
-    "spaet": true,
-    "t": 1796129832.6848915
-   },
-   {
-    "dauer": 0.0003268718719482422,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8wgwVYMZarRJrhLhhefXTmRFeZ6FmDv8oGJ477WLpump",
-    "name": "Sol Tower Coin",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "$STOW",
-    "t": 1796129890.9031575
-   },
    {
     "dauer": 58.85619068145752,
     "ersteller_verkauft": false,
@@ -844,6 +828,39 @@
     "spaet": false,
     "symbol": "EXEN",
     "t": 1796133025.8942113
+   },
+   {
+    "dauer": 176.42046523094177,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "FQHYorZjoqGmYAzU38HpNqyU711u3R61JU2wJzjDpump",
+    "name": "BigPapa",
+    "sol": 0.24691790499999974,
+    "spaet": false,
+    "symbol": "Papi",
+    "t": 1796133254.8935964
+   },
+   {
+    "dauer": 120.17409443855286,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "EoSYeZGziQaa3M2FywMBcG45i99rRqY4F9APk554pump",
+    "name": "猫王",
+    "sol": 0.053681672000000534,
+    "spaet": false,
+    "symbol": "猫王",
+    "t": 1796133388.3817325
+   },
+   {
+    "dauer": 205.2389853000641,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "8o659TtxmN1vd5e9DtQp2YYSi4ZvsVjWF1WPNK8Mpump",
+    "name": "song coin",
+    "sol": 0.2716509060000004,
+    "spaet": false,
+    "symbol": "song",
+    "t": 1796133478.3580573
    }
   ],
   "uebersicht": 1796131942.2616434
