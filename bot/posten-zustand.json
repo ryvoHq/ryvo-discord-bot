@@ -482,26 +482,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1772,
+ "laeufe": 1773,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796099341.7549386,
    1796099941.742361,
    1796100541.9114084
   ],
   "stunde": [
-   {
-    "dauer": 615.555428981781,
-    "ersteller_verkauft": true,
-    "kaeufer": 914,
-    "mint": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-    "name": "Shawty Gyatt Coin",
-    "sol": 66.52689143899956,
-    "spaet": false,
-    "symbol": "Shawty",
-    "t": 1796099260.728953
-   },
    {
     "dauer": 46.88250970840454,
     "ersteller_verkauft": false,
@@ -695,6 +683,22 @@
     "spaet": false,
     "symbol": "shay",
     "t": 1796102251.8179295
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "a8MtjHAePJ3HBmSsabhdGXDSYMRPkPv2chJpdrQpump",
+    "name": "Federal Oil Dividend Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FODF",
+    "t": 1796102931.8728426
+   },
+   {
+    "mint": "GFkfyH6FEdipub87UgRDF4KAJGSETzxgT3URHfuCpump",
+    "spaet": true,
+    "t": 1796102976.8987987
    }
   ],
   "uebersicht": 1796101141.8893406
