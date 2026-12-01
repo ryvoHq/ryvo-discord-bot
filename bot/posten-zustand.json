@@ -554,46 +554,13 @@
  "lab_scan": "2026-12-01",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2005,
+ "laeufe": 2006,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796166379.6663034
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CHAdiGcbJuQJRJ3QNt6EGGb2ERWbBartoACqhUZjpump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796165558.418657
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2mxvYeokUmbMCs9oNyT6NYnBmAm1UYAfzG6Hc2Ngpump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1796165712.9509501
-   },
-   {
-    "dauer": 60.565855503082275,
-    "ersteller_verkauft": true,
-    "kaeufer": 311,
-    "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
-    "name": "Pumpcember",
-    "sol": 85.005359484,
-    "spaet": false,
-    "symbol": "PUMPCEMBER",
-    "t": 1796165755.4182093
-   },
    {
     "dauer": 23.148518562316895,
     "ersteller_verkauft": false,
@@ -929,6 +896,16 @@
     "spaet": false,
     "symbol": "EXEN",
     "t": 1796169099.6412847
+   },
+   {
+    "mint": "9kasEkMaUpJEBgzheTbYAZERUvHYbczVL3cfjx7Npump",
+    "spaet": true,
+    "t": 1796169167.2061844
+   },
+   {
+    "mint": "4nrKJ1HUqvVD5KYvS3h8d9Fk1F6wNUtSPYjjeY7Xpump",
+    "spaet": true,
+    "t": 1796169273.990583
    }
   ],
   "uebersicht": 1796166979.3803763
