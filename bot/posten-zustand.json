@@ -469,29 +469,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1714,
+ "laeufe": 1715,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796084703.8033156
   ],
   "stunde": [
-   {
-    "dauer": 22.014453411102295,
-    "ersteller_verkauft": false,
-    "kaeufer": 94,
-    "mint": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
-    "name": "SNGGLE",
-    "sol": 82.21762921300007,
-    "spaet": false,
-    "symbol": "SNGGLE",
-    "t": 1796083058.1288915
-   },
-   {
-    "mint": "4ovjEEtqY6KFCGendY7SJvx6PsZnAt2G3uXUkVLyLMjK",
-    "spaet": true,
-    "t": 1796083119.630849
-   },
    {
     "dauer": 0.0008563995361328125,
     "ersteller_verkauft": false,
@@ -598,6 +582,22 @@
     "spaet": false,
     "symbol": "shift",
     "t": 1796086363.3934839
+   },
+   {
+    "dauer": 309.8867778778076,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "Bge498cTJ1xfbP5gLgrjvG98h8nC5Lzbcz427m16pump",
+    "name": "support for Dawson Hoaglin",
+    "sol": -0.3825082700000002,
+    "spaet": false,
+    "symbol": "Dawsonhoa",
+    "t": 1796086619.3718593
+   },
+   {
+    "mint": "qhbWy2RS2nn8vFTMrkrLCHyqvJ4aqRK11z3Yk2Zpump",
+    "spaet": true,
+    "t": 1796086674.0037873
    }
   ],
   "uebersicht": 1796086203.426112
