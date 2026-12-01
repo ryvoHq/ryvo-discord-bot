@@ -17,6 +17,7 @@
   "https://economictimes.indiatimes.com/opinion/et-commentary/too-much-of-a-good-thing-economys-strong-showing-in-q2-poses-fresh-problems-for-mpc-on-rate-hike/articleshow/136306546.cms",
   "https://www.independent.co.uk/us/money/toy-prices-inflation-iran-trump-b3093876.html",
   "https://www.business-standard.com/opinion/editorial/robust-performance-126113001440_1.html",
+  "https://www.latimes.com/business/story/2026-11-30/fuel-prices-plunge-bringing-relief-to-drivers-central-banks",
   "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
   "https://www.irishtimes.com/business/work/2026/11/30/gender-pay-gap-widens-at-central-bank-to-139-per-cent-at-the-median/",
   "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/",
@@ -83,9 +84,9 @@
   "https://www.thehindubusinessline.com/economy/india-growth-seen-near-8-again-with-more-rate-hikes-ahead/article71759590.ece",
   "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-west-asian-crude-exports-continue-despite-attacks-126113000074_1.html",
   "https://www.zawya.com/en/business/commodities/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge-2621289",
+  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
   "https://economictimes.indiatimes.com/et-front/calls-for-50-bps-rate-hike-grow-to-tame-inflation/articleshow/136275945.cms",
   "https://economictimes.indiatimes.com/news/economy/policy/50-bps-rbi-hike-on-the-cards-inflation-and-growth-fuel-debate/articleshow/136275249.cms",
-  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
   "https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html",
   "https://www.morningstar.com/news/dow-jones/20261129677/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision",
   "https://www.bangkokpost.com/business/general/3363459/lowincome-thais-hit-hard-by-rising-inflation",
@@ -469,24 +470,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1716,
+ "laeufe": 1717,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796084703.8033156
   ],
   "stunde": [
-   {
-    "dauer": 116.51163029670715,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump",
-    "name": "STARNET",
-    "sol": 0.20539996300000007,
-    "spaet": false,
-    "symbol": "STARNET",
-    "t": 1796083695.5894556
-   },
    {
     "mint": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
     "spaet": true,
@@ -582,6 +572,28 @@
     "spaet": false,
     "symbol": "DCB",
     "t": 1796087084.9305031
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EChGRTuj5nf8jUhWbtofpZNHe7QkJ1dy2YmFRzYpump",
+    "name": "American Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796087360.2808516
+   },
+   {
+    "dauer": 138.67381381988525,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "6ttc5NMFdMxqUKfA4hiXEujbuudwsN8tBZQQEWy1pump",
+    "name": "chair",
+    "sol": 84.62172281900001,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1796087384.385643
    }
   ],
   "uebersicht": 1796086203.426112
