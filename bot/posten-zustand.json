@@ -500,7 +500,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1819,
+ "laeufe": 1820,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -509,38 +509,6 @@
    1796115154.5723479
   ],
   "stunde": [
-   {
-    "dauer": 365.2208528518677,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "EuRmbY4x5yPPhSYSnUmNEJrF8n6byrQEJCbU5U1Kpump",
-    "name": "POP",
-    "sol": 0.6985883190000001,
-    "spaet": false,
-    "symbol": "P",
-    "t": 1796112218.4931498
-   },
-   {
-    "dauer": 182.32589650154114,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "AbVVga6MZPEVGZWUdKbgBhX52XbpyWU9h7yvAJcUpump",
-    "name": "Groktimus",
-    "sol": 84.92535931999987,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1796112256.455913
-   },
-   {
-    "mint": "6sqHcAPjCzqykogtHUvLnhUKWNTfFLL2bXjjhzNDpump",
-    "spaet": true,
-    "t": 1796112355.1075299
-   },
-   {
-    "mint": "Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8",
-    "spaet": true,
-    "t": 1796112412.2102349
-   },
    {
     "mint": "5zmpk3WsgScm4DDjxaYxDFTwZkzTdTxTmZAFjaWJpump",
     "spaet": true,
@@ -847,6 +815,17 @@
     "spaet": false,
     "symbol": "lptp",
     "t": 1796115748.4625714
+   },
+   {
+    "dauer": 289.47056245803833,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "EcM1KQJNkCN419u5H3UM3ynfgjSDr9Xs3SJRhD9Bpump",
+    "name": "MoonChacha",
+    "sol": 0.13098690199999993,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1796115783.3895116
    }
   ],
   "uebersicht": 1796112712.3853536
