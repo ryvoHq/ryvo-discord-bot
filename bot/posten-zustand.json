@@ -511,24 +511,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1840,
+ "laeufe": 1841,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796119107.7833242
   ],
   "stunde": [
-   {
-    "dauer": 341.4972548484802,
-    "ersteller_verkauft": true,
-    "kaeufer": 118,
-    "mint": "955v2gHLNQF71J5JJZK8SmQa7zbFSrHPR8KL4pfQpump",
-    "name": "ZCLAUDIA",
-    "sol": 85.00535920199995,
-    "spaet": false,
-    "symbol": "ZCLAUDIA",
-    "t": 1796118385.531293
-   },
    {
     "mint": "CmPE3yKAsAENfB5YcJNQN1NEWGbgbimMazm9yeitpump",
     "spaet": true,
@@ -624,6 +613,17 @@
     "spaet": false,
     "symbol": "UBR",
     "t": 1796121402.1860487
+   },
+   {
+    "dauer": 123.06017327308655,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "BtY2fjdVK3xWkiQBHe2AhwmVm3obGACTuE349omFpump",
+    "name": "AstralisWins",
+    "sol": 0.753209021,
+    "spaet": false,
+    "symbol": "ASTRALIS",
+    "t": 1796122017.2260342
    }
   ],
   "uebersicht": 1796120820.4252458
