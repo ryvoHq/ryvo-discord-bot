@@ -500,24 +500,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1813,
+ "laeufe": 1814,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796113312.990109
+   1796113312.990109,
+   1796114254.5079525
   ],
   "stunde": [
-   {
-    "dauer": 34.5862238407135,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
-    "name": "The Fold",
-    "sol": 85.00535905800001,
-    "spaet": false,
-    "symbol": "FOLD",
-    "t": 1796110521.083402
-   },
    {
     "mint": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
     "spaet": true,
@@ -665,6 +655,28 @@
     "mint": "dQZYvQENUu8RUZZhTosKXFmzG5FSGJRXHaxKvDCpump",
     "spaet": true,
     "t": 1796113727.1614947
+   },
+   {
+    "dauer": 427.4180340766907,
+    "ersteller_verkauft": false,
+    "kaeufer": 424,
+    "mint": "EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump",
+    "name": "Choc Coin",
+    "sol": 86.36981022999979,
+    "spaet": false,
+    "symbol": "CHOC",
+    "t": 1796114095.9565232
+   },
+   {
+    "dauer": 330.9687216281891,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "7P5X5SCEgz3iq4fDchu5bAQPgz1JCvac119GHdKSpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796114250.121843
    }
   ],
   "uebersicht": 1796112712.3853536
