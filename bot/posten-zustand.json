@@ -482,32 +482,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1781,
+ "laeufe": 1782,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "EdHaxRgLeKhbue5qAFm2tBXQbXSQG3oTviJR4GaApump",
-    "spaet": true,
-    "t": 1796101570.391952
-   },
-   {
-    "mint": "9XTY4zAz6tuz4TbTA1yy3H5pM5PTAYgRLFGhHNUcpump",
-    "spaet": true,
-    "t": 1796101578.7984784
-   },
-   {
-    "dauer": 106.8514654636383,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "ERqznbYcCpCyfE3MutdzSWTqDP1FiyEtkaTLfST8pump",
-    "name": "shay",
-    "sol": 2.981972105,
-    "spaet": false,
-    "symbol": "shay",
-    "t": 1796101820.6937256
-   },
    {
     "dauer": 96.50053596496582,
     "ersteller_verkauft": false,
@@ -641,9 +620,25 @@
     "mint": "EPSXjMQ6aUiNqprpv6y8xVFE8x9PkRNbh66mRCh2pump",
     "spaet": true,
     "t": 1796105102.5687168
+   },
+   {
+    "dauer": 240.93827295303345,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "cSVqrs7x81a4ywxY9s4ymFjvjZuuJXmitjzetq9pump",
+    "name": "Trump Christmas",
+    "sol": 0.21309761000000005,
+    "spaet": false,
+    "symbol": "TXmas",
+    "t": 1796105209.540445
+   },
+   {
+    "mint": "79cMGKw9ZEAXwsd689d8T3A959CaRm7STqg8PFLpump",
+    "spaet": true,
+    "t": 1796105269.4017909
    }
   ],
-  "uebersicht": 1796101141.8893406
+  "uebersicht": 1796105425.6416736
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
