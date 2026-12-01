@@ -482,40 +482,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1785,
+ "laeufe": 1786,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796105725.6753333
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "a8MtjHAePJ3HBmSsabhdGXDSYMRPkPv2chJpdrQpump",
-    "name": "Federal Oil Dividend Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FODF",
-    "t": 1796102931.8728426
-   },
-   {
-    "mint": "GFkfyH6FEdipub87UgRDF4KAJGSETzxgT3URHfuCpump",
-    "spaet": true,
-    "t": 1796102976.8987987
-   },
-   {
-    "dauer": 173.1133418083191,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "4KEuUkFDFg59MzjPjPmuKmovsVYKD5pX1QgQ6Vgjpump",
-    "name": "Niftski",
-    "sol": 1.2984030740000003,
-    "spaet": false,
-    "symbol": "SMB",
-    "t": 1796103002.6143258
-   },
    {
     "mint": "Avcxt69NjHEx5sQcsm31PQCrq4B5QhtHv8TUrhXMpump",
     "spaet": true,
@@ -673,6 +646,28 @@
     "mint": "F3qCmpj8pqzm5ymjTXRisn5ddzyebSxM7EYdaiG9pump",
     "spaet": true,
     "t": 1796106223.470897
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4HBzGFUY8UKwEoaE2Fh6w2aLsmNcAf9ohSqAyJtQpump",
+    "name": "VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796106340.0859962
+   },
+   {
+    "dauer": 168.74999380111694,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "DB4tnCJFpdHicL3S8M5M1ruMZVfmVKQGbW3Zeef5pump",
+    "name": "PUMPDOG",
+    "sol": 1.241830134,
+    "spaet": false,
+    "symbol": "PUMPDOG",
+    "t": 1796106391.0277224
    }
   ],
   "uebersicht": 1796105425.6416736
