@@ -542,24 +542,13 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1924,
+ "laeufe": 1925,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796142988.4069963
   ],
   "stunde": [
-   {
-    "dauer": 279.15130281448364,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "2oEW796dED2iNCpADheg7emzia6M9ZgfF8NxFZMrpump",
-    "name": "SOLANA QUENN",
-    "sol": -0.3428368579999998,
-    "spaet": false,
-    "symbol": "QUEEN",
-    "t": 1796142565.2071106
-   },
    {
     "dauer": 90.67556929588318,
     "ersteller_verkauft": true,
@@ -682,6 +671,22 @@
     "mint": "2EYkkoNWzDkEHzhKonZXk159sCV8UPYFqSZbWEEDpump",
     "spaet": true,
     "t": 1796145874.4463449
+   },
+   {
+    "dauer": 304.87867641448975,
+    "ersteller_verkauft": false,
+    "kaeufer": 201,
+    "mint": "CWQ24kZuMQNVQdojNATvdKbaPKwgw6wM8SoXFCcNsFuM",
+    "name": "Toycoin",
+    "sol": 68.76682218799999,
+    "spaet": false,
+    "symbol": "TOY",
+    "t": 1796146025.6058173
+   },
+   {
+    "mint": "5vFXCCeRQEt9zrutvab9jaQx83erGEmzGPZvq3Rrpump",
+    "spaet": true,
+    "t": 1796146227.898898
    }
   ],
   "uebersicht": 1796143888.5555966
