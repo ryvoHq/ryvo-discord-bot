@@ -558,24 +558,13 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1988,
+ "laeufe": 1989,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796161175.2951102
   ],
   "stunde": [
-   {
-    "dauer": 265.90103816986084,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "BSU5NVze4hgWgTv1st64k4etcktkdHh37PJTHPTmpump",
-    "name": "SOLANA SALON",
-    "sol": 0.39034481799999976,
-    "spaet": false,
-    "symbol": "SOLANA BS",
-    "t": 1796160800.264504
-   },
    {
     "dauer": 216.03166341781616,
     "ersteller_verkauft": true,
@@ -708,6 +697,27 @@
     "spaet": false,
     "symbol": "SAIL",
     "t": 1796163600.0408394
+   },
+   {
+    "mint": "EJS9MtPTos4Jqf3kuRBWByFysDfTEQNsTGqc7jDM2H3y",
+    "spaet": true,
+    "t": 1796164303.8984385
+   },
+   {
+    "mint": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+    "spaet": true,
+    "t": 1796164325.4044185
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G3EPT4BHAcLuMnViZdujRd5KTx28C2JzzPeh88ropump",
+    "name": "Fomoguy",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOMOGUY",
+    "t": 1796164381.2745008
    }
   ],
   "uebersicht": 1796163340.4854372
