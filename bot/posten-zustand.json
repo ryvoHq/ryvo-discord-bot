@@ -542,16 +542,11 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1938,
+ "laeufe": 1939,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "28NUQjt2KB7RsQK86LqfAQuVtgA5zM2D6K5g3ojypump",
-    "spaet": true,
-    "t": 1796146931.8416462
-   },
    {
     "mint": "5Y3mvih84mVqPSMg3qMEtpc6bbdz9fNYbiH73A1pump",
     "spaet": true,
@@ -662,6 +657,44 @@
     "mint": "9sgpUAkNLZ4mfovn2e3HwFJhqLCBMFrNppxg6Vdupump",
     "spaet": true,
     "t": 1796150228.8876507
+   },
+   {
+    "dauer": 161.645893573761,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "5md6X6xvqMrrbuWvHoz6aJpfy8DJh1MsZQJsdpBppump",
+    "name": "Arctodus Bite",
+    "sol": 0.23757054300000002,
+    "spaet": false,
+    "symbol": "🙀",
+    "t": 1796150290.8558407
+   },
+   {
+    "mint": "7SHxuezP92ommPdh6y3FDyo1Nc1z6wtRenkNJ9vxpump",
+    "spaet": true,
+    "t": 1796150331.896689
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+    "name": "Official Nick Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NICK",
+    "t": 1796150367.8292894
+   },
+   {
+    "dauer": 94.45535778999329,
+    "ersteller_verkauft": true,
+    "kaeufer": 212,
+    "mint": "3MKAraJVPMb931M1BRmBPnicyyjQFTwbUQeKE5TRpump",
+    "name": "The Black Coat",
+    "sol": 57.00214857100001,
+    "spaet": false,
+    "symbol": "COAT",
+    "t": 1796150471.0183175
    }
   ],
   "uebersicht": 1796147735.0597749
