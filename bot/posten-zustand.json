@@ -525,7 +525,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1862,
+ "laeufe": 1863,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -764,9 +764,31 @@
     "spaet": false,
     "symbol": "cum",
     "t": 1796127815.7678032
+   },
+   {
+    "dauer": 35.61269998550415,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "AMcgDjJYZc1R2r8EoAnyUZk8LTe7c5a7WGQ6vSYZpump",
+    "name": "YELLOW",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "YELLOW",
+    "t": 1796127883.7929065
+   },
+   {
+    "dauer": 591.3599894046783,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "G4MGWGoAx2yBSCZ74AXRxsHdwRh5XchwLhgdgzNtpump",
+    "name": "shakira",
+    "sol": 0.06659022899999983,
+    "spaet": false,
+    "symbol": "SOLANA",
+    "t": 1796128115.869624
    }
   ],
-  "uebersicht": 1796124475.328955
+  "uebersicht": 1796128116.796185
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
