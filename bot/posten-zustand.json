@@ -536,27 +536,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1876,
+ "laeufe": 1877,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 57.305416107177734,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "ENxn7zoE3uEhmQKSQhMzsBzNxptHzi7dkYpzTSRVpump",
-    "name": "Soljack",
-    "sol": 1.9504301159999997,
-    "spaet": false,
-    "symbol": "$SLJK",
-    "t": 1796128555.9030538
-   },
-   {
-    "mint": "CXZuZpaSSPDsKXrjbbmtNhdEBzrQrXYvhZ9ibW1SQk5",
-    "spaet": true,
-    "t": 1796128634.4800365
-   },
    {
     "mint": "55pCoe9PtAfqpmTkEv9V7MQpreXgXvdqXUXssxE8mfcP",
     "spaet": true,
@@ -848,6 +832,44 @@
     "spaet": false,
     "symbol": "MFox",
     "t": 1796131909.9104168
+   },
+   {
+    "dauer": 139.22195959091187,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "x62XTC1jfRdZtj42tJ8wkCEEp7pHreAMeeVHZUbpump",
+    "name": "FomoFamily | Offical Team",
+    "sol": 85.005359116,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796131967.4412339
+   },
+   {
+    "mint": "4GM1G74bs7WPbeSLEvseZGUX2kxX2hyLZZPUEGB5pump",
+    "spaet": true,
+    "t": 1796132056.659374
+   },
+   {
+    "dauer": 190.91124153137207,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "571CuEaeeqPxkAMjn8KBY5PMYoZ2u4o1rDaNJT5Ppump",
+    "name": "AIWRLD",
+    "sol": 0.23330873299999957,
+    "spaet": false,
+    "symbol": "AIWRLD",
+    "t": 1796132128.6310575
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yfmRKR7S3utcHb9F3Kd5ntDnGgPbJt7CWzvtewnpump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796132228.6604192
    }
   ],
   "uebersicht": 1796131942.2616434
