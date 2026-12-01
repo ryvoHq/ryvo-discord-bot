@@ -525,27 +525,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1860,
+ "laeufe": 1861,
  "lagebrief_stand": 1796095800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796127517.4012482,
+   1796127517.4012482
+  ],
   "stunde": [
-   {
-    "dauer": 233.54177069664001,
-    "ersteller_verkauft": false,
-    "kaeufer": 175,
-    "mint": "EcvhDDiQSR2ARd4w7oc1KzSGx23ZFkvy73CzsBF8pump",
-    "name": "FIGHT",
-    "sol": 84.85613135499986,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796123637.8624535
-   },
-   {
-    "mint": "AaCzXR8QeHgoajRk7UXK8E6bWfcGVwd2n6shUXzZpump",
-    "spaet": true,
-    "t": 1796123723.793156
-   },
    {
     "dauer": 203.27717232704163,
     "ersteller_verkauft": false,
@@ -670,6 +657,71 @@
     "mint": "vzg24y29oHqfxJAGZWzhEThqC8z923TPK9rQJcJpump",
     "spaet": true,
     "t": 1796127089.2628539
+   },
+   {
+    "dauer": 73.72389841079712,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "5RgCYeRHcpQhKdK3U4EHfuEX6wVbBiCdLMi4GWYypump",
+    "name": "TOM&JERRY",
+    "sol": 1.3325454269999997,
+    "spaet": false,
+    "symbol": "TNJ",
+    "t": 1796127234.581039
+   },
+   {
+    "dauer": 515.7051212787628,
+    "ersteller_verkauft": false,
+    "kaeufer": 163,
+    "mint": "8WZU5kiu9NXfkiD8oA8RTYgzrNc2vyBKeg7o9W52pump",
+    "name": "FIGHT",
+    "sol": 84.61508483199994,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796127241.7569065
+   },
+   {
+    "mint": "4uqiTjfGLvVUn76HRiLQ7jN27BSPhxkUd41zeK91pump",
+    "spaet": true,
+    "t": 1796127260.4659114
+   },
+   {
+    "dauer": 284.29259157180786,
+    "ersteller_verkauft": false,
+    "kaeufer": 429,
+    "mint": "FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA",
+    "name": "Pumptra",
+    "sol": 79.04808023799997,
+    "spaet": false,
+    "symbol": "PUMPTRA",
+    "t": 1796127286.4363344
+   },
+   {
+    "mint": "AKAk9utFDjuAETxiJBje1Uq3qgDLdzzGiNuQSg34pump",
+    "spaet": true,
+    "t": 1796127290.2198098
+   },
+   {
+    "dauer": 486.6761302947998,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "4pw7qe9L8AdZ3qWhYCLnZkN5P8aKSCb23VDLoUTopump",
+    "name": "Im a Slot Slut",
+    "sol": 0.027852557000000104,
+    "spaet": false,
+    "symbol": "$SLUT",
+    "t": 1796127429.3381507
+   },
+   {
+    "dauer": 281.36211109161377,
+    "ersteller_verkauft": false,
+    "kaeufer": 337,
+    "mint": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+    "name": "Tiger Loaf",
+    "sol": 78.38541318300003,
+    "spaet": false,
+    "symbol": "TLOAF",
+    "t": 1796127513.4629633
    }
   ],
   "uebersicht": 1796124475.328955
