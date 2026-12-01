@@ -536,7 +536,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1887,
+ "laeufe": 1888,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -544,22 +544,6 @@
    1796135022.6112478
   ],
   "stunde": [
-   {
-    "dauer": 108.66822028160095,
-    "ersteller_verkauft": false,
-    "kaeufer": 558,
-    "mint": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
-    "name": "Pepe",
-    "sol": 90.52080248499946,
-    "spaet": false,
-    "symbol": "페페",
-    "t": 1796131679.3849857
-   },
-   {
-    "mint": "A7wjZp7LnPZYb8APpFPoxxEa81G3terq6hsVvCVFpump",
-    "spaet": true,
-    "t": 1796131695.2923882
-   },
    {
     "dauer": 306.70706605911255,
     "ersteller_verkauft": true,
@@ -807,6 +791,27 @@
     "mint": "8ppE1AFvaC8kVsBz3eSueVyxZdep4t6E8TekLFUbpump",
     "spaet": true,
     "t": 1796134853.133167
+   },
+   {
+    "mint": "E66NkNdwBcpfibcWmZHpazEHCa7GQjToU9gkpL9xpump",
+    "spaet": true,
+    "t": 1796135022.7271445
+   },
+   {
+    "dauer": 202.50016283988953,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "DoBJSVYKcAu6tfNmnpX9WfadNuiyBCavbGPJFHd4pump",
+    "name": "dogbaton",
+    "sol": 1.7942650089999992,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1796135077.2984676
+   },
+   {
+    "mint": "2UzyYdrg9mgAaqJvKAAgXhqr6rifpoGhL5czm6LLpump",
+    "spaet": true,
+    "t": 1796135268.1581914
    }
   ],
   "uebersicht": 1796131942.2616434
