@@ -542,46 +542,13 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1920,
+ "laeufe": 1921,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
-   1796141140.1608944,
    1796142988.4069963
   ],
   "stunde": [
-   {
-    "dauer": 998.7437543869019,
-    "ersteller_verkauft": false,
-    "kaeufer": 377,
-    "mint": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
-    "name": "battle.training",
-    "sol": 84.15286399299998,
-    "spaet": false,
-    "symbol": "BATTLE",
-    "t": 1796140993.5474973
-   },
-   {
-    "dauer": 194.76290607452393,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "8sFD6yG4XyeRKtrirNEShRqLFTzvkLtCWz1t9QFdpump",
-    "name": "La Misery",
-    "sol": 0.9999786760000002,
-    "spaet": false,
-    "symbol": "LaMisery",
-    "t": 1796141022.3348885
-   },
-   {
-    "mint": "4z8yJwS3wfxDp2jfvwh56P5AjEqqzbwgjyRtcGyzpump",
-    "spaet": true,
-    "t": 1796141026.1033
-   },
-   {
-    "mint": "hvX4uazbLoUPciSubQJTFcAPiJZ1hxs8tF1UXcjpump",
-    "spaet": true,
-    "t": 1796141142.3053331
-   },
    {
     "mint": "ESp7WZXXWczxfS4Uor9Dqapypgf6EktzBpogxL8Jpump",
     "spaet": true,
@@ -747,6 +714,22 @@
     "spaet": false,
     "symbol": "Comeandsee",
     "t": 1796144477.0483844
+   },
+   {
+    "mint": "9aSSZRD9dn1ELChrggU4GhE2QmMswyQwisQ9wZJNpump",
+    "spaet": true,
+    "t": 1796144561.175561
+   },
+   {
+    "dauer": 67.45959687232971,
+    "ersteller_verkauft": false,
+    "kaeufer": 80,
+    "mint": "FQA7MyKdMS2bvZPdiVotzmNEnusQ1cTbgrKEGN7oWSRg",
+    "name": "FomoFamily | Offical Team",
+    "sol": 48.950110060000014,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796144685.9235659
    }
   ],
   "uebersicht": 1796143888.5555966
@@ -796,8 +779,8 @@
    "zeit": 1796122917.4575639
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796119200000,
-   "zeit": 1796122917.4575639
+   "t": 1796140800000,
+   "zeit": 1796144787.3125641
   }
  },
  "status_nachricht": "1575110333385801839",
