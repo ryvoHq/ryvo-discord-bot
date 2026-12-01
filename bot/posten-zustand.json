@@ -500,7 +500,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1825,
+ "laeufe": 1826,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -509,11 +509,6 @@
    1796116654.0499387
   ],
   "stunde": [
-   {
-    "mint": "dQZYvQENUu8RUZZhTosKXFmzG5FSGJRXHaxKvDCpump",
-    "spaet": true,
-    "t": 1796113727.1614947
-   },
    {
     "dauer": 427.4180340766907,
     "ersteller_verkauft": false,
@@ -827,6 +822,44 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796117274.0641172
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "X5brGBfAPinrN32k8bF4sFfoBMi9ZXYKUrRXs33pump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796117386.4646342
+   },
+   {
+    "dauer": 52.98133420944214,
+    "ersteller_verkauft": false,
+    "kaeufer": 93,
+    "mint": "AFa2AgSxdGSvQkpNEA3P6YuDJsdS33KuPkSQUaUYpump",
+    "name": "Kitty",
+    "sol": 85.00535917100004,
+    "spaet": false,
+    "symbol": "Kitty",
+    "t": 1796117398.8035192
+   },
+   {
+    "dauer": 621.4308495521545,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "9Ww1mh7SEEUpRjceESALouPCUN8mhurLQk8ng6jHpump",
+    "name": "smiley",
+    "sol": 0.5349180439999998,
+    "spaet": false,
+    "symbol": "smiley",
+    "t": 1796117565.1373956
+   },
+   {
+    "mint": "CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump",
+    "spaet": true,
+    "t": 1796117600.7123735
    }
   ],
   "uebersicht": 1796116354.6320994
