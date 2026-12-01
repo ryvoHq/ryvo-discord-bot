@@ -511,11 +511,10 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1843,
+ "laeufe": 1844,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796119107.7833242,
    1796122618.3440409
   ],
   "stunde": [
@@ -598,6 +597,17 @@
     "spaet": false,
     "symbol": "KYBER",
     "t": 1796122593.5375144
+   },
+   {
+    "dauer": 210.91932678222656,
+    "ersteller_verkauft": false,
+    "kaeufer": 175,
+    "mint": "F4E1UNMtHGxoDjgo28N6TG4o3xAsw34V3Tw4pMbYpump",
+    "name": "FIGHT",
+    "sol": 84.95271199899994,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796122914.10534
    }
   ],
   "uebersicht": 1796120820.4252458
@@ -642,12 +652,12 @@
    "zeit": 1795993219.270768
   },
   "smt:BTC:ETH": {
-   "t": 1796090400000,
-   "zeit": 1796094144.48726
+   "t": 1796119200000,
+   "zeit": 1796122917.4575639
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796068800000,
-   "zeit": 1796072490.414124
+   "t": 1796119200000,
+   "zeit": 1796122917.4575639
   }
  },
  "status_nachricht": "1575110333385801839",
