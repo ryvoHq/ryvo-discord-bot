@@ -500,44 +500,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1809,
+ "laeufe": 1810,
  "lagebrief_stand": 1796095800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796113312.990109
+  ],
   "stunde": [
-   {
-    "dauer": 37.15015888214111,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "BS2LxosZgBdNgfSD6UVBXWPQR2FJbuad5BuqD4impump",
-    "name": "The Fold",
-    "sol": 85.00535906,
-    "spaet": false,
-    "symbol": "FOLD",
-    "t": 1796109569.8653505
-   },
-   {
-    "dauer": 334.4405586719513,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "3bBWM3A7zsxTZMcJb9iPQhdayua6gdMwSnhV3CjSpump",
-    "name": "PORKI",
-    "sol": 0.3083531080000007,
-    "spaet": false,
-    "symbol": "PORKI",
-    "t": 1796109619.1905377
-   },
-   {
-    "dauer": 346.7739727497101,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "GBgTzm64NCU43DnE2aNVf3E2obeDQJ1wiLFKBfrRpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796109670.0251756
-   },
    {
     "dauer": 137.0523407459259,
     "ersteller_verkauft": true,
@@ -693,6 +662,33 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796112979.953709
+   },
+   {
+    "dauer": 296.9617953300476,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "GziwXatnWiYN4MHL6oyM4XVq196TUUTA6QhqDKsepump",
+    "name": "NEWZEALAND",
+    "sol": 0.09228804599999998,
+    "spaet": false,
+    "symbol": "CHUR",
+    "t": 1796113059.6368258
+   },
+   {
+    "dauer": 323.81974697113037,
+    "ersteller_verkauft": false,
+    "kaeufer": 491,
+    "mint": "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump",
+    "name": "Justice For Haruka Yanase",
+    "sol": 83.14698684399973,
+    "spaet": false,
+    "symbol": "Haruka ",
+    "t": 1796113132.0913067
+   },
+   {
+    "mint": "Bgs8dz7hYBU6LbtPfojcWbBCuTxnKyivRRMNZU37pump",
+    "spaet": true,
+    "t": 1796113209.977199
    }
   ],
   "uebersicht": 1796112712.3853536
