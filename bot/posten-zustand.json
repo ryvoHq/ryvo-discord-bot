@@ -482,33 +482,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1782,
+ "laeufe": 1783,
  "lagebrief_stand": 1796095800,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796105725.6753333
+  ],
   "stunde": [
-   {
-    "dauer": 96.50053596496582,
-    "ersteller_verkauft": false,
-    "kaeufer": 217,
-    "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
-    "name": "Krusty Krypto",
-    "sol": 79.72360508499985,
-    "spaet": false,
-    "symbol": "KRUSTY",
-    "t": 1796101988.9225192
-   },
-   {
-    "dauer": 66.65000081062317,
-    "ersteller_verkauft": false,
-    "kaeufer": 153,
-    "mint": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
-    "name": "Krusty Krypto",
-    "sol": 68.808373423,
-    "spaet": false,
-    "symbol": "KRUSTY",
-    "t": 1796102040.575489
-   },
    {
     "dauer": 286.89274621009827,
     "ersteller_verkauft": true,
@@ -636,6 +616,32 @@
     "mint": "79cMGKw9ZEAXwsd689d8T3A959CaRm7STqg8PFLpump",
     "spaet": true,
     "t": 1796105269.4017909
+   },
+   {
+    "mint": "4Y2pPKH1yvZ3nGzVsCtHknPpPK7HMN1if8ZEpbCEpump",
+    "spaet": true,
+    "t": 1796105454.7315369
+   },
+   {
+    "dauer": 421.4143831729889,
+    "ersteller_verkauft": false,
+    "kaeufer": 432,
+    "mint": "9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump",
+    "name": "KarenBench",
+    "sol": 82.11735204899995,
+    "spaet": false,
+    "symbol": "KarenBench",
+    "t": 1796105466.6089103
+   },
+   {
+    "mint": "95DWH829CC22iR4HtE9YSn2tMwDZMgYWXgWbaDurpump",
+    "spaet": true,
+    "t": 1796105597.5918436
+   },
+   {
+    "mint": "AT5Y1FNwnxbuyvUM1B5LgT8n4NyNR42jdToTDLi9pump",
+    "spaet": true,
+    "t": 1796105708.20847
    }
   ],
   "uebersicht": 1796105425.6416736
