@@ -482,7 +482,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1790,
+ "laeufe": 1791,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -491,22 +491,6 @@
    1796107225.4229455
   ],
   "stunde": [
-   {
-    "mint": "5EaBcAYTv7vtW6UqX711g1X9VVkwicUc8Gv23ktDpump",
-    "spaet": true,
-    "t": 1796104160.5435667
-   },
-   {
-    "dauer": 218.88139963150024,
-    "ersteller_verkauft": false,
-    "kaeufer": 172,
-    "mint": "DW6ckppD9YwHhU6bM9CV3efDMFLHn6uFnwiER1iNpump",
-    "name": "FIGHT",
-    "sol": 82.52979406200006,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796104209.3974032
-   },
    {
     "mint": "4ArPQMYTTFaARhcMSdEBgxJj9ZkJbwcagavRs3Pvpump",
     "spaet": true,
@@ -698,6 +682,22 @@
     "mint": "ELqFwXuxkX7eAk7M7Lq5aAPNUUnD6YGbd2KMo3UVpump",
     "spaet": true,
     "t": 1796107377.3562858
+   },
+   {
+    "mint": "6hqkKmMxzzZsqCdSu1sSvoecYcZkJp5EM9GcVpoxpump",
+    "spaet": true,
+    "t": 1796107848.0465157
+   },
+   {
+    "dauer": 256.5610890388489,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "GYiYebJgaan2gB3dYqxbEn3qz8awZJiUVLeQiDTgpump",
+    "name": "adventures of Harley",
+    "sol": -0.04255053400000069,
+    "spaet": false,
+    "symbol": "aoh",
+    "t": 1796107850.3959792
    }
   ],
   "uebersicht": 1796105425.6416736
