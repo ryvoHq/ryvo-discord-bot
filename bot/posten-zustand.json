@@ -470,24 +470,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1728,
+ "laeufe": 1729,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
    1796090491.3554368
   ],
   "stunde": [
-   {
-    "dauer": 447.08508920669556,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "CGGiRmzz1JrCetZ1Z3xyxe4A1GHM9isUw1Kb9atYpump",
-    "name": "Dead Cat Bounce",
-    "sol": 47.98172888100001,
-    "spaet": false,
-    "symbol": "DCB",
-    "t": 1796087084.9305031
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -706,6 +695,28 @@
     "spaet": false,
     "symbol": "CHICK",
     "t": 1796090443.0851376
+   },
+   {
+    "dauer": 78.35431170463562,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Hg9mjxjZ2W5PMCe8LCJMcD4aEj3aRLKaAn8HkKHJCVkF",
+    "name": "Isket Dorma",
+    "sol": -0.4557908169999984,
+    "spaet": false,
+    "symbol": "DORM",
+    "t": 1796090550.6605093
+   },
+   {
+    "dauer": 94.75530910491943,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "Cmuwku2fTDpMkcJ3NoFxybDYcPfhCd32FHP4z6dfpump",
+    "name": "Rabbit + Ape",
+    "sol": 0.6115516709999994,
+    "spaet": false,
+    "symbol": "RAPE",
+    "t": 1796090659.9739394
    }
   ],
   "uebersicht": 1796090191.3969357
