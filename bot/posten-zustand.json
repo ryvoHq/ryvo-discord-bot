@@ -470,16 +470,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1722,
+ "laeufe": 1723,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "4r3qQk2UXJqo3h7d9Z3bHMXqrpq8ZypKzgfgMx6fpump",
-    "spaet": true,
-    "t": 1796085518.1606944
-   },
    {
     "dauer": 16.25542426109314,
     "ersteller_verkauft": false,
@@ -634,6 +629,33 @@
     "spaet": false,
     "symbol": "GT$$$$$AA",
     "t": 1796088869.6331449
+   },
+   {
+    "mint": "HBJEt3uyqfGMnZbT9KEmXtGDEu2tEtnq6sJHfZDRpump",
+    "spaet": true,
+    "t": 1796089045.013249
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BLoodmKsm8b7cJZT5KFUFdrP6Ui8tTobXnr8mPzVLife",
+    "name": "LIFEBLOOD",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1796089137.2011192
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ANTiPvZ7BxzsddnaDNFbmjbCAjVSzF7wteqoHbeHVAMP",
+    "name": "ANTIVAMP",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ANTI",
+    "t": 1796089137.2011192
    }
   ],
   "uebersicht": 1796086203.426112
