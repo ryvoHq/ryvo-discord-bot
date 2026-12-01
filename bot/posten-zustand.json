@@ -470,21 +470,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1720,
+ "laeufe": 1721,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9TFYnQQXmVWzK4qXykELAVFbCsXfuTqkWRj6Wrafpump",
-    "spaet": true,
-    "t": 1796084938.4307125
-   },
-   {
-    "mint": "JANSozKuAnWREP2M7xR3JH6miFuDhjUMKbhoDjKvpump",
-    "spaet": true,
-    "t": 1796084947.0119138
-   },
    {
     "mint": "4r3qQk2UXJqo3h7d9Z3bHMXqrpq8ZypKzgfgMx6fpump",
     "spaet": true,
@@ -601,6 +591,33 @@
     "mint": "7jEfoUEMKg1RRxPyFS4jwdrZbEhqx6fpjQGacBuypump",
     "spaet": true,
     "t": 1796088282.5768533
+   },
+   {
+    "mint": "45Wc3Ds7fu8rqaJ1uE6ocKxf2yJrAHSWtLQZKcvVpump",
+    "spaet": true,
+    "t": 1796088429.9442217
+   },
+   {
+    "dauer": 208.6062355041504,
+    "ersteller_verkauft": false,
+    "kaeufer": 176,
+    "mint": "GJqW1n7YM6dHP9s47a9qr84Sh4xQCAGhwe2UMMh7Px1r",
+    "name": "SAMSUNG",
+    "sol": 49.434211603000016,
+    "spaet": false,
+    "symbol": "Samsung",
+    "t": 1796088577.4392207
+   },
+   {
+    "dauer": 70.3416097164154,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5MozySsFi3eK5i9boN8SabMtpJS46z68mCuDNuxhpump",
+    "name": "PUMP",
+    "sol": 0.4047322949999998,
+    "spaet": false,
+    "symbol": "$PUMP",
+    "t": 1796088588.8905723
    }
   ],
   "uebersicht": 1796086203.426112
