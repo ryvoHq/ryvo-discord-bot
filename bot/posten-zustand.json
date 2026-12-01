@@ -536,51 +536,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1884,
+ "laeufe": 1885,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796133822.4396858
   ],
   "stunde": [
-   {
-    "mint": "HSjStsku3vmfsW3coezpkb3B2vHXNYSYQzymX4Zmpump",
-    "spaet": true,
-    "t": 1796130735.7045345
-   },
-   {
-    "dauer": 75.18336153030396,
-    "ersteller_verkauft": true,
-    "kaeufer": 347,
-    "mint": "6qzRLH2QzgrawVoN3pxarr75vcAgYSejqE67y19KNue2",
-    "name": "Baer and Ghost",
-    "sol": 84.9012654679997,
-    "spaet": false,
-    "symbol": "BAG",
-    "t": 1796130742.0376658
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HNSYWnNgTREoH1b9NN23L4eDBoiZW9zg8XsptoJcpump",
-    "name": "Tetsuo",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Tetsuo",
-    "t": 1796130775.4522083
-   },
-   {
-    "dauer": 80.20401096343994,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump",
-    "name": "Baer and Ghost",
-    "sol": 85.00535908099998,
-    "spaet": false,
-    "symbol": "BAG",
-    "t": 1796130809.075161
-   },
    {
     "dauer": 58.392531633377075,
     "ersteller_verkauft": false,
@@ -883,6 +845,17 @@
     "mint": "FuvrefCvHwXSwzx9t45XJQEKBrdbMuEppbdMVZ4Upump",
     "spaet": true,
     "t": 1796134116.7001593
+   },
+   {
+    "dauer": 152.76882362365723,
+    "ersteller_verkauft": true,
+    "kaeufer": 512,
+    "mint": "BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump",
+    "name": "CATMAN",
+    "sol": 82.61885158299968,
+    "spaet": false,
+    "symbol": "CATMAN",
+    "t": 1796134312.5592906
    }
   ],
   "uebersicht": 1796131942.2616434
