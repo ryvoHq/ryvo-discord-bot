@@ -537,21 +537,11 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1901,
+ "laeufe": 1902,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9PGsEjRhnPeugkhdsBzPsAebHxNA7C53hgGso7i5pump",
-    "spaet": true,
-    "t": 1796135509.656448
-   },
-   {
-    "mint": "HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump",
-    "spaet": true,
-    "t": 1796135710.9410007
-   },
    {
     "dauer": 69.3004937171936,
     "ersteller_verkauft": false,
@@ -792,6 +782,17 @@
     "spaet": false,
     "symbol": "SOLANA",
     "t": 1796138773.6552708
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cRhLKPZNYqEVr1aqZbr5JFi14g4HL5ppmJDZ43cpump",
+    "name": "United States Oil Index",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1796139114.7517183
    }
   ],
   "uebersicht": 1796136567.0243282
