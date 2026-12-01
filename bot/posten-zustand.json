@@ -554,37 +554,11 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1970,
+ "laeufe": 1971,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 150.44447422027588,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "7grp9KREBRfpBMuXxB8LWStvk5X2f3dFQ84wgu6ipump",
-    "name": "Persian cat ",
-    "sol": 0.10617450299999884,
-    "spaet": false,
-    "symbol": "pc",
-    "t": 1796155855.9852304
-   },
-   {
-    "mint": "Da3MuzBjbhrY3nchYeM85Jc8sUWAduVAWaJ7G8ANpump",
-    "spaet": true,
-    "t": 1796155860.1221917
-   },
-   {
-    "mint": "2bwwXgNQfgYX5YxcW1S9gJRdtczY69gVBnfYtbdJpump",
-    "spaet": true,
-    "t": 1796155971.7966034
-   },
-   {
-    "mint": "7Um9PXCLPE9rpv21CVmF1ELr1fBpHUm37AEpuAxJ1WHE",
-    "spaet": true,
-    "t": 1796155980.5128088
-   },
    {
     "dauer": 110.60987544059753,
     "ersteller_verkauft": true,
@@ -711,9 +685,20 @@
     "mint": "3aojw4NCGTdQtbbxPpzvqSzqbi7j5ZiyXoiD6QRapump",
     "spaet": true,
     "t": 1796159128.7793772
+   },
+   {
+    "dauer": 277.220810174942,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "6X7BgmS3kd6EncSMTu9VqkkSAxtAujnay8819tB3pump",
+    "name": "Check Engine Cat",
+    "sol": 2.3122606040000107,
+    "spaet": false,
+    "symbol": "CELCAT",
+    "t": 1796159572.3780475
    }
   ],
-  "uebersicht": 1796156063.3785818
+  "uebersicht": 1796159675.3249855
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
