@@ -500,7 +500,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1820,
+ "laeufe": 1821,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -509,22 +509,6 @@
    1796115154.5723479
   ],
   "stunde": [
-   {
-    "mint": "5zmpk3WsgScm4DDjxaYxDFTwZkzTdTxTmZAFjaWJpump",
-    "spaet": true,
-    "t": 1796112586.2365518
-   },
-   {
-    "dauer": 80.32462763786316,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "5oV5ruRP1voP9MPHmBMgNbqhXb4JHpXtsH1hTA3Apump",
-    "name": "Fighters",
-    "sol": 0.20627369000000015,
-    "spaet": false,
-    "symbol": "Fighters",
-    "t": 1796112705.3763814
-   },
    {
     "dauer": 2337.967918395996,
     "ersteller_verkauft": false,
@@ -826,9 +810,20 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1796115783.3895116
+   },
+   {
+    "dauer": 653.0431928634644,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "BVoev4q6oPkTz8MM3VNFGTK7q5hYkXeV4hhBUxjGpump",
+    "name": "Again",
+    "sol": -0.34249528799999945,
+    "spaet": false,
+    "symbol": "AG",
+    "t": 1796116245.1576004
    }
   ],
-  "uebersicht": 1796112712.3853536
+  "uebersicht": 1796116354.6320994
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
