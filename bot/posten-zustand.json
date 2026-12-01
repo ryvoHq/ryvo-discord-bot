@@ -470,27 +470,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1727,
+ "laeufe": 1728,
  "lagebrief_stand": 1796052600,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796090491.3554368
+  ],
   "stunde": [
-   {
-    "dauer": 309.8867778778076,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "Bge498cTJ1xfbP5gLgrjvG98h8nC5Lzbcz427m16pump",
-    "name": "support for Dawson Hoaglin",
-    "sol": -0.3825082700000002,
-    "spaet": false,
-    "symbol": "Dawsonhoa",
-    "t": 1796086619.3718593
-   },
-   {
-    "mint": "qhbWy2RS2nn8vFTMrkrLCHyqvJ4aqRK11z3Yk2Zpump",
-    "spaet": true,
-    "t": 1796086674.0037873
-   },
    {
     "dauer": 447.08508920669556,
     "ersteller_verkauft": false,
@@ -676,6 +662,50 @@
     "spaet": false,
     "symbol": "mayhem",
     "t": 1796090102.238026
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump",
+    "name": "Global Oil Dividend Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GODF",
+    "t": 1796090247.4940448
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+    "name": "Pepe Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PEGE",
+    "t": 1796090264.054192
+   },
+   {
+    "dauer": 959.8670885562897,
+    "ersteller_verkauft": true,
+    "kaeufer": 438,
+    "mint": "FiMgsegLwehk6MBv2eePCdTvmyW5isTRSAKnt7Djpump",
+    "name": "catwifblunt",
+    "sol": 23.099818747000032,
+    "spaet": false,
+    "symbol": "blunt",
+    "t": 1796090343.3319457
+   },
+   {
+    "dauer": 220.56293892860413,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "AWXzZquddxmcM3hA6Nj3TvFYAwnPMuMuG2V2bwEypump",
+    "name": "CRAZYCHICKENNN",
+    "sol": -1.5246606340000024,
+    "spaet": false,
+    "symbol": "CHICK",
+    "t": 1796090443.0851376
    }
   ],
   "uebersicht": 1796090191.3969357
