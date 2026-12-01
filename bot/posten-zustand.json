@@ -554,7 +554,7 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1962,
+ "laeufe": 1963,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
@@ -562,16 +562,6 @@
    1796155763.5415401
   ],
   "stunde": [
-   {
-    "mint": "ChrHRyNUoXonGaMoJdvZdofhT8iA6hYPHdnZx9kpump",
-    "spaet": true,
-    "t": 1796153472.0942628
-   },
-   {
-    "mint": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
-    "spaet": true,
-    "t": 1796153497.0975523
-   },
    {
     "mint": "3YPAhKtX9qTNRbrHxFNqz1n1p4KBECQenesJbZ6Mpump",
     "spaet": true,
@@ -725,6 +715,17 @@
     "spaet": false,
     "symbol": "SANTA",
     "t": 1796156869.6758451
+   },
+   {
+    "dauer": 379.30388927459717,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "28NoY9nvkgQKw35TYWyPxywwYWDkvC21hoM5fUsvpump",
+    "name": "DOT",
+    "sol": 0.11889376799999977,
+    "spaet": false,
+    "symbol": "DOT",
+    "t": 1796157251.5423543
    }
   ],
   "uebersicht": 1796156063.3785818
