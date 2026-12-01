@@ -500,26 +500,16 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1821,
+ "laeufe": 1822,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796113312.990109,
    1796114254.5079525,
-   1796115154.5723479
+   1796115154.5723479,
+   1796116654.0499387
   ],
   "stunde": [
-   {
-    "dauer": 2337.967918395996,
-    "ersteller_verkauft": false,
-    "kaeufer": 166,
-    "mint": "4mFaBCNN6jWaJdbUmPEZSVs4tcuW7ZFWY6scWKcKpump",
-    "name": "FIGHT",
-    "sol": 84.98648792399992,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796112979.953709
-   },
    {
     "dauer": 296.9617953300476,
     "ersteller_verkauft": true,
@@ -821,6 +811,33 @@
     "spaet": false,
     "symbol": "AG",
     "t": 1796116245.1576004
+   },
+   {
+    "dauer": 233.93894457817078,
+    "ersteller_verkauft": false,
+    "kaeufer": 148,
+    "mint": "CvZMCeBzVYnp4Q2SYzy9reUi7zirGrZyfvj3ZADHpump",
+    "name": "Groktimus",
+    "sol": 85.00535932099996,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1796116427.1132598
+   },
+   {
+    "mint": "BJs721iAYuBr3ycNBNKGcffdXNr4CQgZscCRMsbspump",
+    "spaet": true,
+    "t": 1796116450.1043832
+   },
+   {
+    "dauer": 993.9215314388275,
+    "ersteller_verkauft": true,
+    "kaeufer": 733,
+    "mint": "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump",
+    "name": "snowfall",
+    "sol": 84.75858782999987,
+    "spaet": false,
+    "symbol": "snowfall",
+    "t": 1796116451.8828032
    }
   ],
   "uebersicht": 1796116354.6320994
