@@ -525,27 +525,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1859,
+ "laeufe": 1860,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 235.58634185791016,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "DGdkbtBKiPyiBSAokVvScjMZRCnRb44e8ZhGMvhupump",
-    "name": "Green Santa",
-    "sol": 0.20887893300000018,
-    "spaet": false,
-    "symbol": "GSANTA",
-    "t": 1796123542.075455
-   },
-   {
-    "mint": "5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump",
-    "spaet": true,
-    "t": 1796123589.0477052
-   },
    {
     "dauer": 233.54177069664001,
     "ersteller_verkauft": false,
@@ -670,6 +654,22 @@
     "spaet": false,
     "symbol": "TTerminal",
     "t": 1796126808.6458297
+   },
+   {
+    "dauer": 177.1120789051056,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "84opjRRpiv55NKRyybVQoKrSHHvpsWahK4HDTPV2pump",
+    "name": "ULTRAPAID",
+    "sol": 0.2001423650000005,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796127001.6705153
+   },
+   {
+    "mint": "vzg24y29oHqfxJAGZWzhEThqC8z923TPK9rQJcJpump",
+    "spaet": true,
+    "t": 1796127089.2628539
    }
   ],
   "uebersicht": 1796124475.328955
