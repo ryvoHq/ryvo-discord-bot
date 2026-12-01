@@ -554,16 +554,13 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1975,
+ "laeufe": 1976,
  "lagebrief_stand": 1796139000,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796161175.2951102
+  ],
   "stunde": [
-   {
-    "mint": "D7KmSPY4D1YRYdatsXdrVxT61mfSN4Cgt7335qkGpump",
-    "spaet": true,
-    "t": 1796157458.4668777
-   },
    {
     "mint": "cQyHDRU8M6QBLTTKy9bGT49ZfMadb4B3wJ6vQ9Ppump",
     "spaet": true,
@@ -652,6 +649,44 @@
     "spaet": false,
     "symbol": "SOLANA BS",
     "t": 1796160800.264504
+   },
+   {
+    "dauer": 216.03166341781616,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "Er8xikisbwHX11p8z28JHPUFS4GZk7iwf7WEfNCApump",
+    "name": "JUMP COIN",
+    "sol": 0.004322777000000028,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1796161025.3610249
+   },
+   {
+    "dauer": 337.6871929168701,
+    "ersteller_verkauft": true,
+    "kaeufer": 490,
+    "mint": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+    "name": "Three-Armed Pikachu",
+    "sol": 64.03774307599987,
+    "spaet": false,
+    "symbol": "Pikachu",
+    "t": 1796161051.8386633
+   },
+   {
+    "dauer": 195.32684350013733,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8KcUoCi3FRb5XZUAgsCwTYAKGpZNNHE9KfDUrEh6pump",
+    "name": "SPACEX",
+    "sol": 0.12342811100000015,
+    "spaet": false,
+    "symbol": "SPACEXXX",
+    "t": 1796161141.6551673
+   },
+   {
+    "mint": "442UEctxJ36qqzXTzSkDY9FBgGNaoYKhH9UjE1Bupump",
+    "spaet": true,
+    "t": 1796161166.4902337
    }
   ],
   "uebersicht": 1796159675.3249855
