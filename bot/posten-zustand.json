@@ -536,51 +536,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1873,
+ "laeufe": 1874,
  "lagebrief_stand": 1796095800,
  "meme": {
-  "sofort": [
-   1796127517.4012482,
-   1796127517.4012482
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 281.36211109161377,
-    "ersteller_verkauft": false,
-    "kaeufer": 337,
-    "mint": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
-    "name": "Tiger Loaf",
-    "sol": 78.38541318300003,
-    "spaet": false,
-    "symbol": "TLOAF",
-    "t": 1796127513.4629633
-   },
-   {
-    "mint": "77K2D2F4BhyY1gVoWZotZKCanKo1Xbwesju3Ao1dpump",
-    "spaet": true,
-    "t": 1796127604.3480275
-   },
-   {
-    "mint": "GcUDNwxPRqFN4xJhHE5KVTWP4xqwMaJrM9beQGkjpump",
-    "spaet": true,
-    "t": 1796127616.2985044
-   },
-   {
-    "mint": "6vcybjMvhkj2WLUtYkKDFuMSNGSzvH5DMFPCGRg3pump",
-    "spaet": true,
-    "t": 1796127667.4829137
-   },
-   {
-    "dauer": 587.6471688747406,
-    "ersteller_verkauft": true,
-    "kaeufer": 148,
-    "mint": "A2QifyuzvWEshHRLJwGNzugKXUvQkUcVdLVZF42Zpump",
-    "name": "MrBeast",
-    "sol": 85.00535913000009,
-    "spaet": false,
-    "symbol": "MrBeast",
-    "t": 1796127707.8507292
-   },
    {
     "mint": "GJdyLB7pEMuBJBBiwNh2vyHsUaaVJCPnXp66a7HDpump",
     "spaet": true,
@@ -850,6 +810,50 @@
     "spaet": false,
     "symbol": "Dec",
     "t": 1796130988.0936062
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A7ipKjPLBbYPv4AGQdzy3Gb41Saurt6KSw3FxJkapump",
+    "name": "Tetsuo",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Tetsuo",
+    "t": 1796131075.8086524
+   },
+   {
+    "dauer": 262.63909435272217,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "6uRPLRTSxJDBARiF96tu7cope7hBkqkwB63whKJYpump",
+    "name": "shoe on toilet",
+    "sol": -0.023093611999999916,
+    "spaet": false,
+    "symbol": "sot",
+    "t": 1796131106.7480624
+   },
+   {
+    "dauer": 138.314621925354,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "Fo2cSAmw2o3pateaJuUYAWSTjsAn6JbHhEvsUv5rpump",
+    "name": "CATECOIN",
+    "sol": 0.4932750050000017,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796131142.9718392
+   },
+   {
+    "dauer": 123.81173157691956,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "8bhrHMPKitT8t7QeWaukdWLfSYvDCNpxKsBHZnU9pump",
+    "name": "USMS",
+    "sol": 0.10891338799999986,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796131190.7569168
    }
   ],
   "uebersicht": 1796128116.796185
