@@ -533,10 +533,11 @@
  "lab_scan": "2026-12-01",
  "lab_tageslog": [
   "Short EUR/USD 00:10 UTC, open at 1.0887",
-  "Long TSLA 00:10 UTC, open at 412.4"
+  "Long TSLA 00:10 UTC, open at 412.4",
+  "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1893,
+ "laeufe": 1894,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -544,28 +545,6 @@
    1796135022.6112478
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "121rS26KGXLNNTL2KezjhhnCvujsi3wCaRN9dNJ5pump",
-    "name": "EXEN",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EXEN",
-    "t": 1796133025.8942113
-   },
-   {
-    "dauer": 176.42046523094177,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "FQHYorZjoqGmYAzU38HpNqyU711u3R61JU2wJzjDpump",
-    "name": "BigPapa",
-    "sol": 0.24691790499999974,
-    "spaet": false,
-    "symbol": "Papi",
-    "t": 1796133254.8935964
-   },
    {
     "dauer": 120.17409443855286,
     "ersteller_verkauft": false,
@@ -827,6 +806,33 @@
     "mint": "BJFAhviLv66PPq7NYzmN2enzbkzPJkpTZadWe2L2pump",
     "spaet": true,
     "t": 1796136514.35675
+   },
+   {
+    "dauer": 88.93484687805176,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "DgEzoHiqVyHZBRAjp9hRvJLy7ASt5ozzQM6rMHSUpump",
+    "name": "Vbuck 2",
+    "sol": 0.46234334899999996,
+    "spaet": false,
+    "symbol": "VBUCK2",
+    "t": 1796136629.520279
+   },
+   {
+    "mint": "EFwxUL8V3z1NNZfs6S3kKP5AuLybKgB8PjYB1Lx3pump",
+    "spaet": true,
+    "t": 1796136757.4569502
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5wkpdCJ3Dztw5FgjfC3GUsp21hWnT3gk7DYvjAmpump",
+    "name": "FODF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FODF",
+    "t": 1796136852.1304672
    }
   ],
   "uebersicht": 1796136567.0243282
@@ -838,8 +844,9 @@
   "HYPE": 1796133823.8886983,
   "MOODENG": 1795682429.2791297,
   "SOL": 1795791003.9843273,
-  "TRUMP": 1796092293.7697148,
+  "TRUMP": 1796136869.7508736,
   "XRP": 1795791003.9843273,
+  "xyz:CL": 1796136869.7508736,
   "xyz:NVDA": 1796119709.3089778,
   "xyz:SILVER": 1796093247.5804737,
   "xyz:TSLA": 1796043467.0678923,
