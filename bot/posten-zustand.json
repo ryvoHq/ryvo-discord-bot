@@ -482,24 +482,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1783,
+ "laeufe": 1784,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796105725.6753333
   ],
   "stunde": [
-   {
-    "dauer": 286.89274621009827,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "2Fnj3KmDYwBAWcQXnANmX5jXkLsSjEY5xsdrKBhtpump",
-    "name": "shay",
-    "sol": 4.216711613999998,
-    "spaet": false,
-    "symbol": "shay",
-    "t": 1796102251.8179295
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -642,6 +631,33 @@
     "mint": "AT5Y1FNwnxbuyvUM1B5LgT8n4NyNR42jdToTDLi9pump",
     "spaet": true,
     "t": 1796105708.20847
+   },
+   {
+    "mint": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+    "spaet": true,
+    "t": 1796105761.0598278
+   },
+   {
+    "dauer": 844.978387594223,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "BJdwhxasShA59dV3FgZPMqNpFTyMpfjJADr4qy62pump",
+    "name": "Infinine Montra Glitch",
+    "sol": 0.08411920600000002,
+    "spaet": false,
+    "symbol": "IMG",
+    "t": 1796105801.2200887
+   },
+   {
+    "dauer": 282.7276451587677,
+    "ersteller_verkauft": false,
+    "kaeufer": 167,
+    "mint": "AykftU2TeRTaLQTGyBNcV4MgYu9KrxTC6EeWJUfdpump",
+    "name": "FIGHT",
+    "sol": 85.1153972920001,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796105849.1799207
    }
   ],
   "uebersicht": 1796105425.6416736
