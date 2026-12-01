@@ -542,35 +542,14 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1914,
+ "laeufe": 1915,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
-   1796141140.1608944
+   1796141140.1608944,
+   1796142988.4069963
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "cRhLKPZNYqEVr1aqZbr5JFi14g4HL5ppmJDZ43cpump",
-    "name": "United States Oil Index",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796139114.7517183
-   },
-   {
-    "dauer": 214.7639560699463,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "Ec9YWdN2Piqsd7VnWKb7yr12XkYPDj1whanfMoUipump",
-    "name": "MOON BUCK$",
-    "sol": 3.159981431000005,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1796139375.7398503
-   },
    {
     "dauer": 131.85746121406555,
     "ersteller_verkauft": true,
@@ -762,6 +741,33 @@
     "spaet": false,
     "symbol": "QUEEN",
     "t": 1796142565.2071106
+   },
+   {
+    "dauer": 90.67556929588318,
+    "ersteller_verkauft": true,
+    "kaeufer": 183,
+    "mint": "GdRcEwBqTsZqmQnkSpxEtfy4qz8uKRjFrFTDRRgnpump",
+    "name": "Solana Pepe",
+    "sol": 48.011951260000025,
+    "spaet": false,
+    "symbol": "SEPE",
+    "t": 1796142744.4339426
+   },
+   {
+    "dauer": 184.49271869659424,
+    "ersteller_verkauft": false,
+    "kaeufer": 335,
+    "mint": "7RVAimyvKCg2ADjV7QF1ZkTyYUQzW52s7TuZtYfApump",
+    "name": "tailinu",
+    "sol": 67.52490570399978,
+    "spaet": false,
+    "symbol": "TAILINU",
+    "t": 1796142830.3651872
+   },
+   {
+    "mint": "9xeppfERMsBDqUSXgcxM7jxZ3XVJmnMbaukQ9mMvpump",
+    "spaet": true,
+    "t": 1796142948.9186738
    }
   ],
   "uebersicht": 1796140239.784834
