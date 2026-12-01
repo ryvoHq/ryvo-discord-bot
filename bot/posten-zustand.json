@@ -482,7 +482,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1773,
+ "laeufe": 1774,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -490,22 +490,6 @@
    1796100541.9114084
   ],
   "stunde": [
-   {
-    "dauer": 46.88250970840454,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "B7AKauFiqZhghdTHMJ5y5hHJopr38UmiooDxDKWcpump",
-    "name": "attention",
-    "sol": 3.991111703,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1796099634.5547557
-   },
-   {
-    "mint": "H8ycXRhrqU1AJutxSkHv5LTPNa5BoZyxPJEsV7Zkpump",
-    "spaet": true,
-    "t": 1796099642.7801514
-   },
    {
     "dauer": 450.66427302360535,
     "ersteller_verkauft": false,
@@ -699,6 +683,44 @@
     "mint": "GFkfyH6FEdipub87UgRDF4KAJGSETzxgT3URHfuCpump",
     "spaet": true,
     "t": 1796102976.8987987
+   },
+   {
+    "dauer": 173.1133418083191,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "4KEuUkFDFg59MzjPjPmuKmovsVYKD5pX1QgQ6Vgjpump",
+    "name": "Niftski",
+    "sol": 1.2984030740000003,
+    "spaet": false,
+    "symbol": "SMB",
+    "t": 1796103002.6143258
+   },
+   {
+    "mint": "Avcxt69NjHEx5sQcsm31PQCrq4B5QhtHv8TUrhXMpump",
+    "spaet": true,
+    "t": 1796103119.004007
+   },
+   {
+    "dauer": 606.2523646354675,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "5BV7Fxg9xhiwQWqWLxKAY6kGnnpm3GLmFUnGAuKNpump",
+    "name": "PVE",
+    "sol": 0.33564833799999994,
+    "spaet": false,
+    "symbol": "PVE",
+    "t": 1796103262.6381328
+   },
+   {
+    "dauer": 912.3388314247131,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "4nhVRBvCdBiDwfw5d2HHYKmZZvMunKpiSzL7Qji9pump",
+    "name": "CityBull",
+    "sol": 0.24681339300000005,
+    "spaet": false,
+    "symbol": "CityBull",
+    "t": 1796103282.6363075
    }
   ],
   "uebersicht": 1796101141.8893406
