@@ -511,40 +511,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1838,
+ "laeufe": 1839,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796119107.7833242
   ],
   "stunde": [
-   {
-    "dauer": 621.4308495521545,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "9Ww1mh7SEEUpRjceESALouPCUN8mhurLQk8ng6jHpump",
-    "name": "smiley",
-    "sol": 0.5349180439999998,
-    "spaet": false,
-    "symbol": "smiley",
-    "t": 1796117565.1373956
-   },
-   {
-    "mint": "CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump",
-    "spaet": true,
-    "t": 1796117600.7123735
-   },
-   {
-    "dauer": 344.06916189193726,
-    "ersteller_verkauft": false,
-    "kaeufer": 146,
-    "mint": "AXJAEdWbdihss48ZhYLxfcks4LZHC7zhPFZ36UJhpump",
-    "name": "fomo ecosystem",
-    "sol": 87.22903042899993,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796117616.9523952
-   },
    {
     "dauer": 341.4972548484802,
     "ersteller_verkauft": true,
@@ -635,6 +608,22 @@
     "spaet": false,
     "symbol": "MCC",
     "t": 1796120987.2632966
+   },
+   {
+    "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+    "spaet": true,
+    "t": 1796121335.662314
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sSR1ayXk69Y5Afxe8frqUmfik2tuqQBAN82poKspump",
+    "name": "United Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBR",
+    "t": 1796121402.1860487
    }
   ],
   "uebersicht": 1796120820.4252458
