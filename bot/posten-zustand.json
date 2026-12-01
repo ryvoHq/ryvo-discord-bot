@@ -511,35 +511,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1842,
+ "laeufe": 1843,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796119107.7833242
+   1796119107.7833242,
+   1796122618.3440409
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vnnsWdp2otPCqYc5MoZuNopN2K5Z7djQhi8CiPwpump",
-    "name": "Federal Oil Dividend Fund",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FODF",
-    "t": 1796118759.0160809
-   },
-   {
-    "dauer": 781.4021508693695,
-    "ersteller_verkauft": false,
-    "kaeufer": 640,
-    "mint": "Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-    "name": "LIFE / BUILD 01",
-    "sol": 86.09426787599966,
-    "spaet": false,
-    "symbol": "LB01",
-    "t": 1796118999.3729603
-   },
    {
     "mint": "D4y9sZrXTN9po7TkYRu2ESSJ5TJL1FPwMLmHdY8zpump",
     "spaet": true,
@@ -597,6 +576,28 @@
     "spaet": false,
     "symbol": "ASTRALIS",
     "t": 1796122017.2260342
+   },
+   {
+    "dauer": 917.9567584991455,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "83Bna2ceuS4ABzc2bvyWoGGxgvF4FoaRLpQNbocspump",
+    "name": "trench life",
+    "sol": -0.969531209999998,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796122405.9243104
+   },
+   {
+    "dauer": 1495.0205628871918,
+    "ersteller_verkauft": false,
+    "kaeufer": 935,
+    "mint": "Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump",
+    "name": "Kyber Galaxy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KYBER",
+    "t": 1796122593.5375144
    }
   ],
   "uebersicht": 1796120820.4252458
