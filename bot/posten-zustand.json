@@ -500,46 +500,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1829,
+ "laeufe": 1830,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796115154.5723479,
    1796116654.0499387
   ],
   "stunde": [
-   {
-    "mint": "EeecqHhZ34UbrZ6WiRpD7LzGadJRQLyB4yLPN2CQpump",
-    "spaet": true,
-    "t": 1796114938.8990898
-   },
-   {
-    "mint": "FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump",
-    "spaet": true,
-    "t": 1796114948.1012137
-   },
-   {
-    "dauer": 1013.9728178977966,
-    "ersteller_verkauft": false,
-    "kaeufer": 196,
-    "mint": "7Z9S51Exixufq6B83pDUwicfz4DgkRf6J3iqZ85Zpump",
-    "name": "FIGHT",
-    "sol": 84.92081706400019,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796115051.4871686
-   },
-   {
-    "dauer": 1160.2292699813843,
-    "ersteller_verkauft": false,
-    "kaeufer": 463,
-    "mint": "DYA6YyiT9SYAGDfwZkDYxkudANADgMwDK716gfLJpump",
-    "name": "The Final Coin",
-    "sol": 84.93272012499996,
-    "spaet": false,
-    "symbol": "Coin",
-    "t": 1796115059.3648305
-   },
    {
     "dauer": 80.04498624801636,
     "ersteller_verkauft": false,
@@ -756,6 +723,44 @@
     "spaet": false,
     "symbol": "ZCLAUDIA",
     "t": 1796118385.531293
+   },
+   {
+    "mint": "CmPE3yKAsAENfB5YcJNQN1NEWGbgbimMazm9yeitpump",
+    "spaet": true,
+    "t": 1796118555.6418545
+   },
+   {
+    "dauer": 47.953105211257935,
+    "ersteller_verkauft": false,
+    "kaeufer": 64,
+    "mint": "BQtvftoCCxSAtgAceYEpbNXzxVaUyaBJqXirk3F9pump",
+    "name": "Kitty",
+    "sol": 85.00535921699998,
+    "spaet": false,
+    "symbol": "Kitty",
+    "t": 1796118589.0596366
+   },
+   {
+    "dauer": 1120.0586431026459,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "9JrksAGgLXmg7eyPSkTMpSZi4zvUvvhyxEUKmJvZpump",
+    "name": "Kitty",
+    "sol": 0.055637325999999175,
+    "spaet": false,
+    "symbol": "Kitty",
+    "t": 1796118666.6177146
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "vnnsWdp2otPCqYc5MoZuNopN2K5Z7djQhi8CiPwpump",
+    "name": "Federal Oil Dividend Fund",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FODF",
+    "t": 1796118759.0160809
    }
   ],
   "uebersicht": 1796116354.6320994
