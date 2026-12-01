@@ -482,7 +482,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1788,
+ "laeufe": 1789,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -491,22 +491,6 @@
    1796107225.4229455
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "QdNzzeHTkL6DtRBdK5sbyCmBZYRKrxeoVCEC2YFpump",
-    "name": "PROJECT VIDA",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VIDA",
-    "t": 1796103751.5850313
-   },
-   {
-    "mint": "5GX6kT2p1f4fvfpxcExENU3UPqZDio1soxYLUtwCpump",
-    "spaet": true,
-    "t": 1796103755.0708454
-   },
    {
     "mint": "5EaBcAYTv7vtW6UqX711g1X9VVkwicUc8Gv23ktDpump",
     "spaet": true,
@@ -698,6 +682,22 @@
     "spaet": false,
     "symbol": "PIGOGO",
     "t": 1796107200.910653
+   },
+   {
+    "dauer": 451.85289692878723,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "28MaXha9GcLcatNhD4PTnjz63uhRfmoU8eQSzqUHpump",
+    "name": "FIGHT",
+    "sol": 0.17742410299999944,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796107368.8086545
+   },
+   {
+    "mint": "ELqFwXuxkX7eAk7M7Lq5aAPNUUnD6YGbd2KMo3UVpump",
+    "spaet": true,
+    "t": 1796107377.3562858
    }
   ],
   "uebersicht": 1796105425.6416736
