@@ -554,7 +554,7 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1958,
+ "laeufe": 1959,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
@@ -562,17 +562,6 @@
    1796155763.5415401
   ],
   "stunde": [
-   {
-    "dauer": 118.55930590629578,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "E3JrcrZoU7Zx4yZ8fWoNRgFS1MLPzmPYCKU6Ywfgpump",
-    "name": "若い魚",
-    "sol": 2.101138924,
-    "spaet": false,
-    "symbol": "若い魚",
-    "t": 1796152303.4732597
-   },
    {
     "dauer": 0.0009927749633789062,
     "ersteller_verkauft": false,
@@ -703,9 +692,35 @@
     "mint": "2SiBzEATv9dLi1uCiQxYAfo2yH1iJM4AtCm7dcrTjr3Q",
     "spaet": true,
     "t": 1796155736.2664454
+   },
+   {
+    "dauer": 150.44447422027588,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "7grp9KREBRfpBMuXxB8LWStvk5X2f3dFQ84wgu6ipump",
+    "name": "Persian cat ",
+    "sol": 0.10617450299999884,
+    "spaet": false,
+    "symbol": "pc",
+    "t": 1796155855.9852304
+   },
+   {
+    "mint": "Da3MuzBjbhrY3nchYeM85Jc8sUWAduVAWaJ7G8ANpump",
+    "spaet": true,
+    "t": 1796155860.1221917
+   },
+   {
+    "mint": "2bwwXgNQfgYX5YxcW1S9gJRdtczY69gVBnfYtbdJpump",
+    "spaet": true,
+    "t": 1796155971.7966034
+   },
+   {
+    "mint": "7Um9PXCLPE9rpv21CVmF1ELr1fBpHUm37AEpuAxJ1WHE",
+    "spaet": true,
+    "t": 1796155980.5128088
    }
   ],
-  "uebersicht": 1796151472.5823762
+  "uebersicht": 1796156063.3785818
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
