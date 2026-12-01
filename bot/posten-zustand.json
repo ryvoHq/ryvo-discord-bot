@@ -500,36 +500,11 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1801,
+ "laeufe": 1802,
  "lagebrief_stand": 1796095800,
  "meme": {
-  "sofort": [
-   1796107225.4229455,
-   1796107225.4229455
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 1158.9895596504211,
-    "ersteller_verkauft": true,
-    "kaeufer": 686,
-    "mint": "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
-    "name": "OrangeCoin",
-    "sol": 82.88646885499979,
-    "spaet": false,
-    "symbol": "Orange",
-    "t": 1796107071.3433812
-   },
-   {
-    "dauer": 686.0690155029297,
-    "ersteller_verkauft": false,
-    "kaeufer": 263,
-    "mint": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
-    "name": "PIGOGO",
-    "sol": 85.09070321999995,
-    "spaet": false,
-    "symbol": "PIGOGO",
-    "t": 1796107200.910653
-   },
    {
     "dauer": 451.85289692878723,
     "ersteller_verkauft": true,
@@ -761,6 +736,16 @@
     "spaet": false,
     "symbol": "FOLD",
     "t": 1796110521.083402
+   },
+   {
+    "mint": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+    "spaet": true,
+    "t": 1796110807.835138
+   },
+   {
+    "mint": "A8bqoehLZfZ9Rzo9Q8eULEjsmfvARnR6LvDhQBkypump",
+    "spaet": true,
+    "t": 1796110830.5806506
    }
   ],
   "uebersicht": 1796109069.3337712
