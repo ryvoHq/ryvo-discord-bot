@@ -469,25 +469,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1713,
+ "laeufe": 1714,
  "lagebrief_stand": 1796052600,
  "meme": {
   "sofort": [
-   1796082832.9983525,
    1796084703.8033156
   ],
   "stunde": [
-   {
-    "dauer": 198.19962334632874,
-    "ersteller_verkauft": false,
-    "kaeufer": 337,
-    "mint": "4j88Rr7X9BR9BMjDJa96JnVQNFBd3HWykTh5XDyXpump",
-    "name": "Minerva Short Fund",
-    "sol": 39.22465592399996,
-    "spaet": false,
-    "symbol": "MINERVA",
-    "t": 1796082701.1653297
-   },
    {
     "dauer": 22.014453411102295,
     "ersteller_verkauft": false,
@@ -599,6 +587,17 @@
     "mint": "4r3qQk2UXJqo3h7d9Z3bHMXqrpq8ZypKzgfgMx6fpump",
     "spaet": true,
     "t": 1796085518.1606944
+   },
+   {
+    "dauer": 16.25542426109314,
+    "ersteller_verkauft": false,
+    "kaeufer": 142,
+    "mint": "36TC49PTPZ7phBARfsZG71HWWsf6evserdWYAevkpump",
+    "name": "shift",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "shift",
+    "t": 1796086363.3934839
    }
   ],
   "uebersicht": 1796086203.426112
