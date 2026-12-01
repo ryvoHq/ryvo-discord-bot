@@ -558,16 +558,13 @@
   "Short TRUMP closed, loss -1.12R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1994,
+ "laeufe": 1995,
  "lagebrief_stand": 1796139000,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796166379.6663034
+  ],
   "stunde": [
-   {
-    "mint": "CMDFCQRmSEyuGv2kywVJQWc2qmqsWYNivDPxPXuUKLfw",
-    "spaet": true,
-    "t": 1796162548.0877795
-   },
    {
     "mint": "AmvJo6S97Vg5NaTUHUQFWdcDLTcdNiJwketyMtqnpump",
     "spaet": true,
@@ -746,6 +743,65 @@
     "spaet": false,
     "symbol": "PUMPCEMBER",
     "t": 1796165755.4182093
+   },
+   {
+    "dauer": 23.148518562316895,
+    "ersteller_verkauft": false,
+    "kaeufer": 46,
+    "mint": "GB8rZpFWJQS5DCWbCX8ANvGHUZU5zTf8mSoheTWopump",
+    "name": "RIP Warren Buffett",
+    "sol": 85.00535916299995,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796166092.075631
+   },
+   {
+    "mint": "9Rt4uTek8dvJwXwYrs7vLUo3zYCDkghQyRWTikGdpump",
+    "spaet": true,
+    "t": 1796166105.4147754
+   },
+   {
+    "mint": "9GGrFEohPGwUWbBFnt13HLgXXarkwv9ToCwzkUEbpump",
+    "spaet": true,
+    "t": 1796166107.8225727
+   },
+   {
+    "dauer": 25.175666570663452,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "DK4bHdiXchXmYEU1bFPzL4hxuRvz3v2SwpsX5qoQpump",
+    "name": "BUFFETCOIN",
+    "sol": 85.0053592529999,
+    "spaet": false,
+    "symbol": "BUFFETCOIN",
+    "t": 1796166132.2739031
+   },
+   {
+    "mint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+    "spaet": true,
+    "t": 1796166161.2155998
+   },
+   {
+    "dauer": 232.78915548324585,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "BxdtfEN5gQ7fNX8DVXMA5sQ8RbxzZQwJu5GqnoSppump",
+    "name": "MONEYY",
+    "sol": 0.148156566,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1796166223.5505946
+   },
+   {
+    "dauer": 185.09946036338806,
+    "ersteller_verkauft": false,
+    "kaeufer": 370,
+    "mint": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+    "name": "BUFFE",
+    "sol": 86.449848074,
+    "spaet": false,
+    "symbol": "BUFFE",
+    "t": 1796166346.3540807
    }
   ],
   "uebersicht": 1796163340.4854372
