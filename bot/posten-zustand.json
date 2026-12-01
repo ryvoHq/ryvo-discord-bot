@@ -500,12 +500,13 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1816,
+ "laeufe": 1817,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
    1796113312.990109,
-   1796114254.5079525
+   1796114254.5079525,
+   1796115154.5723479
   ],
   "stunde": [
    {
@@ -732,6 +733,60 @@
     "mint": "37L3FhCwoTLnLqUVPKQxa1huCtpatuZwYVoiULGbpump",
     "spaet": true,
     "t": 1796114816.1121566
+   },
+   {
+    "dauer": 3.043281078338623,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2ZCgxh6GgrbDuDdeSFXvXcgbs2hscpbuAjFA3W7tpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796114876.6523118
+   },
+   {
+    "dauer": 268.92489886283875,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "J5y7kJNuZVbtX8NTU5EHZhSg7jde4ocTfeXZWgQxpump",
+    "name": "Haaland Hair",
+    "sol": 0.11767434100000021,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1796114895.377855
+   },
+   {
+    "mint": "EeecqHhZ34UbrZ6WiRpD7LzGadJRQLyB4yLPN2CQpump",
+    "spaet": true,
+    "t": 1796114938.8990898
+   },
+   {
+    "mint": "FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump",
+    "spaet": true,
+    "t": 1796114948.1012137
+   },
+   {
+    "dauer": 1013.9728178977966,
+    "ersteller_verkauft": false,
+    "kaeufer": 196,
+    "mint": "7Z9S51Exixufq6B83pDUwicfz4DgkRf6J3iqZ85Zpump",
+    "name": "FIGHT",
+    "sol": 84.92081706400019,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796115051.4871686
+   },
+   {
+    "dauer": 1160.2292699813843,
+    "ersteller_verkauft": false,
+    "kaeufer": 463,
+    "mint": "DYA6YyiT9SYAGDfwZkDYxkudANADgMwDK716gfLJpump",
+    "name": "The Final Coin",
+    "sol": 84.93272012499996,
+    "spaet": false,
+    "symbol": "Coin",
+    "t": 1796115059.3648305
    }
   ],
   "uebersicht": 1796112712.3853536
