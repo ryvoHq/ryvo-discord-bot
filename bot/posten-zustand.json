@@ -536,51 +536,14 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1886,
+ "laeufe": 1887,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796133822.4396858
+   1796133822.4396858,
+   1796135022.6112478
   ],
   "stunde": [
-   {
-    "dauer": 138.314621925354,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "Fo2cSAmw2o3pateaJuUYAWSTjsAn6JbHhEvsUv5rpump",
-    "name": "CATECOIN",
-    "sol": 0.4932750050000017,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1796131142.9718392
-   },
-   {
-    "dauer": 123.81173157691956,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "8bhrHMPKitT8t7QeWaukdWLfSYvDCNpxKsBHZnU9pump",
-    "name": "USMS",
-    "sol": 0.10891338799999986,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796131190.7569168
-   },
-   {
-    "mint": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
-    "spaet": true,
-    "t": 1796131372.0816822
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8aBvEtYnhtohSvwJ7v91EoK5RZJRYn9J9zgTaJe2pump",
-    "name": "PROJECT VIDA",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VIDA",
-    "t": 1796131420.3153644
-   },
    {
     "dauer": 108.66822028160095,
     "ersteller_verkauft": false,
@@ -828,6 +791,22 @@
     "spaet": false,
     "symbol": "POISPANTS",
     "t": 1796134635.2057211
+   },
+   {
+    "dauer": 194.24642252922058,
+    "ersteller_verkauft": false,
+    "kaeufer": 340,
+    "mint": "99aqtEUCP6FM84zGHd5QJK664LF3YGp1cjEuActNpump",
+    "name": "Bonniecoin",
+    "sol": 77.35332486099988,
+    "spaet": false,
+    "symbol": "Bonnie",
+    "t": 1796134725.3680902
+   },
+   {
+    "mint": "8ppE1AFvaC8kVsBz3eSueVyxZdep4t6E8TekLFUbpump",
+    "spaet": true,
+    "t": 1796134853.133167
    }
   ],
   "uebersicht": 1796131942.2616434
