@@ -482,27 +482,15 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1766,
+ "laeufe": 1767,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
-   1796097793.8087158,
    1796099341.7549386,
    1796099941.742361,
    1796100541.9114084
   ],
   "stunde": [
-   {
-    "dauer": 671.1856598854065,
-    "ersteller_verkauft": true,
-    "kaeufer": 658,
-    "mint": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
-    "name": "Condom Inu",
-    "sol": 76.73750998899976,
-    "spaet": false,
-    "symbol": "CI",
-    "t": 1796097750.7033265
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -659,6 +647,22 @@
     "mint": "DHD1mnCqCWhsN2kah2yMqVf1jLT8Cr2BYcca1bNpump",
     "spaet": true,
     "t": 1796101040.7534204
+   },
+   {
+    "dauer": 223.41914224624634,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "6VSA12ttnn81b7etUc8Gfoiasps7mwh7hHaphDcWpump",
+    "name": "shay",
+    "sol": 0.9374855040000021,
+    "spaet": false,
+    "symbol": "shay",
+    "t": 1796101260.3292012
+   },
+   {
+    "mint": "66viYjyW2E6TGnJCiCbSUvgYZfHVFmDSdsSkaFw8pump",
+    "spaet": true,
+    "t": 1796101388.6389952
    }
   ],
   "uebersicht": 1796101141.8893406
@@ -715,5 +719,5 @@
  "swing_tag": "2026-11-30",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-11-30"
+ "thread_tag": "2026-12-01"
 }
