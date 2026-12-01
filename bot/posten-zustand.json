@@ -536,7 +536,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1892,
+ "laeufe": 1893,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -544,16 +544,6 @@
    1796135022.6112478
   ],
   "stunde": [
-   {
-    "mint": "BdSnG1oYfeGJBsJFLZ5dNyk2g18q7RGZBwQyTLwypump",
-    "spaet": true,
-    "t": 1796132797.0984058
-   },
-   {
-    "mint": "EuRQPhDap1nbkMnNur25gWbUNCjZUXHY6xdNFydopump",
-    "spaet": true,
-    "t": 1796132879.5567837
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -784,9 +774,62 @@
     "mint": "GxhEYYNrPDLYBK3Sq3MncfBLLeXXW6aLkbRhBVzwpump",
     "spaet": true,
     "t": 1796136120.8042612
+   },
+   {
+    "dauer": 218.50030303001404,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "9UZBWZeSBQ5Pu1q9mfhuNWgLW2LZ4boR1DFoGb41pump",
+    "name": "red",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "red",
+    "t": 1796136269.401557
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "LqAH399qjSNwHU4HA2mLXiZiFw2ZU3BdEPG2EwWpump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796136312.760452
+   },
+   {
+    "dauer": 97.93616604804993,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "FrvXE5X9YwSEYAYfKBKomrPaDRgH7HS36nzdocC4pump",
+    "name": "Official Roblox Coin",
+    "sol": 1.314502604,
+    "spaet": false,
+    "symbol": "ROBLOX",
+    "t": 1796136329.4485145
+   },
+   {
+    "mint": "CzbHjcuBpCKW2tyUep8gjiU5UJKiPub48yvWvJepump",
+    "spaet": true,
+    "t": 1796136459.8114402
+   },
+   {
+    "mint": "A6HFEbbZgsGsGzLvMPtzkJvhUPvAYoXCED7m9FUhpump",
+    "spaet": true,
+    "t": 1796136474.234934
+   },
+   {
+    "mint": "GktTgpG2pHjSMJyALJZhjqcAbWp5mKXMmU3nDHfupump",
+    "spaet": true,
+    "t": 1796136481.7540562
+   },
+   {
+    "mint": "BJFAhviLv66PPq7NYzmN2enzbkzPJkpTZadWe2L2pump",
+    "spaet": true,
+    "t": 1796136514.35675
    }
   ],
-  "uebersicht": 1796131942.2616434
+  "uebersicht": 1796136567.0243282
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
