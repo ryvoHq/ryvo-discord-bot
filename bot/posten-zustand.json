@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-11-30",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-11-30",
+ "chart_tag": "2026-12-01",
  "ebenen_krypto": "2026-12-01",
  "ebenen_trad": "2026-11-30",
  "ezb_tag": "2026-11-30",
@@ -474,7 +474,7 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-11-30",
- "krypto_tag": "2026-11-30",
+ "krypto_tag": "2026-12-01",
  "lab_log_tag": "2026-11-30",
  "lab_scan": "2026-12-01",
  "lab_tageslog": [
@@ -482,7 +482,7 @@
   "Long TSLA 00:10 UTC, open at 412.4"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 1792,
+ "laeufe": 1793,
  "lagebrief_stand": 1796095800,
  "meme": {
   "sofort": [
@@ -491,11 +491,6 @@
    1796107225.4229455
   ],
   "stunde": [
-   {
-    "mint": "4ArPQMYTTFaARhcMSdEBgxJj9ZkJbwcagavRs3Pvpump",
-    "spaet": true,
-    "t": 1796104830.6628885
-   },
    {
     "mint": "8EyR2VZqEzbGe9yftdmtuThgqSqm6yQ5meZZAcGXpump",
     "spaet": true,
@@ -698,6 +693,38 @@
     "spaet": false,
     "symbol": "aoh",
     "t": 1796107850.3959792
+   },
+   {
+    "mint": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+    "spaet": true,
+    "t": 1796108222.1294725
+   },
+   {
+    "dauer": 181.19866728782654,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "quBPhfK9P51ryjcv5Xzht2SvRvVXv3mrGsQ4KPrpump",
+    "name": "PORKI",
+    "sol": 0.2813399100000001,
+    "spaet": false,
+    "symbol": "PORKI",
+    "t": 1796108253.9980593
+   },
+   {
+    "dauer": 156.4446530342102,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "CBgYaKsSKeXs8SyjyR1urvbBrbTycvMZk38xrF4jpump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.21710418899999984,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1796108303.4920144
+   },
+   {
+    "mint": "E3XAJTd9ALsSWLMENChNGYtBxZQUZXBhsjTXwnznpump",
+    "spaet": true,
+    "t": 1796108442.9489946
    }
   ],
   "uebersicht": 1796105425.6416736
