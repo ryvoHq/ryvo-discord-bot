@@ -595,69 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2225,
+ "laeufe": 2226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796229055.0128596,
-   1796231433.8382375
+   1796231433.8382375,
+   1796231733.8283572
   ],
   "stunde": [
-   {
-    "dauer": 0.0002682209014892578,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
-    "name": "Blackout",
-    "sol": 85.005359071,
-    "spaet": false,
-    "symbol": "BLACKOUT",
-    "t": 1796227842.7304358
-   },
-   {
-    "dauer": 64.41807556152344,
-    "ersteller_verkauft": true,
-    "kaeufer": 182,
-    "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
-    "name": "KINDNESS COIN",
-    "sol": 82.07777972099991,
-    "spaet": false,
-    "symbol": "KINDNESS",
-    "t": 1796227882.5847518
-   },
-   {
-    "dauer": 24.001923322677612,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "JE8AGLGskBbYHcnj2JzHHUkpSrD4HUQAapub9VqF2FZk",
-    "name": "SPEEDY O1",
-    "sol": 96.78992615599998,
-    "spaet": false,
-    "symbol": "O1",
-    "t": 1796227986.221844
-   },
-   {
-    "dauer": 104.80844330787659,
-    "ersteller_verkauft": false,
-    "kaeufer": 338,
-    "mint": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
-    "name": "Speedy 1s",
-    "sol": 69.7230996739999,
-    "spaet": false,
-    "symbol": "S1s",
-    "t": 1796227986.8757942
-   },
-   {
-    "dauer": 36.03509473800659,
-    "ersteller_verkauft": false,
-    "kaeufer": 143,
-    "mint": "14j16LZ2EYCH7b2vhysK7CNwz9ExnSr33GkgFSE3pump",
-    "name": "SPEEDY 01",
-    "sol": 69.30191658099989,
-    "spaet": false,
-    "symbol": "SPD-01",
-    "t": 1796228095.7506795
-   },
    {
     "mint": "EYa72YTaCrrpXQUE5uXkxtmGW2pfHmUpVfdBHx4pump",
     "spaet": true,
@@ -873,6 +819,44 @@
     "spaet": false,
     "symbol": "CI",
     "t": 1796231261.544828
+   },
+   {
+    "dauer": 1156.2657129764557,
+    "ersteller_verkauft": true,
+    "kaeufer": 483,
+    "mint": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+    "name": "X wrapped",
+    "sol": 84.73907530199993,
+    "spaet": false,
+    "symbol": "Xwrapped",
+    "t": 1796231496.9293277
+   },
+   {
+    "dauer": 1064.3433706760406,
+    "ersteller_verkauft": false,
+    "kaeufer": 80,
+    "mint": "9tfRWoCeCDLN4Nu3FX98S4TtQDrV37rLGHKk4thgpump",
+    "name": "Retail Therapy",
+    "sol": 85.00535921200003,
+    "spaet": false,
+    "symbol": "RETAIL",
+    "t": 1796231523.6053178
+   },
+   {
+    "dauer": 412.95035767555237,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump",
+    "name": "FROGGY",
+    "sol": 0.1684710299999962,
+    "spaet": false,
+    "symbol": "FRG",
+    "t": 1796231655.9633994
+   },
+   {
+    "mint": "647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump",
+    "spaet": true,
+    "t": 1796231732.7934978
    }
   ],
   "uebersicht": 1796228455.1366878
