@@ -560,33 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2035,
+ "laeufe": 2036,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 215.86279368400574,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "3QPoikF9mEhWw2VQCZKjwXuRKZvk1CgFhBU6tpRVpump",
-    "name": "👽",
-    "sol": 0.20137248400000005,
-    "spaet": false,
-    "symbol": "👽",
-    "t": 1796173907.3108556
-   },
-   {
-    "dauer": 142.14285111427307,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "3fSxngaQzSVyN5wMbGLyhQcnJj6hsuEocH1XGgJXneCG",
-    "name": "Speedrun to 1B",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "1B",
-    "t": 1796174031.2256422
-   },
    {
     "mint": "5nnZ1mRUBpBXGXRqvs2tEd85F42i1mq9ZoCoTf4qpump",
     "spaet": true,
@@ -716,6 +694,22 @@
     "spaet": false,
     "symbol": "GIGACAT",
     "t": 1796177332.5353694
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CdT8W9Ea4xMkEx4d34hAwjs1nPjJ4offzx1Q6u9pump",
+    "name": "USOI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1796177664.292961
+   },
+   {
+    "mint": "AUWMPFA39NqFVSKWSbCvQjRR4iRyRY1vxNZv92wGpump",
+    "spaet": true,
+    "t": 1796177675.0211565
    }
   ],
   "uebersicht": 1796175252.5628502
