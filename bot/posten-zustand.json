@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2270,
+ "laeufe": 2271,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,32 +603,6 @@
    1796243041.7969396
   ],
   "stunde": [
-   {
-    "mint": "GTXL2Np59hk6n7v9EDwngVEPBR8VJrsgP25FAbMfpump",
-    "spaet": true,
-    "t": 1796240415.2939515
-   },
-   {
-    "dauer": 269.63458919525146,
-    "ersteller_verkauft": true,
-    "kaeufer": 240,
-    "mint": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
-    "name": "The Singularity",
-    "sol": 77.10700964100003,
-    "spaet": false,
-    "symbol": "Singularity",
-    "t": 1796240427.5875897
-   },
-   {
-    "mint": "G9VHSobU8EzjFf9yBMkDdYK9iSvEf8t494nZaieqpump",
-    "spaet": true,
-    "t": 1796240538.803536
-   },
-   {
-    "mint": "FFvkzTSGkaFjraQktBvobGHE5xBeq4mwb4k9NC61pump",
-    "spaet": true,
-    "t": 1796240586.552033
-   },
    {
     "dauer": 227.57097506523132,
     "ersteller_verkauft": true,
@@ -823,6 +797,50 @@
     "spaet": false,
     "symbol": "MEGGA",
     "t": 1796243878.9144375
+   },
+   {
+    "dauer": 463.08558177948,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "HWsM3aQmAyXrt7qvfLRffAUWFEot1UiKUc5DYnw3pump",
+    "name": "fat stoner in profit",
+    "sol": 0.2399108729999997,
+    "spaet": false,
+    "symbol": "fsip",
+    "t": 1796243975.9783263
+   },
+   {
+    "dauer": 199.7680425643921,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5aZvHKSrJoF5UDX9QJVT4Z8sCUuPsXzm9BQmqAnWpump",
+    "name": "ELY CHILL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "$ELY",
+    "t": 1796244140.7836347
+   },
+   {
+    "dauer": 9.043615341186523,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "2uYrsQgW7nf88zkex8gPWkm9EDnfGFdZkCG4Kmhipump",
+    "name": "Bonocoin",
+    "sol": 85.005359068,
+    "spaet": false,
+    "symbol": "BONO",
+    "t": 1796244190.952951
+   },
+   {
+    "dauer": 112.50069999694824,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "7dhemDZBaBjzd95W961EcQCe9ykdU2e2Nm4BXrvQpump",
+    "name": "PUMP",
+    "sol": 15.004999683999998,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1796244220.357867
    }
   ],
   "uebersicht": 1796243940.9875536
