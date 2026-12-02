@@ -595,26 +595,16 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2239,
+ "laeufe": 2240,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796233281.6354904,
    1796234481.9557106,
-   1796235381.8838298
+   1796235381.8838298,
+   1796235681.8656745
   ],
   "stunde": [
-   {
-    "dauer": 205.18330669403076,
-    "ersteller_verkauft": true,
-    "kaeufer": 41,
-    "mint": "CwrV6ECzNwsAcUKX4indUWdKzcgrub1akp7mfWNPpump",
-    "name": "Warren Currency",
-    "sol": 0.29529209199999973,
-    "spaet": false,
-    "symbol": "WC",
-    "t": 1796231818.2906618
-   },
    {
     "dauer": 147.76028513908386,
     "ersteller_verkauft": false,
@@ -972,6 +962,85 @@
     "spaet": false,
     "symbol": "GROKAMI",
     "t": 1796235337.3700392
+   },
+   {
+    "mint": "FTPTa1bR3KU4HZFHV69UBL9LfsLA2RT12yNQDZeepump",
+    "spaet": true,
+    "t": 1796235383.6026392
+   },
+   {
+    "dauer": 6.175041198730469e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2TLPgNCxP9MHfNK2ykuWuh59MfkRFkHScgjwkoz1pump",
+    "name": "GROKAMI",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "GROKAMI",
+    "t": 1796235390.5666306
+   },
+   {
+    "mint": "FkNdii2DZvwi1WtXH5avvv7bnrXuh1duqC1Qdh5Vpump",
+    "spaet": true,
+    "t": 1796235430.339533
+   },
+   {
+    "mint": "GWEhZEd4LSWiifVDkLqpqsnXeGQVBM5fVyCAYG7xpump",
+    "spaet": true,
+    "t": 1796235441.0108445
+   },
+   {
+    "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+    "spaet": true,
+    "t": 1796235516.3065093
+   },
+   {
+    "mint": "3i6VwpzpSBcJqhcpUM6ZL1ZNs7MKu2gC4wzvZoNgpump",
+    "spaet": true,
+    "t": 1796235542.7137249
+   },
+   {
+    "mint": "GezWHi9n4UfNbp18dv4Qz3XjwopgKEr275EZHBnFpump",
+    "spaet": true,
+    "t": 1796235546.7439504
+   },
+   {
+    "dauer": 42.011374711990356,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump",
+    "name": "Mr. Mmmmm",
+    "sol": 85.005359062,
+    "spaet": false,
+    "symbol": "Mmmmm",
+    "t": 1796235549.0766184
+   },
+   {
+    "mint": "7Jq9Jb6w3Wo9LYoEYZUUYd5GWg9pgBsCnMRKo67gpump",
+    "spaet": true,
+    "t": 1796235589.9045603
+   },
+   {
+    "dauer": 195.76524329185486,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "GPZetadP1q9rc3daF43AcPmy2C2XyJegGm1tkjBApump",
+    "name": "emo vance",
+    "sol": 0.33376670799999997,
+    "spaet": false,
+    "symbol": "JD.Vanish",
+    "t": 1796235592.9003444
+   },
+   {
+    "dauer": 642.3503751754761,
+    "ersteller_verkauft": true,
+    "kaeufer": 455,
+    "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
+    "name": "2027",
+    "sol": 83.29852583099964,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1796235621.826493
    }
   ],
   "uebersicht": 1796232333.7544048
