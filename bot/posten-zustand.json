@@ -595,29 +595,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2224,
+ "laeufe": 2225,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796229055.0128596
+   1796229055.0128596,
+   1796231433.8382375
   ],
   "stunde": [
-   {
-    "mint": "G7W1iUSEBDNZMSAXLqzNXV8dAjLnmSTXEDaDtna2pump",
-    "spaet": true,
-    "t": 1796227669.220175
-   },
-   {
-    "dauer": 17.808857679367065,
-    "ersteller_verkauft": false,
-    "kaeufer": 83,
-    "mint": "CzxG1QKvx3W1yJ1GyD1Jzyc9czmkxkTnGSN49MLYN4Ua",
-    "name": "Speedy 1s",
-    "sol": 79.00437175099992,
-    "spaet": false,
-    "symbol": "SPEEDY",
-    "t": 1796227826.249849
-   },
    {
     "dauer": 0.0002682209014892578,
     "ersteller_verkauft": false,
@@ -855,6 +840,39 @@
     "spaet": false,
     "symbol": "qINU",
     "t": 1796231125.8899508
+   },
+   {
+    "dauer": 139.0898153781891,
+    "ersteller_verkauft": false,
+    "kaeufer": 571,
+    "mint": "EonPPqGHQswiG6pVuBDpfhMGrBfJz8ugCAPNsNrEpump",
+    "name": "Kaeru",
+    "sol": 85.42040966200011,
+    "spaet": false,
+    "symbol": "KAERU",
+    "t": 1796231207.927488
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+    "name": "BuffettCoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796231221.3388321
+   },
+   {
+    "dauer": 195.21624755859375,
+    "ersteller_verkauft": true,
+    "kaeufer": 383,
+    "mint": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+    "name": "Conscious Inu",
+    "sol": 75.67859643199988,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1796231261.544828
    }
   ],
   "uebersicht": 1796228455.1366878
