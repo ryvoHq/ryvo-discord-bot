@@ -566,29 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2089,
+ "laeufe": 2090,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796191059.24387
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8g9mmNRDeknSMRWE1Z4XndUvkpp9BNhrJ9ndANXpump",
-    "name": "Warren Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796188757.2832942
-   },
-   {
-    "mint": "39C8V1XEeHQnxs8wnt5MNhCidodEsDQytec63cbvpump",
-    "spaet": true,
-    "t": 1796188801.7868345
-   },
    {
     "mint": "9WwV1b44eHyianMCAbaE5W8wb2SH8A6HV454RenvLfic",
     "spaet": true,
@@ -781,6 +765,28 @@
     "mint": "812a7pwLh3HAwF98hgXgnmHD2j2RUSuTMxTWFkDNpump",
     "spaet": true,
     "t": 1796192165.4900045
+   },
+   {
+    "dauer": 334.3745906352997,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "962X5DJThwjQkwxiJZUFy3xTcXxcPVuh9WsABSW2pump",
+    "name": "Pink Kylie",
+    "sol": 0.10901861700000012,
+    "spaet": false,
+    "symbol": "PKYLIE",
+    "t": 1796192389.3336287
+   },
+   {
+    "dauer": 164.46074771881104,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "Aa7jcErP7LnBAz2EL5BH79UGqCs5kYqh77o1BgStpump",
+    "name": "kirbtorta",
+    "sol": 0.637108371,
+    "spaet": false,
+    "symbol": "ktorta",
+    "t": 1796192489.77757
    }
   ],
   "uebersicht": 1796190159.0962186
