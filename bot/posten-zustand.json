@@ -595,12 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2271,
+ "laeufe": 2272,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796241187.5821533,
-   1796243041.7969396
+   1796243041.7969396,
+   1796244541.3841307
   ],
   "stunde": [
    {
@@ -841,6 +842,39 @@
     "spaet": false,
     "symbol": "PUMP",
     "t": 1796244220.357867
+   },
+   {
+    "dauer": 93.76467800140381,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "L7p5Uwm99VdMG9zLwcnmPYQdcDEDSE75vr5wLZupump",
+    "name": "🚀 Space ThopicX ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SPCX",
+    "t": 1796244259.01532
+   },
+   {
+    "dauer": 145.37497329711914,
+    "ersteller_verkauft": true,
+    "kaeufer": 321,
+    "mint": "5sBkTaxU9xyg584cTf4FXp8MCMV4Kppta5ZwC3gapump",
+    "name": "Bonocoin",
+    "sol": 83.21276723699984,
+    "spaet": false,
+    "symbol": "Bono",
+    "t": 1796244313.0247762
+   },
+   {
+    "dauer": 861.9044454097748,
+    "ersteller_verkauft": true,
+    "kaeufer": 489,
+    "mint": "hpVD9fza6p6FhEk4rGSDRiUQoQ7PJGNbumzi472pump",
+    "name": "FomoFamily | Offical Team",
+    "sol": 82.40927012299997,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796244491.6252093
    }
   ],
   "uebersicht": 1796243940.9875536
