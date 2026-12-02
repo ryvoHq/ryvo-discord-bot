@@ -560,27 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2048,
+ "laeufe": 2049,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CdT8W9Ea4xMkEx4d34hAwjs1nPjJ4offzx1Q6u9pump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796177664.292961
-   },
-   {
-    "mint": "AUWMPFA39NqFVSKWSbCvQjRR4iRyRY1vxNZv92wGpump",
-    "spaet": true,
-    "t": 1796177675.0211565
-   },
    {
     "dauer": 729.5512311458588,
     "ersteller_verkauft": true,
@@ -776,6 +760,11 @@
     "spaet": false,
     "symbol": "MrBeast",
     "t": 1796181014.5835643
+   },
+   {
+    "mint": "GnyyioASF1hdG2dYhpiqapNdVPgBH2jErpViqKBfpump",
+    "spaet": true,
+    "t": 1796181330.1266558
    }
   ],
   "uebersicht": 1796178896.2364626
