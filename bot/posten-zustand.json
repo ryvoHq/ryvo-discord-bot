@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2234,
+ "laeufe": 2235,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,44 +604,6 @@
    1796233281.6354904
   ],
   "stunde": [
-   {
-    "dauer": 130.83379983901978,
-    "ersteller_verkauft": true,
-    "kaeufer": 370,
-    "mint": "HtQ9pqXYDArs83BP4pkTuPp9q6oaUzn2dPvhVzXQpump",
-    "name": "HEYCLAUDIA",
-    "sol": 84.15224311000001,
-    "spaet": false,
-    "symbol": "HEYCLAUDIA",
-    "t": 1796230495.9468853
-   },
-   {
-    "mint": "wiFEBZF34mfa97XWhAB2xq9n76orYrMRgMdSYqEWmAS",
-    "spaet": true,
-    "t": 1796230496.6271951
-   },
-   {
-    "dauer": 778.7218053340912,
-    "ersteller_verkauft": true,
-    "kaeufer": 115,
-    "mint": "h5noG2BBnmXnZmvAyYTDgF9SRz83CK8ukcZ53P4pump",
-    "name": "Claude | Official",
-    "sol": 85.00535927,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1796230505.5690181
-   },
-   {
-    "dauer": 119.65913772583008,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "2jffLMWdW8r8utKMWL9FnnQdaAFUq4WKG2wTUBokpump",
-    "name": "Nvidia",
-    "sol": 0.1570501690000001,
-    "spaet": false,
-    "symbol": "Nvidia",
-    "t": 1796230528.6518333
-   },
    {
     "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump",
     "spaet": true,
@@ -925,6 +887,43 @@
     "mint": "GcZYmW5TasjzQJDDYgbB2g7X9cM3xKhdCLLiChoPpump",
     "spaet": true,
     "t": 1796233829.8687189
+   },
+   {
+    "mint": "42tnDDLUzWvLg5QxcbV7VFGGUZNfusKRMvTdCLxspump",
+    "spaet": true,
+    "t": 1796233999.1066208
+   },
+   {
+    "mint": "F9dii6CeKs2tLwftonfQnfn4x8kaNtwTZwMfNh3upump",
+    "spaet": true,
+    "t": 1796234030.2331784
+   },
+   {
+    "dauer": 54.78623843193054,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "37wPw5u2EouiS8j7FgdGWs3uy6USvXNp4ZTsen97pump",
+    "name": "34percent",
+    "sol": 0.33061130200000005,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1796234068.4525461
+   },
+   {
+    "dauer": 319.24132776260376,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "4rNk63JdfkWbiM52ESCyjPNtgB86k1289hR723Gwpump",
+    "name": "method",
+    "sol": 0.14741998399999992,
+    "spaet": false,
+    "symbol": "$method",
+    "t": 1796234088.659662
+   },
+   {
+    "mint": "7tLfbiRY6vPFEoFq2DaToHAKuafo2RnLV73aG8Qzpump",
+    "spaet": true,
+    "t": 1796234088.6779325
    }
   ],
   "uebersicht": 1796232333.7544048
