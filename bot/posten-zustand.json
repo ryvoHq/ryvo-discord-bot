@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2227,
+ "laeufe": 2228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -847,9 +847,36 @@
     "spaet": false,
     "symbol": "WC",
     "t": 1796231818.2906618
+   },
+   {
+    "dauer": 147.76028513908386,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "777R24ZHNny162V7VTrYNQLUDtduiE9a9yoMeV5Cpump",
+    "name": "Kali",
+    "sol": 0.11326519600000054,
+    "spaet": false,
+    "symbol": "Meme",
+    "t": 1796232118.9410632
+   },
+   {
+    "mint": "Br4QcT2XfmacEEvdxVE1CupJyU868HjPE7qfw7fDpump",
+    "spaet": true,
+    "t": 1796232294.826522
+   },
+   {
+    "dauer": 181.17959713935852,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "HVbawYB6W5DRPPvgGCMRZwtpEMQiTmo2dWWKFMszpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 0.2389049399999993,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1796232326.5721996
    }
   ],
-  "uebersicht": 1796228455.1366878
+  "uebersicht": 1796232333.7544048
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
