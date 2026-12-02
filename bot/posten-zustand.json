@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2052,
+ "laeufe": 2053,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 1783.0510835647583,
-    "ersteller_verkauft": false,
-    "kaeufer": 155,
-    "mint": "8siGU29CxmFMK3MQxxzaH7s9mPtNgmqApPWtaZK8pump",
-    "name": "Buffett Coin",
-    "sol": 73.90226084399993,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796178915.4964569
-   },
    {
     "dauer": 79.47325849533081,
     "ersteller_verkauft": false,
@@ -753,9 +742,31 @@
     "spaet": false,
     "symbol": "$TPV",
     "t": 1796182158.3970838
+   },
+   {
+    "dauer": 839.7284305095673,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "9gjcQsBsgpWoC2T1sZDRcw1pvtkTFPj3xrZHXwXZpump",
+    "name": "home d",
+    "sol": 0.11808812100000014,
+    "spaet": false,
+    "symbol": "home d",
+    "t": 1796182339.0526268
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "xYhVk2d5EAWrYJhrL8Aq2wjoezyozN4wZSCTNMupump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796182468.0519738
    }
   ],
-  "uebersicht": 1796178896.2364626
+  "uebersicht": 1796182539.8606515
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
