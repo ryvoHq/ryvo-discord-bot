@@ -554,34 +554,13 @@
  "lab_scan": "2026-12-01",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2006,
+ "laeufe": 2007,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796166379.6663034
   ],
   "stunde": [
-   {
-    "dauer": 23.148518562316895,
-    "ersteller_verkauft": false,
-    "kaeufer": 46,
-    "mint": "GB8rZpFWJQS5DCWbCX8ANvGHUZU5zTf8mSoheTWopump",
-    "name": "RIP Warren Buffett",
-    "sol": 85.00535916299995,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796166092.075631
-   },
-   {
-    "mint": "9Rt4uTek8dvJwXwYrs7vLUo3zYCDkghQyRWTikGdpump",
-    "spaet": true,
-    "t": 1796166105.4147754
-   },
-   {
-    "mint": "9GGrFEohPGwUWbBFnt13HLgXXarkwv9ToCwzkUEbpump",
-    "spaet": true,
-    "t": 1796166107.8225727
-   },
    {
     "dauer": 25.175666570663452,
     "ersteller_verkauft": false,
@@ -906,6 +885,27 @@
     "mint": "4nrKJ1HUqvVD5KYvS3h8d9Fk1F6wNUtSPYjjeY7Xpump",
     "spaet": true,
     "t": 1796169273.990583
+   },
+   {
+    "dauer": 97.10303258895874,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "AcgJXcjcpWGdnvuf9VQB6yagQMUvQQg7HdPEEGaapump",
+    "name": "Freaky cat",
+    "sol": 2.621086278,
+    "spaet": false,
+    "symbol": "catfreak",
+    "t": 1796169591.4402862
+   },
+   {
+    "mint": "2piwtau9igj5fD5tEYdtsRvKSnkBkyfpuiQGRaJnpump",
+    "spaet": true,
+    "t": 1796169594.979896
+   },
+   {
+    "mint": "6tsFspQoFJaMHWYM9yr3n9SHGZC83HWXzCatw6HEpump",
+    "spaet": true,
+    "t": 1796169643.831392
    }
   ],
   "uebersicht": 1796166979.3803763
