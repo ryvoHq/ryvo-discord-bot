@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2221,
+ "laeufe": 2222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,33 +603,6 @@
    1796229055.0128596
   ],
   "stunde": [
-   {
-    "dauer": 231.64944911003113,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "N2gpCjB7TXQCZyHSWYVJsz999sWvJ3L3YoBpx3dpump",
-    "name": "Fo Tron",
-    "sol": 0.6127364230000002,
-    "spaet": false,
-    "symbol": "FOTRON",
-    "t": 1796226713.8355448
-   },
-   {
-    "mint": "EoqnSHpKpevkn7HLa1DGi6fjy7BxTYC5v8DnznKXpump",
-    "spaet": true,
-    "t": 1796226840.6401849
-   },
-   {
-    "dauer": 243.59122896194458,
-    "ersteller_verkauft": true,
-    "kaeufer": 505,
-    "mint": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
-    "name": "BadBunny",
-    "sol": 83.12468207699995,
-    "spaet": false,
-    "symbol": "BadBunny",
-    "t": 1796226894.7060177
-   },
    {
     "dauer": 322.86512303352356,
     "ersteller_verkauft": true,
@@ -829,6 +802,55 @@
     "spaet": false,
     "symbol": "JOB",
     "t": 1796230157.1774688
+   },
+   {
+    "dauer": 149.93270659446716,
+    "ersteller_verkauft": true,
+    "kaeufer": 142,
+    "mint": "2kAjj49K2bWnzDfZ8LQ7XrmFRWdovJyi8nC6NVV1pump",
+    "name": "Warren Currency",
+    "sol": 85.00535932900002,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796230254.097865
+   },
+   {
+    "dauer": 130.83379983901978,
+    "ersteller_verkauft": true,
+    "kaeufer": 370,
+    "mint": "HtQ9pqXYDArs83BP4pkTuPp9q6oaUzn2dPvhVzXQpump",
+    "name": "HEYCLAUDIA",
+    "sol": 84.15224311000001,
+    "spaet": false,
+    "symbol": "HEYCLAUDIA",
+    "t": 1796230495.9468853
+   },
+   {
+    "mint": "wiFEBZF34mfa97XWhAB2xq9n76orYrMRgMdSYqEWmAS",
+    "spaet": true,
+    "t": 1796230496.6271951
+   },
+   {
+    "dauer": 778.7218053340912,
+    "ersteller_verkauft": true,
+    "kaeufer": 115,
+    "mint": "h5noG2BBnmXnZmvAyYTDgF9SRz83CK8ukcZ53P4pump",
+    "name": "Claude | Official",
+    "sol": 85.00535927,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1796230505.5690181
+   },
+   {
+    "dauer": 119.65913772583008,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "2jffLMWdW8r8utKMWL9FnnQdaAFUq4WKG2wTUBokpump",
+    "name": "Nvidia",
+    "sol": 0.1570501690000001,
+    "spaet": false,
+    "symbol": "Nvidia",
+    "t": 1796230528.6518333
    }
   ],
   "uebersicht": 1796228455.1366878
