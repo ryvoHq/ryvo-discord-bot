@@ -566,24 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2068,
+ "laeufe": 2069,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796184982.9710197
   ],
   "stunde": [
-   {
-    "dauer": 182.386075258255,
-    "ersteller_verkauft": true,
-    "kaeufer": 171,
-    "mint": "HXPH7bYo9H31x5hp9gvfEB4hyyQLch1HzvpxQ2Bjpump",
-    "name": "Buffett Coin",
-    "sol": 84.92375547699997,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796183126.2538898
-   },
    {
     "mint": "EJgyhByzVNsAyURkigzMnB2x6gbZbQrzQuT1av9opump",
     "spaet": true,
@@ -847,6 +836,17 @@
     "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
     "spaet": true,
     "t": 1796186477.7123346
+   },
+   {
+    "dauer": 227.32867765426636,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "GJS1fHSjUGegivbinRSCCP2c8ZqXSc5Btvv1A7FDpump",
+    "name": "HUSS HUSS",
+    "sol": 0.025656666000000012,
+    "spaet": false,
+    "symbol": "HUSS",
+    "t": 1796186561.0379126
    }
   ],
   "uebersicht": 1796186520.4547107
