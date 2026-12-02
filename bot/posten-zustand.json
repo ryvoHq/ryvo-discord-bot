@@ -595,29 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2266,
+ "laeufe": 2267,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796239687.2741663,
-   1796241187.5821533
+   1796241187.5821533,
+   1796243041.7969396
   ],
   "stunde": [
-   {
-    "mint": "CsA7gTz36A25EjLjSdZ9MRoeA3RFY19BjhJ95d3fwbUi",
-    "spaet": true,
-    "t": 1796239145.3357882
-   },
-   {
-    "mint": "GbEY1K3KrwUBjVj5y5AeEWScB9rfBRdbhZEvpU73pump",
-    "spaet": true,
-    "t": 1796239289.136686
-   },
-   {
-    "mint": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
-    "spaet": true,
-    "t": 1796239330.0720317
-   },
    {
     "dauer": 292.04892587661743,
     "ersteller_verkauft": false,
@@ -805,6 +791,50 @@
     "spaet": false,
     "symbol": "CPUP",
     "t": 1796242574.0307908
+   },
+   {
+    "dauer": 196.11798930168152,
+    "ersteller_verkauft": true,
+    "kaeufer": 417,
+    "mint": "7TprYuiJimFD1RCNZd19hcWfUT47WHRRNNsQqccYpump",
+    "name": "RETARDMAXXING",
+    "sol": 84.84469537100004,
+    "spaet": false,
+    "symbol": "RETARDMAXXING",
+    "t": 1796242784.980748
+   },
+   {
+    "dauer": 86.98909997940063,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "28PtCgpt2nnU9YFWHoEApktFHgNdvaumSgUNjQ6spump",
+    "name": "motion",
+    "sol": 2.356337922,
+    "spaet": false,
+    "symbol": "motion",
+    "t": 1796242789.0639534
+   },
+   {
+    "dauer": 36.34583067893982,
+    "ersteller_verkauft": true,
+    "kaeufer": 372,
+    "mint": "6PXL6UCkw2QXkE8Y4e6ViFfgUhqZDFnjs5vAAZGnpump",
+    "name": "Milo The Santa",
+    "sol": 85.25869716400007,
+    "spaet": false,
+    "symbol": "Milo",
+    "t": 1796242795.198861
+   },
+   {
+    "dauer": 96.28347611427307,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "2w24qfLGE1YzvSedxeXk6xoSh11Hp5xWDjxDfTyZpump",
+    "name": "EVILcoin",
+    "sol": 0.23125404400000005,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1796242959.1979191
    }
   ],
   "uebersicht": 1796240287.2385633
