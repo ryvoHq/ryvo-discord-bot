@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2269,
+ "laeufe": 2270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796243041.7969396
   ],
   "stunde": [
-   {
-    "dauer": 348.0913579463959,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "pkXFk7MgfktFRgbz3SQ9Qe8BBHJPuow1XcQBpLvpump",
-    "name": "mywife",
-    "sol": 0.24290710600000004,
-    "spaet": false,
-    "symbol": "mywife2",
-    "t": 1796240280.6554759
-   },
-   {
-    "mint": "GRAZLsEhegB19ChZQuSLX8niU5wdtiBxPVQ3oiZZ1D1i",
-    "spaet": true,
-    "t": 1796240280.6561916
-   },
    {
     "mint": "GTXL2Np59hk6n7v9EDwngVEPBR8VJrsgP25FAbMfpump",
     "spaet": true,
@@ -817,9 +801,31 @@
     "mint": "9M9GqBdbW1LF4eBvKqCQVmi2hs32Gt3ZR5hAVh6ipump",
     "spaet": true,
     "t": 1796243504.4425845
+   },
+   {
+    "dauer": 18.470874309539795,
+    "ersteller_verkauft": false,
+    "kaeufer": 271,
+    "mint": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+    "name": "Snowfall",
+    "sol": 81.53514854499998,
+    "spaet": false,
+    "symbol": "SNOWFALL",
+    "t": 1796243751.002724
+   },
+   {
+    "dauer": 9.775161743164062e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "HZdToR95iCa6eaSyTW3caEMqoBLMwH5FqEcsyiyetTYG",
+    "name": "The Course Goat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEGGA",
+    "t": 1796243878.9144375
    }
   ],
-  "uebersicht": 1796240287.2385633
+  "uebersicht": 1796243940.9875536
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
