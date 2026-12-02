@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2249,
+ "laeufe": 2250,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -605,39 +605,6 @@
    1796238125.9658976
   ],
   "stunde": [
-   {
-    "dauer": 506.68208479881287,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "AxiH45EZp7udgvPtZJGaQpGUVu1LRT9qtG5GjBEppump",
-    "name": "USMS",
-    "sol": -0.01657419200000025,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796234602.9191504
-   },
-   {
-    "dauer": 163.9412384033203,
-    "ersteller_verkauft": false,
-    "kaeufer": 111,
-    "mint": "h78GUJ5hMbGdwRgVx3uKsVijXdaS3EsokW2n5rNpump",
-    "name": "CocaCola | Offical",
-    "sol": 84.96585301300004,
-    "spaet": false,
-    "symbol": "Coca-Cola",
-    "t": 1796234614.150361
-   },
-   {
-    "dauer": 896.8328654766083,
-    "ersteller_verkauft": true,
-    "kaeufer": 602,
-    "mint": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
-    "name": "HEYCLAUDIA",
-    "sol": 74.73562974799992,
-    "spaet": false,
-    "symbol": "HEYCLAUDIA",
-    "t": 1796234621.8027534
-   },
    {
     "dauer": 368.47622895240784,
     "ersteller_verkauft": true,
@@ -979,6 +946,39 @@
     "spaet": false,
     "symbol": "TOY",
     "t": 1796237882.055505
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ykxo6TEoYXLMduGwyY8mT6SjGkfnwFnBZVmsUdWpump",
+    "name": "USOI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1796238165.5573733
+   },
+   {
+    "dauer": 1447.126178741455,
+    "ersteller_verkauft": true,
+    "kaeufer": 778,
+    "mint": "G7XKxzFotnBDhScoy26QKk2fvVxaBgPunUmZaWmjpump",
+    "name": "Anything",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Anything",
+    "t": 1796238245.9128203
+   },
+   {
+    "dauer": 740.8505177497864,
+    "ersteller_verkauft": false,
+    "kaeufer": 341,
+    "mint": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+    "name": "Ragna World",
+    "sol": 83.53601275500003,
+    "spaet": false,
+    "symbol": "RO",
+    "t": 1796238324.898315
    }
   ],
   "uebersicht": 1796236625.6060567
