@@ -566,34 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2065,
+ "laeufe": 2066,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796184982.9710197
   ],
   "stunde": [
-   {
-    "mint": "CVWyFVeuYiPFnZkiAmHtnxMTqXDT5d86L88hg2txpump",
-    "spaet": true,
-    "t": 1796182065.0777833
-   },
-   {
-    "mint": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
-    "spaet": true,
-    "t": 1796182111.4442625
-   },
-   {
-    "dauer": 519.9337456226349,
-    "ersteller_verkauft": true,
-    "kaeufer": 43,
-    "mint": "4frJe4RLTbzJVwYSGKd7Qr4tX5pYj4N4s7HhenLKpump",
-    "name": "$ThePumpVisions",
-    "sol": -0.08421147999999994,
-    "spaet": false,
-    "symbol": "$TPV",
-    "t": 1796182158.3970838
-   },
    {
     "dauer": 839.7284305095673,
     "ersteller_verkauft": true,
@@ -853,6 +832,22 @@
     "spaet": false,
     "symbol": "GTA6 Coin",
     "t": 1796185536.0305598
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CVpLHT4H9zht6HT82FfBuR1JZGPzeLqmVe8mof4bpump",
+    "name": "BuffettCoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BUFFET",
+    "t": 1796185637.533743
+   },
+   {
+    "mint": "FpYxavBSY81UUGkrvkUZgVUR3yj7Ee4fruni8qrypump",
+    "spaet": true,
+    "t": 1796185649.6658037
    }
   ],
   "uebersicht": 1796182539.8606515
