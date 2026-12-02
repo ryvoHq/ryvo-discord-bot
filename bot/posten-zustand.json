@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2250,
+ "laeufe": 2251,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -605,55 +605,6 @@
    1796238125.9658976
   ],
   "stunde": [
-   {
-    "dauer": 368.47622895240784,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "2Z8YtTzGQsWkpzTKNnLo2j8DMqsG6u38HexoSSxcpump",
-    "name": "Mayhem PUMP",
-    "sol": 0.11463730700000004,
-    "spaet": false,
-    "symbol": "MP",
-    "t": 1796234842.262292
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3L2oWkSGAiA7pG52cHw1aFfuGSxoiHRRfuSsEr1Vpump",
-    "name": "Warren Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796234891.5180497
-   },
-   {
-    "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
-    "spaet": true,
-    "t": 1796234986.1324759
-   },
-   {
-    "dauer": 209.87159037590027,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
-    "name": "SWAG INU",
-    "sol": 0.2818690370000008,
-    "spaet": false,
-    "symbol": "$SI",
-    "t": 1796235014.666486
-   },
-   {
-    "dauer": 142.81239485740662,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "FiAuAcCfJRGaysQiUAeCP1catg2PfWuuPf3idP3apump",
-    "name": "BUY THE PAIR",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796235046.381029
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -979,6 +930,33 @@
     "spaet": false,
     "symbol": "RO",
     "t": 1796238324.898315
+   },
+   {
+    "dauer": 2.7129898071289062,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "Exbena7rNg2Aeo5rP71FWmQYaa9uhHzK23MHnELYpump",
+    "name": "RONGCAT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RONGCAT",
+    "t": 1796238442.0051641
+   },
+   {
+    "dauer": 0.00040841102600097656,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+    "name": "casinu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CASINU",
+    "t": 1796238470.721441
+   },
+   {
+    "mint": "5ZFKH8DLSvMM4feCTBpHGFQQGUXrAtsorMERNJ1ypump",
+    "spaet": true,
+    "t": 1796238533.8042018
    }
   ],
   "uebersicht": 1796236625.6060567
