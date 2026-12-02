@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2220,
+ "laeufe": 2221,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796229055.0128596
   ],
   "stunde": [
-   {
-    "mint": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
-    "spaet": true,
-    "t": 1796226514.5671148
-   },
-   {
-    "dauer": 178.92255640029907,
-    "ersteller_verkauft": true,
-    "kaeufer": 403,
-    "mint": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
-    "name": "Solana Pay",
-    "sol": 81.68026563800004,
-    "spaet": false,
-    "symbol": "SPAY",
-    "t": 1796226569.6662667
-   },
    {
     "dauer": 231.64944911003113,
     "ersteller_verkauft": true,
@@ -829,6 +813,22 @@
     "spaet": false,
     "symbol": "WARREN",
     "t": 1796229806.2023747
+   },
+   {
+    "mint": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+    "spaet": true,
+    "t": 1796230013.3398454
+   },
+   {
+    "dauer": 143.27388072013855,
+    "ersteller_verkauft": false,
+    "kaeufer": 112,
+    "mint": "BtA94MyzGgA1KHBqw6GCRukL53eSDyxLgZ5h9A7Lpump",
+    "name": "DogWifJob",
+    "sol": 84.73589625400005,
+    "spaet": false,
+    "symbol": "JOB",
+    "t": 1796230157.1774688
    }
   ],
   "uebersicht": 1796228455.1366878
