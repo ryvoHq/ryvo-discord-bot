@@ -566,36 +566,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2096,
+ "laeufe": 2097,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796191059.24387,
-   1796193805.5966473
+   1796193805.5966473,
+   1796194705.861438
   ],
   "stunde": [
-   {
-    "dauer": 1002.5992066860199,
-    "ersteller_verkauft": true,
-    "kaeufer": 938,
-    "mint": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
-    "name": "Berkshire Holdaway",
-    "sol": 78.69267817699986,
-    "spaet": false,
-    "symbol": "HOLD",
-    "t": 1796190835.7631998
-   },
-   {
-    "dauer": 122.03701424598694,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "BptiQuVK7bgHBaburRsBxeEwCFhjbtzPM8vP8Fn8pump",
-    "name": "GOOP HEAD",
-    "sol": 0.112732322,
-    "spaet": false,
-    "symbol": "GOOPER",
-    "t": 1796190839.4385507
-   },
    {
     "mint": "DYXPXoVAtHoEAyTzo8HGWcUMTCEoHHdvU9z84FAgpump",
     "spaet": true,
@@ -882,6 +860,39 @@
     "spaet": false,
     "symbol": "BL",
     "t": 1796194059.803031
+   },
+   {
+    "dauer": 1342.0060045719147,
+    "ersteller_verkauft": false,
+    "kaeufer": 447,
+    "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+    "name": "Goonberg Terminal",
+    "sol": 82.036139121,
+    "spaet": false,
+    "symbol": "Goonberg",
+    "t": 1796194416.8756745
+   },
+   {
+    "dauer": 102.79851007461548,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "5tHiGLcWroPzFXE4FXKPBfFnPkcJfKSxeqxwmtprpump",
+    "name": "Flokimas",
+    "sol": 0.1091650039999999,
+    "spaet": false,
+    "symbol": "FLOKIMAS",
+    "t": 1796194528.9507236
+   },
+   {
+    "dauer": 66.51384544372559,
+    "ersteller_verkauft": true,
+    "kaeufer": 135,
+    "mint": "C4mrsNV6wonJBrTXgBFNYZjWbX34oWZkZmddpDU8pump",
+    "name": "GTA6 Coin Solana",
+    "sol": 85.005359296,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796194664.273252
    }
   ],
   "uebersicht": 1796193805.5966473
