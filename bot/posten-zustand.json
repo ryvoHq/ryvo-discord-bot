@@ -595,26 +595,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2267,
+ "laeufe": 2268,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796239687.2741663,
    1796241187.5821533,
    1796243041.7969396
   ],
   "stunde": [
-   {
-    "dauer": 292.04892587661743,
-    "ersteller_verkauft": false,
-    "kaeufer": 741,
-    "mint": "5D3Vz1foz2akjdPHCA2MLGW13pUJXXf2srtmrit4pump",
-    "name": "Echo",
-    "sol": 84.64550715999997,
-    "spaet": false,
-    "symbol": "ECHO",
-    "t": 1796239589.4351223
-   },
    {
     "dauer": 114.86061692237854,
     "ersteller_verkauft": false,
@@ -835,6 +823,28 @@
     "spaet": false,
     "symbol": "EVIL",
     "t": 1796242959.1979191
+   },
+   {
+    "dauer": 167.134916305542,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "G2FXxVvyviH12ChgLmFHEurJNXcknPF75rQLrRcipump",
+    "name": "Gucci Rick",
+    "sol": 1.3099253070000005,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796243245.100229
+   },
+   {
+    "dauer": 320.4276876449585,
+    "ersteller_verkauft": false,
+    "kaeufer": 123,
+    "mint": "E6v1gXPxGpzJbTbc5ryyj1wBMC9vyFSD8UN3ssbMpump",
+    "name": "MrBeast",
+    "sol": 86.74073729399996,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1796243316.6101174
    }
   ],
   "uebersicht": 1796240287.2385633
