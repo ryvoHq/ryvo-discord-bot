@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2287,
+ "laeufe": 2288,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,27 +603,6 @@
    1796246423.3641703
   ],
   "stunde": [
-   {
-    "mint": "FufwQffgvjFjnwA8EPNyaKfjqK7jsxTbDZpmrBNWpump",
-    "spaet": true,
-    "t": 1796244989.1452124
-   },
-   {
-    "mint": "AAPGjvWBLH7LwStW9c32U7JwYaqLvaiUJwH1n2STpump",
-    "spaet": true,
-    "t": 1796245081.6732695
-   },
-   {
-    "dauer": 214.56341004371643,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "2WAXKBnF2zehwSh98GFazEgUqNyski1XjxgLPvLKpump",
-    "name": "work",
-    "sol": 0.10934152399999947,
-    "spaet": false,
-    "symbol": "$work",
-    "t": 1796245182.525457
-   },
    {
     "mint": "5udo6511NhASFCy739tLG4ASFe9L2Cg439MjvY1kC7r7",
     "spaet": true,
@@ -1037,6 +1016,38 @@
     "spaet": false,
     "symbol": "Shekel",
     "t": 1796248536.4854722
+   },
+   {
+    "mint": "5jagPbbnxqvQVM2KkdkvyKrmh96kHQqRvZrHTNzXpump",
+    "spaet": true,
+    "t": 1796248584.080289
+   },
+   {
+    "dauer": 146.73696660995483,
+    "ersteller_verkauft": false,
+    "kaeufer": 126,
+    "mint": "8w3TAFF2bJDztKnU6zP2cwxbjX7hn8SuQBLD76npump",
+    "name": "BuffettCoin",
+    "sol": 84.90647041299998,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796248748.3501456
+   },
+   {
+    "dauer": 117.68992280960083,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "7sRDFVg8hkfxq7zktdMu6XZ17HDafU96m9mzbSE5pump",
+    "name": "Expensive Kitty",
+    "sol": 0.07291730300000022,
+    "spaet": false,
+    "symbol": "$EKITTY",
+    "t": 1796248838.3170443
+   },
+   {
+    "mint": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+    "spaet": true,
+    "t": 1796248861.6913354
    }
   ],
   "uebersicht": 1796247623.5508664
@@ -1091,7 +1102,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-01",
+ "swing_tag": "2026-12-02",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-02"
