@@ -566,32 +566,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2079,
+ "laeufe": 2080,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "GeykFY9pk5ptA8Phi8KvvHvVNZuaMPjc88enbs4cpump",
-    "spaet": true,
-    "t": 1796185983.7831826
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
-    "name": "BuffettCoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796186125.743223
-   },
-   {
-    "mint": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
-    "spaet": true,
-    "t": 1796186225.7808747
-   },
    {
     "mint": "2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump",
     "spaet": true,
@@ -801,6 +780,17 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1796189547.1668715
+   },
+   {
+    "dauer": 282.5480020046234,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "7dqish2vXESx3tL2BLpM8UbqCu9MhFexXGvRACc5pump",
+    "name": "Doge AI",
+    "sol": 0.162810297,
+    "spaet": false,
+    "symbol": "Doge AI",
+    "t": 1796189717.1988947
    }
   ],
   "uebersicht": 1796186520.4547107
