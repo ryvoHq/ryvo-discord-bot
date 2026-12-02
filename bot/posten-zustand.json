@@ -560,18 +560,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2024,
+ "laeufe": 2025,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796172202.0797489
   ],
   "stunde": [
-   {
-    "mint": "J5Vhps6jTYbm3An7qz5x724bjKxwDk8WeF838FBspump",
-    "spaet": true,
-    "t": 1796170949.1150856
-   },
    {
     "dauer": 81.04785442352295,
     "ersteller_verkauft": true,
@@ -763,6 +758,39 @@
     "spaet": false,
     "symbol": "ATH",
     "t": 1796174141.9325655
+   },
+   {
+    "dauer": 179.14438128471375,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "4xnY8WXrLhKzbQVnuCNMbZYCo5ihbETeZG5Ymaq1pump",
+    "name": "BUGS",
+    "sol": 0.5771738899999997,
+    "spaet": false,
+    "symbol": "BUGS",
+    "t": 1796174404.534983
+   },
+   {
+    "dauer": 267.1870882511139,
+    "ersteller_verkauft": true,
+    "kaeufer": 129,
+    "mint": "43JSWZeyCR5jxwwfF6j1QXECva6aSKUvycPGzUYopump",
+    "name": "Artificial Gamer Inu",
+    "sol": 85.49652914499998,
+    "spaet": false,
+    "symbol": "AGI",
+    "t": 1796174605.0858505
+   },
+   {
+    "dauer": 2.940045118331909,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "AFVHq67CD47gxMcPeJ3YYSg725W7shn9QA7FhpNvfsN3",
+    "name": "immune",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "IMMUNE",
+    "t": 1796174629.1398096
    }
   ],
   "uebersicht": 1796171602.1650634
