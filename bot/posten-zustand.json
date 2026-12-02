@@ -577,64 +577,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2106,
+ "laeufe": 2107,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796193805.5966473,
    1796194705.861438,
    1796197152.5706446
   ],
   "stunde": [
-   {
-    "dauer": 152.89022135734558,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "Cu1iLB1Gx8nUv6i7YQ6HJG7RcsbfX5LiHwP9zLwepump",
-    "name": "Old Dog New Tricks ",
-    "sol": 0.21218932100000001,
-    "spaet": false,
-    "symbol": "🐕",
-    "t": 1796193581.7165563
-   },
-   {
-    "dauer": 87.58048415184021,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "8Trge75MZWBiSkW4FKhzm1EuBpKivoSD7KxSaPtUpump",
-    "name": "Daybreak",
-    "sol": 0.5123768309999998,
-    "spaet": false,
-    "symbol": "DAYBREAK",
-    "t": 1796193652.9735363
-   },
-   {
-    "dauer": 716.7152228355408,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "9XFANdGCu7np9kdBofLyuvJA4gJFnodys8zK7kfLpump",
-    "name": "SCRINCH",
-    "sol": 0.09778658200000023,
-    "spaet": false,
-    "symbol": "SCRINCH",
-    "t": 1796193669.1336284
-   },
-   {
-    "dauer": 1218.7729148864746,
-    "ersteller_verkauft": false,
-    "kaeufer": 541,
-    "mint": "ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump",
-    "name": "Daybreak",
-    "sol": 84.98553659999978,
-    "spaet": false,
-    "symbol": "DAYBREAK",
-    "t": 1796193717.2802315
-   },
-   {
-    "mint": "FC9PSGbAPMiFM16Gg4tJr78vmc732YFMGoHfujc5pump",
-    "spaet": true,
-    "t": 1796193820.995776
-   },
    {
     "dauer": 146.72924780845642,
     "ersteller_verkauft": false,
@@ -845,9 +795,64 @@
     "spaet": false,
     "symbol": "yellbag",
     "t": 1796197100.371525
+   },
+   {
+    "dauer": 74.76627159118652,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "BKbqyttV7eCqQWgmKgVqrhB42UcH1n3aSKgPbP1Tpump",
+    "name": "JUSSY COIN",
+    "sol": 37.590056157,
+    "spaet": false,
+    "symbol": "$JUSSY",
+    "t": 1796197155.166871
+   },
+   {
+    "dauer": 79.84017562866211,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "ChjcXGzVe9SZaemNQhwuBdebJZFEVSDgZkMRA2H5pump",
+    "name": "MONEYY",
+    "sol": 0.7585199360000002,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1796197193.1253703
+   },
+   {
+    "dauer": 141.2825367450714,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "BzoekKKRACV88NaY8vEDdaLxYyf9XXjUiD41qRUwpump",
+    "name": "Suits",
+    "sol": 0.26021347799999983,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796197233.4933758
+   },
+   {
+    "dauer": 166.84312629699707,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "8aLVaEguQj2R2QXXh3bti1QcnG3dLcW3PvCECaCUpump",
+    "name": "Father Figure",
+    "sol": 0.26530318999999986,
+    "spaet": false,
+    "symbol": "👨",
+    "t": 1796197301.7663343
+   },
+   {
+    "dauer": 125.9026792049408,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "5QGZBhtktywhStYdRy14Ytje3XAV9uoSpPVk3M2wpump",
+    "name": "GTA6 Coin Solana",
+    "sol": 73.02547104899998,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796197329.5807133
    }
   ],
-  "uebersicht": 1796193805.5966473
+  "uebersicht": 1796197452.333965
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
