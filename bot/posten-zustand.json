@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2300,
+ "laeufe": 2301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,33 +603,6 @@
    1796250074.1310089
   ],
   "stunde": [
-   {
-    "dauer": 146.73696660995483,
-    "ersteller_verkauft": false,
-    "kaeufer": 126,
-    "mint": "8w3TAFF2bJDztKnU6zP2cwxbjX7hn8SuQBLD76npump",
-    "name": "BuffettCoin",
-    "sol": 84.90647041299998,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796248748.3501456
-   },
-   {
-    "dauer": 117.68992280960083,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "7sRDFVg8hkfxq7zktdMu6XZ17HDafU96m9mzbSE5pump",
-    "name": "Expensive Kitty",
-    "sol": 0.07291730300000022,
-    "spaet": false,
-    "symbol": "$EKITTY",
-    "t": 1796248838.3170443
-   },
-   {
-    "mint": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
-    "spaet": true,
-    "t": 1796248861.6913354
-   },
    {
     "dauer": 118.86317992210388,
     "ersteller_verkauft": true,
@@ -1020,6 +993,28 @@
     "mint": "4YqdHhEHxSytfSEUwPpcppFCfDkYbAaSwSTwysYzpump",
     "spaet": true,
     "t": 1796252162.0717373
+   },
+   {
+    "dauer": 155.79268765449524,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "HX5byNQkKVEn4kK8VikXaNayvTmfykjbpo3tk8MRpump",
+    "name": "Buffet Inu",
+    "sol": 0.20001126299999994,
+    "spaet": false,
+    "symbol": "BUFF",
+    "t": 1796252416.1810524
+   },
+   {
+    "dauer": 364.9333071708679,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "HahFpSXYv7QEEw683m3EfF4C4RVpsajTbHT7Uk7ipump",
+    "name": "Savage Piranha",
+    "sol": 0.46845841400000016,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1796252484.3374772
    }
   ],
   "uebersicht": 1796251916.6846414
@@ -1045,12 +1040,12 @@
    "zeit": 1796097790.1719975
   },
   "fvg:ETH": {
-   "t": 1796212800000,
-   "zeit": 1796216642.8581383
+   "t": 1796248800000,
+   "zeit": 1796252514.650874
   },
   "fvg:SOL": {
-   "t": 1796094000000,
-   "zeit": 1796097790.1719975
+   "t": 1796248800000,
+   "zeit": 1796252514.650874
   },
   "fvg:xyz:GOLD": {
    "t": 1796202000000,
