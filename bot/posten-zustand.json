@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2193,
+ "laeufe": 2194,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796221106.7985854
   ],
   "stunde": [
-   {
-    "mint": "7b5go44q66CDiwftjLT51L5V1CDsGt4wJsRQkPuypump",
-    "spaet": true,
-    "t": 1796218159.9544485
-   },
-   {
-    "dauer": 55.09639239311218,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "C2r4JEVHnstHzbnbkmEo1vJ21RimJ7Gyeu9sgmRnpump",
-    "name": "PERIJOVE",
-    "sol": 85.00535906899998,
-    "spaet": false,
-    "symbol": "PJ.2.1",
-    "t": 1796218266.5358644
-   },
    {
     "dauer": 406.222815990448,
     "ersteller_verkauft": false,
@@ -853,6 +837,61 @@
     "mint": "2bYed2BGRVxDjnQmdc9rnWqy7xtdyyiLXuTLuQTvpump",
     "spaet": true,
     "t": 1796221521.7537203
+   },
+   {
+    "dauer": 3.632713556289673,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3dKfPeFASQ2qTop8BMmE7JZjErvdb2hPSWUcTy64pump",
+    "name": "Crown King",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Crown",
+    "t": 1796221781.0370915
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "NYi7RqhWcS3N4v3ihghdvq8aSgNnnmCYZ2Q5GC3pump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796221811.0017848
+   },
+   {
+    "dauer": 0.0004343986511230469,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "5vA4FPy1G3ffUDArZwguewx9b9xZnmpGGRQB1T28pump",
+    "name": "Mars Plus One",
+    "sol": 85.005359066,
+    "spaet": false,
+    "symbol": "MARSPLUS1",
+    "t": 1796221827.58118
+   },
+   {
+    "dauer": 1693.3068079948425,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "C7vDnbwDz5W5prURouYokR3EdsGycMrSshQaa3Djpump",
+    "name": "4D tesseract ",
+    "sol": 2.103288280999999,
+    "spaet": false,
+    "symbol": "4DTESSE",
+    "t": 1796221865.43825
+   },
+   {
+    "dauer": 319.9711308479309,
+    "ersteller_verkauft": true,
+    "kaeufer": 244,
+    "mint": "Q1iHKEoUjDecCWxDXVwvBGkUsyoNxRMXim34gkUpump",
+    "name": "SLOPAGANDA",
+    "sol": 84.41702281900002,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1796221939.4040918
    }
   ],
   "uebersicht": 1796221106.7985854
