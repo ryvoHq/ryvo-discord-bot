@@ -560,33 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2047,
+ "laeufe": 2048,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 180.36750483512878,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "e4e9YDnTzfD4DdZVKY9abMiZsPbay2eUQ4vV2uypump",
-    "name": "4Buffett",
-    "sol": 1.1845712160000001,
-    "spaet": false,
-    "symbol": "4WB",
-    "t": 1796177157.3613904
-   },
-   {
-    "dauer": 81.46699333190918,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "BCWB6oZngsqgqHJVKC9WbN3FvPdCD5C6V4vqjrU1pump",
-    "name": "GIGACAT",
-    "sol": 1.2435133700000032,
-    "spaet": false,
-    "symbol": "GIGACAT",
-    "t": 1796177332.5353694
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -771,6 +749,33 @@
     "spaet": false,
     "symbol": "BUFFETT",
     "t": 1796180493.8236556
+   },
+   {
+    "mint": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
+    "spaet": true,
+    "t": 1796180747.6861446
+   },
+   {
+    "dauer": 147.2060112953186,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "AEsAdFFQWqg8NrwP3JgLrwn9kMXV8vEwt1T1DSUPpump",
+    "name": "USMS",
+    "sol": 0.2103393480000004,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796180950.7569864
+   },
+   {
+    "dauer": 1126.4738166332245,
+    "ersteller_verkauft": true,
+    "kaeufer": 139,
+    "mint": "2XxoUyGhoNQhwbtAGyLfRNckjCkyDDn6RwcaG3BXpump",
+    "name": "MrBeast",
+    "sol": 85.00535914700009,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1796181014.5835643
    }
   ],
   "uebersicht": 1796178896.2364626
