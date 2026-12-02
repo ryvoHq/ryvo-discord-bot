@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2281,
+ "laeufe": 2282,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,16 +604,6 @@
    1796246423.3641703
   ],
   "stunde": [
-   {
-    "mint": "AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump",
-    "spaet": true,
-    "t": 1796243427.3068745
-   },
-   {
-    "mint": "9M9GqBdbW1LF4eBvKqCQVmi2hs32Gt3ZR5hAVh6ipump",
-    "spaet": true,
-    "t": 1796243504.4425845
-   },
    {
     "dauer": 18.470874309539795,
     "ersteller_verkauft": false,
@@ -1007,6 +997,55 @@
     "mint": "CDDKdeu9GK3FQ4fYqSrC14kptjovg8bnYho5xAZJpump",
     "spaet": true,
     "t": 1796246989.8032112
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FnNx3gizjV2rAYwQAauMx9hNLTaQ11rffH8DaXMpump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1796247173.3535757
+   },
+   {
+    "mint": "5Enm27NbsJ5U8kK29DHufddwieikWWK9SCjVVTFRpump",
+    "spaet": true,
+    "t": 1796247250.6599476
+   },
+   {
+    "dauer": 100.79108357429504,
+    "ersteller_verkauft": false,
+    "kaeufer": 94,
+    "mint": "99jrUR7Ts6LNn6RL6qujHoPMncbN1ryorDmiRCwhpump",
+    "name": "BuffettCoin",
+    "sol": 38.913594941000014,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796247290.30373
+   },
+   {
+    "dauer": 133.21699357032776,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "Cv95Y8ZcyTvcDvnuEZyPEJk5Cvx6rpf1A65p4TAapump",
+    "name": "LMAO",
+    "sol": 0.34369753500000016,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1796247294.2038155
+   },
+   {
+    "dauer": 206.9059715270996,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "AvqYEdFC18UqYKCBYm6KrwxSR9hRoTMEuubU9P2opump",
+    "name": "blueface",
+    "sol": 0.6607508689999998,
+    "spaet": false,
+    "symbol": "blue",
+    "t": 1796247305.6330311
    }
   ],
   "uebersicht": 1796243940.9875536
