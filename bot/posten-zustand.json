@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2056,
+ "laeufe": 2057,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 128.04469418525696,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "DUF3k77ZKVZBh56HobnBpaXi7ibsTYYxX19exPXTpump",
-    "name": "Savage Piranha",
-    "sol": 0.09816570399999998,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796179742.775875
-   },
    {
     "dauer": 258.48829674720764,
     "ersteller_verkauft": false,
@@ -763,6 +752,16 @@
     "spaet": false,
     "symbol": "BUFFETT",
     "t": 1796183126.2538898
+   },
+   {
+    "mint": "EJgyhByzVNsAyURkigzMnB2x6gbZbQrzQuT1av9opump",
+    "spaet": true,
+    "t": 1796183309.8452747
+   },
+   {
+    "mint": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+    "spaet": true,
+    "t": 1796183314.1501572
    }
   ],
   "uebersicht": 1796182539.8606515
