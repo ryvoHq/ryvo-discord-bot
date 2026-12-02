@@ -577,25 +577,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2105,
+ "laeufe": 2106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796193805.5966473,
-   1796194705.861438
+   1796194705.861438,
+   1796197152.5706446
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
-    "name": "PROJECT VIDA",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VIDA",
-    "t": 1796193532.871467
-   },
    {
     "dauer": 152.89022135734558,
     "ersteller_verkauft": true,
@@ -822,6 +812,39 @@
     "spaet": false,
     "symbol": "$ABU",
     "t": 1796196568.1019037
+   },
+   {
+    "dauer": 1020.161039352417,
+    "ersteller_verkauft": true,
+    "kaeufer": 662,
+    "mint": "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump",
+    "name": " 2027",
+    "sol": 84.57104961699999,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1796197008.6901104
+   },
+   {
+    "dauer": 96.54137563705444,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "BAbnD9dx9mWNrHvTfLccj58LGLMNDdggDTB8WjB1pump",
+    "name": "Suits",
+    "sol": 0.41775966099999995,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796197030.3498378
+   },
+   {
+    "dauer": 29.59259581565857,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "CCfnUELXfhuqNi9X7cPjGxLrg4rGXcvhihznipvMpump",
+    "name": "just a yellbag",
+    "sol": 12.909326601,
+    "spaet": false,
+    "symbol": "yellbag",
+    "t": 1796197100.371525
    }
   ],
   "uebersicht": 1796193805.5966473
