@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2029,
+ "laeufe": 2030,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 194.08607077598572,
-    "ersteller_verkauft": false,
-    "kaeufer": 243,
-    "mint": "EuHxA9qo4svGWaCpZ5c1k1MTNDoYsTyzsNDfwJ5AfrPW",
-    "name": "RIP WARREN BUFFETT",
-    "sol": 85.00536061499989,
-    "spaet": false,
-    "symbol": "RIPBUFFETT",
-    "t": 1796172462.5137956
-   },
    {
     "dauer": 573.41805768013,
     "ersteller_verkauft": false,
@@ -720,6 +709,17 @@
     "mint": "54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD",
     "spaet": true,
     "t": 1796175724.951334
+   },
+   {
+    "dauer": 95.25952219963074,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "3XJP41pQ9EthjP8dcTZ9wPHRY1DqcS6fTbqe3uNQpump",
+    "name": "GLOVA",
+    "sol": 0.24103981299999996,
+    "spaet": false,
+    "symbol": "GLV",
+    "t": 1796176019.284911
    }
   ],
   "uebersicht": 1796175252.5628502
