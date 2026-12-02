@@ -595,26 +595,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2261,
+ "laeufe": 2262,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796238125.9658976,
    1796239687.2741663,
    1796241187.5821533
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ykxo6TEoYXLMduGwyY8mT6SjGkfnwFnBZVmsUdWpump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796238165.5573733
-   },
    {
     "dauer": 1447.126178741455,
     "ersteller_verkauft": true,
@@ -823,6 +811,17 @@
     "spaet": false,
     "symbol": "$MGR",
     "t": 1796241481.7505076
+   },
+   {
+    "dauer": 89.66459059715271,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "2CStZetM8jHbknjhcsHR9RHL6L415PCu5iyVYsaUpump",
+    "name": "Montra",
+    "sol": 0.5768511779999995,
+    "spaet": false,
+    "symbol": "Montra",
+    "t": 1796241592.4194157
    }
   ],
   "uebersicht": 1796240287.2385633
