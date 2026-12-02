@@ -551,24 +551,14 @@
  "indizes_tag": "2026-12-01",
  "krypto_tag": "2026-12-01",
  "lab_log_tag": "2026-12-01",
- "lab_scan": "2026-12-01",
+ "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2008,
+ "laeufe": 2009,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "492ry1i86AWAcwHHcvDtNU2o4KwmDe5wkvzn8cY6pump",
-    "spaet": true,
-    "t": 1796166550.7346623
-   },
-   {
-    "mint": "AkE1KEzuF7DBuEiDZtDG5xeU2q6EMcCdv9kYH7H4Y2Bs",
-    "spaet": true,
-    "t": 1796166636.0069773
-   },
    {
     "mint": "8hgqRUaFmhzWtMgMjbHzS4XUkVgw3nMdJAmrek5wpump",
     "spaet": true,
@@ -876,6 +866,33 @@
     "mint": "CnZAtryixxb3RefdiXUeHXmY9u2yJrmAuc9YFmqZpump",
     "spaet": true,
     "t": 1796169768.5078237
+   },
+   {
+    "mint": "9dFAorxWhcGkEaM27yNRUwScGXkWGWkHUFyp9zhApump",
+    "spaet": true,
+    "t": 1796170155.371358
+   },
+   {
+    "dauer": 383.53073477745056,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "EBvPN31Jytji93Bxd3CjPz5XGUcUPrApvL46E84Dpump",
+    "name": "The Toad Cat",
+    "sol": 0.0479846650000001,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1796170291.9652956
+   },
+   {
+    "dauer": 122.79357886314392,
+    "ersteller_verkauft": false,
+    "kaeufer": 349,
+    "mint": "5GZNsxw9sJs7Mo3tvYrbFHXHjJbNWarFdvEZcqjapump",
+    "name": "Susan Buffett Coin",
+    "sol": 68.67742157299998,
+    "spaet": false,
+    "symbol": "SUSAN",
+    "t": 1796170296.847636
    }
   ],
   "uebersicht": 1796166979.3803763
