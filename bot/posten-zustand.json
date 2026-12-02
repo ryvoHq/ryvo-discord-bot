@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2188,
+ "laeufe": 2189,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,17 +604,6 @@
    1796220207.6890326
   ],
   "stunde": [
-   {
-    "dauer": 205.41978335380554,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "23yMKKLQMWmYofHnoXcZsQYVj2wJ6sSEEykUPiMCpump",
-    "name": "Emo Logan",
-    "sol": 3.1718734500000005,
-    "spaet": false,
-    "symbol": "EMOPAUL",
-    "t": 1796216720.6863575
-   },
    {
     "mint": "FcgtWfJxLM7URbg4cyZ56aRRAztVWvPFUV7qpNCWpump",
     "spaet": true,
@@ -908,6 +897,22 @@
     "spaet": false,
     "symbol": "EPEP",
     "t": 1796220148.3110874
+   },
+   {
+    "dauer": 212.3190290927887,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "5K6PC9visCQXsPWjj6iUtrS68SEVmgo1xYrQxiy2pump",
+    "name": "LV Bag",
+    "sol": 0.5524698800000014,
+    "spaet": false,
+    "symbol": "LV bag",
+    "t": 1796220483.7318435
+   },
+   {
+    "mint": "3XuTXag2YP8q2txkMbPZmfxwcUhMXz8Vcd9saFuSpump",
+    "spaet": true,
+    "t": 1796220505.2020566
    }
   ],
   "uebersicht": 1796217244.6538026
