@@ -595,35 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2202,
+ "laeufe": 2203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796221106.7985854
   ],
   "stunde": [
-   {
-    "dauer": 316.7799639701843,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "BkzTTS36hPSzduFdEJD6aYQU9uxts5k7HyN7bB24pump",
-    "name": "TIGHT",
-    "sol": 1.007605566,
-    "spaet": false,
-    "symbol": "TIGHT",
-    "t": 1796220729.7096467
-   },
-   {
-    "dauer": 76.61662673950195,
-    "ersteller_verkauft": false,
-    "kaeufer": 114,
-    "mint": "5md9MMLjN3mQ9D9ycUc7Po4Q1pGu42R3gbDWFsxpump",
-    "name": "SLOPAGANDA",
-    "sol": 84.72604576299999,
-    "spaet": false,
-    "symbol": "SLOP",
-    "t": 1796220819.4408762
-   },
    {
     "dauer": 210.9254231452942,
     "ersteller_verkauft": false,
@@ -850,6 +828,44 @@
     "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
     "spaet": true,
     "t": 1796224150.5600379
+   },
+   {
+    "dauer": 119.46278858184814,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "HEki4VPLWpacFTqeYdVkmVpogNT316KDuj5HiWUypump",
+    "name": "SATINU",
+    "sol": 2.931391294000003,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796224277.3216338
+   },
+   {
+    "mint": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+    "spaet": true,
+    "t": 1796224277.5493658
+   },
+   {
+    "dauer": 193.47276854515076,
+    "ersteller_verkauft": true,
+    "kaeufer": 244,
+    "mint": "KgGwGrMEpk6a1AeuVqtTWTZWFk4V8QmsuiK2Qd9pump",
+    "name": "THRIFTY",
+    "sol": 84.69510343000005,
+    "spaet": false,
+    "symbol": "THRIFTY",
+    "t": 1796224308.0432117
+   },
+   {
+    "dauer": 374.9960210323334,
+    "ersteller_verkauft": false,
+    "kaeufer": 140,
+    "mint": "CvVzekcdd1RPU5WF3rrLejpXYUHGzHVMTzdwfMjWpump",
+    "name": "Warren Currency",
+    "sol": 84.71454955499996,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796224383.00463
    }
   ],
   "uebersicht": 1796221106.7985854
