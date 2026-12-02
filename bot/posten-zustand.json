@@ -577,33 +577,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2135,
+ "laeufe": 2136,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796203480.7540982
   ],
   "stunde": [
-   {
-    "mint": "5udevTKSqrftuoMMcrobe4zwZmXSJYdaKaDMpP1Npump",
-    "spaet": true,
-    "t": 1796201814.1158526
-   },
-   {
-    "mint": "6uo4t8NMzBkg9H924uKaoKTZgtM65xU3MeXaYgvEpump",
-    "spaet": true,
-    "t": 1796201867.1704457
-   },
-   {
-    "mint": "A5L2PZMVciiQ3NPexTu4jfFJALFVkPTS9hXRaTVQpump",
-    "spaet": true,
-    "t": 1796201902.6647062
-   },
-   {
-    "mint": "9RsRMus5dYSNzahNK9qDMMZV9ERUon6N4PvQQoGYpump",
-    "spaet": true,
-    "t": 1796202013.006225
-   },
    {
     "dauer": 78.0969386100769,
     "ersteller_verkauft": false,
@@ -741,9 +721,25 @@
     "spaet": false,
     "symbol": "DS",
     "t": 1796205028.998668
+   },
+   {
+    "dauer": 713.4115223884583,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "Ao9cEPmzF8iDTgY6b5K9KwPCZFo1vXrjf2s4BnRXpump",
+    "name": "The Chosen",
+    "sol": 0.07097451100000002,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796205457.669895
+   },
+   {
+    "mint": "4bbzzKGnd7TxE6dYV2CNBPEMTTn88xq9o3XkfnAmpump",
+    "spaet": true,
+    "t": 1796205514.7629602
    }
   ],
-  "uebersicht": 1796201981.1235292
+  "uebersicht": 1796205634.8502123
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
@@ -774,8 +770,8 @@
    "zeit": 1796097790.1719975
   },
   "fvg:xyz:GOLD": {
-   "t": 1796140800000,
-   "zeit": 1796144487.3198729
+   "t": 1796202000000,
+   "zeit": 1796205632.5975695
   },
   "fvg:xyz:SP500": {
    "t": 1796029200000,
