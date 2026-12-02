@@ -591,37 +591,17 @@
  ],
  "indizes_tag": "2026-12-02",
  "krypto_tag": "2026-12-02",
- "lab_log_tag": "2026-12-01",
+ "lab_log_tag": "2026-12-02",
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2311,
+ "laeufe": 2312,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796255554.6195264
+  ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B1wFAmTkrFeh51FaHXbZZDiSVajjmaSuQR2Etr2pump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796251774.6946158
-   },
-   {
-    "dauer": 682.8808238506317,
-    "ersteller_verkauft": false,
-    "kaeufer": 90,
-    "mint": "6cazFyj3xh4UNnPaxVkGCo5KBGenfYBENZnhZ1njpump",
-    "name": "Buffett Vault",
-    "sol": 84.99549211200001,
-    "spaet": false,
-    "symbol": "BUFFVAULT",
-    "t": 1796251859.6613348
-   },
    {
     "dauer": 177.82626056671143,
     "ersteller_verkauft": false,
@@ -766,9 +746,20 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1796254580.459438
+   },
+   {
+    "dauer": 697.404477596283,
+    "ersteller_verkauft": true,
+    "kaeufer": 531,
+    "mint": "2dEsnNMNhJoeivXA54qzWCvMfUavr5NgsfYNAyKgpump",
+    "name": "Winter",
+    "sol": 85.59756135199996,
+    "spaet": false,
+    "symbol": "WINTER",
+    "t": 1796255306.8838198
    }
   ],
-  "uebersicht": 1796251916.6846414
+  "uebersicht": 1796255554.6195264
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
