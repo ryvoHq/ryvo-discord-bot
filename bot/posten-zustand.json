@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-01",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-01",
- "ebenen_krypto": "2026-12-01",
+ "ebenen_krypto": "2026-12-02",
  "ebenen_trad": "2026-12-01",
  "ezb_tag": "2026-12-01",
  "gesehen": [
@@ -566,29 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2084,
+ "laeufe": 2085,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796191059.24387
   ],
   "stunde": [
-   {
-    "dauer": 425.5006830692291,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "JDaxCbcJwjM36cs4i54f6tSJ2yPoUqAaeqK7fD3Dpump",
-    "name": "RIT Capital Partners",
-    "sol": 0.05924174800000011,
-    "spaet": false,
-    "symbol": "RIT",
-    "t": 1796187466.0009387
-   },
-   {
-    "mint": "R999aqFot9yW4HBbF1k87AVDxiEZvbwGNyss9Xrpump",
-    "spaet": true,
-    "t": 1796187486.2850573
-   },
    {
     "dauer": 305.9830870628357,
     "ersteller_verkauft": false,
@@ -788,6 +772,27 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1796190839.4385507
+   },
+   {
+    "mint": "DYXPXoVAtHoEAyTzo8HGWcUMTCEoHHdvU9z84FAgpump",
+    "spaet": true,
+    "t": 1796191133.2934926
+   },
+   {
+    "mint": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+    "spaet": true,
+    "t": 1796191150.1684763
+   },
+   {
+    "dauer": 63.93065357208252,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "9xaZPnjXkQWum4MJT2awRvVTmWemJyw1U1hCnJHgpump",
+    "name": "Robo",
+    "sol": 6.235813386,
+    "spaet": false,
+    "symbol": "Robo",
+    "t": 1796191285.4284582
    }
   ],
   "uebersicht": 1796190159.0962186
