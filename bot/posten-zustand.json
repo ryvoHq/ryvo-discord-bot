@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2051,
+ "laeufe": 2052,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 306.5880928039551,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "59euBTWRqWevULBFbjExcQJGXTR9aUEv94E9qtZzpump",
-    "name": "YOUNG WARREN",
-    "sol": 0.031932256999994614,
-    "spaet": false,
-    "symbol": "YngWarren",
-    "t": 1796178533.5506055
-   },
    {
     "dauer": 1783.0510835647583,
     "ersteller_verkauft": false,
@@ -743,6 +732,27 @@
     "spaet": false,
     "symbol": "home d ",
     "t": 1796181873.2840266
+   },
+   {
+    "mint": "CVWyFVeuYiPFnZkiAmHtnxMTqXDT5d86L88hg2txpump",
+    "spaet": true,
+    "t": 1796182065.0777833
+   },
+   {
+    "mint": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+    "spaet": true,
+    "t": 1796182111.4442625
+   },
+   {
+    "dauer": 519.9337456226349,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "4frJe4RLTbzJVwYSGKd7Qr4tX5pYj4N4s7HhenLKpump",
+    "name": "$ThePumpVisions",
+    "sol": -0.08421147999999994,
+    "spaet": false,
+    "symbol": "$TPV",
+    "t": 1796182158.3970838
    }
   ],
   "uebersicht": 1796178896.2364626
