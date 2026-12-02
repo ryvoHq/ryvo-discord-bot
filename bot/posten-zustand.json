@@ -595,19 +595,16 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2178,
+ "laeufe": 2179,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796215689.8497133,
-   1796216289.9978516
+   1796216289.9978516,
+   1796217544.2808244,
+   1796217544.2808244
   ],
   "stunde": [
-   {
-    "mint": "nbREQWNLQtwErsBqEuAPxcvE4CkAFbSshrLEicmpump",
-    "spaet": true,
-    "t": 1796213917.023537
-   },
    {
     "dauer": 309.8349735736847,
     "ersteller_verkauft": false,
@@ -789,6 +786,49 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1796216965.4117088
+   },
+   {
+    "mint": "5XrY5ZRedfr3uyuvuS2T6bLiQhkNRjR3tsNYzbi4pump",
+    "spaet": true,
+    "t": 1796217264.4631114
+   },
+   {
+    "dauer": 528.1885485649109,
+    "ersteller_verkauft": true,
+    "kaeufer": 576,
+    "mint": "87p7HHBzxitDAmPcy8Zhqh9srAyjpC9Eqj2NdsMZpump",
+    "name": "GTA 6",
+    "sol": 85.00945402199983,
+    "spaet": false,
+    "symbol": "GTA 6",
+    "t": 1796217273.3263154
+   },
+   {
+    "dauer": 302.0538549423218,
+    "ersteller_verkauft": true,
+    "kaeufer": 302,
+    "mint": "4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump",
+    "name": "Grokia",
+    "sol": 84.55997187999996,
+    "spaet": false,
+    "symbol": "GROKIA",
+    "t": 1796217330.2086017
+   },
+   {
+    "dauer": 291.659875869751,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "FB8Nu3ruf8WP38Rpte88ueAJqRCsWq5BcRowBnz4pump",
+    "name": "You guys are getting paid?",
+    "sol": 0.10703600400000017,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796217373.2494516
+   },
+   {
+    "mint": "7BcUiLhETJqvtt3D58UKmRurexCtmcDyW93fkAVUpump",
+    "spaet": true,
+    "t": 1796217491.8594663
    }
   ],
   "uebersicht": 1796217244.6538026
