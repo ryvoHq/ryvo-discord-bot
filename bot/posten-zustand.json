@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2282,
+ "laeufe": 2283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,39 +604,6 @@
    1796246423.3641703
   ],
   "stunde": [
-   {
-    "dauer": 18.470874309539795,
-    "ersteller_verkauft": false,
-    "kaeufer": 271,
-    "mint": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
-    "name": "Snowfall",
-    "sol": 81.53514854499998,
-    "spaet": false,
-    "symbol": "SNOWFALL",
-    "t": 1796243751.002724
-   },
-   {
-    "dauer": 9.775161743164062e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HZdToR95iCa6eaSyTW3caEMqoBLMwH5FqEcsyiyetTYG",
-    "name": "The Course Goat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MEGGA",
-    "t": 1796243878.9144375
-   },
-   {
-    "dauer": 463.08558177948,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "HWsM3aQmAyXrt7qvfLRffAUWFEot1UiKUc5DYnw3pump",
-    "name": "fat stoner in profit",
-    "sol": 0.2399108729999997,
-    "spaet": false,
-    "symbol": "fsip",
-    "t": 1796243975.9783263
-   },
    {
     "dauer": 199.7680425643921,
     "ersteller_verkauft": false,
@@ -1046,9 +1013,35 @@
     "spaet": false,
     "symbol": "blue",
     "t": 1796247305.6330311
+   },
+   {
+    "mint": "beULWPabPFuqBdjAaV2knpRGXjxHkTn5UkHNqxkpump",
+    "spaet": true,
+    "t": 1796247345.1356595
+   },
+   {
+    "mint": "C58CHPZhE8Zzj5Etx5jtX8dxbxqv3xuC44BbXCLrpump",
+    "spaet": true,
+    "t": 1796247385.5991044
+   },
+   {
+    "dauer": 373.4905164241791,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "HnDQqt3sBHMiBohF6V7yXx6a3h9CWnE9sGKx5gGCpump",
+    "name": "NIMBUS 3",
+    "sol": 0.44201619499999995,
+    "spaet": false,
+    "symbol": "2000NV3",
+    "t": 1796247422.5636828
+   },
+   {
+    "mint": "8kBZecoHstkDUj5oGNhwGHqQX3DBedy6NA7wfroKpump",
+    "spaet": true,
+    "t": 1796247445.5121043
    }
   ],
-  "uebersicht": 1796243940.9875536
+  "uebersicht": 1796247623.5508664
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
