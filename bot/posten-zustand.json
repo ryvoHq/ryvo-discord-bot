@@ -577,7 +577,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2124,
+ "laeufe": 2125,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -585,39 +585,6 @@
    1796200198.6765718
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "13NhkwsHwH4opZmZMn1QZVXX7eApotpmj7DZRTMqpump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1796198814.3454964
-   },
-   {
-    "dauer": 116.2819447517395,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "BBFGBBzCWM6gzZBnxgc7hadk2eqJiHCrLiYHu2QSpump",
-    "name": "GLOVA",
-    "sol": 0.22466922700000003,
-    "spaet": false,
-    "symbol": "GLV",
-    "t": 1796198829.9961584
-   },
-   {
-    "dauer": 79.2718756198883,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "uUibr47eDrBMsYBQHnqYtaBa9PAFHYwaUZMfW6Apump",
-    "name": "OMEGA",
-    "sol": 0.523291554,
-    "spaet": false,
-    "symbol": "OMEGA",
-    "t": 1796198944.398549
-   },
    {
     "dauer": 1474.409505367279,
     "ersteller_verkauft": false,
@@ -739,6 +706,22 @@
     "mint": "Crt97xkEQ1jMKEH4nmDeKZbPqL2NRQTJqUfww9uYpump",
     "spaet": true,
     "t": 1796202278.6803267
+   },
+   {
+    "mint": "MVP778jgZUCgf9MdzwxnD7s4t11WjY9oZHJ86dMpump",
+    "spaet": true,
+    "t": 1796202327.8995528
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump",
+    "name": "WBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WBR",
+    "t": 1796202447.4690738
    }
   ],
   "uebersicht": 1796201981.1235292
