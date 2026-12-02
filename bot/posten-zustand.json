@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2296,
+ "laeufe": 2297,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796250074.1310089
   ],
   "stunde": [
-   {
-    "dauer": 373.4905164241791,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "HnDQqt3sBHMiBohF6V7yXx6a3h9CWnE9sGKx5gGCpump",
-    "name": "NIMBUS 3",
-    "sol": 0.44201619499999995,
-    "spaet": false,
-    "symbol": "2000NV3",
-    "t": 1796247422.5636828
-   },
-   {
-    "mint": "8kBZecoHstkDUj5oGNhwGHqQX3DBedy6NA7wfroKpump",
-    "spaet": true,
-    "t": 1796247445.5121043
-   },
    {
     "dauer": 4.380441427230835,
     "ersteller_verkauft": false,
@@ -1062,6 +1046,27 @@
     "mint": "9DSsd6uGrG6yMe5zCZjVRiAhwUE6SCJtyE9TGKvtpump",
     "spaet": true,
     "t": 1796250889.138762
+   },
+   {
+    "dauer": 18.39000368118286,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "5Vqt2qB1CPBAfuE4iYtsZ1dp2pucyqyEk5v8fz8upump",
+    "name": "Nothing Coin",
+    "sol": 5.161643258000001,
+    "spaet": false,
+    "symbol": "Nothing",
+    "t": 1796251076.2574766
+   },
+   {
+    "mint": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+    "spaet": true,
+    "t": 1796251256.072238
+   },
+   {
+    "mint": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+    "spaet": true,
+    "t": 1796251283.1456902
    }
   ],
   "uebersicht": 1796247623.5508664
