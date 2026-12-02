@@ -560,16 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2045,
+ "laeufe": 2046,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "FzPbe9QZ9aTteEDAcuUgPPiMcjoHzQjAPY9Jwhpxpump",
-    "spaet": true,
-    "t": 1796176671.0307212
-   },
    {
     "dauer": 101.78751587867737,
     "ersteller_verkauft": true,
@@ -749,6 +744,38 @@
     "spaet": false,
     "symbol": "GTA6 Coin",
     "t": 1796180138.4970937
+   },
+   {
+    "mint": "8NuSS3PPHksJh9yLpEWyq77zL7L3kLZ6e3XQFG4dpump",
+    "spaet": true,
+    "t": 1796180301.2455597
+   },
+   {
+    "mint": "FW24XhANVQToLKqkoXKjLZiwsw7kUFMoGoUsVMvbpump",
+    "spaet": true,
+    "t": 1796180319.1760473
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+    "name": "Warren Buffet",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BUFFET",
+    "t": 1796180319.9625983
+   },
+   {
+    "dauer": 85.88075375556946,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "8sT928CSEookqspsZaog2owZaVbRdHP5hBHwDGcBpump",
+    "name": "inu",
+    "sol": 0.5853297410000003,
+    "spaet": false,
+    "symbol": "inu",
+    "t": 1796180437.2570014
    }
   ],
   "uebersicht": 1796178896.2364626
