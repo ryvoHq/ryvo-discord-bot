@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2298,
+ "laeufe": 2299,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,49 +603,6 @@
    1796250074.1310089
   ],
   "stunde": [
-   {
-    "mint": "FFwzsWUsYxNNado1iKmzxmWimWh1uWFrRJ4BGim1pump",
-    "spaet": true,
-    "t": 1796248038.440193
-   },
-   {
-    "mint": "9XBNeCb7Xx8Yr9CykB2dZDpr84Cs8TefvU8CZKgTpump",
-    "spaet": true,
-    "t": 1796248096.4595714
-   },
-   {
-    "dauer": 42.32479953765869,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "pJBA2AruNzZgqkeh6J11N5mZms6z6bytsjbosjdpump",
-    "name": "Warren Currency",
-    "sol": 85.12699663900004,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796248255.0414207
-   },
-   {
-    "dauer": 12.357062339782715,
-    "ersteller_verkauft": false,
-    "kaeufer": 191,
-    "mint": "B4APGxE28woaTFqKpeZ3ppzyjFNEK9i6YuvpdR1mpump",
-    "name": "The Jew",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ALON",
-    "t": 1796248268.831842
-   },
-   {
-    "dauer": 283.0143735408783,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "5rPgwMyycw6RkGmuuop7YsW5YBsNxnaUNU4hvF1hpump",
-    "name": "BROKE AGAIN",
-    "sol": 1.2917484550000005,
-    "spaet": false,
-    "symbol": "$BRKAGN",
-    "t": 1796248274.7463806
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1067,9 +1024,31 @@
     "spaet": false,
     "symbol": "MAGA",
     "t": 1796251539.122192
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B1wFAmTkrFeh51FaHXbZZDiSVajjmaSuQR2Etr2pump",
+    "name": "USOI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1796251774.6946158
+   },
+   {
+    "dauer": 682.8808238506317,
+    "ersteller_verkauft": false,
+    "kaeufer": 90,
+    "mint": "6cazFyj3xh4UNnPaxVkGCo5KBGenfYBENZnhZ1njpump",
+    "name": "Buffett Vault",
+    "sol": 84.99549211200001,
+    "spaet": false,
+    "symbol": "BUFFVAULT",
+    "t": 1796251859.6613348
    }
   ],
-  "uebersicht": 1796247623.5508664
+  "uebersicht": 1796251916.6846414
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
