@@ -595,27 +595,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2308,
+ "laeufe": 2309,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 8.063531160354614,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "6rUC4ToeMknKYKAgJ5ugkL4jht7dCeVdSPGcfHJz4CXE",
-    "name": "Durnol",
-    "sol": 41.507211606,
-    "spaet": false,
-    "symbol": "DURN",
-    "t": 1796250789.4447258
-   },
-   {
-    "mint": "9DSsd6uGrG6yMe5zCZjVRiAhwUE6SCJtyE9TGKvtpump",
-    "spaet": true,
-    "t": 1796250889.138762
-   },
    {
     "dauer": 18.39000368118286,
     "ersteller_verkauft": false,
@@ -803,6 +787,17 @@
     "spaet": false,
     "symbol": "SOLANA",
     "t": 1796254315.0863395
+   },
+   {
+    "dauer": 166.6470742225647,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "FApcGTbpRA5GQNjSx7qQGx8294TiZ2A2FGDSFTFrpump",
+    "name": "goku coin",
+    "sol": 0.11921874800000017,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1796254580.459438
    }
   ],
   "uebersicht": 1796251916.6846414
