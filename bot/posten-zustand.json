@@ -577,33 +577,21 @@
   "https://www.theglobeandmail.com/business/technology/article-operation-niagara-cryptocurrency-fraud-scams-law-enforcement/",
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
- "indizes_tag": "2026-12-01",
+ "indizes_tag": "2026-12-02",
  "krypto_tag": "2026-12-02",
  "lab_log_tag": "2026-12-01",
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2175,
+ "laeufe": 2176,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796212948.7860062,
    1796213245.4220169,
    1796215689.8497133,
    1796216289.9978516
   ],
   "stunde": [
-   {
-    "dauer": 201.6642074584961,
-    "ersteller_verkauft": false,
-    "kaeufer": 431,
-    "mint": "BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump",
-    "name": "John Stockman",
-    "sol": 86.25938350899979,
-    "spaet": false,
-    "symbol": "JOHN",
-    "t": 1796212937.6994035
-   },
    {
     "dauer": 141.5849916934967,
     "ersteller_verkauft": false,
@@ -818,6 +806,16 @@
     "mint": "4AeqLcoTf7ktU8vjLJSmPtzdDrKMPQ3MYrHCAKX4pump",
     "spaet": true,
     "t": 1796216219.2038112
+   },
+   {
+    "mint": "HYpYV8FrddgtBo566ehaBPEKjAfkG6j9Tp7pS7nWpump",
+    "spaet": true,
+    "t": 1796216398.7801037
+   },
+   {
+    "mint": "21BsqbCcBV3fmYaTkfinHPi2ydt66FNed7p6XAkppump",
+    "spaet": true,
+    "t": 1796216538.4417186
    }
   ],
   "uebersicht": 1796212948.7860062
@@ -843,8 +841,8 @@
    "zeit": 1796097790.1719975
   },
   "fvg:ETH": {
-   "t": 1796094000000,
-   "zeit": 1796097790.1719975
+   "t": 1796212800000,
+   "zeit": 1796216642.8581383
   },
   "fvg:SOL": {
    "t": 1796094000000,
