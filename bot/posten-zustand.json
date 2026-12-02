@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2055,
+ "laeufe": 2056,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 897.8748331069946,
-    "ersteller_verkauft": false,
-    "kaeufer": 140,
-    "mint": "549DGUXFr76wbydVQKYxDFtwVbF4rPwoc12LJBTQsXxP",
-    "name": "RIP WARREN BUFFETT",
-    "sol": 84.72961528300003,
-    "spaet": false,
-    "symbol": "RIPBUFFETT",
-    "t": 1796179306.267325
-   },
    {
     "dauer": 128.04469418525696,
     "ersteller_verkauft": false,
@@ -763,6 +752,17 @@
     "mint": "BUJ8VsyDhzrzrYJRSJqiSUHVkKUuRxC1HwPdjvFcpump",
     "spaet": true,
     "t": 1796182597.2798927
+   },
+   {
+    "dauer": 182.386075258255,
+    "ersteller_verkauft": true,
+    "kaeufer": 171,
+    "mint": "HXPH7bYo9H31x5hp9gvfEB4hyyQLch1HzvpxQ2Bjpump",
+    "name": "Buffett Coin",
+    "sol": 84.92375547699997,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796183126.2538898
    }
   ],
   "uebersicht": 1796182539.8606515
