@@ -577,7 +577,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2112,
+ "laeufe": 2113,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -585,16 +585,6 @@
    1796197752.9686267
   ],
   "stunde": [
-   {
-    "mint": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
-    "spaet": true,
-    "t": 1796195224.335517
-   },
-   {
-    "mint": "9fcuEAyt4WEmiEXCcZrKqoUDxVv7qkNjeFnEqgD4pump",
-    "spaet": true,
-    "t": 1796195232.4530623
-   },
    {
     "mint": "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump",
     "spaet": true,
@@ -806,6 +796,39 @@
     "mint": "EeKm4KABmNnsq1oXTDoU1CJuFtaW1qpFNfQADSvRpump",
     "spaet": true,
     "t": 1796198483.2935014
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "13NhkwsHwH4opZmZMn1QZVXX7eApotpmj7DZRTMqpump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796198814.3454964
+   },
+   {
+    "dauer": 116.2819447517395,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "BBFGBBzCWM6gzZBnxgc7hadk2eqJiHCrLiYHu2QSpump",
+    "name": "GLOVA",
+    "sol": 0.22466922700000003,
+    "spaet": false,
+    "symbol": "GLV",
+    "t": 1796198829.9961584
+   },
+   {
+    "dauer": 79.2718756198883,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "uUibr47eDrBMsYBQHnqYtaBa9PAFHYwaUZMfW6Apump",
+    "name": "OMEGA",
+    "sol": 0.523291554,
+    "spaet": false,
+    "symbol": "OMEGA",
+    "t": 1796198944.398549
    }
   ],
   "uebersicht": 1796197452.333965
