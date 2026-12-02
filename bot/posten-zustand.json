@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-02",
  "ebenen_krypto": "2026-12-02",
- "ebenen_trad": "2026-12-01",
+ "ebenen_trad": "2026-12-02",
  "ezb_tag": "2026-12-01",
  "gesehen": [
   "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
@@ -583,26 +583,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2161,
+ "laeufe": 2162,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796209286.5369596,
    1796209587.189478,
-   1796209587.189478
+   1796209587.189478,
+   1796212948.7860062
   ],
   "stunde": [
-   {
-    "dauer": 305.48845958709717,
-    "ersteller_verkauft": true,
-    "kaeufer": 433,
-    "mint": "6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump",
-    "name": "Editoor",
-    "sol": 84.38907978199981,
-    "spaet": false,
-    "symbol": "EDITOOR",
-    "t": 1796209226.509101
-   },
    {
     "dauer": 259.262088060379,
     "ersteller_verkauft": true,
@@ -802,9 +791,20 @@
     "spaet": false,
     "symbol": "COIN",
     "t": 1796212590.9026222
+   },
+   {
+    "dauer": 201.6642074584961,
+    "ersteller_verkauft": false,
+    "kaeufer": 431,
+    "mint": "BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump",
+    "name": "John Stockman",
+    "sol": 86.25938350899979,
+    "spaet": false,
+    "symbol": "JOHN",
+    "t": 1796212937.6994035
    }
   ],
-  "uebersicht": 1796209286.5369596
+  "uebersicht": 1796212948.7860062
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
