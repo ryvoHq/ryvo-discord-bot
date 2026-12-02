@@ -583,21 +583,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2145,
+ "laeufe": 2146,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "BLBnoxDChN6qvXKpPihiUV5wQTA9e6M6deYehPAupump",
-    "spaet": true,
-    "t": 1796204593.6138084
-   },
-   {
-    "mint": "DM3xPkjBTGNvAhPu21zmDHvArYb5kwmyyhh51etrpump",
-    "spaet": true,
-    "t": 1796204745.6706667
-   },
    {
     "mint": "J9fDgr5pVFw5z3DBfXeue8bYaSpUqrN98NjJmycppump",
     "spaet": true,
@@ -732,6 +722,17 @@
     "mint": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
     "spaet": true,
     "t": 1796208016.9089694
+   },
+   {
+    "dauer": 889.0338525772095,
+    "ersteller_verkauft": false,
+    "kaeufer": 186,
+    "mint": "6ZCYqoqJw3VwtxGxmZKV3m7c1kqajWZBggQ1fperpump",
+    "name": "Buffett Coin",
+    "sol": 85.10729942199987,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796208193.53357
    }
   ],
   "uebersicht": 1796205634.8502123
