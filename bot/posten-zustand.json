@@ -554,53 +554,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2013,
+ "laeufe": 2014,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "4BpjZRyVgeA29ufR6TtEqadAoLUbH2QX4GQzsLDYpump",
-    "spaet": true,
-    "t": 1796167704.6876261
-   },
-   {
-    "dauer": 91.38353133201599,
-    "ersteller_verkauft": true,
-    "kaeufer": 217,
-    "mint": "AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump",
-    "name": "Warren Buffett",
-    "sol": 74.43457223100005,
-    "spaet": false,
-    "symbol": "BUFFET",
-    "t": 1796167722.3378363
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BrgaRbR4KYUoxPUjLfRd7EF31B2nHrTP6JF3C6Ppump",
-    "name": "Warren Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796167788.7631967
-   },
-   {
-    "mint": "CrPUiY4SY6QeNJV82jJ7qCfD8huhko4p97BnM4Djpump",
-    "spaet": true,
-    "t": 1796167975.6282165
-   },
-   {
-    "mint": "CP2bGBhjSAv41FHGekko2Fh7fPc2qirh8YS7zBh1pump",
-    "spaet": true,
-    "t": 1796167976.5784545
-   },
-   {
-    "mint": "3KoXQ9utKEH1VF74H31VKL5cdmxBopqFStjKNvyFpump",
-    "spaet": true,
-    "t": 1796167994.7018015
-   },
    {
     "mint": "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump",
     "spaet": true,
@@ -835,9 +793,41 @@
     "mint": "AQNvSyJUGCMd5Tbp4YpZyQhbxZQcGk9dwGFz9ugUpump",
     "spaet": true,
     "t": 1796171279.0004742
+   },
+   {
+    "mint": "DY9qFMa4nY4rGnMNJKwcQtuuFmMiAMykwVVMqUD8pump",
+    "spaet": true,
+    "t": 1796171306.0750923
+   },
+   {
+    "dauer": 0.0018324851989746094,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump",
+    "name": "ChristmAss",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XmAss",
+    "t": 1796171362.8963552
+   },
+   {
+    "dauer": 43.42058801651001,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "3zFYHLQszpvdzMPtTKfRv8WmCf3Wb7qjqkx1emV6pump",
+    "name": "RIP Warren Buffett",
+    "sol": 53.994023767999984,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796171390.6364667
+   },
+   {
+    "mint": "7DfgbXj9nCqCkeBDfArHZeLi2eK3NdPhW5Y6Gf5Qpump",
+    "spaet": true,
+    "t": 1796171407.0728414
    }
   ],
-  "uebersicht": 1796166979.3803763
+  "uebersicht": 1796171602.1650634
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
