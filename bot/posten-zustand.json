@@ -560,27 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2036,
+ "laeufe": 2037,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "5nnZ1mRUBpBXGXRqvs2tEd85F42i1mq9ZoCoTf4qpump",
-    "spaet": true,
-    "t": 1796174139.7829673
-   },
-   {
-    "dauer": 108.03160548210144,
-    "ersteller_verkauft": false,
-    "kaeufer": 67,
-    "mint": "yvDLZL9eDpNV6CBdK13hdBdpNP44ueXEB8bXKxkpump",
-    "name": "All-Time Heaven",
-    "sol": 92.003255768,
-    "spaet": false,
-    "symbol": "ATH",
-    "t": 1796174141.9325655
-   },
    {
     "dauer": 179.14438128471375,
     "ersteller_verkauft": false,
@@ -710,6 +694,28 @@
     "mint": "AUWMPFA39NqFVSKWSbCvQjRR4iRyRY1vxNZv92wGpump",
     "spaet": true,
     "t": 1796177675.0211565
+   },
+   {
+    "dauer": 729.5512311458588,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "26jVQqZk3vsdgM3g5ewP5UXuFcdTFtUbqm8jymdppump",
+    "name": "Antonio Banderas",
+    "sol": 0.3627593370000001,
+    "spaet": false,
+    "symbol": "BANDERAS",
+    "t": 1796177932.872612
+   },
+   {
+    "dauer": 264.1112289428711,
+    "ersteller_verkauft": false,
+    "kaeufer": 151,
+    "mint": "DsrReqcw22RvPX9c2Z18GSo5dyZC3Z2bB3Syi8pwpump",
+    "name": "Buffett Coin",
+    "sol": 84.97215631300006,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796177936.6179092
    }
   ],
   "uebersicht": 1796175252.5628502
