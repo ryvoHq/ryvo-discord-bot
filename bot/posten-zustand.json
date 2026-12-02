@@ -560,27 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2059,
+ "laeufe": 2060,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 190.1374499797821,
-    "ersteller_verkauft": false,
-    "kaeufer": 154,
-    "mint": "F2YvMqtMtbz6vGRLSDkdZjsHW6Cp9N6KTW75mJdbpump",
-    "name": "Buffett Coin",
-    "sol": 85.06293735600003,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796180493.8236556
-   },
-   {
-    "mint": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
-    "spaet": true,
-    "t": 1796180747.6861446
-   },
    {
     "dauer": 147.2060112953186,
     "ersteller_verkauft": true,
@@ -757,6 +741,39 @@
     "spaet": false,
     "symbol": "POINTLESS",
     "t": 1796184067.4129133
+   },
+   {
+    "dauer": 165.93934035301208,
+    "ersteller_verkauft": false,
+    "kaeufer": 140,
+    "mint": "8ngAPUKPjr9NMn6SoNeKfAg2KspBQYdLRo9Ka5jppump",
+    "name": "Groktimus",
+    "sol": 74.340667942,
+    "spaet": false,
+    "symbol": "GROKTIMUS",
+    "t": 1796184160.1784346
+   },
+   {
+    "dauer": 151.6221203804016,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "V3YGMkwz8xxgQMfFyWezxKT5Cem5nqPxd1fHT17pump",
+    "name": "YOUNG WARREN",
+    "sol": 0.6564561619999998,
+    "spaet": false,
+    "symbol": "YngWarren",
+    "t": 1796184179.4772508
+   },
+   {
+    "dauer": 207.1134045124054,
+    "ersteller_verkauft": true,
+    "kaeufer": 161,
+    "mint": "JB7WczvBPjYVjqUutrjN6f1AFYja7NbrPU9EBhcNpump",
+    "name": "Buffett Coin",
+    "sol": 74.05227320799985,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796184323.791499
    }
   ],
   "uebersicht": 1796182539.8606515
