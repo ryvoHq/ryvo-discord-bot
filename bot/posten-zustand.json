@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2232,
+ "laeufe": 2233,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,22 +604,6 @@
    1796233281.6354904
   ],
   "stunde": [
-   {
-    "mint": "GpovvRvSuDeTzEpJtb2RxR5rPLDhHJL2U3VWvjr1pump",
-    "spaet": true,
-    "t": 1796229725.138553
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2KaZ9c4DqdxdSSwYUtmNaXzU1kxkJVqWDZsmYXCGkbhN",
-    "name": "Warren Currency",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WARREN",
-    "t": 1796229806.2023747
-   },
    {
     "mint": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
     "spaet": true,
@@ -942,6 +926,27 @@
     "mint": "5i7EyKYFVvQHGWk24XPH1L2qosHKi2HDhScUMW6Apump",
     "spaet": true,
     "t": 1796233272.4442797
+   },
+   {
+    "mint": "7BDJmdWUcgAP5UCAgKtUrcLxs2vvC4HKykHXS9HFpump",
+    "spaet": true,
+    "t": 1796233356.561005
+   },
+   {
+    "dauer": 0.0004303455352783203,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+    "name": "Tailinu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TAILINU",
+    "t": 1796233528.5809686
+   },
+   {
+    "mint": "EZd5tzg65m5dmXR5xsZgrunwwyydAEmTrvwfamAmpump",
+    "spaet": true,
+    "t": 1796233581.3815005
    }
   ],
   "uebersicht": 1796232333.7544048
