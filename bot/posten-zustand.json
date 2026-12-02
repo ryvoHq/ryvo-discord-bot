@@ -595,47 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2217,
+ "laeufe": 2218,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796225673.5843656,
-   1796226955.475408
+   1796226955.475408,
+   1796229055.0128596
   ],
   "stunde": [
-   {
-    "dauer": 806.770013332367,
-    "ersteller_verkauft": false,
-    "kaeufer": 218,
-    "mint": "7vmLpZc1rLAca8res1912d5JBjUbwj3YtLycf1PTVUHi",
-    "name": "AICOIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AICOIN",
-    "t": 1796225183.9722037
-   },
-   {
-    "dauer": 199.65305495262146,
-    "ersteller_verkauft": false,
-    "kaeufer": 223,
-    "mint": "AfMS1aBuNSr48VYkepQ3w5PmoMhQfa28zdgS3PGpump",
-    "name": "SquidCat",
-    "sol": 93.09500236099987,
-    "spaet": false,
-    "symbol": "SQUIDCAT",
-    "t": 1796225334.5415196
-   },
-   {
-    "dauer": 1164.3176484107971,
-    "ersteller_verkauft": false,
-    "kaeufer": 172,
-    "mint": "EmEznNj1ceTeeYfJm4fMDM5WEvTuy6n9TA5Co38ppump",
-    "name": "Grok AI",
-    "sol": 84.44921390300024,
-    "spaet": false,
-    "symbol": "Grok AI",
-    "t": 1796225381.2354977
-   },
    {
     "dauer": 177.89463424682617,
     "ersteller_verkauft": true,
@@ -890,6 +858,22 @@
     "spaet": false,
     "symbol": "BUFFETT",
     "t": 1796228371.1378403
+   },
+   {
+    "mint": "5bMJthwfsxdpjoZiw8347mXatcjkoh3Z2PTX7cbCpump",
+    "spaet": true,
+    "t": 1796228942.530806
+   },
+   {
+    "dauer": 226.53107285499573,
+    "ersteller_verkauft": true,
+    "kaeufer": 590,
+    "mint": "GRzEcYmDP62bCr44NPpcEdmxqTZL7o5jnmyqZMEepump",
+    "name": "Warren Buffet",
+    "sol": 41.02455766299993,
+    "spaet": false,
+    "symbol": "Buffet",
+    "t": 1796228988.6885202
    }
   ],
   "uebersicht": 1796228455.1366878
