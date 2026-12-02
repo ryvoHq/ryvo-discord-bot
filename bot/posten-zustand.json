@@ -595,18 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2205,
+ "laeufe": 2206,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796224773.4853878
   ],
   "stunde": [
-   {
-    "mint": "2bYed2BGRVxDjnQmdc9rnWqy7xtdyyiLXuTLuQTvpump",
-    "spaet": true,
-    "t": 1796221521.7537203
-   },
    {
     "dauer": 3.632713556289673,
     "ersteller_verkauft": false,
@@ -906,6 +901,28 @@
     "spaet": false,
     "symbol": "S1",
     "t": 1796225008.5620136
+   },
+   {
+    "dauer": 806.770013332367,
+    "ersteller_verkauft": false,
+    "kaeufer": 218,
+    "mint": "7vmLpZc1rLAca8res1912d5JBjUbwj3YtLycf1PTVUHi",
+    "name": "AICOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AICOIN",
+    "t": 1796225183.9722037
+   },
+   {
+    "dauer": 199.65305495262146,
+    "ersteller_verkauft": false,
+    "kaeufer": 223,
+    "mint": "AfMS1aBuNSr48VYkepQ3w5PmoMhQfa28zdgS3PGpump",
+    "name": "SquidCat",
+    "sol": 93.09500236099987,
+    "spaet": false,
+    "symbol": "SQUIDCAT",
+    "t": 1796225334.5415196
    }
   ],
   "uebersicht": 1796224773.4853878
