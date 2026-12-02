@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2213,
+ "laeufe": 2214,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,33 +604,6 @@
    1796226955.475408
   ],
   "stunde": [
-   {
-    "dauer": 138.35458850860596,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "5qfS7zDGZLDEp5m4vAudNQXVEWshTZzWazgY9x9Lpump",
-    "name": "boost",
-    "sol": 0.21181451599999976,
-    "spaet": false,
-    "symbol": "boost",
-    "t": 1796224051.6829336
-   },
-   {
-    "dauer": 74.0797278881073,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "C1aYNcqxd3ScTBzNEkyRTnMS2Bcofv772QZmNR8Cpump",
-    "name": "One Percent",
-    "sol": 2.8851781880000003,
-    "spaet": false,
-    "symbol": "1%",
-    "t": 1796224064.9243577
-   },
-   {
-    "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
-    "spaet": true,
-    "t": 1796224150.5600379
-   },
    {
     "dauer": 119.46278858184814,
     "ersteller_verkauft": false,
@@ -941,6 +914,33 @@
     "spaet": false,
     "symbol": "KAZUNON",
     "t": 1796227474.3870187
+   },
+   {
+    "mint": "G7W1iUSEBDNZMSAXLqzNXV8dAjLnmSTXEDaDtna2pump",
+    "spaet": true,
+    "t": 1796227669.220175
+   },
+   {
+    "dauer": 17.808857679367065,
+    "ersteller_verkauft": false,
+    "kaeufer": 83,
+    "mint": "CzxG1QKvx3W1yJ1GyD1Jzyc9czmkxkTnGSN49MLYN4Ua",
+    "name": "Speedy 1s",
+    "sol": 79.00437175099992,
+    "spaet": false,
+    "symbol": "SPEEDY",
+    "t": 1796227826.249849
+   },
+   {
+    "dauer": 0.0002682209014892578,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+    "name": "Blackout",
+    "sol": 85.005359071,
+    "spaet": false,
+    "symbol": "BLACKOUT",
+    "t": 1796227842.7304358
    }
   ],
   "uebersicht": 1796224773.4853878
