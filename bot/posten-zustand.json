@@ -566,16 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2061,
+ "laeufe": 2062,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796184982.9710197
+  ],
   "stunde": [
-   {
-    "mint": "GnyyioASF1hdG2dYhpiqapNdVPgBH2jErpViqKBfpump",
-    "spaet": true,
-    "t": 1796181330.1266558
-   },
    {
     "dauer": 619.8234000205994,
     "ersteller_verkauft": true,
@@ -791,6 +788,33 @@
     "spaet": false,
     "symbol": "RICK",
     "t": 1796184569.9424112
+   },
+   {
+    "dauer": 1503.431057691574,
+    "ersteller_verkauft": true,
+    "kaeufer": 268,
+    "mint": "Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump",
+    "name": "Phil",
+    "sol": 92.9287940859999,
+    "spaet": false,
+    "symbol": "Phil",
+    "t": 1796184759.930481
+   },
+   {
+    "mint": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+    "spaet": true,
+    "t": 1796184760.0894928
+   },
+   {
+    "dauer": 778.5397326946259,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "FCiqqG1vyVpDX5tvAzVKxEqR2gad9EibmpSFJVvMpump",
+    "name": "POWERS BABY",
+    "sol": 0.280290498,
+    "spaet": false,
+    "symbol": "POWA",
+    "t": 1796184869.5160313
    }
   ],
   "uebersicht": 1796182539.8606515
