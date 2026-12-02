@@ -595,70 +595,14 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2215,
+ "laeufe": 2216,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796224773.4853878,
    1796225673.5843656,
    1796226955.475408
   ],
   "stunde": [
-   {
-    "dauer": 275.3493068218231,
-    "ersteller_verkauft": true,
-    "kaeufer": 519,
-    "mint": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
-    "name": "The Hero",
-    "sol": 86.51699510700017,
-    "spaet": false,
-    "symbol": "ERIC",
-    "t": 1796224567.7232082
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CnNQdDejM1sHi5i6hvSK8ciGw9PvrmSgQnKZANUPpump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1796224620.2508907
-   },
-   {
-    "dauer": 49.299617290496826,
-    "ersteller_verkauft": true,
-    "kaeufer": 79,
-    "mint": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
-    "name": "THRIFTY",
-    "sol": 78.99481341799996,
-    "spaet": false,
-    "symbol": "THRIFTY",
-    "t": 1796224714.8174086
-   },
-   {
-    "dauer": 87.39614915847778,
-    "ersteller_verkauft": false,
-    "kaeufer": 209,
-    "mint": "4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump",
-    "name": "Useless",
-    "sol": 85.133794617,
-    "spaet": false,
-    "symbol": "USELESS",
-    "t": 1796224734.6713662
-   },
-   {
-    "dauer": 194.68235993385315,
-    "ersteller_verkauft": true,
-    "kaeufer": 236,
-    "mint": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
-    "name": "Pear",
-    "sol": 83.75735547799991,
-    "spaet": false,
-    "symbol": "Pear",
-    "t": 1796224782.2235973
-   },
    {
     "dauer": 290.56395530700684,
     "ersteller_verkauft": true,
@@ -936,9 +880,30 @@
     "spaet": false,
     "symbol": "SPD-01",
     "t": 1796228095.7506795
+   },
+   {
+    "mint": "EYa72YTaCrrpXQUE5uXkxtmGW2pfHmUpVfdBHx4pump",
+    "spaet": true,
+    "t": 1796228312.3276155
+   },
+   {
+    "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
+    "spaet": true,
+    "t": 1796228321.3411
+   },
+   {
+    "dauer": 407.7964451313019,
+    "ersteller_verkauft": false,
+    "kaeufer": 230,
+    "mint": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+    "name": "Warren Buffett",
+    "sol": 81.15995128899982,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796228371.1378403
    }
   ],
-  "uebersicht": 1796224773.4853878
+  "uebersicht": 1796228455.1366878
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
