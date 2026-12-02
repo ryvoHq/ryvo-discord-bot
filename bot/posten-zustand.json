@@ -560,40 +560,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2026,
+ "laeufe": 2027,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [
    1796172202.0797489
   ],
   "stunde": [
-   {
-    "dauer": 0.0018324851989746094,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump",
-    "name": "ChristmAss",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XmAss",
-    "t": 1796171362.8963552
-   },
-   {
-    "dauer": 43.42058801651001,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "3zFYHLQszpvdzMPtTKfRv8WmCf3Wb7qjqkx1emV6pump",
-    "name": "RIP Warren Buffett",
-    "sol": 53.994023767999984,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796171390.6364667
-   },
-   {
-    "mint": "7DfgbXj9nCqCkeBDfArHZeLi2eK3NdPhW5Y6Gf5Qpump",
-    "spaet": true,
-    "t": 1796171407.0728414
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -770,9 +743,20 @@
     "spaet": false,
     "symbol": "IMMUNE",
     "t": 1796174629.1398096
+   },
+   {
+    "dauer": 70.99367475509644,
+    "ersteller_verkauft": false,
+    "kaeufer": 64,
+    "mint": "131TxtP4VPL1YtoHQDAvzhBpDMqMoZADoesjnUzUpump",
+    "name": "All-Time Heaven",
+    "sol": 85.005359143,
+    "spaet": false,
+    "symbol": "ATH",
+    "t": 1796174971.8401093
    }
   ],
-  "uebersicht": 1796171602.1650634
+  "uebersicht": 1796175252.5628502
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
