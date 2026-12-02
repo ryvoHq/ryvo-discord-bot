@@ -595,31 +595,16 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2235,
+ "laeufe": 2236,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796231433.8382375,
    1796231733.8283572,
-   1796233281.6354904
+   1796233281.6354904,
+   1796234481.9557106
   ],
   "stunde": [
-   {
-    "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump",
-    "spaet": true,
-    "t": 1796230626.488059
-   },
-   {
-    "dauer": 293.5294122695923,
-    "ersteller_verkauft": false,
-    "kaeufer": 140,
-    "mint": "D6fvyNBkDT3RCNnfLzYiRezJbsUKGUbpGhzSEoWtpump",
-    "name": "Rockstar Games",
-    "sol": 86.69040058399996,
-    "spaet": false,
-    "symbol": "Rockstar",
-    "t": 1796230833.0287766
-   },
    {
     "dauer": 141.7862012386322,
     "ersteller_verkauft": true,
@@ -924,6 +909,38 @@
     "mint": "7tLfbiRY6vPFEoFq2DaToHAKuafo2RnLV73aG8Qzpump",
     "spaet": true,
     "t": 1796234088.6779325
+   },
+   {
+    "dauer": 76.2130970954895,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "6DfuDNWcKFyrzP75jWnLb4s7FCshRbNLv8wKWf6Upump",
+    "name": "Warren Currency",
+    "sol": 2.2534868869999998,
+    "spaet": false,
+    "symbol": "WARRENC",
+    "t": 1796234236.341155
+   },
+   {
+    "dauer": 632.2121617794037,
+    "ersteller_verkauft": false,
+    "kaeufer": 288,
+    "mint": "3kBoWjnbVrfHiPtj1D6GQk5ARKkPYkjAYCPnMXvipump",
+    "name": "Titcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TIT",
+    "t": 1796234298.8488154
+   },
+   {
+    "mint": "BBDyYDJzGaNsRfGTutmskLUzmZSHQ2qvA4ivWvkKpump",
+    "spaet": true,
+    "t": 1796234380.9560466
+   },
+   {
+    "mint": "95CwyFCDJNn8wWWpPybAr2KDyGabn3zMPjNY93Ekd2az",
+    "spaet": true,
+    "t": 1796234477.4990315
    }
   ],
   "uebersicht": 1796232333.7544048
