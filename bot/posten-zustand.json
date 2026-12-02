@@ -566,46 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2071,
+ "laeufe": 2072,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796184982.9710197
   ],
   "stunde": [
-   {
-    "dauer": 506.7497327327728,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "o1c7E6HooV1XepWtb3H6QeKKrzSjUPpWiso8bJSpump",
-    "name": "Anthropic",
-    "sol": 86.08907759800009,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1796183958.9730892
-   },
-   {
-    "dauer": 570.221771478653,
-    "ersteller_verkauft": false,
-    "kaeufer": 37,
-    "mint": "4ZGi8Gi5m6uxDFrkVdsh1p4figmoSo4trAtr77iepump",
-    "name": "ACE(BEP20)",
-    "sol": 0.4323828960000004,
-    "spaet": false,
-    "symbol": "ACE BEP20",
-    "t": 1796184058.7814686
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
-    "name": "POINTLESS COIN",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "POINTLESS",
-    "t": 1796184067.4129133
-   },
    {
     "dauer": 165.93934035301208,
     "ersteller_verkauft": false,
@@ -871,6 +838,22 @@
     "spaet": false,
     "symbol": "Papi",
     "t": 1796187416.8459928
+   },
+   {
+    "dauer": 425.5006830692291,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "JDaxCbcJwjM36cs4i54f6tSJ2yPoUqAaeqK7fD3Dpump",
+    "name": "RIT Capital Partners",
+    "sol": 0.05924174800000011,
+    "spaet": false,
+    "symbol": "RIT",
+    "t": 1796187466.0009387
+   },
+   {
+    "mint": "R999aqFot9yW4HBbF1k87AVDxiEZvbwGNyss9Xrpump",
+    "spaet": true,
+    "t": 1796187486.2850573
    }
   ],
   "uebersicht": 1796186520.4547107
@@ -928,5 +911,5 @@
  "swing_tag": "2026-12-01",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-01"
+ "thread_tag": "2026-12-02"
 }
