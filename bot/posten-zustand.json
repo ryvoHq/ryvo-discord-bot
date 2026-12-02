@@ -560,43 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2058,
+ "laeufe": 2059,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8NuSS3PPHksJh9yLpEWyq77zL7L3kLZ6e3XQFG4dpump",
-    "spaet": true,
-    "t": 1796180301.2455597
-   },
-   {
-    "mint": "FW24XhANVQToLKqkoXKjLZiwsw7kUFMoGoUsVMvbpump",
-    "spaet": true,
-    "t": 1796180319.1760473
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-    "name": "Warren Buffet",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BUFFET",
-    "t": 1796180319.9625983
-   },
-   {
-    "dauer": 85.88075375556946,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "8sT928CSEookqspsZaog2owZaVbRdHP5hBHwDGcBpump",
-    "name": "inu",
-    "sol": 0.5853297410000003,
-    "spaet": false,
-    "symbol": "inu",
-    "t": 1796180437.2570014
-   },
    {
     "dauer": 190.1374499797821,
     "ersteller_verkauft": false,
@@ -756,6 +724,39 @@
     "spaet": false,
     "symbol": "USAR",
     "t": 1796183655.3820858
+   },
+   {
+    "dauer": 506.7497327327728,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "o1c7E6HooV1XepWtb3H6QeKKrzSjUPpWiso8bJSpump",
+    "name": "Anthropic",
+    "sol": 86.08907759800009,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1796183958.9730892
+   },
+   {
+    "dauer": 570.221771478653,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "4ZGi8Gi5m6uxDFrkVdsh1p4figmoSo4trAtr77iepump",
+    "name": "ACE(BEP20)",
+    "sol": 0.4323828960000004,
+    "spaet": false,
+    "symbol": "ACE BEP20",
+    "t": 1796184058.7814686
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+    "name": "POINTLESS COIN",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "POINTLESS",
+    "t": 1796184067.4129133
    }
   ],
   "uebersicht": 1796182539.8606515
@@ -797,12 +798,12 @@
    "zeit": 1796032832.9614367
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796122800000,
-   "zeit": 1796126615.7139988
+   "t": 1796180400000,
+   "zeit": 1796184081.8794591
   },
   "smt:BTC:ETH": {
-   "t": 1796119200000,
-   "zeit": 1796122917.4575639
+   "t": 1796180400000,
+   "zeit": 1796184081.8794591
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796140800000,
