@@ -595,25 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2276,
+ "laeufe": 2277,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796243041.7969396,
-   1796244541.3841307
+   1796244541.3841307,
+   1796245823.4032722
   ],
   "stunde": [
-   {
-    "dauer": 254.84191465377808,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "CVFcNQ2JQp5At58bCXgmhmwij3FkdyMdSm1KPir9pump",
-    "name": "MoonGoat",
-    "sol": 0.21048799000000007,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1796242134.576089
-   },
    {
     "mint": "CcdubwKjXt7YnLKUq8d2mAgqtVzEoPQ5J4Fq2YBupump",
     "spaet": true,
@@ -894,6 +884,28 @@
     "spaet": false,
     "symbol": "vibe",
     "t": 1796245494.7848136
+   },
+   {
+    "dauer": 186.00400829315186,
+    "ersteller_verkauft": true,
+    "kaeufer": 522,
+    "mint": "DKGcWFy4ZnQCDPTWELJv187NLBP3n7jZE8AFg3UCpump",
+    "name": "vibe shift",
+    "sol": 85.00535981199985,
+    "spaet": false,
+    "symbol": "VIBESHIFT",
+    "t": 1796245597.110503
+   },
+   {
+    "dauer": 265.09759855270386,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "4DhdELuYAvDCdoBxiqQKLPskq8EP9mVsKq3pFWuxpump",
+    "name": "RED CAT GOİNG VİRAL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CAT",
+    "t": 1796245731.4371505
    }
   ],
   "uebersicht": 1796243940.9875536
