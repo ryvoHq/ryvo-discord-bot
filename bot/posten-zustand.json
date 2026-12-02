@@ -595,34 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2203,
+ "laeufe": 2204,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796221106.7985854
+   1796224773.4853878
   ],
   "stunde": [
-   {
-    "dauer": 210.9254231452942,
-    "ersteller_verkauft": false,
-    "kaeufer": 554,
-    "mint": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
-    "name": "Moon",
-    "sol": 77.77266405999971,
-    "spaet": false,
-    "symbol": "Moon",
-    "t": 1796220930.1590695
-   },
-   {
-    "mint": "FzbJinR4SSgVyUbTgDEBxYqAwqzMrCXqLTncPxh4pump",
-    "spaet": true,
-    "t": 1796220989.01477
-   },
-   {
-    "mint": "HfBXxrmZQ73otRajBm9rgwDX84p44J8ctu2ThQ5ypump",
-    "spaet": true,
-    "t": 1796221162.0094469
-   },
    {
     "mint": "AwpbgFBxaoPVxVLQmeBHEyeXBFwn1oscF4EFn5Wcpump",
     "spaet": true,
@@ -866,9 +845,64 @@
     "spaet": false,
     "symbol": "Warren",
     "t": 1796224383.00463
+   },
+   {
+    "dauer": 159.40396928787231,
+    "ersteller_verkauft": false,
+    "kaeufer": 353,
+    "mint": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+    "name": "KindnessCoin",
+    "sol": 84.45829264499993,
+    "spaet": false,
+    "symbol": "KIND",
+    "t": 1796224501.083614
+   },
+   {
+    "dauer": 275.3493068218231,
+    "ersteller_verkauft": true,
+    "kaeufer": 519,
+    "mint": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+    "name": "The Hero",
+    "sol": 86.51699510700017,
+    "spaet": false,
+    "symbol": "ERIC",
+    "t": 1796224567.7232082
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CnNQdDejM1sHi5i6hvSK8ciGw9PvrmSgQnKZANUPpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796224620.2508907
+   },
+   {
+    "dauer": 49.299617290496826,
+    "ersteller_verkauft": true,
+    "kaeufer": 79,
+    "mint": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+    "name": "THRIFTY",
+    "sol": 78.99481341799996,
+    "spaet": false,
+    "symbol": "THRIFTY",
+    "t": 1796224714.8174086
+   },
+   {
+    "dauer": 87.39614915847778,
+    "ersteller_verkauft": false,
+    "kaeufer": 209,
+    "mint": "4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump",
+    "name": "Useless",
+    "sol": 85.133794617,
+    "spaet": false,
+    "symbol": "USELESS",
+    "t": 1796224734.6713662
    }
   ],
-  "uebersicht": 1796221106.7985854
+  "uebersicht": 1796224773.4853878
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
