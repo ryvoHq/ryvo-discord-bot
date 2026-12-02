@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2255,
+ "laeufe": 2256,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,17 +604,6 @@
    1796239687.2741663
   ],
   "stunde": [
-   {
-    "dauer": 218.89251589775085,
-    "ersteller_verkauft": true,
-    "kaeufer": 146,
-    "mint": "CLuL5fpfQds1RrREz5ZVDoM1frETjj5pfeVc55xupump",
-    "name": "DogWifJob",
-    "sol": 85.15552470800004,
-    "spaet": false,
-    "symbol": "JOB",
-    "t": 1796236138.2980545
-   },
    {
     "dauer": 274.06327176094055,
     "ersteller_verkauft": false,
@@ -839,6 +828,44 @@
     "spaet": false,
     "symbol": "ECHO",
     "t": 1796239589.4351223
+   },
+   {
+    "dauer": 114.86061692237854,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4U8a3XBJKpq3z6GzXYbyvEBZM4mkzndJSD4yta1Ppump",
+    "name": "Rage Toaster",
+    "sol": 0.4209047330000001,
+    "spaet": false,
+    "symbol": "RTOAST",
+    "t": 1796239770.170336
+   },
+   {
+    "dauer": 158.77633476257324,
+    "ersteller_verkauft": false,
+    "kaeufer": 147,
+    "mint": "8M24kuBqSAD2jHUrAE3JCeX6FkYVssjw8humpfBHpump",
+    "name": "Retarded Super Inu",
+    "sol": 64.88846045100003,
+    "spaet": false,
+    "symbol": "RSI",
+    "t": 1796239838.2716475
+   },
+   {
+    "mint": "FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp",
+    "spaet": true,
+    "t": 1796239842.0483372
+   },
+   {
+    "dauer": 105.09708881378174,
+    "ersteller_verkauft": true,
+    "kaeufer": 311,
+    "mint": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+    "name": "dog wif crossbow",
+    "sol": 84.22817395199998,
+    "spaet": false,
+    "symbol": "crossbow",
+    "t": 1796239879.232273
    }
   ],
   "uebersicht": 1796236625.6060567
