@@ -560,22 +560,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2040,
+ "laeufe": 2041,
  "lagebrief_stand": 1796139000,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
-    "name": "RIP Warren Buffett",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796175425.3482778
-   },
    {
     "mint": "54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD",
     "spaet": true,
@@ -694,6 +683,28 @@
     "spaet": false,
     "symbol": "YngWarren",
     "t": 1796178533.5506055
+   },
+   {
+    "dauer": 1783.0510835647583,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "8siGU29CxmFMK3MQxxzaH7s9mPtNgmqApPWtaZK8pump",
+    "name": "Buffett Coin",
+    "sol": 73.90226084399993,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796178915.4964569
+   },
+   {
+    "dauer": 79.47325849533081,
+    "ersteller_verkauft": false,
+    "kaeufer": 381,
+    "mint": "8pA4jER54wcb8cjPq9Zo6zQw4pJmdwnTgJNXZ1S3pump",
+    "name": "I Hate Memecoins",
+    "sol": 85.00535979699998,
+    "spaet": false,
+    "symbol": "HATE",
+    "t": 1796179133.770967
    }
   ],
   "uebersicht": 1796178896.2364626
