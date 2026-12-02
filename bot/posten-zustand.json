@@ -583,7 +583,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2160,
+ "laeufe": 2161,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -764,6 +764,44 @@
     "spaet": false,
     "symbol": "BEL-0",
     "t": 1796212019.0952382
+   },
+   {
+    "dauer": 322.8515486717224,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "3QUYRTA66cAurna4mL5oM9BTdjpMpUnFKaSUYUbbpump",
+    "name": "ABU ASAWD",
+    "sol": 0.035474832999999255,
+    "spaet": false,
+    "symbol": "$ABU",
+    "t": 1796212474.6511629
+   },
+   {
+    "dauer": 206.3460509777069,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "49nGhq4qs4o1NkoWSdNNefNTrQr4HYuWYWfiXtWDpump",
+    "name": "eth2",
+    "sol": 0.09079329099999991,
+    "spaet": false,
+    "symbol": "Etht",
+    "t": 1796212483.3617902
+   },
+   {
+    "mint": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+    "spaet": true,
+    "t": 1796212517.658066
+   },
+   {
+    "dauer": 286.5274975299835,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "3soVtGu7P9wms1GbpMj2sjxhCCMRtY2wAfFSQu3fpump",
+    "name": "Mayhem mode coin of the day ",
+    "sol": 0.06900615699999904,
+    "spaet": false,
+    "symbol": "COIN",
+    "t": 1796212590.9026222
    }
   ],
   "uebersicht": 1796209286.5369596
