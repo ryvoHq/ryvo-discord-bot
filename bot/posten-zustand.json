@@ -595,19 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2210,
+ "laeufe": 2211,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796224773.4853878,
-   1796225673.5843656
+   1796225673.5843656,
+   1796226955.475408
   ],
   "stunde": [
-   {
-    "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump",
-    "spaet": true,
-    "t": 1796223094.3660855
-   },
    {
     "dauer": 197.25401782989502,
     "ersteller_verkauft": false,
@@ -907,6 +903,33 @@
     "spaet": false,
     "symbol": "SPAY",
     "t": 1796226569.6662667
+   },
+   {
+    "dauer": 231.64944911003113,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "N2gpCjB7TXQCZyHSWYVJsz999sWvJ3L3YoBpx3dpump",
+    "name": "Fo Tron",
+    "sol": 0.6127364230000002,
+    "spaet": false,
+    "symbol": "FOTRON",
+    "t": 1796226713.8355448
+   },
+   {
+    "mint": "EoqnSHpKpevkn7HLa1DGi6fjy7BxTYC5v8DnznKXpump",
+    "spaet": true,
+    "t": 1796226840.6401849
+   },
+   {
+    "dauer": 243.59122896194458,
+    "ersteller_verkauft": true,
+    "kaeufer": 505,
+    "mint": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+    "name": "BadBunny",
+    "sol": 83.12468207699995,
+    "spaet": false,
+    "symbol": "BadBunny",
+    "t": 1796226894.7060177
    }
   ],
   "uebersicht": 1796224773.4853878
