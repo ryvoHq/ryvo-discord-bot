@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2182,
+ "laeufe": 2183,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -605,22 +605,6 @@
    1796217544.2808244
   ],
   "stunde": [
-   {
-    "dauer": 132.63184762001038,
-    "ersteller_verkauft": false,
-    "kaeufer": 128,
-    "mint": "6M5SrjKM2cbr5NGFW7ymFGVwGhLefEVmtePJd71bpump",
-    "name": "Warren Currency",
-    "sol": 85.00535927099993,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796214880.6275904
-   },
-   {
-    "mint": "DyVokGFiC1Sxaz1NdEQ2w2Ei1ijbCjkjQe63G91Tpump",
-    "spaet": true,
-    "t": 1796214897.1641963
-   },
    {
     "dauer": 643.0747883319855,
     "ersteller_verkauft": false,
@@ -893,6 +877,38 @@
     "spaet": false,
     "symbol": "PJ.2.1",
     "t": 1796218266.5358644
+   },
+   {
+    "dauer": 406.222815990448,
+    "ersteller_verkauft": false,
+    "kaeufer": 218,
+    "mint": "L5Qv8d4e3xFf2EpG1gzny88Zg5e4nqytNE4kkbUpump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00240698900006,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1796218500.818135
+   },
+   {
+    "mint": "A7wtWDZ3HD2ZAaFYgNc8AEkwMyof7hoSpgg4zkEfpump",
+    "spaet": true,
+    "t": 1796218507.6514654
+   },
+   {
+    "mint": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+    "spaet": true,
+    "t": 1796218515.5506473
+   },
+   {
+    "dauer": 202.69219207763672,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6Uyi2HwNAZL86VhHg34L48XkLmdoBDGyPcB3yatgpump",
+    "name": "9LIVES",
+    "sol": 0.7986408350000005,
+    "spaet": false,
+    "symbol": "9LIVES",
+    "t": 1796218582.8474548
    }
   ],
   "uebersicht": 1796217244.6538026
