@@ -595,19 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2231,
+ "laeufe": 2232,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796231433.8382375,
-   1796231733.8283572
+   1796231733.8283572,
+   1796233281.6354904
   ],
   "stunde": [
-   {
-    "mint": "DEDAQiuGhdy3SHMyEzTpZnUWtgGMmfa2CWVoFbzzpump",
-    "spaet": true,
-    "t": 1796229641.5293016
-   },
    {
     "mint": "GpovvRvSuDeTzEpJtb2RxR5rPLDhHJL2U3VWvjr1pump",
     "spaet": true,
@@ -904,6 +900,48 @@
     "spaet": false,
     "symbol": "MOONDOG",
     "t": 1796232875.885028
+   },
+   {
+    "mint": "5NbXE6Zp8FiAxFHJzzvfbvGH4Md4D2KftT9ovE7spump",
+    "spaet": true,
+    "t": 1796233009.133033
+   },
+   {
+    "mint": "D4Dgu8jEQFXB97pML7bbGewJXobRUw1tNtcgJWiGpump",
+    "spaet": true,
+    "t": 1796233061.864953
+   },
+   {
+    "mint": "2cY9Wihz1i8yAWfh8zhpGg2g1DhbNHtAXwJTPsV8pump",
+    "spaet": true,
+    "t": 1796233094.7828088
+   },
+   {
+    "dauer": 149.86563372612,
+    "ersteller_verkauft": true,
+    "kaeufer": 242,
+    "mint": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+    "name": "Maple",
+    "sol": 85.51442406699992,
+    "spaet": false,
+    "symbol": "MAPLE",
+    "t": 1796233207.7161593
+   },
+   {
+    "dauer": 197.1517903804779,
+    "ersteller_verkauft": false,
+    "kaeufer": 452,
+    "mint": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+    "name": "Maple",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MAPLE",
+    "t": 1796233227.066505
+   },
+   {
+    "mint": "5i7EyKYFVvQHGWk24XPH1L2qosHKi2HDhScUMW6Apump",
+    "spaet": true,
+    "t": 1796233272.4442797
    }
   ],
   "uebersicht": 1796232333.7544048
