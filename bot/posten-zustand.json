@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2214,
+ "laeufe": 2215,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,55 +604,6 @@
    1796226955.475408
   ],
   "stunde": [
-   {
-    "dauer": 119.46278858184814,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "HEki4VPLWpacFTqeYdVkmVpogNT316KDuj5HiWUypump",
-    "name": "SATINU",
-    "sol": 2.931391294000003,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1796224277.3216338
-   },
-   {
-    "mint": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
-    "spaet": true,
-    "t": 1796224277.5493658
-   },
-   {
-    "dauer": 193.47276854515076,
-    "ersteller_verkauft": true,
-    "kaeufer": 244,
-    "mint": "KgGwGrMEpk6a1AeuVqtTWTZWFk4V8QmsuiK2Qd9pump",
-    "name": "THRIFTY",
-    "sol": 84.69510343000005,
-    "spaet": false,
-    "symbol": "THRIFTY",
-    "t": 1796224308.0432117
-   },
-   {
-    "dauer": 374.9960210323334,
-    "ersteller_verkauft": false,
-    "kaeufer": 140,
-    "mint": "CvVzekcdd1RPU5WF3rrLejpXYUHGzHVMTzdwfMjWpump",
-    "name": "Warren Currency",
-    "sol": 84.71454955499996,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796224383.00463
-   },
-   {
-    "dauer": 159.40396928787231,
-    "ersteller_verkauft": false,
-    "kaeufer": 353,
-    "mint": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
-    "name": "KindnessCoin",
-    "sol": 84.45829264499993,
-    "spaet": false,
-    "symbol": "KIND",
-    "t": 1796224501.083614
-   },
    {
     "dauer": 275.3493068218231,
     "ersteller_verkauft": true,
@@ -941,6 +892,50 @@
     "spaet": false,
     "symbol": "BLACKOUT",
     "t": 1796227842.7304358
+   },
+   {
+    "dauer": 64.41807556152344,
+    "ersteller_verkauft": true,
+    "kaeufer": 182,
+    "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
+    "name": "KINDNESS COIN",
+    "sol": 82.07777972099991,
+    "spaet": false,
+    "symbol": "KINDNESS",
+    "t": 1796227882.5847518
+   },
+   {
+    "dauer": 24.001923322677612,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "JE8AGLGskBbYHcnj2JzHHUkpSrD4HUQAapub9VqF2FZk",
+    "name": "SPEEDY O1",
+    "sol": 96.78992615599998,
+    "spaet": false,
+    "symbol": "O1",
+    "t": 1796227986.221844
+   },
+   {
+    "dauer": 104.80844330787659,
+    "ersteller_verkauft": false,
+    "kaeufer": 338,
+    "mint": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+    "name": "Speedy 1s",
+    "sol": 69.7230996739999,
+    "spaet": false,
+    "symbol": "S1s",
+    "t": 1796227986.8757942
+   },
+   {
+    "dauer": 36.03509473800659,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "14j16LZ2EYCH7b2vhysK7CNwz9ExnSr33GkgFSE3pump",
+    "name": "SPEEDY 01",
+    "sol": 69.30191658099989,
+    "spaet": false,
+    "symbol": "SPD-01",
+    "t": 1796228095.7506795
    }
   ],
   "uebersicht": 1796224773.4853878
