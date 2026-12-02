@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2192,
+ "laeufe": 2193,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,33 +603,6 @@
    1796221106.7985854
   ],
   "stunde": [
-   {
-    "dauer": 808.2951686382294,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "2uRB9FxLdz24oqA26ZmQfac38EqGyBJ6qERdvHZipump",
-    "name": "MrBeast",
-    "sol": 86.65509540399998,
-    "spaet": false,
-    "symbol": "MrBeast",
-    "t": 1796217825.129335
-   },
-   {
-    "dauer": 126.00444149971008,
-    "ersteller_verkauft": true,
-    "kaeufer": 432,
-    "mint": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
-    "name": "Kvantochain",
-    "sol": 83.63481087499976,
-    "spaet": false,
-    "symbol": "KVT",
-    "t": 1796217914.2695615
-   },
-   {
-    "mint": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
-    "spaet": true,
-    "t": 1796218051.9259365
-   },
    {
     "mint": "7b5go44q66CDiwftjLT51L5V1CDsGt4wJsRQkPuypump",
     "spaet": true,
@@ -864,6 +837,22 @@
     "mint": "AwpbgFBxaoPVxVLQmeBHEyeXBFwn1oscF4EFn5Wcpump",
     "spaet": true,
     "t": 1796221394.5388775
+   },
+   {
+    "dauer": 1210.3591232299805,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "6JqEfHT3RX9t5gRjLMZKuZBo6CA13UaxXZ9mU9oWuAHE",
+    "name": "National Football League",
+    "sol": 84.34122478600003,
+    "spaet": false,
+    "symbol": "NFL",
+    "t": 1796221462.6035817
+   },
+   {
+    "mint": "2bYed2BGRVxDjnQmdc9rnWqy7xtdyyiLXuTLuQTvpump",
+    "spaet": true,
+    "t": 1796221521.7537203
    }
   ],
   "uebersicht": 1796221106.7985854
