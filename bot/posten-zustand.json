@@ -577,44 +577,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2136,
+ "laeufe": 2137,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796203480.7540982
   ],
   "stunde": [
-   {
-    "dauer": 78.0969386100769,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "FrHTt6WLafcT8LLAnZG1L4H16G9Lr21Lw21bNhMYpump",
-    "name": "GIGACAT",
-    "sol": 1.318173643,
-    "spaet": false,
-    "symbol": "GIGACAT",
-    "t": 1796202160.7532802
-   },
-   {
-    "mint": "G3Ticmzoa2CGvXpWKtd3UVetB8QrJJKq6hehTmzFM3yj",
-    "spaet": true,
-    "t": 1796202224.0383165
-   },
-   {
-    "mint": "XDpBmquvYvML4633t5JRUUkXq83WA4LW4fFA2Hspump",
-    "spaet": true,
-    "t": 1796202250.5102413
-   },
-   {
-    "mint": "Crt97xkEQ1jMKEH4nmDeKZbPqL2NRQTJqUfww9uYpump",
-    "spaet": true,
-    "t": 1796202278.6803267
-   },
-   {
-    "mint": "MVP778jgZUCgf9MdzwxnD7s4t11WjY9oZHJ86dMpump",
-    "spaet": true,
-    "t": 1796202327.8995528
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -737,6 +706,39 @@
     "mint": "4bbzzKGnd7TxE6dYV2CNBPEMTTn88xq9o3XkfnAmpump",
     "spaet": true,
     "t": 1796205514.7629602
+   },
+   {
+    "dauer": 121.01169753074646,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "Ayw8BwMoYzYwwWs5w5BXqmn422rMDw8md9TmCmYJpump",
+    "name": "PUMP",
+    "sol": 1.923706977000001,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1796205687.6238356
+   },
+   {
+    "dauer": 170.81439065933228,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9nPYREQ7CXZv1HWB5YW15rLvLmhiRzWGRMLsVB8Cpump",
+    "name": "CAPTCHA",
+    "sol": 0.329316291,
+    "spaet": false,
+    "symbol": "$HUMAN",
+    "t": 1796205757.433449
+   },
+   {
+    "dauer": 220.46488571166992,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "H8271qUrhvxPYVvTEHnf7z3LcPSoGycQhYKmAdVqpump",
+    "name": "SS COLLEGE",
+    "sol": 0.21537401099999992,
+    "spaet": false,
+    "symbol": "SSCLG",
+    "t": 1796205796.7289732
    }
   ],
   "uebersicht": 1796205634.8502123
