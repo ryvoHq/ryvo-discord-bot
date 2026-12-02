@@ -595,24 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2187,
+ "laeufe": 2188,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796217544.2808244,
-   1796217544.2808244
+   1796217544.2808244,
+   1796220207.6890326
   ],
   "stunde": [
-   {
-    "mint": "HYpYV8FrddgtBo566ehaBPEKjAfkG6j9Tp7pS7nWpump",
-    "spaet": true,
-    "t": 1796216398.7801037
-   },
-   {
-    "mint": "21BsqbCcBV3fmYaTkfinHPi2ydt66FNed7p6XAkppump",
-    "spaet": true,
-    "t": 1796216538.4417186
-   },
    {
     "dauer": 205.41978335380554,
     "ersteller_verkauft": false,
@@ -857,6 +848,66 @@
     "mint": "DtBRyRMSoTVXc31BqATf1tRrW4c3QpYx9ch6pFaGpump",
     "spaet": true,
     "t": 1796219801.3255842
+   },
+   {
+    "dauer": 196.16510891914368,
+    "ersteller_verkauft": false,
+    "kaeufer": 493,
+    "mint": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+    "name": "Blueberry",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Blueberry",
+    "t": 1796219937.3534362
+   },
+   {
+    "dauer": 153.03311586380005,
+    "ersteller_verkauft": false,
+    "kaeufer": 146,
+    "mint": "7mUh4daZEW7Wm5UGDx41jgPNqEe79JLnc3YigxvFpump",
+    "name": "Retarded Super Inu",
+    "sol": 84.95693200299999,
+    "spaet": false,
+    "symbol": "RSI",
+    "t": 1796219996.3269086
+   },
+   {
+    "dauer": 57.328415632247925,
+    "ersteller_verkauft": false,
+    "kaeufer": 260,
+    "mint": "Bp2yV1YM8qiom1hatjsJ57RRTK3TcubrLGz44HBGpump",
+    "name": "Return to Tradition",
+    "sol": 84.62259846399994,
+    "spaet": false,
+    "symbol": "Tradition",
+    "t": 1796220054.6606908
+   },
+   {
+    "mint": "3uQAZV2NY2hg2rt2CDnqoccPA4pCBAu4xoaBiLB3pump",
+    "spaet": true,
+    "t": 1796220101.31402
+   },
+   {
+    "dauer": 85.60417914390564,
+    "ersteller_verkauft": false,
+    "kaeufer": 148,
+    "mint": "eGzkNP94dX4csc4kZJgffZVoxG1KQMuC1Hy1vxepump",
+    "name": "Snoopy's Christmas",
+    "sol": 90.47682385300004,
+    "spaet": false,
+    "symbol": "SsC",
+    "t": 1796220110.0274317
+   },
+   {
+    "dauer": 222.62595653533936,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "D7L95pLonGFjc7AxVf1o7b1mXQ2BFrg8u7TbhMgQpump",
+    "name": "Epep",
+    "sol": 0.24749888900000033,
+    "spaet": false,
+    "symbol": "EPEP",
+    "t": 1796220148.3110874
    }
   ],
   "uebersicht": 1796217244.6538026
@@ -906,8 +957,8 @@
    "zeit": 1796184081.8794591
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796140800000,
-   "zeit": 1796144787.3125641
+   "t": 1796216400000,
+   "zeit": 1796220205.43083
   }
  },
  "status_nachricht": "1575110333385801839",
