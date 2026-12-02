@@ -577,68 +577,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2114,
+ "laeufe": 2115,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796197152.5706446,
-   1796197752.9686267
+   1796197752.9686267,
+   1796199599.279639
   ],
   "stunde": [
-   {
-    "dauer": 397.7361431121826,
-    "ersteller_verkauft": false,
-    "kaeufer": 126,
-    "mint": "FVdAybVq8X141qUL2uuq2Xsxt8ibuekjPg3qRbizpump",
-    "name": "Warren Buffett",
-    "sol": 84.98133090899996,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796195755.827775
-   },
-   {
-    "dauer": 195.7016258239746,
-    "ersteller_verkauft": false,
-    "kaeufer": 178,
-    "mint": "HXkShc7g8aEvSKVbAgBUioeJ3gMHA7ogyTKPtLQopump",
-    "name": "Buffett Coin",
-    "sol": 73.5304788899999,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796195931.6095796
-   },
-   {
-    "dauer": 175.11812114715576,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "BPtLTtgP4UwxfcggoZrnK6eSKvrcsqnEszytZcpmpump",
-    "name": "Chewbacca Returns ",
-    "sol": 0.07588345899999982,
-    "spaet": false,
-    "symbol": "🧌",
-    "t": 1796195956.647827
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "w6FCHtofEuKEj8hebwRcb4iyrj4JHCbFpCoeSAzpump",
-    "name": "Warren Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796195974.7384722
-   },
-   {
-    "mint": "GZUgxcZKBzfGejnWBKWinQUrDq5zswzm9wC1Ku6tpump",
-    "spaet": true,
-    "t": 1796195987.6663191
-   },
-   {
-    "mint": "CCn2iYNfQWS8fyVSp1ffcJhcShgLpQdP4Pa2x8Ppump",
-    "spaet": true,
-    "t": 1796195992.3448002
-   },
    {
     "mint": "22kTZpQYMe4NcdsTwE3JJoqGXdWRGiRRVidfiDFopump",
     "spaet": true,
@@ -813,6 +760,28 @@
     "spaet": false,
     "symbol": "OMEGA",
     "t": 1796198944.398549
+   },
+   {
+    "dauer": 1474.409505367279,
+    "ersteller_verkauft": false,
+    "kaeufer": 667,
+    "mint": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+    "name": "Emberfall",
+    "sol": 85.2605298369994,
+    "spaet": false,
+    "symbol": "EMBER",
+    "t": 1796199353.078078
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
+    "name": "VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796199429.4007566
    }
   ],
   "uebersicht": 1796197452.333965
