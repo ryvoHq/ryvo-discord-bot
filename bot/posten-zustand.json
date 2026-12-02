@@ -595,49 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2237,
+ "laeufe": 2238,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796231433.8382375,
    1796231733.8283572,
    1796233281.6354904,
    1796234481.9557106
   ],
   "stunde": [
-   {
-    "dauer": 139.0898153781891,
-    "ersteller_verkauft": false,
-    "kaeufer": 571,
-    "mint": "EonPPqGHQswiG6pVuBDpfhMGrBfJz8ugCAPNsNrEpump",
-    "name": "Kaeru",
-    "sol": 85.42040966200011,
-    "spaet": false,
-    "symbol": "KAERU",
-    "t": 1796231207.927488
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
-    "name": "BuffettCoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796231221.3388321
-   },
-   {
-    "dauer": 195.21624755859375,
-    "ersteller_verkauft": true,
-    "kaeufer": 383,
-    "mint": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
-    "name": "Conscious Inu",
-    "sol": 75.67859643199988,
-    "spaet": false,
-    "symbol": "CI",
-    "t": 1796231261.544828
-   },
    {
     "dauer": 1156.2657129764557,
     "ersteller_verkauft": true,
@@ -952,6 +918,55 @@
     "spaet": false,
     "symbol": "HEYCLAUDIA",
     "t": 1796234621.8027534
+   },
+   {
+    "dauer": 368.47622895240784,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "2Z8YtTzGQsWkpzTKNnLo2j8DMqsG6u38HexoSSxcpump",
+    "name": "Mayhem PUMP",
+    "sol": 0.11463730700000004,
+    "spaet": false,
+    "symbol": "MP",
+    "t": 1796234842.262292
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3L2oWkSGAiA7pG52cHw1aFfuGSxoiHRRfuSsEr1Vpump",
+    "name": "Warren Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796234891.5180497
+   },
+   {
+    "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
+    "spaet": true,
+    "t": 1796234986.1324759
+   },
+   {
+    "dauer": 209.87159037590027,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
+    "name": "SWAG INU",
+    "sol": 0.2818690370000008,
+    "spaet": false,
+    "symbol": "$SI",
+    "t": 1796235014.666486
+   },
+   {
+    "dauer": 142.81239485740662,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "FiAuAcCfJRGaysQiUAeCP1catg2PfWuuPf3idP3apump",
+    "name": "BUY THE PAIR",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796235046.381029
    }
   ],
   "uebersicht": 1796232333.7544048
