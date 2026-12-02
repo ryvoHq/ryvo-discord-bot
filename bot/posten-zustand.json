@@ -566,55 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2083,
+ "laeufe": 2084,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796191059.24387
+  ],
   "stunde": [
-   {
-    "dauer": 144.78717589378357,
-    "ersteller_verkauft": false,
-    "kaeufer": 100,
-    "mint": "7V2oM1BRSxJyD5hFPdS26hXgyCGm1YpFcYjLtjjXpump",
-    "name": "Groktimus",
-    "sol": 74.34066793099996,
-    "spaet": false,
-    "symbol": "GROKTIMUS",
-    "t": 1796187238.8160067
-   },
-   {
-    "dauer": 72.91103315353394,
-    "ersteller_verkauft": false,
-    "kaeufer": 263,
-    "mint": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
-    "name": "xia",
-    "sol": 89.78147195000007,
-    "spaet": false,
-    "symbol": "xia",
-    "t": 1796187292.4543204
-   },
-   {
-    "dauer": 215.60138177871704,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "R4QZ2cyd9K6wZrMTqVqc6yy6QjoBGDj9btL78UKpump",
-    "name": "DICE",
-    "sol": 0.2211578620000001,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1796187337.7624063
-   },
-   {
-    "dauer": 129.88924527168274,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "CDFHvFBbYQVCfPYJQvTnAkTQSL8yKmJpRqpyVNY5pump",
-    "name": "BigPapa",
-    "sol": 0.35698725099999995,
-    "spaet": false,
-    "symbol": "Papi",
-    "t": 1796187416.8459928
-   },
    {
     "dauer": 425.5006830692291,
     "ersteller_verkauft": false,
@@ -808,6 +766,28 @@
     "spaet": false,
     "symbol": "$SLJK",
     "t": 1796190726.0974503
+   },
+   {
+    "dauer": 1002.5992066860199,
+    "ersteller_verkauft": true,
+    "kaeufer": 938,
+    "mint": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+    "name": "Berkshire Holdaway",
+    "sol": 78.69267817699986,
+    "spaet": false,
+    "symbol": "HOLD",
+    "t": 1796190835.7631998
+   },
+   {
+    "dauer": 122.03701424598694,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "BptiQuVK7bgHBaburRsBxeEwCFhjbtzPM8vP8Fn8pump",
+    "name": "GOOP HEAD",
+    "sol": 0.112732322,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1796190839.4385507
    }
   ],
   "uebersicht": 1796190159.0962186
