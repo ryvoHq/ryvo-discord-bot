@@ -595,51 +595,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2304,
+ "laeufe": 2305,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796250074.1310089
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump",
-    "spaet": true,
-    "t": 1796249952.741251
-   },
-   {
-    "dauer": 115.05907392501831,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "4TmuV2M8DxwF3nXmdkjPMZaLbM4VbogXe1tCK7nEpump",
-    "name": "DonBULLd Trump",
-    "sol": 0.5736070469999999,
-    "spaet": false,
-    "symbol": "TRUMPBULL",
-    "t": 1796249995.4440064
-   },
-   {
-    "dauer": 429.30560874938965,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "6tL7m2Sf9EPXZ5J9szfVzvo3yRhzSBgKyG9nXGBpump",
-    "name": "dumbfuckinyankee",
-    "sol": 1.730389253000001,
-    "spaet": false,
-    "symbol": "USA1",
-    "t": 1796250003.1909952
-   },
-   {
-    "dauer": 214.55049586296082,
-    "ersteller_verkauft": true,
-    "kaeufer": 470,
-    "mint": "C6BUR6ShpvPDTTxu6HgDZ8DHsNky8rQ1DGuMyZ5opump",
-    "name": "Ufo",
-    "sol": 83.27298416400001,
-    "spaet": false,
-    "symbol": "UFO",
-    "t": 1796250065.9566865
-   },
    {
     "dauer": 303.6399703025818,
     "ersteller_verkauft": true,
@@ -914,6 +874,17 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1796253326.3470552
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kEDxUFqsj8sfk7NYBG3iQQPycupjLyRvw8jRzGzpump",
+    "name": "Warren Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796253517.7808514
    }
   ],
   "uebersicht": 1796251916.6846414
