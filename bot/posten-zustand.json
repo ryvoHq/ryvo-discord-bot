@@ -554,43 +554,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2015,
+ "laeufe": 2016,
  "lagebrief_stand": 1796139000,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796172202.0797489
+  ],
   "stunde": [
-   {
-    "dauer": 131.18845653533936,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "Ds2D8PL329YZdbj1PTV8K1MhfonxF5BB5qtEHVFk2i8M",
-    "name": "RIP WARREN BUFFETT",
-    "sol": 32.51465186000001,
-    "spaet": false,
-    "symbol": "RIPBUFFETT",
-    "t": 1796168354.0599422
-   },
-   {
-    "mint": "2PuzQ3QndnKVXfmsjQDwfwmtaAnGnp4zv85mEsdYpump",
-    "spaet": true,
-    "t": 1796168407.7292569
-   },
-   {
-    "mint": "CSNbPmt6xsoZbBZ6qvmfYantdQUksKHhGyyFeHAdpump",
-    "spaet": true,
-    "t": 1796168470.1143575
-   },
-   {
-    "dauer": 418.472368478775,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "9YwdX5d8prxtUErjK625miCgmBrnLB2qaEs4VdsCpump",
-    "name": "XMAS INU",
-    "sol": 1.1527245940000024,
-    "spaet": false,
-    "symbol": "XI",
-    "t": 1796168501.6780183
-   },
    {
     "mint": "5vQctB4XeqWtcYVEHGjBfRhv3towKLtnimtMJUTPpump",
     "spaet": true,
@@ -805,6 +775,32 @@
     "spaet": false,
     "symbol": "RIPBUFFETT",
     "t": 1796171710.6267335
+   },
+   {
+    "mint": "6FiwiEshdSxyVBrvfvW4vU9ho2R8TCXRyvjeZpYApump",
+    "spaet": true,
+    "t": 1796171906.6410487
+   },
+   {
+    "mint": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+    "spaet": true,
+    "t": 1796172085.0152864
+   },
+   {
+    "mint": "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump",
+    "spaet": true,
+    "t": 1796172160.5684776
+   },
+   {
+    "dauer": 264.88743448257446,
+    "ersteller_verkauft": true,
+    "kaeufer": 486,
+    "mint": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+    "name": "Greg Abel Coin",
+    "sol": 65.55169989399998,
+    "spaet": false,
+    "symbol": "Greg",
+    "t": 1796172200.640576
    }
   ],
   "uebersicht": 1796171602.1650634
