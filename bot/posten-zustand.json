@@ -583,27 +583,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2148,
+ "laeufe": 2149,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796209286.5369596
+  ],
   "stunde": [
-   {
-    "dauer": 713.4115223884583,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "Ao9cEPmzF8iDTgY6b5K9KwPCZFo1vXrjf2s4BnRXpump",
-    "name": "The Chosen",
-    "sol": 0.07097451100000002,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1796205457.669895
-   },
-   {
-    "mint": "4bbzzKGnd7TxE6dYV2CNBPEMTTn88xq9o3XkfnAmpump",
-    "spaet": true,
-    "t": 1796205514.7629602
-   },
    {
     "dauer": 121.01169753074646,
     "ersteller_verkauft": true,
@@ -706,9 +692,20 @@
     "spaet": false,
     "symbol": "BUFFETT",
     "t": 1796208193.53357
+   },
+   {
+    "dauer": 305.48845958709717,
+    "ersteller_verkauft": true,
+    "kaeufer": 433,
+    "mint": "6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump",
+    "name": "Editoor",
+    "sol": 84.38907978199981,
+    "spaet": false,
+    "symbol": "EDITOOR",
+    "t": 1796209226.509101
    }
   ],
-  "uebersicht": 1796205634.8502123
+  "uebersicht": 1796209286.5369596
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
