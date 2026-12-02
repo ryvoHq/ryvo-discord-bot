@@ -577,7 +577,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2101,
+ "laeufe": 2102,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -585,22 +585,6 @@
    1796194705.861438
   ],
   "stunde": [
-   {
-    "dauer": 71.16229605674744,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "CXkZQFAPZ9H5sTtXJ9FykgH1b5MeDUa4dMAmgL4jpump",
-    "name": "Mayhem",
-    "sol": 1.646876678,
-    "spaet": false,
-    "symbol": "MAYHEM",
-    "t": 1796192165.3129394
-   },
-   {
-    "mint": "812a7pwLh3HAwF98hgXgnmHD2j2RUSuTMxTWFkDNpump",
-    "spaet": true,
-    "t": 1796192165.4900045
-   },
    {
     "dauer": 334.3745906352997,
     "ersteller_verkauft": false,
@@ -899,6 +883,39 @@
     "mint": "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump",
     "spaet": true,
     "t": 1796195552.0724435
+   },
+   {
+    "dauer": 80.84277248382568,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "E2uoUdsiWEJhpme9GmxY8N2KcdFs3djB1ye4qqyWpump",
+    "name": "Warren Currency",
+    "sol": 74.34066794099998,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796195686.437462
+   },
+   {
+    "dauer": 397.7361431121826,
+    "ersteller_verkauft": false,
+    "kaeufer": 126,
+    "mint": "FVdAybVq8X141qUL2uuq2Xsxt8ibuekjPg3qRbizpump",
+    "name": "Warren Buffett",
+    "sol": 84.98133090899996,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796195755.827775
+   },
+   {
+    "dauer": 195.7016258239746,
+    "ersteller_verkauft": false,
+    "kaeufer": 178,
+    "mint": "HXkShc7g8aEvSKVbAgBUioeJ3gMHA7ogyTKPtLQopump",
+    "name": "Buffett Coin",
+    "sol": 73.5304788899999,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796195931.6095796
    }
   ],
   "uebersicht": 1796193805.5966473
