@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2265,
+ "laeufe": 2266,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,11 +603,6 @@
    1796241187.5821533
   ],
   "stunde": [
-   {
-    "mint": "HVJ3DdNUQTHbpzx9VP3YZvMeXZZTdQQUb8vznYoTpump",
-    "spaet": true,
-    "t": 1796239077.575611
-   },
    {
     "mint": "CsA7gTz36A25EjLjSdZ9MRoeA3RFY19BjhJ95d3fwbUi",
     "spaet": true,
@@ -799,6 +794,17 @@
     "mint": "CcdubwKjXt7YnLKUq8d2mAgqtVzEoPQ5J4Fq2YBupump",
     "spaet": true,
     "t": 1796242305.971378
+   },
+   {
+    "dauer": 441.0643308162689,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "rbHoMzi2whqaiAvWptGkja9zgCKvRtsHd2zwaThpump",
+    "name": "CYBERPUP",
+    "sol": 0.040705633000000144,
+    "spaet": false,
+    "symbol": "CPUP",
+    "t": 1796242574.0307908
    }
   ],
   "uebersicht": 1796240287.2385633
