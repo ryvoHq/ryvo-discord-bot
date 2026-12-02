@@ -566,21 +566,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2080,
+ "laeufe": 2081,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump",
-    "spaet": true,
-    "t": 1796186322.8880894
-   },
-   {
-    "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
-    "spaet": true,
-    "t": 1796186477.7123346
-   },
    {
     "dauer": 227.32867765426636,
     "ersteller_verkauft": false,
@@ -791,9 +781,42 @@
     "spaet": false,
     "symbol": "Doge AI",
     "t": 1796189717.1988947
+   },
+   {
+    "dauer": 355.6153597831726,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "8YuacTjRo2jj1HmenKYwBJQR98wxba28dC2q6evDpump",
+    "name": "UNISWAP",
+    "sol": 0.04116614600000004,
+    "spaet": false,
+    "symbol": "UNIS",
+    "t": 1796189948.0614934
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "LYQQaLrnReXWe5eWPb6VoVBFDXE6ipcciEF3LuGpump",
+    "name": "OTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OTF",
+    "t": 1796190015.8882601
+   },
+   {
+    "dauer": 95.74038743972778,
+    "ersteller_verkauft": false,
+    "kaeufer": 147,
+    "mint": "HYvTA7wD9deqGpGxcwBU6EQ5di4SMZLP1G7Wv9jzpump",
+    "name": "GTA6 Coin Solana",
+    "sol": 72.37326055899999,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796190068.711302
    }
   ],
-  "uebersicht": 1796186520.4547107
+  "uebersicht": 1796190159.0962186
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
