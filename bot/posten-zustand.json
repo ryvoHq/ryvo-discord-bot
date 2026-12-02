@@ -566,33 +566,11 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2081,
+ "laeufe": 2082,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 227.32867765426636,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "GJS1fHSjUGegivbinRSCCP2c8ZqXSc5Btvv1A7FDpump",
-    "name": "HUSS HUSS",
-    "sol": 0.025656666000000012,
-    "spaet": false,
-    "symbol": "HUSS",
-    "t": 1796186561.0379126
-   },
-   {
-    "dauer": 886.6232831478119,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "HszVAgwHFkryGpNEBZd3QcoEiwVRmhq8kHX7viFPpump",
-    "name": "BigPapa",
-    "sol": 0.08430808299999992,
-    "spaet": false,
-    "symbol": "Papi",
-    "t": 1796186842.2748666
-   },
    {
     "dauer": 257.9054524898529,
     "ersteller_verkauft": true,
@@ -814,6 +792,11 @@
     "spaet": false,
     "symbol": "GTA6 Coin",
     "t": 1796190068.711302
+   },
+   {
+    "mint": "5KCqzozawBrSTKr5U8cEFxLLBc8TQ2cJwh63Jaokpump",
+    "spaet": true,
+    "t": 1796190211.4118292
    }
   ],
   "uebersicht": 1796190159.0962186
