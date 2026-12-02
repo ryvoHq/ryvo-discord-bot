@@ -566,39 +566,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2069,
+ "laeufe": 2070,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796184982.9710197
   ],
   "stunde": [
-   {
-    "mint": "EJgyhByzVNsAyURkigzMnB2x6gbZbQrzQuT1av9opump",
-    "spaet": true,
-    "t": 1796183309.8452747
-   },
-   {
-    "mint": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
-    "spaet": true,
-    "t": 1796183314.1501572
-   },
-   {
-    "dauer": 530.943906545639,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "FmgFTfBNoDukdSuFw9VbJfvkVgQ359cDC7wU6pxcpump",
-    "name": "BABIE GROOVY",
-    "sol": 1.4687319089999995,
-    "spaet": false,
-    "symbol": "groov€i",
-    "t": 1796183489.8650613
-   },
-   {
-    "mint": "8yWEtVUbZoXhnS8azUS6RNVYHDdVcYFUnbzyXrPWpump",
-    "spaet": true,
-    "t": 1796183493.9045963
-   },
    {
     "mint": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
     "spaet": true,
@@ -847,6 +821,28 @@
     "spaet": false,
     "symbol": "HUSS",
     "t": 1796186561.0379126
+   },
+   {
+    "dauer": 886.6232831478119,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "HszVAgwHFkryGpNEBZd3QcoEiwVRmhq8kHX7viFPpump",
+    "name": "BigPapa",
+    "sol": 0.08430808299999992,
+    "spaet": false,
+    "symbol": "Papi",
+    "t": 1796186842.2748666
+   },
+   {
+    "dauer": 257.9054524898529,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "AKYCAkcF66KJToVRNF55upVYF3c8d4tJL6rz567jpump",
+    "name": "shay",
+    "sol": 2.9442314299999954,
+    "spaet": false,
+    "symbol": "shay",
+    "t": 1796186912.8128083
    }
   ],
   "uebersicht": 1796186520.4547107
