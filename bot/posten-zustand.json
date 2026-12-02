@@ -566,7 +566,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2094,
+ "laeufe": 2095,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -574,11 +574,6 @@
    1796193805.5966473
   ],
   "stunde": [
-   {
-    "mint": "5KCqzozawBrSTKr5U8cEFxLLBc8TQ2cJwh63Jaokpump",
-    "spaet": true,
-    "t": 1796190211.4118292
-   },
    {
     "dauer": 290.71585059165955,
     "ersteller_verkauft": true,
@@ -871,6 +866,44 @@
     "spaet": false,
     "symbol": "DAYBREAK",
     "t": 1796193717.2802315
+   },
+   {
+    "mint": "FC9PSGbAPMiFM16Gg4tJr78vmc732YFMGoHfujc5pump",
+    "spaet": true,
+    "t": 1796193820.995776
+   },
+   {
+    "dauer": 146.72924780845642,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "E5Sy1wyprWetsXHavh87AVkvkL3MhRShRuaKhdW6pump",
+    "name": "Daybreak",
+    "sol": 0.1524518539999998,
+    "spaet": false,
+    "symbol": "DAYBREAK",
+    "t": 1796193972.0670986
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AMxzzCUpVWQ38TZt7BVcohR3RUryBjSF2kReuVzTpump",
+    "name": "VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796193988.9469097
+   },
+   {
+    "dauer": 445.71587586402893,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "CiDfwfR6ZEf5UchCkg47WSjhoPVHtd3KFZE8gmmGpump",
+    "name": "Breast Lovers",
+    "sol": 0.04540937700000008,
+    "spaet": false,
+    "symbol": "BL",
+    "t": 1796194059.803031
    }
   ],
   "uebersicht": 1796193805.5966473
