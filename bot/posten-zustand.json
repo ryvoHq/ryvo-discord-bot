@@ -595,13 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2259,
+ "laeufe": 2260,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796237525.8533094,
    1796238125.9658976,
-   1796239687.2741663
+   1796239687.2741663,
+   1796241187.5821533
   ],
   "stunde": [
    {
@@ -829,6 +829,28 @@
     "mint": "FFvkzTSGkaFjraQktBvobGHE5xBeq4mwb4k9NC61pump",
     "spaet": true,
     "t": 1796240586.552033
+   },
+   {
+    "dauer": 227.57097506523132,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "3JNm5oozxiAr9AdNNHs1kndZbLtFASXuFbCUNiRTpump",
+    "name": "Grokinico",
+    "sol": 0.04259766499999989,
+    "spaet": false,
+    "symbol": "GN1.0",
+    "t": 1796241117.1808841
+   },
+   {
+    "dauer": 273.1703655719757,
+    "ersteller_verkauft": false,
+    "kaeufer": 584,
+    "mint": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+    "name": "Lilo",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Lilo",
+    "t": 1796241131.1725595
    }
   ],
   "uebersicht": 1796240287.2385633
