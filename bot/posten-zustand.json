@@ -595,20 +595,16 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2246,
+ "laeufe": 2247,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796234481.9557106,
    1796235381.8838298,
-   1796235681.8656745
+   1796235681.8656745,
+   1796237525.8533094
   ],
   "stunde": [
-   {
-    "mint": "GcZYmW5TasjzQJDDYgbB2g7X9cM3xKhdCLLiChoPpump",
-    "spaet": true,
-    "t": 1796233829.8687189
-   },
    {
     "mint": "42tnDDLUzWvLg5QxcbV7VFGGUZNfusKRMvTdCLxspump",
     "spaet": true,
@@ -1008,6 +1004,17 @@
     "mint": "3UqJMSGgS9VHWEiArfFaFTob9u73L1J9AyXFZPnypump",
     "spaet": true,
     "t": 1796237224.1352663
+   },
+   {
+    "dauer": 327.06900548934937,
+    "ersteller_verkauft": true,
+    "kaeufer": 703,
+    "mint": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+    "name": "gork",
+    "sol": 88.05564066499959,
+    "spaet": false,
+    "symbol": "GORK",
+    "t": 1796237256.9595072
    }
   ],
   "uebersicht": 1796236625.6060567
