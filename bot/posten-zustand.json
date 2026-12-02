@@ -595,53 +595,15 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2238,
+ "laeufe": 2239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796231733.8283572,
    1796233281.6354904,
-   1796234481.9557106
+   1796234481.9557106,
+   1796235381.8838298
   ],
   "stunde": [
-   {
-    "dauer": 1156.2657129764557,
-    "ersteller_verkauft": true,
-    "kaeufer": 483,
-    "mint": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
-    "name": "X wrapped",
-    "sol": 84.73907530199993,
-    "spaet": false,
-    "symbol": "Xwrapped",
-    "t": 1796231496.9293277
-   },
-   {
-    "dauer": 1064.3433706760406,
-    "ersteller_verkauft": false,
-    "kaeufer": 80,
-    "mint": "9tfRWoCeCDLN4Nu3FX98S4TtQDrV37rLGHKk4thgpump",
-    "name": "Retail Therapy",
-    "sol": 85.00535921200003,
-    "spaet": false,
-    "symbol": "RETAIL",
-    "t": 1796231523.6053178
-   },
-   {
-    "dauer": 412.95035767555237,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump",
-    "name": "FROGGY",
-    "sol": 0.1684710299999962,
-    "spaet": false,
-    "symbol": "FRG",
-    "t": 1796231655.9633994
-   },
-   {
-    "mint": "647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump",
-    "spaet": true,
-    "t": 1796231732.7934978
-   },
    {
     "dauer": 205.18330669403076,
     "ersteller_verkauft": true,
@@ -967,6 +929,49 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796235046.381029
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
+    "name": "Speed Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796235142.2356906
+   },
+   {
+    "dauer": 1510.788906097412,
+    "ersteller_verkauft": false,
+    "kaeufer": 633,
+    "mint": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+    "name": "Trenchline Capital",
+    "sol": 94.35689377999971,
+    "spaet": false,
+    "symbol": "TRENCH",
+    "t": 1796235225.1825933
+   },
+   {
+    "mint": "QaSAe35ckEdQ2fzHcGHjHPFXi8Vr62m6Fz7Z6Wepump",
+    "spaet": true,
+    "t": 1796235321.6737776
+   },
+   {
+    "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+    "spaet": true,
+    "t": 1796235330.1174526
+   },
+   {
+    "dauer": 11.742717981338501,
+    "ersteller_verkauft": true,
+    "kaeufer": 166,
+    "mint": "9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx",
+    "name": "GROKAMI",
+    "sol": 86.36823488800002,
+    "spaet": false,
+    "symbol": "GROKAMI",
+    "t": 1796235337.3700392
    }
   ],
   "uebersicht": 1796232333.7544048
