@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2242,
+ "laeufe": 2243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -605,16 +605,6 @@
    1796235681.8656745
   ],
   "stunde": [
-   {
-    "mint": "2AwTcBwpyvmX7wTGWkPHA42uGc1aEu8aUdXtHAjmpump",
-    "spaet": true,
-    "t": 1796232684.8603354
-   },
-   {
-    "mint": "8iu7yisu8jM2DHbnqWBgGvC3MP8XvWNgChTkaUCTpump",
-    "spaet": true,
-    "t": 1796232707.8975928
-   },
    {
     "mint": "24vYMpywWQCdP4heC5QLQ9CefffW1VQktQdskEQnpump",
     "spaet": true,
@@ -1029,6 +1019,17 @@
     "spaet": false,
     "symbol": "aoh",
     "t": 1796235951.3231816
+   },
+   {
+    "dauer": 218.89251589775085,
+    "ersteller_verkauft": true,
+    "kaeufer": 146,
+    "mint": "CLuL5fpfQds1RrREz5ZVDoM1frETjj5pfeVc55xupump",
+    "name": "DogWifJob",
+    "sol": 85.15552470800004,
+    "spaet": false,
+    "symbol": "JOB",
+    "t": 1796236138.2980545
    }
   ],
   "uebersicht": 1796232333.7544048
