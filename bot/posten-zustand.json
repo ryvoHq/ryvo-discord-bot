@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2378,
+ "laeufe": 2379,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -784,6 +784,16 @@
     "mint": "CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP",
     "spaet": true,
     "t": 1796273500.9771268
+   },
+   {
+    "mint": "7rMw6jzPJ8wQxea89oBvrSs4Xz8JBoJJkZu1e43kpump",
+    "spaet": true,
+    "t": 1796274026.5483742
+   },
+   {
+    "mint": "FSZ4b6GJ9teiK1UNHjCEVw2o8NKaoLMAJCD9JvEGpump",
+    "spaet": true,
+    "t": 1796274119.038204
    }
   ],
   "uebersicht": 1796271106.9049447
@@ -829,8 +839,8 @@
    "zeit": 1796266859.2989812
   },
   "smt:BTC:ETH": {
-   "t": 1796220000000,
-   "zeit": 1796223872.13736
+   "t": 1796270400000,
+   "zeit": 1796274146.4684234
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796266800000,
@@ -841,5 +851,5 @@
  "swing_tag": "2026-12-02",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-02"
+ "thread_tag": "2026-12-03"
 }
