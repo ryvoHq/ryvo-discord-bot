@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2565,
+ "laeufe": 2566,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,50 +621,6 @@
    1796326881.4761462
   ],
   "stunde": [
-   {
-    "dauer": 80.72603440284729,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7x6KawoTZJMUhdfK6VX1rpPcJ9Q56jUMP4HnAMJGpump",
-    "name": "JESUS",
-    "sol": 0.758661636,
-    "spaet": false,
-    "symbol": "JESUS",
-    "t": 1796324288.1647346
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "M2v3GivPToamL6B7pgdAjvkxuGncGZswx6GjNvJpump",
-    "name": "Quantum Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796324317.6476574
-   },
-   {
-    "dauer": 93.41615080833435,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "5mESARKSXAMrcGNUEZfPQTPHu4827LiS8dGh6gYSpump",
-    "name": "Hehe Cat",
-    "sol": 84.67325922600001,
-    "spaet": false,
-    "symbol": "HEHE",
-    "t": 1796324353.418269
-   },
-   {
-    "dauer": 0.0018835067749023438,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump",
-    "name": "Post-Quantum Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796324517.4952419
-   },
    {
     "mint": "Hrs7iY55j8wDUTkfxoY4Zqr6kcMBvUvRfdz3ARpupump",
     "spaet": true,
@@ -1111,6 +1067,38 @@
     "spaet": false,
     "symbol": "007",
     "t": 1796327824.1837425
+   },
+   {
+    "mint": "JCscMqwCukmY7qWg8Ssu5dUjfu2Lg2q6wXsrZqfpump",
+    "spaet": true,
+    "t": 1796327877.7318997
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4AzKZF4phn7wRz3FiFxswmcup1FydtFEj2BFnU1qpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796327984.4477797
+   },
+   {
+    "mint": "EvgydL5asp4m6sUkjqWETGikZ5nRMoQfoKHKBXsxNZ4c",
+    "spaet": true,
+    "t": 1796328013.112254
+   },
+   {
+    "dauer": 116.80504631996155,
+    "ersteller_verkauft": true,
+    "kaeufer": 391,
+    "mint": "8iHu5v9VsFg7TJNEBhs57MGFZhBK2TJ941vSrkzFpump",
+    "name": "Quantum Computer",
+    "sol": 84.62367406400007,
+    "spaet": false,
+    "symbol": "QC",
+    "t": 1796328101.2510562
    }
   ],
   "uebersicht": 1796324417.6525323
