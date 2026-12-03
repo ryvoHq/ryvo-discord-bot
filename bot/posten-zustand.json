@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2504,
+ "laeufe": 2505,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,22 +621,6 @@
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "mint": "Dp5pWVkEFjDy6fAiR4jd1heYVCcYvKZHbXzQqYGteLDh",
-    "spaet": true,
-    "t": 1796307359.7039115
-   },
-   {
-    "dauer": 281.5993616580963,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "55XimPeZYDwF2tjeYRa5y3GJhs9HWKnV2eVHU3yYpump",
-    "name": "nose",
-    "sol": 0.1663431370000001,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1796307464.8127294
-   },
    {
     "mint": "AMqgMvNRuZU8GKAeA1dBXs5UMdcT9cagySXdeN7xKxYq",
     "spaet": true,
@@ -863,6 +847,44 @@
     "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
     "spaet": true,
     "t": 1796310704.1813824
+   },
+   {
+    "dauer": 120.93871688842773,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "G2xpo9BiD4DXuynqs6snYQcGKgyudoU1TBtQX2wypump",
+    "name": "lemonbob",
+    "sol": 0.2347297540000003,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1796310927.5084372
+   },
+   {
+    "dauer": 212.3335211277008,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "kwtUqXC7eP3Zw8ZUPVhCf8ZH6CRdojYSZTCyjY7pump",
+    "name": "HANS",
+    "sol": 1.5557525099999987,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796311074.898624
+   },
+   {
+    "dauer": 111.32979154586792,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "2TvqWq2yzoiSoRJWorjkVobzsnixWo8bS4QDQMSMpump",
+    "name": "PORKI",
+    "sol": 0.271589432,
+    "spaet": false,
+    "symbol": "PORKI",
+    "t": 1796311084.566612
+   },
+   {
+    "mint": "9JPjnCTbw8uGkdLXU6qzEjYgvMw6rRnfgFWVvmpUpump",
+    "spaet": true,
+    "t": 1796311119.4645836
    }
   ],
   "uebersicht": 1796308707.8611436
@@ -871,7 +893,7 @@
   "BTC": 1796302549.773686,
   "ETH": 1796305934.3965669,
   "FARTCOIN": 1795904017.6188014,
-  "HYPE": 1796299803.2863827,
+  "HYPE": 1796311157.214633,
   "MOODENG": 1795682429.2791297,
   "SOL": 1796305934.3965669,
   "TRUMP": 1796308108.599287,
