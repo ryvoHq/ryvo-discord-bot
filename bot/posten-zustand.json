@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-02",
+ "aktien_tag": "2026-12-03",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-03",
  "ebenen_krypto": "2026-12-03",
@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2578,
+ "laeufe": 2579,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,49 +621,6 @@
    1796331179.0690134
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4AzKZF4phn7wRz3FiFxswmcup1FydtFEj2BFnU1qpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796327984.4477797
-   },
-   {
-    "mint": "EvgydL5asp4m6sUkjqWETGikZ5nRMoQfoKHKBXsxNZ4c",
-    "spaet": true,
-    "t": 1796328013.112254
-   },
-   {
-    "dauer": 116.80504631996155,
-    "ersteller_verkauft": true,
-    "kaeufer": 391,
-    "mint": "8iHu5v9VsFg7TJNEBhs57MGFZhBK2TJ941vSrkzFpump",
-    "name": "Quantum Computer",
-    "sol": 84.62367406400007,
-    "spaet": false,
-    "symbol": "QC",
-    "t": 1796328101.2510562
-   },
-   {
-    "dauer": 243.7828516960144,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "3DFtoMF37MHsZZQyhF7SbTsJQBGVa1KqJFiD22aKpump",
-    "name": "December Intern",
-    "sol": -0.17568650499999933,
-    "spaet": false,
-    "symbol": "DECINTERN",
-    "t": 1796328155.4960835
-   },
-   {
-    "mint": "292GoP61Thazte1jwzuezcgYg1VEToe99FpBtNWwpump",
-    "spaet": true,
-    "t": 1796328170.2470925
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1173,6 +1130,38 @@
     "spaet": false,
     "symbol": "$vino",
     "t": 1796331416.7220037
+   },
+   {
+    "dauer": 194.30110454559326,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "7geUveUozzxigN4Q1CenCK4pdxWS7V93x1pjoM6Spump",
+    "name": "WOLF",
+    "sol": 0.08401093400000022,
+    "spaet": false,
+    "symbol": "WOLF",
+    "t": 1796331574.3523695
+   },
+   {
+    "mint": "Ajuu18qc5xtct157K9cXDVCZ45nkWu6xpdPatBpfpump",
+    "spaet": true,
+    "t": 1796331592.647619
+   },
+   {
+    "mint": "6mC42H42ibkiQr6XKn6DzSR9fjyVZod2XmiAT4Hmpump",
+    "spaet": true,
+    "t": 1796331632.3651845
+   },
+   {
+    "dauer": 383.18388271331787,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "AG7gem6cSdYzHG23Zv2aa7vcEPgPjHAS4GqtgWTtpump",
+    "name": "Pingularity",
+    "sol": 0.09732049900000003,
+    "spaet": false,
+    "symbol": "NOOTNOOT",
+    "t": 1796331675.290901
    }
   ],
   "uebersicht": 1796328424.6327336
