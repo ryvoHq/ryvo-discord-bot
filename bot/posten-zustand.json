@@ -613,41 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2480,
+ "laeufe": 2481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796302246.7365987,
-   1796302848.9175975
+   1796302848.9175975,
+   1796304426.7165673
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796300637.9012637
-   },
-   {
-    "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
-    "spaet": true,
-    "t": 1796300669.0465465
-   },
-   {
-    "dauer": 114.58847260475159,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "7ukjGpfwUiheegFvqjHzaDeyAFnZAtYME5PgDUKEpump",
-    "name": "wind",
-    "sol": 0.1614116,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1796300680.958983
-   },
    {
     "dauer": 617.8208856582642,
     "ersteller_verkauft": false,
@@ -903,6 +877,44 @@
     "spaet": false,
     "symbol": "EVRLOBBY",
     "t": 1796304036.3331327
+   },
+   {
+    "dauer": 502.87801861763,
+    "ersteller_verkauft": true,
+    "kaeufer": 383,
+    "mint": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+    "name": "Quantumglow",
+    "sol": 87.80898164999984,
+    "spaet": false,
+    "symbol": "qGlow",
+    "t": 1796304143.2997417
+   },
+   {
+    "dauer": 106.84716081619263,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "kGoPSoTUFezEEbQEAb6XFPX8qZ2jHgm5a2zCutapump",
+    "name": "Hehe Cat",
+    "sol": 84.896646709,
+    "spaet": false,
+    "symbol": "HEHE",
+    "t": 1796304205.810935
+   },
+   {
+    "mint": "2FYLj5b435bNerTZAmHG5GXVhBohweZWEmNLtj8npump",
+    "spaet": true,
+    "t": 1796304319.1660068
+   },
+   {
+    "dauer": 23.44507670402527,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "7KDpNiULAgmG29fry5r3gmjJkdykzfKzQ5vVF82opump",
+    "name": "kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "kim",
+    "t": 1796304367.2885466
    }
   ],
   "uebersicht": 1796301346.8946846
