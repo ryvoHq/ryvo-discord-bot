@@ -613,48 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2512,
+ "laeufe": 2513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "7ZWzD6aj6E3qd8gzaRo3Rhgz91ZpYHpTVmD2CuWDpump",
-    "spaet": true,
-    "t": 1796309515.3398957
-   },
-   {
-    "mint": "DFBBegzsR8EUKf86r8Wp2QuYsdRPy1hmQgg5KabPpump",
-    "spaet": true,
-    "t": 1796309532.011713
-   },
-   {
-    "dauer": 179.1586537361145,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "8pVejsEujnFnsnzMnhLGGGaxUeiitKSKgHWD7N7Hpump",
-    "name": "Jensen Quantang",
-    "sol": 0.20086988900000002,
-    "spaet": false,
-    "symbol": "QUANTANG",
-    "t": 1796309541.275052
-   },
-   {
-    "mint": "2wnJKmx5Wv5wHovFgBPE6QnKfNxP3AG3LMoEgTXDpump",
-    "spaet": true,
-    "t": 1796309559.6258597
-   },
-   {
-    "dauer": 172.0673041343689,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "HyJN3J42xB4vEeijEiKPUrjS3YCfhSbGqkPyVL8gpump",
-    "name": "CHICKEN CEO",
-    "sol": 0.13841716799999998,
-    "spaet": false,
-    "symbol": "CLUCK",
-    "t": 1796309638.3918912
-   },
    {
     "mint": "3zzFF9MN4otXSZe99Dtn64qpCG11QrZhpmTvejwdpump",
     "spaet": true,
@@ -874,9 +837,31 @@
     "spaet": false,
     "symbol": "PQC Panic",
     "t": 1796312910.7089257
+   },
+   {
+    "dauer": 151.11516976356506,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "EUmWXqNfhuiom4sfNYGyhLXu1gJczXSFRcDEH2zBpump",
+    "name": "AURACOIN",
+    "sol": 0.2085556539999999,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796313158.927782
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+    "name": "Quantum Intelligence",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796313265.2158377
    }
   ],
-  "uebersicht": 1796308707.8611436
+  "uebersicht": 1796313318.7528906
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
