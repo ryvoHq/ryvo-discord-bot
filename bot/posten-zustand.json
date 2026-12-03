@@ -595,35 +595,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2326,
+ "laeufe": 2327,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796256454.3466272
+   1796256454.3466272,
+   1796259803.7537758
   ],
   "stunde": [
-   {
-    "dauer": 167.5675389766693,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "G5M61TCJxiTJJoN5agHwbddVAVccHQjJikPmnAk2pump",
-    "name": "ALONBUFF",
-    "sol": 85.00535907100002,
-    "spaet": false,
-    "symbol": "ALONBUFF",
-    "t": 1796255963.9006195
-   },
-   {
-    "dauer": 385.2053847312927,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "BnKsR9HsVhHYvL4xWBZbxvyyiDFpLoS84asQUYBYpump",
-    "name": "DoomA.I.",
-    "sol": 0.19839784699999877,
-    "spaet": false,
-    "symbol": "AIDoom",
-    "t": 1796256039.135762
-   },
    {
     "dauer": 872.3086874485016,
     "ersteller_verkauft": false,
@@ -1040,6 +1019,28 @@
     "mint": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
     "spaet": true,
     "t": 1796259441.6768763
+   },
+   {
+    "dauer": 2091.685118198395,
+    "ersteller_verkauft": true,
+    "kaeufer": 847,
+    "mint": "G5qsRcW6wXui5gj1SRYZ7JsTTzfb4pjCEVuFbsnDpump",
+    "name": "Find My Audio Twin",
+    "sol": 74.60799356899952,
+    "spaet": false,
+    "symbol": "TWIN",
+    "t": 1796259528.1979287
+   },
+   {
+    "dauer": 281.27834129333496,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "G5fvSP8jY1bh38viRbiLQ5nFcTm6sN5THo8G3HeMpump",
+    "name": "Thai Thai",
+    "sol": 0.1239143849999997,
+    "spaet": false,
+    "symbol": "T",
+    "t": 1796259798.9016135
    }
   ],
   "uebersicht": 1796259202.058332
@@ -1073,8 +1074,8 @@
    "zeit": 1796252514.650874
   },
   "fvg:xyz:GOLD": {
-   "t": 1796202000000,
-   "zeit": 1796205632.5975695
+   "t": 1796256000000,
+   "zeit": 1796259800.7247837
   },
   "fvg:xyz:SP500": {
    "t": 1796029200000,
