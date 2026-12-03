@@ -595,50 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2449,
+ "laeufe": 2450,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796294906.0538108
   ],
   "stunde": [
-   {
-    "dauer": 261.04139971733093,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "47nr74JNJBY9tTHjAkv4Yf2W1k6DD7UgHabdbTEnpump",
-    "name": "SuperINU",
-    "sol": 0.3078878870000001,
-    "spaet": false,
-    "symbol": "SuperINU",
-    "t": 1796291908.9616761
-   },
-   {
-    "mint": "7dUeWywJCxc3AwkPG9A775Bab4FtTNwMFnjbuX25pump",
-    "spaet": true,
-    "t": 1796292001.1579976
-   },
-   {
-    "mint": "7SyXKufU7UVXVrutQYazcXcwg3oFY1chyXwEbDWDpump",
-    "spaet": true,
-    "t": 1796292118.7157924
-   },
-   {
-    "mint": "8GUBieQBbMSioPM8LUQRiHX681SoWWrdQFkozo6sPdbh",
-    "spaet": true,
-    "t": 1796292134.313722
-   },
-   {
-    "dauer": 135.68999791145325,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "Ej1PHgkhbaYhB6UVzgkpcNdviMPyUGQdtudY5VwTpump",
-    "name": "SuperINU",
-    "sol": 0.807189339,
-    "spaet": false,
-    "symbol": "SuperINU",
-    "t": 1796292203.3123915
-   },
    {
     "mint": "8ehhvGzbc7N7eFa5MnrqdYQWBMBe4ttfSVMsK6JNpump",
     "spaet": true,
@@ -771,6 +734,33 @@
     "mint": "HMTfPFFq8zE2QuG8nnLHDFr8Gaaa9DwHgquUQzX6pump",
     "spaet": true,
     "t": 1796295428.6656573
+   },
+   {
+    "mint": "AJqqKzbtqYFwNbmb9ptqAFQh9ScPNXVc63VGL67Jpump",
+    "spaet": true,
+    "t": 1796295614.2017803
+   },
+   {
+    "dauer": 233.66003155708313,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "6wbmHYNbquu1xqCsHPhLpuAdnuZT99k1xcEvbnRypump",
+    "name": "Quantum Girl",
+    "sol": 2.0023686029999954,
+    "spaet": false,
+    "symbol": "Quinnie",
+    "t": 1796295617.550936
+   },
+   {
+    "dauer": 346.4021944999695,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "EPtSPu2FXcrXX57Po5CRZQJjSLUNapggd7vQen8jpump",
+    "name": "TETSUO",
+    "sol": 0.294648389,
+    "spaet": false,
+    "symbol": "TETSUO",
+    "t": 1796295631.7780693
    }
   ],
   "uebersicht": 1796293364.6484141
@@ -792,8 +782,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796274000000,
-   "zeit": 1796277789.9148242
+   "t": 1796292000000,
+   "zeit": 1796295805.6552804
   },
   "fvg:ETH": {
    "t": 1796277600000,
@@ -804,8 +794,8 @@
    "zeit": 1796281446.1302195
   },
   "fvg:xyz:GOLD": {
-   "t": 1796256000000,
-   "zeit": 1796259800.7247837
+   "t": 1796292000000,
+   "zeit": 1796295805.6552804
   },
   "fvg:xyz:SP500": {
    "t": 1796263200000,
