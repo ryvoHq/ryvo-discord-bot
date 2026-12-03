@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2439,
+ "laeufe": 2440,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,39 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "dauer": 133.82940697669983,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5fBBMque9NDtMiXL6ddJznecD99Ap6hy88W7Ry5Jpump",
-    "name": "RED",
-    "sol": 0.7019730350000003,
-    "spaet": false,
-    "symbol": "RED",
-    "t": 1796289196.1241872
-   },
-   {
-    "dauer": 182.44315671920776,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "bpspP6DaXfkzPo8qWQ1CoJuAQfkXb42gXtpzkcypump",
-    "name": "Ultra Positive",
-    "sol": 1.6201099399999994,
-    "spaet": false,
-    "symbol": "UP",
-    "t": 1796289350.4469953
-   },
-   {
-    "dauer": 1528.4382767677307,
-    "ersteller_verkauft": false,
-    "kaeufer": 399,
-    "mint": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
-    "name": "Solana Qubit",
-    "sol": 84.08050230299972,
-    "spaet": false,
-    "symbol": "SOLQ",
-    "t": 1796289450.8751478
-   },
    {
     "dauer": 189.11656785011292,
     "ersteller_verkauft": false,
@@ -870,6 +837,27 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1796292544.0242271
+   },
+   {
+    "mint": "qosBcHiXzcpUvuKAvwTrib9YZ8VhNcNcwtLfxoHpump",
+    "spaet": true,
+    "t": 1796292811.7955477
+   },
+   {
+    "dauer": 186.6488378047943,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "FBY1JCieyyPPaDMcdf2TyotvZ2b9x3uQdu52zabTpump",
+    "name": "THAIWOMEN",
+    "sol": 0.07469815500000006,
+    "spaet": false,
+    "symbol": "IM THAI",
+    "t": 1796292971.2229302
+   },
+   {
+    "mint": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
+    "spaet": true,
+    "t": 1796292975.6825662
    }
   ],
   "uebersicht": 1796289721.7371848
