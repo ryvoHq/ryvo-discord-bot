@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2583,
+ "laeufe": 2584,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,32 +621,6 @@
    1796331179.0690134
   ],
   "stunde": [
-   {
-    "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump",
-    "spaet": true,
-    "t": 1796329449.738925
-   },
-   {
-    "mint": "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump",
-    "spaet": true,
-    "t": 1796329532.07405
-   },
-   {
-    "mint": "US89L73nrFbfssorTF8Yon9ZxKh5dzBY1WSwgMopump",
-    "spaet": true,
-    "t": 1796329634.0922296
-   },
-   {
-    "dauer": 165.37701296806335,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "E22P8NSkxLz3m7GwCUpB3wVzoTQjr5FNsSAVyRSjpump",
-    "name": "WRAPPED GOLD",
-    "sol": 0.0531355389999994,
-    "spaet": false,
-    "symbol": "GOLD",
-    "t": 1796329666.2727726
-   },
    {
     "dauer": 108.04507637023926,
     "ersteller_verkauft": false,
@@ -1026,6 +1000,44 @@
     "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
     "spaet": true,
     "t": 1796332815.916234
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HyvpYgouZAkefRYTdPnwnfq6QXLLni4ZNFtU1hPQpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1796333013.6191003
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "nHzLJRbjzQVQzwL2VpPMptc7AqyTdq3YTGiQq1Fpump",
+    "name": "Quantum Compute",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796333150.4798155
+   },
+   {
+    "mint": "4JXzMRzJZEzhR9x2dqqZwQidxq3tMX9C44VDQMgGpump",
+    "spaet": true,
+    "t": 1796333185.6341047
+   },
+   {
+    "dauer": 68.88314366340637,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "AutchTLdECfd87BLYCDRT7NCxX6ZjdtELd3UY3iepump",
+    "name": "cool cut ",
+    "sol": 1.073382337,
+    "spaet": false,
+    "symbol": "style ",
+    "t": 1796333208.2799172
    }
   ],
   "uebersicht": 1796332078.9056203
