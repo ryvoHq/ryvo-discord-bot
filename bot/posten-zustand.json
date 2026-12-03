@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2567,
+ "laeufe": 2568,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,36 +621,6 @@
    1796326881.4761462
   ],
   "stunde": [
-   {
-    "mint": "5r7iqkUxJjvR95RikM1VUFr58tTtDJxgaEcXmztxpump",
-    "spaet": true,
-    "t": 1796324878.5657744
-   },
-   {
-    "mint": "6EEbybWsMZ6HtELt3nDek1iHDsWTNRPvp9eFuAmApump",
-    "spaet": true,
-    "t": 1796324942.6720312
-   },
-   {
-    "mint": "G2paWeZMEVQAmYddmqMhEDmXA1Z9jVnZLV4fdaPxpump",
-    "spaet": true,
-    "t": 1796324982.2055032
-   },
-   {
-    "mint": "94qvJtYpqAmPuLGc571W3p5QDc9eetZtZqfz5NC2pump",
-    "spaet": true,
-    "t": 1796324986.133898
-   },
-   {
-    "mint": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
-    "spaet": true,
-    "t": 1796325029.8854482
-   },
-   {
-    "mint": "2pL3YMujadzD78yinMoE7h4knMxKdKQ45KZfqo9qpump",
-    "spaet": true,
-    "t": 1796325033.677689
-   },
    {
     "mint": "BRoCwikC5j6zvR6fnknrtWeQZZAbq9WXiTwyfmZWpump",
     "spaet": true,
@@ -1156,6 +1126,55 @@
     "spaet": false,
     "symbol": "SEYONG",
     "t": 1796328401.3901043
+   },
+   {
+    "dauer": 296.6000773906708,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "3oLSMB3BAUecMniSWEVphUAkyccbJJEnHGjaSUEwpump",
+    "name": "Danu",
+    "sol": 0.20146334600000015,
+    "spaet": false,
+    "symbol": "Danu",
+    "t": 1796328428.4097128
+   },
+   {
+    "dauer": 23.415317058563232,
+    "ersteller_verkauft": true,
+    "kaeufer": 340,
+    "mint": "Dr2bPXDxUHR6wYtYjEypsd37Nf45eHrFuwdePPBjpump",
+    "name": "Seyong Coin",
+    "sol": 85.00535972100005,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328493.7462208
+   },
+   {
+    "dauer": 400.0204801559448,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3m5SYGf4GyDmcfTfA4mX12x71Xv2XpgXZUE5TwuRpump",
+    "name": "makemerich",
+    "sol": 0.17213190100000014,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796328500.877744
+   },
+   {
+    "dauer": 291.0350441932678,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "oE6mD1yikooh7gffS5XhDkyP1h9C5jidTLSrv74pump",
+    "name": "loot cat",
+    "sol": 0.07942197500000002,
+    "spaet": false,
+    "symbol": "$lootcat",
+    "t": 1796328514.0242727
+   },
+   {
+    "mint": "Hb5fJD4nSXfBiqjS1bLKBPeMTMCnp8MPYtXwsKLcpump",
+    "spaet": true,
+    "t": 1796328662.3699234
    }
   ],
   "uebersicht": 1796328424.6327336
