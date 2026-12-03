@@ -607,17 +607,18 @@
   "https://www.theglobeandmail.com/business/technology/article-operation-niagara-cryptocurrency-fraud-scams-law-enforcement/",
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
- "indizes_tag": "2026-12-02",
+ "indizes_tag": "2026-12-03",
  "krypto_tag": "2026-12-03",
  "lab_log_tag": "2026-12-02",
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2474,
+ "laeufe": 2475,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796302246.7365987
+   1796302246.7365987,
+   1796302848.9175975
   ],
   "stunde": [
    {
@@ -776,6 +777,39 @@
     "spaet": false,
     "symbol": "tardigrade",
     "t": 1796302444.1231997
+   },
+   {
+    "dauer": 0.26862120628356934,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+    "name": "Quantum Intelligence",
+    "sol": 85.00535906799996,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796302582.3874502
+   },
+   {
+    "dauer": 173.9587790966034,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FzLSpXhDm7GKE1vKFnhKy755VXpuGg96JpHSy4wmpump",
+    "name": "MAYHEM MODE",
+    "sol": 0.19403410400000004,
+    "spaet": false,
+    "symbol": "MAYHEM",
+    "t": 1796302596.300853
+   },
+   {
+    "dauer": 1207.0150113105774,
+    "ersteller_verkauft": false,
+    "kaeufer": 791,
+    "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump",
+    "name": "jobcat",
+    "sol": 84.24676251499965,
+    "spaet": false,
+    "symbol": "jobcat",
+    "t": 1796302602.1378899
    }
   ],
   "uebersicht": 1796301346.8946846
@@ -813,8 +847,8 @@
    "zeit": 1796295805.6552804
   },
   "fvg:xyz:SP500": {
-   "t": 1796263200000,
-   "zeit": 1796266859.2989812
+   "t": 1796299200000,
+   "zeit": 1796302846.1190407
   },
   "fvg:xyz:XYZ100": {
    "t": 1796263200000,
