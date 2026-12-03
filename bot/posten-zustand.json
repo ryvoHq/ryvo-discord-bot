@@ -595,27 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2446,
+ "laeufe": 2447,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796294906.0538108
+  ],
   "stunde": [
-   {
-    "dauer": 217.42519879341125,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "EAri1UTpy1kmAbfdMpAEEBaWwbHrXU6LEm26aNTepump",
-    "name": "Quantum Girl",
-    "sol": -0.0554535439999997,
-    "spaet": false,
-    "symbol": "Quinnie",
-    "t": 1796291042.881867
-   },
-   {
-    "mint": "Cg6hWJ5yvo2B9ER2aSkUP6mUGtRHjPtHKvoX96VEpump",
-    "spaet": true,
-    "t": 1796291294.7547789
-   },
    {
     "mint": "YzR2Qd8A8JZdBRw8Q31V1KvRn6rWysPFiY369tkpump",
     "spaet": true,
@@ -838,6 +824,28 @@
     "spaet": false,
     "symbol": "WRAPPED",
     "t": 1796294370.0291798
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kKqHGxMBJHBhaV95uATM6A8tPLff7suwi1LtS2dpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796294700.613651
+   },
+   {
+    "dauer": 1101.1434729099274,
+    "ersteller_verkauft": false,
+    "kaeufer": 639,
+    "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+    "name": "Quantcum",
+    "sol": 85.33694407099931,
+    "spaet": false,
+    "symbol": "Quantcum",
+    "t": 1796294847.0284076
    }
   ],
   "uebersicht": 1796293364.6484141
