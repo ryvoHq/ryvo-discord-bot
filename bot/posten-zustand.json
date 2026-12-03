@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2380,
+ "laeufe": 2381,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,28 +604,6 @@
    1796274447.1906788
   ],
   "stunde": [
-   {
-    "dauer": 130.58512926101685,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "354Xt6DoTxcQYfCTFTzyGfi7VP17TsGeiBB2eqVYpump",
-    "name": "TOC TOC",
-    "sol": 0.1045110339999996,
-    "spaet": false,
-    "symbol": "TOC TOC",
-    "t": 1796271110.436246
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "26xzozXPH6C7mP6ZRLFbnoHfjQ28LZgYT4vaxMU2pump",
-    "name": "Buffett Apple",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BAPLE",
-    "t": 1796271131.1853979
-   },
    {
     "mint": "BfDMBWeDDRiM6nw7QvNnuwTnRcrkJWef6axKRUHmpump",
     "spaet": true,
@@ -801,9 +779,19 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1796274268.2542264
+   },
+   {
+    "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+    "spaet": true,
+    "t": 1796274511.5835705
+   },
+   {
+    "mint": "2DXt8RSur2a6VrC2519SKux2S2ACoS2WkNZUW5f9pump",
+    "spaet": true,
+    "t": 1796274514.1123743
    }
   ],
-  "uebersicht": 1796271106.9049447
+  "uebersicht": 1796274747.1318827
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
