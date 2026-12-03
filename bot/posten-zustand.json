@@ -595,24 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2416,
+ "laeufe": 2417,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "dauer": 66.12222599983215,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "HKCJeBE8QToSPGiJh55vJiRhMzHWkPxQT4HDZqntpump",
-    "name": "beer",
-    "sol": 0.7246151079999998,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1796282785.767806
-   },
    {
     "dauer": 95.74748849868774,
     "ersteller_verkauft": false,
@@ -839,6 +828,28 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1796286258.6692715
+   },
+   {
+    "dauer": 714.6193888187408,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Fhqj3TmzUmKxJ7tM6c5ZYQ4VqGmua9M3XfLcGcZrpump",
+    "name": "USMS",
+    "sol": 0.0837562569999999,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796286436.2838783
+   },
+   {
+    "dauer": 206.90982913970947,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Huhrp8SXVeREE6is7vTNmgvn6uC5h8oFipiFTew9pump",
+    "name": "beer",
+    "sol": 0.6599217789999992,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1796286537.09965
    }
   ],
   "uebersicht": 1796286080.0790255
