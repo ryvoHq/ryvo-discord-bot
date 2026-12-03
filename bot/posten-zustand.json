@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2593,
+ "laeufe": 2594,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -623,16 +623,6 @@
    1796335966.911439
   ],
   "stunde": [
-   {
-    "mint": "BpeWno1ZTi6yxKy7nMwvsE1Pf2nXbWEZCcEVyhBTpump",
-    "spaet": true,
-    "t": 1796332797.8209898
-   },
-   {
-    "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-    "spaet": true,
-    "t": 1796332815.916234
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -976,6 +966,71 @@
     "spaet": false,
     "symbol": "ELON",
     "t": 1796336265.1071086
+   },
+   {
+    "dauer": 328.79201006889343,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "D7dfiiEEQeMQp8Mv73QA9wdWAfFShxAsZhgMomKtpump",
+    "name": "test",
+    "sol": 1.6763785320000033,
+    "spaet": false,
+    "symbol": "SUSHI",
+    "t": 1796336317.823415
+   },
+   {
+    "mint": "AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump",
+    "spaet": true,
+    "t": 1796336380.111319
+   },
+   {
+    "mint": "2XgHMjRwzTh7ywiqVuVS7MY6Fp9xVdnfgcnQoSfGshot",
+    "spaet": true,
+    "t": 1796336426.5443313
+   },
+   {
+    "dauer": 123.57377457618713,
+    "ersteller_verkauft": false,
+    "kaeufer": 70,
+    "mint": "7C2iLj7q2KJHe1xaUreGovx41zE8ATWdDJHEuadspump",
+    "name": "Hoverboard Tek",
+    "sol": 85.00535921499998,
+    "spaet": false,
+    "symbol": "Hoverboard",
+    "t": 1796336444.1345193
+   },
+   {
+    "dauer": 141.5126633644104,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BzWzMugTkPYf1kGCsM76dzUB3DFs8UsE1hPFa7Ccpump",
+    "name": "Trench Claus",
+    "sol": -0.040688101000000414,
+    "spaet": false,
+    "symbol": "TCLAUS",
+    "t": 1796336521.0687058
+   },
+   {
+    "dauer": 437.67751932144165,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "H6UBNSY2g4PEV39jmT9VRybau9B9mGTSDZAUc5h4pump",
+    "name": "PaxeerNetwork",
+    "sol": 1.1756016489999974,
+    "spaet": false,
+    "symbol": "PAX",
+    "t": 1796336528.7045171
+   },
+   {
+    "dauer": 327.20261669158936,
+    "ersteller_verkauft": false,
+    "kaeufer": 598,
+    "mint": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+    "name": "Falqon",
+    "sol": 79.65852379499934,
+    "spaet": false,
+    "symbol": "FALQ",
+    "t": 1796336563.833464
    }
   ],
   "uebersicht": 1796335966.911439
