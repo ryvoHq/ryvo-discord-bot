@@ -613,64 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2495,
+ "laeufe": 2496,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796305026.8048725,
    1796305926.6071792,
    1796308408.5151498
   ],
   "stunde": [
-   {
-    "dauer": 16.51783585548401,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "DFnW1gJ4qW3fY6HXNkbKDFZBj1Zmkqzf2pMcC4uCpump",
-    "name": "KIMCHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIMCHI",
-    "t": 1796304832.1850362
-   },
-   {
-    "dauer": 107.33073258399963,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "5vFNskC6w9T41Ed8UJRJZ9SUD15BgfxmXJi72s11pump",
-    "name": " Runner the Horse",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "RUNNER",
-    "t": 1796304958.3923495
-   },
-   {
-    "dauer": 327.7089581489563,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "DYmQhZn8ZuPEmJ9SBTTS31iSQfSkKKXgZm1b2v2spump",
-    "name": "IT’S NOT OVER ($NOTOVER)",
-    "sol": 0.1364943359999999,
-    "spaet": false,
-    "symbol": "$NOTOVER",
-    "t": 1796305078.0432417
-   },
-   {
-    "dauer": 460.47115087509155,
-    "ersteller_verkauft": false,
-    "kaeufer": 409,
-    "mint": "Gu3y8AQHMmPjJ4nbPamvkieC47UadmzB8RpZRNFZ8Rgs",
-    "name": "Post Quantum Coin",
-    "sol": 86.02307527699992,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796305088.9776397
-   },
-   {
-    "mint": "5BA7sjbAweTNhBdEn3mgbfP59W1Lugaz6mCXV7MuyWB6",
-    "spaet": true,
-    "t": 1796305105.1930325
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -900,9 +850,51 @@
     "spaet": false,
     "symbol": "TIME",
     "t": 1796308222.0415053
+   },
+   {
+    "dauer": 110.22755765914917,
+    "ersteller_verkauft": false,
+    "kaeufer": 299,
+    "mint": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
+    "name": "LMEOW",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LMEOW",
+    "t": 1796308461.0006394
+   },
+   {
+    "mint": "2GNSytbMzQ7HSCUyGHTzL3JfYeDZkVg6mMMJMejxpump",
+    "spaet": true,
+    "t": 1796308468.4372625
+   },
+   {
+    "mint": "3FXGSe9rN7JDfoMP5ksxbKjNZNh4kc1HoSeh1KYypump",
+    "spaet": true,
+    "t": 1796308541.4962199
+   },
+   {
+    "mint": "H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump",
+    "spaet": true,
+    "t": 1796308569.4019833
+   },
+   {
+    "mint": "AugyNydFTxNcHh2LHXxDahkvwLpas6UvXFoZqKtppump",
+    "spaet": true,
+    "t": 1796308586.556464
+   },
+   {
+    "dauer": 62.68115210533142,
+    "ersteller_verkauft": false,
+    "kaeufer": 186,
+    "mint": "JA5gK3nzGR4nTVkeHwW5UwHmaZupGbQkiHXEJJpCpump",
+    "name": "QMEOW",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QMEOW",
+    "t": 1796308643.1087801
    }
   ],
-  "uebersicht": 1796305026.8048725
+  "uebersicht": 1796308707.8611436
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
@@ -912,7 +904,7 @@
   "MOODENG": 1795682429.2791297,
   "SOL": 1796305934.3965669,
   "TRUMP": 1796308108.599287,
-  "XRP": 1796291870.1833959,
+  "XRP": 1796308709.9283438,
   "xyz:CL": 1796136869.7508736,
   "xyz:NVDA": 1796291870.1833959,
   "xyz:SILVER": 1796279954.7586112,
