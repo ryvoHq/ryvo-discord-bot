@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2543,
+ "laeufe": 2544,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,22 +622,6 @@
    1796320738.7990518
   ],
   "stunde": [
-   {
-    "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
-    "spaet": true,
-    "t": 1796318153.8874903
-   },
-   {
-    "dauer": 186.02223443984985,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5Rf41dmcD98hdPCCuEa1SkGbNE8F7JHhoNyfApe1pump",
-    "name": "chair",
-    "sol": 0.17197461100000025,
-    "spaet": false,
-    "symbol": "ch",
-    "t": 1796318219.1936467
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -994,6 +978,55 @@
     "mint": "4jpAow2aNPnHa4SdTMK4cuknpDMKkWQrBRhUo636pump",
     "spaet": true,
     "t": 1796321698.8382094
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump",
+    "name": "Quantum Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QEPE",
+    "t": 1796321767.93508
+   },
+   {
+    "dauer": 88.15224862098694,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "EcoQ8tPib6PtkqurVLcxPmVeKWYSJgKXsTce8osUpump",
+    "name": "QTCoin",
+    "sol": 0.3555233529999999,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796321811.3449562
+   },
+   {
+    "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+    "spaet": true,
+    "t": 1796321880.7880585
+   },
+   {
+    "dauer": 0.0005114078521728516,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "HdCZMWfUbJHJzYWUJMVXpPiyFw7xhwKXcrokyzEvpump",
+    "name": "Quantitty",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "QUANTITTY",
+    "t": 1796321914.9767015
+   },
+   {
+    "dauer": 38.79004788398743,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "BeQje61ErsG2Emr2kYiQpA7TjzZPYKnMBFCp5euJpump",
+    "name": "Sentient Inu",
+    "sol": 84.80951530400002,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796321948.1103444
    }
   ],
   "uebersicht": 1796320738.7990518
@@ -1008,7 +1041,7 @@
   "TRUMP": 1796308108.599287,
   "XRP": 1796308709.9283438,
   "xyz:CL": 1796136869.7508736,
-  "xyz:NVDA": 1796291870.1833959,
+  "xyz:NVDA": 1796322019.6367898,
   "xyz:SILVER": 1796279954.7586112,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
