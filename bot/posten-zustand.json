@@ -595,40 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2418,
+ "laeufe": 2419,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "mint": "GEFzPH3zjwgsM6qtBLcXr1bC48iSy9hQdJzFg7jpump",
-    "spaet": true,
-    "t": 1796283387.8721051
-   },
-   {
-    "dauer": 1068.7929420471191,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "7oCifX7E8WSVci74uD1Y13Pi41RmHpcP3QnLTi6Hpump",
-    "name": "NO SIGNAL",
-    "sol": 0.17553733899999993,
-    "spaet": false,
-    "symbol": "$NOSIG",
-    "t": 1796283433.7656307
-   },
-   {
-    "dauer": 581.0703966617584,
-    "ersteller_verkauft": false,
-    "kaeufer": 551,
-    "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-    "name": "Quantum Accelerationism",
-    "sol": 72.53722361999986,
-    "spaet": false,
-    "symbol": "q/acc",
-    "t": 1796283625.2893264
-   },
    {
     "dauer": 131.15370225906372,
     "ersteller_verkauft": true,
@@ -866,6 +839,22 @@
     "mint": "JBReiVLZDKu6mm1ko3y2aF1U8xbCiMgdQvWx1RYXpump",
     "spaet": true,
     "t": 1796286946.4043446
+   },
+   {
+    "mint": "CkGuGpGoLfaRKk8Bg4cYVqRJPaaoci64C3kb9YBepump",
+    "spaet": true,
+    "t": 1796287197.2944126
+   },
+   {
+    "dauer": 0.0003635883331298828,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "H8qajWmyVWjis5g3RX7qTzZqGT7ptFnz8ntgPpgLpump",
+    "name": "Pending Ink",
+    "sol": 85.00535907099999,
+    "spaet": false,
+    "symbol": "PENDINK",
+    "t": 1796287248.9228928
    }
   ],
   "uebersicht": 1796286080.0790255
