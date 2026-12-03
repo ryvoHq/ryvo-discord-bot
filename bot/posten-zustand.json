@@ -595,21 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2445,
+ "laeufe": 2446,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "3n6TPYvZTDdmVsyPFc8qiXDBTxVN8CkrcSR5pg53pump",
-    "spaet": true,
-    "t": 1796290732.1103125
-   },
-   {
-    "mint": "ASL4qcemSAqdwtmGfKku5v4HHkubsU6kCMqFxRigpump",
-    "spaet": true,
-    "t": 1796290801.0637906
-   },
    {
     "dauer": 217.42519879341125,
     "ersteller_verkauft": false,
@@ -837,6 +827,17 @@
     "mint": "G6RN17FgVfxkfF2sqFdb1zPwagJwg3vRVmKZMbw9pump",
     "spaet": true,
     "t": 1796294147.5741005
+   },
+   {
+    "dauer": 170.31721258163452,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "HFrzbGQoAPPrWoi8G9uypAGo2zGayEwW7fPbeyvzpump",
+    "name": "WRAPPED GTA",
+    "sol": 0.16392811199999996,
+    "spaet": false,
+    "symbol": "WRAPPED",
+    "t": 1796294370.0291798
    }
   ],
   "uebersicht": 1796293364.6484141
