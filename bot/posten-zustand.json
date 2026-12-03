@@ -595,22 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2364,
+ "laeufe": 2365,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796270207.243192
+  ],
   "stunde": [
-   {
-    "dauer": 281.72421002388,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "DZ355KtmnunjvwXkjfQg2ktaGr1eWrH2L7ASJgrapump",
-    "name": "Anthropic Gamer ",
-    "sol": 0.120083165,
-    "spaet": false,
-    "symbol": "$ANT-G",
-    "t": 1796266547.986661
-   },
    {
     "mint": "AZHrS5nRFJSqB2GgWirEnswpMzHGYXpgPap91ZKXpump",
     "spaet": true,
@@ -793,6 +784,33 @@
     "spaet": false,
     "symbol": "orgi",
     "t": 1796269805.795989
+   },
+   {
+    "mint": "ACkUBSqpkuX8Gwx6wZwziKc26uQQuo9EeFrKPUWtpump",
+    "spaet": true,
+    "t": 1796270068.314277
+   },
+   {
+    "dauer": 844.3711361885071,
+    "ersteller_verkauft": false,
+    "kaeufer": 261,
+    "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+    "name": "Post-Quantum Cat",
+    "sol": 85.21982937100005,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796270170.5578878
+   },
+   {
+    "dauer": 151.91329526901245,
+    "ersteller_verkauft": true,
+    "kaeufer": 170,
+    "mint": "DtT8t4KRmutfkEEXE5gXAsf86nWtnahL9JUt5ayXpump",
+    "name": "Retarded Super Inu",
+    "sol": 85.46140939099999,
+    "spaet": false,
+    "symbol": "RSI",
+    "t": 1796270179.1925018
    }
   ],
   "uebersicht": 1796267460.228764
