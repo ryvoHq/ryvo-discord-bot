@@ -613,40 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2524,
+ "laeufe": 2525,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796314818.184784
+   1796314818.184784,
+   1796316732.2207427
   ],
   "stunde": [
-   {
-    "dauer": 368.9248242378235,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "E7MBrvxJMwCLPvGQRC7Qyczyhz47p5eAnwxfk1HDpump",
-    "name": "attention",
-    "sol": 0.5634950999999998,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1796312847.1190124
-   },
-   {
-    "mint": "DntqeG7qAVTb2UV8574vCGEZG1urSpxzzbNPrAC5pump",
-    "spaet": true,
-    "t": 1796312889.5506785
-   },
-   {
-    "dauer": 115.07208633422852,
-    "ersteller_verkauft": false,
-    "kaeufer": 61,
-    "mint": "Avm7CYonnRu6Tzy5mtTuMtyaPyr4yCADVdwYYeFXpump",
-    "name": "PQC Panic",
-    "sol": 85.005359227,
-    "spaet": false,
-    "symbol": "PQC Panic",
-    "t": 1796312910.7089257
-   },
    {
     "dauer": 151.11516976356506,
     "ersteller_verkauft": false,
@@ -895,6 +869,77 @@
     "spaet": false,
     "symbol": "QBTC",
     "t": 1796316427.8367689
+   },
+   {
+    "dauer": 154.5699429512024,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump",
+    "name": "SQLANA",
+    "sol": 85.00535907100002,
+    "spaet": false,
+    "symbol": "SQL",
+    "t": 1796316446.7056057
+   },
+   {
+    "dauer": 58.03136682510376,
+    "ersteller_verkauft": false,
+    "kaeufer": 243,
+    "mint": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+    "name": "SQLANA",
+    "sol": 84.76091524600022,
+    "spaet": false,
+    "symbol": "SQL",
+    "t": 1796316454.813931
+   },
+   {
+    "dauer": 87.52097129821777,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "F17NMPWrq32vcPCLbA5XzBEbKuqohXaSbjGUN1p6pump",
+    "name": "Solana Quantum",
+    "sol": 85.00535923799998,
+    "spaet": false,
+    "symbol": "SQNT",
+    "t": 1796316521.216132
+   },
+   {
+    "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+    "spaet": true,
+    "t": 1796316524.8809235
+   },
+   {
+    "dauer": 4.6770734786987305,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "B6TBZZyBeCDgCVzFpUA288z1DX9eE9cjnve7ztJzpump",
+    "name": "SUPER QUANTUM INU",
+    "sol": 85.00535908000003,
+    "spaet": false,
+    "symbol": "SQI",
+    "t": 1796316613.1103225
+   },
+   {
+    "dauer": 369.00437211990356,
+    "ersteller_verkauft": true,
+    "kaeufer": 528,
+    "mint": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+    "name": "Quantum Capital Markets",
+    "sol": 84.86132422099992,
+    "spaet": false,
+    "symbol": "QCM",
+    "t": 1796316629.2628744
+   },
+   {
+    "dauer": 216.25486373901367,
+    "ersteller_verkauft": false,
+    "kaeufer": 174,
+    "mint": "8gVr8EbPrY6HQWPHkPeQ3YEi8bmo5SVc8a5z8gntpump",
+    "name": "FIGHT",
+    "sol": 84.87579344699992,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796316710.3391607
    }
   ],
   "uebersicht": 1796313318.7528906
