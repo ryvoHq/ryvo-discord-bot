@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2609,
+ "laeufe": 2610,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,22 +622,6 @@
    1796339315.3848033
   ],
   "stunde": [
-   {
-    "dauer": 248.80677199363708,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "FkwBUDTeGVqvVX3L2cKXg7hn57oRR4bmT3BJABZspump",
-    "name": "BILLIon",
-    "sol": -0.1994401689999989,
-    "spaet": false,
-    "symbol": "BILLI",
-    "t": 1796337091.7001703
-   },
-   {
-    "mint": "7R1n31RYC5AHDgEgmwUrDz7S5FF1qxXL3wT1KM1upump",
-    "spaet": true,
-    "t": 1796337227.052306
-   },
    {
     "mint": "hKDRZaUrKQrxyveGSteXNxt5TQjd16nmSiksmXvpump",
     "spaet": true,
@@ -1025,6 +1009,33 @@
     "mint": "57pQW4mwAAnXgnrXZTfog3hB4gWC41rPcR8yBNTepump",
     "spaet": true,
     "t": 1796340515.2010343
+   },
+   {
+    "dauer": 136.5003480911255,
+    "ersteller_verkauft": true,
+    "kaeufer": 129,
+    "mint": "Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump",
+    "name": "FIGHT",
+    "sol": 84.65532708199996,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796340643.28291
+   },
+   {
+    "mint": "ATuWye4upRvNBUmF5KM9CpMGrNKTgVbcXq8FeFHupump",
+    "spaet": true,
+    "t": 1796340693.1940374
+   },
+   {
+    "dauer": 62.59874963760376,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "3tRCCBRhYmzRFX7cZvuNkKRJAmsaibZuiisY4XPypump",
+    "name": "Shompoo",
+    "sol": 0.15617966300000002,
+    "spaet": false,
+    "symbol": "B",
+    "t": 1796340810.1802163
    }
   ],
   "uebersicht": 1796339616.2063105
