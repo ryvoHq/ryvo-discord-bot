@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2383,
+ "laeufe": 2384,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -799,12 +799,39 @@
     "mint": "E1bUaiHTwWB8znt2eYyUu7uUhxErT8dQgYDKH8R6pump",
     "spaet": true,
     "t": 1796277129.7358348
+   },
+   {
+    "dauer": 402.40970039367676,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "EJUf66CK5X5hT3xt7wKt75jbBZftsmvBFkZm79Ytpump",
+    "name": "ULTRAPAID",
+    "sol": 0.24990939799999984,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796277367.8834732
+   },
+   {
+    "mint": "9uCT6vjx7PiodiN3tbmMkX9P3ei44dWNpXox4EnFpump",
+    "spaet": true,
+    "t": 1796277421.5403075
+   },
+   {
+    "dauer": 1182.521659374237,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "5C84Akjcs7iGtsU5DmPDTa6kM5zs7JWxRmqwrXn4pump",
+    "name": "MANTHROPIC AI EVOLUTION",
+    "sol": 0.09161310399999988,
+    "spaet": false,
+    "symbol": "MNTHROPIC",
+    "t": 1796277439.7232618
    }
   ],
   "uebersicht": 1796274747.1318827
  },
  "momentum_sperre": {
-  "BTC": 1795791003.9843273,
+  "BTC": 1796277494.1718836,
   "ETH": 1796277195.9770486,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796275693.999865,
