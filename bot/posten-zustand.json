@@ -613,44 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2557,
+ "laeufe": 2558,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 114.20735454559326,
-    "ersteller_verkauft": true,
-    "kaeufer": 398,
-    "mint": "CJk3yRQmj8pRexM6r2nouTcEDAWw6hPKc48NaMNPpump",
-    "name": "cyberfinance",
-    "sol": 84.89592484899993,
-    "spaet": false,
-    "symbol": "CFI",
-    "t": 1796322096.4514365
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4o1vSsDkL6L3GBDkbe9AjhXeWA6Qzj8SxkLpQ3Tjpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796322112.579089
-   },
-   {
-    "dauer": 130.5218687057495,
-    "ersteller_verkauft": true,
-    "kaeufer": 554,
-    "mint": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
-    "name": "Post Quantum Badger",
-    "sol": 83.37120104899996,
-    "spaet": false,
-    "symbol": "PQB",
-    "t": 1796322178.5537393
-   },
    {
     "dauer": 5.189410924911499,
     "ersteller_verkauft": false,
@@ -1112,6 +1079,28 @@
     "mint": "HX5Hvvw8mGAdUrszXRzN6J7s4bLJ5r5gxog3fQR1x5jW",
     "spaet": true,
     "t": 1796325671.0267382
+   },
+   {
+    "dauer": 303.7913484573364,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "4hoQ8xvV7G2GWKRBa53vGptP67EeAgZrMBYf2mnApump",
+    "name": "I’ve lost my cat",
+    "sol": 0.0033713800000005796,
+    "spaet": false,
+    "symbol": "cat",
+    "t": 1796325754.0523334
+   },
+   {
+    "dauer": 149.3319549560547,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "BG9bQLBUMQESa4zyeCV1EFuUiLYoL6s3YdjEe4xDpump",
+    "name": "Quant Coin",
+    "sol": 0.32040958900000066,
+    "spaet": false,
+    "symbol": "QNT",
+    "t": 1796325853.9508245
    }
   ],
   "uebersicht": 1796324417.6525323
