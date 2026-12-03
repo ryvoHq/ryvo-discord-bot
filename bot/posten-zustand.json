@@ -613,56 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2560,
+ "laeufe": 2561,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796326581.4647667
+   1796326581.4647667,
+   1796326881.4761462
   ],
   "stunde": [
-   {
-    "dauer": 1360.008982181549,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "ABwfr4Fd2XqkXMWNeyiwdbfe7nisP7xz7CbAaFJnpump",
-    "name": "Post AI Encryption Bubble",
-    "sol": 0.061669442000000234,
-    "spaet": false,
-    "symbol": "PAIEBU",
-    "t": 1796323103.3970718
-   },
-   {
-    "mint": "6VFnHEDh633jfWPEEepTv99zixswZTE9A5qLTzsUpump",
-    "spaet": true,
-    "t": 1796323127.4945855
-   },
-   {
-    "dauer": 52.64123606681824,
-    "ersteller_verkauft": true,
-    "kaeufer": 58,
-    "mint": "HebxTj3ZBS38q9ynDAMwkSgYUysHXwZKeVRKHVqWpump",
-    "name": "forked bitcoin",
-    "sol": 85.005359148,
-    "spaet": false,
-    "symbol": "fbtc",
-    "t": 1796323250.229172
-   },
-   {
-    "dauer": 118.99809265136719,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "4zWdq5YkFRcjWT65m5b8TAWtFddHM5PeAFWYgNkgpump",
-    "name": "DOOM-INU",
-    "sol": 0.21407238099999948,
-    "spaet": false,
-    "symbol": "$$DINUU",
-    "t": 1796323263.909698
-   },
-   {
-    "mint": "EoLHh4foCrb2JnXj3zjGr4nQbeAbK4JTHpDuPCaTpump",
-    "spaet": true,
-    "t": 1796323274.1472905
-   },
    {
     "dauer": 68.17730784416199,
     "ersteller_verkauft": false,
@@ -1118,6 +1076,70 @@
     "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump",
     "spaet": true,
     "t": 1796326551.8227637
+   },
+   {
+    "mint": "8XUFaFRsLfS1zCGj2QkaSQoAAh8yZXEcEFUrcTAM4kUp",
+    "spaet": true,
+    "t": 1796326613.6558018
+   },
+   {
+    "dauer": 250.5085666179657,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "FsCZ23Kf1MQaDtdacL4JQf7RqMxyfD8SyYox11dYpump",
+    "name": "Doomed Yeti",
+    "sol": -0.6738761040000018,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1796326657.9171822
+   },
+   {
+    "mint": "32UmEQYzCUS9w2KuXPJDdkfY7U3a91nsjXJNzeFddMvb",
+    "spaet": true,
+    "t": 1796326684.9845712
+   },
+   {
+    "dauer": 188.7078742980957,
+    "ersteller_verkauft": true,
+    "kaeufer": 580,
+    "mint": "43sxuSFmr2q5Jbc59vEAb8ygcw28wKmqaFsvaE9Xpump",
+    "name": "its so fucking over",
+    "sol": 82.94251835099999,
+    "spaet": false,
+    "symbol": "ISFO",
+    "t": 1796326766.9655664
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "NDmv3NikXk2kbdBACezpDAwfrZJ5p9Vs2doDVcipump",
+    "name": "QRL",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796326824.5919623
+   },
+   {
+    "mint": "5tMKb4Pzd7QZp9pTasuH1xzQehrJgdgBuDB6U623pump",
+    "spaet": true,
+    "t": 1796326857.433767
+   },
+   {
+    "mint": "8Craxaw4fY6odTcRXtL1WVPFN8cPzEhGEKthqTMoDnBf",
+    "spaet": true,
+    "t": 1796326857.7662582
+   },
+   {
+    "dauer": 58.95204019546509,
+    "ersteller_verkauft": true,
+    "kaeufer": 107,
+    "mint": "3y6fPE5jWGbEo6GumixWL1MEZjSXmvzz8R6jnp3Cpump",
+    "name": "ANTI INU",
+    "sol": 85.04902129400003,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1796326869.373967
    }
   ],
   "uebersicht": 1796324417.6525323
