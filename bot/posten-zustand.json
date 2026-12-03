@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2533,
+ "laeufe": 2534,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,32 +622,6 @@
    1796318938.6627786
   ],
   "stunde": [
-   {
-    "mint": "6gaQvPQugvZyLTNe8fcvqz3jQK23v17hy21ymbwVCXac",
-    "spaet": true,
-    "t": 1796315380.3030517
-   },
-   {
-    "mint": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
-    "spaet": true,
-    "t": 1796315405.364994
-   },
-   {
-    "mint": "LJ43qcPswjAmXBRkuxBL6vbrDHAy4i55hXpr66gpump",
-    "spaet": true,
-    "t": 1796315595.0459728
-   },
-   {
-    "dauer": 78.09636402130127,
-    "ersteller_verkauft": false,
-    "kaeufer": 468,
-    "mint": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
-    "name": "Post Quantum Coin",
-    "sol": 85.05128062599982,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796315611.8682878
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1043,6 +1017,60 @@
     "spaet": false,
     "symbol": "hyper",
     "t": 1796318937.466311
+   },
+   {
+    "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+    "spaet": true,
+    "t": 1796318996.1534815
+   },
+   {
+    "dauer": 138.928964138031,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "4JZbsdSUcqN4PyL3jBWtvgvnXVFoXZvPGyuuz9Xkpump",
+    "name": "The Chosen",
+    "sol": 0.1795064750000003,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796319026.690575
+   },
+   {
+    "dauer": 148.4678349494934,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "22Q4TNDrnJqr7xfrepWTb2LsHEFXcXbKPC7kFk38pump",
+    "name": "Weird Cat",
+    "sol": 0.8508761330000002,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1796319085.4042475
+   },
+   {
+    "dauer": 21.562194108963013,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "DSe7xUF4RzB5nmpjL6CPMqEwuP5DNKHt79MnhB1tpump",
+    "name": "P=vagueP",
+    "sol": 85.005359108,
+    "spaet": false,
+    "symbol": "P=VAGUEP",
+    "t": 1796319120.6617067
+   },
+   {
+    "dauer": 216.30762434005737,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "6Q8RdrK8cMZ8YNnh5gZDq7v9uhAMVxXdrKhsQn9vpump",
+    "name": "QUANTUM BITCOIN",
+    "sol": 0.08418827500000009,
+    "spaet": false,
+    "symbol": "QBTC",
+    "t": 1796319121.6700687
+   },
+   {
+    "mint": "E9eKB2GqkkGHUPrRzjYuYTp8tfpASpTAJSdgJ6pipump",
+    "spaet": true,
+    "t": 1796319149.7596183
    }
   ],
   "uebersicht": 1796317032.3255315
