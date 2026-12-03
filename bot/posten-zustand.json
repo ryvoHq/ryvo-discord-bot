@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-02",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-02",
- "ebenen_krypto": "2026-12-02",
+ "ebenen_krypto": "2026-12-03",
  "ebenen_trad": "2026-12-02",
  "ezb_tag": "2026-12-02",
  "gesehen": [
@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2384,
+ "laeufe": 2385,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,16 +603,6 @@
    1796275047.106585
   ],
   "stunde": [
-   {
-    "mint": "7rMw6jzPJ8wQxea89oBvrSs4Xz8JBoJJkZu1e43kpump",
-    "spaet": true,
-    "t": 1796274026.5483742
-   },
-   {
-    "mint": "FSZ4b6GJ9teiK1UNHjCEVw2o8NKaoLMAJCD9JvEGpump",
-    "spaet": true,
-    "t": 1796274119.038204
-   },
    {
     "dauer": 415.2901701927185,
     "ersteller_verkauft": true,
@@ -826,6 +816,22 @@
     "spaet": false,
     "symbol": "MNTHROPIC",
     "t": 1796277439.7232618
+   },
+   {
+    "mint": "2XAziwm5nZRYd7bA38AARuYrR9RyHM9M1XJaSqPupump",
+    "spaet": true,
+    "t": 1796277586.323588
+   },
+   {
+    "dauer": 40.407246112823486,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "8yTNPBnyAtSiNjUnopDDrWQYUksUQBLQ9YaRYfkpump",
+    "name": "The Quantum Bear",
+    "sol": 85.005359072,
+    "spaet": false,
+    "symbol": "QTARD",
+    "t": 1796277712.9484782
    }
   ],
   "uebersicht": 1796274747.1318827
@@ -847,8 +853,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796094000000,
-   "zeit": 1796097790.1719975
+   "t": 1796274000000,
+   "zeit": 1796277789.9148242
   },
   "fvg:ETH": {
    "t": 1796248800000,
