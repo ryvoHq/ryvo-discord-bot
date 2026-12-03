@@ -595,35 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2470,
+ "laeufe": 2471,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796297998.1308088
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 310.9103469848633,
-    "ersteller_verkauft": false,
-    "kaeufer": 425,
-    "mint": "3AevkpxaGGe7nXQsaJveKwXChZ6LpitduTFp6RMopump",
-    "name": "Matthew Prunce",
-    "sol": 84.14102958099974,
-    "spaet": false,
-    "symbol": "PRUNCE",
-    "t": 1796297839.3992884
-   },
-   {
-    "dauer": 213.40648293495178,
-    "ersteller_verkauft": false,
-    "kaeufer": 181,
-    "mint": "CrZsrTxeCbeVwywVoDAF7wWJfGYkj9dvk3pjCgRcpump",
-    "name": "BuffettCoin",
-    "sol": 88.59025479800017,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796297997.6063795
-   },
    {
     "mint": "5Lhvi4fuTrERdbHZfjSeBpmMBmcj9yKmzQBa1aUMpump",
     "spaet": true,
@@ -692,6 +668,55 @@
     "spaet": false,
     "symbol": "wind",
     "t": 1796300680.958983
+   },
+   {
+    "dauer": 617.8208856582642,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "3Yuito3W2XhvWMhmvDw2KMTH7LoFT9F4Dbx2bEicpump",
+    "name": "Matthew Prunce",
+    "sol": 85.00535908500001,
+    "spaet": false,
+    "symbol": "PRUNCE",
+    "t": 1796301375.2573268
+   },
+   {
+    "mint": "HEW2zMfePdSg9n8rbHA92DzxAhuVqqBimx1Q5Zdepump",
+    "spaet": true,
+    "t": 1796301376.024737
+   },
+   {
+    "dauer": 188.86458253860474,
+    "ersteller_verkauft": true,
+    "kaeufer": 170,
+    "mint": "iaJQNJwSQfYp7baqmuHzh7HHDCk4Fyo6uE59x7Tpump",
+    "name": "Hehe Cat",
+    "sol": 85.005359164,
+    "spaet": false,
+    "symbol": "HEHE",
+    "t": 1796301397.3255167
+   },
+   {
+    "dauer": 181.8102765083313,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "FA4YsN2ZJ24AQ6GRyq5C3ypPAqxs46NV4Qxc7FCWpump",
+    "name": "up",
+    "sol": 0.31789150899999935,
+    "spaet": false,
+    "symbol": "E",
+    "t": 1796301449.926408
+   },
+   {
+    "dauer": 80.69658732414246,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "2pdrydTTKiR6PYNEzs9MpKjzhRB7x6q5mNfYUCS6pump",
+    "name": "GOLD EGG",
+    "sol": 0.265168523,
+    "spaet": false,
+    "symbol": "GOLD",
+    "t": 1796301525.0757816
    }
   ],
   "uebersicht": 1796301346.8946846
