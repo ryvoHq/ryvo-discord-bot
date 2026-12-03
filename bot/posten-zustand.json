@@ -595,38 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2389,
+ "laeufe": 2390,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 69.82638430595398,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "7idF5vpyhW8woYxLFWWkXvKf386vzBZf99DnwFp6pump",
-    "name": "Post-Quantum Cat",
-    "sol": 85.00535907000001,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796275257.2280338
-   },
-   {
-    "dauer": 2315.9801771640778,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "AsAhBFHHTeMHxAqAgBsvT9WoTXRpZhe4RsL8Xqavpump",
-    "name": "Post-Quantum Warren ",
-    "sol": -0.2934488220000003,
-    "spaet": false,
-    "symbol": "$PQW",
-    "t": 1796275307.9348395
-   },
-   {
-    "mint": "7j2U6CRPMCPPVQShsS1mVb1RQbc82g9fKNtVg6cLpump",
-    "spaet": true,
-    "t": 1796275410.550223
-   },
    {
     "mint": "HGRpb89w7fgEqV9SToqgrf1PMGLcbegrfrBuLCVxpump",
     "spaet": true,
@@ -817,6 +790,49 @@
     "mint": "H7pAW8asqGrFJww5eKkLTKp7zLrtZ4jvpKzkkfwDpump",
     "spaet": true,
     "t": 1796278741.204557
+   },
+   {
+    "dauer": 60.254379987716675,
+    "ersteller_verkauft": false,
+    "kaeufer": 220,
+    "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump",
+    "name": "SAFE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SAFE",
+    "t": 1796278784.842367
+   },
+   {
+    "mint": "4HjXhUuPMBfVBiBVa2Akm93xWk4X1qFwsq3DnYcnpump",
+    "spaet": true,
+    "t": 1796278922.8226001
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ddptD8pPNwea8sv1CBBESfWNG8wHE4EYLUFsQcgpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796278936.2818012
+   },
+   {
+    "dauer": 140.35180830955505,
+    "ersteller_verkauft": false,
+    "kaeufer": 405,
+    "mint": "BP83s6MzfcnkYuHABkKFi8pNPkcM1W6cbz8Mdftjpump",
+    "name": "ur btc is safe",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SAFE",
+    "t": 1796278983.9181983
+   },
+   {
+    "mint": "8eH4wZUbpL2gaS7pcwaeC7q85okTtX3Q6mmNghDjpump",
+    "spaet": true,
+    "t": 1796279042.7971568
    }
   ],
   "uebersicht": 1796278390.1478682
