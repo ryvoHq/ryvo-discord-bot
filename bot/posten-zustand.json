@@ -595,29 +595,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2457,
+ "laeufe": 2458,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796294906.0538108
+   1796294906.0538108,
+   1796297998.1308088
   ],
   "stunde": [
-   {
-    "mint": "G6RN17FgVfxkfF2sqFdb1zPwagJwg3vRVmKZMbw9pump",
-    "spaet": true,
-    "t": 1796294147.5741005
-   },
-   {
-    "dauer": 170.31721258163452,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "HFrzbGQoAPPrWoi8G9uypAGo2zGayEwW7fPbeyvzpump",
-    "name": "WRAPPED GTA",
-    "sol": 0.16392811199999996,
-    "spaet": false,
-    "symbol": "WRAPPED",
-    "t": 1796294370.0291798
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -755,6 +740,39 @@
     "mint": "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump",
     "spaet": true,
     "t": 1796297636.3003767
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "pN9hp23yNW5vBG9pvKe8mA2iKbd9gvCDb3STX5Upump",
+    "name": "Quantus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796297737.1772342
+   },
+   {
+    "dauer": 310.9103469848633,
+    "ersteller_verkauft": false,
+    "kaeufer": 425,
+    "mint": "3AevkpxaGGe7nXQsaJveKwXChZ6LpitduTFp6RMopump",
+    "name": "Matthew Prunce",
+    "sol": 84.14102958099974,
+    "spaet": false,
+    "symbol": "PRUNCE",
+    "t": 1796297839.3992884
+   },
+   {
+    "dauer": 213.40648293495178,
+    "ersteller_verkauft": false,
+    "kaeufer": 181,
+    "mint": "CrZsrTxeCbeVwywVoDAF7wWJfGYkj9dvk3pjCgRcpump",
+    "name": "BuffettCoin",
+    "sol": 88.59025479800017,
+    "spaet": false,
+    "symbol": "BUFFETT",
+    "t": 1796297997.6063795
    }
   ],
   "uebersicht": 1796297697.985811
