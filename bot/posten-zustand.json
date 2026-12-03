@@ -613,12 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2584,
+ "laeufe": 2585,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796330224.2833953,
-   1796331179.0690134
+   1796331179.0690134,
+   1796333578.8369668,
+   1796333578.8369668
   ],
   "stunde": [
    {
@@ -1038,6 +1040,39 @@
     "spaet": false,
     "symbol": "style ",
     "t": 1796333208.2799172
+   },
+   {
+    "dauer": 191.74088406562805,
+    "ersteller_verkauft": true,
+    "kaeufer": 397,
+    "mint": "8WHYVoMWM1j7Wqtw9AhPT3PWHmig2afiQojgzA64pump",
+    "name": "Universal High Income",
+    "sol": 83.9702358030001,
+    "spaet": false,
+    "symbol": "UHI",
+    "t": 1796333285.4929721
+   },
+   {
+    "dauer": 882.0522263050079,
+    "ersteller_verkauft": true,
+    "kaeufer": 552,
+    "mint": "dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump",
+    "name": "OP_CAT",
+    "sol": 68.25337850799978,
+    "spaet": false,
+    "symbol": "OP_CAT",
+    "t": 1796333412.2021294
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "CNRD33xkgBQYZe6ngWciBUM2AkrBstsQKFDKcXyTpump",
+    "name": "Quantum Compute",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796333550.9292018
    }
   ],
   "uebersicht": 1796332078.9056203
