@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2333,
+ "laeufe": 2334,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,33 +603,6 @@
    1796260101.2985203
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump",
-    "name": "PROJECT VIDA",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VIDA",
-    "t": 1796257807.1478708
-   },
-   {
-    "mint": "4z2EUb8MRicgS98rKtoq2ojm72kSx4UMyzGXSFfApump",
-    "spaet": true,
-    "t": 1796257946.8267221
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "C4Fn96tU4eZbCEUtu7mf25FHN3QwP4b4RrGxnTeppump",
-    "name": "Oil Trust Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "OTF",
-    "t": 1796258027.3861136
-   },
    {
     "dauer": 57.14938426017761,
     "ersteller_verkauft": false,
@@ -1020,6 +993,61 @@
     "spaet": false,
     "symbol": "WRAPPED",
     "t": 1796261293.4985688
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+    "name": "Santa Claudia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "S-CLAUDIA",
+    "t": 1796261396.663975
+   },
+   {
+    "dauer": 19.293315172195435,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "68zLjjyJVU4S1t1BhmpbBcXPqBXSygTH8inxi53rpump",
+    "name": "ULTRAPAID",
+    "sol": 35.040559386,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796261411.8534095
+   },
+   {
+    "dauer": 66.58943915367126,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "DPTXYScVSKKAMpEJuVJLTmqAJBEMNEtbmEAPGX3Hpump",
+    "name": "green cat",
+    "sol": 0.13080120400000017,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1796261456.0734205
+   },
+   {
+    "dauer": 69.66057324409485,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "9CtNUAnAwfhyjXhAwAu2vpQNxwJEjCYWsByAuZtbpump",
+    "name": "doggyDoge",
+    "sol": 38.769940102,
+    "spaet": false,
+    "symbol": "DOGGY",
+    "t": 1796261502.2831964
+   },
+   {
+    "dauer": 74.44565868377686,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "G8t7ifXKCrXLCakZgFr5Tu7U8WGK5pwq5MWtz1tdpump",
+    "name": "AURACOIN",
+    "sol": 0.4749293470000003,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796261602.5520122
    }
   ],
   "uebersicht": 1796259202.058332
