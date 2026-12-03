@@ -613,16 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2511,
+ "laeufe": 2512,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "CJtPxGGkaeSVG6mviuvVoQWr4gcw5LdCuUQk3p6mpump",
-    "spaet": true,
-    "t": 1796309173.0823941
-   },
    {
     "mint": "7ZWzD6aj6E3qd8gzaRo3Rhgz91ZpYHpTVmD2CuWDpump",
     "spaet": true,
@@ -830,6 +825,55 @@
     "mint": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
     "spaet": true,
     "t": 1796312299.6882603
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C6YL8zED8Wf6vZyJ39sdpkPRerKQ56jBpwZdXrepump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796312764.131579
+   },
+   {
+    "dauer": 202.95459461212158,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "58VojwJBbEbeSZEqZefeZMv22zJ8dAmSbGvVZyypump",
+    "name": "LIBERTAD",
+    "sol": 0.24511868300000003,
+    "spaet": false,
+    "symbol": "FREE",
+    "t": 1796312812.6031153
+   },
+   {
+    "dauer": 368.9248242378235,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "E7MBrvxJMwCLPvGQRC7Qyczyhz47p5eAnwxfk1HDpump",
+    "name": "attention",
+    "sol": 0.5634950999999998,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1796312847.1190124
+   },
+   {
+    "mint": "DntqeG7qAVTb2UV8574vCGEZG1urSpxzzbNPrAC5pump",
+    "spaet": true,
+    "t": 1796312889.5506785
+   },
+   {
+    "dauer": 115.07208633422852,
+    "ersteller_verkauft": false,
+    "kaeufer": 61,
+    "mint": "Avm7CYonnRu6Tzy5mtTuMtyaPyr4yCADVdwYYeFXpump",
+    "name": "PQC Panic",
+    "sol": 85.005359227,
+    "spaet": false,
+    "symbol": "PQC Panic",
+    "t": 1796312910.7089257
    }
   ],
   "uebersicht": 1796308707.8611436
