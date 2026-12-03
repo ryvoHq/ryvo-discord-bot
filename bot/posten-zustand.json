@@ -595,24 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2414,
+ "laeufe": 2415,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "dauer": 110.88354992866516,
-    "ersteller_verkauft": false,
-    "kaeufer": 150,
-    "mint": "8uZ1W1pMjWs9nBK8dqkHCSHpwj8xBNpg2HHSf2tipump",
-    "name": "Warren Currency",
-    "sol": 84.75015258400002,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796282404.0125988
-   },
    {
     "mint": "DFvQ4M4c4oeGRTh8qymUoRhWtR9Vor7CL6HfWXcepump",
     "spaet": true,
@@ -844,9 +833,20 @@
     "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump",
     "spaet": true,
     "t": 1796285505.9794297
+   },
+   {
+    "dauer": 182.9197132587433,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "82UAvSyKnLyg9qpgDqGbRr8nanumPC9DxHqhVhpUpump",
+    "name": "34percent",
+    "sol": 0.71619255,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1796285896.713936
    }
   ],
-  "uebersicht": 1796282410.6058526
+  "uebersicht": 1796286080.0790255
  },
  "momentum_sperre": {
   "BTC": 1796277494.1718836,
