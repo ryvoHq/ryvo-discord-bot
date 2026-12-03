@@ -613,19 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2532,
+ "laeufe": 2533,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796316732.2207427,
-   1796317332.7706437
+   1796317332.7706437,
+   1796318938.6627786
   ],
   "stunde": [
-   {
-    "mint": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
-    "spaet": true,
-    "t": 1796315308.4372127
-   },
    {
     "mint": "6gaQvPQugvZyLTNe8fcvqz3jQK23v17hy21ymbwVCXac",
     "spaet": true,
@@ -992,6 +988,61 @@
     "mint": "9scbCcwvm857hmwYWunfq35iiCdyo5F5s4PzcMJnpump",
     "spaet": true,
     "t": 1796318610.1323793
+   },
+   {
+    "dauer": 277.42574095726013,
+    "ersteller_verkauft": true,
+    "kaeufer": 517,
+    "mint": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+    "name": "Quantum Boar",
+    "sol": 85.05623229299994,
+    "spaet": false,
+    "symbol": "QBOAR",
+    "t": 1796318646.949267
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DGA1N9HyXF2EtQcAJhSvJBXS69LihF4kzTnQp3Spump",
+    "name": "QRL",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796318663.368904
+   },
+   {
+    "dauer": 169.6980381011963,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "43nsLHrzHV2NHiVDLMb4b9PRj1X3w1SYk5XjvJ4Mpump",
+    "name": "PORKI",
+    "sol": 0.12853148299999995,
+    "spaet": false,
+    "symbol": "PORKI",
+    "t": 1796318687.8736136
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "1ZQ89G6fTudeEjVRyaqrxExZHiCpxs1LhqRHytypump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796318872.812182
+   },
+   {
+    "dauer": 181.37919163703918,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "DtkLqPhfXXucjoW1Y4nnKwUrRWmE2ar5BUmQ14iCpump",
+    "name": "btc hyper",
+    "sol": 1.1290908619999998,
+    "spaet": false,
+    "symbol": "hyper",
+    "t": 1796318937.466311
    }
   ],
   "uebersicht": 1796317032.3255315
