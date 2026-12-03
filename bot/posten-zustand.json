@@ -613,27 +613,16 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2485,
+ "laeufe": 2486,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796302246.7365987,
    1796302848.9175975,
    1796304426.7165673,
-   1796305026.8048725
+   1796305026.8048725,
+   1796305926.6071792
   ],
   "stunde": [
-   {
-    "dauer": 899.9250395298004,
-    "ersteller_verkauft": true,
-    "kaeufer": 400,
-    "mint": "Ajhbfwj3NPbkANJV5JxYV5pP1R4GQyyC3jFkuC26pump",
-    "name": "winternitz.fun",
-    "sol": 82.763587023,
-    "spaet": false,
-    "symbol": "WOTS",
-    "t": 1796302189.0022056
-   },
    {
     "dauer": 222.00003910064697,
     "ersteller_verkauft": false,
@@ -970,17 +959,44 @@
     "mint": "e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump",
     "spaet": true,
     "t": 1796305434.1015594
+   },
+   {
+    "dauer": 191.05679178237915,
+    "ersteller_verkauft": true,
+    "kaeufer": 258,
+    "mint": "EWGqAdHAgvvqFKt7htMzxAPdm9pqt3xW4rympYMYpump",
+    "name": "qOMPUTE",
+    "sol": 85.0053599239999,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796305752.8502395
+   },
+   {
+    "mint": "2id3mBNREdAkwQwGQvZSddmk8bFmL7F2z7ENpBnapump",
+    "spaet": true,
+    "t": 1796305802.5474937
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7939mjn4fGSuDKpAyBaQ3213AJVtwFfH1GBqbhvpump",
+    "name": "Quantum Intelligence",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796305840.5928664
    }
   ],
   "uebersicht": 1796305026.8048725
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
-  "ETH": 1796291569.0270784,
+  "ETH": 1796305934.3965669,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796299803.2863827,
   "MOODENG": 1795682429.2791297,
-  "SOL": 1796291569.0270784,
+  "SOL": 1796305934.3965669,
   "TRUMP": 1796136869.7508736,
   "XRP": 1796291870.1833959,
   "xyz:CL": 1796136869.7508736,
