@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2503,
+ "laeufe": 2504,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,32 +621,6 @@
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "mint": "5LoanuyfQC3mwGHdh7a1tgdWY94gopeGJMW7iabfpump",
-    "spaet": true,
-    "t": 1796306970.3049898
-   },
-   {
-    "dauer": 0.00034356117248535156,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "BP21gtAsoM6j4iHpZDfRbLHfaC6ZRiTkoe9oGDnhpump",
-    "name": "Bloop Pocket",
-    "sol": 85.00535907,
-    "spaet": false,
-    "symbol": "BLOOPPKT",
-    "t": 1796307008.9762888
-   },
-   {
-    "mint": "SPALPYdDrU6uRiNvMksvUcfRnjfVJQ6NdyM1Ab2pump",
-    "spaet": true,
-    "t": 1796307114.567662
-   },
-   {
-    "mint": "9SdE8MY3wkjP4rpRAVUsNhXrJtcHGNuf6xgb3FDBpump",
-    "spaet": true,
-    "t": 1796307135.782458
-   },
    {
     "mint": "Dp5pWVkEFjDy6fAiR4jd1heYVCcYvKZHbXzQqYGteLDh",
     "spaet": true,
@@ -862,6 +836,33 @@
     "spaet": false,
     "symbol": "Sol",
     "t": 1796310520.4042401
+   },
+   {
+    "dauer": 672.548454284668,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Ejs9VmJ4kbVkq3QXhCbw6jMRA26LNTfacGw9agUBpump",
+    "name": "baby mario",
+    "sol": 0.06764171799999982,
+    "spaet": false,
+    "symbol": "bab",
+    "t": 1796310550.3640702
+   },
+   {
+    "dauer": 0.0036063194274902344,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+    "name": "LMEOW",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LMEOW",
+    "t": 1796310593.6621454
+   },
+   {
+    "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+    "spaet": true,
+    "t": 1796310704.1813824
    }
   ],
   "uebersicht": 1796308707.8611436
