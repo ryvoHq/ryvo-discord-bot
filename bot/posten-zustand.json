@@ -613,40 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2572,
+ "laeufe": 2573,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796326581.4647667,
-   1796326881.4761462
+   1796326881.4761462,
+   1796330224.2833953
   ],
   "stunde": [
-   {
-    "mint": "4Vh5TfJfJvP8xRG6WLR4bbLupKbP1T7aQDzgbHofpump",
-    "spaet": true,
-    "t": 1796326390.1197288
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2s8Yie3DZgeH568DH8MHmN3Uo99UfzJ5GYpqdqpmpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796326453.423679
-   },
-   {
-    "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump",
-    "spaet": true,
-    "t": 1796326551.8227637
-   },
-   {
-    "mint": "8XUFaFRsLfS1zCGj2QkaSQoAAh8yZXEcEFUrcTAM4kUp",
-    "spaet": true,
-    "t": 1796326613.6558018
-   },
    {
     "dauer": 250.5085666179657,
     "ersteller_verkauft": false,
@@ -1141,6 +1115,39 @@
     "spaet": false,
     "symbol": "GOLD",
     "t": 1796329666.2727726
+   },
+   {
+    "dauer": 108.04507637023926,
+    "ersteller_verkauft": false,
+    "kaeufer": 117,
+    "mint": "8GG8S9iVQtjSzTjzNNjq72pKwTkfj19swVf7AiNHpump",
+    "name": "QuantumPad",
+    "sol": 84.4849040840001,
+    "spaet": false,
+    "symbol": "QPAD",
+    "t": 1796329999.466797
+   },
+   {
+    "dauer": 293.6961917877197,
+    "ersteller_verkauft": false,
+    "kaeufer": 326,
+    "mint": "H35ujzaARhttp2Q7XkLyrKLqMwmzyH8sCmMUr2p4pump",
+    "name": "Wall Street Beats",
+    "sol": 83.54037380199993,
+    "spaet": false,
+    "symbol": "WSB",
+    "t": 1796330095.8250039
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8mB5a5SiDTytfwzhYvp9MmZF5awDgeSpvUBHXmUxpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796330205.1321476
    }
   ],
   "uebersicht": 1796328424.6327336
