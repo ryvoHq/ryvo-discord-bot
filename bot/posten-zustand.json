@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2505,
+ "laeufe": 2506,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,11 +621,6 @@
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "mint": "AMqgMvNRuZU8GKAeA1dBXs5UMdcT9cagySXdeN7xKxYq",
-    "spaet": true,
-    "t": 1796307737.5107508
-   },
    {
     "mint": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
     "spaet": true,
@@ -885,6 +880,17 @@
     "mint": "9JPjnCTbw8uGkdLXU6qzEjYgvMw6rRnfgFWVvmpUpump",
     "spaet": true,
     "t": 1796311119.4645836
+   },
+   {
+    "dauer": 0.005345344543457031,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CkGwPU7GdkbVGBEHnPGGSD9Kt1eZS3BQtHYzewDspump",
+    "name": "Quantum Language Model",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "QLM",
+    "t": 1796311262.6761363
    }
   ],
   "uebersicht": 1796308707.8611436
