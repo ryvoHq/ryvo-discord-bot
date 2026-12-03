@@ -595,43 +595,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2377,
+ "laeufe": 2378,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796272006.8017817,
    1796272306.6621227,
    1796274447.1906788,
    1796275047.106585
   ],
   "stunde": [
-   {
-    "dauer": 456.3400616645813,
-    "ersteller_verkauft": false,
-    "kaeufer": 555,
-    "mint": "v6kY2sHhkcZXqBQupcUzSicwULudyx8EWAJgrbfpump",
-    "name": "PoWHcoin",
-    "sol": 88.1934002249998,
-    "spaet": false,
-    "symbol": "PoWH",
-    "t": 1796271843.8600292
-   },
-   {
-    "mint": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
-    "spaet": true,
-    "t": 1796272004.042733
-   },
-   {
-    "dauer": 1735.2510557174683,
-    "ersteller_verkauft": false,
-    "kaeufer": 511,
-    "mint": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
-    "name": "Post-Quantum Cat",
-    "sol": 65.00551513799964,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796272048.3567455
-   },
    {
     "mint": "H3fPNn6WR8bhuWiokbPvmgh9ksBEJ6xK7XTH28zWpump",
     "spaet": true,
@@ -769,6 +741,16 @@
     "spaet": false,
     "symbol": "$PQW",
     "t": 1796275307.9348395
+   },
+   {
+    "mint": "7j2U6CRPMCPPVQShsS1mVb1RQbc82g9fKNtVg6cLpump",
+    "spaet": true,
+    "t": 1796275410.550223
+   },
+   {
+    "mint": "HGRpb89w7fgEqV9SToqgrf1PMGLcbegrfrBuLCVxpump",
+    "spaet": true,
+    "t": 1796275469.3195179
    }
   ],
   "uebersicht": 1796274747.1318827
@@ -777,7 +759,7 @@
   "BTC": 1795791003.9843273,
   "ETH": 1795791003.9843273,
   "FARTCOIN": 1795904017.6188014,
-  "HYPE": 1796133823.8886983,
+  "HYPE": 1796275693.999865,
   "MOODENG": 1795682429.2791297,
   "SOL": 1795791003.9843273,
   "TRUMP": 1796136869.7508736,
