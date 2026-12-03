@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2354,
+ "laeufe": 2355,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,39 +604,6 @@
    1796265283.7190602
   ],
   "stunde": [
-   {
-    "dauer": 283.646680355072,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "CPTeikCe1CYpP5rwFzVV4FucnmcQtjVMwvzz31kDpump",
-    "name": "Chaotic Rocket",
-    "sol": 0.11004040100000015,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796263658.7565916
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "4pNjsVSvhyF6SPHj8zCdg7Mv4JdtRNBfxD9vCNEUpump",
-    "name": "Grokia",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKIA",
-    "t": 1796263729.9083295
-   },
-   {
-    "dauer": 556.1583271026611,
-    "ersteller_verkauft": true,
-    "kaeufer": 474,
-    "mint": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
-    "name": "moss",
-    "sol": 85.00536113199988,
-    "spaet": false,
-    "symbol": "moss",
-    "t": 1796263825.1866755
-   },
    {
     "mint": "ZV3Z1UnzL865X85MHo9tQP9cGVrRc9mR55noEycpump",
     "spaet": true,
@@ -793,9 +760,31 @@
     "mint": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
     "spaet": true,
     "t": 1796267028.5378792
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "egBccymGhMrDYD3aEWzU8w85Lh9HzHn5KyntNDLpump",
+    "name": "TERMINUSCOIN",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TERMINUS",
+    "t": 1796267365.2355952
+   },
+   {
+    "dauer": 68.75557065010071,
+    "ersteller_verkauft": false,
+    "kaeufer": 113,
+    "mint": "H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump",
+    "name": "Find My Audio Twin (Official)",
+    "sol": 84.97602596199992,
+    "spaet": false,
+    "symbol": "AUDIOTWIN",
+    "t": 1796267376.5200586
    }
   ],
-  "uebersicht": 1796262844.5378723
+  "uebersicht": 1796267460.228764
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
