@@ -595,23 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2386,
+ "laeufe": 2387,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796275047.106585
   ],
   "stunde": [
-   {
-    "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
-    "spaet": true,
-    "t": 1796274511.5835705
-   },
-   {
-    "mint": "2DXt8RSur2a6VrC2519SKux2S2ACoS2WkNZUW5f9pump",
-    "spaet": true,
-    "t": 1796274514.1123743
-   },
    {
     "dauer": 238.020272731781,
     "ersteller_verkauft": true,
@@ -820,9 +810,20 @@
     "spaet": false,
     "symbol": "BUFFETT",
     "t": 1796277999.182984
+   },
+   {
+    "dauer": 37.151968240737915,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump",
+    "name": "Quantum Language Model",
+    "sol": 85.00636958099999,
+    "spaet": false,
+    "symbol": "QLM",
+    "t": 1796278376.1494715
    }
   ],
-  "uebersicht": 1796274747.1318827
+  "uebersicht": 1796278390.1478682
  },
  "momentum_sperre": {
   "BTC": 1796277494.1718836,
