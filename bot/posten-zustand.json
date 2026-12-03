@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2502,
+ "laeufe": 2503,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,17 +621,6 @@
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "dauer": 254.4843647480011,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "45Pce84GiCoiuQrJr1SQuMDX8RHCw56VZ1SxbZgrpump",
-    "name": "FSP🚀",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "$FSP🚀",
-    "t": 1796306871.9906704
-   },
    {
     "mint": "5LoanuyfQC3mwGHdh7a1tgdWY94gopeGJMW7iabfpump",
     "spaet": true,
@@ -846,6 +835,33 @@
     "mint": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
     "spaet": true,
     "t": 1796310154.7965693
+   },
+   {
+    "mint": "BwdnFUTwy99FNBu7eict6efBsBjsdGB5ADR6J518pump",
+    "spaet": true,
+    "t": 1796310382.6611862
+   },
+   {
+    "dauer": 0.0069370269775390625,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "2ELCpXVaAegyEDwvG4Kk5272mJz9QMVzNL569JUXpump",
+    "name": "Rep. Nutmeg",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "NUTMEG",
+    "t": 1796310430.894008
+   },
+   {
+    "dauer": 227.01107716560364,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "5c4BJZ5KfzYb14TkWZ223xqUvE98sBbFQqCqd7Napump",
+    "name": " the stoned bluey",
+    "sol": 0.5402040549999999,
+    "spaet": false,
+    "symbol": "Sol",
+    "t": 1796310520.4042401
    }
   ],
   "uebersicht": 1796308707.8611436
@@ -871,8 +887,8 @@
    "zeit": 1796295805.6552804
   },
   "fvg:ETH": {
-   "t": 1796292000000,
-   "zeit": 1796296105.3532505
+   "t": 1796306400000,
+   "zeit": 1796310547.4168684
   },
   "fvg:SOL": {
    "t": 1796306400000,
