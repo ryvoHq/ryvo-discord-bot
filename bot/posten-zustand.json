@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2608,
+ "laeufe": 2609,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,50 +622,6 @@
    1796339315.3848033
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6ZyUWJmaQFAgg2RBFg1UHnSwLeY9VyvAtNgsEJixpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796336713.6276789
-   },
-   {
-    "dauer": 143.42889094352722,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "3vRyfNUWrgMcsLsam8wPY22jE8y9TUxgwhw2R3MZpump",
-    "name": "MUHFUKA",
-    "sol": 0.25823238999999987,
-    "spaet": false,
-    "symbol": "MUHFUKA",
-    "t": 1796336731.7250612
-   },
-   {
-    "dauer": 140.76495838165283,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "yCjGAS8Q4erFZ4pygho2vi5r459y2u865oEDzAFpump",
-    "name": "chartup",
-    "sol": 0.6488130300000006,
-    "spaet": false,
-    "symbol": "chartup",
-    "t": 1796336777.9505837
-   },
-   {
-    "dauer": 141.50644707679749,
-    "ersteller_verkauft": true,
-    "kaeufer": 806,
-    "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump",
-    "name": "Post Quantum Launch",
-    "sol": 103.27098560499996,
-    "spaet": false,
-    "symbol": "PQL",
-    "t": 1796336843.06736
-   },
    {
     "dauer": 248.80677199363708,
     "ersteller_verkauft": false,
@@ -1053,6 +1009,22 @@
     "mint": "ExZq3iH1FvBc7q2yEyWBYUdSnjwn8LZbzk3T8RZopump",
     "spaet": true,
     "t": 1796340058.8763828
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "gDgXKDajdjSvuAUiGL7SkhHNvy3bPyNsq6Tnjbtpump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1796340464.9472876
+   },
+   {
+    "mint": "57pQW4mwAAnXgnrXZTfog3hB4gWC41rPcR8yBNTepump",
+    "spaet": true,
+    "t": 1796340515.2010343
    }
   ],
   "uebersicht": 1796339616.2063105
