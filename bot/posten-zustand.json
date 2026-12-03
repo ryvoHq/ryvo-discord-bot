@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2352,
+ "laeufe": 2353,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -805,6 +805,11 @@
     "spaet": false,
     "symbol": "$ANT-G",
     "t": 1796266547.986661
+   },
+   {
+    "mint": "AZHrS5nRFJSqB2GgWirEnswpMzHGYXpgPap91ZKXpump",
+    "spaet": true,
+    "t": 1796266648.9907582
    }
   ],
   "uebersicht": 1796262844.5378723
@@ -842,12 +847,12 @@
    "zeit": 1796259800.7247837
   },
   "fvg:xyz:SP500": {
-   "t": 1796029200000,
-   "zeit": 1796032832.9614367
+   "t": 1796263200000,
+   "zeit": 1796266859.2989812
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796180400000,
-   "zeit": 1796184081.8794591
+   "t": 1796263200000,
+   "zeit": 1796266859.2989812
   },
   "smt:BTC:ETH": {
    "t": 1796220000000,
