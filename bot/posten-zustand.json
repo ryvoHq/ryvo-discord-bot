@@ -595,18 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2365,
+ "laeufe": 2366,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796270207.243192
   ],
   "stunde": [
-   {
-    "mint": "AZHrS5nRFJSqB2GgWirEnswpMzHGYXpgPap91ZKXpump",
-    "spaet": true,
-    "t": 1796266648.9907582
-   },
    {
     "mint": "97dH74duTXDVpnYw9kwXgz89FsFPqF2sXqpD98Aupump",
     "spaet": true,
@@ -811,6 +806,17 @@
     "spaet": false,
     "symbol": "RSI",
     "t": 1796270179.1925018
+   },
+   {
+    "dauer": 166.7802436351776,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "7egyukcVxEJCNMfwEnma9ZdQgtpdaEaYpKUHJNRmpump",
+    "name": "cinnamon roll",
+    "sol": 1.0890080139999991,
+    "spaet": false,
+    "symbol": "CNMRL",
+    "t": 1796270233.312775
    }
   ],
   "uebersicht": 1796267460.228764
@@ -860,8 +866,8 @@
    "zeit": 1796223872.13736
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796216400000,
-   "zeit": 1796220205.43083
+   "t": 1796266800000,
+   "zeit": 1796270506.102322
   }
  },
  "status_nachricht": "1575110333385801839",
