@@ -595,25 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2440,
+ "laeufe": 2441,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796289721.7371848,
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "dauer": 189.11656785011292,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "5Li8YxLF4dnTrQd1bHpysBP1pq2mFtHD4kgYuvoppump",
-    "name": "December Intern",
-    "sol": 0.27534913600000005,
-    "spaet": false,
-    "symbol": "DECINTERN",
-    "t": 1796289753.3595219
-   },
    {
     "dauer": 455.8556454181671,
     "ersteller_verkauft": true,
@@ -858,9 +846,25 @@
     "mint": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
     "spaet": true,
     "t": 1796292975.6825662
+   },
+   {
+    "dauer": 573.8433532714844,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "2gE59i1ZGsC3BaLLJxuhE23Dh5UKSVitKkqiiHMCpump",
+    "name": "FAT-CAT",
+    "sol": 0.13392741300000002,
+    "spaet": false,
+    "symbol": "FCAT",
+    "t": 1796293099.3167994
+   },
+   {
+    "mint": "6EKKJHUpWLDbwKXpVB6UR9oE772nNSBPKs8DSF9spump",
+    "spaet": true,
+    "t": 1796293249.0077422
    }
   ],
-  "uebersicht": 1796289721.7371848
+  "uebersicht": 1796293364.6484141
  },
  "momentum_sperre": {
   "BTC": 1796290972.3400242,
