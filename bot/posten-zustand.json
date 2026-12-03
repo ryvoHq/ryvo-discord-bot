@@ -595,29 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2408,
+ "laeufe": 2409,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "mint": "7vfbQc4xTW1wgz2bVAz8GZYpdicmGWiaWiaR3PVbpump",
-    "spaet": true,
-    "t": 1796280790.6773007
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Gqh43fjFihSNqXiP6okU7Z6HgQSJfV8dtTrj7mEWpump",
-    "name": "USOI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOI",
-    "t": 1796280809.470402
-   },
    {
     "dauer": 258.3013560771942,
     "ersteller_verkauft": false,
@@ -824,6 +808,44 @@
     "spaet": false,
     "symbol": "Missiletoe",
     "t": 1796284176.604799
+   },
+   {
+    "dauer": 156.24664068222046,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "6fbi7jhLsvw9oUT2VbC2rqHxnZ1HqCWdjg5HcF6Zpump",
+    "name": "Doomed Rocket",
+    "sol": 0.25828624799999994,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1796284255.2988367
+   },
+   {
+    "dauer": 240.1065649986267,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "4vecgNC4xM251Tnspu2ZLMb7i2bTiNAGR87X3h6Lpump",
+    "name": "laptop",
+    "sol": 0.18281603900000024,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1796284370.5035322
+   },
+   {
+    "dauer": 119.28765845298767,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "8GdmzEmWtTPYXjuNDjMMptJUPx2UjgZQghCtEaPipump",
+    "name": "Quantumglow⁠ Inu",
+    "sol": 2.497399817,
+    "spaet": false,
+    "symbol": "qINU",
+    "t": 1796284388.8667128
+   },
+   {
+    "mint": "5gi6mwCaBbvADsurpZi133ivnEf92JuP7TXY8cC5Lmsu",
+    "spaet": true,
+    "t": 1796284428.7147467
    }
   ],
   "uebersicht": 1796282410.6058526
