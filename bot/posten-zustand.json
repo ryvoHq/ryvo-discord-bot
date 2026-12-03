@@ -613,54 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2604,
+ "laeufe": 2605,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796335966.911439,
    1796337815.3438358,
    1796338715.6814792,
    1796339315.3848033
   ],
   "stunde": [
-   {
-    "dauer": 43.9100296497345,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "CprgXGHqYR1Atvvqn8fEtoSi9L4m6u4b1YHr2jKwpump",
-    "name": "HANS",
-    "sol": 29.505313789999995,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1796335737.252897
-   },
-   {
-    "dauer": 1251.7079796791077,
-    "ersteller_verkauft": true,
-    "kaeufer": 588,
-    "mint": "GyLuCXcH18a2D44cfXZs1GUghxxbktLUnEzXTFdRpump",
-    "name": "Jacob Hillhouse",
-    "sol": 92.33887748999996,
-    "spaet": false,
-    "symbol": "HILLHOUSE",
-    "t": 1796335853.6682816
-   },
-   {
-    "mint": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
-    "spaet": true,
-    "t": 1796335991.182848
-   },
-   {
-    "dauer": 893.1334593296051,
-    "ersteller_verkauft": true,
-    "kaeufer": 180,
-    "mint": "ys3h5KCtD7X453axkJM7iubwyBFTEbXAzg1Ms1Apump",
-    "name": "The Christmas Runner",
-    "sol": 84.838479274,
-    "spaet": false,
-    "symbol": "ELF",
-    "t": 1796336001.3377187
-   },
    {
     "dauer": 75.51901817321777,
     "ersteller_verkauft": true,
@@ -1105,9 +1066,63 @@
     "mint": "CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump",
     "spaet": true,
     "t": 1796339304.140615
+   },
+   {
+    "dauer": 37.52060675621033,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump",
+    "name": "Magic Cat",
+    "sol": 85.00535911799997,
+    "spaet": false,
+    "symbol": "MAGICCAT",
+    "t": 1796339347.8577511
+   },
+   {
+    "dauer": 117.72225213050842,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "CSTrqEbtBeWt1dX2sdB2ETVzrGPCZ2wfpwqNFe3Apump",
+    "name": "USMS",
+    "sol": 0.2697780799999998,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796339389.9385247
+   },
+   {
+    "mint": "3wf6h1DTgPgDW9NiXxGrtp4ncaR9nyKqop3tZo8xpump",
+    "spaet": true,
+    "t": 1796339400.5026724
+   },
+   {
+    "dauer": 111.57665014266968,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "CSUHTNQjMUdkSNpYmsKG6xybjJiUtJkWrehhdwKMpump",
+    "name": "Gcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Btc",
+    "t": 1796339434.896216
+   },
+   {
+    "mint": "AkASZNi84gpdGNeVPgQhoXnbh4Gf4tyH6hwXe1icpump",
+    "spaet": true,
+    "t": 1796339473.0426433
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+    "name": "Quantumless Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QLESS",
+    "t": 1796339592.7042143
    }
   ],
-  "uebersicht": 1796335966.911439
+  "uebersicht": 1796339616.2063105
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
