@@ -613,49 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2537,
+ "laeufe": 2538,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796316732.2207427,
    1796317332.7706437,
    1796318938.6627786,
    1796320139.0216384
   ],
   "stunde": [
-   {
-    "dauer": 4.6770734786987305,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "B6TBZZyBeCDgCVzFpUA288z1DX9eE9cjnve7ztJzpump",
-    "name": "SUPER QUANTUM INU",
-    "sol": 85.00535908000003,
-    "spaet": false,
-    "symbol": "SQI",
-    "t": 1796316613.1103225
-   },
-   {
-    "dauer": 369.00437211990356,
-    "ersteller_verkauft": true,
-    "kaeufer": 528,
-    "mint": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
-    "name": "Quantum Capital Markets",
-    "sol": 84.86132422099992,
-    "spaet": false,
-    "symbol": "QCM",
-    "t": 1796316629.2628744
-   },
-   {
-    "dauer": 216.25486373901367,
-    "ersteller_verkauft": false,
-    "kaeufer": 174,
-    "mint": "8gVr8EbPrY6HQWPHkPeQ3YEi8bmo5SVc8a5z8gntpump",
-    "name": "FIGHT",
-    "sol": 84.87579344699992,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796316710.3391607
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1056,6 +1022,49 @@
     "spaet": false,
     "symbol": "QUANTUM",
     "t": 1796320034.922356
+   },
+   {
+    "dauer": 153.69554328918457,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "FjhvnmLGwV2DFLBRFWnP1QYsLHNVSk8Youhc9FXYpump",
+    "name": "purple",
+    "sol": 0.14565459499999991,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1796320259.8815355
+   },
+   {
+    "dauer": 302.00952529907227,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "Gs38vBU9U6LTz5js2c9tkbSKYTUz3FMBVvQvsPdJpump",
+    "name": "premarket coyote",
+    "sol": -0.24688491599999998,
+    "spaet": false,
+    "symbol": "B4OPN",
+    "t": 1796320266.8016756
+   },
+   {
+    "mint": "F67DXJfLVQFyjcKLeWWJcJzcerM92niff5bGA4xtpump",
+    "spaet": true,
+    "t": 1796320267.2099915
+   },
+   {
+    "mint": "9bYoKoLPBeskLFNUQpMydsts3X7EBNFeHzadJEDgxPQC",
+    "spaet": true,
+    "t": 1796320401.8794494
+   },
+   {
+    "dauer": 1190.7539627552032,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "AS4pE9rY2y2n5UeBqZsVHyiFwaebQqungBkWp2Jnpump",
+    "name": "Santa Claude",
+    "sol": 0.18625348699999972,
+    "spaet": false,
+    "symbol": "SCLAUDE",
+    "t": 1796320413.4110177
    }
   ],
   "uebersicht": 1796317032.3255315
