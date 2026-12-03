@@ -613,49 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2517,
+ "laeufe": 2518,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796314818.184784
+  ],
   "stunde": [
-   {
-    "dauer": 120.93871688842773,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "G2xpo9BiD4DXuynqs6snYQcGKgyudoU1TBtQX2wypump",
-    "name": "lemonbob",
-    "sol": 0.2347297540000003,
-    "spaet": false,
-    "symbol": "bob",
-    "t": 1796310927.5084372
-   },
-   {
-    "dauer": 212.3335211277008,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "kwtUqXC7eP3Zw8ZUPVhCf8ZH6CRdojYSZTCyjY7pump",
-    "name": "HANS",
-    "sol": 1.5557525099999987,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1796311074.898624
-   },
-   {
-    "dauer": 111.32979154586792,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "2TvqWq2yzoiSoRJWorjkVobzsnixWo8bS4QDQMSMpump",
-    "name": "PORKI",
-    "sol": 0.271589432,
-    "spaet": false,
-    "symbol": "PORKI",
-    "t": 1796311084.566612
-   },
-   {
-    "mint": "9JPjnCTbw8uGkdLXU6qzEjYgvMw6rRnfgFWVvmpUpump",
-    "spaet": true,
-    "t": 1796311119.4645836
-   },
    {
     "dauer": 0.005345344543457031,
     "ersteller_verkauft": false,
@@ -856,6 +820,49 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796314285.035153
+   },
+   {
+    "dauer": 1053.0094921588898,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+    "name": "PQC Panic",
+    "sol": 85.005569104,
+    "spaet": false,
+    "symbol": "PQC Panic",
+    "t": 1796314529.43889
+   },
+   {
+    "dauer": 291.86537289619446,
+    "ersteller_verkauft": false,
+    "kaeufer": 281,
+    "mint": "7HREvUpgzEMc1GqCWUNy1Es4dzNieyWAdATwPhf7pump",
+    "name": "Seed Phrase Enjoyer",
+    "sol": 82.89867791799999,
+    "spaet": false,
+    "symbol": "SEED",
+    "t": 1796314529.6217754
+   },
+   {
+    "dauer": 2233.5106189250946,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "3fERBa4PyRpyh8SXwiHRsahsZLGboXFuXFB62aHbpump",
+    "name": "Nihilistic Penguin",
+    "sol": 0.06279455300000003,
+    "spaet": false,
+    "symbol": "$NPENGU",
+    "t": 1796314558.536906
+   },
+   {
+    "mint": "2mJ3egKfAou1Y7bEMofuwdoECUwWTTcUNh2ow6S8pump",
+    "spaet": true,
+    "t": 1796314594.9312258
+   },
+   {
+    "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump",
+    "spaet": true,
+    "t": 1796314618.3186948
    }
   ],
   "uebersicht": 1796313318.7528906
