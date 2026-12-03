@@ -595,45 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2401,
+ "laeufe": 2402,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796279646.4239573
   ],
   "stunde": [
-   {
-    "dauer": 0.0001933574676513672,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AxC8bk5M5H3bNkk4qrJRidtkyHxMMJegU5w2uHvTYNKA",
-    "name": "Federal Oil Dividend Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FODF",
-    "t": 1796278610.39136
-   },
-   {
-    "mint": "39w8sjKuzLzho5DBuN4ZgBWbXyERXkB3S3ZCeXTCpump",
-    "spaet": true,
-    "t": 1796278673.0310845
-   },
-   {
-    "mint": "H7pAW8asqGrFJww5eKkLTKp7zLrtZ4jvpKzkkfwDpump",
-    "spaet": true,
-    "t": 1796278741.204557
-   },
-   {
-    "dauer": 60.254379987716675,
-    "ersteller_verkauft": false,
-    "kaeufer": 220,
-    "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump",
-    "name": "SAFE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SAFE",
-    "t": 1796278784.842367
-   },
    {
     "mint": "4HjXhUuPMBfVBiBVa2Akm93xWk4X1qFwsq3DnYcnpump",
     "spaet": true,
@@ -832,9 +800,31 @@
     "spaet": false,
     "symbol": "CRYCRAB",
     "t": 1796281776.082047
+   },
+   {
+    "dauer": 199.60641169548035,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "7nme3HUvYqBTxCpNMk6yFPRUZ5n1xcuYP1G26yvjpump",
+    "name": "ULTRAPAID",
+    "sol": 0.23588228300000016,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796282126.1471982
+   },
+   {
+    "dauer": 110.88354992866516,
+    "ersteller_verkauft": false,
+    "kaeufer": 150,
+    "mint": "8uZ1W1pMjWs9nBK8dqkHCSHpwj8xBNpg2HHSf2tipump",
+    "name": "Warren Currency",
+    "sol": 84.75015258400002,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796282404.0125988
    }
   ],
-  "uebersicht": 1796278390.1478682
+  "uebersicht": 1796282410.6058526
  },
  "momentum_sperre": {
   "BTC": 1796277494.1718836,
