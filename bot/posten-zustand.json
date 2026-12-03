@@ -595,24 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2404,
+ "laeufe": 2405,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796279646.4239573
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 396.9225826263428,
-    "ersteller_verkauft": true,
-    "kaeufer": 338,
-    "mint": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
-    "name": "The Great Rekey",
-    "sol": 85.00535926399996,
-    "spaet": false,
-    "symbol": "REKEY",
-    "t": 1796279558.459287
-   },
    {
     "dauer": 600.6772515773773,
     "ersteller_verkauft": true,
@@ -785,6 +772,17 @@
     "spaet": false,
     "symbol": "beer",
     "t": 1796282785.767806
+   },
+   {
+    "dauer": 95.74748849868774,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "6irR5esDDodWCUgkx2zJNp6GMRyECcAedhDyMSndpump",
+    "name": "baton",
+    "sol": 84.86724590399997,
+    "spaet": false,
+    "symbol": "baton",
+    "t": 1796283084.3250859
    }
   ],
   "uebersicht": 1796282410.6058526
