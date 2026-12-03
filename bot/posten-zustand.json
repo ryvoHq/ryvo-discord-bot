@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2330,
+ "laeufe": 2331,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,16 +603,6 @@
    1796260101.2985203
   ],
   "stunde": [
-   {
-    "mint": "4o2QVHQS7h6Qkdi47Kmzg1BcNz3nzWMLLJupQwzRpump",
-    "spaet": true,
-    "t": 1796256855.9737558
-   },
-   {
-    "mint": "28QD6j1qAJM4pXW5UXqNmFZQgRdKwjUs2k2hBbucpump",
-    "spaet": true,
-    "t": 1796256938.1708665
-   },
    {
     "mint": "EHXwHYqPzvGcNDN7F8V92UHEzBd3hEtF9XbT6fiTpump",
     "spaet": true,
@@ -1013,6 +1003,44 @@
     "mint": "4pYdJxnff6zUyhf68hafopAGqeVwBVMySZMzwaxhpump",
     "spaet": true,
     "t": 1796260340.4576783
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "zPKd1Efc3koFDskVoFsZJ599rgc49exjsm2XsRypump",
+    "name": "NOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1796260586.582384
+   },
+   {
+    "dauer": 164.79848337173462,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "GPUqGmkxHkzT11KRM2nYx51A8C1ifDKFyGFDyKU3pump",
+    "name": "trench life",
+    "sol": 0.35967207099999965,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796260635.2177837
+   },
+   {
+    "mint": "5ob6KvjGvhWVQAsudzkYk82HMoDM4NYmzLVo6VMpump",
+    "spaet": true,
+    "t": 1796260655.2874806
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GbVn39ztDkfznhPHBKzmnBmHvo73V31Qit5WnVoJpump",
+    "name": "Santa Claudia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "S-CLAUDIA",
+    "t": 1796260731.618248
    }
   ],
   "uebersicht": 1796259202.058332
