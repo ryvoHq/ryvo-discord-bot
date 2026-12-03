@@ -613,52 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2494,
+ "laeufe": 2495,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796305026.8048725,
-   1796305926.6071792
+   1796305926.6071792,
+   1796308408.5151498
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "pn5xgc6vJxh45urmMEuHB92sh774CobmWddm9NNpump",
-    "name": "Quantum Intelligence",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796304659.36474
-   },
-   {
-    "mint": "BDGGpAEH1fGg6HKtvQdWP4TY5QAKVLCi3jUHu1x7Ycwm",
-    "spaet": true,
-    "t": 1796304705.6403086
-   },
-   {
-    "dauer": 1226.1538004875183,
-    "ersteller_verkauft": false,
-    "kaeufer": 532,
-    "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
-    "name": "Vaguepost King",
-    "sol": 85.1864737689999,
-    "spaet": false,
-    "symbol": "Vague",
-    "t": 1796304748.0302782
-   },
-   {
-    "dauer": 97.2662672996521,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "oBxVnzb89EhMcESAVNiRABnbV6n2gWWv1LSf5eypump",
-    "name": "dogbaton",
-    "sol": 2.9622235969999995,
-    "spaet": false,
-    "symbol": "dogbaton",
-    "t": 1796304758.8215163
-   },
    {
     "dauer": 16.51783585548401,
     "ersteller_verkauft": false,
@@ -915,6 +878,28 @@
     "mint": "6f9Fxi11jxkhU2ocmoUfrDHaEVX3X5VM5gnobDmDpump",
     "spaet": true,
     "t": 1796308093.1783693
+   },
+   {
+    "dauer": 164.4157931804657,
+    "ersteller_verkauft": true,
+    "kaeufer": 273,
+    "mint": "FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump",
+    "name": "qOMPUTE",
+    "sol": 82.95143056399989,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796308188.2721572
+   },
+   {
+    "dauer": 408.71945452690125,
+    "ersteller_verkauft": true,
+    "kaeufer": 574,
+    "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+    "name": " OpenTimestamps",
+    "sol": 88.42839759099964,
+    "spaet": false,
+    "symbol": "TIME",
+    "t": 1796308222.0415053
    }
   ],
   "uebersicht": 1796305026.8048725
