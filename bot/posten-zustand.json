@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2548,
+ "laeufe": 2549,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,39 +621,6 @@
    1796320738.7990518
   ],
   "stunde": [
-   {
-    "dauer": 13.201866626739502,
-    "ersteller_verkauft": true,
-    "kaeufer": 48,
-    "mint": "By1paQRb8yGSobJQS26DUTsYBz15NhJbS1qWfySnpump",
-    "name": "Glow Coin",
-    "sol": 85.005359093,
-    "spaet": false,
-    "symbol": "GCOIN",
-    "t": 1796319693.6228657
-   },
-   {
-    "dauer": 556.0915341377258,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "8tVtUN6ud6Cf6NdMGRhMLgiMu6c4vnqfspXXtnufpump",
-    "name": "Zoggy",
-    "sol": 0.45638881400000036,
-    "spaet": false,
-    "symbol": "DOG",
-    "t": 1796319911.089726
-   },
-   {
-    "dauer": 271.2752375602722,
-    "ersteller_verkauft": false,
-    "kaeufer": 424,
-    "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
-    "name": "THE SHOEBILL",
-    "sol": 91.96481777699998,
-    "spaet": false,
-    "symbol": "SHOEBILL",
-    "t": 1796319913.3299792
-   },
    {
     "dauer": 144.02484273910522,
     "ersteller_verkauft": true,
@@ -949,6 +916,44 @@
     "mint": "6VFnHEDh633jfWPEEepTv99zixswZTE9A5qLTzsUpump",
     "spaet": true,
     "t": 1796323127.4945855
+   },
+   {
+    "dauer": 52.64123606681824,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "HebxTj3ZBS38q9ynDAMwkSgYUysHXwZKeVRKHVqWpump",
+    "name": "forked bitcoin",
+    "sol": 85.005359148,
+    "spaet": false,
+    "symbol": "fbtc",
+    "t": 1796323250.229172
+   },
+   {
+    "dauer": 118.99809265136719,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "4zWdq5YkFRcjWT65m5b8TAWtFddHM5PeAFWYgNkgpump",
+    "name": "DOOM-INU",
+    "sol": 0.21407238099999948,
+    "spaet": false,
+    "symbol": "$$DINUU",
+    "t": 1796323263.909698
+   },
+   {
+    "mint": "EoLHh4foCrb2JnXj3zjGr4nQbeAbK4JTHpDuPCaTpump",
+    "spaet": true,
+    "t": 1796323274.1472905
+   },
+   {
+    "dauer": 68.17730784416199,
+    "ersteller_verkauft": false,
+    "kaeufer": 283,
+    "mint": "H5VkdwL2L3R3mkCNnFt9rPpod17GYj69wgfS1FJppump",
+    "name": "bc1z",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "bc1z",
+    "t": 1796323313.2000184
    }
   ],
   "uebersicht": 1796320738.7990518
