@@ -595,22 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2427,
+ "laeufe": 2428,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796289721.7371848
+  ],
   "stunde": [
-   {
-    "dauer": 182.9197132587433,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "82UAvSyKnLyg9qpgDqGbRr8nanumPC9DxHqhVhpUpump",
-    "name": "34percent",
-    "sol": 0.71619255,
-    "spaet": false,
-    "symbol": "34%",
-    "t": 1796285896.713936
-   },
    {
     "dauer": 133.45768213272095,
     "ersteller_verkauft": true,
@@ -832,9 +823,20 @@
     "spaet": false,
     "symbol": "UP",
     "t": 1796289350.4469953
+   },
+   {
+    "dauer": 1528.4382767677307,
+    "ersteller_verkauft": false,
+    "kaeufer": 399,
+    "mint": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+    "name": "Solana Qubit",
+    "sol": 84.08050230299972,
+    "spaet": false,
+    "symbol": "SOLQ",
+    "t": 1796289450.8751478
    }
   ],
-  "uebersicht": 1796286080.0790255
+  "uebersicht": 1796289721.7371848
  },
  "momentum_sperre": {
   "BTC": 1796277494.1718836,
