@@ -595,35 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2325,
+ "laeufe": 2326,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796256454.3466272
   ],
   "stunde": [
-   {
-    "dauer": 186.76485991477966,
-    "ersteller_verkauft": false,
-    "kaeufer": 162,
-    "mint": "ABtywYunkevdVu51jrxXoNR7hE7osVTD8v1LJ3eKpump",
-    "name": "BuffettCoin",
-    "sol": 85.11818453299999,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796255654.3688378
-   },
-   {
-    "dauer": 647.2374033927917,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "DXjYtMfwWutcSj9JUbWNM38oWUB8uwAE1NE2KyKepump",
-    "name": "GTA6 Coin Solana",
-    "sol": 84.76474540300002,
-    "spaet": false,
-    "symbol": "GTA6 Coin",
-    "t": 1796255836.9699872
-   },
    {
     "dauer": 167.5675389766693,
     "ersteller_verkauft": false,
@@ -1013,6 +991,55 @@
     "spaet": false,
     "symbol": "🙏",
     "t": 1796259189.205183
+   },
+   {
+    "dauer": 52.00331354141235,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "qAst4Zk2Eb7GTAVT6taDK85rHVpx1BvWKTC39QPpump",
+    "name": "$CHIMPSHOT",
+    "sol": 36.481398122,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1796259268.3621035
+   },
+   {
+    "dauer": 77.51357340812683,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "H8SLv2sC7CUi1AdDByqKCydAKAgLrpMmc1UrUqQnpump",
+    "name": "EVILcoin",
+    "sol": 4.396112215,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1796259319.0553644
+   },
+   {
+    "dauer": 35.11077857017517,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "J74t1ms1BeMbkJqFsYaZ3KHuPu49MiBnxKwRWfNrpump",
+    "name": "HANS",
+    "sol": 11.159572326000001,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796259360.5209122
+   },
+   {
+    "dauer": 439.7915062904358,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "BeV3LZRrHcnhYBKyckzparJhcp49xx3c9xaTpj7Jpump",
+    "name": "makemerich",
+    "sol": 0.04458665000000007,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796259418.2647378
+   },
+   {
+    "mint": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
+    "spaet": true,
+    "t": 1796259441.6768763
    }
   ],
   "uebersicht": 1796259202.058332
