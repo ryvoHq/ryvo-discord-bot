@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2437,
+ "laeufe": 2438,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "dauer": 83.08289456367493,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "Zj2TYTmxftPs6bZv7cutkXGA6pPuLsdLyZ5iHhepump",
-    "name": "MONEYY",
-    "sol": 4.928079415,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1796288577.0443904
-   },
-   {
-    "mint": "eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump",
-    "spaet": true,
-    "t": 1796288819.6652045
-   },
    {
     "dauer": 123.45693564414978,
     "ersteller_verkauft": false,
@@ -854,6 +838,49 @@
     "mint": "8GUBieQBbMSioPM8LUQRiHX681SoWWrdQFkozo6sPdbh",
     "spaet": true,
     "t": 1796292134.313722
+   },
+   {
+    "dauer": 135.68999791145325,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "Ej1PHgkhbaYhB6UVzgkpcNdviMPyUGQdtudY5VwTpump",
+    "name": "SuperINU",
+    "sol": 0.807189339,
+    "spaet": false,
+    "symbol": "SuperINU",
+    "t": 1796292203.3123915
+   },
+   {
+    "mint": "8ehhvGzbc7N7eFa5MnrqdYQWBMBe4ttfSVMsK6JNpump",
+    "spaet": true,
+    "t": 1796292310.6893861
+   },
+   {
+    "dauer": 71.6460771560669,
+    "ersteller_verkauft": true,
+    "kaeufer": 220,
+    "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump",
+    "name": "Epep",
+    "sol": 85.00535965900004,
+    "spaet": false,
+    "symbol": "EPEP",
+    "t": 1796292323.3114212
+   },
+   {
+    "dauer": 188.22363448143005,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
+    "name": "OTTERPRENEUR",
+    "sol": 0.7081101999999997,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1796292410.1848724
+   },
+   {
+    "mint": "GoWG4dtiCN19WuHhRc89s5cN7kVvwGsEcSxUm21bpump",
+    "spaet": true,
+    "t": 1796292433.262668
    }
   ],
   "uebersicht": 1796289721.7371848
