@@ -613,26 +613,16 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2538,
+ "laeufe": 2539,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796317332.7706437,
    1796318938.6627786,
-   1796320139.0216384
+   1796320139.0216384,
+   1796320738.7990518
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BzYd7E9gXhBHrUZ37R9YBP4EiWaJCCyRUKJwwopmpump",
-    "name": "SUPER QUANTUM INU",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SQI",
-    "t": 1796316938.6714199
-   },
    {
     "mint": "2Hw84jFJMzigy9wMwLhq2LYjvMLY5HadTwbCXQ8Cpump",
     "spaet": true,
@@ -1065,9 +1055,30 @@
     "spaet": false,
     "symbol": "SCLAUDE",
     "t": 1796320413.4110177
+   },
+   {
+    "mint": "6LsgTy7uH1Jb2q1WoCCiAZsKE9F4DHsNfPNcYr5Mpump",
+    "spaet": true,
+    "t": 1796320544.1605775
+   },
+   {
+    "mint": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+    "spaet": true,
+    "t": 1796320555.474054
+   },
+   {
+    "dauer": 431.15612387657166,
+    "ersteller_verkauft": false,
+    "kaeufer": 279,
+    "mint": "FxdLEaBaD5qqAaoGtujXGw3P8VCLBupLV8TBiMjapump",
+    "name": "Quantum Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796320638.709042
    }
   ],
-  "uebersicht": 1796317032.3255315
+  "uebersicht": 1796320738.7990518
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
