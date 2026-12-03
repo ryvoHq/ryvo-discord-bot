@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2430,
+ "laeufe": 2431,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,27 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "dauer": 0.00037288665771484375,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "5xCYgtWgzaHfAPTKFV9sr7rm1ufho45rsgoaoHz1pump",
-    "name": "Glider Goodboy 2",
-    "sol": 85.005359071,
-    "spaet": false,
-    "symbol": "GLIDEPUP",
-    "t": 1796286868.5025141
-   },
-   {
-    "mint": "GmEQF4bXfvemB1HbS9QgCk1A5bzuueg6VKAr8CbDpump",
-    "spaet": true,
-    "t": 1796286906.0503564
-   },
-   {
-    "mint": "JBReiVLZDKu6mm1ko3y2aF1U8xbCiMgdQvWx1RYXpump",
-    "spaet": true,
-    "t": 1796286946.4043446
-   },
    {
     "mint": "CkGuGpGoLfaRKk8Bg4cYVqRJPaaoci64C3kb9YBepump",
     "spaet": true,
@@ -824,6 +803,17 @@
     "spaet": false,
     "symbol": "QTM/ CAT",
     "t": 1796290081.4376154
+   },
+   {
+    "dauer": 232.1875033378601,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "FwLvdFvasdtTBpwUgmqCMGnczNENiwG9A4VGByMGpump",
+    "name": "fatasss",
+    "sol": 0.0696913220000001,
+    "spaet": false,
+    "symbol": "FTS",
+    "t": 1796290355.9042234
    }
   ],
   "uebersicht": 1796289721.7371848
