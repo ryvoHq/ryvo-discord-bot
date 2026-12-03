@@ -595,54 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2425,
+ "laeufe": 2426,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 59.64626359939575,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump",
-    "name": "Quantlana",
-    "sol": 85.00535906599998,
-    "spaet": false,
-    "symbol": "QAL",
-    "t": 1796285224.9356494
-   },
-   {
-    "dauer": 87.58544969558716,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "D95EkRHrZAcY27dCSWqocN7NQbEpJ9zwerAFpNV5pump",
-    "name": "TRANS CAT",
-    "sol": 0.5194808879999998,
-    "spaet": false,
-    "symbol": "just a ts",
-    "t": 1796285226.9696693
-   },
-   {
-    "mint": "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH",
-    "spaet": true,
-    "t": 1796285234.0163953
-   },
-   {
-    "dauer": 100.85183024406433,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "F5cRpV2i6npj386yVKDorcLzkwQqyqyVUKYtke56pump",
-    "name": "beer",
-    "sol": 1.4343884479999998,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1796285413.2267284
-   },
-   {
-    "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump",
-    "spaet": true,
-    "t": 1796285505.9794297
-   },
    {
     "dauer": 182.9197132587433,
     "ersteller_verkauft": false,
@@ -831,6 +788,28 @@
     "mint": "eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump",
     "spaet": true,
     "t": 1796288819.6652045
+   },
+   {
+    "dauer": 123.45693564414978,
+    "ersteller_verkauft": false,
+    "kaeufer": 150,
+    "mint": "3teWkCgy2JN8FsNmCZJq22nSqpLZPRS9YyhX4Evxpump",
+    "name": "Sukicoin",
+    "sol": 85.00535935300002,
+    "spaet": false,
+    "symbol": "Suki",
+    "t": 1796288997.0087028
+   },
+   {
+    "dauer": 275.4287853240967,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "oGW53GRbjcfJvhKVaDGEiygTTLbAwu57xwKKaJ2pump",
+    "name": "MrBeast",
+    "sol": 84.78600751299996,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1796289093.70052
    }
   ],
   "uebersicht": 1796286080.0790255
