@@ -613,37 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2539,
+ "laeufe": 2540,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796317332.7706437,
    1796318938.6627786,
    1796320139.0216384,
    1796320738.7990518
   ],
   "stunde": [
-   {
-    "mint": "2Hw84jFJMzigy9wMwLhq2LYjvMLY5HadTwbCXQ8Cpump",
-    "spaet": true,
-    "t": 1796317150.446738
-   },
-   {
-    "dauer": 482.37954354286194,
-    "ersteller_verkauft": false,
-    "kaeufer": 577,
-    "mint": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
-    "name": "Quantum Shitcoin",
-    "sol": 84.32491540799987,
-    "spaet": false,
-    "symbol": "qSHIT",
-    "t": 1796317163.0679767
-   },
-   {
-    "mint": "4D6ABaEk822JXkTpPp4u2y5jTN59LNfRT2oJrj5Gpump",
-    "spaet": true,
-    "t": 1796317321.7583203
-   },
    {
     "mint": "2F1kKSaDfL1AVe1wNew4Z38aoJPthXMPvG7GgNB4pump",
     "spaet": true,
@@ -1076,6 +1054,39 @@
     "spaet": false,
     "symbol": "QTC",
     "t": 1796320638.709042
+   },
+   {
+    "dauer": 159.14963245391846,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "7gn14vMTzjnkdyDTEeWDDXtY5KRVoH6qSpHPJKLhpump",
+    "name": "speedrun",
+    "sol": 0.308998262,
+    "spaet": false,
+    "symbol": "speedrun",
+    "t": 1796320893.7776165
+   },
+   {
+    "dauer": 2.0117852687835693,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "2AEd2gv323mAhaysRyc4B3jQ7weo5oqiTZF2t2GQpump",
+    "name": "Starknet",
+    "sol": 85.005359086,
+    "spaet": false,
+    "symbol": "STARKNET",
+    "t": 1796320903.9640934
+   },
+   {
+    "dauer": 18.830718517303467,
+    "ersteller_verkauft": false,
+    "kaeufer": 249,
+    "mint": "8QD88G1bSuig2NwVgcQsL8oKpQQyhkWGynxAqwgwpump",
+    "name": "post quantum memeography",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PQM",
+    "t": 1796320907.4766362
    }
   ],
   "uebersicht": 1796320738.7990518
@@ -1113,8 +1124,8 @@
    "zeit": 1796295805.6552804
   },
   "fvg:xyz:SP500": {
-   "t": 1796299200000,
-   "zeit": 1796302846.1190407
+   "t": 1796317200000,
+   "zeit": 1796321037.988819
   },
   "fvg:xyz:XYZ100": {
    "t": 1796310000000,
