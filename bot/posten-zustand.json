@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2566,
+ "laeufe": 2567,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,80 +621,6 @@
    1796326881.4761462
   ],
   "stunde": [
-   {
-    "mint": "Hrs7iY55j8wDUTkfxoY4Zqr6kcMBvUvRfdz3ARpupump",
-    "spaet": true,
-    "t": 1796324590.9823012
-   },
-   {
-    "mint": "2PRsJCD57oPNDdjxPAvNbjGVrQSt7Nn8jUQ1BFa9pump",
-    "spaet": true,
-    "t": 1796324674.315558
-   },
-   {
-    "dauer": 74.43956160545349,
-    "ersteller_verkauft": true,
-    "kaeufer": 91,
-    "mint": "BG5VA9zEx4iHPsad4eBkdnwac9dU7FJbDpfYfbrupump",
-    "name": "Starkcat",
-    "sol": 85.00535922999994,
-    "spaet": false,
-    "symbol": "SCAT",
-    "t": 1796324693.3658147
-   },
-   {
-    "dauer": 113.06004738807678,
-    "ersteller_verkauft": false,
-    "kaeufer": 116,
-    "mint": "5VQMrDcjdqByGwANSKGe77v7RYDG1syLQtzwTmxWpump",
-    "name": "Warren Currency",
-    "sol": 85.00535926999997,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796324705.0373387
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump",
-    "name": "Quantum Artificial Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QAI",
-    "t": 1796324737.2778153
-   },
-   {
-    "dauer": 225.48000478744507,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "FxfxDMwgYHcSAQz6yhkLV1BuDBJhnmvN2nEt8gLHpump",
-    "name": "QTC",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796324766.3660622
-   },
-   {
-    "mint": "CgzakdGyVAuf1ora3Qfk8nDEzCUzkp8nH2UzWFhpump",
-    "spaet": true,
-    "t": 1796324778.261714
-   },
-   {
-    "mint": "FT7wJDH92J3mtwHmpX3RViUDRKdKvLAcmVXCz9Uupump",
-    "spaet": true,
-    "t": 1796324792.1612957
-   },
-   {
-    "mint": "EQLi3sPkDyjxT7Z4aE2mxDHRgGsYMTrW2WkWEQL3pump",
-    "spaet": true,
-    "t": 1796324792.5118089
-   },
-   {
-    "mint": "2E1RZW6zJ7phrWxyZUQAU9nExHJdYKddkx4TqFVYpump",
-    "spaet": true,
-    "t": 1796324809.4810083
-   },
    {
     "mint": "5r7iqkUxJjvR95RikM1VUFr58tTtDJxgaEcXmztxpump",
     "spaet": true,
@@ -1099,9 +1025,140 @@
     "spaet": false,
     "symbol": "QC",
     "t": 1796328101.2510562
+   },
+   {
+    "dauer": 243.7828516960144,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3DFtoMF37MHsZZQyhF7SbTsJQBGVa1KqJFiD22aKpump",
+    "name": "December Intern",
+    "sol": -0.17568650499999933,
+    "spaet": false,
+    "symbol": "DECINTERN",
+    "t": 1796328155.4960835
+   },
+   {
+    "mint": "292GoP61Thazte1jwzuezcgYg1VEToe99FpBtNWwpump",
+    "spaet": true,
+    "t": 1796328170.2470925
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4KTFTh8BemrNqp9gytex9RnbFQ4gkW2KV5AguRNppump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796328187.108567
+   },
+   {
+    "dauer": 4.887580871582031e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "ExQFwn2D1VLf8BNNwL49sBGkvtWPCiF3PV4crhTEpump",
+    "name": "Seyong",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SE",
+    "t": 1796328263.1608627
+   },
+   {
+    "dauer": 2.411008358001709,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "7tCru219tb1gFKGXZ197UaBD5CguD7Jdi2L7BZi4pump",
+    "name": "Seyong Coin",
+    "sol": 85.005359061,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328268.7106743
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "H197eoPCeJxx5NGwBuQTgxpExPJvHWaLJbECUtmepump",
+    "name": "Seyong Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328281.3415477
+   },
+   {
+    "dauer": 8.115944147109985,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "Cr1cmhTbec69d626p6fkcDpyMJvz3LvpkfYqAtipump",
+    "name": "Seyong Coin",
+    "sol": 85.00535908099998,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328301.2299874
+   },
+   {
+    "dauer": 0.0009524822235107422,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "26fDZo9NKZ7Vmh8HKF8tJPwQz4NeUBezMhXgaMAgJavZ",
+    "name": "Se Yong Park",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SEYONGPARK",
+    "t": 1796328311.83433
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6YBfcfJTwRHd6nB3PCrMYjngDVE2ae7Wcc1UMQdipump",
+    "name": "Seyong Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328311.934716
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9AQY9ydzQwvPfU1LSTXNFaTbgcVZmPYkWPtmxeydpump",
+    "name": "Seyong Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328317.1502736
+   },
+   {
+    "mint": "WBdBk8hRBcDSSgyvmiwi4F1aSJCdgoCnCcX7ikypump",
+    "spaet": true,
+    "t": 1796328324.2572896
+   },
+   {
+    "dauer": 31.062434911727905,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "9QkYgw6Zr8xVQ5YZa8t6RaPwP2rbdSMF9FS6LCcQpump",
+    "name": "Seyong Coin",
+    "sol": 85.0053593689999,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328391.2709668
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2RRnNiMp6KDDDvzScyKDdCzHd49biDLdtNS3YeAXpump",
+    "name": "Seyong Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SEYONG",
+    "t": 1796328401.3901043
    }
   ],
-  "uebersicht": 1796324417.6525323
+  "uebersicht": 1796328424.6327336
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
