@@ -613,42 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2545,
+ "laeufe": 2546,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796318938.6627786,
    1796320139.0216384,
    1796320738.7990518
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "1ZQ89G6fTudeEjVRyaqrxExZHiCpxs1LhqRHytypump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796318872.812182
-   },
-   {
-    "dauer": 181.37919163703918,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "DtkLqPhfXXucjoW1Y4nnKwUrRWmE2ar5BUmQ14iCpump",
-    "name": "btc hyper",
-    "sol": 1.1290908619999998,
-    "spaet": false,
-    "symbol": "hyper",
-    "t": 1796318937.466311
-   },
-   {
-    "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
-    "spaet": true,
-    "t": 1796318996.1534815
-   },
    {
     "dauer": 138.928964138031,
     "ersteller_verkauft": true,
@@ -1000,6 +972,22 @@
     "spaet": false,
     "symbol": "PQB",
     "t": 1796322178.5537393
+   },
+   {
+    "dauer": 5.189410924911499,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+    "name": "Bitcoin",
+    "sol": 85.005359099,
+    "spaet": false,
+    "symbol": "BITCOIN",
+    "t": 1796322385.6279662
+   },
+   {
+    "mint": "E2QTQ6tn6bK17w2mndBj6t5bBaRaGYqr89ZNGm1Tpump",
+    "spaet": true,
+    "t": 1796322435.4724252
    }
   ],
   "uebersicht": 1796320738.7990518
@@ -1012,7 +1000,7 @@
   "MOODENG": 1795682429.2791297,
   "SOL": 1796305934.3965669,
   "TRUMP": 1796308108.599287,
-  "XRP": 1796308709.9283438,
+  "XRP": 1796322645.8099186,
   "xyz:CL": 1796136869.7508736,
   "xyz:NVDA": 1796322019.6367898,
   "xyz:SILVER": 1796279954.7586112,
