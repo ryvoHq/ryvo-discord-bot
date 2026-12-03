@@ -613,29 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2518,
+ "laeufe": 2519,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796314818.184784
   ],
   "stunde": [
-   {
-    "dauer": 0.005345344543457031,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "CkGwPU7GdkbVGBEHnPGGSD9Kt1eZS3BQtHYzewDspump",
-    "name": "Quantum Language Model",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "QLM",
-    "t": 1796311262.6761363
-   },
-   {
-    "mint": "5LSqouyHYX9sJsgAawyQPwKwVzuiXadCV5zAtaUEdK7R",
-    "spaet": true,
-    "t": 1796311459.771648
-   },
    {
     "dauer": 227.03614807128906,
     "ersteller_verkauft": false,
@@ -863,6 +847,33 @@
     "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump",
     "spaet": true,
     "t": 1796314618.3186948
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "d18Zr64UzPzeH4eXyD86KEzvjLyz3vDiNWdm9fipump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796314950.4006927
+   },
+   {
+    "mint": "DtaJisewNNr8phYqim1LXqBrNxmV8U8dcxMJrbmpump",
+    "spaet": true,
+    "t": 1796314991.0763524
+   },
+   {
+    "dauer": 60.03466081619263,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "5RwDuLPuvD6qNJDQAj7U1CYCsU6AdQw3nNFn8amLpump",
+    "name": "Quantum Finance",
+    "sol": 85.00535912399994,
+    "spaet": false,
+    "symbol": "QUANTUM",
+    "t": 1796315013.250706
    }
   ],
   "uebersicht": 1796313318.7528906
