@@ -613,27 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2558,
+ "laeufe": 2559,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 5.189410924911499,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
-    "name": "Bitcoin",
-    "sol": 85.005359099,
-    "spaet": false,
-    "symbol": "BITCOIN",
-    "t": 1796322385.6279662
-   },
-   {
-    "mint": "E2QTQ6tn6bK17w2mndBj6t5bBaRaGYqr89ZNGm1Tpump",
-    "spaet": true,
-    "t": 1796322435.4724252
-   },
    {
     "mint": "8aVCPcCtq5npk9b2YixpcGz6Q296E5frwtXCz6UHpump",
     "spaet": true,
@@ -1101,6 +1085,16 @@
     "spaet": false,
     "symbol": "QNT",
     "t": 1796325853.9508245
+   },
+   {
+    "mint": "5122QWfCYRhfe8FfqMKuj7pRaR2n5tYH28PfCochJGNe",
+    "spaet": true,
+    "t": 1796326111.9137475
+   },
+   {
+    "mint": "5imbXstDfcUq93rESLovqwTzL6zq2bS8Au7oGrjMHFpq",
+    "spaet": true,
+    "t": 1796326264.1561713
    }
   ],
   "uebersicht": 1796324417.6525323
