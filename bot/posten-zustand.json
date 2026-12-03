@@ -595,24 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2413,
+ "laeufe": 2414,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "dauer": 199.60641169548035,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "7nme3HUvYqBTxCpNMk6yFPRUZ5n1xcuYP1G26yvjpump",
-    "name": "ULTRAPAID",
-    "sol": 0.23588228300000016,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1796282126.1471982
-   },
    {
     "dauer": 110.88354992866516,
     "ersteller_verkauft": false,
@@ -850,6 +839,11 @@
     "spaet": false,
     "symbol": "beer",
     "t": 1796285413.2267284
+   },
+   {
+    "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump",
+    "spaet": true,
+    "t": 1796285505.9794297
    }
   ],
   "uebersicht": 1796282410.6058526
