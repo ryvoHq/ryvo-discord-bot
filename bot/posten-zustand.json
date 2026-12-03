@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2561,
+ "laeufe": 2562,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,17 +621,6 @@
    1796326881.4761462
   ],
   "stunde": [
-   {
-    "dauer": 68.17730784416199,
-    "ersteller_verkauft": false,
-    "kaeufer": 283,
-    "mint": "H5VkdwL2L3R3mkCNnFt9rPpod17GYj69wgfS1FJppump",
-    "name": "bc1z",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "bc1z",
-    "t": 1796323313.2000184
-   },
    {
     "dauer": 52.90508770942688,
     "ersteller_verkauft": false,
@@ -1140,6 +1129,44 @@
     "spaet": false,
     "symbol": "AI",
     "t": 1796326869.373967
+   },
+   {
+    "dauer": 186.8189594745636,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "F3fkWVyYKZ8LZwH3dhoLS1JkHJ5NtoZz7p2z13M4pump",
+    "name": "DOOBIE",
+    "sol": 0.39218022199999863,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1796326949.2631729
+   },
+   {
+    "dauer": 290.02097034454346,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "9Sw1xYmPyV4E1auxKdNivLVwETux8GEatphGUXUqpump",
+    "name": "Post AI Encryption Bubble",
+    "sol": 0.019840651000000167,
+    "spaet": false,
+    "symbol": "PAIEBU",
+    "t": 1796326974.0055802
+   },
+   {
+    "dauer": 109.73685026168823,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "8NqEUSAFmS17imxhot5L4Hrj6qYBJHwxk7JVjzTkpump",
+    "name": "Hitler",
+    "sol": 0.1775529680000001,
+    "spaet": false,
+    "symbol": "INU",
+    "t": 1796327112.0419505
+   },
+   {
+    "mint": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+    "spaet": true,
+    "t": 1796327172.2670066
    }
   ],
   "uebersicht": 1796324417.6525323
