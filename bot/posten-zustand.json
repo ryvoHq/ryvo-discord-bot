@@ -595,51 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2463,
+ "laeufe": 2464,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796297998.1308088
   ],
   "stunde": [
-   {
-    "dauer": 222.5719780921936,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "7FBCDacvwTqzTtiqJpvHqnWRZMxwXPFwPSU6PrXLpump",
-    "name": "AURACOIN",
-    "sol": 0.055550472999999996,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1796295952.8981872
-   },
-   {
-    "dauer": 72.44796347618103,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "7pCwJ6E7ZARVKg6fECkFxBSgE9Te2KqfHzcMabw5pump",
-    "name": "CR7 COIN",
-    "sol": 1.4204722429999999,
-    "spaet": false,
-    "symbol": "CR7",
-    "t": 1796296008.4869692
-   },
-   {
-    "dauer": 584.1703987121582,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "3m4DvpqVqjssLaYLicXNwJCGw16ZyXyKXrf4XjLfpump",
-    "name": "The Spy Who Loved Me.",
-    "sol": 0.10806022299999954,
-    "spaet": false,
-    "symbol": "SPYLOVE",
-    "t": 1796296025.0751207
-   },
-   {
-    "mint": "4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump",
-    "spaet": true,
-    "t": 1796296128.5311954
-   },
    {
     "dauer": 213.37609481811523,
     "ersteller_verkauft": true,
@@ -739,6 +701,17 @@
     "mint": "tSzi6YEStPDPE2bFK4JeWfXD9vh8Rb2cdC2LPV5pump",
     "spaet": true,
     "t": 1796299328.7482517
+   },
+   {
+    "dauer": 529.3836224079132,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "BffnLLuRpja1rTV9pCwUiCsesNLT6Y8zek4DmCiJpump",
+    "name": "Wall Street Tesla",
+    "sol": 0.10817628100000047,
+    "spaet": false,
+    "symbol": "$WST",
+    "t": 1796299615.170034
    }
   ],
   "uebersicht": 1796297697.985811
@@ -747,7 +720,7 @@
   "BTC": 1796290972.3400242,
   "ETH": 1796291569.0270784,
   "FARTCOIN": 1795904017.6188014,
-  "HYPE": 1796275693.999865,
+  "HYPE": 1796299803.2863827,
   "MOODENG": 1795682429.2791297,
   "SOL": 1796291569.0270784,
   "TRUMP": 1796136869.7508736,
