@@ -595,40 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2368,
+ "laeufe": 2369,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796270207.243192
   ],
   "stunde": [
-   {
-    "dauer": 0.0008256435394287109,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump",
-    "name": "Glider Goodboy",
-    "sol": 85.005359073,
-    "spaet": false,
-    "symbol": "GLIDEPUP",
-    "t": 1796267594.4357224
-   },
-   {
-    "mint": "6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump",
-    "spaet": true,
-    "t": 1796267635.0124342
-   },
-   {
-    "dauer": 184.70769906044006,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "8E3WSyhSZaVS6VRkP8E2WHXUZF9th14NbEZNH9a6pump",
-    "name": "Groklet",
-    "sol": 0.4271567889999997,
-    "spaet": false,
-    "symbol": "GROKLET",
-    "t": 1796267710.8849843
-   },
    {
     "dauer": 75.69187426567078,
     "ersteller_verkauft": false,
@@ -801,6 +774,66 @@
     "mint": "7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump",
     "spaet": true,
     "t": 1796270682.4381576
+   },
+   {
+    "dauer": 130.58512926101685,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "354Xt6DoTxcQYfCTFTzyGfi7VP17TsGeiBB2eqVYpump",
+    "name": "TOC TOC",
+    "sol": 0.1045110339999996,
+    "spaet": false,
+    "symbol": "TOC TOC",
+    "t": 1796271110.436246
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "26xzozXPH6C7mP6ZRLFbnoHfjQ28LZgYT4vaxMU2pump",
+    "name": "Buffett Apple",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BAPLE",
+    "t": 1796271131.1853979
+   },
+   {
+    "mint": "BfDMBWeDDRiM6nw7QvNnuwTnRcrkJWef6axKRUHmpump",
+    "spaet": true,
+    "t": 1796271200.9298038
+   },
+   {
+    "dauer": 188.21972680091858,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "6esmMuANpLgXV7cv3QZU4FE3RXZY8DxtCLa6N7zvpump",
+    "name": "Melanie",
+    "sol": 0.1731494660000001,
+    "spaet": false,
+    "symbol": "Melanie",
+    "t": 1796271213.5969114
+   },
+   {
+    "dauer": 360.81348180770874,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "HNyPy8LMsL8a1zQh3LeJ8sQBuvnoBhzQUcPyfxwTpump",
+    "name": "cinnamon roll",
+    "sol": -0.0008852979999991262,
+    "spaet": false,
+    "symbol": "CNMRL",
+    "t": 1796271247.7803614
+   },
+   {
+    "dauer": 525.5812404155731,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "A3UTeTicAxjAVW8aGP4onFZQbmuqEv8ZZQJW471Ypump",
+    "name": "Captain X Drake",
+    "sol": 0.06480177400000017,
+    "spaet": false,
+    "symbol": "XDRK",
+    "t": 1796271326.8870163
    }
   ],
   "uebersicht": 1796271106.9049447
