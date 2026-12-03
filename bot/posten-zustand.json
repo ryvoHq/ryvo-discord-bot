@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2525,
+ "laeufe": 2526,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,39 +621,6 @@
    1796316732.2207427
   ],
   "stunde": [
-   {
-    "dauer": 151.11516976356506,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "EUmWXqNfhuiom4sfNYGyhLXu1gJczXSFRcDEH2zBpump",
-    "name": "AURACOIN",
-    "sol": 0.2085556539999999,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1796313158.927782
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
-    "name": "Quantum Intelligence",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796313265.2158377
-   },
-   {
-    "dauer": 167.73347783088684,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "N3tZkej88BM4qbMeuvBuZya1ym9FXBHdDX885jvpump",
-    "name": "Typicalgamerxpiratetoken",
-    "sol": 0.03747635500000004,
-    "spaet": false,
-    "symbol": "TGXPT",
-    "t": 1796313428.0433397
-   },
    {
     "dauer": 191.80988883972168,
     "ersteller_verkauft": false,
@@ -940,9 +907,20 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796316710.3391607
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BzYd7E9gXhBHrUZ37R9YBP4EiWaJCCyRUKJwwopmpump",
+    "name": "SUPER QUANTUM INU",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SQI",
+    "t": 1796316938.6714199
    }
   ],
-  "uebersicht": 1796313318.7528906
+  "uebersicht": 1796317032.3255315
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
