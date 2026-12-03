@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2599,
+ "laeufe": 2600,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,28 +622,6 @@
    1796337815.3438358
   ],
   "stunde": [
-   {
-    "dauer": 146.45059084892273,
-    "ersteller_verkauft": true,
-    "kaeufer": 523,
-    "mint": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
-    "name": "Bullish",
-    "sol": 84.26988791999993,
-    "spaet": false,
-    "symbol": "BULLISH",
-    "t": 1796334398.8419218
-   },
-   {
-    "dauer": 103.83471298217773,
-    "ersteller_verkauft": false,
-    "kaeufer": 194,
-    "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-    "name": "OP_CAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "OPCAT",
-    "t": 1796334410.8557632
-   },
    {
     "dauer": 322.884290933609,
     "ersteller_verkauft": false,
@@ -1095,6 +1073,21 @@
     "spaet": false,
     "symbol": "MAGICCAT",
     "t": 1796337769.7243888
+   },
+   {
+    "mint": "DNz2ekruGDWykZUJtisTyNsDNxeuwvLFqPFmmg8kpump",
+    "spaet": true,
+    "t": 1796337903.3643434
+   },
+   {
+    "mint": "Mt1woMvQ4W85QJtijkVtaFg65MNwcKkZYLp6NLqpump",
+    "spaet": true,
+    "t": 1796337987.6929681
+   },
+   {
+    "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+    "spaet": true,
+    "t": 1796338085.3987653
    }
   ],
   "uebersicht": 1796335966.911439
