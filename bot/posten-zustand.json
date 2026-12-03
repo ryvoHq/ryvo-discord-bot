@@ -595,45 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2450,
+ "laeufe": 2451,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796294906.0538108
   ],
   "stunde": [
-   {
-    "mint": "8ehhvGzbc7N7eFa5MnrqdYQWBMBe4ttfSVMsK6JNpump",
-    "spaet": true,
-    "t": 1796292310.6893861
-   },
-   {
-    "dauer": 71.6460771560669,
-    "ersteller_verkauft": true,
-    "kaeufer": 220,
-    "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump",
-    "name": "Epep",
-    "sol": 85.00535965900004,
-    "spaet": false,
-    "symbol": "EPEP",
-    "t": 1796292323.3114212
-   },
-   {
-    "dauer": 188.22363448143005,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.7081101999999997,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796292410.1848724
-   },
-   {
-    "mint": "GoWG4dtiCN19WuHhRc89s5cN7kVvwGsEcSxUm21bpump",
-    "spaet": true,
-    "t": 1796292433.262668
-   },
    {
     "dauer": 429.56905913352966,
     "ersteller_verkauft": true,
@@ -761,6 +729,39 @@
     "spaet": false,
     "symbol": "TETSUO",
     "t": 1796295631.7780693
+   },
+   {
+    "dauer": 222.5719780921936,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "7FBCDacvwTqzTtiqJpvHqnWRZMxwXPFwPSU6PrXLpump",
+    "name": "AURACOIN",
+    "sol": 0.055550472999999996,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796295952.8981872
+   },
+   {
+    "dauer": 72.44796347618103,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "7pCwJ6E7ZARVKg6fECkFxBSgE9Te2KqfHzcMabw5pump",
+    "name": "CR7 COIN",
+    "sol": 1.4204722429999999,
+    "spaet": false,
+    "symbol": "CR7",
+    "t": 1796296008.4869692
+   },
+   {
+    "dauer": 584.1703987121582,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "3m4DvpqVqjssLaYLicXNwJCGw16ZyXyKXrf4XjLfpump",
+    "name": "The Spy Who Loved Me.",
+    "sol": 0.10806022299999954,
+    "spaet": false,
+    "symbol": "SPYLOVE",
+    "t": 1796296025.0751207
    }
   ],
   "uebersicht": 1796293364.6484141
@@ -786,8 +787,8 @@
    "zeit": 1796295805.6552804
   },
   "fvg:ETH": {
-   "t": 1796277600000,
-   "zeit": 1796281446.1302195
+   "t": 1796292000000,
+   "zeit": 1796296105.3532505
   },
   "fvg:SOL": {
    "t": 1796277600000,
