@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2487,
+ "laeufe": 2488,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -623,50 +623,6 @@
    1796305926.6071792
   ],
   "stunde": [
-   {
-    "dauer": 57.606874227523804,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump",
-    "name": "The Quantum Survivor",
-    "sol": 85.005359064,
-    "spaet": false,
-    "symbol": "tardigrade",
-    "t": 1796302444.1231997
-   },
-   {
-    "dauer": 0.26862120628356934,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
-    "name": "Quantum Intelligence",
-    "sol": 85.00535906799996,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796302582.3874502
-   },
-   {
-    "dauer": 173.9587790966034,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FzLSpXhDm7GKE1vKFnhKy755VXpuGg96JpHSy4wmpump",
-    "name": "MAYHEM MODE",
-    "sol": 0.19403410400000004,
-    "spaet": false,
-    "symbol": "MAYHEM",
-    "t": 1796302596.300853
-   },
-   {
-    "dauer": 1207.0150113105774,
-    "ersteller_verkauft": false,
-    "kaeufer": 791,
-    "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump",
-    "name": "jobcat",
-    "sol": 84.24676251499965,
-    "spaet": false,
-    "symbol": "jobcat",
-    "t": 1796302602.1378899
-   },
    {
     "mint": "9AKghhKZTmxHH5xjAnJ2Fonczq1stM3EmeaCoRgapump",
     "spaet": true,
@@ -975,6 +931,32 @@
     "spaet": false,
     "symbol": "QI",
     "t": 1796305840.5928664
+   },
+   {
+    "mint": "8knMUnw7bpb7GeH3LnRtkbxQVwVARieT5QDwQ2qfpump",
+    "spaet": true,
+    "t": 1796306096.0011055
+   },
+   {
+    "mint": "4fFU3CcrpUTneYWuiY7hF1XexxtUCwemVkDPhAQjnCnt",
+    "spaet": true,
+    "t": 1796306134.2875826
+   },
+   {
+    "dauer": 4.089526891708374,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "Gop15p3oBCMM6nVPtK2LJbrZdV8Jhm62gMfhPCX1pump",
+    "name": "Migrate Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Migrate",
+    "t": 1796306207.9687753
+   },
+   {
+    "mint": "GhWwe7sJuCiiC5tqFnMF2e5APUFjSc7FLrr8nKgepump",
+    "spaet": true,
+    "t": 1796306263.4251006
    }
   ],
   "uebersicht": 1796305026.8048725
