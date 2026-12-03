@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2484,
+ "laeufe": 2485,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -623,28 +623,6 @@
    1796305026.8048725
   ],
   "stunde": [
-   {
-    "dauer": 676.1702845096588,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "E5Qpq91ZcmiwJft7zjXBPdreowwj6RcJcamEGjCspump",
-    "name": "Maximus",
-    "sol": 0.1522030170000001,
-    "spaet": false,
-    "symbol": "MAXI",
-    "t": 1796301843.070905
-   },
-   {
-    "dauer": 163.89229893684387,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "4AE643XyT8gHkA6ZyyZtBqnqY9vN1S4DvTspXUGXpump",
-    "name": "67%",
-    "sol": 3.365690777000013,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1796301878.4142811
-   },
    {
     "dauer": 899.9250395298004,
     "ersteller_verkauft": true,
@@ -976,6 +954,22 @@
     "spaet": false,
     "symbol": "LaBRADOR",
     "t": 1796305304.248371
+   },
+   {
+    "dauer": 181.75278401374817,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "2y6LKoFtj3Pop98zgag5crV6PNnUssSmVaXptxDApump",
+    "name": "Hehe Cat",
+    "sol": 85.00535931599998,
+    "spaet": false,
+    "symbol": "HEHE",
+    "t": 1796305364.2730918
+   },
+   {
+    "mint": "e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump",
+    "spaet": true,
+    "t": 1796305434.1015594
    }
   ],
   "uebersicht": 1796305026.8048725
