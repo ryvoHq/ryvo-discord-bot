@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2600,
+ "laeufe": 2601,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,39 +622,6 @@
    1796337815.3438358
   ],
   "stunde": [
-   {
-    "dauer": 322.884290933609,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "998Tg16WQRimYXs5s7VevAUAJBJ2j8TJJkg2LyqJpump",
-    "name": "RSA Final Boss",
-    "sol": 82.961925533,
-    "spaet": false,
-    "symbol": "RSABOSS",
-    "t": 1796334517.184751
-   },
-   {
-    "dauer": 298.9702470302582,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "6kGQfUeZf6oda6vueCmm1wWFWgmN1rGL9vr3Bhexpump",
-    "name": "Suits",
-    "sol": -0.3035685730000021,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796334519.9944305
-   },
-   {
-    "dauer": 0.005248308181762695,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "GJxYPNUBNYTq9esVYyXUb8rdCxnEAh7uXiaTpAifpump",
-    "name": "Bullcard",
-    "sol": 85.00535906200001,
-    "spaet": false,
-    "symbol": "BCA",
-    "t": 1796334539.4356065
-   },
    {
     "dauer": 262.2955050468445,
     "ersteller_verkauft": false,
@@ -1088,6 +1055,49 @@
     "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
     "spaet": true,
     "t": 1796338085.3987653
+   },
+   {
+    "mint": "Cet1LbidP8zsMREKQwcZvLiyhSEij3vWhFKaw3wLpump",
+    "spaet": true,
+    "t": 1796338192.0772033
+   },
+   {
+    "mint": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+    "spaet": true,
+    "t": 1796338220.7215083
+   },
+   {
+    "dauer": 333.1386902332306,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "FAJ3d5mUZaJwT4qM1PBjGivXFn7B4ibKshTk8ZRbpump",
+    "name": "Iboobprofen",
+    "sol": -0.30129836700000057,
+    "spaet": false,
+    "symbol": "$IBOOB ",
+    "t": 1796338237.1696928
+   },
+   {
+    "dauer": 67.13201928138733,
+    "ersteller_verkauft": true,
+    "kaeufer": 122,
+    "mint": "6V1A7vpT5ZD7Jv7AeSGsWQvKpLBvxboBXDckz2aqpump",
+    "name": "Singularity Inu",
+    "sol": 85.00535935299996,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796338252.187143
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Sn8hgDXVY3K6Drd8jTQziEprh4dzUQeJtAkZLsjpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796338297.2501953
    }
   ],
   "uebersicht": 1796335966.911439
