@@ -613,18 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2522,
+ "laeufe": 2523,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796314818.184784
   ],
   "stunde": [
-   {
-    "mint": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
-    "spaet": true,
-    "t": 1796312299.6882603
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -889,6 +884,28 @@
     "spaet": false,
     "symbol": "SQL",
     "t": 1796315765.1906245
+   },
+   {
+    "dauer": 52.330434799194336,
+    "ersteller_verkauft": false,
+    "kaeufer": 238,
+    "mint": "BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump",
+    "name": "SOLANA 2.0",
+    "sol": 85.00535951399995,
+    "spaet": false,
+    "symbol": "SQL",
+    "t": 1796315951.189142
+   },
+   {
+    "dauer": 1.1364996433258057,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "7qbmxiv2b2hX9xCrotWmngfjctGz1oeCufDLCLKzpump",
+    "name": "SUPER QUANTUM INU",
+    "sol": 85.00535906999997,
+    "spaet": false,
+    "symbol": "SQI",
+    "t": 1796316049.9198081
    }
   ],
   "uebersicht": 1796313318.7528906
