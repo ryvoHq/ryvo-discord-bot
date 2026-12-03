@@ -613,21 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2488,
+ "laeufe": 2489,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796302848.9175975,
    1796304426.7165673,
    1796305026.8048725,
    1796305926.6071792
   ],
   "stunde": [
-   {
-    "mint": "9AKghhKZTmxHH5xjAnJ2Fonczq1stM3EmeaCoRgapump",
-    "spaet": true,
-    "t": 1796302990.4617968
-   },
    {
     "dauer": 177.56197881698608,
     "ersteller_verkauft": true,
@@ -957,6 +951,50 @@
     "mint": "GhWwe7sJuCiiC5tqFnMF2e5APUFjSc7FLrr8nKgepump",
     "spaet": true,
     "t": 1796306263.4251006
+   },
+   {
+    "dauer": 10.188719511032104,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2d8NhUjm2nTpw9Bz8rbrdgNkj8sh5YiNv7tPrnhZpump",
+    "name": "Migrate Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Migrate ",
+    "t": 1796306387.9817793
+   },
+   {
+    "dauer": 141.33890986442566,
+    "ersteller_verkauft": true,
+    "kaeufer": 142,
+    "mint": "AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump",
+    "name": "qOMPUTE",
+    "sol": 84.2629673689999,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796306460.4133928
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FbsQM3QSFZY1EGT1CgYi6b3vCb1NaPjhfAy8uqFpump",
+    "name": "Quantum Intelligence",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796306501.3952715
+   },
+   {
+    "dauer": 170.6403956413269,
+    "ersteller_verkauft": false,
+    "kaeufer": 132,
+    "mint": "F6nc8uToGbTnh3nUz1vvry1rPcdpceEpU5vbS2xipump",
+    "name": "Warren Currency",
+    "sol": 85.00535929000006,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796306573.6398325
    }
   ],
   "uebersicht": 1796305026.8048725
