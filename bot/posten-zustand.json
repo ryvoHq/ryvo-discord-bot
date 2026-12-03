@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2432,
+ "laeufe": 2433,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "mint": "CkGuGpGoLfaRKk8Bg4cYVqRJPaaoci64C3kb9YBepump",
-    "spaet": true,
-    "t": 1796287197.2944126
-   },
-   {
-    "dauer": 0.0003635883331298828,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "H8qajWmyVWjis5g3RX7qTzZqGT7ptFnz8ntgPpgLpump",
-    "name": "Pending Ink",
-    "sol": 85.00535907099999,
-    "spaet": false,
-    "symbol": "PENDINK",
-    "t": 1796287248.9228928
-   },
    {
     "dauer": 101.83183979988098,
     "ersteller_verkauft": false,
@@ -814,12 +798,27 @@
     "spaet": false,
     "symbol": "FTS",
     "t": 1796290355.9042234
+   },
+   {
+    "mint": "4oGvX43UPuzs1HQgKAJSfQUn2KmonHApvkoC3vnRpump",
+    "spaet": true,
+    "t": 1796290691.8891804
+   },
+   {
+    "mint": "3n6TPYvZTDdmVsyPFc8qiXDBTxVN8CkrcSR5pg53pump",
+    "spaet": true,
+    "t": 1796290732.1103125
+   },
+   {
+    "mint": "ASL4qcemSAqdwtmGfKku5v4HHkubsU6kCMqFxRigpump",
+    "spaet": true,
+    "t": 1796290801.0637906
    }
   ],
   "uebersicht": 1796289721.7371848
  },
  "momentum_sperre": {
-  "BTC": 1796277494.1718836,
+  "BTC": 1796290972.3400242,
   "ETH": 1796277195.9770486,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796275693.999865,
