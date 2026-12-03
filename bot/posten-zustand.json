@@ -613,26 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2514,
+ "laeufe": 2515,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "G1LMc63kzbd1fvcunRmcjYAe4dW62VUxXp4862D6pump",
-    "spaet": true,
-    "t": 1796310025.7427993
-   },
-   {
-    "mint": "6LsdeCCF1tyodwr5vsssNWin8tQ5HGUsQqgTNiJkpump",
-    "spaet": true,
-    "t": 1796310152.48051
-   },
-   {
-    "mint": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
-    "spaet": true,
-    "t": 1796310154.7965693
-   },
    {
     "mint": "BwdnFUTwy99FNBu7eict6efBsBjsdGB5ADR6J518pump",
     "spaet": true,
@@ -865,6 +850,28 @@
     "spaet": false,
     "symbol": "TGXPT",
     "t": 1796313428.0433397
+   },
+   {
+    "dauer": 191.80988883972168,
+    "ersteller_verkauft": false,
+    "kaeufer": 169,
+    "mint": "3d9nJ89UgEUujXrb5c112bHeRSovBhHHJNKU5kHkpump",
+    "name": "FIGHT",
+    "sol": 85.00535966100007,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796313668.7815824
+   },
+   {
+    "dauer": 162.51325011253357,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "368LVMp6WLd64YAozdcBXP7X2cGnNTDRh2keQ3papump",
+    "name": "monke",
+    "sol": 0.29217643599999993,
+    "spaet": false,
+    "symbol": "niga",
+    "t": 1796313916.9778485
    }
   ],
   "uebersicht": 1796313318.7528906
@@ -914,8 +921,8 @@
    "zeit": 1796275389.9705007
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796288400000,
-   "zeit": 1796292164.0780168
+   "t": 1796310000000,
+   "zeit": 1796313917.4630003
   }
  },
  "status_nachricht": "1575110333385801839",
