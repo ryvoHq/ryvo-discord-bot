@@ -595,20 +595,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2378,
+ "laeufe": 2379,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796272306.6621227,
    1796274447.1906788,
    1796275047.106585
   ],
   "stunde": [
-   {
-    "mint": "H3fPNn6WR8bhuWiokbPvmgh9ksBEJ6xK7XTH28zWpump",
-    "spaet": true,
-    "t": 1796272220.7640793
-   },
    {
     "mint": "7qiUHFVELgxEVAnAL5btDe3BpM7vWKnqMQP9Czbdpump",
     "spaet": true,
@@ -751,6 +745,27 @@
     "mint": "HGRpb89w7fgEqV9SToqgrf1PMGLcbegrfrBuLCVxpump",
     "spaet": true,
     "t": 1796275469.3195179
+   },
+   {
+    "dauer": 65.83711314201355,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4Hr9oa3V8jMtnfmQksouR7TEozTPD6mSnJkYDG76pump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.005359072,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796275823.9755087
+   },
+   {
+    "mint": "7fRsmS6PhxnPuEAmM98FLu1T6XSSKhopLETiCyCSn74x",
+    "spaet": true,
+    "t": 1796275841.5953124
+   },
+   {
+    "mint": "GDTJi6v4GgDRtnRN1Qi2HhvQ13J2irzpowYcVoL5pump",
+    "spaet": true,
+    "t": 1796275892.194805
    }
   ],
   "uebersicht": 1796274747.1318827
