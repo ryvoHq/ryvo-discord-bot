@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2534,
+ "laeufe": 2535,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,28 +622,6 @@
    1796318938.6627786
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ht9zus7UGY8MRciSR6cSo91G4n7HZA5LNSkvuu2pump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796315687.8139877
-   },
-   {
-    "dauer": 11.13897180557251,
-    "ersteller_verkauft": false,
-    "kaeufer": 111,
-    "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x",
-    "name": "SQLANA",
-    "sol": 85.00535933799998,
-    "spaet": false,
-    "symbol": "SQL",
-    "t": 1796315765.1906245
-   },
    {
     "dauer": 52.330434799194336,
     "ersteller_verkauft": false,
@@ -1071,6 +1049,28 @@
     "mint": "E9eKB2GqkkGHUPrRzjYuYTp8tfpASpTAJSdgJ6pipump",
     "spaet": true,
     "t": 1796319149.7596183
+   },
+   {
+    "dauer": 142.50316095352173,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "BHLANgMx9pyzpAL7TjxwoFcUXde5Xbyyb6kmgmgYpump",
+    "name": "Ramming All Mistresses",
+    "sol": 0.32271046800000014,
+    "spaet": false,
+    "symbol": "RAM",
+    "t": 1796319250.8129609
+   },
+   {
+    "dauer": 31.01453447341919,
+    "ersteller_verkauft": false,
+    "kaeufer": 95,
+    "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+    "name": "SUPER QUANTUM INU",
+    "sol": 85.0053594,
+    "spaet": false,
+    "symbol": "SQI",
+    "t": 1796319431.440678
    }
   ],
   "uebersicht": 1796317032.3255315
