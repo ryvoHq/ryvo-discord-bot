@@ -613,42 +613,16 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2482,
+ "laeufe": 2483,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796302246.7365987,
    1796302848.9175975,
-   1796304426.7165673
+   1796304426.7165673,
+   1796305026.8048725
   ],
   "stunde": [
-   {
-    "dauer": 617.8208856582642,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "3Yuito3W2XhvWMhmvDw2KMTH7LoFT9F4Dbx2bEicpump",
-    "name": "Matthew Prunce",
-    "sol": 85.00535908500001,
-    "spaet": false,
-    "symbol": "PRUNCE",
-    "t": 1796301375.2573268
-   },
-   {
-    "mint": "HEW2zMfePdSg9n8rbHA92DzxAhuVqqBimx1Q5Zdepump",
-    "spaet": true,
-    "t": 1796301376.024737
-   },
-   {
-    "dauer": 188.86458253860474,
-    "ersteller_verkauft": true,
-    "kaeufer": 170,
-    "mint": "iaJQNJwSQfYp7baqmuHzh7HHDCk4Fyo6uE59x7Tpump",
-    "name": "Hehe Cat",
-    "sol": 85.005359164,
-    "spaet": false,
-    "symbol": "HEHE",
-    "t": 1796301397.3255167
-   },
    {
     "dauer": 181.8102765083313,
     "ersteller_verkauft": true,
@@ -931,9 +905,53 @@
     "mint": "BDGGpAEH1fGg6HKtvQdWP4TY5QAKVLCi3jUHu1x7Ycwm",
     "spaet": true,
     "t": 1796304705.6403086
+   },
+   {
+    "dauer": 1226.1538004875183,
+    "ersteller_verkauft": false,
+    "kaeufer": 532,
+    "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+    "name": "Vaguepost King",
+    "sol": 85.1864737689999,
+    "spaet": false,
+    "symbol": "Vague",
+    "t": 1796304748.0302782
+   },
+   {
+    "dauer": 97.2662672996521,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "oBxVnzb89EhMcESAVNiRABnbV6n2gWWv1LSf5eypump",
+    "name": "dogbaton",
+    "sol": 2.9622235969999995,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1796304758.8215163
+   },
+   {
+    "dauer": 16.51783585548401,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "DFnW1gJ4qW3fY6HXNkbKDFZBj1Zmkqzf2pMcC4uCpump",
+    "name": "KIMCHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1796304832.1850362
+   },
+   {
+    "dauer": 107.33073258399963,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5vFNskC6w9T41Ed8UJRJZ9SUD15BgfxmXJi72s11pump",
+    "name": " Runner the Horse",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RUNNER",
+    "t": 1796304958.3923495
    }
   ],
-  "uebersicht": 1796301346.8946846
+  "uebersicht": 1796305026.8048725
  },
  "momentum_sperre": {
   "BTC": 1796302549.773686,
