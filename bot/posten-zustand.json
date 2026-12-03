@@ -595,51 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2341,
+ "laeufe": 2342,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796260101.2985203
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 53.241519927978516,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "6SsfpywoS5MuhWKbsdvEyuMzXAiNT2RB45xfnR23pump",
-    "name": "HumpDayCamel",
-    "sol": 5.235140884000001,
-    "spaet": false,
-    "symbol": "HDC",
-    "t": 1796259935.966357
-   },
-   {
-    "dauer": 68.79667806625366,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "GtwaoEniQQ9hM7ApiLmMPBeiJk3h5WYAi3Ka24pmpump",
-    "name": "MAYHEM INU",
-    "sol": 0.8306169940000003,
-    "spaet": false,
-    "symbol": "MAYHEM",
-    "t": 1796259993.9418688
-   },
-   {
-    "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-    "spaet": true,
-    "t": 1796260070.5839746
-   },
-   {
-    "dauer": 189.95727634429932,
-    "ersteller_verkauft": false,
-    "kaeufer": 297,
-    "mint": "DoRwBVwGjUrmZqs2eJYoaWG4czVVZzaFyevfDxf3pump",
-    "name": "quantasm",
-    "sol": 84.20692729699998,
-    "spaet": false,
-    "symbol": "quantasm",
-    "t": 1796260094.5255356
-   },
    {
     "mint": "jfxXanXeokfUUeLSE5Z9UeKqPVJnKWssvK8D63apump",
     "spaet": true,
@@ -813,6 +773,28 @@
     "spaet": false,
     "symbol": "cap",
     "t": 1796263410.9004874
+   },
+   {
+    "dauer": 283.646680355072,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "CPTeikCe1CYpP5rwFzVV4FucnmcQtjVMwvzz31kDpump",
+    "name": "Chaotic Rocket",
+    "sol": 0.11004040100000015,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796263658.7565916
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "4pNjsVSvhyF6SPHj8zCdg7Mv4JdtRNBfxD9vCNEUpump",
+    "name": "Grokia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKIA",
+    "t": 1796263729.9083295
    }
   ],
   "uebersicht": 1796262844.5378723
