@@ -595,45 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2403,
+ "laeufe": 2404,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796279646.4239573
   ],
   "stunde": [
-   {
-    "dauer": 612.7812218666077,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "6a6UtTdmRHkKcC4fCNZZFHqsYGkkmJu2BNbQs949pump",
-    "name": "Soljack",
-    "sol": 0.14458627400000013,
-    "spaet": false,
-    "symbol": "$SLJK",
-    "t": 1796279159.301109
-   },
-   {
-    "mint": "9BUiVm4tPWcHVPni6Eg9mAZr3yGwA1XHdn2h4xNLpump",
-    "spaet": true,
-    "t": 1796279175.2989426
-   },
-   {
-    "mint": "HnifpWpajgUsbTKciWWzpLkB8mxGWYuQ1sMfUcYGpump",
-    "spaet": true,
-    "t": 1796279297.2681613
-   },
-   {
-    "dauer": 176.30587792396545,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4Ewr9v6N31UcjnhB8RHwqtnmXSA5npzp3Xcmef4Hpump",
-    "name": "Silly cat",
-    "sol": 0.1613291639999998,
-    "spaet": false,
-    "symbol": "Silly",
-    "t": 1796279394.9303715
-   },
    {
     "dauer": 396.9225826263428,
     "ersteller_verkauft": true,
@@ -806,6 +774,17 @@
     "spaet": false,
     "symbol": "beer",
     "t": 1796282665.6893282
+   },
+   {
+    "dauer": 66.12222599983215,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "HKCJeBE8QToSPGiJh55vJiRhMzHWkPxQT4HDZqntpump",
+    "name": "beer",
+    "sol": 0.7246151079999998,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1796282785.767806
    }
   ],
   "uebersicht": 1796282410.6058526
