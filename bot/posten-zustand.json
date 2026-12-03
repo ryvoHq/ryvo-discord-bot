@@ -613,47 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2496,
+ "laeufe": 2497,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796305926.6071792,
-   1796308408.5151498
+   1796308408.5151498,
+   1796309007.9214208
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "QWEfr9EQ1DL2YRcSeKVY1P4y3KWJWgqzM8vQsf7pump",
-    "name": "Quantum Intelligence",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796305252.3243809
-   },
-   {
-    "dauer": 23.835877895355225,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "6Yiebx67chSzo7NdEcEqzL3eGRfiVwPnnnaLXDRBpump",
-    "name": "LaBRADOR",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LaBRADOR",
-    "t": 1796305304.248371
-   },
-   {
-    "dauer": 181.75278401374817,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "2y6LKoFtj3Pop98zgag5crV6PNnUssSmVaXptxDApump",
-    "name": "Hehe Cat",
-    "sol": 85.00535931599998,
-    "spaet": false,
-    "symbol": "HEHE",
-    "t": 1796305364.2730918
-   },
    {
     "mint": "e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump",
     "spaet": true,
@@ -892,6 +860,38 @@
     "spaet": false,
     "symbol": "QMEOW",
     "t": 1796308643.1087801
+   },
+   {
+    "mint": "eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump",
+    "spaet": true,
+    "t": 1796308792.4985223
+   },
+   {
+    "dauer": 192.2889063358307,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "2oQugJPUjpuFffT42wYhUHqNQLj9iv8GsobscbFcpump",
+    "name": "lemonbob",
+    "sol": -0.10225367499999963,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1796308918.9856067
+   },
+   {
+    "mint": "D8TJoEYgtzK1sMQWEkTrHfjTFXfBGiZBi62ZQyWVpump",
+    "spaet": true,
+    "t": 1796308930.4616642
+   },
+   {
+    "dauer": 331.547819852829,
+    "ersteller_verkauft": false,
+    "kaeufer": 264,
+    "mint": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+    "name": "Believe",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Believe",
+    "t": 1796308964.793163
    }
   ],
   "uebersicht": 1796308707.8611436
