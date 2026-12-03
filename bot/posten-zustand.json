@@ -595,32 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2391,
+ "laeufe": 2392,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796279646.4239573
+  ],
   "stunde": [
-   {
-    "dauer": 65.83711314201355,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "4Hr9oa3V8jMtnfmQksouR7TEozTPD6mSnJkYDG76pump",
-    "name": "Post-Quantum Cat",
-    "sol": 85.005359072,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796275823.9755087
-   },
-   {
-    "mint": "7fRsmS6PhxnPuEAmM98FLu1T6XSSKhopLETiCyCSn74x",
-    "spaet": true,
-    "t": 1796275841.5953124
-   },
-   {
-    "mint": "GDTJi6v4GgDRtnRN1Qi2HhvQ13J2irzpowYcVoL5pump",
-    "spaet": true,
-    "t": 1796275892.194805
-   },
    {
     "mint": "9hmMNLtDeY8Y7Xj5a32vAwWH8xEz6HwxQkE5agq1Jcip",
     "spaet": true,
@@ -849,6 +830,28 @@
     "mint": "HnifpWpajgUsbTKciWWzpLkB8mxGWYuQ1sMfUcYGpump",
     "spaet": true,
     "t": 1796279297.2681613
+   },
+   {
+    "dauer": 176.30587792396545,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4Ewr9v6N31UcjnhB8RHwqtnmXSA5npzp3Xcmef4Hpump",
+    "name": "Silly cat",
+    "sol": 0.1613291639999998,
+    "spaet": false,
+    "symbol": "Silly",
+    "t": 1796279394.9303715
+   },
+   {
+    "dauer": 396.9225826263428,
+    "ersteller_verkauft": true,
+    "kaeufer": 338,
+    "mint": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+    "name": "The Great Rekey",
+    "sol": 85.00535926399996,
+    "spaet": false,
+    "symbol": "REKEY",
+    "t": 1796279558.459287
    }
   ],
   "uebersicht": 1796278390.1478682
