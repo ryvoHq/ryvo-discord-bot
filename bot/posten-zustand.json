@@ -595,44 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2421,
+ "laeufe": 2422,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 217.26729011535645,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "8wRV8n5QWKrwExtB8ZfoQ6Aa2nYX6FoLacmDXMsDpump",
-    "name": "attention",
-    "sol": 0.8677029029999999,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1796284066.758754
-   },
-   {
-    "dauer": 82.27388739585876,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "3sddmKdtPD24cxdHHX57qbLsSvQk7P12nPcEmP7apump",
-    "name": "Missiletoe",
-    "sol": 3.521150636999997,
-    "spaet": false,
-    "symbol": "Missiletoe",
-    "t": 1796284176.604799
-   },
-   {
-    "dauer": 156.24664068222046,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "6fbi7jhLsvw9oUT2VbC2rqHxnZ1HqCWdjg5HcF6Zpump",
-    "name": "Doomed Rocket",
-    "sol": 0.25828624799999994,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1796284255.2988367
-   },
    {
     "dauer": 240.1065649986267,
     "ersteller_verkauft": true,
@@ -853,6 +820,27 @@
     "spaet": false,
     "symbol": "$ABU",
     "t": 1796287536.6004608
+   },
+   {
+    "mint": "CGJBoHxHduSXWV9nAYeQXzazbhh4YcFxWHQ6q3uQpump",
+    "spaet": true,
+    "t": 1796287713.0687115
+   },
+   {
+    "dauer": 234.12645173072815,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "H1rxFZ9w4TkLH9aYcDTT8FnUFTXPjME2zQ81Yyzupump",
+    "name": "Slyona",
+    "sol": 0.11488076900000005,
+    "spaet": false,
+    "symbol": "SLY",
+    "t": 1796287860.6358352
+   },
+   {
+    "mint": "DqA1nAqLWXf9qiAfTytFAVkNorgXjdK2ySzrbC9apump",
+    "spaet": true,
+    "t": 1796287894.4757383
    }
   ],
   "uebersicht": 1796286080.0790255
