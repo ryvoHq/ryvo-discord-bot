@@ -613,18 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2521,
+ "laeufe": 2522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796314818.184784
   ],
   "stunde": [
-   {
-    "mint": "WxR3YxVBLKxFwtXKTeHyM1kXLvSpACB8PuiJAWypump",
-    "spaet": true,
-    "t": 1796311997.906425
-   },
    {
     "mint": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
     "spaet": true,
@@ -856,6 +851,44 @@
     "mint": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
     "spaet": true,
     "t": 1796315405.364994
+   },
+   {
+    "mint": "LJ43qcPswjAmXBRkuxBL6vbrDHAy4i55hXpr66gpump",
+    "spaet": true,
+    "t": 1796315595.0459728
+   },
+   {
+    "dauer": 78.09636402130127,
+    "ersteller_verkauft": false,
+    "kaeufer": 468,
+    "mint": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+    "name": "Post Quantum Coin",
+    "sol": 85.05128062599982,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796315611.8682878
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ht9zus7UGY8MRciSR6cSo91G4n7HZA5LNSkvuu2pump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796315687.8139877
+   },
+   {
+    "dauer": 11.13897180557251,
+    "ersteller_verkauft": false,
+    "kaeufer": 111,
+    "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x",
+    "name": "SQLANA",
+    "sol": 85.00535933799998,
+    "spaet": false,
+    "symbol": "SQL",
+    "t": 1796315765.1906245
    }
   ],
   "uebersicht": 1796313318.7528906
