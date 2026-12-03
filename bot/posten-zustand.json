@@ -613,57 +613,16 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2591,
+ "laeufe": 2592,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796333578.8369668,
    1796333578.8369668,
-   1796335066.6399412
+   1796335066.6399412,
+   1796335966.911439
   ],
   "stunde": [
-   {
-    "mint": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
-    "spaet": true,
-    "t": 1796332133.2376816
-   },
-   {
-    "mint": "J6WqLC63XCEPU6DyGudvZfVTVGAbCY3MgZcJHNW5pump",
-    "spaet": true,
-    "t": 1796332229.0119445
-   },
-   {
-    "dauer": 74.66284894943237,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "2QdTtL8KjsFep1BYe7AKFaJg3dc5WKWePvCM8y6dpump",
-    "name": "Thai Thai",
-    "sol": 0.3269611800000003,
-    "spaet": false,
-    "symbol": "T",
-    "t": 1796332244.6236086
-   },
-   {
-    "mint": "2y9eQ9QdzeaM6Rtk4JeDz2aVt8F399aPrXVYMBXNpump",
-    "spaet": true,
-    "t": 1796332253.6227021
-   },
-   {
-    "dauer": 52.597530126571655,
-    "ersteller_verkauft": true,
-    "kaeufer": 96,
-    "mint": "85hrTH5tPvGx19zGUznr6EyZJZC5banKp2Ax4t76pump",
-    "name": "Michael Dell",
-    "sol": 84.24325816200003,
-    "spaet": false,
-    "symbol": "DELL",
-    "t": 1796332286.8600755
-   },
-   {
-    "mint": "4194LbWU15Fwqnx6itRgmTHER8sibM7tkEK16uVtpump",
-    "spaet": true,
-    "t": 1796332365.4206426
-   },
    {
     "mint": "74f7LkMnUdJ4Rf1Hd4gG5Rg93ZYPWT3UCtnZrNmvpump",
     "spaet": true,
@@ -966,9 +925,31 @@
     "spaet": false,
     "symbol": "ELON",
     "t": 1796335653.2576742
+   },
+   {
+    "dauer": 43.9100296497345,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CprgXGHqYR1Atvvqn8fEtoSi9L4m6u4b1YHr2jKwpump",
+    "name": "HANS",
+    "sol": 29.505313789999995,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796335737.252897
+   },
+   {
+    "dauer": 1251.7079796791077,
+    "ersteller_verkauft": true,
+    "kaeufer": 588,
+    "mint": "GyLuCXcH18a2D44cfXZs1GUghxxbktLUnEzXTFdRpump",
+    "name": "Jacob Hillhouse",
+    "sol": 92.33887748999996,
+    "spaet": false,
+    "symbol": "HILLHOUSE",
+    "t": 1796335853.6682816
    }
   ],
-  "uebersicht": 1796332078.9056203
+  "uebersicht": 1796335966.911439
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
