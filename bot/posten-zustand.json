@@ -613,16 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2516,
+ "laeufe": 2517,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
-    "spaet": true,
-    "t": 1796310704.1813824
-   },
    {
     "dauer": 120.93871688842773,
     "ersteller_verkauft": true,
@@ -850,6 +845,17 @@
     "mint": "DhrTzDBSn5kr4gJpbZVdSgHaeUrKDRihQLYvBJmepump",
     "spaet": true,
     "t": 1796314173.6515403
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "85Mv6qiXbsapTGoTFDb5RZuBqCeLNYq9xkJKvvDNpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796314285.035153
    }
   ],
   "uebersicht": 1796313318.7528906
