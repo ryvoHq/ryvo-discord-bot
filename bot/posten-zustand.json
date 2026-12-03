@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2434,
+ "laeufe": 2435,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,38 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "mint": "CGJBoHxHduSXWV9nAYeQXzazbhh4YcFxWHQ6q3uQpump",
-    "spaet": true,
-    "t": 1796287713.0687115
-   },
-   {
-    "dauer": 234.12645173072815,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "H1rxFZ9w4TkLH9aYcDTT8FnUFTXPjME2zQ81Yyzupump",
-    "name": "Slyona",
-    "sol": 0.11488076900000005,
-    "spaet": false,
-    "symbol": "SLY",
-    "t": 1796287860.6358352
-   },
-   {
-    "mint": "DqA1nAqLWXf9qiAfTytFAVkNorgXjdK2ySzrbC9apump",
-    "spaet": true,
-    "t": 1796287894.4757383
-   },
-   {
-    "dauer": 222.38735342025757,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "Bzs1n2xyAF8DNZRzYAeHYFUSZpkZxgvN3szJkt7gpump",
-    "name": "EVILcoin",
-    "sol": 1.0249525500000003,
-    "spaet": false,
-    "symbol": "EVIL",
-    "t": 1796287929.0244045
-   },
    {
     "dauer": 140.32775139808655,
     "ersteller_verkauft": false,
@@ -802,17 +770,54 @@
     "spaet": false,
     "symbol": "Quinnie",
     "t": 1796291042.881867
+   },
+   {
+    "mint": "Cg6hWJ5yvo2B9ER2aSkUP6mUGtRHjPtHKvoX96VEpump",
+    "spaet": true,
+    "t": 1796291294.7547789
+   },
+   {
+    "mint": "YzR2Qd8A8JZdBRw8Q31V1KvRn6rWysPFiY369tkpump",
+    "spaet": true,
+    "t": 1796291384.5283842
+   },
+   {
+    "dauer": 165.17107248306274,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "DPeTHCaDsMxPMKSB6R1ZL3B1hxcruJcnkVnGLkNqpump",
+    "name": "PAT",
+    "sol": 0.1969468060000002,
+    "spaet": false,
+    "symbol": "PAT",
+    "t": 1796291400.22123
+   },
+   {
+    "dauer": 144.33409595489502,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2vctPZFxKgxEcGjrQuXahm3bZWC7Xb36vKk1G3Mzpump",
+    "name": "SuperINU",
+    "sol": 1.2357713130000003,
+    "spaet": false,
+    "symbol": "SuperINU",
+    "t": 1796291443.248861
+   },
+   {
+    "mint": "BowwBeXpUL2cYBzK6hx8d6VpQTsSKPyZaxGphr31pump",
+    "spaet": true,
+    "t": 1796291528.959025
    }
   ],
   "uebersicht": 1796289721.7371848
  },
  "momentum_sperre": {
   "BTC": 1796290972.3400242,
-  "ETH": 1796277195.9770486,
+  "ETH": 1796291569.0270784,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796275693.999865,
   "MOODENG": 1795682429.2791297,
-  "SOL": 1796276594.1189804,
+  "SOL": 1796291569.0270784,
   "TRUMP": 1796136869.7508736,
   "XRP": 1795791003.9843273,
   "xyz:CL": 1796136869.7508736,
