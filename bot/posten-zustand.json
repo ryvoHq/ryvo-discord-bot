@@ -613,16 +613,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2513,
+ "laeufe": 2514,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "3zzFF9MN4otXSZe99Dtn64qpCG11QrZhpmTvejwdpump",
-    "spaet": true,
-    "t": 1796309767.9734445
-   },
    {
     "mint": "G1LMc63kzbd1fvcunRmcjYAe4dW62VUxXp4862D6pump",
     "spaet": true,
@@ -859,6 +854,17 @@
     "spaet": false,
     "symbol": "QI",
     "t": 1796313265.2158377
+   },
+   {
+    "dauer": 167.73347783088684,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "N3tZkej88BM4qbMeuvBuZya1ym9FXBHdDX885jvpump",
+    "name": "Typicalgamerxpiratetoken",
+    "sol": 0.03747635500000004,
+    "spaet": false,
+    "symbol": "TGXPT",
+    "t": 1796313428.0433397
    }
   ],
   "uebersicht": 1796313318.7528906
@@ -900,8 +906,8 @@
    "zeit": 1796302846.1190407
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796263200000,
-   "zeit": 1796266859.2989812
+   "t": 1796310000000,
+   "zeit": 1796313617.4325342
   },
   "smt:BTC:ETH": {
    "t": 1796270400000,
