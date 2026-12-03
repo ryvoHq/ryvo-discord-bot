@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2528,
+ "laeufe": 2529,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,44 +622,6 @@
    1796317332.7706437
   ],
   "stunde": [
-   {
-    "dauer": 165.37334752082825,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "28RAmeAoFXvTA7RMj515UxjnZMqPvCheDzgrkwyFpump",
-    "name": "Smuggling Inu",
-    "sol": 0.3214535099999998,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796314141.7718358
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MExdcmZzFgJ2RZyzd1j43vhmMpVmx3kdt93nZfKpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796314168.2233303
-   },
-   {
-    "mint": "DhrTzDBSn5kr4gJpbZVdSgHaeUrKDRihQLYvBJmepump",
-    "spaet": true,
-    "t": 1796314173.6515403
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "85Mv6qiXbsapTGoTFDb5RZuBqCeLNYq9xkJKvvDNpump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796314285.035153
-   },
    {
     "dauer": 1053.0094921588898,
     "ersteller_verkauft": false,
@@ -983,6 +945,54 @@
     "mint": "FzuktnXsYzpUv8kodWynagMdCtLBv2uQ2pA4nrmcpump",
     "spaet": true,
     "t": 1796317618.610435
+   },
+   {
+    "dauer": 129.85320448875427,
+    "ersteller_verkauft": false,
+    "kaeufer": 156,
+    "mint": "G9NGfkq1SmFMyMn12ED73pmN7PiNioNwK8TVBAGapump",
+    "name": "Warren Currency",
+    "sol": 85.00535930699996,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796317641.034382
+   },
+   {
+    "mint": "ARtdMSTt94ENSfXvbYeNwqQjV4a4Si1ye41m8Fcspump",
+    "spaet": true,
+    "t": 1796317780.7061157
+   },
+   {
+    "dauer": 32.98637652397156,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump",
+    "name": "Claude Omnix",
+    "sol": 85.00535910899997,
+    "spaet": false,
+    "symbol": "Omnix",
+    "t": 1796317878.4196439
+   },
+   {
+    "mint": "ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump",
+    "spaet": true,
+    "t": 1796317881.589556
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6Z1GnLVjHD2t3YfH1DhKUYUvfZjq4SQ8Npw5rzy6pump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796317903.6198912
+   },
+   {
+    "mint": "B9h4jdHqaJo5Sv8Er5qUD5gyDbTai33ntp3A3mbVpump",
+    "spaet": true,
+    "t": 1796317920.2178326
    }
   ],
   "uebersicht": 1796317032.3255315
