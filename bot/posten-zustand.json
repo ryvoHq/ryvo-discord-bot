@@ -613,42 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2499,
+ "laeufe": 2500,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796305926.6071792,
    1796308408.5151498,
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "dauer": 191.05679178237915,
-    "ersteller_verkauft": true,
-    "kaeufer": 258,
-    "mint": "EWGqAdHAgvvqFKt7htMzxAPdm9pqt3xW4rympYMYpump",
-    "name": "qOMPUTE",
-    "sol": 85.0053599239999,
-    "spaet": false,
-    "symbol": "qOMPUTE",
-    "t": 1796305752.8502395
-   },
-   {
-    "mint": "2id3mBNREdAkwQwGQvZSddmk8bFmL7F2z7ENpBnapump",
-    "spaet": true,
-    "t": 1796305802.5474937
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7939mjn4fGSuDKpAyBaQ3213AJVtwFfH1GBqbhvpump",
-    "name": "Quantum Intelligence",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796305840.5928664
-   },
    {
     "mint": "8knMUnw7bpb7GeH3LnRtkbxQVwVARieT5QDwQ2qfpump",
     "spaet": true,
@@ -892,6 +864,43 @@
     "mint": "CJtPxGGkaeSVG6mviuvVoQWr4gcw5LdCuUQk3p6mpump",
     "spaet": true,
     "t": 1796309173.0823941
+   },
+   {
+    "mint": "7ZWzD6aj6E3qd8gzaRo3Rhgz91ZpYHpTVmD2CuWDpump",
+    "spaet": true,
+    "t": 1796309515.3398957
+   },
+   {
+    "mint": "DFBBegzsR8EUKf86r8Wp2QuYsdRPy1hmQgg5KabPpump",
+    "spaet": true,
+    "t": 1796309532.011713
+   },
+   {
+    "dauer": 179.1586537361145,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8pVejsEujnFnsnzMnhLGGGaxUeiitKSKgHWD7N7Hpump",
+    "name": "Jensen Quantang",
+    "sol": 0.20086988900000002,
+    "spaet": false,
+    "symbol": "QUANTANG",
+    "t": 1796309541.275052
+   },
+   {
+    "mint": "2wnJKmx5Wv5wHovFgBPE6QnKfNxP3AG3LMoEgTXDpump",
+    "spaet": true,
+    "t": 1796309559.6258597
+   },
+   {
+    "dauer": 172.0673041343689,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HyJN3J42xB4vEeijEiKPUrjS3YCfhSbGqkPyVL8gpump",
+    "name": "CHICKEN CEO",
+    "sol": 0.13841716799999998,
+    "spaet": false,
+    "symbol": "CLUCK",
+    "t": 1796309638.3918912
    }
   ],
   "uebersicht": 1796308707.8611436
