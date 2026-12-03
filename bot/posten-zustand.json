@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2376,
+ "laeufe": 2377,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -604,39 +604,6 @@
    1796272306.6621227
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
-    "name": "Marscoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MARS",
-    "t": 1796269651.0923183
-   },
-   {
-    "dauer": 290.82464718818665,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "6Di2CNJg56p7wA5KnmWJDez5qDC3YJdhXGrWu8FEpump",
-    "name": "wrappedape",
-    "sol": 0.6978471230000008,
-    "spaet": false,
-    "symbol": "wApe",
-    "t": 1796269767.5756986
-   },
-   {
-    "dauer": 158.14869379997253,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7QNH4DoomRYcv6KWTk4syeVcJZnSYdpaTywnw51Bpump",
-    "name": "organic",
-    "sol": 16.410798025,
-    "spaet": false,
-    "symbol": "orgi",
-    "t": 1796269805.795989
-   },
    {
     "mint": "ACkUBSqpkuX8Gwx6wZwziKc26uQQuo9EeFrKPUWtpump",
     "spaet": true,
@@ -830,6 +797,32 @@
     "mint": "AgB1Yjb3EwJUcAiFAEDTVv1e5uQ4j8rmgS522oappump",
     "spaet": true,
     "t": 1796272900.697787
+   },
+   {
+    "mint": "HgoQnHmk1xgB814Svq5kRJAEGGktaVDVDE6xxXW8pump",
+    "spaet": true,
+    "t": 1796273333.794441
+   },
+   {
+    "mint": "H9GzkVVfgMgNQZqJkhPdcVKPRqyVRBSiZGa7BPJpump",
+    "spaet": true,
+    "t": 1796273336.0025485
+   },
+   {
+    "dauer": 117.1763608455658,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "A7CJ3CpfYW4vuFNDtdWV9U141ggX3wdcDx42ovd7pump",
+    "name": "pizza moon",
+    "sol": 0.23416655699999986,
+    "spaet": false,
+    "symbol": "pza",
+    "t": 1796273390.3179243
+   },
+   {
+    "mint": "CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP",
+    "spaet": true,
+    "t": 1796273500.9771268
    }
   ],
   "uebersicht": 1796271106.9049447
