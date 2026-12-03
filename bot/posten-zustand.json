@@ -595,29 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2417,
+ "laeufe": 2418,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "dauer": 95.74748849868774,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "6irR5esDDodWCUgkx2zJNp6GMRyECcAedhDyMSndpump",
-    "name": "baton",
-    "sol": 84.86724590399997,
-    "spaet": false,
-    "symbol": "baton",
-    "t": 1796283084.3250859
-   },
-   {
-    "mint": "34VWcweHC1WELC5zQnPC8TCrkke99gzQ3Z6SYXBKpump",
-    "spaet": true,
-    "t": 1796283351.5247712
-   },
    {
     "mint": "GEFzPH3zjwgsM6qtBLcXr1bC48iSy9hQdJzFg7jpump",
     "spaet": true,
@@ -850,6 +834,38 @@
     "spaet": false,
     "symbol": "beer",
     "t": 1796286537.09965
+   },
+   {
+    "dauer": 110.22081565856934,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7a6tLaKFNYHWiMTE5WSthjP5Fx3kCrfMRjopGjntpump",
+    "name": "DERPCAT",
+    "sol": 1.3848118799999998,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796286680.8264103
+   },
+   {
+    "dauer": 0.00037288665771484375,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "5xCYgtWgzaHfAPTKFV9sr7rm1ufho45rsgoaoHz1pump",
+    "name": "Glider Goodboy 2",
+    "sol": 85.005359071,
+    "spaet": false,
+    "symbol": "GLIDEPUP",
+    "t": 1796286868.5025141
+   },
+   {
+    "mint": "GmEQF4bXfvemB1HbS9QgCk1A5bzuueg6VKAr8CbDpump",
+    "spaet": true,
+    "t": 1796286906.0503564
+   },
+   {
+    "mint": "JBReiVLZDKu6mm1ko3y2aF1U8xbCiMgdQvWx1RYXpump",
+    "spaet": true,
+    "t": 1796286946.4043446
    }
   ],
   "uebersicht": 1796286080.0790255
