@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2392,
+ "laeufe": 2393,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -852,6 +852,22 @@
     "spaet": false,
     "symbol": "REKEY",
     "t": 1796279558.459287
+   },
+   {
+    "dauer": 600.6772515773773,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "9ApuPrfpBtJLmo11Vp8x2s6ejvCp3Emr5m55GwwVpump",
+    "name": "Miss",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Miss",
+    "t": 1796279884.6541498
+   },
+   {
+    "mint": "pCuLoKcEkn9i19M2Sni4yr9dH5KdvC3zJ11E3N4pump",
+    "spaet": true,
+    "t": 1796279932.70292
    }
   ],
   "uebersicht": 1796278390.1478682
@@ -867,7 +883,7 @@
   "XRP": 1795791003.9843273,
   "xyz:CL": 1796136869.7508736,
   "xyz:NVDA": 1796222309.9030786,
-  "xyz:SILVER": 1796262848.3021665,
+  "xyz:SILVER": 1796279954.7586112,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
  },
