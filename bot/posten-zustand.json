@@ -613,53 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2601,
+ "laeufe": 2602,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796335066.6399412,
    1796335966.911439,
-   1796337815.3438358
+   1796337815.3438358,
+   1796338715.6814792
   ],
   "stunde": [
-   {
-    "dauer": 262.2955050468445,
-    "ersteller_verkauft": false,
-    "kaeufer": 357,
-    "mint": "G9hnAzkhFA2ejSCESZbt1ZeP6s4hCvQ6yS5nKT9W7tYA",
-    "name": "OP_CAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "OPCAT",
-    "t": 1796334825.2111552
-   },
-   {
-    "dauer": 450.2003483772278,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "4jJiHSv5nrmtQSUPUNB2Y1Ht1qRHJFjnHmdgz7Vapump",
-    "name": "elon to the moon",
-    "sol": 0.8205913700000003,
-    "spaet": false,
-    "symbol": "musk",
-    "t": 1796334870.6915653
-   },
-   {
-    "dauer": 241.58746027946472,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "23cuxLdorrPqJiR3BRmwRoAVfsuHSx4qSopfXStNpump",
-    "name": "PocketMoney",
-    "sol": -0.14210786999999975,
-    "spaet": false,
-    "symbol": "Pockez",
-    "t": 1796334944.2784007
-   },
-   {
-    "mint": "HiuTtyM3wFpP2NLwZqE9hj6kFdFpitPrg9L1XfJppump",
-    "spaet": true,
-    "t": 1796335111.532518
-   },
    {
     "dauer": 240.08690977096558,
     "ersteller_verkauft": true,
@@ -1098,6 +1060,49 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796338297.2501953
+   },
+   {
+    "mint": "2dySL2TF24mgBx5ncwyTcrtDekxArpbjGr3uGB2apump",
+    "spaet": true,
+    "t": 1796338430.5691361
+   },
+   {
+    "dauer": 358.88980054855347,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "49s5QyEghTjXdAPZpwCiEAbWj8eYBK8U5AnA35ZZpump",
+    "name": "Shompoo",
+    "sol": 0.4487858369999997,
+    "spaet": false,
+    "symbol": "B",
+    "t": 1796338448.2468517
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+    "name": "Quantum Compute",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qOMPUTE",
+    "t": 1796338479.8396819
+   },
+   {
+    "dauer": 563.9705836772919,
+    "ersteller_verkauft": false,
+    "kaeufer": 1158,
+    "mint": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+    "name": "Singularity Inu",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796338696.4278808
+   },
+   {
+    "mint": "D5E6Ve1SGvpBpAt14y4ys8iXHerjKtiYYiQjfp9tpump",
+    "spaet": true,
+    "t": 1796338705.6919973
    }
   ],
   "uebersicht": 1796335966.911439
