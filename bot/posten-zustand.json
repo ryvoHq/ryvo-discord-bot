@@ -613,25 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2526,
+ "laeufe": 2527,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796314818.184784,
-   1796316732.2207427
+   1796316732.2207427,
+   1796317332.7706437
   ],
   "stunde": [
-   {
-    "dauer": 191.80988883972168,
-    "ersteller_verkauft": false,
-    "kaeufer": 169,
-    "mint": "3d9nJ89UgEUujXrb5c112bHeRSovBhHHJNKU5kHkpump",
-    "name": "FIGHT",
-    "sol": 85.00535966100007,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796313668.7815824
-   },
    {
     "dauer": 162.51325011253357,
     "ersteller_verkauft": false,
@@ -918,6 +908,27 @@
     "spaet": false,
     "symbol": "SQI",
     "t": 1796316938.6714199
+   },
+   {
+    "mint": "2Hw84jFJMzigy9wMwLhq2LYjvMLY5HadTwbCXQ8Cpump",
+    "spaet": true,
+    "t": 1796317150.446738
+   },
+   {
+    "dauer": 482.37954354286194,
+    "ersteller_verkauft": false,
+    "kaeufer": 577,
+    "mint": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+    "name": "Quantum Shitcoin",
+    "sol": 84.32491540799987,
+    "spaet": false,
+    "symbol": "qSHIT",
+    "t": 1796317163.0679767
+   },
+   {
+    "mint": "4D6ABaEk822JXkTpPp4u2y5jTN59LNfRT2oJrj5Gpump",
+    "spaet": true,
+    "t": 1796317321.7583203
    }
   ],
   "uebersicht": 1796317032.3255315
