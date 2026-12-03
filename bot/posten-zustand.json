@@ -595,27 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2406,
+ "laeufe": 2407,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796283910.746678
+  ],
   "stunde": [
-   {
-    "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
-    "spaet": true,
-    "t": 1796280055.1701264
-   },
-   {
-    "dauer": 1292.281704902649,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "GjdmoJYDq3gvoWxYJhvz5DX5nshvbCLzYbTtmbCLpump",
-    "name": "Miss",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Miss",
-    "t": 1796280082.2801154
-   },
    {
     "mint": "GowMpwYXw12ZtLS6DepNuFFQh2emkJ7uN4VkCB62pump",
     "spaet": true,
@@ -788,6 +774,28 @@
     "spaet": false,
     "symbol": "$NOSIG",
     "t": 1796283433.7656307
+   },
+   {
+    "dauer": 581.0703966617584,
+    "ersteller_verkauft": false,
+    "kaeufer": 551,
+    "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+    "name": "Quantum Accelerationism",
+    "sol": 72.53722361999986,
+    "spaet": false,
+    "symbol": "q/acc",
+    "t": 1796283625.2893264
+   },
+   {
+    "dauer": 131.15370225906372,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "WpTDfERzn8Dc2Qf6je3ukV9QQZdqjV5eAMHLbGqpump",
+    "name": "Quantum Accelerationism",
+    "sol": 2.1335423749999918,
+    "spaet": false,
+    "symbol": "q/acc",
+    "t": 1796283755.1394937
    }
   ],
   "uebersicht": 1796282410.6058526
