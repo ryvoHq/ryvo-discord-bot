@@ -595,23 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2467,
+ "laeufe": 2468,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796297998.1308088
   ],
   "stunde": [
-   {
-    "mint": "Gqnq57DZ1MDkPpHHJLwLUB1mqR8Y4yn9L5UCsP4ae7R",
-    "spaet": true,
-    "t": 1796297139.6698828
-   },
-   {
-    "mint": "dynx9By6aoA4ugaAwKm6NdvAuUkTAgp2GouQ7FWpump",
-    "spaet": true,
-    "t": 1796297141.3469052
-   },
    {
     "mint": "Hm34BkoSe6FwsreUPzRBfFC9XKKGDKQtbjquTC6Rpump",
     "spaet": true,
@@ -706,6 +696,33 @@
     "mint": "C1VrZBjcGrAcARb67ZwioxjKQhTNrUSnzACFnxdvpump",
     "spaet": true,
     "t": 1796300380.2673185
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HCXUT4nEQ9FBCLhf6QNQu2qKirkGFvoYuw8WuQkpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796300637.9012637
+   },
+   {
+    "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+    "spaet": true,
+    "t": 1796300669.0465465
+   },
+   {
+    "dauer": 114.58847260475159,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7ukjGpfwUiheegFvqjHzaDeyAFnZAtYME5PgDUKEpump",
+    "name": "wind",
+    "sol": 0.1614116,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796300680.958983
    }
   ],
   "uebersicht": 1796297697.985811
