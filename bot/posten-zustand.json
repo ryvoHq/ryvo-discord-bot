@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2382,
+ "laeufe": 2383,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,32 +603,6 @@
    1796275047.106585
   ],
   "stunde": [
-   {
-    "mint": "HgoQnHmk1xgB814Svq5kRJAEGGktaVDVDE6xxXW8pump",
-    "spaet": true,
-    "t": 1796273333.794441
-   },
-   {
-    "mint": "H9GzkVVfgMgNQZqJkhPdcVKPRqyVRBSiZGa7BPJpump",
-    "spaet": true,
-    "t": 1796273336.0025485
-   },
-   {
-    "dauer": 117.1763608455658,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "A7CJ3CpfYW4vuFNDtdWV9U141ggX3wdcDx42ovd7pump",
-    "name": "pizza moon",
-    "sol": 0.23416655699999986,
-    "spaet": false,
-    "symbol": "pza",
-    "t": 1796273390.3179243
-   },
-   {
-    "mint": "CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP",
-    "spaet": true,
-    "t": 1796273500.9771268
-   },
    {
     "mint": "7rMw6jzPJ8wQxea89oBvrSs4Xz8JBoJJkZu1e43kpump",
     "spaet": true,
@@ -798,13 +772,40 @@
     "spaet": false,
     "symbol": "RAM",
     "t": 1796276807.5936568
+   },
+   {
+    "dauer": 355.7342162132263,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "HUoQyqq3oNsV2XAcY7fc4dUM93g6aDcXZtXb3sBcpump",
+    "name": "Gucci Rick",
+    "sol": 0.2790323239999992,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796276891.4934552
+   },
+   {
+    "dauer": 46.49306011199951,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "BBE1xoHUDK1yT3EVWJHvYf5eSxds6JqnLCpyMb37pump",
+    "name": "The Quantum Bear",
+    "sol": 85.005359071,
+    "spaet": false,
+    "symbol": "QTARD",
+    "t": 1796277089.6125817
+   },
+   {
+    "mint": "E1bUaiHTwWB8znt2eYyUu7uUhxErT8dQgYDKH8R6pump",
+    "spaet": true,
+    "t": 1796277129.7358348
    }
   ],
   "uebersicht": 1796274747.1318827
  },
  "momentum_sperre": {
   "BTC": 1795791003.9843273,
-  "ETH": 1795791003.9843273,
+  "ETH": 1796277195.9770486,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796275693.999865,
   "MOODENG": 1795682429.2791297,
