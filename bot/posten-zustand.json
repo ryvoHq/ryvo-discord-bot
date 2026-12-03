@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2436,
+ "laeufe": 2437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,22 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "mint": "FdHJR9pyVMvdC2AUAvQzMVX2egRoSMuRJsxCQ32Gpump",
-    "spaet": true,
-    "t": 1796288270.098373
-   },
-   {
-    "dauer": 270.33576369285583,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "TBRPvXXfxjcjJuBwiHngNrKUGVA4tQeAdKK5Pd8pump",
-    "name": "AURACOIN",
-    "sol": 1.398444668,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1796288307.3548653
-   },
    {
     "dauer": 83.08289456367493,
     "ersteller_verkauft": false,
@@ -833,6 +817,43 @@
     "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
     "spaet": true,
     "t": 1796291854.929466
+   },
+   {
+    "dauer": 74.91162705421448,
+    "ersteller_verkauft": false,
+    "kaeufer": 130,
+    "mint": "4vGuGvndF5PNTPNDiNfrCEEuQ7nHVRbm6MMTCzmXpump",
+    "name": "GTA6 Coin Solana",
+    "sol": 85.00535925800001,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796291893.3732119
+   },
+   {
+    "dauer": 261.04139971733093,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "47nr74JNJBY9tTHjAkv4Yf2W1k6DD7UgHabdbTEnpump",
+    "name": "SuperINU",
+    "sol": 0.3078878870000001,
+    "spaet": false,
+    "symbol": "SuperINU",
+    "t": 1796291908.9616761
+   },
+   {
+    "mint": "7dUeWywJCxc3AwkPG9A775Bab4FtTNwMFnjbuX25pump",
+    "spaet": true,
+    "t": 1796292001.1579976
+   },
+   {
+    "mint": "7SyXKufU7UVXVrutQYazcXcwg3oFY1chyXwEbDWDpump",
+    "spaet": true,
+    "t": 1796292118.7157924
+   },
+   {
+    "mint": "8GUBieQBbMSioPM8LUQRiHX681SoWWrdQFkozo6sPdbh",
+    "spaet": true,
+    "t": 1796292134.313722
    }
   ],
   "uebersicht": 1796289721.7371848
@@ -882,8 +903,8 @@
    "zeit": 1796275389.9705007
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796266800000,
-   "zeit": 1796270506.102322
+   "t": 1796288400000,
+   "zeit": 1796292164.0780168
   }
  },
  "status_nachricht": "1575110333385801839",
