@@ -595,18 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2407,
+ "laeufe": 2408,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "mint": "GowMpwYXw12ZtLS6DepNuFFQh2emkJ7uN4VkCB62pump",
-    "spaet": true,
-    "t": 1796280523.2228045
-   },
    {
     "mint": "7vfbQc4xTW1wgz2bVAz8GZYpdicmGWiaWiaR3PVbpump",
     "spaet": true,
@@ -796,6 +791,39 @@
     "spaet": false,
     "symbol": "q/acc",
     "t": 1796283755.1394937
+   },
+   {
+    "dauer": 109.40877079963684,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "BnDJLwWCLLggmXvf4HrjpXwkwpAe7wmcFwHCsUDLpump",
+    "name": "cat cow",
+    "sol": 2.5057542850000014,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796283915.1557832
+   },
+   {
+    "dauer": 217.26729011535645,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "8wRV8n5QWKrwExtB8ZfoQ6Aa2nYX6FoLacmDXMsDpump",
+    "name": "attention",
+    "sol": 0.8677029029999999,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1796284066.758754
+   },
+   {
+    "dauer": 82.27388739585876,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "3sddmKdtPD24cxdHHX57qbLsSvQk7P12nPcEmP7apump",
+    "name": "Missiletoe",
+    "sol": 3.521150636999997,
+    "spaet": false,
+    "symbol": "Missiletoe",
+    "t": 1796284176.604799
    }
   ],
   "uebersicht": 1796282410.6058526
