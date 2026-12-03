@@ -613,36 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2507,
+ "laeufe": 2508,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796308408.5151498,
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "dauer": 164.4157931804657,
-    "ersteller_verkauft": true,
-    "kaeufer": 273,
-    "mint": "FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump",
-    "name": "qOMPUTE",
-    "sol": 82.95143056399989,
-    "spaet": false,
-    "symbol": "qOMPUTE",
-    "t": 1796308188.2721572
-   },
-   {
-    "dauer": 408.71945452690125,
-    "ersteller_verkauft": true,
-    "kaeufer": 574,
-    "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
-    "name": " OpenTimestamps",
-    "sol": 88.42839759099964,
-    "spaet": false,
-    "symbol": "TIME",
-    "t": 1796308222.0415053
-   },
    {
     "dauer": 110.22755765914917,
     "ersteller_verkauft": false,
@@ -897,6 +874,33 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796311733.3244536
+   },
+   {
+    "dauer": 160.65301895141602,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "CRRF7BkAuepjGxByA9o1zD9AVxPhsGxM4BGQeXV2pump",
+    "name": "GTA 6 berrish 📉",
+    "sol": 0.7286352559999996,
+    "spaet": false,
+    "symbol": "GTA 6",
+    "t": 1796311776.5734713
+   },
+   {
+    "dauer": 4.119539260864258,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "6eJUSRuCKF5JigwjiNUxvWTmckLpPCm96rKeP9qhpump",
+    "name": "1 Cent",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Cent",
+    "t": 1796311799.5920718
+   },
+   {
+    "mint": "WxR3YxVBLKxFwtXKTeHyM1kXLvSpACB8PuiJAWypump",
+    "spaet": true,
+    "t": 1796311997.906425
    }
   ],
   "uebersicht": 1796308707.8611436
