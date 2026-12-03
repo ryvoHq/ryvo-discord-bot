@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-02",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-02",
+ "chart_tag": "2026-12-03",
  "ebenen_krypto": "2026-12-03",
  "ebenen_trad": "2026-12-02",
  "ezb_tag": "2026-12-02",
@@ -590,34 +590,18 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-02",
- "krypto_tag": "2026-12-02",
+ "krypto_tag": "2026-12-03",
  "lab_log_tag": "2026-12-02",
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2397,
+ "laeufe": 2398,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796279646.4239573
   ],
   "stunde": [
-   {
-    "mint": "2XAziwm5nZRYd7bA38AARuYrR9RyHM9M1XJaSqPupump",
-    "spaet": true,
-    "t": 1796277586.323588
-   },
-   {
-    "dauer": 40.407246112823486,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "8yTNPBnyAtSiNjUnopDDrWQYUksUQBLQ9YaRYfkpump",
-    "name": "The Quantum Bear",
-    "sol": 85.005359072,
-    "spaet": false,
-    "symbol": "QTARD",
-    "t": 1796277712.9484782
-   },
    {
     "dauer": 471.6643145084381,
     "ersteller_verkauft": false,
@@ -831,6 +815,28 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1796281099.407921
+   },
+   {
+    "dauer": 89.3987123966217,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "7dCvq4YffREgHNK6EUCaGKxD62bFEA91GU6XgBHqpump",
+    "name": "BetOnBlack",
+    "sol": 0.2764190190000001,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1796281214.0210686
+   },
+   {
+    "dauer": 78.7848858833313,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "DRW9RZ1WgptpHfZft7RxAo2iNCydibQTyR5UEscCpump",
+    "name": "dog wif cap",
+    "sol": 0.2381994510000002,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1796281327.4664617
    }
   ],
   "uebersicht": 1796278390.1478682
@@ -856,12 +862,12 @@
    "zeit": 1796277789.9148242
   },
   "fvg:ETH": {
-   "t": 1796248800000,
-   "zeit": 1796252514.650874
+   "t": 1796277600000,
+   "zeit": 1796281446.1302195
   },
   "fvg:SOL": {
-   "t": 1796248800000,
-   "zeit": 1796252514.650874
+   "t": 1796277600000,
+   "zeit": 1796281446.1302195
   },
   "fvg:xyz:GOLD": {
    "t": 1796256000000,
