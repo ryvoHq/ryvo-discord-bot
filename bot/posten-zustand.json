@@ -613,35 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2523,
+ "laeufe": 2524,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796314818.184784
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "C6YL8zED8Wf6vZyJ39sdpkPRerKQ56jBpwZdXrepump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796312764.131579
-   },
-   {
-    "dauer": 202.95459461212158,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "58VojwJBbEbeSZEqZefeZMv22zJ8dAmSbGvVZyypump",
-    "name": "LIBERTAD",
-    "sol": 0.24511868300000003,
-    "spaet": false,
-    "symbol": "FREE",
-    "t": 1796312812.6031153
-   },
    {
     "dauer": 368.9248242378235,
     "ersteller_verkauft": false,
@@ -906,6 +884,17 @@
     "spaet": false,
     "symbol": "SQI",
     "t": 1796316049.9198081
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump",
+    "name": "Quantum Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QBTC",
+    "t": 1796316427.8367689
    }
   ],
   "uebersicht": 1796313318.7528906
