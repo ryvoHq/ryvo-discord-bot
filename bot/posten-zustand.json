@@ -595,36 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2340,
+ "laeufe": 2341,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796259803.7537758,
    1796260101.2985203
   ],
   "stunde": [
-   {
-    "dauer": 281.27834129333496,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "G5fvSP8jY1bh38viRbiLQ5nFcTm6sN5THo8G3HeMpump",
-    "name": "Thai Thai",
-    "sol": 0.1239143849999997,
-    "spaet": false,
-    "symbol": "T",
-    "t": 1796259798.9016135
-   },
-   {
-    "dauer": 406.08894968032837,
-    "ersteller_verkauft": false,
-    "kaeufer": 88,
-    "mint": "5w2jfdNngBAqjqSxjNeeEkx2NAjVxbAB7gMZvJqxpump",
-    "name": "Epstein Files 2.0",
-    "sol": 84.366419919,
-    "spaet": false,
-    "symbol": "Epstein Files",
-    "t": 1796259881.0882568
-   },
    {
     "dauer": 53.241519927978516,
     "ersteller_verkauft": false,
@@ -809,6 +786,33 @@
     "spaet": false,
     "symbol": "Warren",
     "t": 1796262509.2747507
+   },
+   {
+    "mint": "B6UFJ1sLrAJPF84x7b4MgoTLq3h79pD7DzscxZ8Gpump",
+    "spaet": true,
+    "t": 1796263263.8059423
+   },
+   {
+    "dauer": 175.087260723114,
+    "ersteller_verkauft": false,
+    "kaeufer": 166,
+    "mint": "FdQhCUVthDbx6g4FdB2bTbcjCR4GKYMfutFDjLEfpump",
+    "name": "GTA6 Coin Solana",
+    "sol": 84.74917568699999,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796263365.047539
+   },
+   {
+    "dauer": 87.39232802391052,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "FaQmKhBVBKDaWwrsmB3615H4zgdHFWAzGEDDjG32pump",
+    "name": "dog wif cap",
+    "sol": 0.38012583400000005,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1796263410.9004874
    }
   ],
   "uebersicht": 1796262844.5378723
