@@ -613,38 +613,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2559,
+ "laeufe": 2560,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796326581.4647667
+  ],
   "stunde": [
-   {
-    "mint": "8aVCPcCtq5npk9b2YixpcGz6Q296E5frwtXCz6UHpump",
-    "spaet": true,
-    "t": 1796322685.2829676
-   },
-   {
-    "dauer": 397.92424035072327,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "2E6YnMaUUPXYsf7HJCmVQRVsZdqWCv9L9fFgwGhdpump",
-    "name": "FISH",
-    "sol": 0.1927671039999998,
-    "spaet": false,
-    "symbol": "FISH",
-    "t": 1796322773.5341048
-   },
-   {
-    "dauer": 142.52892518043518,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "28Wg11vtdtdDdbjUCDMRJYqS5MLC3JWnKWeJNeCwpump",
-    "name": "premarket coyote",
-    "sol": 0.11470694300000021,
-    "spaet": false,
-    "symbol": "B4OPN",
-    "t": 1796322866.3162696
-   },
    {
     "dauer": 1360.008982181549,
     "ersteller_verkauft": false,
@@ -1095,6 +1070,54 @@
     "mint": "5imbXstDfcUq93rESLovqwTzL6zq2bS8Au7oGrjMHFpq",
     "spaet": true,
     "t": 1796326264.1561713
+   },
+   {
+    "mint": "HDtAQiUZVmXSubrdTL2s38nzvWg3Zsd8gzRFbqNGDZ7Z",
+    "spaet": true,
+    "t": 1796326303.372565
+   },
+   {
+    "dauer": 112.61968159675598,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "GRcH6DRE2KcQHKB9Xuz7rGtQjK35uwxRcyiffF6dpump",
+    "name": "cat cow",
+    "sol": 0.03902711999999996,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796326304.036541
+   },
+   {
+    "dauer": 282.9444811344147,
+    "ersteller_verkauft": true,
+    "kaeufer": 671,
+    "mint": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+    "name": "In Coupe Quick Run",
+    "sol": 84.04211137699997,
+    "spaet": false,
+    "symbol": "Coupe",
+    "t": 1796326318.7819412
+   },
+   {
+    "mint": "4Vh5TfJfJvP8xRG6WLR4bbLupKbP1T7aQDzgbHofpump",
+    "spaet": true,
+    "t": 1796326390.1197288
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2s8Yie3DZgeH568DH8MHmN3Uo99UfzJ5GYpqdqpmpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796326453.423679
+   },
+   {
+    "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump",
+    "spaet": true,
+    "t": 1796326551.8227637
    }
   ],
   "uebersicht": 1796324417.6525323
@@ -1103,7 +1126,7 @@
   "BTC": 1796302549.773686,
   "ETH": 1796305934.3965669,
   "FARTCOIN": 1795904017.6188014,
-  "HYPE": 1796311157.214633,
+  "HYPE": 1796326582.7501373,
   "MOODENG": 1795682429.2791297,
   "SOL": 1796305934.3965669,
   "TRUMP": 1796308108.599287,
