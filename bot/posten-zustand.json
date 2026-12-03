@@ -595,29 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2415,
+ "laeufe": 2416,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796283910.746678
   ],
   "stunde": [
-   {
-    "mint": "DFvQ4M4c4oeGRTh8qymUoRhWtR9Vor7CL6HfWXcepump",
-    "spaet": true,
-    "t": 1796282493.1830287
-   },
-   {
-    "dauer": 124.92740607261658,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "CcRDiJrQYzHrwfz39vqsPEAwYwqqP3AnYjYD9FHtpump",
-    "name": "beer",
-    "sol": 0.8869552669999996,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1796282665.6893282
-   },
    {
     "dauer": 66.12222599983215,
     "ersteller_verkauft": false,
@@ -844,6 +828,17 @@
     "spaet": false,
     "symbol": "34%",
     "t": 1796285896.713936
+   },
+   {
+    "dauer": 133.45768213272095,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "F2qGCQ5pQM8uQ7knnAiTbCuXXbEbAhRzGdoYHyHvpump",
+    "name": "AURACOIN",
+    "sol": 0.2393132540000001,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796286258.6692715
    }
   ],
   "uebersicht": 1796286080.0790255
