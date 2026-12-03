@@ -613,42 +613,14 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2531,
+ "laeufe": 2532,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796314818.184784,
    1796316732.2207427,
    1796317332.7706437
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "d18Zr64UzPzeH4eXyD86KEzvjLyz3vDiNWdm9fipump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796314950.4006927
-   },
-   {
-    "mint": "DtaJisewNNr8phYqim1LXqBrNxmV8U8dcxMJrbmpump",
-    "spaet": true,
-    "t": 1796314991.0763524
-   },
-   {
-    "dauer": 60.03466081619263,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "5RwDuLPuvD6qNJDQAj7U1CYCsU6AdQw3nNFn8amLpump",
-    "name": "Quantum Finance",
-    "sol": 85.00535912399994,
-    "spaet": false,
-    "symbol": "QUANTUM",
-    "t": 1796315013.250706
-   },
    {
     "mint": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
     "spaet": true,
@@ -993,6 +965,33 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1796318219.1936467
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "939jtYn2sEZxoXW5Dmg2Y3NTDJUD9PqQr6DbyWLJpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796318422.92162
+   },
+   {
+    "dauer": 33.80825090408325,
+    "ersteller_verkauft": false,
+    "kaeufer": 228,
+    "mint": "DwM8zkS98y1cPVHV4WsMSUNDMSw6QpAU8UDQMXxDpump",
+    "name": "Quantum Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QUANTUM",
+    "t": 1796318436.6917257
+   },
+   {
+    "mint": "9scbCcwvm857hmwYWunfq35iiCdyo5F5s4PzcMJnpump",
+    "spaet": true,
+    "t": 1796318610.1323793
    }
   ],
   "uebersicht": 1796317032.3255315
