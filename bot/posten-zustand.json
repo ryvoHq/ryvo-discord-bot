@@ -595,43 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2422,
+ "laeufe": 2423,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 240.1065649986267,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "4vecgNC4xM251Tnspu2ZLMb7i2bTiNAGR87X3h6Lpump",
-    "name": "laptop",
-    "sol": 0.18281603900000024,
-    "spaet": false,
-    "symbol": "lptp",
-    "t": 1796284370.5035322
-   },
-   {
-    "dauer": 119.28765845298767,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "8GdmzEmWtTPYXjuNDjMMptJUPx2UjgZQghCtEaPipump",
-    "name": "Quantumglow⁠ Inu",
-    "sol": 2.497399817,
-    "spaet": false,
-    "symbol": "qINU",
-    "t": 1796284388.8667128
-   },
-   {
-    "mint": "5gi6mwCaBbvADsurpZi133ivnEf92JuP7TXY8cC5Lmsu",
-    "spaet": true,
-    "t": 1796284428.7147467
-   },
-   {
-    "mint": "6fhgTtRDHV2NE2cF4ZRR1Yyu5E2xgswtkzPdmnA1U5tF",
-    "spaet": true,
-    "t": 1796284612.0721085
-   },
    {
     "mint": "ETLB6ZQFJdz7Jw26SacKCFbuG2qRsZU5Xh2rQEMbpump",
     "spaet": true,
@@ -841,6 +809,28 @@
     "mint": "DqA1nAqLWXf9qiAfTytFAVkNorgXjdK2ySzrbC9apump",
     "spaet": true,
     "t": 1796287894.4757383
+   },
+   {
+    "dauer": 222.38735342025757,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Bzs1n2xyAF8DNZRzYAeHYFUSZpkZxgvN3szJkt7gpump",
+    "name": "EVILcoin",
+    "sol": 1.0249525500000003,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1796287929.0244045
+   },
+   {
+    "dauer": 140.32775139808655,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "93UGkRqBukBAoyVoUHtxdAuhFRFi77FAskAbEcXspump",
+    "name": "EVILcoin",
+    "sol": 0.6943420359999999,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1796288139.5234675
    }
   ],
   "uebersicht": 1796286080.0790255
