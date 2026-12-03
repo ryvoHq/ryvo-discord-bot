@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2332,
+ "laeufe": 2333,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,33 +603,6 @@
    1796260101.2985203
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A4b8KjmdesH7fTWVC4gN51akEcZQm2dx8JvGZNympump",
-    "name": "Exxon Energy Network  🔥",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EXEN",
-    "t": 1796257559.0679605
-   },
-   {
-    "dauer": 18.872477293014526,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
-    "name": "Poochcoin",
-    "sol": 85.00535906600001,
-    "spaet": false,
-    "symbol": "POOCH",
-    "t": 1796257600.1873946
-   },
-   {
-    "mint": "36bwUmCjuGjKEaopgDYHF4NjJNgpmLnzTUNgzLttpump",
-    "spaet": true,
-    "t": 1796257628.7599769
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1025,6 +998,28 @@
     "spaet": false,
     "symbol": "S-CLAUDIA",
     "t": 1796260731.618248
+   },
+   {
+    "dauer": 90.76010608673096,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "9Y4g7nfehsetBDUGbrGAmP3upmA9jPhgbnvNAtCjpump",
+    "name": "ULTRAPAID",
+    "sol": 0.34061451500000123,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796261216.314854
+   },
+   {
+    "dauer": 13.4510338306427,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "7STjX5wZ2spvasWEzxeDNsB7SdNWEb1CELq4EXsjpump",
+    "name": "WRAPPED GTA",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WRAPPED",
+    "t": 1796261293.4985688
    }
   ],
   "uebersicht": 1796259202.058332
