@@ -595,35 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2388,
+ "laeufe": 2389,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796275047.106585
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 789.79536652565,
-    "ersteller_verkauft": true,
-    "kaeufer": 611,
-    "mint": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
-    "name": "Quantum Cash",
-    "sol": 71.929197118,
-    "spaet": false,
-    "symbol": "QCash",
-    "t": 1796274864.9028823
-   },
-   {
-    "dauer": 283.8628544807434,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump",
-    "name": "BRAINROT COIN",
-    "sol": 0.3172599039999999,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1796274951.5122933
-   },
    {
     "dauer": 69.82638430595398,
     "ersteller_verkauft": false,
@@ -810,6 +786,37 @@
     "spaet": false,
     "symbol": "QLM",
     "t": 1796278376.1494715
+   },
+   {
+    "mint": "ByumUQV5H2JZ1dAqHc42wgF6JKv56fJVUXSmoJ1ipump",
+    "spaet": true,
+    "t": 1796278479.4128304
+   },
+   {
+    "mint": "FagQBUy4ogGNzd7ZAaWT5BsKiVWEr17pYeAKSSWzpump",
+    "spaet": true,
+    "t": 1796278495.3282433
+   },
+   {
+    "dauer": 0.0001933574676513672,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AxC8bk5M5H3bNkk4qrJRidtkyHxMMJegU5w2uHvTYNKA",
+    "name": "Federal Oil Dividend Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FODF",
+    "t": 1796278610.39136
+   },
+   {
+    "mint": "39w8sjKuzLzho5DBuN4ZgBWbXyERXkB3S3ZCeXTCpump",
+    "spaet": true,
+    "t": 1796278673.0310845
+   },
+   {
+    "mint": "H7pAW8asqGrFJww5eKkLTKp7zLrtZ4jvpKzkkfwDpump",
+    "spaet": true,
+    "t": 1796278741.204557
    }
   ],
   "uebersicht": 1796278390.1478682
