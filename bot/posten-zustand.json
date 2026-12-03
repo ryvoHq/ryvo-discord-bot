@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2382,
+ "laeufe": 2383,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -605,44 +605,6 @@
    1796275047.106585
   ],
   "stunde": [
-   {
-    "dauer": 1765.735957622528,
-    "ersteller_verkauft": true,
-    "kaeufer": 129,
-    "mint": "BzTqCqztXFt4aLqUKdaLGP6FDmwKuHcaezXgjWF8pump",
-    "name": "Warren Buffett",
-    "sol": 73.58477615399995,
-    "spaet": false,
-    "symbol": "BUFFETT",
-    "t": 1796271505.5400226
-   },
-   {
-    "dauer": 454.4190275669098,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "HcHUKVkC6HjS395uX1v2V4B2SUAcXeecgqZt8WoXpump",
-    "name": "Suits",
-    "sol": 0.03942066399999913,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796271658.1257186
-   },
-   {
-    "dauer": 1086.5225145816803,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5HSRrTV5XNLVKRVTgqUmNmmhgnJCE56KK6RnHAUCpump",
-    "name": "pump",
-    "sol": 0.10506256099999992,
-    "spaet": false,
-    "symbol": "pump",
-    "t": 1796271678.1318412
-   },
-   {
-    "mint": "Er1MpZYC2rqFEwYdiicNmufbzAQLG1gU29bTHfXhpump",
-    "spaet": true,
-    "t": 1796271678.277379
-   },
    {
     "dauer": 456.3400616645813,
     "ersteller_verkauft": false,
@@ -785,6 +747,28 @@
     "spaet": false,
     "symbol": "BRAINROT",
     "t": 1796274951.5122933
+   },
+   {
+    "dauer": 69.82638430595398,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "7idF5vpyhW8woYxLFWWkXvKf386vzBZf99DnwFp6pump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.00535907000001,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796275257.2280338
+   },
+   {
+    "dauer": 2315.9801771640778,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "AsAhBFHHTeMHxAqAgBsvT9WoTXRpZhe4RsL8Xqavpump",
+    "name": "Post-Quantum Warren ",
+    "sol": -0.2934488220000003,
+    "spaet": false,
+    "symbol": "$PQW",
+    "t": 1796275307.9348395
    }
   ],
   "uebersicht": 1796274747.1318827
