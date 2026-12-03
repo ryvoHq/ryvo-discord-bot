@@ -595,21 +595,13 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2342,
+ "laeufe": 2343,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796264083.6687
+  ],
   "stunde": [
-   {
-    "mint": "jfxXanXeokfUUeLSE5Z9UeKqPVJnKWssvK8D63apump",
-    "spaet": true,
-    "t": 1796260208.013289
-   },
-   {
-    "mint": "4pYdJxnff6zUyhf68hafopAGqeVwBVMySZMzwaxhpump",
-    "spaet": true,
-    "t": 1796260340.4576783
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -795,6 +787,33 @@
     "spaet": false,
     "symbol": "GROKIA",
     "t": 1796263729.9083295
+   },
+   {
+    "dauer": 556.1583271026611,
+    "ersteller_verkauft": true,
+    "kaeufer": 474,
+    "mint": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+    "name": "moss",
+    "sol": 85.00536113199988,
+    "spaet": false,
+    "symbol": "moss",
+    "t": 1796263825.1866755
+   },
+   {
+    "mint": "ZV3Z1UnzL865X85MHo9tQP9cGVrRc9mR55noEycpump",
+    "spaet": true,
+    "t": 1796263930.7508223
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cJASFKWYo1MZ8DCh7r1YHRyu4HJ9n8VXamwWXfXpump",
+    "name": "USOI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "USOI",
+    "t": 1796263980.1049948
    }
   ],
   "uebersicht": 1796262844.5378723
