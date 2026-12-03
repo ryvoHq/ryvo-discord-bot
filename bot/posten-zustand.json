@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2547,
+ "laeufe": 2548,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,28 +621,6 @@
    1796320738.7990518
   ],
   "stunde": [
-   {
-    "dauer": 31.01453447341919,
-    "ersteller_verkauft": false,
-    "kaeufer": 95,
-    "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-    "name": "SUPER QUANTUM INU",
-    "sol": 85.0053594,
-    "spaet": false,
-    "symbol": "SQI",
-    "t": 1796319431.440678
-   },
-   {
-    "dauer": 137.46625566482544,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "ApUTzEoXZdUKmkBHRcR9jR8o2jk1nPeVPxb2tY9Tpump",
-    "name": "GET MONEY",
-    "sol": 8.169168553,
-    "spaet": false,
-    "symbol": "pipeCoin",
-    "t": 1796319572.2826831
-   },
    {
     "dauer": 13.201866626739502,
     "ersteller_verkauft": true,
@@ -955,6 +933,22 @@
     "spaet": false,
     "symbol": "B4OPN",
     "t": 1796322866.3162696
+   },
+   {
+    "dauer": 1360.008982181549,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "ABwfr4Fd2XqkXMWNeyiwdbfe7nisP7xz7CbAaFJnpump",
+    "name": "Post AI Encryption Bubble",
+    "sol": 0.061669442000000234,
+    "spaet": false,
+    "symbol": "PAIEBU",
+    "t": 1796323103.3970718
+   },
+   {
+    "mint": "6VFnHEDh633jfWPEEepTv99zixswZTE9A5qLTzsUpump",
+    "spaet": true,
+    "t": 1796323127.4945855
    }
   ],
   "uebersicht": 1796320738.7990518
