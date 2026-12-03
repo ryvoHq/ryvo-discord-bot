@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2594,
+ "laeufe": 2595,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -623,44 +623,6 @@
    1796335966.911439
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HyvpYgouZAkefRYTdPnwnfq6QXLLni4ZNFtU1hPQpump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1796333013.6191003
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "nHzLJRbjzQVQzwL2VpPMptc7AqyTdq3YTGiQq1Fpump",
-    "name": "Quantum Compute",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "qOMPUTE",
-    "t": 1796333150.4798155
-   },
-   {
-    "mint": "4JXzMRzJZEzhR9x2dqqZwQidxq3tMX9C44VDQMgGpump",
-    "spaet": true,
-    "t": 1796333185.6341047
-   },
-   {
-    "dauer": 68.88314366340637,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "AutchTLdECfd87BLYCDRT7NCxX6ZjdtELd3UY3iepump",
-    "name": "cool cut ",
-    "sol": 1.073382337,
-    "spaet": false,
-    "symbol": "style ",
-    "t": 1796333208.2799172
-   },
    {
     "dauer": 191.74088406562805,
     "ersteller_verkauft": true,
@@ -1031,6 +993,61 @@
     "spaet": false,
     "symbol": "FALQ",
     "t": 1796336563.833464
+   },
+   {
+    "dauer": 1044.0181636810303,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump",
+    "name": "QCOIN",
+    "sol": 78.68726980499984,
+    "spaet": false,
+    "symbol": "QCOIN",
+    "t": 1796336652.7030907
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6ZyUWJmaQFAgg2RBFg1UHnSwLeY9VyvAtNgsEJixpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796336713.6276789
+   },
+   {
+    "dauer": 143.42889094352722,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "3vRyfNUWrgMcsLsam8wPY22jE8y9TUxgwhw2R3MZpump",
+    "name": "MUHFUKA",
+    "sol": 0.25823238999999987,
+    "spaet": false,
+    "symbol": "MUHFUKA",
+    "t": 1796336731.7250612
+   },
+   {
+    "dauer": 140.76495838165283,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "yCjGAS8Q4erFZ4pygho2vi5r459y2u865oEDzAFpump",
+    "name": "chartup",
+    "sol": 0.6488130300000006,
+    "spaet": false,
+    "symbol": "chartup",
+    "t": 1796336777.9505837
+   },
+   {
+    "dauer": 141.50644707679749,
+    "ersteller_verkauft": true,
+    "kaeufer": 806,
+    "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump",
+    "name": "Post Quantum Launch",
+    "sol": 103.27098560499996,
+    "spaet": false,
+    "symbol": "PQL",
+    "t": 1796336843.06736
    }
   ],
   "uebersicht": 1796335966.911439
