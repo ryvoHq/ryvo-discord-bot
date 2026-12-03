@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2473,
+ "laeufe": 2474,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -754,12 +754,34 @@
     "spaet": false,
     "symbol": "WOTS",
     "t": 1796302189.0022056
+   },
+   {
+    "dauer": 222.00003910064697,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+    "name": "goldcoin",
+    "sol": 85.31406061899997,
+    "spaet": false,
+    "symbol": "goldcoin",
+    "t": 1796302337.9353497
+   },
+   {
+    "dauer": 57.606874227523804,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump",
+    "name": "The Quantum Survivor",
+    "sol": 85.005359064,
+    "spaet": false,
+    "symbol": "tardigrade",
+    "t": 1796302444.1231997
    }
   ],
   "uebersicht": 1796301346.8946846
  },
  "momentum_sperre": {
-  "BTC": 1796290972.3400242,
+  "BTC": 1796302549.773686,
   "ETH": 1796291569.0270784,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796299803.2863827,
