@@ -609,11 +609,11 @@
  ],
  "indizes_tag": "2026-12-03",
  "krypto_tag": "2026-12-03",
- "lab_log_tag": "2026-12-02",
+ "lab_log_tag": "2026-12-03",
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2613,
+ "laeufe": 2614,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,65 +621,6 @@
    1796339315.3848033
   ],
   "stunde": [
-   {
-    "mint": "Cet1LbidP8zsMREKQwcZvLiyhSEij3vWhFKaw3wLpump",
-    "spaet": true,
-    "t": 1796338192.0772033
-   },
-   {
-    "mint": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
-    "spaet": true,
-    "t": 1796338220.7215083
-   },
-   {
-    "dauer": 333.1386902332306,
-    "ersteller_verkauft": true,
-    "kaeufer": 44,
-    "mint": "FAJ3d5mUZaJwT4qM1PBjGivXFn7B4ibKshTk8ZRbpump",
-    "name": "Iboobprofen",
-    "sol": -0.30129836700000057,
-    "spaet": false,
-    "symbol": "$IBOOB ",
-    "t": 1796338237.1696928
-   },
-   {
-    "dauer": 67.13201928138733,
-    "ersteller_verkauft": true,
-    "kaeufer": 122,
-    "mint": "6V1A7vpT5ZD7Jv7AeSGsWQvKpLBvxboBXDckz2aqpump",
-    "name": "Singularity Inu",
-    "sol": 85.00535935299996,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796338252.187143
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Sn8hgDXVY3K6Drd8jTQziEprh4dzUQeJtAkZLsjpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796338297.2501953
-   },
-   {
-    "mint": "2dySL2TF24mgBx5ncwyTcrtDekxArpbjGr3uGB2apump",
-    "spaet": true,
-    "t": 1796338430.5691361
-   },
-   {
-    "dauer": 358.88980054855347,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "49s5QyEghTjXdAPZpwCiEAbWj8eYBK8U5AnA35ZZpump",
-    "name": "Shompoo",
-    "sol": 0.4487858369999997,
-    "spaet": false,
-    "symbol": "B",
-    "t": 1796338448.2468517
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1044,6 +985,50 @@
     "mint": "FqkujAvyT1aVqvMJASaavdaXo7f5Nane1hKJ4Saopump",
     "spaet": true,
     "t": 1796341721.6591208
+   },
+   {
+    "dauer": 61.511494636535645,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "3aUUe8Mh6dVsSpXbfiHKTKD55fyB6RRbq9ezzfT8Gvcb",
+    "name": "Feral Frog 2.0",
+    "sol": 2.169242985,
+    "spaet": false,
+    "symbol": "FER",
+    "t": 1796341825.0317032
+   },
+   {
+    "dauer": 446.84307646751404,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "HgPRCtas4ahgAzbMM7C4JDSdsPwUny5z39bYmr4Zpump",
+    "name": "Anthropic",
+    "sol": 0.31049909199999987,
+    "spaet": false,
+    "symbol": "Antc",
+    "t": 1796341879.4887915
+   },
+   {
+    "dauer": 510.47974610328674,
+    "ersteller_verkauft": false,
+    "kaeufer": 49,
+    "mint": "DTSYZmZxUYQv4jhXv26KFTqeXxia3fEsSgzTYW2gpump",
+    "name": "Supremo HN Coin",
+    "sol": 0.08590706300000002,
+    "spaet": false,
+    "symbol": "SUPREMO",
+    "t": 1796341933.1889892
+   },
+   {
+    "dauer": 212.71741104125977,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "9P14iRVKT3zRv8x9RTcvXEY5D4MapZgS4b577GuSpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.22747211999999986,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796342026.2456858
    }
   ],
   "uebersicht": 1796339616.2063105
