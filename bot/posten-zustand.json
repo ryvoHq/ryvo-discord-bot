@@ -613,41 +613,15 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2588,
+ "laeufe": 2589,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796331179.0690134,
    1796333578.8369668,
-   1796333578.8369668
+   1796333578.8369668,
+   1796335066.6399412
   ],
   "stunde": [
-   {
-    "mint": "CNNMry3h1puk5oBm9LTYjpG6vbfcDfru3prk6sXpump",
-    "spaet": true,
-    "t": 1796331179.073647
-   },
-   {
-    "mint": "3cXEKk8EttXq5jnbM5nMfjjsUoRTUophTxQpNE4vpump",
-    "spaet": true,
-    "t": 1796331197.8138702
-   },
-   {
-    "mint": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
-    "spaet": true,
-    "t": 1796331265.8118896
-   },
-   {
-    "dauer": 141.55479335784912,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "AvZ5NCRnGhPTtRQkWtRejQ7WJC43ENqezSQ3yccfpump",
-    "name": "vinova",
-    "sol": 0.1700033519999995,
-    "spaet": false,
-    "symbol": "$vino",
-    "t": 1796331416.7220037
-   },
    {
     "dauer": 194.30110454559326,
     "ersteller_verkauft": true,
@@ -929,6 +903,39 @@
     "spaet": false,
     "symbol": "BCA",
     "t": 1796334539.4356065
+   },
+   {
+    "dauer": 262.2955050468445,
+    "ersteller_verkauft": false,
+    "kaeufer": 357,
+    "mint": "G9hnAzkhFA2ejSCESZbt1ZeP6s4hCvQ6yS5nKT9W7tYA",
+    "name": "OP_CAT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "OPCAT",
+    "t": 1796334825.2111552
+   },
+   {
+    "dauer": 450.2003483772278,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "4jJiHSv5nrmtQSUPUNB2Y1Ht1qRHJFjnHmdgz7Vapump",
+    "name": "elon to the moon",
+    "sol": 0.8205913700000003,
+    "spaet": false,
+    "symbol": "musk",
+    "t": 1796334870.6915653
+   },
+   {
+    "dauer": 241.58746027946472,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "23cuxLdorrPqJiR3BRmwRoAVfsuHSx4qSopfXStNpump",
+    "name": "PocketMoney",
+    "sol": -0.14210786999999975,
+    "spaet": false,
+    "symbol": "Pockez",
+    "t": 1796334944.2784007
    }
   ],
   "uebersicht": 1796332078.9056203
