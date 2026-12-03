@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2479,
+ "laeufe": 2480,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,16 +621,6 @@
    1796302848.9175975
   ],
   "stunde": [
-   {
-    "mint": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump",
-    "spaet": true,
-    "t": 1796300355.1999795
-   },
-   {
-    "mint": "C1VrZBjcGrAcARb67ZwioxjKQhTNrUSnzACFnxdvpump",
-    "spaet": true,
-    "t": 1796300380.2673185
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -875,6 +865,44 @@
     "spaet": false,
     "symbol": "Fox",
     "t": 1796303812.8668263
+   },
+   {
+    "dauer": 622.1193988323212,
+    "ersteller_verkauft": true,
+    "kaeufer": 114,
+    "mint": "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump",
+    "name": "Rockstar Games",
+    "sol": 85.005359114,
+    "spaet": false,
+    "symbol": "Rockstar",
+    "t": 1796303847.290215
+   },
+   {
+    "mint": "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump",
+    "spaet": true,
+    "t": 1796303869.0868824
+   },
+   {
+    "dauer": 69.7805163860321,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5M3EWtqztviobBMvMPA5SehxrUs9FKojWge8qA34pump",
+    "name": "KIMCHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1796304003.723686
+   },
+   {
+    "dauer": 0.00028228759765625,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "ChM81h957BbozsTwmkV8QeJjCDvNtwRwtvAKS6Azpump",
+    "name": "Forever Lobby",
+    "sol": 85.005359073,
+    "spaet": false,
+    "symbol": "EVRLOBBY",
+    "t": 1796304036.3331327
    }
   ],
   "uebersicht": 1796301346.8946846
