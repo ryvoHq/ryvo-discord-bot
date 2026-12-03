@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2535,
+ "laeufe": 2536,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -622,28 +622,6 @@
    1796318938.6627786
   ],
   "stunde": [
-   {
-    "dauer": 52.330434799194336,
-    "ersteller_verkauft": false,
-    "kaeufer": 238,
-    "mint": "BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump",
-    "name": "SOLANA 2.0",
-    "sol": 85.00535951399995,
-    "spaet": false,
-    "symbol": "SQL",
-    "t": 1796315951.189142
-   },
-   {
-    "dauer": 1.1364996433258057,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "7qbmxiv2b2hX9xCrotWmngfjctGz1oeCufDLCLKzpump",
-    "name": "SUPER QUANTUM INU",
-    "sol": 85.00535906999997,
-    "spaet": false,
-    "symbol": "SQI",
-    "t": 1796316049.9198081
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1071,6 +1049,28 @@
     "spaet": false,
     "symbol": "SQI",
     "t": 1796319431.440678
+   },
+   {
+    "dauer": 137.46625566482544,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "ApUTzEoXZdUKmkBHRcR9jR8o2jk1nPeVPxb2tY9Tpump",
+    "name": "GET MONEY",
+    "sol": 8.169168553,
+    "spaet": false,
+    "symbol": "pipeCoin",
+    "t": 1796319572.2826831
+   },
+   {
+    "dauer": 13.201866626739502,
+    "ersteller_verkauft": true,
+    "kaeufer": 48,
+    "mint": "By1paQRb8yGSobJQS26DUTsYBz15NhJbS1qWfySnpump",
+    "name": "Glow Coin",
+    "sol": 85.005359093,
+    "spaet": false,
+    "symbol": "GCOIN",
+    "t": 1796319693.6228657
    }
   ],
   "uebersicht": 1796317032.3255315
