@@ -595,7 +595,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2435,
+ "laeufe": 2436,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -603,17 +603,6 @@
    1796290021.3153322
   ],
   "stunde": [
-   {
-    "dauer": 140.32775139808655,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "93UGkRqBukBAoyVoUHtxdAuhFRFi77FAskAbEcXspump",
-    "name": "EVILcoin",
-    "sol": 0.6943420359999999,
-    "spaet": false,
-    "symbol": "EVIL",
-    "t": 1796288139.5234675
-   },
    {
     "mint": "FdHJR9pyVMvdC2AUAvQzMVX2egRoSMuRJsxCQ32Gpump",
     "spaet": true,
@@ -807,6 +796,43 @@
     "mint": "BowwBeXpUL2cYBzK6hx8d6VpQTsSKPyZaxGphr31pump",
     "spaet": true,
     "t": 1796291528.959025
+   },
+   {
+    "mint": "5Gn8D3eRXczTxc64CYAVBx98JNV32rcrzzjy7JSEpump",
+    "spaet": true,
+    "t": 1796291634.3062859
+   },
+   {
+    "mint": "9yt6sPYcTJH6Adswtm49geh8yaJvB45ynDc5TE8xpump",
+    "spaet": true,
+    "t": 1796291699.6222506
+   },
+   {
+    "dauer": 309.11006355285645,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "CAvf9eSKuxBhTS83qAqqMYEH88sUA2PCqMeJLuiTpump",
+    "name": "PAT",
+    "sol": 1.4647229290000001,
+    "spaet": false,
+    "symbol": "PAT",
+    "t": 1796291755.4778628
+   },
+   {
+    "dauer": 48.1940484046936,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "Fdskqi4r5dGpU4eDdoynCUAdZVrf7sBVAmanAuLBpump",
+    "name": "TEST",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TEST",
+    "t": 1796291834.0137424
+   },
+   {
+    "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
+    "spaet": true,
+    "t": 1796291854.929466
    }
   ],
   "uebersicht": 1796289721.7371848
@@ -819,9 +845,9 @@
   "MOODENG": 1795682429.2791297,
   "SOL": 1796291569.0270784,
   "TRUMP": 1796136869.7508736,
-  "XRP": 1795791003.9843273,
+  "XRP": 1796291870.1833959,
   "xyz:CL": 1796136869.7508736,
-  "xyz:NVDA": 1796222309.9030786,
+  "xyz:NVDA": 1796291870.1833959,
   "xyz:SILVER": 1796279954.7586112,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
