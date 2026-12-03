@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2501,
+ "laeufe": 2502,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -621,55 +621,6 @@
    1796309007.9214208
   ],
   "stunde": [
-   {
-    "dauer": 10.188719511032104,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2d8NhUjm2nTpw9Bz8rbrdgNkj8sh5YiNv7tPrnhZpump",
-    "name": "Migrate Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Migrate ",
-    "t": 1796306387.9817793
-   },
-   {
-    "dauer": 141.33890986442566,
-    "ersteller_verkauft": true,
-    "kaeufer": 142,
-    "mint": "AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump",
-    "name": "qOMPUTE",
-    "sol": 84.2629673689999,
-    "spaet": false,
-    "symbol": "qOMPUTE",
-    "t": 1796306460.4133928
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FbsQM3QSFZY1EGT1CgYi6b3vCb1NaPjhfAy8uqFpump",
-    "name": "Quantum Intelligence",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796306501.3952715
-   },
-   {
-    "dauer": 170.6403956413269,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "F6nc8uToGbTnh3nUz1vvry1rPcdpceEpU5vbS2xipump",
-    "name": "Warren Currency",
-    "sol": 85.00535929000006,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796306573.6398325
-   },
-   {
-    "mint": "5WVPvFUJ7Y7FHLrJwSthpD11Ah5RcQkxbkDyWe28pump",
-    "spaet": true,
-    "t": 1796306637.3315418
-   },
    {
     "dauer": 254.4843647480011,
     "ersteller_verkauft": false,
@@ -880,6 +831,21 @@
     "mint": "3zzFF9MN4otXSZe99Dtn64qpCG11QrZhpmTvejwdpump",
     "spaet": true,
     "t": 1796309767.9734445
+   },
+   {
+    "mint": "G1LMc63kzbd1fvcunRmcjYAe4dW62VUxXp4862D6pump",
+    "spaet": true,
+    "t": 1796310025.7427993
+   },
+   {
+    "mint": "6LsdeCCF1tyodwr5vsssNWin8tQ5HGUsQqgTNiJkpump",
+    "spaet": true,
+    "t": 1796310152.48051
+   },
+   {
+    "mint": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
+    "spaet": true,
+    "t": 1796310154.7965693
    }
   ],
   "uebersicht": 1796308707.8611436
@@ -909,8 +875,8 @@
    "zeit": 1796296105.3532505
   },
   "fvg:SOL": {
-   "t": 1796277600000,
-   "zeit": 1796281446.1302195
+   "t": 1796306400000,
+   "zeit": 1796310247.590397
   },
   "fvg:xyz:GOLD": {
    "t": 1796292000000,
