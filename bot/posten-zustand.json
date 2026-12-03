@@ -595,22 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2363,
+ "laeufe": 2364,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 52.25982856750488,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "Ha1FMYo9rSgNy3ndBTiD4wBB8SYcvr91EJ6XsH1rpump",
-    "name": "catnohat",
-    "sol": 11.502634451,
-    "spaet": false,
-    "symbol": "satelitte",
-    "t": 1796266128.4908295
-   },
    {
     "dauer": 281.72421002388,
     "ersteller_verkauft": false,
@@ -771,6 +760,39 @@
     "mint": "6xPgth5SLHh9sAkrxMNZn3CdkgDCfV1ukdT5KVPkpump",
     "spaet": true,
     "t": 1796269594.4080687
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+    "name": "Marscoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MARS",
+    "t": 1796269651.0923183
+   },
+   {
+    "dauer": 290.82464718818665,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "6Di2CNJg56p7wA5KnmWJDez5qDC3YJdhXGrWu8FEpump",
+    "name": "wrappedape",
+    "sol": 0.6978471230000008,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1796269767.5756986
+   },
+   {
+    "dauer": 158.14869379997253,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "7QNH4DoomRYcv6KWTk4syeVcJZnSYdpaTywnw51Bpump",
+    "name": "organic",
+    "sol": 16.410798025,
+    "spaet": false,
+    "symbol": "orgi",
+    "t": 1796269805.795989
    }
   ],
   "uebersicht": 1796267460.228764
