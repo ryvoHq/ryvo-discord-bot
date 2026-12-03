@@ -595,27 +595,11 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2405,
+ "laeufe": 2406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 600.6772515773773,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "9ApuPrfpBtJLmo11Vp8x2s6ejvCp3Emr5m55GwwVpump",
-    "name": "Miss",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Miss",
-    "t": 1796279884.6541498
-   },
-   {
-    "mint": "pCuLoKcEkn9i19M2Sni4yr9dH5KdvC3zJ11E3N4pump",
-    "spaet": true,
-    "t": 1796279932.70292
-   },
    {
     "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
     "spaet": true,
@@ -783,6 +767,27 @@
     "spaet": false,
     "symbol": "baton",
     "t": 1796283084.3250859
+   },
+   {
+    "mint": "34VWcweHC1WELC5zQnPC8TCrkke99gzQ3Z6SYXBKpump",
+    "spaet": true,
+    "t": 1796283351.5247712
+   },
+   {
+    "mint": "GEFzPH3zjwgsM6qtBLcXr1bC48iSy9hQdJzFg7jpump",
+    "spaet": true,
+    "t": 1796283387.8721051
+   },
+   {
+    "dauer": 1068.7929420471191,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "7oCifX7E8WSVci74uD1Y13Pi41RmHpcP3QnLTi6Hpump",
+    "name": "NO SIGNAL",
+    "sol": 0.17553733899999993,
+    "spaet": false,
+    "symbol": "$NOSIG",
+    "t": 1796283433.7656307
    }
   ],
   "uebersicht": 1796282410.6058526
