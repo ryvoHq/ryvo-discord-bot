@@ -613,7 +613,7 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2483,
+ "laeufe": 2484,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -623,28 +623,6 @@
    1796305026.8048725
   ],
   "stunde": [
-   {
-    "dauer": 181.8102765083313,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "FA4YsN2ZJ24AQ6GRyq5C3ypPAqxs46NV4Qxc7FCWpump",
-    "name": "up",
-    "sol": 0.31789150899999935,
-    "spaet": false,
-    "symbol": "E",
-    "t": 1796301449.926408
-   },
-   {
-    "dauer": 80.69658732414246,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "2pdrydTTKiR6PYNEzs9MpKjzhRB7x6q5mNfYUCS6pump",
-    "name": "GOLD EGG",
-    "sol": 0.265168523,
-    "spaet": false,
-    "symbol": "GOLD",
-    "t": 1796301525.0757816
-   },
    {
     "dauer": 676.1702845096588,
     "ersteller_verkauft": true,
@@ -949,6 +927,55 @@
     "spaet": false,
     "symbol": "RUNNER",
     "t": 1796304958.3923495
+   },
+   {
+    "dauer": 327.7089581489563,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "DYmQhZn8ZuPEmJ9SBTTS31iSQfSkKKXgZm1b2v2spump",
+    "name": "IT’S NOT OVER ($NOTOVER)",
+    "sol": 0.1364943359999999,
+    "spaet": false,
+    "symbol": "$NOTOVER",
+    "t": 1796305078.0432417
+   },
+   {
+    "dauer": 460.47115087509155,
+    "ersteller_verkauft": false,
+    "kaeufer": 409,
+    "mint": "Gu3y8AQHMmPjJ4nbPamvkieC47UadmzB8RpZRNFZ8Rgs",
+    "name": "Post Quantum Coin",
+    "sol": 86.02307527699992,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796305088.9776397
+   },
+   {
+    "mint": "5BA7sjbAweTNhBdEn3mgbfP59W1Lugaz6mCXV7MuyWB6",
+    "spaet": true,
+    "t": 1796305105.1930325
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "QWEfr9EQ1DL2YRcSeKVY1P4y3KWJWgqzM8vQsf7pump",
+    "name": "Quantum Intelligence",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796305252.3243809
+   },
+   {
+    "dauer": 23.835877895355225,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "6Yiebx67chSzo7NdEcEqzL3eGRfiVwPnnnaLXDRBpump",
+    "name": "LaBRADOR",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LaBRADOR",
+    "t": 1796305304.248371
    }
   ],
   "uebersicht": 1796305026.8048725
