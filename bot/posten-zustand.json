@@ -595,35 +595,13 @@
  "lab_scan": "2026-12-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2313,
+ "laeufe": 2314,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796255554.6195264
   ],
   "stunde": [
-   {
-    "dauer": 155.79268765449524,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "HX5byNQkKVEn4kK8VikXaNayvTmfykjbpo3tk8MRpump",
-    "name": "Buffet Inu",
-    "sol": 0.20001126299999994,
-    "spaet": false,
-    "symbol": "BUFF",
-    "t": 1796252416.1810524
-   },
-   {
-    "dauer": 364.9333071708679,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "HahFpSXYv7QEEw683m3EfF4C4RVpsajTbHT7Uk7ipump",
-    "name": "Savage Piranha",
-    "sol": 0.46845841400000016,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796252484.3374772
-   },
    {
     "mint": "4hEsU2vkR8hEaosNRDScqCunMfXyGNNpxJoMdEGEpump",
     "spaet": true,
@@ -763,6 +741,28 @@
     "spaet": false,
     "symbol": "GTA6 Coin",
     "t": 1796255836.9699872
+   },
+   {
+    "dauer": 167.5675389766693,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "G5M61TCJxiTJJoN5agHwbddVAVccHQjJikPmnAk2pump",
+    "name": "ALONBUFF",
+    "sol": 85.00535907100002,
+    "spaet": false,
+    "symbol": "ALONBUFF",
+    "t": 1796255963.9006195
+   },
+   {
+    "dauer": 385.2053847312927,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "BnKsR9HsVhHYvL4xWBZbxvyyiDFpLoS84asQUYBYpump",
+    "name": "DoomA.I.",
+    "sol": 0.19839784699999877,
+    "spaet": false,
+    "symbol": "AIDoom",
+    "t": 1796256039.135762
    }
   ],
   "uebersicht": 1796255554.6195264
