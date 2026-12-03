@@ -613,64 +613,16 @@
  "lab_scan": "2026-12-03",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2536,
+ "laeufe": 2537,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796316732.2207427,
    1796317332.7706437,
-   1796318938.6627786
+   1796318938.6627786,
+   1796320139.0216384
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump",
-    "name": "Quantum Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QBTC",
-    "t": 1796316427.8367689
-   },
-   {
-    "dauer": 154.5699429512024,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump",
-    "name": "SQLANA",
-    "sol": 85.00535907100002,
-    "spaet": false,
-    "symbol": "SQL",
-    "t": 1796316446.7056057
-   },
-   {
-    "dauer": 58.03136682510376,
-    "ersteller_verkauft": false,
-    "kaeufer": 243,
-    "mint": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
-    "name": "SQLANA",
-    "sol": 84.76091524600022,
-    "spaet": false,
-    "symbol": "SQL",
-    "t": 1796316454.813931
-   },
-   {
-    "dauer": 87.52097129821777,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "F17NMPWrq32vcPCLbA5XzBEbKuqohXaSbjGUN1p6pump",
-    "name": "Solana Quantum",
-    "sol": 85.00535923799998,
-    "spaet": false,
-    "symbol": "SQNT",
-    "t": 1796316521.216132
-   },
-   {
-    "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
-    "spaet": true,
-    "t": 1796316524.8809235
-   },
    {
     "dauer": 4.6770734786987305,
     "ersteller_verkauft": false,
@@ -1071,6 +1023,39 @@
     "spaet": false,
     "symbol": "GCOIN",
     "t": 1796319693.6228657
+   },
+   {
+    "dauer": 556.0915341377258,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "8tVtUN6ud6Cf6NdMGRhMLgiMu6c4vnqfspXXtnufpump",
+    "name": "Zoggy",
+    "sol": 0.45638881400000036,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1796319911.089726
+   },
+   {
+    "dauer": 271.2752375602722,
+    "ersteller_verkauft": false,
+    "kaeufer": 424,
+    "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
+    "name": "THE SHOEBILL",
+    "sol": 91.96481777699998,
+    "spaet": false,
+    "symbol": "SHOEBILL",
+    "t": 1796319913.3299792
+   },
+   {
+    "dauer": 144.02484273910522,
+    "ersteller_verkauft": true,
+    "kaeufer": 508,
+    "mint": "Cp9udpUDj3xZm4LnficGi2m86JxkfA8uUxwVbwoXpump",
+    "name": "Quantum Coin",
+    "sol": 84.9910058689999,
+    "spaet": false,
+    "symbol": "QUANTUM",
+    "t": 1796320034.922356
    }
   ],
   "uebersicht": 1796317032.3255315
