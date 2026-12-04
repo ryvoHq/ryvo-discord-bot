@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2736,
+ "laeufe": 2737,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,28 +656,6 @@
    1796387577.9403517
   ],
   "stunde": [
-   {
-    "dauer": 168.38511991500854,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "Bi16J7GiR7EfzhDrp6VcV175Mp1gBmrtAZRtaJgYpump",
-    "name": "Solana Queen",
-    "sol": 0.1358518090000002,
-    "spaet": false,
-    "symbol": "SOLQueen",
-    "t": 1796386836.9977305
-   },
-   {
-    "dauer": 112.68843626976013,
-    "ersteller_verkauft": false,
-    "kaeufer": 161,
-    "mint": "9wMCtgWv6Wx2TrFYvmt6vBpDNfmFquwCZVujBrW9pump",
-    "name": "Minerva",
-    "sol": 85.00535934200005,
-    "spaet": false,
-    "symbol": "MRV",
-    "t": 1796386959.273806
-   },
    {
     "dauer": 327.03357887268066,
     "ersteller_verkauft": false,
@@ -817,9 +795,42 @@
     "spaet": false,
     "symbol": "Suzy",
     "t": 1796390216.8142982
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "aJcxZYptERtfPFDUBkN25pqb7N2rzz9u4qY1Nt5pump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796390394.1763134
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ERyoqXRwwTxLoK3A3Y2n5Q7VB8omxBdGoA1GUXgpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796390527.602421
+   },
+   {
+    "dauer": 213.19671177864075,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4WoSYbaoWWmFjJfeAKVE2CRjJy9EVut89XXJnuiypump",
+    "name": "purple",
+    "sol": 0.1102485159999996,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1796390549.6650617
    }
   ],
-  "uebersicht": 1796386978.3609207
+  "uebersicht": 1796390627.9081602
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
