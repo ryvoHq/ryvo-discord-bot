@@ -648,22 +648,11 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2700,
+ "laeufe": 2701,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 235.6919093132019,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "9G7fSesqBgoKomx3zQXMwWhm68aoeRpeWA669xeApump",
-    "name": "lemonbob",
-    "sol": 0.10105179600000001,
-    "spaet": false,
-    "symbol": "bob",
-    "t": 1796376860.7190416
-   },
    {
     "dauer": 217.5310525894165,
     "ersteller_verkauft": true,
@@ -749,6 +738,11 @@
     "spaet": false,
     "symbol": "kittylick",
     "t": 1796379731.0066714
+   },
+   {
+    "mint": "7b3Livrv2pJPXG6WoKqYAGcqhpRALfneX1U1HhBpump",
+    "spaet": true,
+    "t": 1796380455.7535865
    }
   ],
   "uebersicht": 1796379639.8192742
