@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2809,
+ "laeufe": 2810,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,39 +677,6 @@
    1796410041.583723
   ],
   "stunde": [
-   {
-    "dauer": 139.4472439289093,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "FoQ94dujmmrC6r7u63rjdokXVeYpnu3HzFuA7zv5pump",
-    "name": "LMAO",
-    "sol": 0.273208767,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1796407105.243781
-   },
-   {
-    "dauer": 169.52048778533936,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "CegQ9XA9bgqUMiyymgL8xzL6Uik7A5HhdCaeYSu6pump",
-    "name": "Reboot Coin",
-    "sol": 0.750833400000001,
-    "spaet": false,
-    "symbol": "Reboot",
-    "t": 1796407240.2400627
-   },
-   {
-    "dauer": 141.13481903076172,
-    "ersteller_verkauft": true,
-    "kaeufer": 163,
-    "mint": "AKNkuRngAQgyf3GNGCmEuAZS5KA5mSbLfmi5UnFNpump",
-    "name": "BDOG",
-    "sol": 85.00535925099999,
-    "spaet": false,
-    "symbol": "BDOG",
-    "t": 1796407320.8428528
-   },
    {
     "mint": "8LeqWv7yhpsi2nA5dJBiuzgkDFNU3JpukoegpU9Tpump",
     "spaet": true,
@@ -1021,6 +988,83 @@
     "mint": "7tsr4BQNMkLZpYPjjyyMyJ2r4PHqEigjcJVRPP9Zpump",
     "spaet": true,
     "t": 1796410519.0544348
+   },
+   {
+    "dauer": 0.00047016143798828125,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump",
+    "name": "Jesusinu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Jesusinu",
+    "t": 1796410652.7215226
+   },
+   {
+    "dauer": 83.35437035560608,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "AkW4BgMwLKuPYLJSaTychtWXWJw3WDxzBvm8A9Mapump",
+    "name": "Jenson 6",
+    "sol": 1.5330298879999997,
+    "spaet": false,
+    "symbol": "Jenson 6",
+    "t": 1796410742.2734234
+   },
+   {
+    "dauer": 76.51607394218445,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "D5CdV7PiV4AHzr3WKwQWUv3g75Pa5anDMyR2jhN6pump",
+    "name": "FRONTAL LOBSTER",
+    "sol": 0.6231372679999998,
+    "spaet": false,
+    "symbol": "FLOBSTR",
+    "t": 1796410751.0258117
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "w8ZZv8LQiiGWFNYv2fnbrZDn6iha6DviZbDNGbapump",
+    "name": "PROJECT VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796410759.0495002
+   },
+   {
+    "dauer": 414.3730525970459,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "3nRL7QhTp8bHA5iWsnudRAaPsvvPZ6fLMfn8f4RXpump",
+    "name": "Goyim",
+    "sol": -3.4736630520000036,
+    "spaet": false,
+    "symbol": "GOY",
+    "t": 1796410812.2658153
+   },
+   {
+    "dauer": 205.98631501197815,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "UYBSzkqHXRapashT6UZppntfFSq58Qopb12TB48pump",
+    "name": "Aequor",
+    "sol": 0.1738512380000001,
+    "spaet": false,
+    "symbol": "AEQUOR",
+    "t": 1796410828.2206404
+   },
+   {
+    "dauer": 182.95354652404785,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "3aDJ7SP7iuJrZYmKYe4o1fGGeJsTmMSbcArFtfqDpump",
+    "name": "economy ",
+    "sol": 0.095310434,
+    "spaet": false,
+    "symbol": "$",
+    "t": 1796410848.2909596
    }
   ],
   "uebersicht": 1796410341.4141755
@@ -1071,8 +1115,8 @@
    "zeit": 1796407440.1608522
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796360400000,
-   "zeit": 1796364078.31858
+   "t": 1796407200000,
+   "zeit": 1796410940.286579
   }
  },
  "status_nachricht": "1575110333385801839",
