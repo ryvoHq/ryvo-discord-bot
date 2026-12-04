@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2820,
+ "laeufe": 2821,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -675,54 +675,6 @@
    1796413085.4069884
   ],
   "stunde": [
-   {
-    "dauer": 659.6368680000305,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "FtJUNGegtRz3Z2d2YDCKHfh1nPj2CmWEtJPXSU7Hpump",
-    "name": "FRONTAL LOBSTER",
-    "sol": 1.347492094,
-    "spaet": false,
-    "symbol": "FLOBSTR",
-    "t": 1796410105.8527768
-   },
-   {
-    "mint": "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump",
-    "spaet": true,
-    "t": 1796410147.5452526
-   },
-   {
-    "dauer": 123.32077407836914,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "9bmYoEByi4vGJngQNSYsuAchyhs2sxoDaonkabU4pump",
-    "name": "CLONE",
-    "sol": 1.408209261999999,
-    "spaet": false,
-    "symbol": "clone",
-    "t": 1796410271.536597
-   },
-   {
-    "dauer": 74.68919253349304,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "5tTGx8Si5va8wDYrQ3sfBRgXt3R398MTsUtTw7yapump",
-    "name": "MoonChacha",
-    "sol": 0.878211224,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1796410273.7793572
-   },
-   {
-    "mint": "GzWbwXufo11zgzLgow6pzcEW9vNPTaB9RiJxe5x7pump",
-    "spaet": true,
-    "t": 1796410352.4345777
-   },
-   {
-    "mint": "3RTTVUZkFrJXX6qFkNW1LVhEGD8SYVKq6eXDjHMwpump",
-    "spaet": true,
-    "t": 1796410367.761084
-   },
    {
     "mint": "9EBz6AwyibkJuKYt7Hpko4F8KA5HrKqwrJ6JyzUXpump",
     "spaet": true,
@@ -1040,9 +992,47 @@
     "spaet": false,
     "symbol": "vrl",
     "t": 1796413657.3658373
+   },
+   {
+    "dauer": 39.303030490875244,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "6bSdBwQ3AjqqdN5hJ84ZYVkDv7yvLjx8oiSzCbfTpump",
+    "name": "CYBER AI ARMAGEDDON",
+    "sol": 85.00535910200003,
+    "spaet": false,
+    "symbol": "CYBERGEDDON",
+    "t": 1796413760.2380414
+   },
+   {
+    "dauer": 57.11766719818115,
+    "ersteller_verkauft": false,
+    "kaeufer": 121,
+    "mint": "3qmw4hME4a3GwKZGLGbfWsc1Gd5WVoxNkNv7v2Ctpump",
+    "name": "Catecoin",
+    "sol": 85.00535929800003,
+    "spaet": false,
+    "symbol": "CATE",
+    "t": 1796413808.7774553
+   },
+   {
+    "dauer": 95.41503763198853,
+    "ersteller_verkauft": false,
+    "kaeufer": 95,
+    "mint": "7ssRWZRJ9z6cAPygyTnAXASy4KmqYhsqFosWCFissRdK",
+    "name": "Quantum Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QNTM",
+    "t": 1796413880.2070675
+   },
+   {
+    "mint": "2BznYaCWD4gzkUoTNXUijVWuPUmUfuvKuCzMATaFpump",
+    "spaet": true,
+    "t": 1796413933.1287017
    }
   ],
-  "uebersicht": 1796410341.4141755
+  "uebersicht": 1796413985.5936482
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
