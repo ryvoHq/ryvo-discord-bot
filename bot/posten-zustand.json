@@ -616,24 +616,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2633,
+ "laeufe": 2634,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796346329.37143
   ],
   "stunde": [
-   {
-    "dauer": 153.09860348701477,
-    "ersteller_verkauft": false,
-    "kaeufer": 191,
-    "mint": "6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu",
-    "name": "Stoic Ibex",
-    "sol": 86.57291532499998,
-    "spaet": false,
-    "symbol": "IBEX",
-    "t": 1796345165.3007164
-   },
    {
     "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump",
     "spaet": true,
@@ -807,9 +796,14 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1796348588.7336223
+   },
+   {
+    "mint": "punKJDrRPJdmCCnm8sMSN3ExP5jHvtmX4dctMnWbnLE",
+    "spaet": true,
+    "t": 1796348930.8304212
    }
   ],
-  "uebersicht": 1796343255.6514764
+  "uebersicht": 1796348959.0548863
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
