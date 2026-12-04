@@ -667,42 +667,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2800,
+ "laeufe": 2801,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796404697.5960333,
    1796406197.5364437,
-   1796407742.1036966
+   1796407742.1036966,
+   1796408341.3018076
   ],
   "stunde": [
-   {
-    "dauer": 339.1741452217102,
-    "ersteller_verkauft": false,
-    "kaeufer": 519,
-    "mint": "AX4f9s78XzaRPjVm6VoTrnMYQ5zUgAz99p7yj4kXWhzQ",
-    "name": "Falcon",
-    "sol": 84.46836827599985,
-    "spaet": false,
-    "symbol": "Falcon",
-    "t": 1796404565.7490735
-   },
-   {
-    "dauer": 154.105863571167,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "AUw7FN4SDLfWJeZHZB4kWJMAqv4BLWXHhj5w5cLipump",
-    "name": "fortheoppressed",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "oppressed",
-    "t": 1796404617.130302
-   },
-   {
-    "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
-    "spaet": true,
-    "t": 1796404655.3350818
-   },
    {
     "dauer": 307.8976950645447,
     "ersteller_verkauft": false,
@@ -989,6 +962,39 @@
     "mint": "uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump",
     "spaet": true,
     "t": 1796407939.188723
+   },
+   {
+    "dauer": 86.42681741714478,
+    "ersteller_verkauft": true,
+    "kaeufer": 83,
+    "mint": "89eqpWikD4TJRznu1eBLW8v6iUk9TBs8wPmgmEkBpump",
+    "name": "Hanukkoin",
+    "sol": 85.00535919899997,
+    "spaet": false,
+    "symbol": "HANUKKOIN",
+    "t": 1796408174.789728
+   },
+   {
+    "dauer": 276.12006664276123,
+    "ersteller_verkauft": false,
+    "kaeufer": 353,
+    "mint": "Gx5pseus49D1J29f7pahFHKu7vFqiJVtFsiFKPr6pump",
+    "name": "Infinite Callout Glitch",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ICG",
+    "t": 1796408202.5306764
+   },
+   {
+    "dauer": 227.80585479736328,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "CYE9f2dP3hm1Cuio183RQvPvSeZTyrNMSUVPduJUpump",
+    "name": "Haaland Hair",
+    "sol": 0.061007688999999976,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1796408308.2096786
    }
   ],
   "uebersicht": 1796406197.5364437
