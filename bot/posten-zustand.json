@@ -648,25 +648,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2704,
+ "laeufe": 2705,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796380839.450033,
-   1796381139.4766665
+   1796381139.4766665,
+   1796381739.7359114
   ],
   "stunde": [
-   {
-    "dauer": 827.8835752010345,
-    "ersteller_verkauft": false,
-    "kaeufer": 115,
-    "mint": "PhhLjsNfNC21UxkCCyUyuHivq2Kw91XukJcyk2Fpump",
-    "name": "FomoFamily | Offical Team",
-    "sol": 87.96738456100002,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796378097.2038033
-   },
    {
     "mint": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
     "spaet": true,
@@ -795,6 +785,28 @@
     "spaet": false,
     "symbol": "Muckverse",
     "t": 1796381126.6276176
+   },
+   {
+    "dauer": 144.80043745040894,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "23BL8GZXGEvDhLcT8wToxmgvcaEFJSeRVtGG25KNpump",
+    "name": "MoonGoat",
+    "sol": 0.6290604180000001,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1796381577.7862425
+   },
+   {
+    "dauer": 964.974187374115,
+    "ersteller_verkauft": false,
+    "kaeufer": 396,
+    "mint": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump",
+    "name": "RIZZMAS3",
+    "sol": 85.51463505899994,
+    "spaet": false,
+    "symbol": "RIZZMAS3",
+    "t": 1796381588.3270218
    }
   ],
   "uebersicht": 1796379639.8192742
