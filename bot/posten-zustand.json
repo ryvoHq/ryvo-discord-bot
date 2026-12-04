@@ -667,48 +667,16 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2806,
+ "laeufe": 2807,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796406197.5364437,
    1796407742.1036966,
    1796408341.3018076,
-   1796408641.2254434
+   1796408641.2254434,
+   1796410041.583723
   ],
   "stunde": [
-   {
-    "dauer": 2288.8740367889404,
-    "ersteller_verkauft": false,
-    "kaeufer": 389,
-    "mint": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
-    "name": "Arcadia",
-    "sol": 84.24636054399993,
-    "spaet": false,
-    "symbol": "ARC",
-    "t": 1796406148.8811858
-   },
-   {
-    "dauer": 189.74242663383484,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "7upB6sPyGDpaRPLquEcomcorMxy8E1DhxSkE8Krnpump",
-    "name": "Official Sattoshi",
-    "sol": 3.703267340000003,
-    "spaet": false,
-    "symbol": "Off Sat",
-    "t": 1796406153.4346578
-   },
-   {
-    "mint": "GzMPZKKvkaQ3pNR7iXP1h2t9EJiEZAgx7E37fqwdpump",
-    "spaet": true,
-    "t": 1796406185.2286468
-   },
-   {
-    "mint": "GcQMYpqw65sFSVAJn1Wr17k41UhQg5LfJvuYpZTCuooC",
-    "spaet": true,
-    "t": 1796406304.8090003
-   },
    {
     "mint": "DRUwAkJbwM47PLn4JisJhuc9myk9v9uqyxhUky7Xpump",
     "spaet": true,
@@ -945,6 +913,39 @@
     "mint": "9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump",
     "spaet": true,
     "t": 1796409692.7556276
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
+    "name": "Jesus Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JESUSINU",
+    "t": 1796409860.6883261
+   },
+   {
+    "dauer": 318.28303384780884,
+    "ersteller_verkauft": false,
+    "kaeufer": 352,
+    "mint": "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump",
+    "name": "Happy Merchant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Merchant",
+    "t": 1796409864.7093186
+   },
+   {
+    "dauer": 95.04096221923828,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "3TxNZ5GKvmPxLHt42cmHKDEi3cUmRMXiTh6ppMadpump",
+    "name": "Aequor",
+    "sol": 2.312632881,
+    "spaet": false,
+    "symbol": "AEQUOR",
+    "t": 1796409884.5500495
    }
   ],
   "uebersicht": 1796406197.5364437
