@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2773,
+ "laeufe": 2774,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,17 +656,6 @@
    1796398310.3963928
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump",
-    "name": "cooked",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "cooked",
-    "t": 1796396939.6628354
-   },
    {
     "mint": "E4at3BiGUFSjRWovRdudSPT4r43Gu7dy9FhSNG3jpump",
     "spaet": true,
@@ -1023,6 +1012,27 @@
     "spaet": false,
     "symbol": "QI",
     "t": 1796400334.38389
+   },
+   {
+    "mint": "8fapVCERwYkChUNLNkkq1sbbshk74HmtDVM8LCxYpump",
+    "spaet": true,
+    "t": 1796400536.5047834
+   },
+   {
+    "mint": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+    "spaet": true,
+    "t": 1796400578.7054236
+   },
+   {
+    "dauer": 191.82967329025269,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "7uFxgV1n3NxHqifNo7zUgbhQej64kPuf8oZaHuC9pump",
+    "name": "purple",
+    "sol": 0.34826729500000553,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1796400678.0748272
    }
   ],
   "uebersicht": 1796398909.8373635
