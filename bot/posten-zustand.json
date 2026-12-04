@@ -667,25 +667,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2823,
+ "laeufe": 2824,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796412141.0957391,
-   1796413085.4069884
+   1796413085.4069884,
+   1796414885.6756814
   ],
   "stunde": [
-   {
-    "dauer": 87.1690125465393,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "AYRZEmGgDH9xzu9uHyVX8qi5zSzTYmpaBkQnZ97spump",
-    "name": "Warren Currency",
-    "sol": 85.00535926,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796411249.2724066
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -970,6 +960,33 @@
     "mint": "DjoK4ehbubiQNpTkVtDzCuPg6hM6r5R3qk2SHBZYpump",
     "spaet": true,
     "t": 1796414492.5229344
+   },
+   {
+    "dauer": 660.7597007751465,
+    "ersteller_verkauft": false,
+    "kaeufer": 843,
+    "mint": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+    "name": "P=BQP",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "P=BQP",
+    "t": 1796414763.4602044
+   },
+   {
+    "dauer": 109.94418668746948,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "HvC9X7wPZH3Vbxc3NjQsnsUfDkjqyHPuajDhBb1fpump",
+    "name": "attention",
+    "sol": 13.408449909000003,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1796414793.2180212
+   },
+   {
+    "mint": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+    "spaet": true,
+    "t": 1796414793.2182732
    }
   ],
   "uebersicht": 1796413985.5936482
