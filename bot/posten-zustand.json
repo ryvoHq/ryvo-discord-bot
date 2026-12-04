@@ -667,37 +667,14 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2827,
+ "laeufe": 2828,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796412141.0957391,
    1796413085.4069884,
    1796414885.6756814
   ],
   "stunde": [
-   {
-    "dauer": 141.87423181533813,
-    "ersteller_verkauft": false,
-    "kaeufer": 147,
-    "mint": "8McZfsDDy4Ahg9pqRzdTHwLAF68cesRxkd13nP74pump",
-    "name": "Pois",
-    "sol": 85.02095853499998,
-    "spaet": false,
-    "symbol": "Pois",
-    "t": 1796411979.66916
-   },
-   {
-    "dauer": 85.41657733917236,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "8jfATeN8QVcLPEUVsVrexm1sEHr7My4BJe1HFVDwpump",
-    "name": "Looksmax CATE",
-    "sol": 0.7978551779999997,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1796412244.9608965
-   },
    {
     "dauer": 99.9776337146759,
     "ersteller_verkauft": true,
@@ -988,6 +965,27 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1796415265.983289
+   },
+   {
+    "mint": "2zRZ1RKdtNm3LD3bbhTUY96oNCJK6psAoSZGBJ39pump",
+    "spaet": true,
+    "t": 1796415645.9888945
+   },
+   {
+    "dauer": 94.18812370300293,
+    "ersteller_verkauft": true,
+    "kaeufer": 404,
+    "mint": "Hg7KxaQEjG2iz6KT5c4DEYerdofAVq1mHLEufJBhpump",
+    "name": "ZEROCOIN",
+    "sol": 69.92476545200005,
+    "spaet": false,
+    "symbol": "ZRC",
+    "t": 1796415666.434233
+   },
+   {
+    "mint": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+    "spaet": true,
+    "t": 1796415813.9046524
    }
   ],
   "uebersicht": 1796413985.5936482
