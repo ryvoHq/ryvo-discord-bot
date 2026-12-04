@@ -667,39 +667,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2861,
+ "laeufe": 2862,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796423490.7851331
   ],
   "stunde": [
-   {
-    "dauer": 82.53654170036316,
-    "ersteller_verkauft": false,
-    "kaeufer": 370,
-    "mint": "AiJeT377wMWhZT63acTcWqVAM2mz9scyiqPPbaPQpump",
-    "name": "mutthew prunce",
-    "sol": 85.68089924399997,
-    "spaet": false,
-    "symbol": "mutthew",
-    "t": 1796421484.9114249
-   },
-   {
-    "mint": "ENLWz4HRRQWMMfjaSPSD9N56ANR7kWdu5z3Vm4kbpump",
-    "spaet": true,
-    "t": 1796421515.181238
-   },
-   {
-    "mint": "8K1JZdQis1KS9oxuNgPzLSXYDMGmDHgUUqkJzw5Ypump",
-    "spaet": true,
-    "t": 1796421554.0114307
-   },
-   {
-    "mint": "HzPbYgP9wBtZEenDGUaVBaqyVZ2qkJBypr8Bkbwtpump",
-    "spaet": true,
-    "t": 1796421607.6791427
-   },
    {
     "mint": "7BfFARWtApt4Hf9pcDobE6At28t9CbUQBYdzy8znpump",
     "spaet": true,
@@ -891,6 +865,39 @@
     "mint": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
     "spaet": true,
     "t": 1796424945.1588843
+   },
+   {
+    "dauer": 178.01906204223633,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "vzCCEbe27RJ6hc1zBbn7K5GgzupUSxz36upRd2hpump",
+    "name": "Rod of God",
+    "sol": 0.3370235680000008,
+    "spaet": false,
+    "symbol": "ROG",
+    "t": 1796425196.9175956
+   },
+   {
+    "dauer": 88.92132806777954,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "8TDthdCyzLsTT54LmYr2q8jCB8RyQG4w3nHZPi6xpump",
+    "name": "P=BQP",
+    "sol": 85.00535906699999,
+    "spaet": false,
+    "symbol": "P=BQP",
+    "t": 1796425231.0355005
+   },
+   {
+    "dauer": 268.54301142692566,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "E2qkjqGsDJcJ8BuKeoEd6i9VrymbQ8RHvACzidvmpump",
+    "name": "What Would Jesus Do",
+    "sol": 0.1142909439999994,
+    "spaet": false,
+    "symbol": "WWJD",
+    "t": 1796425285.1046937
    }
   ],
   "uebersicht": 1796421344.6485982
