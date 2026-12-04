@@ -616,7 +616,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2623,
+ "laeufe": 2624,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -626,16 +626,6 @@
    1796343255.6514764
   ],
   "stunde": [
-   {
-    "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
-    "spaet": true,
-    "t": 1796340962.5965116
-   },
-   {
-    "mint": "G12d1Hrbz6MpH1sQ4ywgg3gjVrLT3vdBiW3sjMbXpump",
-    "spaet": true,
-    "t": 1796341060.9189723
-   },
    {
     "mint": "HtNEb57WTiKfjEzzVhX4TPSAT4WWLyo1zZ4Md3tQpump",
     "spaet": true,
@@ -1040,6 +1030,61 @@
     "spaet": false,
     "symbol": "GROKTIMUS",
     "t": 1796344363.2734983
+   },
+   {
+    "dauer": 165.55664038658142,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "6E57UkJcYXPxJFwfwmN4WWgMrU5MGpy9jjstbCeWpump",
+    "name": "sendit",
+    "sol": 1.1209137260000004,
+    "spaet": false,
+    "symbol": "sndit",
+    "t": 1796344657.321477
+   },
+   {
+    "dauer": 33.609970808029175,
+    "ersteller_verkauft": false,
+    "kaeufer": 180,
+    "mint": "aczADiqADc2eaiXkDVDfajwUC94u6ZMuhEnCPsKpump",
+    "name": "Schopenhaurian Ibex",
+    "sol": 85.00535958499997,
+    "spaet": false,
+    "symbol": "IBEX",
+    "t": 1796344689.6398962
+   },
+   {
+    "dauer": 366.98733925819397,
+    "ersteller_verkauft": true,
+    "kaeufer": 268,
+    "mint": "BSUqayTUUEz5XaFPSKR1mmu13FWLAXRBU8U3AWSQpump",
+    "name": "FORKCOIN",
+    "sol": 81.57137140700014,
+    "spaet": false,
+    "symbol": "FKC",
+    "t": 1796344742.3889494
+   },
+   {
+    "dauer": 314.71233320236206,
+    "ersteller_verkauft": true,
+    "kaeufer": 60,
+    "mint": "EGsrSpKoRhau3V2NRVK6USm2FtRS7rbmUbqnDPUmpump",
+    "name": "gork",
+    "sol": 0.16159146099999944,
+    "spaet": false,
+    "symbol": "GORK",
+    "t": 1796344771.6714563
+   },
+   {
+    "dauer": 37.05554556846619,
+    "ersteller_verkauft": false,
+    "kaeufer": 231,
+    "mint": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+    "name": "Schopenhauer Ibex",
+    "sol": 84.16978156899998,
+    "spaet": false,
+    "symbol": "Ibex",
+    "t": 1796344807.7824178
    }
   ],
   "uebersicht": 1796343255.6514764
