@@ -648,22 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2742,
+ "laeufe": 2743,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796392169.609852
+  ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "uJjitzKyToUHc7fzbmEMH3x9AzWtJS5fd4QoAkZpump",
-    "name": "G0TF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "G0TF",
-    "t": 1796388499.1434166
-   },
    {
     "dauer": 314.0583612918854,
     "ersteller_verkauft": false,
@@ -836,6 +827,28 @@
     "spaet": false,
     "symbol": "Cutebob",
     "t": 1796391664.9106073
+   },
+   {
+    "dauer": 369.05871963500977,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "3AYoyeWiUJUR3Jhq2F6vtMd8XXiCPeMjBv7LLQXUpump",
+    "name": "GainBro",
+    "sol": 0.04330860199999981,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1796392056.8172238
+   },
+   {
+    "dauer": 753.1301910877228,
+    "ersteller_verkauft": true,
+    "kaeufer": 865,
+    "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump",
+    "name": "Are you winning son?",
+    "sol": 84.88929612599941,
+    "spaet": false,
+    "symbol": "SON",
+    "t": 1796392074.3109312
    }
   ],
   "uebersicht": 1796390627.9081602
