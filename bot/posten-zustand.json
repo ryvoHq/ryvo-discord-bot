@@ -667,21 +667,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2811,
+ "laeufe": 2812,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796407742.1036966,
    1796408341.3018076,
    1796408641.2254434,
    1796410041.583723
   ],
   "stunde": [
-   {
-    "mint": "uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump",
-    "spaet": true,
-    "t": 1796407939.188723
-   },
    {
     "dauer": 86.42681741714478,
     "ersteller_verkauft": true,
@@ -1027,6 +1021,28 @@
     "spaet": false,
     "symbol": "$",
     "t": 1796410848.2909596
+   },
+   {
+    "dauer": 87.1690125465393,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "AYRZEmGgDH9xzu9uHyVX8qi5zSzTYmpaBkQnZ97spump",
+    "name": "Warren Currency",
+    "sol": 85.00535926,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796411249.2724066
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5vockRXYTZZ2UamaTQzq3LgqptC7tLHzMy87vhnrpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796411336.9252424
    }
   ],
   "uebersicht": 1796410341.4141755
