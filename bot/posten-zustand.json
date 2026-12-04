@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2791,
+ "laeufe": 2792,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -676,28 +676,6 @@
    1796404697.5960333
   ],
   "stunde": [
-   {
-    "dauer": 341.26940751075745,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "GkXC421u9fqKXrMLFGsDoPgQLExxAqoZCFfwdCBZpump",
-    "name": "Puffcoin",
-    "sol": 85.005359077,
-    "spaet": false,
-    "symbol": "PUFF",
-    "t": 1796402114.3114452
-   },
-   {
-    "dauer": 188.40626287460327,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "3J5DECb2mbwHB4ug5kKmCr13qS46We62TgPK1dT8pump",
-    "name": "wind",
-    "sol": 0.2204860559999998,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1796402171.0520415
-   },
    {
     "dauer": 0.0005037784576416016,
     "ersteller_verkauft": false,
@@ -1062,6 +1040,39 @@
     "mint": "JGMuc1FvgNbxhvUNvykRGD8cjoNSsUqSHsuqWgjpump",
     "spaet": true,
     "t": 1796405486.9143035
+   },
+   {
+    "dauer": 173.78164720535278,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "HWycwk8L6mvhjfcUsczgKgt3jiTiFaepWFYWtLi2pump",
+    "name": "Elon musk BTC Collab",
+    "sol": -0.2503248049999971,
+    "spaet": false,
+    "symbol": "ElonBTC",
+    "t": 1796405739.540865
+   },
+   {
+    "dauer": 211.57517790794373,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "F5AFoJgFKahqKpTtAc6bfsHRsrdztSmQhgEkLjBipump",
+    "name": "JESUS DID",
+    "sol": 0.15152885600000027,
+    "spaet": false,
+    "symbol": "JESUS",
+    "t": 1796405783.636673
+   },
+   {
+    "dauer": 28.2772479057312,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+    "name": "Falcon-512 ",
+    "sol": 85.005359066,
+    "spaet": false,
+    "symbol": "FALCON",
+    "t": 1796405784.0554357
    }
   ],
   "uebersicht": 1796402557.74173
