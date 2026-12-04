@@ -667,44 +667,14 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2862,
+ "laeufe": 2863,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796423490.7851331
+   1796423490.7851331,
+   1796425640.3836899
   ],
   "stunde": [
-   {
-    "mint": "7BfFARWtApt4Hf9pcDobE6At28t9CbUQBYdzy8znpump",
-    "spaet": true,
-    "t": 1796421760.617053
-   },
-   {
-    "mint": "Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H",
-    "spaet": true,
-    "t": 1796421850.7405486
-   },
-   {
-    "mint": "3t5jDmEN3YJmsKcq4yyFQzGosawQLgt4Bqjwt7Qcpump",
-    "spaet": true,
-    "t": 1796421881.2393882
-   },
-   {
-    "mint": "9Ph1b26PJWN1Wgitn9ahxX9jy6m7kxwsTjDS72wcpump",
-    "spaet": true,
-    "t": 1796421930.728704
-   },
-   {
-    "dauer": 300.99392223358154,
-    "ersteller_verkauft": true,
-    "kaeufer": 882,
-    "mint": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
-    "name": "Fifi",
-    "sol": 71.31797445999949,
-    "spaet": false,
-    "symbol": "FIFI",
-    "t": 1796422009.4684765
-   },
    {
     "mint": "2uGBFyt6GTYT6JhHRHnAAf6GqEuHewj348XcT1ePpump",
     "spaet": true,
@@ -898,9 +868,69 @@
     "spaet": false,
     "symbol": "WWJD",
     "t": 1796425285.1046937
+   },
+   {
+    "dauer": 362.40756821632385,
+    "ersteller_verkauft": true,
+    "kaeufer": 538,
+    "mint": "7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump",
+    "name": "The White Bear",
+    "sol": 85.95588591499973,
+    "spaet": false,
+    "symbol": "DUVAL",
+    "t": 1796425359.6525373
+   },
+   {
+    "mint": "CQbV2HV8xL74pDK3uuvu6ZrqDvvMbG5r9uHfEWAUzqCd",
+    "spaet": true,
+    "t": 1796425436.8919542
+   },
+   {
+    "dauer": 40.109622955322266,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "6aSxst7myRYGzv4xP5NQm6QYtetu7kLYJZ1SPR7npump",
+    "name": "Pika",
+    "sol": 22.437858936999998,
+    "spaet": false,
+    "symbol": "PIKA",
+    "t": 1796425473.35403
+   },
+   {
+    "dauer": 45.566975355148315,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "AXP51ky4vb1fxJwDRBc6JtVYms1iDEg3nJUVxotYpump",
+    "name": "$SMUGCAT",
+    "sol": 28.770335707,
+    "spaet": false,
+    "symbol": "$SMUG",
+    "t": 1796425518.2799542
+   },
+   {
+    "dauer": 182.31155920028687,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "7jy2wETQCs9yuykPTZhDjuYeqH2yW5oQBHm9jUgZpump",
+    "name": "test",
+    "sol": 0.19452879199999953,
+    "spaet": false,
+    "symbol": "RB23",
+    "t": 1796425520.845392
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "M2a5wFo8J6GTwdwc5Lk8kFVhZXA8tLapDYSFiQ4pump",
+    "name": "So Did Jesus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1796425561.1410637
    }
   ],
-  "uebersicht": 1796421344.6485982
+  "uebersicht": 1796425640.3836899
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
