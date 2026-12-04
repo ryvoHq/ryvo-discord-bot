@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2797,
+ "laeufe": 2798,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -675,50 +675,6 @@
    1796406197.5364437
   ],
   "stunde": [
-   {
-    "dauer": 265.508282661438,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "EdrFShBHLemtBLnBMSKsY34siNYbVDahUq7co48rpump",
-    "name": "Solana Queen",
-    "sol": 0.11817778899999978,
-    "spaet": false,
-    "symbol": "SOLQUEEN",
-    "t": 1796403545.7498975
-   },
-   {
-    "dauer": 126.02611899375916,
-    "ersteller_verkauft": false,
-    "kaeufer": 119,
-    "mint": "83D7qQKzLTd6JrRkuCGu4P7vYC7kaLJVSRZj5Agvpump",
-    "name": "GoGoGoW",
-    "sol": 85.00535937099998,
-    "spaet": false,
-    "symbol": "GGGW",
-    "t": 1796403570.872968
-   },
-   {
-    "dauer": 372.12843322753906,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "CMtGBDCnCZSd5cVwqayCDc5hA5Qi5efjGPDd7dD2pump",
-    "name": "Trump Arch Blocked",
-    "sol": 85.00535911400002,
-    "spaet": false,
-    "symbol": "Trump Arch",
-    "t": 1796403597.8612936
-   },
-   {
-    "dauer": 126.01871395111084,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "HzoQv6JpgER49qpEPVv9VdkLJ9uXRMyqyLXvziJupump",
-    "name": "SANTA STOCKED DUCK SHIT",
-    "sol": 10.959255722000002,
-    "spaet": false,
-    "symbol": "QUACK",
-    "t": 1796403614.8528318
-   },
    {
     "dauer": 168.7380702495575,
     "ersteller_verkauft": true,
@@ -1016,6 +972,33 @@
     "spaet": false,
     "symbol": "LMAO",
     "t": 1796407105.243781
+   },
+   {
+    "dauer": 169.52048778533936,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "CegQ9XA9bgqUMiyymgL8xzL6Uik7A5HhdCaeYSu6pump",
+    "name": "Reboot Coin",
+    "sol": 0.750833400000001,
+    "spaet": false,
+    "symbol": "Reboot",
+    "t": 1796407240.2400627
+   },
+   {
+    "dauer": 141.13481903076172,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "AKNkuRngAQgyf3GNGCmEuAZS5KA5mSbLfmi5UnFNpump",
+    "name": "BDOG",
+    "sol": 85.00535925099999,
+    "spaet": false,
+    "symbol": "BDOG",
+    "t": 1796407320.8428528
+   },
+   {
+    "mint": "8LeqWv7yhpsi2nA5dJBiuzgkDFNU3JpukoegpU9Tpump",
+    "spaet": true,
+    "t": 1796407442.8801787
    }
   ],
   "uebersicht": 1796406197.5364437
@@ -1062,8 +1045,8 @@
    "zeit": 1796313617.4325342
   },
   "smt:BTC:ETH": {
-   "t": 1796367600000,
-   "zeit": 1796371374.4328735
+   "t": 1796403600000,
+   "zeit": 1796407440.1608522
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796360400000,
