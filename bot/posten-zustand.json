@@ -667,49 +667,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2790,
+ "laeufe": 2791,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796401959.1950703,
    1796403157.7517617,
    1796403497.543592,
    1796404697.5960333
   ],
   "stunde": [
-   {
-    "dauer": 108.8426718711853,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "AjpVMFVUmFASNBXfTKm79EHRAFkkjGGgRKnJbBnWpump",
-    "name": "Pois Bean",
-    "sol": 2.1043847519999996,
-    "spaet": false,
-    "symbol": "Pean",
-    "t": 1796401731.3293054
-   },
-   {
-    "dauer": 0.0007474422454833984,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "DqCzv3b83Kw2K4syM3RMuBx67SC61tGvvKWvgyDKpump",
-    "name": "A Nigger Stealing Everyone Money",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ANSEM",
-    "t": 1796401883.45035
-   },
-   {
-    "dauer": 407.95184326171875,
-    "ersteller_verkauft": false,
-    "kaeufer": 353,
-    "mint": "FeT7XrKCTMhytF6WfmHpABQCJLysG8GLMkjeh5cpump",
-    "name": "S.S. REDACTED",
-    "sol": 85.77589609899995,
-    "spaet": false,
-    "symbol": "REDACTED",
-    "t": 1796401903.142783
-   },
    {
     "dauer": 341.26940751075745,
     "ersteller_verkauft": false,
@@ -1091,6 +1057,11 @@
     "spaet": false,
     "symbol": "PVE",
     "t": 1796405208.1637125
+   },
+   {
+    "mint": "JGMuc1FvgNbxhvUNvykRGD8cjoNSsUqSHsuqWgjpump",
+    "spaet": true,
+    "t": 1796405486.9143035
    }
   ],
   "uebersicht": 1796402557.74173
