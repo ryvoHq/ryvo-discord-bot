@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-04",
  "ebenen_krypto": "2026-12-04",
  "ebenen_trad": "2026-12-04",
- "ezb_tag": "2026-12-03",
+ "ezb_tag": "2026-12-04",
  "gesehen": [
   "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926",
   "https://www.businesstimes.com.sg/companies-markets/banking-finance/india-central-bank-surprises-outsized-50-basis-point-hike-stays-hawkish-inflation-risks-grow",
@@ -648,12 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2757,
+ "laeufe": 2758,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796393369.1628568,
-   1796395814.1243217
+   1796395814.1243217,
+   1796396415.8660283
   ],
   "stunde": [
    {
@@ -861,6 +862,17 @@
     "spaet": false,
     "symbol": "SOLQueen",
     "t": 1796396095.9695878
+   },
+   {
+    "dauer": 342.9667136669159,
+    "ersteller_verkauft": true,
+    "kaeufer": 385,
+    "mint": "RQT6L7cXeEdFquvbkHPVFAamWjUP72q3P6Bb6aspump",
+    "name": "Bonktato",
+    "sol": 81.95477470499993,
+    "spaet": false,
+    "symbol": "BONKTATO",
+    "t": 1796396143.8500578
    }
   ],
   "uebersicht": 1796395214.4816575
@@ -895,8 +907,8 @@
    "zeit": 1796310247.590397
   },
   "fvg:xyz:GOLD": {
-   "t": 1796360400000,
-   "zeit": 1796364078.31858
+   "t": 1796392800000,
+   "zeit": 1796396413.2591171
   },
   "fvg:xyz:SP500": {
    "t": 1796317200000,
