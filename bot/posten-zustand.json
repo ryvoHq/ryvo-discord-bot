@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2756,
+ "laeufe": 2757,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,17 +656,6 @@
    1796395814.1243217
   ],
   "stunde": [
-   {
-    "dauer": 0.000476837158203125,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
-    "name": "Just a cute spongebob",
-    "sol": 85.00535907000001,
-    "spaet": false,
-    "symbol": "Cutebob",
-    "t": 1796392436.8919115
-   },
    {
     "mint": "AEwLZL85ti4Hg2Yhpd5fKHAwcxZneXJx4RPFBbH1pump",
     "spaet": true,
@@ -850,6 +839,28 @@
     "spaet": false,
     "symbol": "Swan",
     "t": 1796395692.800256
+   },
+   {
+    "dauer": 110.69481587409973,
+    "ersteller_verkauft": false,
+    "kaeufer": 348,
+    "mint": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+    "name": "CopySol",
+    "sol": 74.48453596200011,
+    "spaet": false,
+    "symbol": "CopySol",
+    "t": 1796395816.7056386
+   },
+   {
+    "dauer": 162.09083318710327,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "C5kkjkEFxrVeeQXViwRWQhiq5S7zYxJjArJP5KJepump",
+    "name": "Solana Queen",
+    "sol": 0.39885624600000014,
+    "spaet": false,
+    "symbol": "SOLQueen",
+    "t": 1796396095.9695878
    }
   ],
   "uebersicht": 1796395214.4816575
