@@ -48,5 +48,35 @@
   "hoch": 429.5,
   "tief": 410.71,
   "nachricht": "1577114549860044933"
+ },
+ {
+  "id": "2026-12-04-BTC",
+  "coin": "BTC",
+  "name": "BTC",
+  "seite": "short",
+  "eroeffnet": "2026-12-04T00:14:29.052005+00:00",
+  "einstieg": 52683.0,
+  "stop": 57911.67857142857,
+  "ziel": 42225.642857142855,
+  "grund": "Daily close 52,850 below the prior 20-day low 55,170 and below the 50-day average 71,405.",
+  "status": "offen",
+  "hoch": 52683.0,
+  "tief": 52683.0,
+  "nachricht": "1578202802293973012"
+ },
+ {
+  "id": "2026-12-04-XRP",
+  "coin": "XRP",
+  "name": "XRP",
+  "seite": "short",
+  "eroeffnet": "2026-12-04T00:14:31.116548+00:00",
+  "einstieg": 0.85002,
+  "stop": 0.9311378571428571,
+  "ziel": 0.6877842857142857,
+  "grund": "Daily close 0.8504 below the prior 20-day low 0.8602 and below the 50-day average 1.1185.",
+  "status": "offen",
+  "hoch": 0.85002,
+  "tief": 0.85002,
+  "nachricht": "1578202811337023629"
  }
 ]

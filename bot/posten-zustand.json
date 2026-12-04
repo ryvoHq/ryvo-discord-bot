@@ -610,60 +610,22 @@
  "indizes_tag": "2026-12-03",
  "krypto_tag": "2026-12-03",
  "lab_log_tag": "2026-12-03",
- "lab_scan": "2026-12-03",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-04",
+ "lab_tageslog": [
+  "Short BTC 00:14 UTC, open at 52,683",
+  "Short XRP 00:14 UTC, open at 0.8500"
+ ],
  "lab_woche": "2026-W48",
- "laeufe": 2617,
+ "laeufe": 2618,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796342355.7291331,
-   1796342956.054164
+   1796342956.054164,
+   1796343255.6514764,
+   1796343255.6514764
   ],
   "stunde": [
-   {
-    "dauer": 117.72225213050842,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "CSTrqEbtBeWt1dX2sdB2ETVzrGPCZ2wfpwqNFe3Apump",
-    "name": "USMS",
-    "sol": 0.2697780799999998,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796339389.9385247
-   },
-   {
-    "mint": "3wf6h1DTgPgDW9NiXxGrtp4ncaR9nyKqop3tZo8xpump",
-    "spaet": true,
-    "t": 1796339400.5026724
-   },
-   {
-    "dauer": 111.57665014266968,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "CSUHTNQjMUdkSNpYmsKG6xybjJiUtJkWrehhdwKMpump",
-    "name": "Gcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Btc",
-    "t": 1796339434.896216
-   },
-   {
-    "mint": "AkASZNi84gpdGNeVPgQhoXnbh4Gf4tyH6hwXe1icpump",
-    "spaet": true,
-    "t": 1796339473.0426433
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
-    "name": "Quantumless Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QLESS",
-    "t": 1796339592.7042143
-   },
    {
     "dauer": 294.08410000801086,
     "ersteller_verkauft": false,
@@ -1006,9 +968,64 @@
     "spaet": false,
     "symbol": "genny",
     "t": 1796342832.2870703
+   },
+   {
+    "dauer": 537.7006604671478,
+    "ersteller_verkauft": false,
+    "kaeufer": 317,
+    "mint": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+    "name": "OMEGALUL",
+    "sol": 84.90659479999995,
+    "spaet": false,
+    "symbol": "OMEGALUL",
+    "t": 1796343038.3835208
+   },
+   {
+    "dauer": 80.4615306854248,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "36pTJZpRjJK1mP3nmQyLHbfnr7fVXQz3X2S1Zr7apump",
+    "name": "dickcoin",
+    "sol": 1.0637626290000004,
+    "spaet": false,
+    "symbol": "dick",
+    "t": 1796343078.1973205
+   },
+   {
+    "dauer": 146.13639783859253,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "GKqMngQ1oFBobFNdigQsoezCbodQQa9cH6TMmZQBpump",
+    "name": "SKYNET",
+    "sol": 1.478652001,
+    "spaet": false,
+    "symbol": "#SKYNET#",
+    "t": 1796343134.3004441
+   },
+   {
+    "dauer": 56.045509815216064,
+    "ersteller_verkauft": false,
+    "kaeufer": 267,
+    "mint": "9kpetmLe8FNKzPfpCPTvck9bg64zTe6So4TNVeiNpump",
+    "name": "slopnald",
+    "sol": 85.01583175899992,
+    "spaet": false,
+    "symbol": "slopnald",
+    "t": 1796343143.7420008
+   },
+   {
+    "dauer": 380.3077597618103,
+    "ersteller_verkauft": false,
+    "kaeufer": 783,
+    "mint": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+    "name": "The Black Wolf",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WOLF",
+    "t": 1796343238.960421
    }
   ],
-  "uebersicht": 1796339616.2063105
+  "uebersicht": 1796343255.6514764
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
