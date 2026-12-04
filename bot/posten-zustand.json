@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2769,
+ "laeufe": 2770,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -657,28 +657,6 @@
    1796398310.3963928
   ],
   "stunde": [
-   {
-    "dauer": 162.09083318710327,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "C5kkjkEFxrVeeQXViwRWQhiq5S7zYxJjArJP5KJepump",
-    "name": "Solana Queen",
-    "sol": 0.39885624600000014,
-    "spaet": false,
-    "symbol": "SOLQueen",
-    "t": 1796396095.9695878
-   },
-   {
-    "dauer": 342.9667136669159,
-    "ersteller_verkauft": true,
-    "kaeufer": 385,
-    "mint": "RQT6L7cXeEdFquvbkHPVFAamWjUP72q3P6Bb6aspump",
-    "name": "Bonktato",
-    "sol": 81.95477470499993,
-    "spaet": false,
-    "symbol": "BONKTATO",
-    "t": 1796396143.8500578
-   },
    {
     "dauer": 118.06394553184509,
     "ersteller_verkauft": false,
@@ -982,6 +960,11 @@
     "spaet": false,
     "symbol": "$ABU",
     "t": 1796399505.0857868
+   },
+   {
+    "mint": "CqkiY9K28qv9K3bJVUEqT3ieTc3K8K9F8ccLAoJ4pump",
+    "spaet": true,
+    "t": 1796399738.8538144
    }
   ],
   "uebersicht": 1796398909.8373635
