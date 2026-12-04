@@ -648,10 +648,12 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2701,
+ "laeufe": 2702,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796380839.450033
+  ],
   "stunde": [
    {
     "dauer": 217.5310525894165,
@@ -743,6 +745,33 @@
     "mint": "7b3Livrv2pJPXG6WoKqYAGcqhpRALfneX1U1HhBpump",
     "spaet": true,
     "t": 1796380455.7535865
+   },
+   {
+    "dauer": 295.7276773452759,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Hf8YB2cPuWuL5Hq37tZzXRRzz5TZAXsH4VdbsZtjpump",
+    "name": "STENKS",
+    "sol": -0.18965185300000015,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796380692.677536
+   },
+   {
+    "dauer": 270.044047832489,
+    "ersteller_verkauft": false,
+    "kaeufer": 609,
+    "mint": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+    "name": "The Quant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MUSK",
+    "t": 1796380798.0432131
+   },
+   {
+    "mint": "AiddcFzGPGDWhfJ7XXbrWZviBVbdaVJihwJtX7qrpump",
+    "spaet": true,
+    "t": 1796380836.4915578
    }
   ],
   "uebersicht": 1796379639.8192742
