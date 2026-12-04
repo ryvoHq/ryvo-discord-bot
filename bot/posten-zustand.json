@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2802,
+ "laeufe": 2803,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,44 +677,6 @@
    1796408641.2254434
   ],
   "stunde": [
-   {
-    "dauer": 197.70394778251648,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "FzQDLte7qU2AArQBZaTBaG6tZcqTfp2rHqCGCD6Cpump",
-    "name": "wind",
-    "sol": 0.6331058569999994,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1796405122.9311116
-   },
-   {
-    "dauer": 286.6691689491272,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "CStd5XULiHNobWhvcJQnrGb2j6DLP5Tqj74dv6ANpump",
-    "name": "HUSS HUSS HUSS NI",
-    "sol": 0.38086214800000046,
-    "spaet": false,
-    "symbol": "huss ni",
-    "t": 1796405164.9050024
-   },
-   {
-    "mint": "AsPZwrVGqyYQEJvsmLFBWMt7JMuhoGUAxowRUBNzpump",
-    "spaet": true,
-    "t": 1796405178.9025412
-   },
-   {
-    "dauer": 307.30162048339844,
-    "ersteller_verkauft": false,
-    "kaeufer": 668,
-    "mint": "ComS8CxjMCHSMHv9N82dzui89nnfhgDHfdZS9KDtpump",
-    "name": "PVE",
-    "sol": 84.59867541999998,
-    "spaet": false,
-    "symbol": "PVE",
-    "t": 1796405208.1637125
-   },
    {
     "mint": "JGMuc1FvgNbxhvUNvykRGD8cjoNSsUqSHsuqWgjpump",
     "spaet": true,
@@ -990,6 +952,33 @@
     "spaet": false,
     "symbol": "HANUKKOIN",
     "t": 1796408579.3137496
+   },
+   {
+    "dauer": 43.3366425037384,
+    "ersteller_verkauft": true,
+    "kaeufer": 190,
+    "mint": "AYnGY554vANHkFLAomL8bKPiVrsqEnqtheZXLpvrpump",
+    "name": "cooked",
+    "sol": 84.91117996500006,
+    "spaet": false,
+    "symbol": "cooked",
+    "t": 1796408674.1622725
+   },
+   {
+    "dauer": 128.47013688087463,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "CRKJ91buB3fvWxxGdmAmqkg9puj6g6rJkGbd2GiFpump",
+    "name": "wind",
+    "sol": 1.9208054119999984,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796408805.1735225
+   },
+   {
+    "mint": "DHgD1pkECR4efnh9LxpdPMUtrESQGoGBKDN8RxZ8pump",
+    "spaet": true,
+    "t": 1796408868.6676548
    }
   ],
   "uebersicht": 1796406197.5364437
