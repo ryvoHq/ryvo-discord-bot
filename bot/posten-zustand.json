@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2807,
+ "laeufe": 2808,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,22 +677,6 @@
    1796410041.583723
   ],
   "stunde": [
-   {
-    "mint": "DRUwAkJbwM47PLn4JisJhuc9myk9v9uqyxhUky7Xpump",
-    "spaet": true,
-    "t": 1796406539.4975514
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5MwByHK7aaQ1bXKJU7RiPKErBrUsa5FmWLbYevvkpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796406628.1381748
-   },
    {
     "dauer": 259.76443791389465,
     "ersteller_verkauft": false,
@@ -946,9 +930,69 @@
     "spaet": false,
     "symbol": "AEQUOR",
     "t": 1796409884.5500495
+   },
+   {
+    "dauer": 186.7378430366516,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "BH9iB6xJBP2Gqj8xjbW4wHwKB1CBhBYfC3sVc35epump",
+    "name": "Zorp",
+    "sol": 0.7491004229999981,
+    "spaet": false,
+    "symbol": "Zorp",
+    "t": 1796410052.5648441
+   },
+   {
+    "dauer": 11.034256935119629,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "EJ1PikVPpAurnEphhtYDUuSYBfa7LM717A3JoT1zpump",
+    "name": "Santa Doge",
+    "sol": 85.00535907300001,
+    "spaet": false,
+    "symbol": "SOGE",
+    "t": 1796410065.2075994
+   },
+   {
+    "dauer": 659.6368680000305,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "FtJUNGegtRz3Z2d2YDCKHfh1nPj2CmWEtJPXSU7Hpump",
+    "name": "FRONTAL LOBSTER",
+    "sol": 1.347492094,
+    "spaet": false,
+    "symbol": "FLOBSTR",
+    "t": 1796410105.8527768
+   },
+   {
+    "mint": "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump",
+    "spaet": true,
+    "t": 1796410147.5452526
+   },
+   {
+    "dauer": 123.32077407836914,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "9bmYoEByi4vGJngQNSYsuAchyhs2sxoDaonkabU4pump",
+    "name": "CLONE",
+    "sol": 1.408209261999999,
+    "spaet": false,
+    "symbol": "clone",
+    "t": 1796410271.536597
+   },
+   {
+    "dauer": 74.68919253349304,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "5tTGx8Si5va8wDYrQ3sfBRgXt3R398MTsUtTw7yapump",
+    "name": "MoonChacha",
+    "sol": 0.878211224,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1796410273.7793572
    }
   ],
-  "uebersicht": 1796406197.5364437
+  "uebersicht": 1796410341.4141755
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
