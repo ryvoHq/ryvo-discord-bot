@@ -676,7 +676,7 @@
  "lab_scan": "2026-12-04",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2873,
+ "laeufe": 2874,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -685,11 +685,6 @@
    1796426538.0752127
   ],
   "stunde": [
-   {
-    "mint": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
-    "spaet": true,
-    "t": 1796424945.1588843
-   },
    {
     "dauer": 178.01906204223633,
     "ersteller_verkauft": true,
@@ -947,6 +942,50 @@
     "mint": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
     "spaet": true,
     "t": 1796428134.0733252
+   },
+   {
+    "dauer": 194.85975575447083,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "6yCMhWVxxBW3rnyHUo9wsZm8ZmmgJJZcRTHjzLw4pump",
+    "name": "Quantum Jesus",
+    "sol": 0.16037074499999968,
+    "spaet": false,
+    "symbol": "QJesus",
+    "t": 1796428496.8019958
+   },
+   {
+    "dauer": 371.57814502716064,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "HpyHgoZV8H7bQFjvANdAryF5R7LybbVutfjzotozpump",
+    "name": "You guys are getting paid?",
+    "sol": 1.4273256440000002,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796428519.4708838
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "mSntZwdSLWA3HMkpr4sgQscWUazhvrujVgpoPFWpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796428594.0066595
+   },
+   {
+    "dauer": 203.81122374534607,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "32fxspDDCuJr7bjHocgKYsrnnXybRfPr8T1tdzYa166g",
+    "name": "Garvu Nobru",
+    "sol": 0.2831082550000002,
+    "spaet": false,
+    "symbol": "NOBR",
+    "t": 1796428603.4008462
    }
   ],
   "uebersicht": 1796425640.3836899
