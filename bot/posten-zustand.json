@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-04",
  "ebenen_krypto": "2026-12-04",
- "ebenen_trad": "2026-12-03",
+ "ebenen_trad": "2026-12-04",
  "ezb_tag": "2026-12-03",
  "gesehen": [
   "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926",
@@ -648,18 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2719,
+ "laeufe": 2720,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796384824.315881
   ],
   "stunde": [
-   {
-    "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-    "spaet": true,
-    "t": 1796381950.4061925
-   },
    {
     "mint": "7MgT61mYh6TwRVR8BUS9a4Xvvf82XfVq7hRZ8P1qpump",
     "spaet": true,
@@ -808,6 +803,28 @@
     "spaet": false,
     "symbol": "SUCK",
     "t": 1796385394.1500776
+   },
+   {
+    "dauer": 363.15867471694946,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "CP3VDA63GrpnqGpwT9CY9sfuW9vRLk633QuCjSFepump",
+    "name": "Suits",
+    "sol": 0.343569863,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796385528.257277
+   },
+   {
+    "dauer": 377.1594567298889,
+    "ersteller_verkauft": false,
+    "kaeufer": 135,
+    "mint": "8uqEFsJJB5DaxwrNVEjbJ1rDpvAcmAQskE25Kb3Lpump",
+    "name": "Anthropic official",
+    "sol": 85.00535911300003,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1796385668.3559067
    }
   ],
   "uebersicht": 1796383324.3400836
