@@ -648,36 +648,11 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2739,
+ "laeufe": 2740,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796387577.9403517,
-   1796387577.9403517
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 423.5090272426605,
-    "ersteller_verkauft": false,
-    "kaeufer": 923,
-    "mint": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
-    "name": "PandaCoin",
-    "sol": 85.0053622049996,
-    "spaet": false,
-    "symbol": "PANDA",
-    "t": 1796387395.6768596
-   },
-   {
-    "dauer": 0.0001385211944580078,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-    "name": "หมูชาซู",
-    "sol": 85.00535905899999,
-    "spaet": false,
-    "symbol": "Suzy",
-    "t": 1796387451.05704
-   },
    {
     "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY",
     "spaet": true,
@@ -844,6 +819,27 @@
     "spaet": false,
     "symbol": "DTC",
     "t": 1796390892.177954
+   },
+   {
+    "mint": "3DrwPYp9wqFsfymYrnF82xanWo8JVEYTWveeHURNpump",
+    "spaet": true,
+    "t": 1796391129.018449
+   },
+   {
+    "mint": "4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump",
+    "spaet": true,
+    "t": 1796391203.2512732
+   },
+   {
+    "dauer": 199.18276238441467,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "8Uj5AbimqmE5HxYamj5QyBJ3JtjiPEefeQVNKff1pump",
+    "name": "Minerva",
+    "sol": 85.00535936000014,
+    "spaet": false,
+    "symbol": "MRV",
+    "t": 1796391215.7509792
    }
   ],
   "uebersicht": 1796390627.9081602
@@ -859,7 +855,7 @@
   "XRP": 1796322645.8099186,
   "xyz:CL": 1796136869.7508736,
   "xyz:NVDA": 1796322019.6367898,
-  "xyz:SILVER": 1796363486.7502213,
+  "xyz:SILVER": 1796391279.8138015,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
  },
