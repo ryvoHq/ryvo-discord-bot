@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2812,
+ "laeufe": 2813,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -676,28 +676,6 @@
    1796410041.583723
   ],
   "stunde": [
-   {
-    "dauer": 86.42681741714478,
-    "ersteller_verkauft": true,
-    "kaeufer": 83,
-    "mint": "89eqpWikD4TJRznu1eBLW8v6iUk9TBs8wPmgmEkBpump",
-    "name": "Hanukkoin",
-    "sol": 85.00535919899997,
-    "spaet": false,
-    "symbol": "HANUKKOIN",
-    "t": 1796408174.789728
-   },
-   {
-    "dauer": 276.12006664276123,
-    "ersteller_verkauft": false,
-    "kaeufer": 353,
-    "mint": "Gx5pseus49D1J29f7pahFHKu7vFqiJVtFsiFKPr6pump",
-    "name": "Infinite Callout Glitch",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ICG",
-    "t": 1796408202.5306764
-   },
    {
     "dauer": 227.80585479736328,
     "ersteller_verkauft": true,
@@ -1043,6 +1021,38 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1796411336.9252424
+   },
+   {
+    "dauer": 65.14672803878784,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "CNMbiEYPAg4m11jJ4JST1KG8hBjK7BL18ceayfhWpump",
+    "name": "Hyper Inu",
+    "sol": 2.8750137420000006,
+    "spaet": false,
+    "symbol": "HI",
+    "t": 1796411545.179438
+   },
+   {
+    "dauer": 147.89219045639038,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "37otcJzbCRCozNY6tHnErsHvbnopK5WcEGYf2SRBpump",
+    "name": "The Chosen",
+    "sol": 0.2395990139999999,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796411772.1257002
+   },
+   {
+    "mint": "3ZwQGWeZBfhHm32SvVPFaVid1dbf5jEYgyLDL3dFpump",
+    "spaet": true,
+    "t": 1796411781.767154
+   },
+   {
+    "mint": "G8v8RjjYpQKygitNvunNfcuwrxuwg4GYzZvgvQu7pump",
+    "spaet": true,
+    "t": 1796411820.6630828
    }
   ],
   "uebersicht": 1796410341.4141755
