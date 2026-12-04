@@ -667,27 +667,15 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2851,
+ "laeufe": 2852,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796418943.37978,
    1796420143.9646811,
    1796420743.8101625,
    1796421043.1362424
   ],
   "stunde": [
-   {
-    "dauer": 251.0443730354309,
-    "ersteller_verkauft": false,
-    "kaeufer": 591,
-    "mint": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
-    "name": "Magic Quantum Internet Money",
-    "sol": 87.42156070899975,
-    "spaet": false,
-    "symbol": "MQIM",
-    "t": 1796418930.5174134
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -999,6 +987,21 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796422199.3294759
+   },
+   {
+    "mint": "A5aguS28jXyhUqVv5dN4VDbQmk4gQ92Xqjxz3jQPpump",
+    "spaet": true,
+    "t": 1796422346.1206946
+   },
+   {
+    "mint": "DM8ezNkkh33bYAcSadrwWSERj2fWUqW1EcEes1JBpump",
+    "spaet": true,
+    "t": 1796422472.0748012
+   },
+   {
+    "mint": "8kkaVHVSBG2R3awqW9W537sa8wv1Ui2ZSSnzkxv5pump",
+    "spaet": true,
+    "t": 1796422554.945837
    }
   ],
   "uebersicht": 1796421344.6485982
