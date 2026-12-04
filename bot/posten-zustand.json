@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2776,
+ "laeufe": 2777,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,39 +656,6 @@
    1796398310.3963928
   ],
   "stunde": [
-   {
-    "dauer": 105.4963231086731,
-    "ersteller_verkauft": true,
-    "kaeufer": 468,
-    "mint": "EmFwfatTRKaZKbHHZSa4Pv3Zsv2iMQw8yxGmuFwLpump",
-    "name": "IPEx",
-    "sol": 85.56044228900001,
-    "spaet": false,
-    "symbol": "IPEx",
-    "t": 1796397856.848902
-   },
-   {
-    "dauer": 103.82301950454712,
-    "ersteller_verkauft": false,
-    "kaeufer": 122,
-    "mint": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
-    "name": "Take it All",
-    "sol": 75.39576432800004,
-    "spaet": false,
-    "symbol": "WINNER",
-    "t": 1796397984.3442628
-   },
-   {
-    "dauer": 655.2850968837738,
-    "ersteller_verkauft": false,
-    "kaeufer": 792,
-    "mint": "J4dQnMY9ng43NvYovVAQBEEmMAyg9NtT8jNFoj3zVKrG",
-    "name": "Puffcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PUFF",
-    "t": 1796398016.3084614
-   },
    {
     "dauer": 70.89558815956116,
     "ersteller_verkauft": true,
@@ -1018,6 +985,27 @@
     "spaet": false,
     "symbol": "JSN",
     "t": 1796401325.8755565
+   },
+   {
+    "mint": "8zuhrgVqD2cX6tBsrvZMQp48YeTThTSWV46bdsnNpump",
+    "spaet": true,
+    "t": 1796401395.4028466
+   },
+   {
+    "dauer": 0.0006663799285888672,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+    "name": "Pointless Coin",
+    "sol": 85.00535905699998,
+    "spaet": false,
+    "symbol": "POINTLESS",
+    "t": 1796401505.7407913
+   },
+   {
+    "mint": "HLu1rGE4VmdvkgcFFPGzfVGca512xnkyY2DLitJLpump",
+    "spaet": true,
+    "t": 1796401648.0557637
    }
   ],
   "uebersicht": 1796398909.8373635
