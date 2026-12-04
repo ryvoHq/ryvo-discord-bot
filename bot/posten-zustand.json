@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2763,
+ "laeufe": 2764,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,11 +656,6 @@
    1796396415.8660283
   ],
   "stunde": [
-   {
-    "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
-    "spaet": true,
-    "t": 1796394331.1625617
-   },
    {
     "mint": "4BbiwGtRb6yi2zzWXXA1rNYCuvAa4YXkyvuCmutLpump",
     "spaet": true,
@@ -904,6 +899,39 @@
     "spaet": false,
     "symbol": "VEX",
     "t": 1796397533.6265044
+   },
+   {
+    "dauer": 112.31319999694824,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "HDtQPE75jmtf7NDFcjb4TwbKLLpq2N4FVj31kJJmpump",
+    "name": "FreakHouse",
+    "sol": 0.5136727520000002,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1796397734.101541
+   },
+   {
+    "dauer": 105.4963231086731,
+    "ersteller_verkauft": true,
+    "kaeufer": 468,
+    "mint": "EmFwfatTRKaZKbHHZSa4Pv3Zsv2iMQw8yxGmuFwLpump",
+    "name": "IPEx",
+    "sol": 85.56044228900001,
+    "spaet": false,
+    "symbol": "IPEx",
+    "t": 1796397856.848902
+   },
+   {
+    "dauer": 103.82301950454712,
+    "ersteller_verkauft": false,
+    "kaeufer": 122,
+    "mint": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+    "name": "Take it All",
+    "sol": 75.39576432800004,
+    "spaet": false,
+    "symbol": "WINNER",
+    "t": 1796397984.3442628
    }
   ],
   "uebersicht": 1796395214.4816575
