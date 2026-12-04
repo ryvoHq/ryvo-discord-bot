@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2767,
+ "laeufe": 2768,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -658,22 +658,6 @@
    1796398310.3963928
   ],
   "stunde": [
-   {
-    "dauer": 133.46741032600403,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "CP9h3U9GUadnj281KNzuz9Z1Ey4Gpth8jfgjJoNypump",
-    "name": "Jenson 6",
-    "sol": 0.6715339599999994,
-    "spaet": false,
-    "symbol": "Jenson 6",
-    "t": 1796395563.4308116
-   },
-   {
-    "mint": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
-    "spaet": true,
-    "t": 1796395576.3333807
-   },
    {
     "dauer": 805.3970551490784,
     "ersteller_verkauft": true,
@@ -956,6 +940,27 @@
     "spaet": false,
     "symbol": "ELUN",
     "t": 1796398876.6752157
+   },
+   {
+    "mint": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+    "spaet": true,
+    "t": 1796398950.5244327
+   },
+   {
+    "dauer": 222.80271100997925,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "9Hv2V3MPPHECqs7eY44TxJvidBCkJeo6uPmdV3oJpump",
+    "name": "It's Now Over",
+    "sol": 0.27824757200000017,
+    "spaet": false,
+    "symbol": "NOWOVER",
+    "t": 1796398999.362628
+   },
+   {
+    "mint": "85Z6NSkB6pTvvXf11ueWjYULM9KTYPk6jeWHYZHnpump",
+    "spaet": true,
+    "t": 1796399030.0587673
    }
   ],
   "uebersicht": 1796398909.8373635
