@@ -667,51 +667,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2833,
+ "laeufe": 2834,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796414885.6756814
   ],
   "stunde": [
-   {
-    "dauer": 39.303030490875244,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "6bSdBwQ3AjqqdN5hJ84ZYVkDv7yvLjx8oiSzCbfTpump",
-    "name": "CYBER AI ARMAGEDDON",
-    "sol": 85.00535910200003,
-    "spaet": false,
-    "symbol": "CYBERGEDDON",
-    "t": 1796413760.2380414
-   },
-   {
-    "dauer": 57.11766719818115,
-    "ersteller_verkauft": false,
-    "kaeufer": 121,
-    "mint": "3qmw4hME4a3GwKZGLGbfWsc1Gd5WVoxNkNv7v2Ctpump",
-    "name": "Catecoin",
-    "sol": 85.00535929800003,
-    "spaet": false,
-    "symbol": "CATE",
-    "t": 1796413808.7774553
-   },
-   {
-    "dauer": 95.41503763198853,
-    "ersteller_verkauft": false,
-    "kaeufer": 95,
-    "mint": "7ssRWZRJ9z6cAPygyTnAXASy4KmqYhsqFosWCFissRdK",
-    "name": "Quantum Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QNTM",
-    "t": 1796413880.2070675
-   },
-   {
-    "mint": "2BznYaCWD4gzkUoTNXUijVWuPUmUfuvKuCzMATaFpump",
-    "spaet": true,
-    "t": 1796413933.1287017
-   },
    {
     "dauer": 114.12264347076416,
     "ersteller_verkauft": true,
@@ -977,9 +939,25 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1796417216.5929494
+   },
+   {
+    "mint": "GXpd7VTqg9eXe4yTzHi8KiKdkD2uYcYn23f1QXo5pump",
+    "spaet": true,
+    "t": 1796417351.2376633
+   },
+   {
+    "dauer": 105.02193140983582,
+    "ersteller_verkauft": false,
+    "kaeufer": 458,
+    "mint": "9RQPbtLJuDe1a61d3QjKmjn1MHEYkATDhKGAPJuGpump",
+    "name": "supermassive.trade",
+    "sol": 84.00570364899995,
+    "spaet": false,
+    "symbol": "massive",
+    "t": 1796417539.2240705
    }
   ],
-  "uebersicht": 1796413985.5936482
+  "uebersicht": 1796417650.506927
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
