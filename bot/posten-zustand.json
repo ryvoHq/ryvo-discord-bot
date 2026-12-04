@@ -616,23 +616,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2652,
+ "laeufe": 2653,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796365279.6155398
   ],
   "stunde": [
-   {
-    "mint": "DMyu4B3ciaGfNdDdUZM5wbX2DUst2XPGJkKyzrCEpump",
-    "spaet": true,
-    "t": 1796363491.8640764
-   },
-   {
-    "mint": "HEy321gaTtWmz1EVeeTbPpQiycR9R44L4JqCRhRupump",
-    "spaet": true,
-    "t": 1796363503.6835346
-   },
    {
     "dauer": 0.00042510032653808594,
     "ersteller_verkauft": false,
@@ -872,6 +862,17 @@
     "mint": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
     "spaet": true,
     "t": 1796366388.8675687
+   },
+   {
+    "dauer": 355.13481426239014,
+    "ersteller_verkauft": false,
+    "kaeufer": 43,
+    "mint": "JACyLDhUSHnSnXZhUDHGmyQ1SgRzRuWqhNTbG9TJpump",
+    "name": "warp",
+    "sol": 0.21000759100000022,
+    "spaet": false,
+    "symbol": "warp",
+    "t": 1796366886.8771544
    }
   ],
   "uebersicht": 1796364679.450746
