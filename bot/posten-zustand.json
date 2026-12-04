@@ -616,55 +616,11 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2662,
+ "laeufe": 2663,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 280.6371171474457,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "5DUtpQPjiQzWAvD3jaoWSFynrUTqihupdQSi2i7pump",
-    "name": "Hehe Cat",
-    "sol": 85.00535932999998,
-    "spaet": false,
-    "symbol": "HEHE",
-    "t": 1796365983.5529099
-   },
-   {
-    "dauer": 93.6373462677002,
-    "ersteller_verkauft": true,
-    "kaeufer": 136,
-    "mint": "F5cuPzb7nKpyotYtKibpCtbHcgmcx6sgBHDkyXgkpump",
-    "name": "Warren Currency",
-    "sol": 84.815691696,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796366181.1204176
-   },
-   {
-    "dauer": 183.65396237373352,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "A9jrX8yGzjWbFK3jMcgTLdpKaDRsrrf7y52xLYbBpump",
-    "name": "laptop",
-    "sol": 0.26867769,
-    "spaet": false,
-    "symbol": "lptp",
-    "t": 1796366182.0191274
-   },
-   {
-    "dauer": 66.15311121940613,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "5Zez8fDAiP9AJzqaYVy4zNjq9N2dTnqTWtXX11F9pump",
-    "name": "DacityCoin",
-    "sol": 3.9062108259999997,
-    "spaet": false,
-    "symbol": "DCTY",
-    "t": 1796366254.7877414
-   },
    {
     "dauer": 54.19015979766846,
     "ersteller_verkauft": false,
@@ -851,6 +807,27 @@
     "mint": "DRmTZsb3xpWa17i43Q5baN5ehE9WRpUeB9Yx77ZApump",
     "spaet": true,
     "t": 1796369473.212172
+   },
+   {
+    "mint": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+    "spaet": true,
+    "t": 1796369658.4052532
+   },
+   {
+    "mint": "38zEBiXjcmmTfcbJduv27SpsA6BcTQYZG7JFiXoTpump",
+    "spaet": true,
+    "t": 1796369662.9106898
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2CAY4vxyth7kC47D11Y58Hqkj81arWw2Vo5tuGzFpump",
+    "name": "Exponential Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "eˣ",
+    "t": 1796369819.4572623
    }
   ],
   "uebersicht": 1796368324.0914295
