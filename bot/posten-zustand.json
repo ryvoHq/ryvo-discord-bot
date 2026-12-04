@@ -648,16 +648,11 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2740,
+ "laeufe": 2741,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY",
-    "spaet": true,
-    "t": 1796387697.9106433
-   },
    {
     "dauer": 64.59940814971924,
     "ersteller_verkauft": true,
@@ -840,6 +835,22 @@
     "spaet": false,
     "symbol": "MRV",
     "t": 1796391215.7509792
+   },
+   {
+    "mint": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+    "spaet": true,
+    "t": 1796391417.3673887
+   },
+   {
+    "dauer": 0.0005643367767333984,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump",
+    "name": "SHORTME",
+    "sol": 85.00535906,
+    "spaet": false,
+    "symbol": "SHORTME",
+    "t": 1796391481.123901
    }
   ],
   "uebersicht": 1796390627.9081602
@@ -854,6 +865,7 @@
   "TRUMP": 1796308108.599287,
   "XRP": 1796322645.8099186,
   "xyz:CL": 1796136869.7508736,
+  "xyz:GOLD": 1796391570.0243092,
   "xyz:NVDA": 1796322019.6367898,
   "xyz:SILVER": 1796391279.8138015,
   "xyz:TSLA": 1796043467.0678923,
