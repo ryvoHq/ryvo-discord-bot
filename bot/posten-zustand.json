@@ -648,23 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2690,
+ "laeufe": 2691,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796375633.5602176
   ],
   "stunde": [
-   {
-    "mint": "9LxshCw79WKYqXs2Hi6AzguqGg5nePWTBqteUpMQpump",
-    "spaet": true,
-    "t": 1796373997.8100715
-   },
-   {
-    "mint": "FbkdWPgjSHhsMQgFnCB8CXyg17Qp7p2HYHeLTMA8pump",
-    "spaet": true,
-    "t": 1796374107.5750847
-   },
    {
     "dauer": 49.05534768104553,
     "ersteller_verkauft": true,
@@ -782,6 +772,17 @@
     "spaet": false,
     "symbol": "bob",
     "t": 1796376860.7190416
+   },
+   {
+    "dauer": 217.5310525894165,
+    "ersteller_verkauft": true,
+    "kaeufer": 144,
+    "mint": "E8jGzugYY1PDR9affXX9JT8NtjGigixMEGoQ3gUWpump",
+    "name": "Hehe Cat",
+    "sol": 85.00535937299998,
+    "spaet": false,
+    "symbol": "HEHE",
+    "t": 1796377506.1860034
    }
   ],
   "uebersicht": 1796375633.5602176
