@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2846,
+ "laeufe": 2847,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,39 +677,6 @@
    1796421043.1362424
   ],
   "stunde": [
-   {
-    "dauer": 105.02193140983582,
-    "ersteller_verkauft": false,
-    "kaeufer": 458,
-    "mint": "9RQPbtLJuDe1a61d3QjKmjn1MHEYkATDhKGAPJuGpump",
-    "name": "supermassive.trade",
-    "sol": 84.00570364899995,
-    "spaet": false,
-    "symbol": "massive",
-    "t": 1796417539.2240705
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
-    "name": "Shitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "STC",
-    "t": 1796417676.4711745
-   },
-   {
-    "dauer": 1193.506864309311,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "BKuUDBE1BYq6fLMw8gpt1MGgsfj2dJ3MZeZtn9jjpump",
-    "name": "Mao zeong 31",
-    "sol": -0.1216932680000002,
-    "spaet": false,
-    "symbol": "Mao zeong ",
-    "t": 1796417736.9031973
-   },
    {
     "mint": "4y64qhNLgswTwrgRvTPRiRoJMJwuGHeRTTaB8MCFpump",
     "spaet": true,
@@ -1032,9 +999,45 @@
     "mint": "4cgUbD7U5FbWNTwKEpux2MFUjUnU1xUqFTm4Kzkkpump",
     "spaet": true,
     "t": 1796420988.6187084
+   },
+   {
+    "mint": "ER74NKn1h7d8zkp6UAnMnkky3N3F9Q3LSKbfDEKppump",
+    "spaet": true,
+    "t": 1796421073.2505653
+   },
+   {
+    "dauer": 181.03165221214294,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "X7NUjYyRPSkGqAz5WGzvV7SCxx3ZUujQKSNkYo6pump",
+    "name": "GTA",
+    "sol": 0.7223960450000005,
+    "spaet": false,
+    "symbol": "GTA",
+    "t": 1796421117.8243098
+   },
+   {
+    "mint": "3kNzfiN4gUMPuVWooBQeBwLzo2LnagupW5zR8sa9pump",
+    "spaet": true,
+    "t": 1796421169.528193
+   },
+   {
+    "mint": "HENSPc5uDbXXg13oJG2WSWuJRw8z4xxYTgJrbtSHpump",
+    "spaet": true,
+    "t": 1796421278.8249223
+   },
+   {
+    "mint": "LGMRNw4Sb6y8au1TyiKnazwpAhrLhj1xB55YuNvpump",
+    "spaet": true,
+    "t": 1796421294.5893178
+   },
+   {
+    "mint": "EUGxLHQkD9ECRJmbFBQaGhHJxJH9N1xzrgaGn8JHpump",
+    "spaet": true,
+    "t": 1796421320.076822
    }
   ],
-  "uebersicht": 1796417650.506927
+  "uebersicht": 1796421344.6485982
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
