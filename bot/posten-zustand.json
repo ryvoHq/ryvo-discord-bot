@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2789,
+ "laeufe": 2790,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,22 +677,6 @@
    1796404697.5960333
   ],
   "stunde": [
-   {
-    "dauer": 0.0006663799285888672,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
-    "name": "Pointless Coin",
-    "sol": 85.00535905699998,
-    "spaet": false,
-    "symbol": "POINTLESS",
-    "t": 1796401505.7407913
-   },
-   {
-    "mint": "HLu1rGE4VmdvkgcFFPGzfVGca512xnkyY2DLitJLpump",
-    "spaet": true,
-    "t": 1796401648.0557637
-   },
    {
     "dauer": 108.8426718711853,
     "ersteller_verkauft": false,
@@ -1069,6 +1053,44 @@
     "mint": "4qsebdgr6nretAXGezNddQ3x5aBExWvayAxseHeYpump",
     "spaet": true,
     "t": 1796404961.4799006
+   },
+   {
+    "dauer": 197.70394778251648,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "FzQDLte7qU2AArQBZaTBaG6tZcqTfp2rHqCGCD6Cpump",
+    "name": "wind",
+    "sol": 0.6331058569999994,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796405122.9311116
+   },
+   {
+    "dauer": 286.6691689491272,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "CStd5XULiHNobWhvcJQnrGb2j6DLP5Tqj74dv6ANpump",
+    "name": "HUSS HUSS HUSS NI",
+    "sol": 0.38086214800000046,
+    "spaet": false,
+    "symbol": "huss ni",
+    "t": 1796405164.9050024
+   },
+   {
+    "mint": "AsPZwrVGqyYQEJvsmLFBWMt7JMuhoGUAxowRUBNzpump",
+    "spaet": true,
+    "t": 1796405178.9025412
+   },
+   {
+    "dauer": 307.30162048339844,
+    "ersteller_verkauft": false,
+    "kaeufer": 668,
+    "mint": "ComS8CxjMCHSMHv9N82dzui89nnfhgDHfdZS9KDtpump",
+    "name": "PVE",
+    "sol": 84.59867541999998,
+    "spaet": false,
+    "symbol": "PVE",
+    "t": 1796405208.1637125
    }
   ],
   "uebersicht": 1796402557.74173
