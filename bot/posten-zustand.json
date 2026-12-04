@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2843,
+ "laeufe": 2844,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -675,27 +675,6 @@
    1796420143.9646811
   ],
   "stunde": [
-   {
-    "mint": "Boa3YZwok5XYe3upTnAFV2Uz6SdxiGUuDkPKNn1upump",
-    "spaet": true,
-    "t": 1796416654.7573886
-   },
-   {
-    "mint": "46wzevh1rWbSV3deTHmosH8rqs9aMB9ie4TuTkZVpump",
-    "spaet": true,
-    "t": 1796416711.8277953
-   },
-   {
-    "dauer": 131.2057011127472,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "6t756h82ApxfM5SkpLDV4BG4eoESMg3MCJWQCa1upump",
-    "name": "Ramming All Mistresses",
-    "sol": 1.5480588899999999,
-    "spaet": false,
-    "symbol": "RAM",
-    "t": 1796416765.3240378
-   },
    {
     "mint": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
     "spaet": true,
@@ -979,6 +958,17 @@
     "spaet": false,
     "symbol": "OBLOCK",
     "t": 1796420062.1919177
+   },
+   {
+    "dauer": 119.34829497337341,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "4CVX3jydVHqu5mDB7Kds44qcDN7TaBaWvjAcKVsUpump",
+    "name": "USMS",
+    "sol": 0.1550156980000001,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796420428.449346
    }
   ],
   "uebersicht": 1796417650.506927
