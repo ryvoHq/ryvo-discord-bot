@@ -648,29 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2778,
+ "laeufe": 2779,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796401959.1950703
   ],
   "stunde": [
-   {
-    "mint": "DeEZuKJ3ZdzHQD6dGSZ3SijSzAcsmUfz2sd7Kd63dnTs",
-    "spaet": true,
-    "t": 1796398437.590757
-   },
-   {
-    "dauer": 122.58855700492859,
-    "ersteller_verkauft": true,
-    "kaeufer": 155,
-    "mint": "PDR5wqoZfyquxxcV89YRPwkCLpCa8dQzE6as91apump",
-    "name": "Minerva",
-    "sol": 84.87087400199998,
-    "spaet": false,
-    "symbol": "MRV",
-    "t": 1796398551.5727987
-   },
    {
     "dauer": 294.09069418907166,
     "ersteller_verkauft": true,
@@ -1016,6 +1000,28 @@
     "spaet": false,
     "symbol": "REDACTED",
     "t": 1796401903.142783
+   },
+   {
+    "dauer": 341.26940751075745,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "GkXC421u9fqKXrMLFGsDoPgQLExxAqoZCFfwdCBZpump",
+    "name": "Puffcoin",
+    "sol": 85.005359077,
+    "spaet": false,
+    "symbol": "PUFF",
+    "t": 1796402114.3114452
+   },
+   {
+    "dauer": 188.40626287460327,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "3J5DECb2mbwHB4ug5kKmCr13qS46We62TgPK1dT8pump",
+    "name": "wind",
+    "sol": 0.2204860559999998,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796402171.0520415
    }
   ],
   "uebersicht": 1796398909.8373635
