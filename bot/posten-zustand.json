@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2856,
+ "laeufe": 2857,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -676,28 +676,6 @@
    1796423490.7851331
   ],
   "stunde": [
-   {
-    "dauer": 119.34829497337341,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "4CVX3jydVHqu5mDB7Kds44qcDN7TaBaWvjAcKVsUpump",
-    "name": "USMS",
-    "sol": 0.1550156980000001,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796420428.449346
-   },
-   {
-    "dauer": 516.8663682937622,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "BozeRdb155B9LgFmXiDuaDNaYfTiUZoddRxRNT1spump",
-    "name": "WRAPPED BALLS",
-    "sol": 0.35797428400000053,
-    "spaet": false,
-    "symbol": "WBALLS",
-    "t": 1796420466.7092307
-   },
    {
     "mint": "8UnofsLKX7Z7Qxeszqmgj1S6twrWz7iMjGrhWLCnpump",
     "spaet": true,
@@ -1009,6 +987,17 @@
     "spaet": false,
     "symbol": "PC",
     "t": 1796423783.2176883
+   },
+   {
+    "dauer": 101.44893193244934,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "2uMWSCqj5TYGXFJNCUw2XugyVYawtxAoPa78BQZ1pump",
+    "name": "USMS",
+    "sol": 0.535519458,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796423968.159836
    }
   ],
   "uebersicht": 1796421344.6485982
