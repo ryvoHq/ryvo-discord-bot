@@ -616,10 +616,12 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2645,
+ "laeufe": 2646,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796365279.6155398
+  ],
   "stunde": [
    {
     "mint": "DMyu4B3ciaGfNdDdUZM5wbX2DUst2XPGJkKyzrCEpump",
@@ -739,6 +741,39 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796364868.724151
+   },
+   {
+    "dauer": 103.22057604789734,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "p1EUA45ZC1yD169afnKdBWTvVJvAaNE2aGJyZ6cpump",
+    "name": "fall",
+    "sol": 0.5025795629999998,
+    "spaet": false,
+    "symbol": "fall",
+    "t": 1796365118.5583873
+   },
+   {
+    "dauer": 75.40627884864807,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "H7Xgo6TZjX8nnE3smRecidZ6aCJmpMrDR1ykVDeLpump",
+    "name": "FIGHT",
+    "sol": 73.87909649800004,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796365235.329595
+   },
+   {
+    "dauer": 507.91598892211914,
+    "ersteller_verkauft": true,
+    "kaeufer": 581,
+    "mint": "14Sipi6YUKmEjAbfKAZCaAVUEjifGehwyp4pSLpPpump",
+    "name": "KAKAPHOENIX",
+    "sol": 84.87539483800003,
+    "spaet": false,
+    "symbol": "KAKA",
+    "t": 1796365259.2136219
    }
   ],
   "uebersicht": 1796364679.450746
