@@ -616,11 +616,33 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2640,
+ "laeufe": 2641,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
-  "stunde": [],
+  "stunde": [
+   {
+    "mint": "DMyu4B3ciaGfNdDdUZM5wbX2DUst2XPGJkKyzrCEpump",
+    "spaet": true,
+    "t": 1796363491.8640764
+   },
+   {
+    "mint": "HEy321gaTtWmz1EVeeTbPpQiycR9R44L4JqCRhRupump",
+    "spaet": true,
+    "t": 1796363503.6835346
+   },
+   {
+    "dauer": 0.00042510032653808594,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+    "name": "The Orange Bull",
+    "sol": 85.00535906600001,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1796363708.5730855
+   }
+  ],
   "uebersicht": 1796348959.0548863
  },
  "momentum_sperre": {
