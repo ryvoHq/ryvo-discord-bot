@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2728,
+ "laeufe": 2729,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -658,22 +658,6 @@
    1796387577.9403517
   ],
   "stunde": [
-   {
-    "mint": "FZPDhRwokFo1EtdWR9AeSdadQaVKGtV2VGkmCi3pump",
-    "spaet": true,
-    "t": 1796384353.8758795
-   },
-   {
-    "dauer": 49.455031871795654,
-    "ersteller_verkauft": true,
-    "kaeufer": 110,
-    "mint": "CfAVpLDLKt7ciMkmrY64DWAHN9Smc2G2ig6sthpipump",
-    "name": "Claude | Official",
-    "sol": 85.09180650999998,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1796384562.3367171
-   },
    {
     "dauer": 688.1535947322845,
     "ersteller_verkauft": false,
@@ -874,12 +858,33 @@
     "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY",
     "spaet": true,
     "t": 1796387697.9106433
+   },
+   {
+    "dauer": 64.59940814971924,
+    "ersteller_verkauft": true,
+    "kaeufer": 142,
+    "mint": "6pGDy6GH4ZxvWqUP6xgsDC5biQCMLiNU7bSEcyeFpump",
+    "name": "Pois",
+    "sol": 85.00535936300004,
+    "spaet": false,
+    "symbol": "Pois",
+    "t": 1796388077.6837401
+   },
+   {
+    "mint": "HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump",
+    "spaet": true,
+    "t": 1796388094.6682255
+   },
+   {
+    "mint": "7JmbhrFmRqhojGEZSRtv43uuXsszCuwYBPErCJd3pump",
+    "spaet": true,
+    "t": 1796388184.0137143
    }
   ],
   "uebersicht": 1796386978.3609207
  },
  "momentum_sperre": {
-  "BTC": 1796329029.2000813,
+  "BTC": 1796388235.7809205,
   "ETH": 1796329029.2000813,
   "FARTCOIN": 1795904017.6188014,
   "HYPE": 1796370482.1975586,
