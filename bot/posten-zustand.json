@@ -667,26 +667,16 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2792,
+ "laeufe": 2793,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796403157.7517617,
    1796403497.543592,
-   1796404697.5960333
+   1796404697.5960333,
+   1796406197.5364437
   ],
   "stunde": [
-   {
-    "dauer": 0.0005037784576416016,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump",
-    "name": "The Hippo wif Job",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SUZY",
-    "t": 1796402585.0922477
-   },
    {
     "dauer": 57.346442461013794,
     "ersteller_verkauft": false,
@@ -1073,9 +1063,74 @@
     "spaet": false,
     "symbol": "FALCON",
     "t": 1796405784.0554357
+   },
+   {
+    "dauer": 471.84644889831543,
+    "ersteller_verkauft": true,
+    "kaeufer": 120,
+    "mint": "99UzVeNFd6VdpZeMxDgnn44DbCMhyKktuRtgxheCpump",
+    "name": "dogemas",
+    "sol": 84.90947633899997,
+    "spaet": false,
+    "symbol": "Dmas",
+    "t": 1796406016.785658
+   },
+   {
+    "dauer": 0.0004892349243164062,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+    "name": "Pois Cat",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "POCAT",
+    "t": 1796406058.1095343
+   },
+   {
+    "dauer": 0.0002841949462890625,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+    "name": "3D Damien",
+    "sol": 85.00535906900001,
+    "spaet": false,
+    "symbol": "DAMIEN",
+    "t": 1796406100.4651964
+   },
+   {
+    "mint": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+    "spaet": true,
+    "t": 1796406125.632721
+   },
+   {
+    "dauer": 2288.8740367889404,
+    "ersteller_verkauft": false,
+    "kaeufer": 389,
+    "mint": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+    "name": "Arcadia",
+    "sol": 84.24636054399993,
+    "spaet": false,
+    "symbol": "ARC",
+    "t": 1796406148.8811858
+   },
+   {
+    "dauer": 189.74242663383484,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "7upB6sPyGDpaRPLquEcomcorMxy8E1DhxSkE8Krnpump",
+    "name": "Official Sattoshi",
+    "sol": 3.703267340000003,
+    "spaet": false,
+    "symbol": "Off Sat",
+    "t": 1796406153.4346578
+   },
+   {
+    "mint": "GzMPZKKvkaQ3pNR7iXP1h2t9EJiEZAgx7E37fqwdpump",
+    "spaet": true,
+    "t": 1796406185.2286468
    }
   ],
-  "uebersicht": 1796402557.74173
+  "uebersicht": 1796406197.5364437
  },
  "momentum_sperre": {
   "BTC": 1796388235.7809205,
