@@ -648,34 +648,14 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2746,
+ "laeufe": 2747,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796392169.609852
+   1796392169.609852,
+   1796393369.1628568
   ],
   "stunde": [
-   {
-    "dauer": 151.19529509544373,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "6jXnSJayM39jXBk38HkWpfRTSF8hPzuNuFSpkr4Wpump",
-    "name": "Haaland Hair",
-    "sol": 0.812472197,
-    "spaet": false,
-    "symbol": "HALH",
-    "t": 1796389492.4043882
-   },
-   {
-    "mint": "GWTWt4j29eSoapowwCu1BFk4J5iMSP5m59f2Mfohpump",
-    "spaet": true,
-    "t": 1796389507.9549
-   },
-   {
-    "mint": "8vNToPMEJmd6nku5frcbPPJq7TtTPX51Ci2uTmNtVy8h",
-    "spaet": true,
-    "t": 1796389725.9740927
-   },
    {
     "dauer": 283.1003077030182,
     "ersteller_verkauft": false,
@@ -876,6 +856,28 @@
     "spaet": false,
     "symbol": "DOF",
     "t": 1796393010.790454
+   },
+   {
+    "dauer": 1204.7666273117065,
+    "ersteller_verkauft": true,
+    "kaeufer": 568,
+    "mint": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+    "name": "Free Frankie",
+    "sol": 91.83365505699987,
+    "spaet": false,
+    "symbol": "Frankie",
+    "t": 1796393160.304656
+   },
+   {
+    "dauer": 79.6787600517273,
+    "ersteller_verkauft": false,
+    "kaeufer": 139,
+    "mint": "5rKE7b8Bk6YeNfAAZM4LHbuEPt33oon3PLiAeqzEpump",
+    "name": "Pois",
+    "sol": 85.1547354269999,
+    "spaet": false,
+    "symbol": "Pois",
+    "t": 1796393311.9527447
    }
   ],
   "uebersicht": 1796390627.9081602
