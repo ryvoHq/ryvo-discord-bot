@@ -648,29 +648,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2780,
+ "laeufe": 2781,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796401959.1950703
   ],
   "stunde": [
-   {
-    "dauer": 222.80271100997925,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "9Hv2V3MPPHECqs7eY44TxJvidBCkJeo6uPmdV3oJpump",
-    "name": "It's Now Over",
-    "sol": 0.27824757200000017,
-    "spaet": false,
-    "symbol": "NOWOVER",
-    "t": 1796398999.362628
-   },
-   {
-    "mint": "85Z6NSkB6pTvvXf11ueWjYULM9KTYPk6jeWHYZHnpump",
-    "spaet": true,
-    "t": 1796399030.0587673
-   },
    {
     "dauer": 0.009122848510742188,
     "ersteller_verkauft": false,
@@ -984,6 +968,50 @@
     "spaet": false,
     "symbol": "wind",
     "t": 1796402171.0520415
+   },
+   {
+    "dauer": 0.0005037784576416016,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump",
+    "name": "The Hippo wif Job",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SUZY",
+    "t": 1796402585.0922477
+   },
+   {
+    "dauer": 57.346442461013794,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cwr8jxLQvuUnSrtiHpLmTeZFFJfRsDkiMygSzrWLG5Vo",
+    "name": "Bitcoin2X",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BTCX",
+    "t": 1796402676.2911398
+   },
+   {
+    "dauer": 54.3574640750885,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9H3nasKoTpzoPoyCXTTuwQ2MRBzXvcCF3rZdN7EiDeBf",
+    "name": "Bitcoin2X",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BTCX",
+    "t": 1796402815.6512601
+   },
+   {
+    "dauer": 103.69608473777771,
+    "ersteller_verkauft": true,
+    "kaeufer": 418,
+    "mint": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+    "name": "Okay Bob",
+    "sol": 79.21211661600002,
+    "spaet": false,
+    "symbol": "OKAYBOB",
+    "t": 1796402848.0681372
    }
   ],
   "uebersicht": 1796402557.74173
