@@ -616,22 +616,13 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2665,
+ "laeufe": 2666,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796370775.8285162
+  ],
   "stunde": [
-   {
-    "dauer": 355.13481426239014,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "JACyLDhUSHnSnXZhUDHGmyQ1SgRzRuWqhNTbG9TJpump",
-    "name": "warp",
-    "sol": 0.21000759100000022,
-    "spaet": false,
-    "symbol": "warp",
-    "t": 1796366886.8771544
-   },
    {
     "mint": "Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry",
     "spaet": true,
@@ -855,6 +846,28 @@
     "spaet": false,
     "symbol": "shilling",
     "t": 1796370429.8491225
+   },
+   {
+    "dauer": 326.2391197681427,
+    "ersteller_verkauft": false,
+    "kaeufer": 587,
+    "mint": "4D4HLfSVC7HYcCCUHAGtG6QMuqnJyww2BjZP6xRGpump",
+    "name": "Schrödinger's Dog",
+    "sol": 85.39908489400001,
+    "spaet": false,
+    "symbol": "Schrödinger",
+    "t": 1796370617.3095431
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+    "name": "Schrödinger's Dog",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Schrödinger",
+    "t": 1796370691.876127
    }
   ],
   "uebersicht": 1796368324.0914295
