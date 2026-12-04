@@ -648,7 +648,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2762,
+ "laeufe": 2763,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -656,27 +656,6 @@
    1796396415.8660283
   ],
   "stunde": [
-   {
-    "dauer": 104.88459324836731,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "APEbGMksbnzZtpW2KJSBd5RxdEnnUGJ7ic2aK7ytpump",
-    "name": "Warren Currency",
-    "sol": 85.00535930200003,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796393911.9402325
-   },
-   {
-    "mint": "DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump",
-    "spaet": true,
-    "t": 1796394027.9464705
-   },
-   {
-    "mint": "63xSgTdC7ayT9YT2T4ekMoz1s9bvKZGVZhDYGErGpump",
-    "spaet": true,
-    "t": 1796394073.1174476
-   },
    {
     "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
     "spaet": true,
@@ -903,6 +882,28 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796397399.0412612
+   },
+   {
+    "dauer": 144.4308521747589,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "9cmeKHKp3FrHD1ggUwjQ7wjZ5D7gFKWUkdyMGphLpump",
+    "name": "chair",
+    "sol": 0.317985038,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1796397439.5729125
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "mEask9u974n3Ci4rk6eiNnw4JboeDHAh5GbttL4pump",
+    "name": "Vexorum",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VEX",
+    "t": 1796397533.6265044
    }
   ],
   "uebersicht": 1796395214.4816575
