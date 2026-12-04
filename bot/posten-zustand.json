@@ -648,11 +648,12 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2682,
+ "laeufe": 2683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796373832.9894068
+   1796373832.9894068,
+   1796375633.5602176
   ],
   "stunde": [
    {
@@ -777,9 +778,36 @@
     "spaet": false,
     "symbol": "Warren",
     "t": 1796374703.603661
+   },
+   {
+    "dauer": 199.97518920898438,
+    "ersteller_verkauft": false,
+    "kaeufer": 252,
+    "mint": "GBscDisoSSZhnv2zQpB5LnrUCd2dRKv4GZHzjwz7pump",
+    "name": "OP_CAT",
+    "sol": 85.00535990299987,
+    "spaet": false,
+    "symbol": "OPCAT",
+    "t": 1796375447.714273
+   },
+   {
+    "mint": "GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ",
+    "spaet": true,
+    "t": 1796375502.867274
+   },
+   {
+    "dauer": 101.24826765060425,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "B82VcXLosGiSCEAYZ1fU2JtZPmW7vKx2pYWezBdGpump",
+    "name": "BetOnBlack",
+    "sol": 1.6613651189999985,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1796375604.1152992
    }
   ],
-  "uebersicht": 1796371975.757711
+  "uebersicht": 1796375633.5602176
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
