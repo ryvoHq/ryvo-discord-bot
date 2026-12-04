@@ -616,7 +616,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2643,
+ "laeufe": 2644,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
@@ -684,9 +684,31 @@
     "spaet": false,
     "symbol": "ATX",
     "t": 1796364311.9514337
+   },
+   {
+    "dauer": 771.369823217392,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "2yTCUkN2vQU8dPGWioDuz14cyNMUcySTBijY9B5xpump",
+    "name": "hide",
+    "sol": 0.22036957499999932,
+    "spaet": false,
+    "symbol": "hide",
+    "t": 1796364451.903654
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "zGNpshXHNQDGnogd7Exp1YYMvSNvJn85gk7gvLfpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796364479.2783387
    }
   ],
-  "uebersicht": 1796348959.0548863
+  "uebersicht": 1796364679.450746
  },
  "momentum_sperre": {
   "BTC": 1796329029.2000813,
