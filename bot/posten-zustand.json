@@ -667,7 +667,7 @@
   "Short XRP 00:14 UTC, open at 0.8500"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2808,
+ "laeufe": 2809,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -677,17 +677,6 @@
    1796410041.583723
   ],
   "stunde": [
-   {
-    "dauer": 259.76443791389465,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "E3ehwbvxnGTMddPK3eKozPKeAGyUtaCmbgso9Srypump",
-    "name": "GRANDPA HUANG",
-    "sol": 1.0657427799999994,
-    "spaet": false,
-    "symbol": "GHUANG",
-    "t": 1796406809.6479328
-   },
    {
     "dauer": 139.4472439289093,
     "ersteller_verkauft": true,
@@ -990,6 +979,48 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1796410273.7793572
+   },
+   {
+    "mint": "GzWbwXufo11zgzLgow6pzcEW9vNPTaB9RiJxe5x7pump",
+    "spaet": true,
+    "t": 1796410352.4345777
+   },
+   {
+    "mint": "3RTTVUZkFrJXX6qFkNW1LVhEGD8SYVKq6eXDjHMwpump",
+    "spaet": true,
+    "t": 1796410367.761084
+   },
+   {
+    "mint": "9EBz6AwyibkJuKYt7Hpko4F8KA5HrKqwrJ6JyzUXpump",
+    "spaet": true,
+    "t": 1796410440.5799723
+   },
+   {
+    "dauer": 794.3024401664734,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "YKXvQJHM8TePGXFhqNokmTy6MJs3zye2B4VNAKLpump",
+    "name": "So Did Jesus",
+    "sol": 84.90673945699999,
+    "spaet": false,
+    "symbol": "JESUS",
+    "t": 1796410444.53442
+   },
+   {
+    "dauer": 108.36289167404175,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9JuAsMxmBfdjSCkYbGSvvmrbzyD1CWKJgbUP84aupump",
+    "name": "Aequor",
+    "sol": 0.0973026509999999,
+    "spaet": false,
+    "symbol": "AEQUOR",
+    "t": 1796410471.218582
+   },
+   {
+    "mint": "7tsr4BQNMkLZpYPjjyyMyJ2r4PHqEigjcJVRPP9Zpump",
+    "spaet": true,
+    "t": 1796410519.0544348
    }
   ],
   "uebersicht": 1796410341.4141755
