@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3088,
+ "laeufe": 3089,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -716,39 +716,6 @@
    1796486953.2405653
   ],
   "stunde": [
-   {
-    "dauer": 220.85903692245483,
-    "ersteller_verkauft": true,
-    "kaeufer": 204,
-    "mint": "RmVzckU4cziTspsC46iMCaYKbyS62ri4qSLvfdjpump",
-    "name": "Diagnosis Pelotudo",
-    "sol": 88.57279173899994,
-    "spaet": false,
-    "symbol": "PELOTUDO",
-    "t": 1796484621.6146636
-   },
-   {
-    "dauer": 879.3429417610168,
-    "ersteller_verkauft": true,
-    "kaeufer": 128,
-    "mint": "6M5SzZmFryAS6BdKEx1MPccAfWPAzu7hd6mcpChzbLGx",
-    "name": "Quantum Resistant Ledger",
-    "sol": 84.619624791,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796484639.950534
-   },
-   {
-    "dauer": 49.200554847717285,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "CUiEp9mS4d2j4gyDv2Au4hXxMCz4muhqyGJg9Fs9pump",
-    "name": "rat",
-    "sol": 0.5933342530000001,
-    "spaet": false,
-    "symbol": "rat",
-    "t": 1796484837.1631837
-   },
    {
     "dauer": 242.85995435714722,
     "ersteller_verkauft": true,
@@ -1029,6 +996,11 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796488115.0684814
+   },
+   {
+    "mint": "9Vn4wkfETQoyD9zZNkpaGdQErTmPwWMcGj3wKEafpump",
+    "spaet": true,
+    "t": 1796488374.769069
    }
   ],
   "uebersicht": 1796487254.0499065
