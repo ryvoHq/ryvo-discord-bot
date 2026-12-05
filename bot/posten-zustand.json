@@ -710,30 +710,16 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3159,
+ "laeufe": 3160,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796504604.791682,
    1796506704.8992004,
-   1796507004.762759
+   1796507004.762759,
+   1796507950.2922335
   ],
   "stunde": [
-   {
-    "mint": "unGYrV4rbamLpncSaDyQa7U2eupkX3zHb27ZuJQpump",
-    "spaet": true,
-    "t": 1796504090.8912456
-   },
-   {
-    "mint": "NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump",
-    "spaet": true,
-    "t": 1796504160.2215211
-   },
-   {
-    "mint": "Cib9s1m9LZMbvbxUk3TgyejbHiNtehh46PURtL7Ppump",
-    "spaet": true,
-    "t": 1796504274.25394
-   },
    {
     "dauer": 157.98812079429626,
     "ersteller_verkauft": false,
@@ -953,6 +939,77 @@
     "spaet": false,
     "symbol": "jackie",
     "t": 1796507609.9073339
+   },
+   {
+    "dauer": 197.8374149799347,
+    "ersteller_verkauft": false,
+    "kaeufer": 722,
+    "mint": "FBdi6eUPCej2f993W1CiQf1Xur6jy4C2fzEf6hK8pump",
+    "name": "Q",
+    "sol": 95.10555383900001,
+    "spaet": false,
+    "symbol": "Q",
+    "t": 1796507717.3413727
+   },
+   {
+    "dauer": 56.32575845718384,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "4i9jbmti9JV9suypjgaX9ELy8D2hvCtBzF4bPFQLpump",
+    "name": "Qinton Gang",
+    "sol": 7.506443200999999,
+    "spaet": false,
+    "symbol": "Qgang",
+    "t": 1796507730.6650314
+   },
+   {
+    "dauer": 45.70661950111389,
+    "ersteller_verkauft": false,
+    "kaeufer": 181,
+    "mint": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+    "name": "Q",
+    "sol": 65.24464787399991,
+    "spaet": false,
+    "symbol": "Q",
+    "t": 1796507759.4779613
+   },
+   {
+    "mint": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+    "spaet": true,
+    "t": 1796507781.8444674
+   },
+   {
+    "dauer": 224.59190464019775,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "9hSvgGLy5AgBAWCcZDJ6BjbzVfmrSaimsRxh6iD1pump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796507899.9135067
+   },
+   {
+    "dauer": 1.7175962924957275,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8LPfUdB5LxqM6gTb2FMUHnoqdSxzBBLxeVF9cDuKrGb6",
+    "name": "Warmup Test",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WRMUP",
+    "t": 1796507921.1526167
+   },
+   {
+    "dauer": 69.60717153549194,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "43jvWLnJW4yAhtSkoV3nU7HPM6BYf252YoykpU9Zpump",
+    "name": "LookinEduEmpTrain",
+    "sol": 7.695132597000002,
+    "spaet": false,
+    "symbol": "L33T",
+    "t": 1796507931.8451812
    }
   ],
   "uebersicht": 1796506404.7817943
