@@ -710,49 +710,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3157,
+ "laeufe": 3158,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796503654.551527,
    1796504604.791682,
    1796506704.8992004,
    1796507004.762759
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ndpHTeKH4PAkFJBaiEADvR78guwh4r5WvYqPvJFpump",
-    "name": "OP_CAT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "OPCAT",
-    "t": 1796503475.0659838
-   },
-   {
-    "dauer": 179.88056802749634,
-    "ersteller_verkauft": false,
-    "kaeufer": 377,
-    "mint": "6N3ReT9sM6DGyK9vromZkkuYUm6X2pE5RzzEX9k3pump",
-    "name": "fomo",
-    "sol": 85.00535946899997,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796503638.8947344
-   },
-   {
-    "dauer": 87.56156539916992,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "8SQHDsh4WzueCT8wTozSAsLRozfhnbwv2FsqQvP5pump",
-    "name": "UNKN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "UNKN",
-    "t": 1796503714.344723
-   },
    {
     "dauer": 233.76942443847656,
     "ersteller_verkauft": true,
@@ -966,6 +932,16 @@
     "spaet": false,
     "symbol": "DAO",
     "t": 1796506963.91163
+   },
+   {
+    "mint": "ATMeZ5vqVED7w3bwkQ2aL6cwn1XGAPAUpqJZqHjapump",
+    "spaet": true,
+    "t": 1796507122.2328825
+   },
+   {
+    "mint": "3ThJnE6dWTBQpeW3r8UgkkWAZyqcatwEWnE7pM7mpump",
+    "spaet": true,
+    "t": 1796507194.8252823
    }
   ],
   "uebersicht": 1796506404.7817943
