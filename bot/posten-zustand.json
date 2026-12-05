@@ -710,45 +710,14 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3176,
+ "laeufe": 3177,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796511900.6025002
+   1796511900.6025002,
+   1796512801.101709
   ],
   "stunde": [
-   {
-    "dauer": 243.26279544830322,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "GafFUeQmeSsqgx9uHZfpF29MGFCNixTWKXLBsvTmpump",
-    "name": "GROKTIMUS",
-    "sol": 0.27237823599999916,
-    "spaet": false,
-    "symbol": "GROK",
-    "t": 1796508904.325357
-   },
-   {
-    "mint": "5GU6kTieHQ8Dn2tTyX8nHZ8tPRTw34RdqZpProXYpump",
-    "spaet": true,
-    "t": 1796509047.2555196
-   },
-   {
-    "mint": "67fZQRCjrXe9qQXZhPwsYdahSoCD9xhDK9AvHarcpump",
-    "spaet": true,
-    "t": 1796509077.4040215
-   },
-   {
-    "dauer": 237.46688985824585,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "9nyek7sfv8kPT65i7rtGYxhWZ6H2cccVT5V57RBhpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.02624406799999982,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796509122.197474
-   },
    {
     "dauer": 727.2499706745148,
     "ersteller_verkauft": true,
@@ -1095,6 +1064,50 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796512475.3489
+   },
+   {
+    "dauer": 473.0312216281891,
+    "ersteller_verkauft": true,
+    "kaeufer": 465,
+    "mint": "96JZDw7cS8mZNX7DFsRHSH5bqJTGdWYhyLfnPB51pump",
+    "name": "qGrow",
+    "sol": 79.41915741799995,
+    "spaet": false,
+    "symbol": "qGrow",
+    "t": 1796512581.467596
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7YT1mjqZ28Jn8bPMmy6YCUCtFEeRAZBipjVuz1WHpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796512663.051713
+   },
+   {
+    "dauer": 159.7734773159027,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "7kDixCLb26sdtP5tt5gsY5eYCDFMc6qP7u1VSN72pump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796512756.5435379
+   },
+   {
+    "dauer": 228.3746063709259,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "242d6FuKycVPrMRm665PTrk3BuFtyvgz3hxg6ZXvpump",
+    "name": "CATECOIN",
+    "sol": 0.2560680579999991,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796512775.6223752
    }
   ],
   "uebersicht": 1796510051.2583668
