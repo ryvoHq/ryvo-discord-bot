@@ -708,30 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3111,
+ "laeufe": 3112,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796493334.2096832,
-   1796493633.9359794
+   1796493633.9359794,
+   1796494833.8537703
   ],
   "stunde": [
-   {
-    "dauer": 23.52102041244507,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "CEr4mCvSgqG9rP1ycBceEp4VMNGoupaYjmUDn6Rbpump",
-    "name": "Jobcoin",
-    "sol": 85.005359063,
-    "spaet": false,
-    "symbol": "JOB",
-    "t": 1796491032.4501612
-   },
-   {
-    "mint": "iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe",
-    "spaet": true,
-    "t": 1796491095.9070768
-   },
    {
     "dauer": 102.41359496116638,
     "ersteller_verkauft": true,
@@ -1051,6 +1036,17 @@
     "spaet": false,
     "symbol": "STD",
     "t": 1796494300.5738776
+   },
+   {
+    "dauer": 428.7143175601959,
+    "ersteller_verkauft": true,
+    "kaeufer": 740,
+    "mint": "9HerCk7WRooChur2hhotY22Hf6zWHaRtBYjKEM1Gpump",
+    "name": "It's Never Over",
+    "sol": 75.95699099699983,
+    "spaet": false,
+    "symbol": "INO",
+    "t": 1796494563.107523
    }
   ],
   "uebersicht": 1796494534.2443562
