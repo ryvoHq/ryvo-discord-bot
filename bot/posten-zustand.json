@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2974,
+ "laeufe": 2975,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -705,17 +705,6 @@
    1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 224.4258532524109,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "NvZzjGswkQBdgDq5No9sBxwiyoAjbJYA4uPmTwwpump",
-    "name": "Catecoin",
-    "sol": 0.5519048369999983,
-    "spaet": false,
-    "symbol": "CATE",
-    "t": 1796453010.1361084
-   },
    {
     "dauer": 199.05620503425598,
     "ersteller_verkauft": false,
@@ -1006,6 +995,11 @@
     "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
     "spaet": true,
     "t": 1796456398.897295
+   },
+   {
+    "mint": "AEVVwsf2ai1kjXz9qRbba54yRBfbWCRxQzSMA7mqpump",
+    "spaet": true,
+    "t": 1796456598.1325078
    }
   ],
   "uebersicht": 1796456403.9559937
