@@ -708,29 +708,14 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3061,
+ "laeufe": 3062,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796478078.2688408
+   1796478078.2688408,
+   1796480832.2055454
   ],
   "stunde": [
-   {
-    "mint": "3rYiGK4wi5uMbiuHBPDyrPc6NWWvG5ggfSMewwshpump",
-    "spaet": true,
-    "t": 1796477150.9510503
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2SDTGXH3dZ84EBDVcr9n8XYP3Ck378RoETCTH5i4pump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1796477187.6898541
-   },
    {
     "mint": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump",
     "spaet": true,
@@ -865,6 +850,28 @@
     "spaet": false,
     "symbol": "P=U55Y",
     "t": 1796480397.8360503
+   },
+   {
+    "dauer": 243.90141439437866,
+    "ersteller_verkauft": false,
+    "kaeufer": 561,
+    "mint": "95s8VkhKGH5QWiPZswDuhTXWvmZZNoRZvzVjtgUrfAe5",
+    "name": "I'M NOT FUCKING LEAVING",
+    "sol": 79.82152179600001,
+    "spaet": false,
+    "symbol": "LEAVING",
+    "t": 1796480558.1539745
+   },
+   {
+    "dauer": 479.9321632385254,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "BnvktnBcLNhRU11k9CVcMquUrDSFYRDivVDEJG3hpump",
+    "name": "URANUS",
+    "sol": 0.11181827900000012,
+    "spaet": false,
+    "symbol": "100000",
+    "t": 1796480646.5371158
    }
   ],
   "uebersicht": 1796479578.2500768
