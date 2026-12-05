@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2884,
+ "laeufe": 2885,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -697,26 +697,6 @@
    1796429604.8374333
   ],
   "stunde": [
-   {
-    "mint": "AGfGmxAX1vJLJkqhn5HkQV56H2GCHNw7XTXDV183pump",
-    "spaet": true,
-    "t": 1796427861.8753693
-   },
-   {
-    "mint": "Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump",
-    "spaet": true,
-    "t": 1796427970.2540786
-   },
-   {
-    "mint": "ACsY77n3KipX9tdjPDf6s8xGjcPTu4NRGFKYSVu8pump",
-    "spaet": true,
-    "t": 1796428020.792416
-   },
-   {
-    "mint": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
-    "spaet": true,
-    "t": 1796428134.0733252
-   },
    {
     "dauer": 194.85975575447083,
     "ersteller_verkauft": false,
@@ -1060,6 +1040,22 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1796431408.5331168
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JX4E4fd4xtmrjAvv6XMrMEoiGftqfwhXL2A2vM8pump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1796431680.5459151
+   },
+   {
+    "mint": "DDAcBxmiwvCmUsYESjyx7Rxz5HmaFT1PDjkVt76qpump",
+    "spaet": true,
+    "t": 1796431697.49878
    }
   ],
   "uebersicht": 1796429304.4263434
