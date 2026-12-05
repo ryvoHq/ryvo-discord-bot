@@ -673,16 +673,30 @@
  "indizes_tag": "2026-12-04",
  "krypto_tag": "2026-12-04",
  "lab_log_tag": "2026-12-04",
- "lab_scan": "2026-12-04",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-05",
+ "lab_tageslog": [
+  "Short ETH 00:13 UTC, open at 1,400.8",
+  "Short SOL 00:13 UTC, open at 56.48",
+  "Short DOGE 00:13 UTC, open at 0.0459",
+  "Short PEPE 00:13 UTC, open at 0.0027",
+  "Short BONK 00:13 UTC, open at 0.0017",
+  "Short POPCAT 00:13 UTC, open at 0.0212",
+  "Short FARTCOIN 00:13 UTC, open at 0.0573",
+  "Short PENGU 00:13 UTC, open at 0.0033",
+  "Short MOODENG 00:13 UTC, open at 0.0220",
+  "Short BRETT 00:13 UTC, open at 0.0025",
+  "Short SPX6900 00:13 UTC, open at 0.2179",
+  "Short SHIB 00:13 UTC, open at 0.0029"
+ ],
  "lab_woche": "2026-W48",
- "laeufe": 2876,
+ "laeufe": 2877,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796426238.1170225,
    1796426538.0752127,
-   1796429007.8619692
+   1796429007.8619692,
+   1796429604.8374333
   ],
   "stunde": [
    {
@@ -948,6 +962,22 @@
     "spaet": false,
     "symbol": "QS",
     "t": 1796429016.4312594
+   },
+   {
+    "dauer": 926.1203575134277,
+    "ersteller_verkauft": false,
+    "kaeufer": 254,
+    "mint": "a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump",
+    "name": "The Holders",
+    "sol": 84.99241109800006,
+    "spaet": false,
+    "symbol": "Holders",
+    "t": 1796429426.6095686
+   },
+   {
+    "mint": "Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump",
+    "spaet": true,
+    "t": 1796429601.5789528
    }
   ],
   "uebersicht": 1796429304.4263434
