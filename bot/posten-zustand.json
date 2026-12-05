@@ -689,32 +689,15 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2916,
+ "laeufe": 2917,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796436883.5381637,
    1796437238.127762,
    1796437538.2550173,
    1796438737.9369113
   ],
   "stunde": [
-   {
-    "mint": "C2iR9UvBu7Ps9ny93U6x8srVeufMGpB2UbGDiMh6pump",
-    "spaet": true,
-    "t": 1796436755.4848945
-   },
-   {
-    "dauer": 517.3320372104645,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "H5EZAKnSXkiN8VwtkmnjCc3QVG4nMJY4CUctvNutpump",
-    "name": "Homer³",
-    "sol": 85.00535908899997,
-    "spaet": false,
-    "symbol": "Homer³",
-    "t": 1796436854.1126258
-   },
    {
     "mint": "G1VY42iP3PFP6CKTvcRTy5EFkNhLqSDwLcJuuNQRpump",
     "spaet": true,
@@ -1122,6 +1105,44 @@
     "spaet": false,
     "symbol": "NONCE",
     "t": 1796440274.7031662
+   },
+   {
+    "mint": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+    "spaet": true,
+    "t": 1796440303.2034123
+   },
+   {
+    "dauer": 268.3090283870697,
+    "ersteller_verkauft": true,
+    "kaeufer": 47,
+    "mint": "BQix8Be7NfAGb4bPnKBtXTTBqcCfyeJi31L5oDvepump",
+    "name": "DOG100X",
+    "sol": 2.827225769999999,
+    "spaet": false,
+    "symbol": "WHITEDOGS",
+    "t": 1796440330.8161714
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dYwLvqK7GTEsciMtPEZPULzVAqAqrm9iFStbE1Wpump",
+    "name": "OTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OTF",
+    "t": 1796440344.5963554
+   },
+   {
+    "dauer": 8.242747068405151,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "9nmsFcGrDi1JtGeinzFU6qnQoXiKbpoZuCEra5jpump",
+    "name": "Practical Quantum Safe Bitcoin",
+    "sol": 85.00535906200001,
+    "spaet": false,
+    "symbol": "PQSB",
+    "t": 1796440407.5880206
    }
   ],
   "uebersicht": 1796436583.6115346
