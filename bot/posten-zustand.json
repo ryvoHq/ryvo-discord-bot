@@ -710,54 +710,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3160,
+ "laeufe": 3161,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796504604.791682,
    1796506704.8992004,
    1796507004.762759,
    1796507950.2922335
   ],
   "stunde": [
-   {
-    "dauer": 157.98812079429626,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "9cLz38KksnLYJueSeXc8nbFR5PeMByLNWicrMRjCpump",
-    "name": "Two Idiots Trading Solana",
-    "sol": 0.07363164200000004,
-    "spaet": false,
-    "symbol": "TITS",
-    "t": 1796504371.944316
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
-    "name": "Memestonk",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MEMESTONK",
-    "t": 1796504400.6879184
-   },
-   {
-    "dauer": 215.16547346115112,
-    "ersteller_verkauft": true,
-    "kaeufer": 538,
-    "mint": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
-    "name": "p(zoo)",
-    "sol": 81.97343682299976,
-    "spaet": false,
-    "symbol": "p(zoo)",
-    "t": 1796504520.6991029
-   },
-   {
-    "mint": "D1kHD9qpaBs7GAGTKRp3LxxJcAAk5yMMvPsAh5iDpump",
-    "spaet": true,
-    "t": 1796504646.191282
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1010,6 +971,33 @@
     "spaet": false,
     "symbol": "L33T",
     "t": 1796507931.8451812
+   },
+   {
+    "dauer": 147.59372639656067,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "6ackqohek3fPnc6K6GMxpcTHjCzQmiLCgZPJ3e3zpump",
+    "name": "Pirate shop TOKEN",
+    "sol": 0.21490298700000016,
+    "spaet": false,
+    "symbol": "TOKEN",
+    "t": 1796508051.9159026
+   },
+   {
+    "mint": "6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb",
+    "spaet": true,
+    "t": 1796508062.6881664
+   },
+   {
+    "dauer": 36.05822157859802,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "GVNjuxMknodNZ2tusptdNAY87yKnKpmxy3UT3y3Gpump",
+    "name": "OPSECSquirrel",
+    "sol": 11.981728802000001,
+    "spaet": false,
+    "symbol": "OPquirrel",
+    "t": 1796508190.368185
    }
   ],
   "uebersicht": 1796506404.7817943
@@ -1074,7 +1062,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-04",
+ "swing_tag": "2026-12-05",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-05"
