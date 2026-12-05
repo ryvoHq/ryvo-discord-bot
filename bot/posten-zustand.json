@@ -696,24 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2961,
+ "laeufe": 2962,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796452762.2664223
   ],
   "stunde": [
-   {
-    "dauer": 209.4181809425354,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "8vWcRoL9acgXooNK5poNRPEkX9SfYYgGTKg3siJQpump",
-    "name": "Savage Piranha",
-    "sol": 0.08554619700000066,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796449425.2469106
-   },
    {
     "mint": "2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump",
     "spaet": true,
@@ -919,6 +908,17 @@
     "spaet": false,
     "symbol": "PQC",
     "t": 1796452611.9188354
+   },
+   {
+    "dauer": 224.4258532524109,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "NvZzjGswkQBdgDq5No9sBxwiyoAjbJYA4uPmTwwpump",
+    "name": "Catecoin",
+    "sol": 0.5519048369999983,
+    "spaet": false,
+    "symbol": "CATE",
+    "t": 1796453010.1361084
    }
   ],
   "uebersicht": 1796451814.5612073
