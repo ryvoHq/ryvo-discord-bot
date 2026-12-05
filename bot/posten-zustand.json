@@ -708,29 +708,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3125,
+ "laeufe": 3126,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796494833.8537703,
    1796495777.78338
   ],
   "stunde": [
-   {
-    "mint": "7ntPBV5SYrxCJx2U6XqdZ17US8VAryh1Muuv2emDpump",
-    "spaet": true,
-    "t": 1796494878.3229384
-   },
-   {
-    "mint": "26GMd6w6KG32mthxBHG8MWo83nBoPfQvBki7QMgApump",
-    "spaet": true,
-    "t": 1796494878.4768538
-   },
-   {
-    "mint": "3Jjyi28Z8bsbsr7abJtomQSLQYpiREabAmYdWG3bpump",
-    "spaet": true,
-    "t": 1796494898.171581
-   },
    {
     "dauer": 121.49000096321106,
     "ersteller_verkauft": true,
@@ -985,6 +969,17 @@
     "spaet": false,
     "symbol": "TOXIC",
     "t": 1796498205.6946764
+   },
+   {
+    "dauer": 47.22448372840881,
+    "ersteller_verkauft": false,
+    "kaeufer": 74,
+    "mint": "BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump",
+    "name": "Quantum-Chan",
+    "sol": 84.8322353959999,
+    "spaet": false,
+    "symbol": "QCHAN",
+    "t": 1796498356.3924139
    }
   ],
   "uebersicht": 1796494534.2443562
