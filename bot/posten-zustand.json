@@ -708,28 +708,14 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3093,
+ "laeufe": 3094,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796486953.2405653
+   1796486953.2405653,
+   1796489694.7418668
   ],
   "stunde": [
-   {
-    "mint": "JkQrZzAfk61b5CLTQiyCvaB1D24HULsEfPww7u6pump",
-    "spaet": true,
-    "t": 1796485807.0188842
-   },
-   {
-    "mint": "67pfZaui74ToALDXwmhEhDG4cigGmW7Lv8zsvXVJpump",
-    "spaet": true,
-    "t": 1796485832.7560916
-   },
-   {
-    "mint": "7MfQ1rwj6uGD7gKuziErtxDpyv7UAkwsGRdaYtATEaTT",
-    "spaet": true,
-    "t": 1796485956.3214278
-   },
    {
     "dauer": 182.94590091705322,
     "ersteller_verkauft": true,
@@ -994,6 +980,44 @@
     "spaet": false,
     "symbol": "oco",
     "t": 1796489379.3988004
+   },
+   {
+    "dauer": 0.0003986358642578125,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CeYBoAjxe9Gyj2ertNhXSg5ts7GDyF3ScPk4Yh9Cpump",
+    "name": "Pump Exit Repeat Profit",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PERP",
+    "t": 1796489436.3246825
+   },
+   {
+    "dauer": 482.00513458251953,
+    "ersteller_verkauft": false,
+    "kaeufer": 533,
+    "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+    "name": "Blep",
+    "sol": 86.61619556599986,
+    "spaet": false,
+    "symbol": "Blep",
+    "t": 1796489463.488896
+   },
+   {
+    "mint": "CgQ9zhQWBvvjexLtXYPpqDRncRAY4ip87Vx4nzeApump",
+    "spaet": true,
+    "t": 1796489561.4432013
+   },
+   {
+    "dauer": 130.11898279190063,
+    "ersteller_verkauft": true,
+    "kaeufer": 139,
+    "mint": "kRWEywkR8diQTPGKZn7CKj7GP35SNxW7umFpwEHpump",
+    "name": "DDDUMP",
+    "sol": 84.31992708199991,
+    "spaet": false,
+    "symbol": "DDDUMP",
+    "t": 1796489619.11542
    }
   ],
   "uebersicht": 1796487254.0499065
