@@ -689,35 +689,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2891,
+ "laeufe": 2892,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796432346.844351
   ],
   "stunde": [
-   {
-    "dauer": 61.494598150253296,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "3Szf9ZoTyXq6Dk2jg7faNrMSkH9h9oUY5v9FWyZepump",
-    "name": "Gucci Rick",
-    "sol": 1.6694153169999977,
-    "spaet": false,
-    "symbol": "RICK",
-    "t": 1796429961.2542675
-   },
-   {
-    "dauer": 862.5926179885864,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "2PxZMMkDjhiErpU4iPphtJq2HNyJqrGDhjjoZUSzpump",
-    "name": "HANS",
-    "sol": 0.1283942010000002,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1796430065.4415457
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1127,6 +1105,33 @@
     "mint": "96XQ3fXSt8iSVQyUW81BrR3Si1mty5edDYKnrRYspump",
     "spaet": true,
     "t": 1796433520.5970957
+   },
+   {
+    "mint": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+    "spaet": true,
+    "t": 1796433552.1438937
+   },
+   {
+    "dauer": 642.4526121616364,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "2ayT3GuNdvMTaTiHqQRchfmxdgRPJBt2dmE7g332pump",
+    "name": "DERPCAT",
+    "sol": 0.2525001170000001,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796433566.2765918
+   },
+   {
+    "dauer": 83.21379685401917,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "GY7xhB7GX2332WJsCvjfcY6GjALsVWTXMatLGgnGpump",
+    "name": "lobster on toilet",
+    "sol": 1.071530893,
+    "spaet": false,
+    "symbol": "TLOBSTER",
+    "t": 1796433814.8085327
    }
   ],
   "uebersicht": 1796432946.7724016
