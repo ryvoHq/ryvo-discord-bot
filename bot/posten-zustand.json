@@ -689,41 +689,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2878,
+ "laeufe": 2879,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796426538.0752127,
    1796429007.8619692,
    1796429604.8374333
   ],
   "stunde": [
-   {
-    "mint": "2E2trs2fNi2nGA3QswepxS6SWFDWUCzJ2x9Hmwz7pump",
-    "spaet": true,
-    "t": 1796426426.3670151
-   },
-   {
-    "dauer": 530.9332046508789,
-    "ersteller_verkauft": false,
-    "kaeufer": 313,
-    "mint": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
-    "name": "So Did Jesus",
-    "sol": 85.0053597600001,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796426462.2019968
-   },
-   {
-    "mint": "Ak9y5XKWjgpA9K2tLWrqoBx3Yg5XtPgzhEJSytwGpump",
-    "spaet": true,
-    "t": 1796426499.8505373
-   },
-   {
-    "mint": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
-    "spaet": true,
-    "t": 1796426561.7600179
-   },
    {
     "mint": "EfbtDw2YgavLoXRqCKjF8Z5Hj5kGxg3Vb79bBTgDpump",
     "spaet": true,
@@ -934,6 +907,28 @@
     "spaet": false,
     "symbol": "Homeless",
     "t": 1796429622.3466153
+   },
+   {
+    "dauer": 61.494598150253296,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "3Szf9ZoTyXq6Dk2jg7faNrMSkH9h9oUY5v9FWyZepump",
+    "name": "Gucci Rick",
+    "sol": 1.6694153169999977,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796429961.2542675
+   },
+   {
+    "dauer": 862.5926179885864,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "2PxZMMkDjhiErpU4iPphtJq2HNyJqrGDhjjoZUSzpump",
+    "name": "HANS",
+    "sol": 0.1283942010000002,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796430065.4415457
    }
   ],
   "uebersicht": 1796429304.4263434
