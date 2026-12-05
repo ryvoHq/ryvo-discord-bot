@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2987,
+ "laeufe": 2988,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -704,11 +704,6 @@
    1796459746.7288904
   ],
   "stunde": [
-   {
-    "mint": "AEVVwsf2ai1kjXz9qRbba54yRBfbWCRxQzSMA7mqpump",
-    "spaet": true,
-    "t": 1796456598.1325078
-   },
    {
     "dauer": 297.60025668144226,
     "ersteller_verkauft": false,
@@ -881,6 +876,22 @@
     "spaet": false,
     "symbol": "RIZZCLAUS",
     "t": 1796460145.817999
+   },
+   {
+    "dauer": 1398.6063945293427,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "AXSAjXbWLxkDrU8zD3qfPMYwBX1wvvtp1FvuGLYRpump",
+    "name": "Stewie",
+    "sol": 0.5823595299999996,
+    "spaet": false,
+    "symbol": "Stewie",
+    "t": 1796460229.5633426
+   },
+   {
+    "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+    "spaet": true,
+    "t": 1796460232.6171086
    }
   ],
   "uebersicht": 1796460148.0097852
