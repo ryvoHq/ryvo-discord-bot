@@ -696,56 +696,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2985,
+ "laeufe": 2986,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796458204.4526143
+   1796458204.4526143,
+   1796459746.7288904
   ],
   "stunde": [
-   {
-    "dauer": 248.9347279071808,
-    "ersteller_verkauft": true,
-    "kaeufer": 508,
-    "mint": "CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump",
-    "name": "Qscribe",
-    "sol": 86.86825536700002,
-    "spaet": false,
-    "symbol": "QSCRIBE",
-    "t": 1796455862.9250638
-   },
-   {
-    "mint": "ExgpRRHW9a38i17atuJYsaiUn7HAb8K5afHYRWUspump",
-    "spaet": true,
-    "t": 1796455997.9672582
-   },
-   {
-    "dauer": 500.57594561576843,
-    "ersteller_verkauft": true,
-    "kaeufer": 140,
-    "mint": "3f239epCWFvK9zspcebxREsrmtXSTZcwiocUz4YNpump",
-    "name": "Quantus",
-    "sol": 85.00535949699999,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796456008.0762684
-   },
-   {
-    "mint": "6Cvwc3dB2eN9S1Y9DU4DvKZ4LdBPDo7A7FhW5tjtpump",
-    "spaet": true,
-    "t": 1796456119.2470615
-   },
-   {
-    "dauer": 203.18720841407776,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "28VJCaZWgnHvM8op6Zs4TzeYvZmpoHwExn4WXBfupump",
-    "name": "N=SFW",
-    "sol": 0.06541413800000008,
-    "spaet": false,
-    "symbol": "N=SFW",
-    "t": 1796456144.6458137
-   },
    {
     "mint": "A21E4QqrDitB1DSAeJMdQfNgSzsYf4HdgcpWB9qGpump",
     "spaet": true,
@@ -911,6 +869,17 @@
     "spaet": false,
     "symbol": "PAWS",
     "t": 1796459031.8857064
+   },
+   {
+    "dauer": 970.2234914302826,
+    "ersteller_verkauft": false,
+    "kaeufer": 550,
+    "mint": "4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump",
+    "name": "The Frozen Bull",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Satoshi",
+    "t": 1796459538.2012203
    }
   ],
   "uebersicht": 1796456403.9559937
