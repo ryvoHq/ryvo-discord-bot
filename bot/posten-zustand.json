@@ -708,42 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3064,
+ "laeufe": 3065,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796478078.2688408,
    1796480832.2055454,
-   1796481432.212488
+   1796481432.212488,
+   1796481732.3277993
   ],
   "stunde": [
-   {
-    "dauer": 619.6470620632172,
-    "ersteller_verkauft": false,
-    "kaeufer": 726,
-    "mint": "HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK",
-    "name": "survive",
-    "sol": 81.72677016699974,
-    "spaet": false,
-    "symbol": "SURVIVE",
-    "t": 1796477846.1747084
-   },
-   {
-    "dauer": 226.61343908309937,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "FUzAy6vZyJwFHDyuQ2Zg1rXQnXU3zN52LLsE88Jopump",
-    "name": "green cat",
-    "sol": 0.27719693999999995,
-    "spaet": false,
-    "symbol": "GrenCAT",
-    "t": 1796477864.6491818
-   },
-   {
-    "mint": "DB7tYqfvCE6q3NmmJi3YqAtxxA2zTY5hsV4xHyhJpump",
-    "spaet": true,
-    "t": 1796477981.9391475
-   },
    {
     "dauer": 567.1790733337402,
     "ersteller_verkauft": true,
@@ -917,6 +890,61 @@
     "spaet": false,
     "symbol": "IR",
     "t": 1796481201.5826573
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GnTX2kWmxVmFWfoFzoFdFQDeRom6EneoYkQQNjGapump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796481452.843815
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5c8QMQuvZM3Bke6mMwcuuTcAMPnuBW6ywvWFSJfupump",
+    "name": "P=U55Y",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P=U55Y",
+    "t": 1796481493.2626631
+   },
+   {
+    "dauer": 100.24844646453857,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "CidQRnKtxYp5FHer1kUeE6ANuEz1Pn1frLDPVwkGpump",
+    "name": "ZOLANA",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZOLANA",
+    "t": 1796481593.4598126
+   },
+   {
+    "dauer": 545.779622554779,
+    "ersteller_verkauft": false,
+    "kaeufer": 429,
+    "mint": "E7EgZwxwqAQ37mTSYeigLyxzifR4ciSXz9kaU5oQN4ZG",
+    "name": "Electrum Inu",
+    "sol": 85.82861400499999,
+    "spaet": false,
+    "symbol": "EI",
+    "t": 1796481618.3814049
+   },
+   {
+    "dauer": 0.0005946159362792969,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "6JAHQ1wTgPdaMuFAossGvJy8JZ8cfKZGj8pFnJfjpump",
+    "name": "Quantum Stonk",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QUANTONK",
+    "t": 1796481684.6455848
    }
   ],
   "uebersicht": 1796479578.2500768
