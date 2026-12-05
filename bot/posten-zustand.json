@@ -696,10 +696,12 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2946,
+ "laeufe": 2947,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796449063.4652314
+  ],
   "stunde": [
    {
     "dauer": 258.1937017440796,
@@ -829,6 +831,39 @@
     "mint": "7vGfLwEoH6NtiCJ6emEeMB2AUTuxZtHGQXrG7QvMpump",
     "spaet": true,
     "t": 1796448503.688246
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DpRgkvx9gXfZfqzxPoJi674yCWfPWaFNTR6i5cs6pump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796448834.9301326
+   },
+   {
+    "dauer": 275.7900719642639,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "7oazspLt3rc1djz9akXxQBtCynTvmsuh642XpaVZpump",
+    "name": "Love art",
+    "sol": 0.04579429600000031,
+    "spaet": false,
+    "symbol": "Love art",
+    "t": 1796448870.9962187
+   },
+   {
+    "dauer": 362.1952872276306,
+    "ersteller_verkauft": false,
+    "kaeufer": 705,
+    "mint": "NF6JKQUeNBXpgBExg6qreMitA3eiPzhtPt1LzFGLEAo",
+    "name": "Duvepad",
+    "sol": 66.53643171199964,
+    "spaet": false,
+    "symbol": "Duvepad",
+    "t": 1796448982.7111862
    }
   ],
   "uebersicht": 1796448163.3379521
