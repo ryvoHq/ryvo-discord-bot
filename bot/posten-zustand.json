@@ -710,26 +710,16 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3161,
+ "laeufe": 3162,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796506704.8992004,
    1796507004.762759,
-   1796507950.2922335
+   1796507950.2922335,
+   1796508550.791313
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "44Cw7x3UP8Lz7nNk6DihAouyBfSKwjjsUh81d5Cspump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796504907.2430685
-   },
    {
     "dauer": 87.87567853927612,
     "ersteller_verkauft": false,
@@ -998,6 +988,39 @@
     "spaet": false,
     "symbol": "OPquirrel",
     "t": 1796508190.368185
+   },
+   {
+    "dauer": 271.0729389190674,
+    "ersteller_verkauft": false,
+    "kaeufer": 627,
+    "mint": "Brk2SAbo4gVF7BsjiKyNztVXkZDycfhMHkHmSQu9YfvX",
+    "name": "QCAT",
+    "sol": 83.70530127299995,
+    "spaet": false,
+    "symbol": "QCAT",
+    "t": 1796508429.7021968
+   },
+   {
+    "dauer": 225.52632331848145,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "27ER3ZFFUfZmsu7cnKUTjQCajMBoiZJVmitjNnqmpump",
+    "name": "EVERYONE SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1796508451.5076675
+   },
+   {
+    "dauer": 97.31087899208069,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "5Hs1MWE5669WbPsGPQMsw2TqBaS3bGdo9LgMxY9opump",
+    "name": "DOOMER",
+    "sol": 4.622331921000002,
+    "spaet": false,
+    "symbol": "DOOMER",
+    "t": 1796508453.1706948
    }
   ],
   "uebersicht": 1796506404.7817943
