@@ -689,41 +689,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2889,
+ "laeufe": 2890,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796429604.8374333,
    1796432346.844351
   ],
   "stunde": [
-   {
-    "dauer": 926.1203575134277,
-    "ersteller_verkauft": false,
-    "kaeufer": 254,
-    "mint": "a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump",
-    "name": "The Holders",
-    "sol": 84.99241109800006,
-    "spaet": false,
-    "symbol": "Holders",
-    "t": 1796429426.6095686
-   },
-   {
-    "mint": "Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump",
-    "spaet": true,
-    "t": 1796429601.5789528
-   },
-   {
-    "dauer": 138.28212189674377,
-    "ersteller_verkauft": false,
-    "kaeufer": 744,
-    "mint": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump",
-    "name": "Homeless",
-    "sol": 92.74124932700055,
-    "spaet": false,
-    "symbol": "Homeless",
-    "t": 1796429622.3466153
-   },
    {
     "dauer": 61.494598150253296,
     "ersteller_verkauft": true,
@@ -1103,6 +1075,32 @@
     "mint": "3iEgj9DaGUs1Qhh5QCDsEEXUNooYjLieSi5sbWDtpump",
     "spaet": true,
     "t": 1796432863.5315437
+   },
+   {
+    "mint": "79vkZ2Bb1neuBTfNtWDnxC3VuA6PQ22UGH8HFfXBpump",
+    "spaet": true,
+    "t": 1796432979.4068124
+   },
+   {
+    "mint": "EmwA5JmLhRvzPf3uWrWosziMe7ZiRSz2CvYuTMHcpump",
+    "spaet": true,
+    "t": 1796433098.7476552
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
+    "name": "Quantum Panic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1796433173.2463808
+   },
+   {
+    "mint": "Gn3uwCwpxWzYZEFm7UMGfHJMzXo2mZQpf73EP6Vopump",
+    "spaet": true,
+    "t": 1796433227.0942967
    }
   ],
   "uebersicht": 1796432946.7724016
