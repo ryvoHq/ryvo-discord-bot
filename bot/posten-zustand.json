@@ -708,11 +708,12 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3143,
+ "laeufe": 3144,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796501855.0067704
+   1796501855.0067704,
+   1796503654.551527
   ],
   "stunde": [
    {
@@ -1066,6 +1067,39 @@
     "spaet": false,
     "symbol": "MEMESTONK",
     "t": 1796503349.783346
+   },
+   {
+    "dauer": 1985.4308776855469,
+    "ersteller_verkauft": true,
+    "kaeufer": 1016,
+    "mint": "dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump",
+    "name": "Quantum Pad",
+    "sol": 88.03978746599991,
+    "spaet": false,
+    "symbol": "QPAD",
+    "t": 1796503386.7570653
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ndpHTeKH4PAkFJBaiEADvR78guwh4r5WvYqPvJFpump",
+    "name": "OP_CAT",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OPCAT",
+    "t": 1796503475.0659838
+   },
+   {
+    "dauer": 179.88056802749634,
+    "ersteller_verkauft": false,
+    "kaeufer": 377,
+    "mint": "6N3ReT9sM6DGyK9vromZkkuYUm6X2pE5RzzEX9k3pump",
+    "name": "fomo",
+    "sol": 85.00535946899997,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796503638.8947344
    }
   ],
   "uebersicht": 1796502754.5574949
