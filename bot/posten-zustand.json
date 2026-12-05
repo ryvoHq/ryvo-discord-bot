@@ -696,35 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3017,
+ "laeufe": 3018,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796467076.8011923
   ],
   "stunde": [
-   {
-    "dauer": 80.32202911376953,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "4VAPCxVZ97U9SBzpfALmsoPfwNg1r4s2puB9Mgngpump",
-    "name": "No Freeze",
-    "sol": 85.00535908899994,
-    "spaet": false,
-    "symbol": "NO",
-    "t": 1796464776.6835039
-   },
-   {
-    "dauer": 176.35824942588806,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Gb9oi4ya2QKAtt1GVh3Px8jPyD9Gt9Gun87Zjycppump",
-    "name": "Alien Shiba Inux",
-    "sol": 0.48441750299999986,
-    "spaet": false,
-    "symbol": "INUX",
-    "t": 1796464855.123891
-   },
    {
     "dauer": 146.31775975227356,
     "ersteller_verkauft": false,
@@ -913,9 +891,36 @@
     "mint": "EqzoFxiTbHQKVVcSCduQca3GPdMbGNeUhsmcXLAFpump",
     "spaet": true,
     "t": 1796468255.521916
+   },
+   {
+    "dauer": 388.91365480422974,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "3wuTzA3jFiDP7gEWXyrVK435DU1DYbh4S2BL5AXupump",
+    "name": "Fck BTC",
+    "sol": 1.5696496190000018,
+    "spaet": false,
+    "symbol": "$FBTC",
+    "t": 1796468316.722288
+   },
+   {
+    "dauer": 177.90034556388855,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "Br5gB8XeKdyhi5zYTFbhBw2bntkkTfFXxQX1KW1fpump",
+    "name": "Haaland Hair",
+    "sol": 5.419607839999999,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1796468522.438553
+   },
+   {
+    "mint": "DXGWgeSRGYkeUYherwSbZueSdXK8GZ7Te5HMgTZrpump",
+    "spaet": true,
+    "t": 1796468597.9652543
    }
   ],
-  "uebersicht": 1796463999.6698227
+  "uebersicht": 1796468616.359196
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
