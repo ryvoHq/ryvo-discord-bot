@@ -689,70 +689,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2887,
+ "laeufe": 2888,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796429007.8619692,
    1796429604.8374333,
    1796432346.844351
   ],
   "stunde": [
-   {
-    "dauer": 158.0649859905243,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5pich9hXJQChQpY5wGcpeqSUKkvyQoXDKJDpXkcXpump",
-    "name": "Exit Liquidity Cat",
-    "sol": 0.22363797600000007,
-    "spaet": false,
-    "symbol": "$EXITCAT",
-    "t": 1796428754.1232586
-   },
-   {
-    "dauer": 122.38043355941772,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "263AekLnv5uXuAeMU4PiRAP8dh9C3mK1XqTBzPeypump",
-    "name": "Quantum Soots",
-    "sol": 0.2669311950000001,
-    "spaet": false,
-    "symbol": "QS",
-    "t": 1796428773.98166
-   },
-   {
-    "dauer": 155.23717880249023,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "DstSmrpreF3qPrwMcRZcxvVd1bnjyzZhoq7G29Tspump",
-    "name": "The Last Knight",
-    "sol": 1.2922355860000003,
-    "spaet": false,
-    "symbol": "$TEMPLAR",
-    "t": 1796428829.8895645
-   },
-   {
-    "dauer": 189.6310350894928,
-    "ersteller_verkauft": false,
-    "kaeufer": 262,
-    "mint": "2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS",
-    "name": "Psyop Inu",
-    "sol": 85.005359826,
-    "spaet": false,
-    "symbol": "PI",
-    "t": 1796428968.2526872
-   },
-   {
-    "dauer": 245.58500051498413,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "ARJVhwiaSPQS4vhJe9nz8dUBQ4Uicvue8ARBwrXGpump",
-    "name": "Quantum Soots",
-    "sol": 0.16315010700000054,
-    "spaet": false,
-    "symbol": "QS",
-    "t": 1796429016.4312594
-   },
    {
     "dauer": 926.1203575134277,
     "ersteller_verkauft": false,
@@ -1095,6 +1039,38 @@
     "spaet": false,
     "symbol": "QPANIC",
     "t": 1796432201.416133
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "pReAW4WAEZnHbjb6qZ4QGQPKdV1EgQGBMoAiWa8pump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1796432435.4447675
+   },
+   {
+    "mint": "GjUDKVHV3LVfRnAbqzXBFgQsxyxgvax3DP3GvDhepump",
+    "spaet": true,
+    "t": 1796432533.6301196
+   },
+   {
+    "mint": "C5FseyxvwUW2SsvB6es7KNxmvcq7xi3ubB6mhNSUpump",
+    "spaet": true,
+    "t": 1796432573.921755
+   },
+   {
+    "dauer": 428.8267741203308,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "6wPEUXUKEA8YYpLrk3Gda6hRHGwj7p4GRQQcV1rBpump",
+    "name": "Global Crypto Fear",
+    "sol": 85.005359106,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1796432594.812892
    }
   ],
   "uebersicht": 1796429304.4263434
@@ -1119,7 +1095,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796391570.0243092,
-  "xyz:NVDA": 1796421045.7460759,
+  "xyz:NVDA": 1796432650.6896346,
   "xyz:SILVER": 1796403159.2019155,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
