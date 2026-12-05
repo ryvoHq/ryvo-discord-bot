@@ -696,57 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2943,
+ "laeufe": 2944,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796444825.3030913
   ],
   "stunde": [
-   {
-    "dauer": 197.40003442764282,
-    "ersteller_verkauft": false,
-    "kaeufer": 414,
-    "mint": "DMJv8awhYFE8HtofGBCvDHycMBHsa9EboQod8uPgpump",
-    "name": "XBT",
-    "sol": 88.27066782399976,
-    "spaet": false,
-    "symbol": "XBT",
-    "t": 1796444350.635258
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "boC5z2XewyXaeX59PLZ4pqzqNbjvEzKCAn1WNYQpump",
-    "name": "Quantum Bro",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QBRO",
-    "t": 1796444380.852493
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "YcN4voazowTcwGAXz6WkGFx2azkV2fjKdFDLxF8pump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1796444480.6364992
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VVhqQYVF7phS6mKa14P7KernLXXRwbMJKyDPJAppump",
-    "name": "UOX",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1796444496.9756386
-   },
    {
     "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump",
     "spaet": true,
@@ -853,9 +809,14 @@
     "spaet": false,
     "symbol": "QTERM",
     "t": 1796447495.4514992
+   },
+   {
+    "mint": "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R",
+    "spaet": true,
+    "t": 1796448073.0411463
    }
   ],
-  "uebersicht": 1796444525.4450312
+  "uebersicht": 1796448163.3379521
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
