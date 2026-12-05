@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2999,
+ "laeufe": 3000,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -704,17 +704,6 @@
    1796461247.0074756
   ],
   "stunde": [
-   {
-    "dauer": 125.69544053077698,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "5TgovUTb4bBxhWzgs7LAhATwURKLjDhMYZFj5GKfpump",
-    "name": "Satoshi Nakamoto ",
-    "sol": 0.3974139669999997,
-    "spaet": false,
-    "symbol": "Satoshi",
-    "t": 1796459984.303146
-   },
    {
     "dauer": 192.4757821559906,
     "ersteller_verkauft": false,
@@ -893,6 +882,17 @@
     "spaet": false,
     "symbol": "MUBEAR",
     "t": 1796463349.2794232
+   },
+   {
+    "dauer": 149.65589809417725,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "Abju45fsywQ9WgbBewWb3BHGKJ9YPKtutT1Jzb5Ppump",
+    "name": "No Freeze",
+    "sol": 85.00535910500001,
+    "spaet": false,
+    "symbol": "NO",
+    "t": 1796463433.4902673
    }
   ],
   "uebersicht": 1796460148.0097852
