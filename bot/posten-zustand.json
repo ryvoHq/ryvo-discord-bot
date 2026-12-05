@@ -710,7 +710,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3180,
+ "laeufe": 3181,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -718,28 +718,6 @@
    1796512801.101709
   ],
   "stunde": [
-   {
-    "dauer": 87.76710367202759,
-    "ersteller_verkauft": false,
-    "kaeufer": 452,
-    "mint": "93QvhPs6rakRiPTc2FRvfaWysaDHSMnNQJobdPDGpump",
-    "name": "Tail",
-    "sol": 85.11747688900005,
-    "spaet": false,
-    "symbol": "Tail",
-    "t": 1796509919.7753165
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "icJtQwx3gDJsGUU3qGciRQ5zhSbBVTomgs7CsNBpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796509951.5916727
-   },
    {
     "mint": "BWGRX8AZiv8DGyNW395ycWfvuK3h2N4wrEUvsAjKpump",
     "spaet": true,
@@ -1081,6 +1059,38 @@
     "spaet": false,
     "symbol": "🤑🤑",
     "t": 1796513374.9367857
+   },
+   {
+    "mint": "HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump",
+    "spaet": true,
+    "t": 1796513452.545208
+   },
+   {
+    "dauer": 140.29913187026978,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "3Q3g9ozLizg4zZZgiQECNE2Y1zxTuzUoFDjYFdvRpump",
+    "name": "Feral Specter",
+    "sol": 0.32466103799999985,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1796513553.9338176
+   },
+   {
+    "mint": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+    "spaet": true,
+    "t": 1796513709.0690348
+   },
+   {
+    "dauer": 139.28716611862183,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7akYbJHPNtCa1qJ1Z236dKBnCnCcBDpPkuaBrzEMpump",
+    "name": "ISEEYOU",
+    "sol": 0.42957029699999993,
+    "spaet": false,
+    "symbol": "ICU",
+    "t": 1796513726.9488473
    }
   ],
   "uebersicht": 1796510051.2583668
