@@ -708,30 +708,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3096,
+ "laeufe": 3097,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796486953.2405653,
    1796489694.7418668
   ],
   "stunde": [
-   {
-    "mint": "9GVo4wMBvKHDP6wwvvKQDrvnD2YE5BU59u4otzBmpump",
-    "spaet": true,
-    "t": 1796486798.606303
-   },
-   {
-    "dauer": 418.9643442630768,
-    "ersteller_verkauft": false,
-    "kaeufer": 1014,
-    "mint": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
-    "name": "Jobcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "JOB",
-    "t": 1796486902.8954923
-   },
    {
     "mint": "BzJMvHjS3t2JGLYQdGvWx7ucQLwbPnvwHyb2jj5Jrjvh",
     "spaet": true,
@@ -991,6 +974,50 @@
     "mint": "RaitDQRL7bbWxpHC5EkzWnJHmAd7bbYEs315Fzfpump",
     "spaet": true,
     "t": 1796490074.3575115
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GcQ6Kge7VeZ9EugD6278q5H59uJ7RSHij6ut3DsFpump",
+    "name": "Drake Official Sell Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOSC",
+    "t": 1796490434.9437928
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2eeytKqD6L6kPhuhGwcwicfDEUPHxF1gjxvTp6v8pump",
+    "name": "Quantum Grok",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QROK",
+    "t": 1796490508.5202868
+   },
+   {
+    "dauer": 161.25770258903503,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "CkKQRRv3gwD1TKJj2bUekAooBNpxbm7fyUzmJ1rPpump",
+    "name": "Jobcoin",
+    "sol": 85.00535908800002,
+    "spaet": false,
+    "symbol": "JOB",
+    "t": 1796490510.5338702
+   },
+   {
+    "dauer": 0.0005204677581787109,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "BucsMKRa8SNoWd9myiLuDR2i2JzJ6UBh3uEjawf2pump",
+    "name": "p=pe",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "P=PE",
+    "t": 1796490577.744989
    }
   ],
   "uebersicht": 1796487254.0499065
