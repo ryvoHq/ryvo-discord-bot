@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2924,
+ "laeufe": 2925,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,22 +699,6 @@
    1796442685.5880375
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8TcxrJVnvLm3TQhiMTVCb5mLVezUiugZsAmb8SYqpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1796439209.502983
-   },
-   {
-    "mint": "DwXngwxRcxAtrH1hxp9nacGv1ca5A2rHAQi39vafpump",
-    "spaet": true,
-    "t": 1796439216.799765
-   },
    {
     "dauer": 1854.1481385231018,
     "ersteller_verkauft": false,
@@ -1092,6 +1076,28 @@
     "spaet": false,
     "symbol": "QCOIN",
     "t": 1796442661.2498016
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E7FEamNSVG77BJvpexiqSKF2nQjb5u9G8J6eRdRpump",
+    "name": "Quantum Panic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1796442851.7177417
+   },
+   {
+    "dauer": 1379.3107690811157,
+    "ersteller_verkauft": false,
+    "kaeufer": 258,
+    "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+    "name": "VOLTA GEMS",
+    "sol": 88.26221609699988,
+    "spaet": false,
+    "symbol": "VOLTAGEMS",
+    "t": 1796442956.0102272
    }
   ],
   "uebersicht": 1796440885.820323
