@@ -696,36 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3003,
+ "laeufe": 3004,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796460946.8340654,
    1796461247.0074756
   ],
   "stunde": [
-   {
-    "dauer": 154.49962711334229,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "C8vSBH1QwyCZAgCABiaxqqmF6Jc1UWAyFyzirpgipump",
-    "name": "sock wif dog ",
-    "sol": 0.4069421999999999,
-    "spaet": false,
-    "symbol": "$swd",
-    "t": 1796460882.131169
-   },
-   {
-    "dauer": 221.21342253684998,
-    "ersteller_verkauft": true,
-    "kaeufer": 66,
-    "mint": "76C2fjEfAwQW4begW4Z5Nr8miuKgsGqJ7RgSHhkdpump",
-    "name": "spider-rat",
-    "sol": 35.39006145500003,
-    "spaet": false,
-    "symbol": "SPIDERRAT",
-    "t": 1796460929.1218746
-   },
    {
     "dauer": 7.2714927196502686,
     "ersteller_verkauft": false,
@@ -866,6 +843,22 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1796463788.9356544
+   },
+   {
+    "mint": "2zESMCrZhKcJWAtsVSAWN5jL1tR83oDcAo7BFkejpump",
+    "spaet": true,
+    "t": 1796464552.4686446
+   },
+   {
+    "dauer": 156.31147289276123,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "W716fxAY5GN9uoj9LoTfcmo949naxpJ7YuExYTcpump",
+    "name": "runnret",
+    "sol": 1.341270467999993,
+    "spaet": false,
+    "symbol": "runnret",
+    "t": 1796464565.8004646
    }
   ],
   "uebersicht": 1796463999.6698227
