@@ -710,7 +710,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3164,
+ "laeufe": 3165,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -720,11 +720,6 @@
    1796508550.791313
   ],
   "stunde": [
-   {
-    "mint": "9bKQh9jjHn57uqmx5uGHZFDWGtdCkJGFXJKdU1y8pump",
-    "spaet": true,
-    "t": 1796505574.3178113
-   },
    {
     "mint": "CZ1rV4YsrTUoeMSm8GqRe8dfpPdiqoLDdpsLJsH4pump",
     "spaet": true,
@@ -1021,6 +1016,28 @@
     "spaet": false,
     "symbol": "OTTER",
     "t": 1796509122.197474
+   },
+   {
+    "dauer": 727.2499706745148,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "AzcY3HH7YrrdAYXktH49wiJ4mpasLWdgMttnDL3Zpump",
+    "name": "FullPussyCoins",
+    "sol": 0.175910346,
+    "spaet": false,
+    "symbol": "$Pussy",
+    "t": 1796509367.6616611
+   },
+   {
+    "dauer": 1245.0607829093933,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "E4TE1bCLhBTYPoWQv7noMaUjRFs92cm4Unc38uskXtrA",
+    "name": "OpenAI | Official Team",
+    "sol": 85.26348125000005,
+    "spaet": false,
+    "symbol": "Open AI",
+    "t": 1796509389.6508465
    }
   ],
   "uebersicht": 1796506404.7817943
