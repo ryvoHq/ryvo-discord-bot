@@ -708,49 +708,16 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3074,
+ "laeufe": 3075,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796480832.2055454,
    1796481432.212488,
    1796481732.3277993,
-   1796482332.1565478
+   1796482332.1565478,
+   1796484489.9849303
   ],
   "stunde": [
-   {
-    "dauer": 479.9321632385254,
-    "ersteller_verkauft": true,
-    "kaeufer": 42,
-    "mint": "BnvktnBcLNhRU11k9CVcMquUrDSFYRDivVDEJG3hpump",
-    "name": "URANUS",
-    "sol": 0.11181827900000012,
-    "spaet": false,
-    "symbol": "100000",
-    "t": 1796480646.5371158
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "pQCqZuKz6HWv1wArogaWsVqgEW6KTAkm5KLe1cSpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796480838.7885394
-   },
-   {
-    "dauer": 65.24992370605469,
-    "ersteller_verkauft": false,
-    "kaeufer": 93,
-    "mint": "GzuUeCdTBC3GsqBJgRr6PuLPk7RFmJkaTXuKARotpump",
-    "name": "Quantus",
-    "sol": 85.00662845199999,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796480851.6558237
-   },
    {
     "dauer": 190.454039812088,
     "ersteller_verkauft": false,
@@ -1132,6 +1099,28 @@
     "spaet": false,
     "symbol": "SELL",
     "t": 1796484186.3990712
+   },
+   {
+    "dauer": 374.05470871925354,
+    "ersteller_verkauft": false,
+    "kaeufer": 735,
+    "mint": "Bz7vSKexnfnou3S8YhQy2rTtHatW2th9YsHoLXNEpump",
+    "name": "Stable",
+    "sol": 83.49249348799974,
+    "spaet": false,
+    "symbol": "Stable",
+    "t": 1796484267.538773
+   },
+   {
+    "dauer": 180.8518328666687,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "FfMBMUhCXgQtGDXRK69ovnxEajMTyTHrHeTrKezMpump",
+    "name": "DONT BUY PLS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY ",
+    "t": 1796484488.6469874
    }
   ],
   "uebersicht": 1796483590.619067
