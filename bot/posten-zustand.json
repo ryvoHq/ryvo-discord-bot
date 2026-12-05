@@ -708,23 +708,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3142,
+ "laeufe": 3143,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796501855.0067704
   ],
   "stunde": [
-   {
-    "mint": "AK6vLEkw1x9RHfwCpTXBeofzDX2QoLXfdcTh4SLDaggF",
-    "spaet": true,
-    "t": 1796499483.0413659
-   },
-   {
-    "mint": "QJvag4SMXSYtQbJ5cMQFW1aAZoNpjHytRHmGeHKpump",
-    "spaet": true,
-    "t": 1796499510.722301
-   },
    {
     "dauer": 184.33449506759644,
     "ersteller_verkauft": true,
@@ -1049,6 +1039,33 @@
     "mint": "4vvowa3Ky1QHdqgJF7YtxFJSuSZGjmrUVfVmGQcxpump",
     "spaet": true,
     "t": 1796502898.4095345
+   },
+   {
+    "mint": "FxdiktUbEUAVmTWoBPRZterRwMFicMXsUDmG436Jpump",
+    "spaet": true,
+    "t": 1796503147.7130156
+   },
+   {
+    "dauer": 48.10506534576416,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "55wyeWBjtE2MyobXGedifxfvARSkMYqorgYpaavapump",
+    "name": "UNKN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "UNKN",
+    "t": 1796503263.5031023
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "93Ya6YLFpH7uVcNxrKjGtHHvafNNj2jcxqFcq952pump",
+    "name": "Memestonk",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEMESTONK",
+    "t": 1796503349.783346
    }
   ],
   "uebersicht": 1796502754.5574949
