@@ -696,29 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2949,
+ "laeufe": 2950,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796449063.4652314
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CTQg8yygcRr42QPrPPEr82Nskvixu6n3C5QFwKpcpump",
-    "name": "Quantum Jesus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QESUS",
-    "t": 1796445981.9266496
-   },
-   {
-    "mint": "3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump",
-    "spaet": true,
-    "t": 1796446108.5983431
-   },
    {
     "mint": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
     "spaet": true,
@@ -842,6 +826,22 @@
     "spaet": false,
     "symbol": "Duvepad",
     "t": 1796448982.7111862
+   },
+   {
+    "dauer": 209.4181809425354,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "8vWcRoL9acgXooNK5poNRPEkX9SfYYgGTKg3siJQpump",
+    "name": "Savage Piranha",
+    "sol": 0.08554619700000066,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1796449425.2469106
+   },
+   {
+    "mint": "2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump",
+    "spaet": true,
+    "t": 1796449670.559493
    }
   ],
   "uebersicht": 1796448163.3379521
