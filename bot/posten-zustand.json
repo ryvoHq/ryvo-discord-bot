@@ -708,25 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3063,
+ "laeufe": 3064,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796478078.2688408,
-   1796480832.2055454
+   1796480832.2055454,
+   1796481432.212488
   ],
   "stunde": [
-   {
-    "dauer": 143.557208776474,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "HErTH13fA5KbiRv5c33VbwoA2ntCwDM4FnSCkVzPpump",
-    "name": "Bulldog",
-    "sol": 0.3457636260000002,
-    "spaet": false,
-    "symbol": "bulldog",
-    "t": 1796477543.5879498
-   },
    {
     "dauer": 619.6470620632172,
     "ersteller_verkauft": false,
@@ -916,6 +906,17 @@
     "mint": "2826mLD8xHtr5zfn5rgiqegt1BiEpxpedSZ5zXeepump",
     "spaet": true,
     "t": 1796481129.810481
+   },
+   {
+    "dauer": 305.86403369903564,
+    "ersteller_verkauft": false,
+    "kaeufer": 880,
+    "mint": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+    "name": "Infinite Royale",
+    "sol": 86.02101129599971,
+    "spaet": false,
+    "symbol": "IR",
+    "t": 1796481201.5826573
    }
   ],
   "uebersicht": 1796479578.2500768
