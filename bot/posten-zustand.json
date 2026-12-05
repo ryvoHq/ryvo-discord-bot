@@ -696,58 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2937,
+ "laeufe": 2938,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796442685.5880375,
    1796444825.3030913
   ],
   "stunde": [
-   {
-    "dauer": 908.9420065879822,
-    "ersteller_verkauft": true,
-    "kaeufer": 412,
-    "mint": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
-    "name": "Quantara",
-    "sol": 82.13615697599977,
-    "spaet": false,
-    "symbol": "QNTA",
-    "t": 1796442614.946854
-   },
-   {
-    "dauer": 131.7960181236267,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "DTrpgYzJqwTzLYLSatcWSiVZ4SHzLv45MTDpkJdGpump",
-    "name": "XMAS BITCOIN",
-    "sol": 0.8670024769999997,
-    "spaet": false,
-    "symbol": "xmasBC",
-    "t": 1796442623.5139282
-   },
-   {
-    "dauer": 338.71684193611145,
-    "ersteller_verkauft": false,
-    "kaeufer": 452,
-    "mint": "2v1bRNScY3ykYGGN2xhGh4rN3JQi2AM5LRDun3W9pump",
-    "name": "100",
-    "sol": 85.21189661399983,
-    "spaet": false,
-    "symbol": "100",
-    "t": 1796442650.6257765
-   },
-   {
-    "dauer": 454.2733106613159,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "28UhFTRu9HCdZSZqokyRUqjusndzVqotoJLGJd89pump",
-    "name": "Quantum Coin",
-    "sol": 0.10764320700000209,
-    "spaet": false,
-    "symbol": "QCOIN",
-    "t": 1796442661.2498016
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -925,6 +880,11 @@
     "spaet": false,
     "symbol": "QESUS",
     "t": 1796445981.9266496
+   },
+   {
+    "mint": "3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump",
+    "spaet": true,
+    "t": 1796446108.5983431
    }
   ],
   "uebersicht": 1796444525.4450312
