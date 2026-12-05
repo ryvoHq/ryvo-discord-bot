@@ -689,41 +689,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2917,
+ "laeufe": 2918,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796437238.127762,
    1796437538.2550173,
    1796438737.9369113
   ],
   "stunde": [
-   {
-    "mint": "G1VY42iP3PFP6CKTvcRTy5EFkNhLqSDwLcJuuNQRpump",
-    "spaet": true,
-    "t": 1796437064.6813335
-   },
-   {
-    "mint": "5Dq7hcoFSmptc9nqr2PcGqyrefawUUgeaRqeFzcwpump",
-    "spaet": true,
-    "t": 1796437183.938123
-   },
-   {
-    "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
-    "spaet": true,
-    "t": 1796437214.2789576
-   },
-   {
-    "dauer": 248.72977900505066,
-    "ersteller_verkauft": false,
-    "kaeufer": 370,
-    "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
-    "name": "brohowtheFUCKDOBITCOINSWORK",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "bro",
-    "t": 1796437232.5796416
-   },
    {
     "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
     "spaet": true,
@@ -1143,9 +1116,20 @@
     "spaet": false,
     "symbol": "PQSB",
     "t": 1796440407.5880206
+   },
+   {
+    "dauer": 117.4498085975647,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8RCHZptYTx5ygzfGwgpQJXaGSveQUahm6KyAJE9wpump",
+    "name": "The Chosen",
+    "sol": 0.153883894,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796440870.3241947
    }
   ],
-  "uebersicht": 1796436583.6115346
+  "uebersicht": 1796440885.820323
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
