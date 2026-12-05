@@ -697,22 +697,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3039,
+ "laeufe": 3040,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796474732.5016675
+  ],
   "stunde": [
-   {
-    "dauer": 337.03829646110535,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "HuaKFDm3Ei8FVuqJobfPWmTiUhFzSuoHpxppEYszpump",
-    "name": "Altcoin",
-    "sol": 1.068086615000005,
-    "spaet": false,
-    "symbol": "ALT",
-    "t": 1796470957.4349701
-   },
    {
     "dauer": 63.34891104698181,
     "ersteller_verkauft": false,
@@ -810,6 +801,55 @@
     "spaet": false,
     "symbol": "Sitoshi",
     "t": 1796473731.1427069
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GRyGCERwfvvCNNjgGhpETMNpaYwymj5GGynxmtepump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796474632.5944293
+   },
+   {
+    "mint": "CfRYofFLWaVwVB6BKtCS5966uxBGvWGcuT7w6aYqpump",
+    "spaet": true,
+    "t": 1796474638.8380136
+   },
+   {
+    "dauer": 781.9279382228851,
+    "ersteller_verkauft": true,
+    "kaeufer": 884,
+    "mint": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
+    "name": "Never Kill Yourself",
+    "sol": 85.04541823899991,
+    "spaet": false,
+    "symbol": "988",
+    "t": 1796474716.635511
+   },
+   {
+    "dauer": 179.2572615146637,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump",
+    "name": "end of crypto",
+    "sol": 1.585092451,
+    "spaet": false,
+    "symbol": "satoshi",
+    "t": 1796474717.8644645
+   },
+   {
+    "dauer": 167.22235751152039,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "8ceunHgjkUpsUFEEgZCTo1DbGMFfFnsD5z6AkxNZpump",
+    "name": "Sitoshi",
+    "sol": 85.00535907499997,
+    "spaet": false,
+    "symbol": "Sitoshi",
+    "t": 1796474730.265749
    }
   ],
   "uebersicht": 1796472293.0237045
