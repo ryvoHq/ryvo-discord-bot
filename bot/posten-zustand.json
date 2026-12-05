@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3000,
+ "laeufe": 3001,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -704,33 +704,6 @@
    1796461247.0074756
   ],
   "stunde": [
-   {
-    "dauer": 192.4757821559906,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "GyNXpZPS9RqEMUpfKn3MNQDT6MMGdmkgdUGmwa4Npump",
-    "name": "Rizz Claus",
-    "sol": 0.11989763999999943,
-    "spaet": false,
-    "symbol": "RIZZCLAUS",
-    "t": 1796460145.817999
-   },
-   {
-    "dauer": 1398.6063945293427,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "AXSAjXbWLxkDrU8zD3qfPMYwBX1wvvtp1FvuGLYRpump",
-    "name": "Stewie",
-    "sol": 0.5823595299999996,
-    "spaet": false,
-    "symbol": "Stewie",
-    "t": 1796460229.5633426
-   },
-   {
-    "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
-    "spaet": true,
-    "t": 1796460232.6171086
-   },
    {
     "dauer": 1585.4126749038696,
     "ersteller_verkauft": false,
@@ -893,9 +866,20 @@
     "spaet": false,
     "symbol": "NO",
     "t": 1796463433.4902673
+   },
+   {
+    "dauer": 170.9113528728485,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "6nvxJkedCCDWqjejNCALEojpuB6q8q1U9iQxBPhnpump",
+    "name": "Alien Shiba Inux",
+    "sol": 5.433429698000001,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1796463788.9356544
    }
   ],
-  "uebersicht": 1796460148.0097852
+  "uebersicht": 1796463999.6698227
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
