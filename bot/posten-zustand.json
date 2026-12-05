@@ -696,33 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3011,
+ "laeufe": 3012,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796467076.8011923
+  ],
   "stunde": [
-   {
-    "dauer": 24.843462467193604,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "EVbZnXverehybRyVbYskiKp3f3QEEjorQn1SrK9xpump",
-    "name": "Mumu the Bear",
-    "sol": 85.00535907499999,
-    "spaet": false,
-    "symbol": "MUBEAR",
-    "t": 1796463349.2794232
-   },
-   {
-    "dauer": 149.65589809417725,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "Abju45fsywQ9WgbBewWb3BHGKJ9YPKtutT1Jzb5Ppump",
-    "name": "No Freeze",
-    "sol": 85.00535910500001,
-    "spaet": false,
-    "symbol": "NO",
-    "t": 1796463433.4902673
-   },
    {
     "dauer": 170.9113528728485,
     "ersteller_verkauft": false,
@@ -902,6 +882,28 @@
     "mint": "GdESc1SJVNo7Kip7GFpvVH3z75YqnnheFWR3nFtBpump",
     "spaet": true,
     "t": 1796466729.470985
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "P6Z69PFrZp4aEQoNqPk2aKqJL3b1TKB4HewrnGspump",
+    "name": "Quantum Aura",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QAURA",
+    "t": 1796466881.754437
+   },
+   {
+    "dauer": 350.83453464508057,
+    "ersteller_verkauft": false,
+    "kaeufer": 326,
+    "mint": "7RFTwEe9hDHesMjv2SdR5eiXgDMwDcd2bbxBaZUH3ux6",
+    "name": "PATOSHI COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PATOSHI",
+    "t": 1796466938.8320036
    }
   ],
   "uebersicht": 1796463999.6698227
