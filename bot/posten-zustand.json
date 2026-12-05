@@ -697,29 +697,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3049,
+ "laeufe": 3050,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796474732.5016675
   ],
   "stunde": [
-   {
-    "mint": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
-    "spaet": true,
-    "t": 1796473696.0465727
-   },
-   {
-    "dauer": 80.43625473976135,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "3sGrzMAckQupU29h4bYtLN4XdE18WNW4DhrA3ALWpump",
-    "name": "Sitoshi",
-    "sol": 85.005359074,
-    "spaet": false,
-    "symbol": "Sitoshi",
-    "t": 1796473731.1427069
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -838,6 +822,17 @@
     "mint": "3rYiGK4wi5uMbiuHBPDyrPc6NWWvG5ggfSMewwshpump",
     "spaet": true,
     "t": 1796477150.9510503
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2SDTGXH3dZ84EBDVcr9n8XYP3Ck378RoETCTH5i4pump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796477187.6898541
    }
   ],
   "uebersicht": 1796475932.2989147
