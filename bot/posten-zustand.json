@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3067,
+ "laeufe": 3068,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -718,11 +718,6 @@
    1796482332.1565478
   ],
   "stunde": [
-   {
-    "mint": "5Ch87M6YEcreER91Cm82EnvYR8SzQMY6JmhnKVY2pump",
-    "spaet": true,
-    "t": 1796478894.9785707
-   },
    {
     "dauer": 146.16109418869019,
     "ersteller_verkauft": false,
@@ -979,6 +974,33 @@
     "spaet": false,
     "symbol": "$cattack",
     "t": 1796482240.2516615
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ACJ7CMq4VdEMizikocBMVsxk48p6PZTarTszqs4npump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796482393.4130578
+   },
+   {
+    "mint": "CncFJJHah63LdxV9PcmBgFVf4M3W5eWLeAB7dYubpump",
+    "spaet": true,
+    "t": 1796482493.2650983
+   },
+   {
+    "dauer": 209.82845520973206,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "6E89SwoEkWybyZzuiA9LX4jHqBUxzoLsYSRUiKM8pump",
+    "name": "Gate ",
+    "sol": 1.3012319550000002,
+    "spaet": false,
+    "symbol": "Gate",
+    "t": 1796482619.2891715
    }
   ],
   "uebersicht": 1796479578.2500768
