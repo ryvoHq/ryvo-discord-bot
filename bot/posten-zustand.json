@@ -689,34 +689,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2902,
+ "laeufe": 2903,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796434783.7316988
+   1796434783.7316988,
+   1796436883.5381637
   ],
   "stunde": [
-   {
-    "mint": "EmwA5JmLhRvzPf3uWrWosziMe7ZiRSz2CvYuTMHcpump",
-    "spaet": true,
-    "t": 1796433098.7476552
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
-    "name": "Quantum Panic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1796433173.2463808
-   },
-   {
-    "mint": "Gn3uwCwpxWzYZEFm7UMGfHJMzXo2mZQpf73EP6Vopump",
-    "spaet": true,
-    "t": 1796433227.0942967
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1246,25 +1226,89 @@
     "mint": "DvpPYtRwFhYtJAJawNb7RPosjbRkFgL2Vzpe3oULpump",
     "spaet": true,
     "t": 1796436579.5375512
+   },
+   {
+    "mint": "2U2wVpcQGyM7E3TxWroUhenAE1JZxmMw8vpgzW3Dpump",
+    "spaet": true,
+    "t": 1796436605.4769397
+   },
+   {
+    "mint": "9baa3nYiHLGty3VsCArddZyEha5RPHc2URbF1GBmpump",
+    "spaet": true,
+    "t": 1796436633.1608539
+   },
+   {
+    "dauer": 598.3019280433655,
+    "ersteller_verkauft": false,
+    "kaeufer": 541,
+    "mint": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+    "name": "Post Quantum Grok",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PQG",
+    "t": 1796436649.8999722
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8t6QcsCfoC3kg7ydep9uHLwMU6x76hAdnTBhVHygpump",
+    "name": "QRL",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796436654.6022177
+   },
+   {
+    "dauer": 587.0453112125397,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "4SkceKk75ey7J3HgLCNaT2MLr9FUYDCzFyNemxecpump",
+    "name": "PIKA COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PICA COIN",
+    "t": 1796436673.0156765
+   },
+   {
+    "mint": "8R6HLd8rcJLuxK2SGURUUhPDybrXWbsfsxyRdnbSpump",
+    "spaet": true,
+    "t": 1796436677.1456609
+   },
+   {
+    "mint": "C2iR9UvBu7Ps9ny93U6x8srVeufMGpB2UbGDiMh6pump",
+    "spaet": true,
+    "t": 1796436755.4848945
+   },
+   {
+    "dauer": 517.3320372104645,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "H5EZAKnSXkiN8VwtkmnjCc3QVG4nMJY4CUctvNutpump",
+    "name": "Homer³",
+    "sol": 85.00535908899997,
+    "spaet": false,
+    "symbol": "Homer³",
+    "t": 1796436854.1126258
    }
   ],
   "uebersicht": 1796436583.6115346
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1796424393.6692154,
+  "BTC": 1796436886.2294037,
   "DOGE": 1796424691.6215265,
-  "ETH": 1796424393.6692154,
+  "ETH": 1796436886.2294037,
   "FARTCOIN": 1796424691.6215265,
   "HYPE": 1796424691.6215265,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
-  "SOL": 1796424393.6692154,
+  "SOL": 1796436886.2294037,
   "SPX": 1796424393.6692154,
   "TRUMP": 1796424691.6215265,
   "WIF": 1796424691.6215265,
-  "XRP": 1796424393.6692154,
+  "XRP": 1796436886.2294037,
   "kBONK": 1796424691.6215265,
   "kPEPE": 1796424393.6692154,
   "kSHIB": 1796424691.6215265,
