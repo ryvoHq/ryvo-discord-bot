@@ -696,12 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2966,
+ "laeufe": 2967,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796452762.2664223,
-   1796453661.5673199
+   1796453661.5673199,
+   1796454562.519514
   ],
   "stunde": [
    {
@@ -932,6 +933,65 @@
     "spaet": false,
     "symbol": "Woundcoin",
     "t": 1796454123.774987
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cZP2ZHFRPWafthxG7W6R1Z9wot4SJDTof9J9D8Lpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796454264.1477995
+   },
+   {
+    "dauer": 281.9537365436554,
+    "ersteller_verkauft": false,
+    "kaeufer": 347,
+    "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
+    "name": "P=3N15",
+    "sol": 89.43204712799992,
+    "spaet": false,
+    "symbol": "P=3N15",
+    "t": 1796454286.9147196
+   },
+   {
+    "mint": "ErTxoCCNwnmNJTiw1631ATAXruYRer7BLJF7scfjpump",
+    "spaet": true,
+    "t": 1796454364.169083
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "co82PcwTKFs1e2x6urt4vS2zZSToC2GtqB5JMidpump",
+    "name": "Quantum Panic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1796454369.2848628
+   },
+   {
+    "dauer": 6.27898645401001,
+    "ersteller_verkauft": false,
+    "kaeufer": 68,
+    "mint": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+    "name": "D33P",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "D33P",
+    "t": 1796454403.1941519
+   },
+   {
+    "mint": "EJUXdVp81avZw7LbzEwUHNAog7pprx8rZk83mvsRpump",
+    "spaet": true,
+    "t": 1796454444.3915238
+   },
+   {
+    "mint": "5iTa6E2vk99R6istRmgWkKkkM36SQygaiTaWKihPpump",
+    "spaet": true,
+    "t": 1796454520.6090813
    }
   ],
   "uebersicht": 1796451814.5612073
