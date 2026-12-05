@@ -696,27 +696,11 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3029,
+ "laeufe": 3030,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "EqzoFxiTbHQKVVcSCduQca3GPdMbGNeUhsmcXLAFpump",
-    "spaet": true,
-    "t": 1796468255.521916
-   },
-   {
-    "dauer": 388.91365480422974,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "3wuTzA3jFiDP7gEWXyrVK435DU1DYbh4S2BL5AXupump",
-    "name": "Fck BTC",
-    "sol": 1.5696496190000018,
-    "spaet": false,
-    "symbol": "$FBTC",
-    "t": 1796468316.722288
-   },
    {
     "dauer": 177.90034556388855,
     "ersteller_verkauft": false,
@@ -893,6 +877,28 @@
     "spaet": false,
     "symbol": "ALT",
     "t": 1796470957.4349701
+   },
+   {
+    "dauer": 63.34891104698181,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "8zg387gDCeiJXC3BGCbw1cpehHZkHx1afVRWy2d8pump",
+    "name": "Quantum Money",
+    "sol": 85.00535906799999,
+    "spaet": false,
+    "symbol": "QMONEY",
+    "t": 1796471752.7508707
+   },
+   {
+    "dauer": 97.46825885772705,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "7uYLgW6bYYMM3AEn7UDKMhSzCP3pxBKKGF9Di8pLpump",
+    "name": "CHEATER",
+    "sol": 0.15396662400000016,
+    "spaet": false,
+    "symbol": "CHEATED",
+    "t": 1796471758.9314642
    }
   ],
   "uebersicht": 1796468616.359196
