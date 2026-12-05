@@ -708,18 +708,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3058,
+ "laeufe": 3059,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796478078.2688408
   ],
   "stunde": [
-   {
-    "mint": "ArvBSJgPwqbCZE3x9UyFyMw8zi1Pgi4KhwdSF38bpump",
-    "spaet": true,
-    "t": 1796476298.691744
-   },
    {
     "dauer": 63.84919357299805,
     "ersteller_verkauft": false,
@@ -865,6 +860,17 @@
     "spaet": false,
     "symbol": "QUANTONK",
     "t": 1796479226.139837
+   },
+   {
+    "dauer": 28.106730937957764,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "9YUkyMSiR6KLoJyXLA5DmvwjwxmDofS45wdHRkzjpump",
+    "name": "Hopecoin",
+    "sol": 85.00535906300001,
+    "spaet": false,
+    "symbol": "HOPE",
+    "t": 1796479926.286166
    }
   ],
   "uebersicht": 1796479578.2500768
