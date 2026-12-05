@@ -697,63 +697,13 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3052,
+ "laeufe": 3053,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796474732.5016675,
    1796478078.2688408
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GRyGCERwfvvCNNjgGhpETMNpaYwymj5GGynxmtepump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1796474632.5944293
-   },
-   {
-    "mint": "CfRYofFLWaVwVB6BKtCS5966uxBGvWGcuT7w6aYqpump",
-    "spaet": true,
-    "t": 1796474638.8380136
-   },
-   {
-    "dauer": 781.9279382228851,
-    "ersteller_verkauft": true,
-    "kaeufer": 884,
-    "mint": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
-    "name": "Never Kill Yourself",
-    "sol": 85.04541823899991,
-    "spaet": false,
-    "symbol": "988",
-    "t": 1796474716.635511
-   },
-   {
-    "dauer": 179.2572615146637,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump",
-    "name": "end of crypto",
-    "sol": 1.585092451,
-    "spaet": false,
-    "symbol": "satoshi",
-    "t": 1796474717.8644645
-   },
-   {
-    "dauer": 167.22235751152039,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "8ceunHgjkUpsUFEEgZCTo1DbGMFfFnsD5z6AkxNZpump",
-    "name": "Sitoshi",
-    "sol": 85.00535907499997,
-    "spaet": false,
-    "symbol": "Sitoshi",
-    "t": 1796474730.265749
-   },
    {
     "dauer": 742.5515553951263,
     "ersteller_verkauft": false,
@@ -877,13 +827,24 @@
     "mint": "DB7tYqfvCE6q3NmmJi3YqAtxxA2zTY5hsV4xHyhJpump",
     "spaet": true,
     "t": 1796477981.9391475
+   },
+   {
+    "dauer": 567.1790733337402,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "unHx8ETHgNuAh6sn9fDUFxXsPJS5wwhcqxUuG1Jpump",
+    "name": "Doomed Rocket",
+    "sol": 0.11459352000000007,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1796478212.4497392
    }
   ],
   "uebersicht": 1796475932.2989147
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1796466778.3095667,
+  "BTC": 1796478379.8448172,
   "DOGE": 1796424691.6215265,
   "ETH": 1796473491.2156763,
   "FARTCOIN": 1796424691.6215265,
