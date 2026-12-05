@@ -689,24 +689,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2893,
+ "laeufe": 2894,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796432346.844351
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MnGMMtxZBhwJN8baV3JEghGHDmYWbtxqhC25V5wpump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796430536.5552576
-   },
    {
     "dauer": 122.37084197998047,
     "ersteller_verkauft": true,
@@ -1132,6 +1121,16 @@
     "spaet": false,
     "symbol": "TLOBSTER",
     "t": 1796433814.8085327
+   },
+   {
+    "mint": "28UFmaMtD3kn3H7Pej5BZqxkG3BBQ2s7W4GcMAVTpump",
+    "spaet": true,
+    "t": 1796433912.853962
+   },
+   {
+    "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+    "spaet": true,
+    "t": 1796433946.4153554
    }
   ],
   "uebersicht": 1796432946.7724016
