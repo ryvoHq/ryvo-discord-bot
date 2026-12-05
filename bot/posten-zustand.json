@@ -689,34 +689,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2901,
+ "laeufe": 2902,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796434783.7316988
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "e9xbUBrcLVwd9DK4yeM6wz32SQRL3SgYXuGVFhgpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796432705.7061675
-   },
-   {
-    "mint": "3iEgj9DaGUs1Qhh5QCDsEEXUNooYjLieSi5sbWDtpump",
-    "spaet": true,
-    "t": 1796432863.5315437
-   },
-   {
-    "mint": "79vkZ2Bb1neuBTfNtWDnxC3VuA6PQ22UGH8HFfXBpump",
-    "spaet": true,
-    "t": 1796432979.4068124
-   },
    {
     "mint": "EmwA5JmLhRvzPf3uWrWosziMe7ZiRSz2CvYuTMHcpump",
     "spaet": true,
@@ -1201,9 +1180,75 @@
     "mint": "491FFTVUdsr6iXUQwCbcr6Sqk3zVdmLdEhWjHD2Jpump",
     "spaet": true,
     "t": 1796436278.1598396
+   },
+   {
+    "mint": "jKEKWjiTVJHa3Vki7HtcQMJP2Sk4EVMxam8fdZupump",
+    "spaet": true,
+    "t": 1796436299.5819016
+   },
+   {
+    "mint": "6JnAT3THcniz1Lmho76LjVLjZ6fshFRv6oMmQ98mpump",
+    "spaet": true,
+    "t": 1796436330.4958854
+   },
+   {
+    "mint": "6pySDPfLPxpoZwyNWThgehECcFYPdKprx2BSFCFbpump",
+    "spaet": true,
+    "t": 1796436357.0624316
+   },
+   {
+    "mint": "9qErk8MpsQmqqU1iUbJ1jVDpCmmYUunGfu4Goop7pump",
+    "spaet": true,
+    "t": 1796436382.8759632
+   },
+   {
+    "mint": "GEG9Tr2P9XkCujkWuoEvZNnkfWrzfpevboRZTtyspump",
+    "spaet": true,
+    "t": 1796436384.3713124
+   },
+   {
+    "mint": "FKkgk2CbDdm3f5CmA9qWnWgvSpwNkDPZka7xDuQSpump",
+    "spaet": true,
+    "t": 1796436431.3547847
+   },
+   {
+    "mint": "A9ZQMWJsbbtskvJLw37CGEPwR5xfZKHWphYy7Y3tpump",
+    "spaet": true,
+    "t": 1796436446.0131166
+   },
+   {
+    "dauer": 641.7561526298523,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "3bvNgjymTUnEeQjTv8nkT7PBSmbGZfyaqN1GjEJMpump",
+    "name": "JACKSPARROW",
+    "sol": 0.05173591199999987,
+    "spaet": false,
+    "symbol": "JACK",
+    "t": 1796436459.6737223
+   },
+   {
+    "mint": "5EBuRmK6qHphKiC3HsdE1rGCoRY5omc33XXc2anepump",
+    "spaet": true,
+    "t": 1796436464.2140129
+   },
+   {
+    "mint": "FFtPyBo56i5s6Qz3d2MaxWFs97wif9W82qTdziycpump",
+    "spaet": true,
+    "t": 1796436486.0232267
+   },
+   {
+    "mint": "5Yd3PMy2zL9oHmwScCx3M5cdA2bkG7KKTwcGRkhopump",
+    "spaet": true,
+    "t": 1796436545.2372813
+   },
+   {
+    "mint": "DvpPYtRwFhYtJAJawNb7RPosjbRkFgL2Vzpe3oULpump",
+    "spaet": true,
+    "t": 1796436579.5375512
    }
   ],
-  "uebersicht": 1796432946.7724016
+  "uebersicht": 1796436583.6115346
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
