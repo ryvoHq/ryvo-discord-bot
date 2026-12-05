@@ -696,36 +696,16 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2990,
+ "laeufe": 2991,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796458204.4526143,
    1796459746.7288904,
-   1796460946.8340654
+   1796460946.8340654,
+   1796461247.0074756
   ],
   "stunde": [
-   {
-    "mint": "F8Y8dsK1RF72PK45v4i6343tPPAnX2LXkdeqa3Ripump",
-    "spaet": true,
-    "t": 1796457403.454917
-   },
-   {
-    "dauer": 131.19673991203308,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "CGvAYgLVfvyDxqBDub11YJ8bkkgni8UzspQTeH5xpump",
-    "name": "Quantum Cocaine",
-    "sol": 1.1291310439999998,
-    "spaet": false,
-    "symbol": "QOKE",
-    "t": 1796457500.0068796
-   },
-   {
-    "mint": "DeEZKMBcmfeKPTqrqPH7gUEJo7taeQithL17AJuQwmas",
-    "spaet": true,
-    "t": 1796457542.8384318
-   },
    {
     "dauer": 151.9298961162567,
     "ersteller_verkauft": true,
@@ -899,6 +879,39 @@
     "spaet": false,
     "symbol": "SPIDERRAT",
     "t": 1796460929.1218746
+   },
+   {
+    "dauer": 7.2714927196502686,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BccnasmH1YAFFh7euNAJztPxBQiwrvwjFRsca2yppump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796461097.5522213
+   },
+   {
+    "dauer": 736.0004842281342,
+    "ersteller_verkauft": false,
+    "kaeufer": 284,
+    "mint": "qBzAE3ncMLtdZDB57G4716fdgY65hB2PYXdqMS2pump",
+    "name": "Freeze",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FREEZE",
+    "t": 1796461149.7252038
+   },
+   {
+    "dauer": 88.88234329223633,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "5yLhyNryVoFk29bxNE9FWVi8gTCUS4tQWEyk4pPxpump",
+    "name": "Haaland Hair",
+    "sol": 0.7355245329999999,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1796461238.9978726
    }
   ],
   "uebersicht": 1796460148.0097852
