@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2897,
+ "laeufe": 2898,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -697,33 +697,6 @@
    1796434783.7316988
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JX4E4fd4xtmrjAvv6XMrMEoiGftqfwhXL2A2vM8pump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1796431680.5459151
-   },
-   {
-    "mint": "DDAcBxmiwvCmUsYESjyx7Rxz5HmaFT1PDjkVt76qpump",
-    "spaet": true,
-    "t": 1796431697.49878
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "14oEGHsHZgQpEqy36zrLbridecMDixdBtRUhSQU4pump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1796431781.4971461
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1063,6 +1036,54 @@
     "spaet": false,
     "symbol": "neet",
     "t": 1796434977.0586777
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ZEcyqgNpfWEv8uvP5UPqddA7yKbva5dkMYcE4cCpump",
+    "name": "QRL",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796435193.077665
+   },
+   {
+    "mint": "C6rUeMtV9ajEzteEUoaE8YJYhDFuDJeb8hmXyiZJpump",
+    "spaet": true,
+    "t": 1796435229.4532533
+   },
+   {
+    "dauer": 63.371877908706665,
+    "ersteller_verkauft": false,
+    "kaeufer": 399,
+    "mint": "6LgYBcxGsNWQAXX1m7CL5ZZYFsmK8z1BRUcM1cefpump",
+    "name": "Safecoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SAFE",
+    "t": 1796435234.4893813
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "zMJZ1k131H1Gx3f9wpFtHueQ9tJzxHtoNXxwgxXpump",
+    "name": "Quantus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796435305.3119376
+   },
+   {
+    "mint": "Dt57Mq8QMRXawBjaUiRNXh8GfmHRsMen5Td4fR3xpump",
+    "spaet": true,
+    "t": 1796435325.8807874
+   },
+   {
+    "mint": "Ee8CGN7TxZAQnVboYfCBYLvQbQJ2WK5fvJJL1qRBpump",
+    "spaet": true,
+    "t": 1796435352.8138485
    }
   ],
   "uebersicht": 1796432946.7724016
