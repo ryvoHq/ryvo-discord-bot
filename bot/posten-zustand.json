@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2983,
+ "laeufe": 2984,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -906,6 +906,33 @@
     "spaet": false,
     "symbol": "curlnut",
     "t": 1796458538.1886246
+   },
+   {
+    "mint": "Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump",
+    "spaet": true,
+    "t": 1796458929.7319863
+   },
+   {
+    "dauer": 198.61356949806213,
+    "ersteller_verkauft": true,
+    "kaeufer": 132,
+    "mint": "27u7HjLbQghhUeXzEHEo8bAoRSyJV5T4mAVKx1Ftpump",
+    "name": "Warren Currency",
+    "sol": 85.00535929400002,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796458995.0960922
+   },
+   {
+    "dauer": 231.17940378189087,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "AzEXLumTxPpBXZCVxQW8NjH3eh8Kr7tTk9tnantxpump",
+    "name": "Cash Paws",
+    "sol": 85.005359082,
+    "spaet": false,
+    "symbol": "PAWS",
+    "t": 1796459031.8857064
    }
   ],
   "uebersicht": 1796456403.9559937
