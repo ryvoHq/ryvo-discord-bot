@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3135,
+ "laeufe": 3136,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -716,17 +716,6 @@
    1796499113.8986073
   ],
   "stunde": [
-   {
-    "dauer": 189.51189541816711,
-    "ersteller_verkauft": true,
-    "kaeufer": 225,
-    "mint": "GkenHkc2E67jKUg9rokZCmaL2DG6jFFZDabY4Jpqpump",
-    "name": "P=3N15",
-    "sol": 84.83811970000005,
-    "spaet": false,
-    "symbol": "P=3N15",
-    "t": 1796497523.076306
-   },
    {
     "mint": "5ocCqosFzrPSks5gcVNXxNUvsrRB4EJg5pbTrG9Apump",
     "spaet": true,
@@ -1018,6 +1007,49 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796500857.7572525
+   },
+   {
+    "mint": "bWGv3zLhwsoz7EK892gAjtkc1xXTVRp7CLAHDTzpump",
+    "spaet": true,
+    "t": 1796500966.0188518
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+    "name": "Quantum X Money",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QXM",
+    "t": 1796501158.6567838
+   },
+   {
+    "dauer": 129.79852151870728,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "8MUJhwkeXZ5raZ89BnLAZ1tfZPYsLyPYJLxwJBypump",
+    "name": "Trump Arch Blocked",
+    "sol": 84.97306286,
+    "spaet": false,
+    "symbol": "Trump Arch",
+    "t": 1796501160.993935
+   },
+   {
+    "dauer": 164.0346863269806,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "E5dMQxS5ppnhD9aHzo1XA2sWHNFJu8vW4ooEVafwpump",
+    "name": "STENKS",
+    "sol": 6.636779989999999,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796501198.6823735
+   },
+   {
+    "mint": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+    "spaet": true,
+    "t": 1796501240.2895195
    }
   ],
   "uebersicht": 1796499113.8986073
