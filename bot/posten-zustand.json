@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2930,
+ "laeufe": 2931,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,17 +699,6 @@
    1796442685.5880375
   ],
   "stunde": [
-   {
-    "dauer": 117.4498085975647,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "8RCHZptYTx5ygzfGwgpQJXaGSveQUahm6KyAJE9wpump",
-    "name": "The Chosen",
-    "sol": 0.153883894,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1796440870.3241947
-   },
    {
     "dauer": 836.9414412975311,
     "ersteller_verkauft": false,
@@ -980,9 +969,53 @@
     "spaet": false,
     "symbol": "$CAT",
     "t": 1796444166.3629537
+   },
+   {
+    "dauer": 197.40003442764282,
+    "ersteller_verkauft": false,
+    "kaeufer": 414,
+    "mint": "DMJv8awhYFE8HtofGBCvDHycMBHsa9EboQod8uPgpump",
+    "name": "XBT",
+    "sol": 88.27066782399976,
+    "spaet": false,
+    "symbol": "XBT",
+    "t": 1796444350.635258
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "boC5z2XewyXaeX59PLZ4pqzqNbjvEzKCAn1WNYQpump",
+    "name": "Quantum Bro",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QBRO",
+    "t": 1796444380.852493
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YcN4voazowTcwGAXz6WkGFx2azkV2fjKdFDLxF8pump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796444480.6364992
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VVhqQYVF7phS6mKa14P7KernLXXRwbMJKyDPJAppump",
+    "name": "UOX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1796444496.9756386
    }
   ],
-  "uebersicht": 1796440885.820323
+  "uebersicht": 1796444525.4450312
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
