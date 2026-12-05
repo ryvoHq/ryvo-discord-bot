@@ -696,24 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2941,
+ "laeufe": 2942,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796444825.3030913
   ],
   "stunde": [
-   {
-    "dauer": 73.83089327812195,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "F6NE9yr9KSMEdByMaehCMezUZDNpxQvRuKoGTbggpump",
-    "name": "GRINCH",
-    "sol": 0.8675532409999999,
-    "spaet": false,
-    "symbol": "G-COIN",
-    "t": 1796443702.621926
-   },
    {
     "mint": "8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump",
     "spaet": true,
@@ -853,6 +842,44 @@
     "mint": "CjtxwwMPhtd4BWrcMUDHS4tGPDwoeqRCKXkth3tApump",
     "spaet": true,
     "t": 1796446697.7821763
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4RSV5cUCemxy3CiSHdpB7oYM2fuJFfzS3UZVpQx3pump",
+    "name": "Quantum Jesus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QESUS",
+    "t": 1796447290.3113508
+   },
+   {
+    "dauer": 350.82668352127075,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "8ihhDg5ecyMCWD4BfFTYXbVvCbydHTVDenSakzpFpump",
+    "name": "DERPCAT",
+    "sol": 0.05797325800000004,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796447292.67707
+   },
+   {
+    "mint": "28QX7Tn4zTKYFu3syUZEanLTT66T5PXwRKGxtXhapump",
+    "spaet": true,
+    "t": 1796447357.480513
+   },
+   {
+    "dauer": 162.97472596168518,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+    "name": "quanTerm",
+    "sol": 85.15825294099977,
+    "spaet": false,
+    "symbol": "QTERM",
+    "t": 1796447495.4514992
    }
   ],
   "uebersicht": 1796444525.4450312
