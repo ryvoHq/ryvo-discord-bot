@@ -689,54 +689,15 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2932,
+ "laeufe": 2933,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796441485.824588,
    1796442085.7793882,
    1796442685.5880375,
    1796444825.3030913
   ],
   "stunde": [
-   {
-    "dauer": 489.2657699584961,
-    "ersteller_verkauft": false,
-    "kaeufer": 509,
-    "mint": "AiVC6MucBxdAP9pYmQSFwD8iHH8eRCGBqKxvHzyfKj4v",
-    "name": "FUNCOIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FUN",
-    "t": 1796441311.664725
-   },
-   {
-    "dauer": 8.877776384353638,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
-    "name": "Practical Quantum Safe Bitcoin",
-    "sol": 85.00535906600001,
-    "spaet": false,
-    "symbol": "PQSB",
-    "t": 1796441356.513399
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "56Skxa6nAFyMLors3LF7biqfacnZh7CdisYM7dm5pump",
-    "name": "Quantum Resistant Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QBTC",
-    "t": 1796441422.4301112
-   },
-   {
-    "mint": "9Hkccwc9HjoyGYAQQz7m9AorXxLMoQKS5dmLFcw6pump",
-    "spaet": true,
-    "t": 1796441466.1597793
-   },
    {
     "dauer": 133.44410872459412,
     "ersteller_verkauft": true,
@@ -1002,6 +963,11 @@
     "spaet": false,
     "symbol": "STS",
     "t": 1796444803.5195425
+   },
+   {
+    "mint": "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e",
+    "spaet": true,
+    "t": 1796444860.6381269
    }
   ],
   "uebersicht": 1796444525.4450312
