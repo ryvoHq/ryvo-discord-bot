@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2972,
+ "laeufe": 2973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -706,22 +706,6 @@
    1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 71.79098200798035,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "5KXgJvBfzkeCwNcySWuribaLBt2CQQvSgo4hUkhepump",
-    "name": "Quantum Resistant Bitcoin",
-    "sol": 3.587313874,
-    "spaet": false,
-    "symbol": "QBTC",
-    "t": 1796452310.7388277
-   },
-   {
-    "mint": "AYnRvAkShUeGYkvUC6mdQFw2B1DkKGFhoA7dRerapump",
-    "spaet": true,
-    "t": 1796452321.4616337
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -981,6 +965,33 @@
     "spaet": false,
     "symbol": "Unrugged ",
     "t": 1796455713.198823
+   },
+   {
+    "dauer": 248.9347279071808,
+    "ersteller_verkauft": true,
+    "kaeufer": 508,
+    "mint": "CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump",
+    "name": "Qscribe",
+    "sol": 86.86825536700002,
+    "spaet": false,
+    "symbol": "QSCRIBE",
+    "t": 1796455862.9250638
+   },
+   {
+    "mint": "ExgpRRHW9a38i17atuJYsaiUn7HAb8K5afHYRWUspump",
+    "spaet": true,
+    "t": 1796455997.9672582
+   },
+   {
+    "dauer": 500.57594561576843,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "3f239epCWFvK9zspcebxREsrmtXSTZcwiocUz4YNpump",
+    "name": "Quantus",
+    "sol": 85.00535949699999,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796456008.0762684
    }
   ],
   "uebersicht": 1796451814.5612073
