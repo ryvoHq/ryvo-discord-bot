@@ -696,40 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3023,
+ "laeufe": 3024,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796467076.8011923
   ],
   "stunde": [
-   {
-    "dauer": 269.22346448898315,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "6SVPVgPeFRQ64eAnRa5Y81xd23UZNNTufpWQU3PPpump",
-    "name": "CAS$",
-    "sol": 0.0674463209999999,
-    "spaet": false,
-    "symbol": "$$",
-    "t": 1796466546.0963762
-   },
-   {
-    "dauer": 228.280455827713,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "4KAkFsWcgvd5QHC7Tm4fNam5d9K9y86Jduo61nqBpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.40694165200000004,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796466581.352869
-   },
-   {
-    "mint": "GdESc1SJVNo7Kip7GFpvVH3z75YqnnheFWR3nFtBpump",
-    "spaet": true,
-    "t": 1796466729.470985
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -920,6 +893,50 @@
     "spaet": false,
     "symbol": "JSN",
     "t": 1796469736.2650547
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CwGhAfTsCz5158ASCsoJbdwcFmVmorzoYd5inaFpump",
+    "name": "p=nis",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P=NIS",
+    "t": 1796470137.8408809
+   },
+   {
+    "dauer": 251.40649485588074,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "Di5J9H5ZwVBL6v4vmnwKKuwyS4DxHGpXFk1E8HQGpump",
+    "name": "SadTrader",
+    "sol": 0.8236897449999997,
+    "spaet": false,
+    "symbol": "SAD",
+    "t": 1796470375.30423
+   },
+   {
+    "dauer": 158.7380232810974,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "7yefNjoRYTH87sSorWp12kfcVxvDEteWV9SQ5Qmrpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796470387.72215
+   },
+   {
+    "dauer": 431.4631407260895,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "5sb5XeC6N7grQuECj2yFU7FscMkgrqEyTX7e9WUypump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796470389.2293246
    }
   ],
   "uebersicht": 1796468616.359196
