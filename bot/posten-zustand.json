@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2915,
+ "laeufe": 2916,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,95 +699,6 @@
    1796438737.9369113
   ],
   "stunde": [
-   {
-    "mint": "FKkgk2CbDdm3f5CmA9qWnWgvSpwNkDPZka7xDuQSpump",
-    "spaet": true,
-    "t": 1796436431.3547847
-   },
-   {
-    "mint": "A9ZQMWJsbbtskvJLw37CGEPwR5xfZKHWphYy7Y3tpump",
-    "spaet": true,
-    "t": 1796436446.0131166
-   },
-   {
-    "dauer": 641.7561526298523,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "3bvNgjymTUnEeQjTv8nkT7PBSmbGZfyaqN1GjEJMpump",
-    "name": "JACKSPARROW",
-    "sol": 0.05173591199999987,
-    "spaet": false,
-    "symbol": "JACK",
-    "t": 1796436459.6737223
-   },
-   {
-    "mint": "5EBuRmK6qHphKiC3HsdE1rGCoRY5omc33XXc2anepump",
-    "spaet": true,
-    "t": 1796436464.2140129
-   },
-   {
-    "mint": "FFtPyBo56i5s6Qz3d2MaxWFs97wif9W82qTdziycpump",
-    "spaet": true,
-    "t": 1796436486.0232267
-   },
-   {
-    "mint": "5Yd3PMy2zL9oHmwScCx3M5cdA2bkG7KKTwcGRkhopump",
-    "spaet": true,
-    "t": 1796436545.2372813
-   },
-   {
-    "mint": "DvpPYtRwFhYtJAJawNb7RPosjbRkFgL2Vzpe3oULpump",
-    "spaet": true,
-    "t": 1796436579.5375512
-   },
-   {
-    "mint": "2U2wVpcQGyM7E3TxWroUhenAE1JZxmMw8vpgzW3Dpump",
-    "spaet": true,
-    "t": 1796436605.4769397
-   },
-   {
-    "mint": "9baa3nYiHLGty3VsCArddZyEha5RPHc2URbF1GBmpump",
-    "spaet": true,
-    "t": 1796436633.1608539
-   },
-   {
-    "dauer": 598.3019280433655,
-    "ersteller_verkauft": false,
-    "kaeufer": 541,
-    "mint": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
-    "name": "Post Quantum Grok",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PQG",
-    "t": 1796436649.8999722
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8t6QcsCfoC3kg7ydep9uHLwMU6x76hAdnTBhVHygpump",
-    "name": "QRL",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796436654.6022177
-   },
-   {
-    "dauer": 587.0453112125397,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "4SkceKk75ey7J3HgLCNaT2MLr9FUYDCzFyNemxecpump",
-    "name": "PIKA COIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PICA COIN",
-    "t": 1796436673.0156765
-   },
-   {
-    "mint": "8R6HLd8rcJLuxK2SGURUUhPDybrXWbsfsxyRdnbSpump",
-    "spaet": true,
-    "t": 1796436677.1456609
-   },
    {
     "mint": "C2iR9UvBu7Ps9ny93U6x8srVeufMGpB2UbGDiMh6pump",
     "spaet": true,
@@ -1179,6 +1090,38 @@
     "mint": "9VFW6arXg8Ct8BnfGsaRk8dpexBx64uyMobdK8Wepump",
     "spaet": true,
     "t": 1796439928.6913183
+   },
+   {
+    "mint": "Ec2xCdaRx9YQQZxYirvpMs9rePAyB5f8VMrJixZj8aoP",
+    "spaet": true,
+    "t": 1796439996.5788865
+   },
+   {
+    "dauer": 161.46070909500122,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "28UazUFggqBW9pDabBo5xp7ZwrJroyd2QiPhNUyhpump",
+    "name": "Rat Coin",
+    "sol": 0.15801959400000007,
+    "spaet": false,
+    "symbol": "RATCOIN",
+    "t": 1796440167.8448741
+   },
+   {
+    "mint": "CcNvbWYWtzsDqFs3gSA6pKuCNfjqSHKJ1AuuCzyMpump",
+    "spaet": true,
+    "t": 1796440225.4808
+   },
+   {
+    "dauer": 22.6516330242157,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
+    "name": "Nonce Gates",
+    "sol": 85.00535906900002,
+    "spaet": false,
+    "symbol": "NONCE",
+    "t": 1796440274.7031662
    }
   ],
   "uebersicht": 1796436583.6115346
