@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3072,
+ "laeufe": 3073,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -718,11 +718,6 @@
    1796482332.1565478
   ],
   "stunde": [
-   {
-    "mint": "DD2HQiJFnJzSyyJ3vBWRvViVHPXyuYpgMixiNHCBpump",
-    "spaet": true,
-    "t": 1796480184.739146
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1044,6 +1039,39 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796483587.2995703
+   },
+   {
+    "dauer": 147.7390739917755,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "GdQFSmgAnz1UT92tDmvicP4chqcc1N77zXBLdMtxpump",
+    "name": "DONT BUY ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796483780.4410312
+   },
+   {
+    "dauer": 57.9013888835907,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "B3BxXw3ctBRC5gJgLwkRy5wSoLtra2EcBeojU37ppump",
+    "name": "CNN",
+    "sol": 0.9364676309999997,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1796483802.9248
+   },
+   {
+    "dauer": 1105.343756198883,
+    "ersteller_verkauft": false,
+    "kaeufer": 832,
+    "mint": "A7zgSMsvZsg7tzWdckmZaPf2Y3RhDPs4hzQoR76z5qDm",
+    "name": "Justice for Buddy",
+    "sol": 86.65242612999957,
+    "spaet": false,
+    "symbol": "Buddy",
+    "t": 1796483816.1565647
    }
   ],
   "uebersicht": 1796483590.619067
