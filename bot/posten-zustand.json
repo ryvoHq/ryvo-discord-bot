@@ -710,32 +710,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3168,
+ "laeufe": 3169,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796506704.8992004,
    1796507004.762759,
    1796507950.2922335,
    1796508550.791313
   ],
   "stunde": [
-   {
-    "dauer": 458.52177691459656,
-    "ersteller_verkauft": false,
-    "kaeufer": 882,
-    "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-    "name": "EducationEmploymentTraining",
-    "sol": 85.0434721929998,
-    "spaet": false,
-    "symbol": "EET",
-    "t": 1796506504.8447595
-   },
-   {
-    "mint": "FmFjBhT6B1FTyBuwST8wcPVznMCrkYPEVGyd5uh4gtni",
-    "spaet": true,
-    "t": 1796506575.6517544
-   },
    {
     "dauer": 921.0258927345276,
     "ersteller_verkauft": false,
@@ -1066,6 +1049,11 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1796509951.5916727
+   },
+   {
+    "mint": "BWGRX8AZiv8DGyNW395ycWfvuK3h2N4wrEUvsAjKpump",
+    "spaet": true,
+    "t": 1796510257.9764674
    }
   ],
   "uebersicht": 1796510051.2583668
