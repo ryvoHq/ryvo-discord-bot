@@ -710,7 +710,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3166,
+ "laeufe": 3167,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -720,33 +720,6 @@
    1796508550.791313
   ],
   "stunde": [
-   {
-    "dauer": 301.2626779079437,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "5zsCxCJ4Yr8V18rgfpNA4AnwLfZVyr4NRJArYW2fpump",
-    "name": "JASON",
-    "sol": 0.12376556300000002,
-    "spaet": false,
-    "symbol": "JSN",
-    "t": 1796506203.131026
-   },
-   {
-    "mint": "8cTT2xMmvxBbdf4biTBH7g8SXq46mVgLVEU9XShppump",
-    "spaet": true,
-    "t": 1796506390.089771
-   },
-   {
-    "dauer": 35.17637658119202,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "C82a3BX8ifVRuKe7iQtv5VVNAhZ5py4sB2aa5Xyipump",
-    "name": "mayhem",
-    "sol": 1.4571476789999998,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1796506390.4178495
-   },
    {
     "dauer": 458.52177691459656,
     "ersteller_verkauft": false,
@@ -1071,9 +1044,31 @@
     "spaet": false,
     "symbol": "$ESATS",
     "t": 1796509743.3744924
+   },
+   {
+    "dauer": 87.76710367202759,
+    "ersteller_verkauft": false,
+    "kaeufer": 452,
+    "mint": "93QvhPs6rakRiPTc2FRvfaWysaDHSMnNQJobdPDGpump",
+    "name": "Tail",
+    "sol": 85.11747688900005,
+    "spaet": false,
+    "symbol": "Tail",
+    "t": 1796509919.7753165
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "icJtQwx3gDJsGUU3qGciRQ5zhSbBVTomgs7CsNBpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796509951.5916727
    }
   ],
-  "uebersicht": 1796506404.7817943
+  "uebersicht": 1796510051.2583668
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
