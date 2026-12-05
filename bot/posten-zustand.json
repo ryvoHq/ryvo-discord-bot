@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2986,
+ "laeufe": 2987,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -704,27 +704,6 @@
    1796459746.7288904
   ],
   "stunde": [
-   {
-    "mint": "A21E4QqrDitB1DSAeJMdQfNgSzsYf4HdgcpWB9qGpump",
-    "spaet": true,
-    "t": 1796456343.989834
-   },
-   {
-    "dauer": 66.82653903961182,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "4ZzADJ4syVSgFbiVyrRyfJBkxXYojM48DbJajknjpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796456356.070506
-   },
-   {
-    "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
-    "spaet": true,
-    "t": 1796456398.897295
-   },
    {
     "mint": "AEVVwsf2ai1kjXz9qRbba54yRBfbWCRxQzSMA7mqpump",
     "spaet": true,
@@ -880,9 +859,31 @@
     "spaet": false,
     "symbol": "Satoshi",
     "t": 1796459538.2012203
+   },
+   {
+    "dauer": 125.69544053077698,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "5TgovUTb4bBxhWzgs7LAhATwURKLjDhMYZFj5GKfpump",
+    "name": "Satoshi Nakamoto ",
+    "sol": 0.3974139669999997,
+    "spaet": false,
+    "symbol": "Satoshi",
+    "t": 1796459984.303146
+   },
+   {
+    "dauer": 192.4757821559906,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "GyNXpZPS9RqEMUpfKn3MNQDT6MMGdmkgdUGmwa4Npump",
+    "name": "Rizz Claus",
+    "sol": 0.11989763999999943,
+    "spaet": false,
+    "symbol": "RIZZCLAUS",
+    "t": 1796460145.817999
    }
   ],
-  "uebersicht": 1796456403.9559937
+  "uebersicht": 1796460148.0097852
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
