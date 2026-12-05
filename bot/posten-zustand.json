@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3071,
+ "laeufe": 3072,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -718,22 +718,6 @@
    1796482332.1565478
   ],
   "stunde": [
-   {
-    "dauer": 28.106730937957764,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "9YUkyMSiR6KLoJyXLA5DmvwjwxmDofS45wdHRkzjpump",
-    "name": "Hopecoin",
-    "sol": 85.00535906300001,
-    "spaet": false,
-    "symbol": "HOPE",
-    "t": 1796479926.286166
-   },
-   {
-    "mint": "xqtFzq1h29WZzWUEs6MzGf8udFCdD9wQSk2HYkhpump",
-    "spaet": true,
-    "t": 1796479934.95727
-   },
    {
     "mint": "DD2HQiJFnJzSyyJ3vBWRvViVHPXyuYpgMixiNHCBpump",
     "spaet": true,
@@ -1028,9 +1012,41 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1796483172.1964347
+   },
+   {
+    "mint": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+    "spaet": true,
+    "t": 1796483368.616682
+   },
+   {
+    "dauer": 189.87240743637085,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "F1yrtAo72LhLtNCYjPxLUXJWXcQHpfbG7PxiinCbpump",
+    "name": "USDC",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "USDC",
+    "t": 1796483480.2081301
+   },
+   {
+    "mint": "4Y3HqFYc3EP5BMET3Aiy8GU6wCDAZ1gnQw8G9dn7Fvxa",
+    "spaet": true,
+    "t": 1796483541.160221
+   },
+   {
+    "dauer": 32.31850028038025,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "EYmvLk2aS5ajEu6yVQ4c1rTbUWU2wbAuM5qMhVRpump",
+    "name": "DONT BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796483587.2995703
    }
   ],
-  "uebersicht": 1796479578.2500768
+  "uebersicht": 1796483590.619067
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
