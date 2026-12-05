@@ -689,87 +689,15 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2919,
+ "laeufe": 2920,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796438737.9369113,
-   1796441185.8932478
+   1796441185.8932478,
+   1796441485.824588
   ],
   "stunde": [
-   {
-    "mint": "DEn5buMyjR2vBdcXJW4zLrFRyM3Dr7yS7Gpq2x31pump",
-    "spaet": true,
-    "t": 1796437601.7232785
-   },
-   {
-    "dauer": 191.81910848617554,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "J8yNxFBCBAuqr84aZxCAcxhEngS7kaKy3GYLyxDupump",
-    "name": "Mayhem Farmer",
-    "sol": 0.057649656999999785,
-    "spaet": false,
-    "symbol": "TRUST",
-    "t": 1796437616.4280577
-   },
-   {
-    "dauer": 133.82974243164062,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "HXtY1DVLjgBXad8TP1GtgTuDNrZRtEMFCQXn5KPUpump",
-    "name": "goku coin",
-    "sol": 0.8863303100000003,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1796437617.3774478
-   },
-   {
-    "mint": "2tYgqm3rUyNutxw88vpCgDJK8epF9YNvVbm39UKqpump",
-    "spaet": true,
-    "t": 1796437632.5412421
-   },
-   {
-    "mint": "8L8RJGwTistdXTEXTLSSy57NFwUqRq4nzgCA7rrWpump",
-    "spaet": true,
-    "t": 1796437639.5840194
-   },
-   {
-    "mint": "EJhcAYMJ2vSJHAZfpTsqv35W5U1Nbyeaq4TSxypWpump",
-    "spaet": true,
-    "t": 1796437646.827205
-   },
-   {
-    "mint": "Dx41dADBYsmGkmzucfgXEhEAbFLF83kfmU27dRFRpump",
-    "spaet": true,
-    "t": 1796437695.9467852
-   },
-   {
-    "mint": "4fmDKnLoTLQCFesRnZhwzjwcLyfa4zXw9jQnYytRpump",
-    "spaet": true,
-    "t": 1796437707.1616123
-   },
-   {
-    "mint": "HCMTyGufvZ47hqCpHfLkVNUWMD2hqYixhCY2wPGfpump",
-    "spaet": true,
-    "t": 1796437727.1302931
-   },
-   {
-    "mint": "AGmivf6BM3yo6v9JsutSeneK3FSNUPfHon1rNJ7Ypump",
-    "spaet": true,
-    "t": 1796437736.223026
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
-    "name": "Quantum Aura",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QAURA",
-    "t": 1796437822.499997
-   },
    {
     "mint": "Cf34i8LUbZTohdQRCPwSWYCU8oydJiATgSXyzurwpump",
     "spaet": true,
@@ -1123,6 +1051,44 @@
     "mint": "4uV2UL9dKcgxAshdHQ2MS2kryWoN1HLV9Lk8u9Kspump",
     "spaet": true,
     "t": 1796441169.037687
+   },
+   {
+    "dauer": 489.2657699584961,
+    "ersteller_verkauft": false,
+    "kaeufer": 509,
+    "mint": "AiVC6MucBxdAP9pYmQSFwD8iHH8eRCGBqKxvHzyfKj4v",
+    "name": "FUNCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FUN",
+    "t": 1796441311.664725
+   },
+   {
+    "dauer": 8.877776384353638,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+    "name": "Practical Quantum Safe Bitcoin",
+    "sol": 85.00535906600001,
+    "spaet": false,
+    "symbol": "PQSB",
+    "t": 1796441356.513399
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "56Skxa6nAFyMLors3LF7biqfacnZh7CdisYM7dm5pump",
+    "name": "Quantum Resistant Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QBTC",
+    "t": 1796441422.4301112
+   },
+   {
+    "mint": "9Hkccwc9HjoyGYAQQz7m9AorXxLMoQKS5dmLFcw6pump",
+    "spaet": true,
+    "t": 1796441466.1597793
    }
   ],
   "uebersicht": 1796440885.820323
