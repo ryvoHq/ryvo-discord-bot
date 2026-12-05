@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2929,
+ "laeufe": 2930,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,39 +699,6 @@
    1796442685.5880375
   ],
   "stunde": [
-   {
-    "dauer": 268.3090283870697,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "BQix8Be7NfAGb4bPnKBtXTTBqcCfyeJi31L5oDvepump",
-    "name": "DOG100X",
-    "sol": 2.827225769999999,
-    "spaet": false,
-    "symbol": "WHITEDOGS",
-    "t": 1796440330.8161714
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dYwLvqK7GTEsciMtPEZPULzVAqAqrm9iFStbE1Wpump",
-    "name": "OTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "OTF",
-    "t": 1796440344.5963554
-   },
-   {
-    "dauer": 8.242747068405151,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "9nmsFcGrDi1JtGeinzFU6qnQoXiKbpoZuCEra5jpump",
-    "name": "Practical Quantum Safe Bitcoin",
-    "sol": 85.00535906200001,
-    "spaet": false,
-    "symbol": "PQSB",
-    "t": 1796440407.5880206
-   },
    {
     "dauer": 117.4498085975647,
     "ersteller_verkauft": true,
@@ -986,6 +953,33 @@
     "spaet": false,
     "symbol": "G-COIN",
     "t": 1796443702.621926
+   },
+   {
+    "mint": "8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump",
+    "spaet": true,
+    "t": 1796443992.0639944
+   },
+   {
+    "dauer": 544.7475864887238,
+    "ersteller_verkauft": false,
+    "kaeufer": 581,
+    "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
+    "name": "BITCOIN2",
+    "sol": 86.86537166700022,
+    "spaet": false,
+    "symbol": "BTC2",
+    "t": 1796444058.5669525
+   },
+   {
+    "dauer": 164.4211003780365,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "E6YPtociU1abEFs4s895tGKeqJFVNZBpftvGtG3Wpump",
+    "name": "CATECOIN",
+    "sol": 0.306291258,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796444166.3629537
    }
   ],
   "uebersicht": 1796440885.820323
