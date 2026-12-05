@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2978,
+ "laeufe": 2979,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -704,39 +704,6 @@
    1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 159.98058152198792,
-    "ersteller_verkauft": false,
-    "kaeufer": 118,
-    "mint": "BEQtw5nt5BrV5KgXA1ZgryFPEv1cTKGJhQwdgRrhpump",
-    "name": "Wounded Bitcoin",
-    "sol": 85.00535920300017,
-    "spaet": false,
-    "symbol": "Woundcoin",
-    "t": 1796454123.774987
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "cZP2ZHFRPWafthxG7W6R1Z9wot4SJDTof9J9D8Lpump",
-    "name": "American Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796454264.1477995
-   },
-   {
-    "dauer": 281.9537365436554,
-    "ersteller_verkauft": false,
-    "kaeufer": 347,
-    "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
-    "name": "P=3N15",
-    "sol": 89.43204712799992,
-    "spaet": false,
-    "symbol": "P=3N15",
-    "t": 1796454286.9147196
-   },
    {
     "mint": "ErTxoCCNwnmNJTiw1631ATAXruYRer7BLJF7scfjpump",
     "spaet": true,
@@ -976,6 +943,28 @@
     "mint": "DeEZKMBcmfeKPTqrqPH7gUEJo7taeQithL17AJuQwmas",
     "spaet": true,
     "t": 1796457542.8384318
+   },
+   {
+    "dauer": 151.9298961162567,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FqArDfuaCidENsWmAdYygG2wXCnuZoeAkQHcjzuPpump",
+    "name": "Quantum Cocaine",
+    "sol": 0.26376841099999987,
+    "spaet": false,
+    "symbol": "QOKE",
+    "t": 1796457735.999425
+   },
+   {
+    "dauer": 186.43607139587402,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "CDiuySeRbKuVGkvhKHDVpazovLYDb8RCGPNUvagupump",
+    "name": "Quantum Cocaine",
+    "sol": 1.7316247159999996,
+    "spaet": false,
+    "symbol": "qCOKE",
+    "t": 1796457870.5420694
    }
   ],
   "uebersicht": 1796456403.9559937
