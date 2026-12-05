@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2928,
+ "laeufe": 2929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,38 +699,6 @@
    1796442685.5880375
   ],
   "stunde": [
-   {
-    "dauer": 161.46070909500122,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "28UazUFggqBW9pDabBo5xp7ZwrJroyd2QiPhNUyhpump",
-    "name": "Rat Coin",
-    "sol": 0.15801959400000007,
-    "spaet": false,
-    "symbol": "RATCOIN",
-    "t": 1796440167.8448741
-   },
-   {
-    "mint": "CcNvbWYWtzsDqFs3gSA6pKuCNfjqSHKJ1AuuCzyMpump",
-    "spaet": true,
-    "t": 1796440225.4808
-   },
-   {
-    "dauer": 22.6516330242157,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
-    "name": "Nonce Gates",
-    "sol": 85.00535906900002,
-    "spaet": false,
-    "symbol": "NONCE",
-    "t": 1796440274.7031662
-   },
-   {
-    "mint": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
-    "spaet": true,
-    "t": 1796440303.2034123
-   },
    {
     "dauer": 268.3090283870697,
     "ersteller_verkauft": true,
@@ -1007,6 +975,17 @@
     "mint": "CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump",
     "spaet": true,
     "t": 1796443562.3242853
+   },
+   {
+    "dauer": 73.83089327812195,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "F6NE9yr9KSMEdByMaehCMezUZDNpxQvRuKoGTbggpump",
+    "name": "GRINCH",
+    "sol": 0.8675532409999999,
+    "spaet": false,
+    "symbol": "G-COIN",
+    "t": 1796443702.621926
    }
   ],
   "uebersicht": 1796440885.820323
