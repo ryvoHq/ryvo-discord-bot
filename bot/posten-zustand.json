@@ -696,33 +696,11 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3010,
+ "laeufe": 3011,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 369.9713499546051,
-    "ersteller_verkauft": true,
-    "kaeufer": 118,
-    "mint": "4FNS9HrMtTGx2KMbqw2P5wY3vCqKiXa4hbjkau13MC7v",
-    "name": "Quantum Resistant Ledger",
-    "sol": 84.72780703999997,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796463059.7148461
-   },
-   {
-    "dauer": 107.57645750045776,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "CX8SBuZUtorxZDNnd9SSkGLNVo6RoEU3RCYq6dQspump",
-    "name": "Freiza Satoshi",
-    "sol": 0.16989740800000003,
-    "spaet": false,
-    "symbol": "solana",
-    "t": 1796463139.1080723
-   },
    {
     "dauer": 24.843462467193604,
     "ersteller_verkauft": false,
@@ -897,13 +875,40 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796466298.391448
+   },
+   {
+    "dauer": 269.22346448898315,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "6SVPVgPeFRQ64eAnRa5Y81xd23UZNNTufpWQU3PPpump",
+    "name": "CAS$",
+    "sol": 0.0674463209999999,
+    "spaet": false,
+    "symbol": "$$",
+    "t": 1796466546.0963762
+   },
+   {
+    "dauer": 228.280455827713,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "4KAkFsWcgvd5QHC7Tm4fNam5d9K9y86Jduo61nqBpump",
+    "name": "OTTERPRENEUR",
+    "sol": 0.40694165200000004,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1796466581.352869
+   },
+   {
+    "mint": "GdESc1SJVNo7Kip7GFpvVH3z75YqnnheFWR3nFtBpump",
+    "spaet": true,
+    "t": 1796466729.470985
    }
   ],
   "uebersicht": 1796463999.6698227
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1796436886.2294037,
+  "BTC": 1796466778.3095667,
   "DOGE": 1796424691.6215265,
   "ETH": 1796436886.2294037,
   "FARTCOIN": 1796424691.6215265,
