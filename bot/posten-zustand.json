@@ -689,43 +689,16 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2931,
+ "laeufe": 2932,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796441185.8932478,
    1796441485.824588,
    1796442085.7793882,
-   1796442685.5880375
+   1796442685.5880375,
+   1796444825.3030913
   ],
   "stunde": [
-   {
-    "dauer": 836.9414412975311,
-    "ersteller_verkauft": false,
-    "kaeufer": 875,
-    "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
-    "name": "i=nu",
-    "sol": 76.4797064479997,
-    "spaet": false,
-    "symbol": "i=nu",
-    "t": 1796440945.2570662
-   },
-   {
-    "dauer": 358.0446844100952,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "yYDZPw93vhuoqYw1YKPbomNeQ8ERZBu6VaXLTJ1pump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.45820012299998,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796441135.568993
-   },
-   {
-    "mint": "4uV2UL9dKcgxAshdHQ2MS2kryWoN1HLV9Lk8u9Kspump",
-    "spaet": true,
-    "t": 1796441169.037687
-   },
    {
     "dauer": 489.2657699584961,
     "ersteller_verkauft": false,
@@ -1013,6 +986,22 @@
     "spaet": false,
     "symbol": "UOX",
     "t": 1796444496.9756386
+   },
+   {
+    "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump",
+    "spaet": true,
+    "t": 1796444580.056193
+   },
+   {
+    "dauer": 264.50320839881897,
+    "ersteller_verkauft": false,
+    "kaeufer": 687,
+    "mint": "CwUAR2K7B1acPc8p67rMvfV6DY8S24k3x5vdXcczpump",
+    "name": "SmarterSells",
+    "sol": 85.21723436600033,
+    "spaet": false,
+    "symbol": "STS",
+    "t": 1796444803.5195425
    }
   ],
   "uebersicht": 1796444525.4450312
