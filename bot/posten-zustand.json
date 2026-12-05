@@ -689,58 +689,15 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2886,
+ "laeufe": 2887,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796429007.8619692,
-   1796429604.8374333
+   1796429604.8374333,
+   1796432346.844351
   ],
   "stunde": [
-   {
-    "dauer": 194.85975575447083,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "6yCMhWVxxBW3rnyHUo9wsZm8ZmmgJJZcRTHjzLw4pump",
-    "name": "Quantum Jesus",
-    "sol": 0.16037074499999968,
-    "spaet": false,
-    "symbol": "QJesus",
-    "t": 1796428496.8019958
-   },
-   {
-    "dauer": 371.57814502716064,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "HpyHgoZV8H7bQFjvANdAryF5R7LybbVutfjzotozpump",
-    "name": "You guys are getting paid?",
-    "sol": 1.4273256440000002,
-    "spaet": false,
-    "symbol": "GETPAID",
-    "t": 1796428519.4708838
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "mSntZwdSLWA3HMkpr4sgQscWUazhvrujVgpoPFWpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796428594.0066595
-   },
-   {
-    "dauer": 203.81122374534607,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "32fxspDDCuJr7bjHocgKYsrnnXybRfPr8T1tdzYa166g",
-    "name": "Garvu Nobru",
-    "sol": 0.2831082550000002,
-    "spaet": false,
-    "symbol": "NOBR",
-    "t": 1796428603.4008462
-   },
    {
     "dauer": 158.0649859905243,
     "ersteller_verkauft": true,
@@ -1094,6 +1051,50 @@
     "mint": "H77TYHMVxwkojpaDsteTCuNsEnNaGnaAX9oh4WjYpump",
     "spaet": true,
     "t": 1796431907.242035
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cgg1aFoR32mrjke8SWgCyiJBQmnRxr4QHssqfhNpump",
+    "name": "PROJECT VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796432084.517637
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Qmj2LzQtT9DkdErs7Sc23Ko2p3quHjqx6Gkct97pump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796432087.4722645
+   },
+   {
+    "dauer": 231.67661428451538,
+    "ersteller_verkauft": false,
+    "kaeufer": 424,
+    "mint": "54Romo9N8gmT6W94ELGTMQtgkKv2Vj4e8me9g6jw5fbs",
+    "name": "P=SSY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "P=SSY",
+    "t": 1796432141.7486594
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+    "name": "Quantum Panic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1796432201.416133
    }
   ],
   "uebersicht": 1796429304.4263434
