@@ -692,86 +692,19 @@
  ],
  "indizes_tag": "2026-12-05",
  "krypto_tag": "2026-12-05",
- "lab_log_tag": "2026-12-04",
+ "lab_log_tag": "2026-12-05",
  "lab_scan": "2026-12-05",
- "lab_tageslog": [
-  "Short ETH 00:13 UTC, open at 1,400.8",
-  "Short SOL 00:13 UTC, open at 56.48",
-  "Short DOGE 00:13 UTC, open at 0.0459",
-  "Short PEPE 00:13 UTC, open at 0.0027",
-  "Short BONK 00:13 UTC, open at 0.0017",
-  "Short POPCAT 00:13 UTC, open at 0.0212",
-  "Short FARTCOIN 00:13 UTC, open at 0.0573",
-  "Short PENGU 00:13 UTC, open at 0.0033",
-  "Short MOODENG 00:13 UTC, open at 0.0220",
-  "Short BRETT 00:13 UTC, open at 0.0025",
-  "Short SPX6900 00:13 UTC, open at 0.2179",
-  "Short SHIB 00:13 UTC, open at 0.0029",
-  "Short BTC closed, win +2.02R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3183,
+ "laeufe": 3184,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796511900.6025002,
-   1796512801.101709
+   1796512801.101709,
+   1796514645.3632863
   ],
   "stunde": [
-   {
-    "dauer": 154.1404845714569,
-    "ersteller_verkauft": true,
-    "kaeufer": 41,
-    "mint": "rqdSrWBW9pBf4yTePEQLU4CDtxDaxXQSBE7r5o6pump",
-    "name": "🐱 LAG CAT",
-    "sol": 0.24649928999999954,
-    "spaet": false,
-    "symbol": "$LAG",
-    "t": 1796510771.8071342
-   },
-   {
-    "dauer": 103.37770509719849,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "Dm4P8DbFgHGb7xrjDmKhzxK8P6T59SowbU6e6MVspump",
-    "name": "muti",
-    "sol": 2.1612528710000003,
-    "spaet": false,
-    "symbol": "muti",
-    "t": 1796510883.6142519
-   },
-   {
-    "dauer": 46.18353581428528,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "ErQCwKdQgTSFKexQdBosYVABfSb89VCMMDMH6Aq7pump",
-    "name": "satoshi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "satoshi",
-    "t": 1796510946.1475205
-   },
-   {
-    "dauer": 164.95491456985474,
-    "ersteller_verkauft": true,
-    "kaeufer": 41,
-    "mint": "6kCMqbeP35HZPusZE4BKDvi55n4Jj1mo75zTLDZFpump",
-    "name": "Dog Think",
-    "sol": 0.06941221599999971,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1796510948.7676003
-   },
-   {
-    "mint": "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko",
-    "spaet": true,
-    "t": 1796510982.290324
-   },
-   {
-    "mint": "8Sj1qWci7VftAeBHvnBdFx2rVDGmfJV5gJaeF2gbiD7y",
-    "spaet": true,
-    "t": 1796511023.7021813
-   },
    {
     "mint": "5JiqQW9VXUovNumeyBbt3ND9Y5ez7dUMd2DumJXzpump",
     "spaet": true,
@@ -1064,6 +997,33 @@
     "spaet": false,
     "symbol": "LX",
     "t": 1796514300.8638113
+   },
+   {
+    "mint": "3wsLhRLFoCZc4vxuMHS74A7P3cYaQUkdjRCAmBUcpump",
+    "spaet": true,
+    "t": 1796514520.127566
+   },
+   {
+    "dauer": 261.6882894039154,
+    "ersteller_verkauft": true,
+    "kaeufer": 645,
+    "mint": "HxJV1UoxDq2GPPf8to7coXaGVjF2fmFRKwrdfE7Ypump",
+    "name": "I Give Up",
+    "sol": 84.60141151899974,
+    "spaet": false,
+    "symbol": "IGU",
+    "t": 1796514568.2589743
+   },
+   {
+    "dauer": 158.4768261909485,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "23LwHPWji3Yx6GXCwmKeiYKUQW1N1YRh77n6KRzdpump",
+    "name": "La Misery",
+    "sol": 0.9159423170000005,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1796514578.4033756
    }
   ],
   "uebersicht": 1796514046.0939584
