@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3136,
+ "laeufe": 3137,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -716,16 +716,6 @@
    1796499113.8986073
   ],
   "stunde": [
-   {
-    "mint": "5ocCqosFzrPSks5gcVNXxNUvsrRB4EJg5pbTrG9Apump",
-    "spaet": true,
-    "t": 1796497854.3988214
-   },
-   {
-    "mint": "CW6p9SUdxVKP7AaEdKwZQN5NysoEcTwmCfrEs7qFpump",
-    "spaet": true,
-    "t": 1796497946.18156
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1050,6 +1040,28 @@
     "mint": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
     "spaet": true,
     "t": 1796501240.2895195
+   },
+   {
+    "dauer": 116.35304546356201,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "EeWF7sVvWZy4rNb9C7EP7SP3m8afHvR7VJojmMbDpump",
+    "name": "purple",
+    "sol": 0.2796150290000004,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1796501337.9479332
+   },
+   {
+    "dauer": 114.93453478813171,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "EztmNjQTBQZATmmVo39tT4cHaeypJ911dhVcob7Wpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796501526.278844
    }
   ],
   "uebersicht": 1796499113.8986073
