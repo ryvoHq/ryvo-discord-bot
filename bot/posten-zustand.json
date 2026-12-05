@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2926,
+ "laeufe": 2927,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -699,70 +699,6 @@
    1796442685.5880375
   ],
   "stunde": [
-   {
-    "dauer": 1854.1481385231018,
-    "ersteller_verkauft": false,
-    "kaeufer": 467,
-    "mint": "2NUUgngv4RVZNxGWT7WERGstPnAMoSTuLDH6vs7NRJy2",
-    "name": "BITCORN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITCORN",
-    "t": 1796439438.3131378
-   },
-   {
-    "mint": "7mndE53g5dSNCXyBUJFbrHGG4Tz9AH74XhJi7N8upump",
-    "spaet": true,
-    "t": 1796439450.674978
-   },
-   {
-    "mint": "C8RySZ9ZMMXNny28E5Ss6qdBreEpGRpTSrgCUpZWpump",
-    "spaet": true,
-    "t": 1796439461.831676
-   },
-   {
-    "mint": "4VzeckXwxBtT1SUhioHWCo1iywWxCXZdpTdzd51Ypump",
-    "spaet": true,
-    "t": 1796439468.8418531
-   },
-   {
-    "mint": "8YaoSNx31oLAKyNie4bAcVd2S45kx46M3yXrwc44pump",
-    "spaet": true,
-    "t": 1796439482.3114784
-   },
-   {
-    "dauer": 148.38754749298096,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "6xt9uWV22ouypqBB38EkVzBemkB2vz1gDdpY32mkpump",
-    "name": "goku coin",
-    "sol": 0.2717782589999995,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1796439559.2637966
-   },
-   {
-    "dauer": 5.571406841278076,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "BCZeeC52G5ogGEPXdqTBLD6b8X33w2cAQYnv33HPpump",
-    "name": "Practical Quantum Safe Bitcoin",
-    "sol": 85.00535906499998,
-    "spaet": false,
-    "symbol": "PQSB",
-    "t": 1796439565.9728827
-   },
-   {
-    "dauer": 518.3551030158997,
-    "ersteller_verkauft": false,
-    "kaeufer": 688,
-    "mint": "28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump",
-    "name": "Quantum Fwog",
-    "sol": 78.53432482399995,
-    "spaet": false,
-    "symbol": "QWOG",
-    "t": 1796439666.569353
-   },
    {
     "dauer": 140.51563453674316,
     "ersteller_verkauft": false,
@@ -1098,6 +1034,16 @@
     "spaet": false,
     "symbol": "VOLTAGEMS",
     "t": 1796442956.0102272
+   },
+   {
+    "mint": "GsbfPqwQDtnLf5kJgJjxCHdLtceuXgFRa9fpTXnipump",
+    "spaet": true,
+    "t": 1796443115.069373
+   },
+   {
+    "mint": "TumbeBLdYhFt11HGftA2KPcZaay5sAQB7Dfx3ANpump",
+    "spaet": true,
+    "t": 1796443221.0880744
    }
   ],
   "uebersicht": 1796440885.820323
@@ -1145,8 +1091,8 @@
    "zeit": 1796396413.2591171
   },
   "fvg:xyz:SP500": {
-   "t": 1796317200000,
-   "zeit": 1796321037.988819
+   "t": 1796439600000,
+   "zeit": 1796443324.1323357
   },
   "fvg:xyz:XYZ100": {
    "t": 1796310000000,
