@@ -696,26 +696,16 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2968,
+ "laeufe": 2969,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796452762.2664223,
    1796453661.5673199,
-   1796454562.519514
+   1796454562.519514,
+   1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 998.157169342041,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "Gxrx9NfryhDUV4R914mqSHTa6DsrNV5NEHLfAQWmpump",
-    "name": "TITTIES",
-    "sol": 0.005133359999999966,
-    "spaet": false,
-    "symbol": "$TITS",
-    "t": 1796451552.0255728
-   },
    {
     "dauer": 210.44201493263245,
     "ersteller_verkauft": true,
@@ -992,6 +982,43 @@
     "spaet": false,
     "symbol": "D33P",
     "t": 1796454827.8467996
+   },
+   {
+    "mint": "FNtkeDz628EZJmtMjgHZHDZPRvvrdqUpiWRDZ9yZpump",
+    "spaet": true,
+    "t": 1796454894.515153
+   },
+   {
+    "mint": "2MBpdCmQ3JNVH5PcA9YA74e85PgS75ugyUTtgvwxpump",
+    "spaet": true,
+    "t": 1796454899.2380009
+   },
+   {
+    "dauer": 910.0376904010773,
+    "ersteller_verkauft": false,
+    "kaeufer": 773,
+    "mint": "BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump",
+    "name": "P=U55Y",
+    "sol": 53.130546570000035,
+    "spaet": false,
+    "symbol": "P=U55Y",
+    "t": 1796454995.7625623
+   },
+   {
+    "mint": "DzTcrXB4uiKbxv3x12TKXqPBrDrfhxAdsRpWhyVqpump",
+    "spaet": true,
+    "t": 1796455036.1191041
+   },
+   {
+    "dauer": 76.31952929496765,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "Hbpsvdtzp7iogotf9etEDGBoKwiLftxAQJsDjuUQpump",
+    "name": "Poopcoin",
+    "sol": 2.195987165000003,
+    "spaet": false,
+    "symbol": "Poop",
+    "t": 1796455062.196788
    }
   ],
   "uebersicht": 1796451814.5612073
