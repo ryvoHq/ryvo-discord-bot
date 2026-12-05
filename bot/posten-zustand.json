@@ -697,22 +697,11 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3036,
+ "laeufe": 3037,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CwGhAfTsCz5158ASCsoJbdwcFmVmorzoYd5inaFpump",
-    "name": "p=nis",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P=NIS",
-    "t": 1796470137.8408809
-   },
    {
     "dauer": 251.40649485588074,
     "ersteller_verkauft": false,
@@ -838,6 +827,22 @@
     "spaet": false,
     "symbol": "Sitoshi",
     "t": 1796472902.74483
+   },
+   {
+    "mint": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+    "spaet": true,
+    "t": 1796473696.0465727
+   },
+   {
+    "dauer": 80.43625473976135,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "3sGrzMAckQupU29h4bYtLN4XdE18WNW4DhrA3ALWpump",
+    "name": "Sitoshi",
+    "sol": 85.005359074,
+    "spaet": false,
+    "symbol": "Sitoshi",
+    "t": 1796473731.1427069
    }
   ],
   "uebersicht": 1796472293.0237045
@@ -848,7 +853,7 @@
   "DOGE": 1796424691.6215265,
   "ETH": 1796473491.2156763,
   "FARTCOIN": 1796424691.6215265,
-  "HYPE": 1796462501.6384833,
+  "HYPE": 1796473833.5734155,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
