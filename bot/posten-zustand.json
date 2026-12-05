@@ -708,55 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3127,
+ "laeufe": 3128,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796495777.78338
+   1796495777.78338,
+   1796499113.8986073,
+   1796499113.8986073
   ],
   "stunde": [
-   {
-    "mint": "FAoQv82C7xDm59B8CgWtaacaXJoqXr2hpyhEKxZDpump",
-    "spaet": true,
-    "t": 1796495235.25972
-   },
-   {
-    "mint": "44ZH1fjdth8YfUQLXp6nhGsH9RRVQtkkxdP8wPKMpump",
-    "spaet": true,
-    "t": 1796495241.7499394
-   },
-   {
-    "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-    "spaet": true,
-    "t": 1796495436.7209384
-   },
-   {
-    "dauer": 53.59868240356445,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "FENE161sLhVkBA4BXo2VZcNVbMv1gK33HfaWU6Fmpump",
-    "name": "PUMP IS FUN",
-    "sol": 12.275700751999999,
-    "spaet": false,
-    "symbol": "fun",
-    "t": 1796495459.199772
-   },
-   {
-    "dauer": 357.03948855400085,
-    "ersteller_verkauft": true,
-    "kaeufer": 326,
-    "mint": "HbLBUZpkxLP16F9zngeT9WWWaeC4meARAzaY3oz5pump",
-    "name": "SpaceX",
-    "sol": 84.99883424999996,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1796495488.7269926
-   },
-   {
-    "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump",
-    "spaet": true,
-    "t": 1796495507.9496922
-   },
    {
     "mint": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
     "spaet": true,
@@ -1018,9 +978,53 @@
     "spaet": false,
     "symbol": "QLEP",
     "t": 1796498766.1675577
+   },
+   {
+    "dauer": 365.2450735569,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "Fa655iJiJcuqGstxjEoHvVcCvVQeDE6k2WXMgmuxpump",
+    "name": "green cat",
+    "sol": -0.33106230299999906,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1796498873.565476
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump",
+    "name": "Quantum Jesus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QESUS",
+    "t": 1796498879.320575
+   },
+   {
+    "dauer": 818.9371681213379,
+    "ersteller_verkauft": false,
+    "kaeufer": 418,
+    "mint": "DmdW2ATmvFBbbvcC22SBCxL6L6BEvAwARUGy7r4ypump",
+    "name": "HERMANO IS CALLING",
+    "sol": 94.60595722700016,
+    "spaet": false,
+    "symbol": "HERMANO",
+    "t": 1796499022.7566314
+   },
+   {
+    "dauer": 773.5357551574707,
+    "ersteller_verkauft": true,
+    "kaeufer": 706,
+    "mint": "8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
+    "name": "Thicc",
+    "sol": 78.45282470499987,
+    "spaet": false,
+    "symbol": "THICC",
+    "t": 1796499026.9916692
    }
   ],
-  "uebersicht": 1796494534.2443562
+  "uebersicht": 1796499113.8986073
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
