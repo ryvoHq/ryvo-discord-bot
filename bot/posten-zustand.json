@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3069,
+ "laeufe": 3070,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -718,39 +718,6 @@
    1796482332.1565478
   ],
   "stunde": [
-   {
-    "dauer": 146.16109418869019,
-    "ersteller_verkauft": false,
-    "kaeufer": 37,
-    "mint": "9LmcGcW3b7wdpxz3LyZxSbcGtHp6gMRkcMiv9AD4pump",
-    "name": "Post Pepe",
-    "sol": 0.5269197330000011,
-    "spaet": false,
-    "symbol": "PEPE",
-    "t": 1796479150.7606626
-   },
-   {
-    "dauer": 331.1692612171173,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "EVfs8B7JuwQ6k8kRR9vQRsL1MY7SzHozW99sCDydpump",
-    "name": "Panik",
-    "sol": 0.1985932349999994,
-    "spaet": false,
-    "symbol": "PANIK",
-    "t": 1796479190.0723267
-   },
-   {
-    "dauer": 0.0007412433624267578,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "FYrL8r4SZhNKM2WrgCjftu9qmobMhYcxj4sLA7fDpump",
-    "name": "Quantum Stonk",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QUANTONK",
-    "t": 1796479226.139837
-   },
    {
     "dauer": 28.106730937957764,
     "ersteller_verkauft": false,
@@ -1001,6 +968,33 @@
     "spaet": false,
     "symbol": "Gate",
     "t": 1796482619.2891715
+   },
+   {
+    "dauer": 0.17821383476257324,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "FZbDfNnSoypZGBvKKNVNnL29mQVdJrD7EBXzMXKLpump",
+    "name": "GGAMES",
+    "sol": 85.00535907499997,
+    "spaet": false,
+    "symbol": "GG",
+    "t": 1796482790.6906788
+   },
+   {
+    "mint": "mP144PYL6aCrEHx3H4yN1ZEhLkX17gFVoYnDdL1pump",
+    "spaet": true,
+    "t": 1796482834.9995093
+   },
+   {
+    "dauer": 69.65461659431458,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "CbnpQJqZPx3pLWaKEVYZwmvLZSmdiaJSaBV51ykGpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796482842.217172
    }
   ],
   "uebersicht": 1796479578.2500768
