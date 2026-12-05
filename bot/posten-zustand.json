@@ -696,23 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2951,
+ "laeufe": 2952,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796449063.4652314
   ],
   "stunde": [
-   {
-    "mint": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
-    "spaet": true,
-    "t": 1796446642.5936954
-   },
-   {
-    "mint": "CjtxwwMPhtd4BWrcMUDHS4tGPDwoeqRCKXkth3tApump",
-    "spaet": true,
-    "t": 1796446697.7821763
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -864,6 +854,33 @@
     "spaet": false,
     "symbol": "KINDELIA",
     "t": 1796450009.9732757
+   },
+   {
+    "mint": "EJtKJpCdzuBW418J2xaTYUWrnWKFtrNNay4sr22dpump",
+    "spaet": true,
+    "t": 1796450061.7068787
+   },
+   {
+    "dauer": 151.9917140007019,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "GCf5KByDmEdjsvgXQQsoMmNjD1eVP7imXZsETGUhpump",
+    "name": "BUYBTCNOW",
+    "sol": 0.38004386199999973,
+    "spaet": false,
+    "symbol": "$BUYIT",
+    "t": 1796450114.8037984
+   },
+   {
+    "dauer": 115.16027545928955,
+    "ersteller_verkauft": true,
+    "kaeufer": 245,
+    "mint": "F85r5Lvdr8VDQX8bRd4PkY1k4hPCPfCyiMmAaHfEjnLx",
+    "name": "Kindelia",
+    "sol": 85.59674192100005,
+    "spaet": false,
+    "symbol": "KINDELIA",
+    "t": 1796450151.9513392
    }
   ],
   "uebersicht": 1796448163.3379521
