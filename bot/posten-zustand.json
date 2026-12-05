@@ -696,29 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3018,
+ "laeufe": 3019,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796467076.8011923
   ],
   "stunde": [
-   {
-    "dauer": 146.31775975227356,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "BVPtPBE5Js8mxKDdaEMQvbrSSV2C4GpEF5R6dJXepump",
-    "name": "cashew apple",
-    "sol": 0.40217630500000034,
-    "spaet": false,
-    "symbol": "cashew",
-    "t": 1796465125.4487228
-   },
-   {
-    "mint": "4gQMGENfyjL2PPyfj7GQrLZ8QM84U6BQH2RAcXvFpump",
-    "spaet": true,
-    "t": 1796465269.586019
-   },
    {
     "dauer": 121.98462128639221,
     "ersteller_verkauft": true,
@@ -918,6 +902,39 @@
     "mint": "DXGWgeSRGYkeUYherwSbZueSdXK8GZ7Te5HMgTZrpump",
     "spaet": true,
     "t": 1796468597.9652543
+   },
+   {
+    "dauer": 353.84670758247375,
+    "ersteller_verkauft": true,
+    "kaeufer": 41,
+    "mint": "r4vBT3krK2kT9PSqwkVqDeCUJwEXcDokXMHjhAJpump",
+    "name": "Dizzy Mint ",
+    "sol": 0.045120498999999196,
+    "spaet": false,
+    "symbol": "DIZZY",
+    "t": 1796468618.577803
+   },
+   {
+    "dauer": 196.7588872909546,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "EzsaU9mivBiP8FiXQzveVoVE6Piu4YcbJaQYKKLZpump",
+    "name": "SadTrader",
+    "sol": 2.1729856729999972,
+    "spaet": false,
+    "symbol": "SAD",
+    "t": 1796468737.8891692
+   },
+   {
+    "dauer": 0.0004839897155761719,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "U4WvGs5xUPA9Quvc6WYXPjcY3WvnazpqN6N8EqSpump",
+    "name": "Quantum Stonk",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "QUANTONK",
+    "t": 1796468871.031001
    }
   ],
   "uebersicht": 1796468616.359196
