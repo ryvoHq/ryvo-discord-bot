@@ -59,10 +59,15 @@
   "stop": 57911.67857142857,
   "ziel": 42225.642857142855,
   "grund": "Daily close 52,850 below the prior 20-day low 55,170 and below the 50-day average 71,405.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 53263.0,
-  "tief": 42462.0,
-  "nachricht": "1578202802293973012"
+  "tief": 42056.0,
+  "nachricht": "1578202802293973012",
+  "ausgang": "target",
+  "ausstieg": 42056.0,
+  "geschlossen": "2026-12-05T12:25:39.297515+00:00",
+  "r": 2.02,
+  "lehre": "Breakout carried to 2R in 2 days."
  },
  {
   "id": "2026-12-04-XRP",
@@ -91,7 +96,7 @@
   "grund": "Daily close 1,413.7 below the prior 20-day low 1,480.2 and below the 50-day average 2,032.1.",
   "status": "offen",
   "hoch": 1419.8,
-  "tief": 1341.3,
+  "tief": 1332.1,
   "nachricht": "1578564932457472131"
  },
  {
@@ -121,7 +126,7 @@
   "grund": "Daily close 0.0470 below the prior 20-day low 0.0508 and below the 50-day average 0.0675.",
   "status": "offen",
   "hoch": 0.046961,
-  "tief": 0.043846,
+  "tief": 0.043542,
   "nachricht": "1578564944851640372"
  },
  {
@@ -166,7 +171,7 @@
   "grund": "Daily close 0.0219 below the prior 20-day low 0.0229 and below the 50-day average 0.0347.",
   "status": "offen",
   "hoch": 0.023465,
-  "tief": 0.021058,
+  "tief": 0.02093,
   "nachricht": "1578564961893089301"
  },
  {
@@ -181,7 +186,7 @@
   "grund": "Daily close 0.0574 below the prior 20-day low 0.0721 and below the 50-day average 0.1082.",
   "status": "offen",
   "hoch": 0.05941,
-  "tief": 0.05137,
+  "tief": 0.05106,
   "nachricht": "1578564974677201017"
  },
  {
