@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3122,
+ "laeufe": 3123,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -716,28 +716,6 @@
    1796495777.78338
   ],
   "stunde": [
-   {
-    "dauer": 271.04195737838745,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "AbcNJxSa189WKYQNhzmeMdxxbpZPUmmX7FCQcZXMpump",
-    "name": "Rockstar Games",
-    "sol": 84.870705416,
-    "spaet": false,
-    "symbol": "Rockstar",
-    "t": 1796494075.9002051
-   },
-   {
-    "dauer": 176.24956440925598,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "7F9vwhXKiULJ4qX2JFHxT3Sb323TrE7gTHG9qYMWpump",
-    "name": "🐸 Moon Frog",
-    "sol": 0.12048772000000013,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1796494087.330932
-   },
    {
     "dauer": 294.23642325401306,
     "ersteller_verkauft": false,
@@ -987,6 +965,11 @@
     "spaet": false,
     "symbol": "P=3N15",
     "t": 1796497523.076306
+   },
+   {
+    "mint": "5ocCqosFzrPSks5gcVNXxNUvsrRB4EJg5pbTrG9Apump",
+    "spaet": true,
+    "t": 1796497854.3988214
    }
   ],
   "uebersicht": 1796494534.2443562
