@@ -696,34 +696,11 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2944,
+ "laeufe": 2945,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796444825.3030913
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump",
-    "spaet": true,
-    "t": 1796444580.056193
-   },
-   {
-    "dauer": 264.50320839881897,
-    "ersteller_verkauft": false,
-    "kaeufer": 687,
-    "mint": "CwUAR2K7B1acPc8p67rMvfV6DY8S24k3x5vdXcczpump",
-    "name": "SmarterSells",
-    "sol": 85.21723436600033,
-    "spaet": false,
-    "symbol": "STS",
-    "t": 1796444803.5195425
-   },
-   {
-    "mint": "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e",
-    "spaet": true,
-    "t": 1796444860.6381269
-   },
    {
     "dauer": 258.1937017440796,
     "ersteller_verkauft": true,
@@ -814,6 +791,28 @@
     "mint": "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R",
     "spaet": true,
     "t": 1796448073.0411463
+   },
+   {
+    "dauer": 412.10122561454773,
+    "ersteller_verkauft": true,
+    "kaeufer": 134,
+    "mint": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+    "name": "Pump Quantum Fepe",
+    "sol": 85.00535951199997,
+    "spaet": false,
+    "symbol": "FEPE",
+    "t": 1796448330.1745186
+   },
+   {
+    "dauer": 263.60127210617065,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HhMUqvcftRn18qoKUTHt8VTE6dY8vuNWBi2JzJcdpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 0.2907817790000004,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1796448375.3152914
    }
   ],
   "uebersicht": 1796448163.3379521
