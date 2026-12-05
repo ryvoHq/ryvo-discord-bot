@@ -6,6 +6,8 @@
  "ebenen_trad": "2026-12-05",
  "ezb_tag": "2026-12-04",
  "gesehen": [
+  "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+  "https://www.livemint.com/ai/after-the-crypto-crash-is-wall-street-heading-for-another-tech-bubble-why-ai-valuations-business-models-face-scrutiny-11796479555767.html",
   "https://www.moneycontrol.com/news/business/markets/bitcoin-faces-a-new-reckoning-quantum-computing-fears-30-billion-in-etf-losses-and-nervous-investors-14096844.html",
   "https://www.morningstar.com/markets/smart-investor-top-dividend-stocks-lessons-nvidia-weak-jobs-dampen-2027-rate-hike-calls",
   "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoins-fall-reignites-debate-on-quick-returns-vs-long-term-wealth-gurmeet-chadha-has-a-lesson-for-investors/articleshow/136478033.cms",
@@ -29,6 +31,13 @@
   "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
   "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
   "https://www.deutschlandfunk.de/ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum-102.html",
+  "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+  "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+  "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+  "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326",
+  "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326",
   "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
   "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
   "https://www.thenationalnews.com/future/technology/2026/12/04/bitcoin-crash-pqx-quantum-qday/",
@@ -48,13 +57,6 @@
   "https://www.businesstimes.com.sg/international/us-economy-unexpectedly-sheds-jobs-november-unemployment-rate-falls-4",
   "https://www.thehindubusinessline.com/companies/repo-rate-hike-threatens-double-whammy-for-auto-industry/article71776861.ece",
   "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-will-your-home-loan-emi-increase-check-lowest-expected-rates-of-top-10-lenders-11796389434086.html",
-  "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-  "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-  "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-  "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326",
-  "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326",
   "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
   "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
   "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
@@ -708,19 +710,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3154,
+ "laeufe": 3155,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796503654.551527,
-   1796504604.791682
+   1796504604.791682,
+   1796506704.8992004
   ],
   "stunde": [
-   {
-    "mint": "4vvowa3Ky1QHdqgJF7YtxFJSuSZGjmrUVfVmGQcxpump",
-    "spaet": true,
-    "t": 1796502898.4095345
-   },
    {
     "mint": "FxdiktUbEUAVmTWoBPRZterRwMFicMXsUDmG436Jpump",
     "spaet": true,
@@ -978,6 +976,22 @@
     "spaet": false,
     "symbol": "mayhem",
     "t": 1796506390.4178495
+   },
+   {
+    "dauer": 458.52177691459656,
+    "ersteller_verkauft": false,
+    "kaeufer": 882,
+    "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+    "name": "EducationEmploymentTraining",
+    "sol": 85.0434721929998,
+    "spaet": false,
+    "symbol": "EET",
+    "t": 1796506504.8447595
+   },
+   {
+    "mint": "FmFjBhT6B1FTyBuwST8wcPVznMCrkYPEVGyd5uh4gtni",
+    "spaet": true,
+    "t": 1796506575.6517544
    }
   ],
   "uebersicht": 1796506404.7817943
