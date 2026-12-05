@@ -710,7 +710,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3165,
+ "laeufe": 3166,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -720,11 +720,6 @@
    1796508550.791313
   ],
   "stunde": [
-   {
-    "mint": "CZ1rV4YsrTUoeMSm8GqRe8dfpPdiqoLDdpsLJsH4pump",
-    "spaet": true,
-    "t": 1796505914.998478
-   },
    {
     "dauer": 301.2626779079437,
     "ersteller_verkauft": true,
@@ -1038,6 +1033,44 @@
     "spaet": false,
     "symbol": "Open AI",
     "t": 1796509389.6508465
+   },
+   {
+    "dauer": 163.09738755226135,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "2iEsEJPdxGXmpKRGb4csfwcBz6eHiNMaepnQLfg6pump",
+    "name": "weed",
+    "sol": 0.4966396639999998,
+    "spaet": false,
+    "symbol": "grams",
+    "t": 1796509466.6695437
+   },
+   {
+    "mint": "AWZz5k32vSvDDHjggS7zQBVPv18v6HttoZk4Kh5Vpump",
+    "spaet": true,
+    "t": 1796509501.0123222
+   },
+   {
+    "dauer": 292.6183753013611,
+    "ersteller_verkauft": false,
+    "kaeufer": 536,
+    "mint": "GPqJHZ6i7U9aobJjobFXbzn8sofotxYtafRafdeypump",
+    "name": "Wartime pfp",
+    "sol": 85.02511421599944,
+    "spaet": false,
+    "symbol": "WARTIME",
+    "t": 1796509564.4865704
+   },
+   {
+    "dauer": 411.797101020813,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "818TQ8q7FyV2JmjzgPCLJZrfuP51fcq3vkG9Tm8Mpump",
+    "name": "Elon Sats",
+    "sol": 0.22223878500000022,
+    "spaet": false,
+    "symbol": "$ESATS",
+    "t": 1796509743.3744924
    }
   ],
   "uebersicht": 1796506404.7817943
