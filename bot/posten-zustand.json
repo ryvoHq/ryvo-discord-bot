@@ -708,38 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3076,
+ "laeufe": 3077,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796481432.212488,
    1796481732.3277993,
    1796482332.1565478,
    1796484489.9849303
   ],
   "stunde": [
-   {
-    "dauer": 305.86403369903564,
-    "ersteller_verkauft": false,
-    "kaeufer": 880,
-    "mint": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
-    "name": "Infinite Royale",
-    "sol": 86.02101129599971,
-    "spaet": false,
-    "symbol": "IR",
-    "t": 1796481201.5826573
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GnTX2kWmxVmFWfoFzoFdFQDeRom6EneoYkQQNjGapump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796481452.843815
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1127,6 +1104,28 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1796484639.950534
+   },
+   {
+    "dauer": 49.200554847717285,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "CUiEp9mS4d2j4gyDv2Au4hXxMCz4muhqyGJg9Fs9pump",
+    "name": "rat",
+    "sol": 0.5933342530000001,
+    "spaet": false,
+    "symbol": "rat",
+    "t": 1796484837.1631837
+   },
+   {
+    "dauer": 242.85995435714722,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "Btf7DErwRzmqxYCaBvYs4z8kcEbMuG4gaDeB92aMpump",
+    "name": "China Chip",
+    "sol": -0.045934376999999776,
+    "spaet": false,
+    "symbol": "CHINA",
+    "t": 1796484925.1579952
    }
   ],
   "uebersicht": 1796483590.619067
