@@ -696,7 +696,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2975,
+ "laeufe": 2976,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -705,28 +705,6 @@
    1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 199.05620503425598,
-    "ersteller_verkauft": false,
-    "kaeufer": 629,
-    "mint": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
-    "name": "There is still hope",
-    "sol": 88.30675654099981,
-    "spaet": false,
-    "symbol": "HOPE",
-    "t": 1796453374.0635066
-   },
-   {
-    "dauer": 190.94561624526978,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "F3khp1EHWBor5dZGnNTvhcowE5gZoXpCLSYaYeWMpump",
-    "name": "Post-Quantum Cat",
-    "sol": 0.4678413300000005,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796453376.73611
-   },
    {
     "dauer": 92.1193642616272,
     "ersteller_verkauft": false,
@@ -1000,6 +978,17 @@
     "mint": "AEVVwsf2ai1kjXz9qRbba54yRBfbWCRxQzSMA7mqpump",
     "spaet": true,
     "t": 1796456598.1325078
+   },
+   {
+    "dauer": 297.60025668144226,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "EF7xKTMoERQx1Sy1BNZVKhgpKjF8FFYQRF4W96aPpump",
+    "name": "NPCAT",
+    "sol": 0.07017355999999737,
+    "spaet": false,
+    "symbol": "$NPCC",
+    "t": 1796456940.03288
    }
   ],
   "uebersicht": 1796456403.9559937
