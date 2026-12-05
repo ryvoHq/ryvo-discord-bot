@@ -689,26 +689,16 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2909,
+ "laeufe": 2910,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796436883.5381637,
    1796437238.127762,
-   1796437538.2550173
+   1796437538.2550173,
+   1796438737.9369113
   ],
   "stunde": [
-   {
-    "dauer": 63.433892011642456,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "2y6Qnx5BBHm8PM7WKwxmPpaq1z2ed2H7PYVGWnQCaEbw",
-    "name": "NotInEmploymentEducationTraining",
-    "sol": 3.9445540879999954,
-    "spaet": false,
-    "symbol": "neet",
-    "t": 1796434977.0586777
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1280,6 +1270,65 @@
     "spaet": false,
     "symbol": "QESUS",
     "t": 1796438369.9983447
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+    "name": "Quantum Aura",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QAURA",
+    "t": 1796438439.1307323
+   },
+   {
+    "mint": "7b6vyWZ2hCwrJoBBzdjgWKZqFnjvsua4un73G2Bmpump",
+    "spaet": true,
+    "t": 1796438465.7235215
+   },
+   {
+    "mint": "DWRA7F9iBoU9cJ7RxMRDacXB3C45ePjneXeHAkZ6pump",
+    "spaet": true,
+    "t": 1796438496.1302843
+   },
+   {
+    "dauer": 74.31835079193115,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "9m64BLy2uaz5uXXEvTC9ynq3XGiBa6L4mwoCzP8Gpump",
+    "name": "ni hao cat",
+    "sol": 1.5538833730000035,
+    "spaet": false,
+    "symbol": "mihao",
+    "t": 1796438566.1360297
+   },
+   {
+    "mint": "2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk",
+    "spaet": true,
+    "t": 1796438583.5373442
+   },
+   {
+    "dauer": 244.5985312461853,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "EMZhZ2UhB4XrJSiW1Y1U3B2zj3G6xqJePZZoHGdapump",
+    "name": "SleighRizz",
+    "sol": 2.379732591999997,
+    "spaet": false,
+    "symbol": "$SLEIGH",
+    "t": 1796438709.995043
+   },
+   {
+    "dauer": 1170.0975422859192,
+    "ersteller_verkauft": true,
+    "kaeufer": 344,
+    "mint": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
+    "name": "safecoin",
+    "sol": 85.56820559799974,
+    "spaet": false,
+    "symbol": "safecoin",
+    "t": 1796438728.7202914
    }
   ],
   "uebersicht": 1796436583.6115346
