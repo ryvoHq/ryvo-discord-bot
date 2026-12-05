@@ -676,59 +676,16 @@
  "lab_scan": "2026-12-04",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 2874,
+ "laeufe": 2875,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796425640.3836899,
    1796426238.1170225,
-   1796426538.0752127
+   1796426538.0752127,
+   1796429007.8619692
   ],
   "stunde": [
-   {
-    "dauer": 178.01906204223633,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "vzCCEbe27RJ6hc1zBbn7K5GgzupUSxz36upRd2hpump",
-    "name": "Rod of God",
-    "sol": 0.3370235680000008,
-    "spaet": false,
-    "symbol": "ROG",
-    "t": 1796425196.9175956
-   },
-   {
-    "dauer": 88.92132806777954,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "8TDthdCyzLsTT54LmYr2q8jCB8RyQG4w3nHZPi6xpump",
-    "name": "P=BQP",
-    "sol": 85.00535906699999,
-    "spaet": false,
-    "symbol": "P=BQP",
-    "t": 1796425231.0355005
-   },
-   {
-    "dauer": 268.54301142692566,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "E2qkjqGsDJcJ8BuKeoEd6i9VrymbQ8RHvACzidvmpump",
-    "name": "What Would Jesus Do",
-    "sol": 0.1142909439999994,
-    "spaet": false,
-    "symbol": "WWJD",
-    "t": 1796425285.1046937
-   },
-   {
-    "dauer": 362.40756821632385,
-    "ersteller_verkauft": true,
-    "kaeufer": 538,
-    "mint": "7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump",
-    "name": "The White Bear",
-    "sol": 85.95588591499973,
-    "spaet": false,
-    "symbol": "DUVAL",
-    "t": 1796425359.6525373
-   },
    {
     "mint": "CQbV2HV8xL74pDK3uuvu6ZrqDvvMbG5r9uHfEWAUzqCd",
     "spaet": true,
@@ -986,6 +943,50 @@
     "spaet": false,
     "symbol": "NOBR",
     "t": 1796428603.4008462
+   },
+   {
+    "dauer": 158.0649859905243,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5pich9hXJQChQpY5wGcpeqSUKkvyQoXDKJDpXkcXpump",
+    "name": "Exit Liquidity Cat",
+    "sol": 0.22363797600000007,
+    "spaet": false,
+    "symbol": "$EXITCAT",
+    "t": 1796428754.1232586
+   },
+   {
+    "dauer": 122.38043355941772,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "263AekLnv5uXuAeMU4PiRAP8dh9C3mK1XqTBzPeypump",
+    "name": "Quantum Soots",
+    "sol": 0.2669311950000001,
+    "spaet": false,
+    "symbol": "QS",
+    "t": 1796428773.98166
+   },
+   {
+    "dauer": 155.23717880249023,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "DstSmrpreF3qPrwMcRZcxvVd1bnjyzZhoq7G29Tspump",
+    "name": "The Last Knight",
+    "sol": 1.2922355860000003,
+    "spaet": false,
+    "symbol": "$TEMPLAR",
+    "t": 1796428829.8895645
+   },
+   {
+    "dauer": 189.6310350894928,
+    "ersteller_verkauft": false,
+    "kaeufer": 262,
+    "mint": "2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS",
+    "name": "Psyop Inu",
+    "sol": 85.005359826,
+    "spaet": false,
+    "symbol": "PI",
+    "t": 1796428968.2526872
    }
   ],
   "uebersicht": 1796425640.3836899
@@ -1017,16 +1018,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796320800000,
-   "zeit": 1796324415.7310545
+   "t": 1796425200000,
+   "zeit": 1796429003.7268178
   },
   "fvg:ETH": {
-   "t": 1796306400000,
-   "zeit": 1796310547.4168684
+   "t": 1796425200000,
+   "zeit": 1796429003.7268178
   },
   "fvg:SOL": {
-   "t": 1796306400000,
-   "zeit": 1796310247.590397
+   "t": 1796425200000,
+   "zeit": 1796429003.7268178
   },
   "fvg:xyz:GOLD": {
    "t": 1796392800000,
