@@ -708,36 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3083,
+ "laeufe": 3084,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796484489.9849303,
-   1796485690.406713
+   1796485690.406713,
+   1796486953.2405653
   ],
   "stunde": [
-   {
-    "dauer": 262.22010493278503,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "HA8TvjjGj9EH4bmMc6R2dzFN8gxnDS9fSCdCrCuspump",
-    "name": "irs over nigga",
-    "sol": 0.07012861300000046,
-    "spaet": false,
-    "symbol": "ION",
-    "t": 1796483090.2051294
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "bBpCHMY8PKzs7akdkFjDxhzKppyUVxWTCMFczsHpump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796483172.1964347
-   },
    {
     "mint": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
     "spaet": true,
@@ -1074,6 +1053,22 @@
     "mint": "2omiyWatVFCicUmw4Kfkv32xzUsMUBenrd9HTEUeKMxq",
     "spaet": true,
     "t": 1796486314.734499
+   },
+   {
+    "mint": "9GVo4wMBvKHDP6wwvvKQDrvnD2YE5BU59u4otzBmpump",
+    "spaet": true,
+    "t": 1796486798.606303
+   },
+   {
+    "dauer": 418.9643442630768,
+    "ersteller_verkauft": false,
+    "kaeufer": 1014,
+    "mint": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+    "name": "Jobcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JOB",
+    "t": 1796486902.8954923
    }
   ],
   "uebersicht": 1796483590.619067
