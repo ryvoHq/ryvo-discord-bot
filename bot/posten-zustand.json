@@ -696,24 +696,13 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2959,
+ "laeufe": 2960,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796449063.4652314
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DpRgkvx9gXfZfqzxPoJi674yCWfPWaFNTR6i5cs6pump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796448834.9301326
-   },
    {
     "dauer": 275.7900719642639,
     "ersteller_verkauft": true,
@@ -909,6 +898,27 @@
     "spaet": false,
     "symbol": "PHX",
     "t": 1796452001.8888438
+   },
+   {
+    "mint": "89uM4GPMFpVLZBfMfuYWiXGxX6PQ5H78aLgayg6Lpump",
+    "spaet": true,
+    "t": 1796452203.6738253
+   },
+   {
+    "dauer": 71.79098200798035,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "5KXgJvBfzkeCwNcySWuribaLBt2CQQvSgo4hUkhepump",
+    "name": "Quantum Resistant Bitcoin",
+    "sol": 3.587313874,
+    "spaet": false,
+    "symbol": "QBTC",
+    "t": 1796452310.7388277
+   },
+   {
+    "mint": "AYnRvAkShUeGYkvUC6mdQFw2B1DkKGFhoA7dRerapump",
+    "spaet": true,
+    "t": 1796452321.4616337
    }
   ],
   "uebersicht": 1796451814.5612073
