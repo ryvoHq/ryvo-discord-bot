@@ -696,26 +696,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2976,
+ "laeufe": 2977,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796453661.5673199,
    1796454562.519514,
    1796455162.7736409
   ],
   "stunde": [
-   {
-    "dauer": 92.1193642616272,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "2xA1XNDEnUdhSqsxQCwoXhJCevac5UKgjdMChqUipump",
-    "name": "There Is Still Hope",
-    "sol": 1.921557979999999,
-    "spaet": false,
-    "symbol": "HOPE",
-    "t": 1796453493.9708362
-   },
    {
     "dauer": 314.794810295105,
     "ersteller_verkauft": true,
@@ -989,6 +977,22 @@
     "spaet": false,
     "symbol": "$NPCC",
     "t": 1796456940.03288
+   },
+   {
+    "mint": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
+    "spaet": true,
+    "t": 1796457020.6308076
+   },
+   {
+    "dauer": 420.6147348880768,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "818MYhJsXRizJqnt77rNJrmkWn7rUtSrNBHnEwYkpump",
+    "name": "ABU MATEW",
+    "sol": 0.22647610299999996,
+    "spaet": false,
+    "symbol": "$ABU",
+    "t": 1796457022.8852773
    }
   ],
   "uebersicht": 1796456403.9559937
