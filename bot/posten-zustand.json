@@ -708,26 +708,16 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3066,
+ "laeufe": 3067,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796480832.2055454,
    1796481432.212488,
-   1796481732.3277993
+   1796481732.3277993,
+   1796482332.1565478
   ],
   "stunde": [
-   {
-    "dauer": 1086.1916000843048,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "BtKzZVbBzpJDwWGXPb1bNXKV6RYYCffJq6Yrsnaipump",
-    "name": "Graffiti bulldog",
-    "sol": 22.760303242,
-    "spaet": false,
-    "symbol": "grabull",
-    "t": 1796478567.8341985
-   },
    {
     "mint": "5Ch87M6YEcreER91Cm82EnvYR8SzQMY6JmhnKVY2pump",
     "spaet": true,
@@ -956,6 +946,39 @@
     "spaet": false,
     "symbol": "ZOLANA",
     "t": 1796481892.3331265
+   },
+   {
+    "dauer": 426.25337743759155,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "4zWbgjqCgZGkM2WoTUV7jgpeygTmfj7pUSwfJcR1pump",
+    "name": "trench life",
+    "sol": 0.31052730800000045,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796482189.406528
+   },
+   {
+    "dauer": 572.7372789382935,
+    "ersteller_verkauft": false,
+    "kaeufer": 720,
+    "mint": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
+    "name": "Fearcoin",
+    "sol": 75.33903824799992,
+    "spaet": false,
+    "symbol": "FEAR",
+    "t": 1796482225.2943661
+   },
+   {
+    "dauer": 208.4771318435669,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "G9cvQq5PwQnkCQzGP6MpLs4GSSU6UTGNyiysW2zupump",
+    "name": "cattack",
+    "sol": 0.41008419699999904,
+    "spaet": false,
+    "symbol": "$cattack",
+    "t": 1796482240.2516615
    }
   ],
   "uebersicht": 1796479578.2500768
