@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3055,
+ "laeufe": 3056,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -832,6 +832,39 @@
     "mint": "5Ch87M6YEcreER91Cm82EnvYR8SzQMY6JmhnKVY2pump",
     "spaet": true,
     "t": 1796478894.9785707
+   },
+   {
+    "dauer": 146.16109418869019,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "9LmcGcW3b7wdpxz3LyZxSbcGtHp6gMRkcMiv9AD4pump",
+    "name": "Post Pepe",
+    "sol": 0.5269197330000011,
+    "spaet": false,
+    "symbol": "PEPE",
+    "t": 1796479150.7606626
+   },
+   {
+    "dauer": 331.1692612171173,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "EVfs8B7JuwQ6k8kRR9vQRsL1MY7SzHozW99sCDydpump",
+    "name": "Panik",
+    "sol": 0.1985932349999994,
+    "spaet": false,
+    "symbol": "PANIK",
+    "t": 1796479190.0723267
+   },
+   {
+    "dauer": 0.0007412433624267578,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "FYrL8r4SZhNKM2WrgCjftu9qmobMhYcxj4sLA7fDpump",
+    "name": "Quantum Stonk",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QUANTONK",
+    "t": 1796479226.139837
    }
   ],
   "uebersicht": 1796475932.2989147
@@ -867,8 +900,8 @@
    "zeit": 1796429003.7268178
   },
   "fvg:ETH": {
-   "t": 1796425200000,
-   "zeit": 1796429003.7268178
+   "t": 1796475600000,
+   "zeit": 1796479277.277146
   },
   "fvg:SOL": {
    "t": 1796425200000,
