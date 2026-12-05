@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-04",
+ "aktien_tag": "2026-12-05",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-05",
  "ebenen_krypto": "2026-12-05",
@@ -708,41 +708,15 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3147,
+ "laeufe": 3148,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796501855.0067704,
-   1796503654.551527
+   1796503654.551527,
+   1796504604.791682
   ],
   "stunde": [
-   {
-    "dauer": 499.6470229625702,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "2fRJEywZghCrJ6P8NrtNCj59zxKdGtXUUaMJcovopump",
-    "name": "cat cow",
-    "sol": 0.28588236200000006,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1796500768.3399675
-   },
-   {
-    "dauer": 393.24980306625366,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "FK5wQQ7mYjzLpah98ihvrQH2rLqH5MeXR5KtWjZMpump",
-    "name": "Suits",
-    "sol": 0.5701957689999999,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796500857.7572525
-   },
-   {
-    "mint": "bWGv3zLhwsoz7EK892gAjtkc1xXTVRp7CLAHDTzpump",
-    "spaet": true,
-    "t": 1796500966.0188518
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1055,6 +1029,39 @@
     "mint": "Cib9s1m9LZMbvbxUk3TgyejbHiNtehh46PURtL7Ppump",
     "spaet": true,
     "t": 1796504274.25394
+   },
+   {
+    "dauer": 157.98812079429626,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "9cLz38KksnLYJueSeXc8nbFR5PeMByLNWicrMRjCpump",
+    "name": "Two Idiots Trading Solana",
+    "sol": 0.07363164200000004,
+    "spaet": false,
+    "symbol": "TITS",
+    "t": 1796504371.944316
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+    "name": "Memestonk",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEMESTONK",
+    "t": 1796504400.6879184
+   },
+   {
+    "dauer": 215.16547346115112,
+    "ersteller_verkauft": true,
+    "kaeufer": 538,
+    "mint": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+    "name": "p(zoo)",
+    "sol": 81.97343682299976,
+    "spaet": false,
+    "symbol": "p(zoo)",
+    "t": 1796504520.6991029
    }
   ],
   "uebersicht": 1796502754.5574949
