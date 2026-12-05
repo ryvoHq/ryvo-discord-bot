@@ -689,7 +689,7 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2888,
+ "laeufe": 2889,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1071,9 +1071,41 @@
     "spaet": false,
     "symbol": "PANIC",
     "t": 1796432594.812892
+   },
+   {
+    "dauer": 567.7637362480164,
+    "ersteller_verkauft": false,
+    "kaeufer": 43,
+    "mint": "EDpMNdgNkReBFNMFJ9ExwAghvLnycNknq4w4u6Gzpump",
+    "name": "Dog Think",
+    "sol": 0.03604493599999987,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1796432654.4186285
+   },
+   {
+    "mint": "3aLenYQ5DTqATSkBAdFgTp1fvJabm8RwGxRY2nQ8pump",
+    "spaet": true,
+    "t": 1796432666.7837107
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "e9xbUBrcLVwd9DK4yeM6wz32SQRL3SgYXuGVFhgpump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796432705.7061675
+   },
+   {
+    "mint": "3iEgj9DaGUs1Qhh5QCDsEEXUNooYjLieSi5sbWDtpump",
+    "spaet": true,
+    "t": 1796432863.5315437
    }
   ],
-  "uebersicht": 1796429304.4263434
+  "uebersicht": 1796432946.7724016
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
