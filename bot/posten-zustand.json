@@ -708,7 +708,7 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3089,
+ "laeufe": 3090,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -716,17 +716,6 @@
    1796486953.2405653
   ],
   "stunde": [
-   {
-    "dauer": 242.85995435714722,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "Btf7DErwRzmqxYCaBvYs4z8kcEbMuG4gaDeB92aMpump",
-    "name": "China Chip",
-    "sol": -0.045934376999999776,
-    "spaet": false,
-    "symbol": "CHINA",
-    "t": 1796484925.1579952
-   },
    {
     "dauer": 196.87377381324768,
     "ersteller_verkauft": false,
@@ -1001,6 +990,39 @@
     "mint": "9Vn4wkfETQoyD9zZNkpaGdQErTmPwWMcGj3wKEafpump",
     "spaet": true,
     "t": 1796488374.769069
+   },
+   {
+    "dauer": 39.02042484283447,
+    "ersteller_verkauft": false,
+    "kaeufer": 234,
+    "mint": "BZNKe5gwVcz6T7tdD15YpaG8P2AgPuBvms4f7Xu8pump",
+    "name": "Jackalcoin",
+    "sol": 67.00399552599988,
+    "spaet": false,
+    "symbol": "JACKAL",
+    "t": 1796488468.289977
+   },
+   {
+    "dauer": 95.21498823165894,
+    "ersteller_verkauft": false,
+    "kaeufer": 42,
+    "mint": "7BmkZAxNu1ZQzrcS4xBbpD8ccJZTyTNGYiwQDaXApump",
+    "name": "Megan Fox",
+    "sol": 1.5494716449999997,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1796488482.3041143
+   },
+   {
+    "dauer": 96.46287846565247,
+    "ersteller_verkauft": true,
+    "kaeufer": 105,
+    "mint": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+    "name": "CRUMB WARS",
+    "sol": 84.91776356299998,
+    "spaet": false,
+    "symbol": "CRUMB",
+    "t": 1796488752.6156309
    }
   ],
   "uebersicht": 1796487254.0499065
