@@ -696,22 +696,11 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3007,
+ "laeufe": 3008,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 229.40226864814758,
-    "ersteller_verkauft": true,
-    "kaeufer": 41,
-    "mint": "A4evfixoso4XmMSqkRAXFb66KEmdKbpTMCjj8pr8pump",
-    "name": "Big rooster",
-    "sol": 0.26184358500000054,
-    "spaet": false,
-    "symbol": "$COCK",
-    "t": 1796462229.5911384
-   },
    {
     "mint": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
     "spaet": true,
@@ -863,6 +852,17 @@
     "spaet": false,
     "symbol": "SELL",
     "t": 1796465399.4621313
+   },
+   {
+    "dauer": 111.5489411354065,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "7BQpo5ACHjMB6hkywRj5Zd6JHcMt3A3s26T5mREHpump",
+    "name": "No Freeze",
+    "sol": 85.00535909199999,
+    "spaet": false,
+    "symbol": "NO",
+    "t": 1796465599.3842494
    }
   ],
   "uebersicht": 1796463999.6698227
