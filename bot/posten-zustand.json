@@ -696,26 +696,14 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 2998,
+ "laeufe": 2999,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796459746.7288904,
    1796460946.8340654,
    1796461247.0074756
   ],
   "stunde": [
-   {
-    "dauer": 970.2234914302826,
-    "ersteller_verkauft": false,
-    "kaeufer": 550,
-    "mint": "4JmU7QY5JiUXjAZidqDy1WdMBMRiTWmdbhMpU1C1pump",
-    "name": "The Frozen Bull",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Satoshi",
-    "t": 1796459538.2012203
-   },
    {
     "dauer": 125.69544053077698,
     "ersteller_verkauft": true,
@@ -883,6 +871,28 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1796463059.7148461
+   },
+   {
+    "dauer": 107.57645750045776,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "CX8SBuZUtorxZDNnd9SSkGLNVo6RoEU3RCYq6dQspump",
+    "name": "Freiza Satoshi",
+    "sol": 0.16989740800000003,
+    "spaet": false,
+    "symbol": "solana",
+    "t": 1796463139.1080723
+   },
+   {
+    "dauer": 24.843462467193604,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "EVbZnXverehybRyVbYskiKp3f3QEEjorQn1SrK9xpump",
+    "name": "Mumu the Bear",
+    "sol": 85.00535907499999,
+    "spaet": false,
+    "symbol": "MUBEAR",
+    "t": 1796463349.2794232
    }
   ],
   "uebersicht": 1796460148.0097852
