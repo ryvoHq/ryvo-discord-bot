@@ -696,21 +696,11 @@
   "Short SHIB 00:13 UTC, open at 0.0029"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3026,
+ "laeufe": 3027,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9xeeQ4bGsiT73YQ3RjVdgRMXTFDE7d9GtJ6RndNEpump",
-    "spaet": true,
-    "t": 1796467251.689047
-   },
-   {
-    "mint": "8AJ96UN8uhKx6o3HdFoSTPMXH2PyySUfvZWqLjySETCH",
-    "spaet": true,
-    "t": 1796467439.0194013
-   },
    {
     "mint": "2yhUGw16dQAcMo6rV4ze8VQVdjKwPFeTidUrCgRSpump",
     "spaet": true,
@@ -913,6 +903,17 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796470389.2293246
+   },
+   {
+    "dauer": 337.03829646110535,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "HuaKFDm3Ei8FVuqJobfPWmTiUhFzSuoHpxppEYszpump",
+    "name": "Altcoin",
+    "sol": 1.068086615000005,
+    "spaet": false,
+    "symbol": "ALT",
+    "t": 1796470957.4349701
    }
   ],
   "uebersicht": 1796468616.359196
