@@ -710,26 +710,14 @@
   "Short BTC closed, win +2.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3169,
+ "laeufe": 3170,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796507004.762759,
    1796507950.2922335,
    1796508550.791313
   ],
   "stunde": [
-   {
-    "dauer": 921.0258927345276,
-    "ersteller_verkauft": false,
-    "kaeufer": 829,
-    "mint": "8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump",
-    "name": "Decentralized Anonymous Org.",
-    "sol": 84.93030053599931,
-    "spaet": false,
-    "symbol": "DAO",
-    "t": 1796506963.91163
-   },
    {
     "mint": "ATMeZ5vqVED7w3bwkQ2aL6cwn1XGAPAUpqJZqHjapump",
     "spaet": true,
@@ -1054,6 +1042,60 @@
     "mint": "BWGRX8AZiv8DGyNW395ycWfvuK3h2N4wrEUvsAjKpump",
     "spaet": true,
     "t": 1796510257.9764674
+   },
+   {
+    "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+    "spaet": true,
+    "t": 1796510406.9058404
+   },
+   {
+    "dauer": 109.9100193977356,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "5HZ64h1JJZUQzR74dcebrPkJC1xSBMCZsuieAMNfpump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.17102004100000012,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1796510423.2702234
+   },
+   {
+    "mint": "2C1z2UiMuYVsvWxurgRMsgBg4iv7PYpPzz5tFg2qpump",
+    "spaet": true,
+    "t": 1796510453.7629702
+   },
+   {
+    "dauer": 331.1880216598511,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "EDkGNXXCjzhKkgoxaELvppJsgDrHHnzTdATgRToGpump",
+    "name": "Nova Coin",
+    "sol": 0.09847825699999996,
+    "spaet": false,
+    "symbol": "$Nova c",
+    "t": 1796510485.9264443
+   },
+   {
+    "dauer": 32.18590784072876,
+    "ersteller_verkauft": false,
+    "kaeufer": 245,
+    "mint": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+    "name": "Ottocoin",
+    "sol": 84.50202699100002,
+    "spaet": false,
+    "symbol": "Otto",
+    "t": 1796510523.5053735
+   },
+   {
+    "dauer": 304.63866353034973,
+    "ersteller_verkauft": false,
+    "kaeufer": 61,
+    "mint": "6kS1Arc9QdytJrDryUb6HyGU42bf5k956Vk9VysTpump",
+    "name": "Braden Peters",
+    "sol": 85.00535917199997,
+    "spaet": false,
+    "symbol": "JAW",
+    "t": 1796510603.4897785
    }
   ],
   "uebersicht": 1796510051.2583668
