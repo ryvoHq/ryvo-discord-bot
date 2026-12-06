@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3311,
+ "laeufe": 3312,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796549360.1183183
   ],
   "stunde": [
-   {
-    "dauer": 269.9082353115082,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "3H5rdaajqdChBjtR3A3jjMYHNL8yf8oRwja6pJWNpump",
-    "name": "Sausage in a Bun",
-    "sol": 0.307428546000001,
-    "spaet": false,
-    "symbol": "Siab",
-    "t": 1796546394.5231068
-   },
    {
     "dauer": 216.4653515815735,
     "ersteller_verkauft": true,
@@ -1007,6 +996,11 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1796549644.8966374
+   },
+   {
+    "mint": "GDcphvwESFL12f3ZWwKZJUyXrxqC5rkoY5y1FEwpump",
+    "spaet": true,
+    "t": 1796549702.231675
    }
   ],
   "uebersicht": 1796548160.3258197
