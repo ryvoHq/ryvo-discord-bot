@@ -701,42 +701,14 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3312,
+ "laeufe": 3313,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796546613.6973681,
    1796548160.3258197,
    1796549360.1183183
   ],
   "stunde": [
-   {
-    "dauer": 216.4653515815735,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "FPyku6EQ35mGuRcqhu49n3PAp6ksPu1H45UWxThopump",
-    "name": "ULTRAPAID",
-    "sol": 0.28794618900000046,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1796546500.3525949
-   },
-   {
-    "dauer": 259.77151823043823,
-    "ersteller_verkauft": false,
-    "kaeufer": 477,
-    "mint": "FgjohwWmi6884vRkefupLFr4UJ8zMsJMaZHz747apump",
-    "name": "Safe Inu",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796546521.1287506
-   },
-   {
-    "mint": "7CRYd1gptoaNSSeqFvxBFr3nJtTNqzpSvpEjr5QApump",
-    "spaet": true,
-    "t": 1796546599.0725305
-   },
    {
     "mint": "HrN41e7uyJDJbBTCmiW7arMb6fMPVTkvdfHxNhgrpump",
     "spaet": true,
@@ -1001,6 +973,11 @@
     "mint": "GDcphvwESFL12f3ZWwKZJUyXrxqC5rkoY5y1FEwpump",
     "spaet": true,
     "t": 1796549702.231675
+   },
+   {
+    "mint": "GdGTvwC41PtqPK6w11G58KeVF6gKwXZxwc9kJszKpump",
+    "spaet": true,
+    "t": 1796550064.5846126
    }
   ],
   "uebersicht": 1796548160.3258197
