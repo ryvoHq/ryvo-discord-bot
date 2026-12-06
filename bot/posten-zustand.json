@@ -701,48 +701,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3275,
+ "laeufe": 3276,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796537157.6776214,
    1796538403.3213,
-   1796539603.4518967
+   1796539603.4518967,
+   1796540203.2899773
   ],
   "stunde": [
-   {
-    "dauer": 84.1117103099823,
-    "ersteller_verkauft": false,
-    "kaeufer": 152,
-    "mint": "Gap3VRg346KEzPbM7txxhq8RfCEaKpN68MqsCFNHpump",
-    "name": "Quantum Inu",
-    "sol": 85.0053592840001,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796536558.888784
-   },
-   {
-    "dauer": 210.48755526542664,
-    "ersteller_verkauft": true,
-    "kaeufer": 176,
-    "mint": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
-    "name": "Treasures Finance",
-    "sol": 81.79647069800004,
-    "spaet": false,
-    "symbol": "Treasures",
-    "t": 1796536563.977739
-   },
-   {
-    "dauer": 601.2582395076752,
-    "ersteller_verkauft": true,
-    "kaeufer": 181,
-    "mint": "CMs3Vd5qbawJKdepmu9GZJnSzNqBn2ABbBdrWSk6pump",
-    "name": "Quantus",
-    "sol": 85.010398779,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796536578.936828
-   },
    {
     "dauer": 74.13954091072083,
     "ersteller_verkauft": false,
@@ -948,9 +916,36 @@
     "spaet": false,
     "symbol": "FRYQUID",
     "t": 1796539764.8428462
+   },
+   {
+    "mint": "3Nrf3GWE6EtaivgcG14gLFnz1QPL4Myzng2EwmcHpump",
+    "spaet": true,
+    "t": 1796539931.0646913
+   },
+   {
+    "dauer": 375.3771345615387,
+    "ersteller_verkauft": false,
+    "kaeufer": 421,
+    "mint": "4smGcGfwgsoAh6JMWjkUNEddraD6VZTsSJZMY4ufpMeP",
+    "name": "YourCraft",
+    "sol": 84.58601185499977,
+    "spaet": false,
+    "symbol": "YOURCRAFT",
+    "t": 1796540001.8640535
+   },
+   {
+    "dauer": 189.27651715278625,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "CZ2L92ZmhGz1gSQ3fC2PEG54bhkGobWTEbQUYpUupump",
+    "name": "P=NIS",
+    "sol": 0.03903142800000003,
+    "spaet": false,
+    "symbol": "P=NIS",
+    "t": 1796540021.7413218
    }
   ],
-  "uebersicht": 1796536557.7769709
+  "uebersicht": 1796540203.2899773
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
