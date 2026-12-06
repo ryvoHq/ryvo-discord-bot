@@ -720,20 +720,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3479,
+ "laeufe": 3480,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796593670.0338986,
    1796593969.8086443,
-   1796595170.4754884
+   1796595170.4754884,
+   1796596716.8217387
   ],
   "stunde": [
-   {
-    "mint": "Fwe3v1nEVZuyah8eHiyXYwuiZMZegH5iDQmZuXrCpump",
-    "spaet": true,
-    "t": 1796592993.261412
-   },
    {
     "mint": "BT3wFi5s2v5qgBP3htwJtTdzdUi8HGvURBb1APVSpump",
     "spaet": true,
@@ -1015,6 +1011,39 @@
     "spaet": false,
     "symbol": "DOGE2",
     "t": 1796596367.2969174
+   },
+   {
+    "dauer": 293.7115652561188,
+    "ersteller_verkauft": false,
+    "kaeufer": 804,
+    "mint": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+    "name": "275X",
+    "sol": 81.89664466,
+    "spaet": false,
+    "symbol": "275X",
+    "t": 1796596472.0357387
+   },
+   {
+    "dauer": 221.92148804664612,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "8C6CcCYP1CYhgmm7rvKWLagUUkfnHid7yKxDYVh8pump",
+    "name": "DICKTENSOR",
+    "sol": 0.14604065499999938,
+    "spaet": false,
+    "symbol": "DAO",
+    "t": 1796596641.9558733
+   },
+   {
+    "dauer": 177.47065210342407,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "AEyK61jUk3B7deUEkfCH7dCYG6TRYyZipHWnoJPWpump",
+    "name": "cool",
+    "sol": 0.03170201799999996,
+    "spaet": false,
+    "symbol": "$cool",
+    "t": 1796596712.1720495
    }
   ],
   "uebersicht": 1796593969.8086443
