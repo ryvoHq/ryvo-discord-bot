@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3451,
+ "laeufe": 3452,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -729,17 +729,6 @@
    1796587876.2389858
   ],
   "stunde": [
-   {
-    "dauer": 106.23569917678833,
-    "ersteller_verkauft": false,
-    "kaeufer": 348,
-    "mint": "3aNiaaesu9aLV9Gk3o3eA62bNjDnU9t6GGGnMcFQpump",
-    "name": "The Pregnant Man",
-    "sol": 68.3999943239998,
-    "spaet": false,
-    "symbol": "BILL",
-    "t": 1796585405.4862816
-   },
    {
     "dauer": 181.78381061553955,
     "ersteller_verkauft": false,
@@ -967,6 +956,11 @@
     "spaet": false,
     "symbol": "CAR",
     "t": 1796588767.0817196
+   },
+   {
+    "mint": "CzbvcnSJNHr2LooSY7EyGJHnoGaujZJEy1GJMBkppump",
+    "spaet": true,
+    "t": 1796588836.1027367
    }
   ],
   "uebersicht": 1796586018.4439342
