@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3470,
+ "laeufe": 3471,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -730,17 +730,6 @@
    1796593969.8086443
   ],
   "stunde": [
-   {
-    "dauer": 263.4414258003235,
-    "ersteller_verkauft": true,
-    "kaeufer": 589,
-    "mint": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
-    "name": "Liminal Houseshare",
-    "sol": 84.70570151999965,
-    "spaet": false,
-    "symbol": "Houseshare",
-    "t": 1796590637.870816
-   },
    {
     "dauer": 374.722291469574,
     "ersteller_verkauft": true,
@@ -951,6 +940,17 @@
     "spaet": false,
     "symbol": "bottom",
     "t": 1796593890.3762167
+   },
+   {
+    "dauer": 113.66232252120972,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "7QBYtWcxoXUrQAtZok5SuHzNv9HFFdJBtaWZTpNMpump",
+    "name": "wind",
+    "sol": 1.9758432379999986,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796594160.9396896
    }
   ],
   "uebersicht": 1796593969.8086443
