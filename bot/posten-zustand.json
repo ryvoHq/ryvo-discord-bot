@@ -720,48 +720,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3447,
+ "laeufe": 3448,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796584218.5555847,
    1796585118.201151,
    1796586018.4439342,
-   1796587576.2994661
+   1796587576.2994661,
+   1796587876.2389858
   ],
   "stunde": [
-   {
-    "mint": "9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump",
-    "spaet": true,
-    "t": 1796584022.622179
-   },
-   {
-    "mint": "58fpz9ksLpQJzDFrckY8HsBGn4ufdP7WDrCtixgZpump",
-    "spaet": true,
-    "t": 1796584083.3010943
-   },
-   {
-    "dauer": 538.7352933883667,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "pMiA45VPVLzGvbB48ASroukxjX82uMReEWXY1uUpump",
-    "name": "SpaceX",
-    "sol": 85.00535913900002,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1796584092.8568676
-   },
-   {
-    "dauer": 368.1316878795624,
-    "ersteller_verkauft": true,
-    "kaeufer": 503,
-    "mint": "quanhTAQy5WjvyPLheN1ZLaPinwrJ6YGTv1rvNGdgFQ",
-    "name": "maxing",
-    "sol": 86.22649624199988,
-    "spaet": false,
-    "symbol": "maxing",
-    "t": 1796584142.383355
-   },
    {
     "dauer": 165.60570311546326,
     "ersteller_verkauft": true,
@@ -1027,6 +995,33 @@
     "spaet": false,
     "symbol": "GARY",
     "t": 1796587481.7144184
+   },
+   {
+    "mint": "DehSbqp8kC5KUzDasnmh2Hg1QLRYCtA5Ydvr4Rkppump",
+    "spaet": true,
+    "t": 1796587751.324893
+   },
+   {
+    "dauer": 175.7924563884735,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "CMN8GwTqCbnCwnShA6K4nF3iryfdexEeXvJV5t4Ypump",
+    "name": "PUMP NILO",
+    "sol": 0.6255334009999999,
+    "spaet": false,
+    "symbol": "NILo",
+    "t": 1796587766.8983555
+   },
+   {
+    "dauer": 727.8512532711029,
+    "ersteller_verkauft": false,
+    "kaeufer": 808,
+    "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+    "name": "AI decelerationism",
+    "sol": 59.02316477299975,
+    "spaet": false,
+    "symbol": "ai/dec",
+    "t": 1796587773.534653
    }
   ],
   "uebersicht": 1796586018.4439342
