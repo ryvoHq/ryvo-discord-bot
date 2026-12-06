@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3448,
+ "laeufe": 3449,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -730,22 +730,6 @@
    1796587876.2389858
   ],
   "stunde": [
-   {
-    "dauer": 165.60570311546326,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "2FrUK7uNzccQZcax4SqaiLVsb3MWrjrfX4mdNdVHpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.10317504099999993,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796584365.8173096
-   },
-   {
-    "mint": "CGb6TwUwqWbRmfCAasqK324MmNtXQHkbF5ho7z4Ypump",
-    "spaet": true,
-    "t": 1796584443.6453784
-   },
    {
     "dauer": 181.286541223526,
     "ersteller_verkauft": false,
@@ -1022,6 +1006,17 @@
     "spaet": false,
     "symbol": "ai/dec",
     "t": 1796587773.534653
+   },
+   {
+    "dauer": 370.2865295410156,
+    "ersteller_verkauft": true,
+    "kaeufer": 123,
+    "mint": "4VpLNrpJNihRzVzYvt36xA2sCeYrbsJGmxG775Xepump",
+    "name": "Satoshi Fake News",
+    "sol": 14.262111619000006,
+    "spaet": false,
+    "symbol": "Satoshi",
+    "t": 1796588165.0727377
    }
   ],
   "uebersicht": 1796586018.4439342
