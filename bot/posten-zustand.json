@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3301,
+ "laeufe": 3302,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,16 +710,6 @@
    1796546613.6973681
   ],
   "stunde": [
-   {
-    "mint": "C9Ru1SPJR5MhdYt4ovHnGZNaFE8ftLCdmf7VJLD5pump",
-    "spaet": true,
-    "t": 1796543636.798815
-   },
-   {
-    "mint": "6QHPqA5UoBg5q1pyY2ZhyKCDUXvtFsgxYLVy3fZzpump",
-    "spaet": true,
-    "t": 1796543638.7209675
-   },
    {
     "mint": "3rfTDDuw4XpMga2A7xsLPDohbj6gFKhUAh45fLdVpump",
     "spaet": true,
@@ -973,6 +963,44 @@
     "spaet": false,
     "symbol": "Warren",
     "t": 1796546954.8528376
+   },
+   {
+    "mint": "AWu3ZHNRBzofMMSmTxJmApMXYky93fHmdx4o9GYYpump",
+    "spaet": true,
+    "t": 1796547005.175498
+   },
+   {
+    "dauer": 357.618136882782,
+    "ersteller_verkauft": false,
+    "kaeufer": 145,
+    "mint": "DX9YEgUMsggvY1RfyAC1KysMRNwnM7RvbgBJhQigpump",
+    "name": "Anthropic",
+    "sol": 85.00535916100011,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1796547030.0339928
+   },
+   {
+    "dauer": 178.2374336719513,
+    "ersteller_verkauft": false,
+    "kaeufer": 562,
+    "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+    "name": "The Odyssean Bear",
+    "sol": 85.00536072999991,
+    "spaet": false,
+    "symbol": "クマ",
+    "t": 1796547030.8785129
+   },
+   {
+    "dauer": 138.83848357200623,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "2xSndDyqFBKAVVMdFhuRZVVKmAZHSKMCsRw33gPLpump",
+    "name": "STENKS",
+    "sol": 0.43426740099999983,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796547034.3945296
    }
   ],
   "uebersicht": 1796544508.5593998
