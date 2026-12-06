@@ -713,37 +713,14 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3337,
+ "laeufe": 3338,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796553646.600857,
    1796554546.1204536,
    1796556724.04589
   ],
   "stunde": [
-   {
-    "dauer": 577.1266605854034,
-    "ersteller_verkauft": false,
-    "kaeufer": 307,
-    "mint": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
-    "name": "Nabicoin",
-    "sol": 82.25241923699997,
-    "spaet": false,
-    "symbol": "NABI",
-    "t": 1796553556.0012043
-   },
-   {
-    "dauer": 585.1533632278442,
-    "ersteller_verkauft": false,
-    "kaeufer": 190,
-    "mint": "3BNtoEeLik19hLeRZ3GN5ufM9nJjmNJhdFPcEQRYpump",
-    "name": "Quantus",
-    "sol": 85.0183677520002,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796553687.3358948
-   },
    {
     "dauer": 188.51806664466858,
     "ersteller_verkauft": true,
@@ -873,6 +850,27 @@
     "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump",
     "spaet": true,
     "t": 1796556627.3397324
+   },
+   {
+    "mint": "3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump",
+    "spaet": true,
+    "t": 1796557065.609819
+   },
+   {
+    "dauer": 178.1596748828888,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "6WEHSB9Ro44qf4ScJGe4WsHzdA1YK66xSrdxPXRHpump",
+    "name": "SUS DUCK 🦆",
+    "sol": 0.08555402499999971,
+    "spaet": false,
+    "symbol": "$SUSDUCK",
+    "t": 1796557168.7238517
+   },
+   {
+    "mint": "4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump",
+    "spaet": true,
+    "t": 1796557230.7798293
    }
   ],
   "uebersicht": 1796555446.203687
