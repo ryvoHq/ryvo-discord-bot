@@ -714,51 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3397,
+ "laeufe": 3398,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796573183.0246692
   ],
   "stunde": [
-   {
-    "dauer": 72.67650294303894,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "5qPwtG9ott27cCrihw2Z4oFe427q7rMQEVLiXfjKpump",
-    "name": "Quantus",
-    "sol": 85.00535920600004,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796570331.0216491
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "xkkjdbJfSx6xXV63DnKMEiGAa5GYyNrZWiMEi1kpump",
-    "name": "G0TF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "G0TF",
-    "t": 1796570337.9703054
-   },
-   {
-    "dauer": 90.07939219474792,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "9w9ehBbx3mPCaDAUvDMBraT1fJAFQBrJoewCGxbcpump",
-    "name": "MONEYY",
-    "sol": 0.31574383299999986,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1796570414.5905926
-   },
-   {
-    "mint": "7Sj8V13APkN8jUGz6UzR9yVWwbQNhoLfATEjnLX8pump",
-    "spaet": true,
-    "t": 1796570420.32068
-   },
    {
     "dauer": 438.19177627563477,
     "ersteller_verkauft": true,
@@ -958,6 +920,28 @@
     "mint": "AnrjMvnU8YJF1eNQ61v6ttWyhrewbD8KuWADUczGpump",
     "spaet": true,
     "t": 1796573686.9783697
+   },
+   {
+    "dauer": 1283.7068288326263,
+    "ersteller_verkauft": false,
+    "kaeufer": 208,
+    "mint": "7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump",
+    "name": "gloop",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GLOOP",
+    "t": 1796573788.6417048
+   },
+   {
+    "dauer": 716.1467907428741,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "3X4P3wDx3uR59fuHftW7FC42FFhT16TQBA9A3Fhvpump",
+    "name": "BIBI",
+    "sol": -0.030307205000000052,
+    "spaet": false,
+    "symbol": "BIBI",
+    "t": 1796573902.842037
    }
   ],
   "uebersicht": 1796570742.5240748
