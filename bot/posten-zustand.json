@@ -720,27 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3481,
+ "laeufe": 3482,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796593670.0338986,
    1796593969.8086443,
    1796595170.4754884,
    1796596716.8217387
   ],
   "stunde": [
-   {
-    "dauer": 498.8202238082886,
-    "ersteller_verkauft": false,
-    "kaeufer": 557,
-    "mint": "GXppWkwSTtZ4HWWUZgUDu2pwLo6L4x5mACXvdsFtTgox",
-    "name": "Singularity Inu",
-    "sol": 82.45936252199958,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796593609.8516262
-   },
    {
     "dauer": 583.3232469558716,
     "ersteller_verkauft": true,
@@ -1061,6 +1049,33 @@
     "spaet": false,
     "symbol": "GTAVI",
     "t": 1796596791.2037446
+   },
+   {
+    "dauer": 78.54277157783508,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "5MBEQrxuLvpuSMJJXGL1krXw5AWrNRcmUP9Bkmfypump",
+    "name": "niggabut",
+    "sol": 0.410465908,
+    "spaet": false,
+    "symbol": "Solana",
+    "t": 1796597144.8930507
+   },
+   {
+    "mint": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+    "spaet": true,
+    "t": 1796597240.653024
+   },
+   {
+    "dauer": 564.7878334522247,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "DRTG5hXXccPD13muHqnFLMHvBhtqvP3wT9Z33NnLpump",
+    "name": "1 Share of Spacex",
+    "sol": 0.07159606700000001,
+    "spaet": false,
+    "symbol": "$SOP",
+    "t": 1796597276.6154976
    }
   ],
   "uebersicht": 1796593969.8086443
