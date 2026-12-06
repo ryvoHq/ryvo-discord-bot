@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3428,
+ "laeufe": 3429,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -722,28 +722,6 @@
    1796582351.3324893
   ],
   "stunde": [
-   {
-    "dauer": 35.809441566467285,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "6uTFRDmLj45tT96m1Z8h8BxEb5LWvFzRxZYhT4Yspump",
-    "name": "SUS DUCK 🦆",
-    "sol": 3.923714982,
-    "spaet": false,
-    "symbol": "$SUSDUCK",
-    "t": 1796578755.122301
-   },
-   {
-    "dauer": 143.186368227005,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "EBnGvTCfsC3niweTtRW15z5xivcMMnt3sDUwJnTXpump",
-    "name": "QUANTISTIC COMPUTER",
-    "sol": 0.3407998779999997,
-    "spaet": false,
-    "symbol": "QNTC",
-    "t": 1796579034.8038065
-   },
    {
     "dauer": 80.51553297042847,
     "ersteller_verkauft": true,
@@ -949,6 +927,33 @@
     "spaet": false,
     "symbol": "Jesus",
     "t": 1796582209.2786207
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GDtxZsaUycFnsa6GF7MfRdymNus354YgtaRWcocRpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1796582404.0936227
+   },
+   {
+    "mint": "Af5DtM4SAeTkvjJRgh21hN7YKMzSdxYkwpQAAw39pump",
+    "spaet": true,
+    "t": 1796582426.5221698
+   },
+   {
+    "dauer": 642.520626783371,
+    "ersteller_verkauft": true,
+    "kaeufer": 51,
+    "mint": "3brts9SULaU8dH57tVehJuH9Q9pGwRB3rWtMQAvmpump",
+    "name": "RICH PIGEON 🐦💸",
+    "sol": -1.1566699519999997,
+    "spaet": false,
+    "symbol": "$COO",
+    "t": 1796582599.1173897
    }
   ],
   "uebersicht": 1796582351.3324893
