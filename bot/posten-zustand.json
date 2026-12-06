@@ -720,27 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3471,
+ "laeufe": 3472,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796590923.9595516,
    1796592124.3089397,
    1796593670.0338986,
    1796593969.8086443
   ],
   "stunde": [
-   {
-    "dauer": 374.722291469574,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "6e6skd1Juo7ByjtANuhw8YBtj6heCwrMUiGt5Bpfpump",
-    "name": "Riptide mayhem",
-    "sol": 0.34141692199999946,
-    "spaet": false,
-    "symbol": "R!p$",
-    "t": 1796590797.9733214
-   },
    {
     "dauer": 69.06793689727783,
     "ersteller_verkauft": false,
@@ -951,6 +939,38 @@
     "spaet": false,
     "symbol": "wind",
     "t": 1796594160.9396896
+   },
+   {
+    "mint": "2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump",
+    "spaet": true,
+    "t": 1796594330.7726996
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+    "name": "Worthless Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WBTC",
+    "t": 1796594339.6357448
+   },
+   {
+    "dauer": 67.86462545394897,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "9uz5TFhXfHnPBBwJeEeC1zXtiioUWdkckMi7QkePF1dB",
+    "name": "SATOSHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SATOSHI",
+    "t": 1796594350.567731
+   },
+   {
+    "mint": "7oM4aQ3aqJ5Bb6LMgHLb6rs5WLr7SUrw7TxEGtjZpump",
+    "spaet": true,
+    "t": 1796594462.2292175
    }
   ],
   "uebersicht": 1796593969.8086443
@@ -1015,7 +1035,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-05",
+ "swing_tag": "2026-12-06",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-06"
