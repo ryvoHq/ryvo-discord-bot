@@ -720,35 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3437,
+ "laeufe": 3438,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796582351.3324893,
-   1796584218.5555847
+   1796584218.5555847,
+   1796585118.201151
   ],
   "stunde": [
-   {
-    "mint": "AzBFghZsGRfN4naLVWmG7fNqRqvzttxVZjWPtCjLpump",
-    "spaet": true,
-    "t": 1796581356.4592736
-   },
-   {
-    "dauer": 200.8040211200714,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "GEA3ey2Zr9xGdXWnvEA1vqNtk34evDSVEGVaoNp1pump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796581396.294111
-   },
-   {
-    "mint": "7dxzUDGav3ESF77GBG6Mw8jJZGN3GGm1M6RcCDxcNvHa",
-    "spaet": true,
-    "t": 1796581514.3820605
-   },
    {
     "dauer": 0.00013375282287597656,
     "ersteller_verkauft": false,
@@ -978,6 +958,44 @@
     "spaet": false,
     "symbol": "Zanara",
     "t": 1796584745.4107144
+   },
+   {
+    "mint": "9mqveDudcaw3W11RG5wZfhqNAoPBs5qmNRXJEeRC1UpE",
+    "spaet": true,
+    "t": 1796584900.703443
+   },
+   {
+    "dauer": 51.23278188705444,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+    "name": "Zanara",
+    "sol": 85.00535907399998,
+    "spaet": false,
+    "symbol": "Zanara",
+    "t": 1796584952.381175
+   },
+   {
+    "dauer": 213.3876392841339,
+    "ersteller_verkauft": false,
+    "kaeufer": 814,
+    "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz",
+    "name": "Tolean",
+    "sol": 78.87144955099967,
+    "spaet": false,
+    "symbol": "Tolean",
+    "t": 1796585066.1905086
+   },
+   {
+    "dauer": 121.00919508934021,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "GBqwg6Mezbj43cv1WwkAkSb7zAL1P1gyoJwgJi69pump",
+    "name": "Artificial Shramp Services",
+    "sol": 0.23752233100000014,
+    "spaet": false,
+    "symbol": "ASS",
+    "t": 1796585104.4211667
    }
   ],
   "uebersicht": 1796582351.3324893
