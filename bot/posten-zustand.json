@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3232,
+ "laeufe": 3233,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,28 +710,6 @@
    1796526232.2258697
   ],
   "stunde": [
-   {
-    "dauer": 244.89080095291138,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "5A6FUT32eyGD6XbityVAr6xMyEPKjx5iXWhTHjicpump",
-    "name": "Toast Falling",
-    "sol": 0.13462595499999985,
-    "spaet": false,
-    "symbol": "Toast",
-    "t": 1796524658.831285
-   },
-   {
-    "dauer": 121.64690637588501,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "GNnSVyNgSjt96vdpvE7UFb95tXk1fh1WKjDBWaxApump",
-    "name": "DERPCAT",
-    "sol": 0.20748164700000005,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1796524729.7106025
-   },
    {
     "dauer": 2047.9255867004395,
     "ersteller_verkauft": false,
@@ -1096,6 +1074,11 @@
     "spaet": false,
     "symbol": "RUGS",
     "t": 1796528025.738125
+   },
+   {
+    "mint": "GveNPeoHscu3BVCJJA23YxuxLaEjy4HgQ6KRKxCvpump",
+    "spaet": true,
+    "t": 1796528211.363789
    }
   ],
   "uebersicht": 1796524987.6219246
