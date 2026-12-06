@@ -696,7 +696,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3191,
+ "laeufe": 3192,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -940,6 +940,33 @@
     "spaet": false,
     "symbol": "UOX",
     "t": 1796516344.7571464
+   },
+   {
+    "mint": "4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump",
+    "spaet": true,
+    "t": 1796516636.6479537
+   },
+   {
+    "dauer": 288.5372347831726,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "9aCc6ADmwi64i1bzACsQE2mQ8rDVZx94LmJZFq1spump",
+    "name": "1",
+    "sol": 0.16317196100000048,
+    "spaet": false,
+    "symbol": "1",
+    "t": 1796516654.7974987
+   },
+   {
+    "dauer": 311.8092803955078,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "CLWGMq7LQ3ipvFUt82qFVgQ8tWQCCKL92dZvck3Rpump",
+    "name": "Satoshi Fake News",
+    "sol": 85.00535914599996,
+    "spaet": false,
+    "symbol": "Satoshi",
+    "t": 1796516755.7386281
    }
   ],
   "uebersicht": 1796514046.0939584
