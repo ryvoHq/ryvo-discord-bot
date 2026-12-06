@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3480,
+ "laeufe": 3481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -730,11 +730,6 @@
    1796596716.8217387
   ],
   "stunde": [
-   {
-    "mint": "BT3wFi5s2v5qgBP3htwJtTdzdUi8HGvURBb1APVSpump",
-    "spaet": true,
-    "t": 1796593261.2214155
-   },
    {
     "dauer": 498.8202238082886,
     "ersteller_verkauft": false,
@@ -1044,6 +1039,28 @@
     "spaet": false,
     "symbol": "$cool",
     "t": 1796596712.1720495
+   },
+   {
+    "dauer": 7.253062009811401,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "2zuR1VZLeRW68mLAi29X8LdF6UsT3MfGfNcvfSDkpump",
+    "name": "Singularity Inu",
+    "sol": 85.00535907099999,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796596779.4605625
+   },
+   {
+    "dauer": 361.41061568260193,
+    "ersteller_verkauft": false,
+    "kaeufer": 174,
+    "mint": "GMpNV78pj8EMuMcuoDuseZAHVvt7pS9Ypi852d4tpump",
+    "name": "Official Grand Theft Auto VI",
+    "sol": 85.23775029100003,
+    "spaet": false,
+    "symbol": "GTAVI",
+    "t": 1796596791.2037446
    }
   ],
   "uebersicht": 1796593969.8086443
