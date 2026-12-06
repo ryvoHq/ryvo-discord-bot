@@ -714,29 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3425,
+ "laeufe": 3426,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796579882.8724253
   ],
   "stunde": [
-   {
-    "dauer": 177.35907816886902,
-    "ersteller_verkauft": true,
-    "kaeufer": 46,
-    "mint": "Ekfne64JChEReN4FMVAWY8PpSgijbdgoBQPyp3v2pump",
-    "name": "♾️",
-    "sol": 0.09533001099999966,
-    "spaet": false,
-    "symbol": "♾️",
-    "t": 1796578015.7885768
-   },
-   {
-    "mint": "FTJZpjFx8nxoDmvz89woKZrnTFksyK4z1NmyyNZLpump",
-    "spaet": true,
-    "t": 1796578138.1330087
-   },
    {
     "dauer": 149.24363327026367,
     "ersteller_verkauft": true,
@@ -932,6 +916,27 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796581396.294111
+   },
+   {
+    "mint": "7dxzUDGav3ESF77GBG6Mw8jJZGN3GGm1M6RcCDxcNvHa",
+    "spaet": true,
+    "t": 1796581514.3820605
+   },
+   {
+    "dauer": 0.00013375282287597656,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump",
+    "name": "QUANTUM CAT",
+    "sol": 85.005359062,
+    "spaet": false,
+    "symbol": "QCAT",
+    "t": 1796581649.471704
+   },
+   {
+    "mint": "5ST53KJeSWTY3VXNgAEbkbJVgE9o6C3uqVGvh8P3rkQd",
+    "spaet": true,
+    "t": 1796581676.1511219
    }
   ],
   "uebersicht": 1796578682.96704
