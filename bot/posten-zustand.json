@@ -721,38 +721,16 @@
   "Short MOODENG closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3492,
+ "laeufe": 3493,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796596716.8217387,
    1796597916.802075,
    1796598217.442731,
-   1796599773.080498
+   1796599773.080498,
+   1796600373.134823
   ],
   "stunde": [
-   {
-    "dauer": 221.92148804664612,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "8C6CcCYP1CYhgmm7rvKWLagUUkfnHid7yKxDYVh8pump",
-    "name": "DICKTENSOR",
-    "sol": 0.14604065499999938,
-    "spaet": false,
-    "symbol": "DAO",
-    "t": 1796596641.9558733
-   },
-   {
-    "dauer": 177.47065210342407,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "AEyK61jUk3B7deUEkfCH7dCYG6TRYyZipHWnoJPWpump",
-    "name": "cool",
-    "sol": 0.03170201799999996,
-    "spaet": false,
-    "symbol": "$cool",
-    "t": 1796596712.1720495
-   },
    {
     "dauer": 7.253062009811401,
     "ersteller_verkauft": false,
@@ -1077,6 +1055,39 @@
     "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump",
     "spaet": true,
     "t": 1796599943.898492
+   },
+   {
+    "dauer": 72.46846318244934,
+    "ersteller_verkauft": false,
+    "kaeufer": 200,
+    "mint": "3dNUmxtnkBe9NfUy8Nky1zVGL7vpAVZvdVWrSdVApump",
+    "name": "Sukicoin",
+    "sol": 85.03199385,
+    "spaet": false,
+    "symbol": "Suki",
+    "t": 1796600084.173994
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump",
+    "name": "Quantum Laura",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QAURA",
+    "t": 1796600189.725473
+   },
+   {
+    "dauer": 303.3455262184143,
+    "ersteller_verkauft": false,
+    "kaeufer": 557,
+    "mint": "8z7avwNKBG9Sfq4SpQ1DW1phY9eVUWx2HgHuJ64ehmf",
+    "name": "Drugcoin",
+    "sol": 87.17893118899964,
+    "spaet": false,
+    "symbol": "Drug",
+    "t": 1796600274.8587606
    }
   ],
   "uebersicht": 1796597616.6166317
