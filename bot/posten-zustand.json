@@ -696,44 +696,13 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3215,
+ "laeufe": 3216,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796521945.165721
   ],
   "stunde": [
-   {
-    "mint": "eU2AUZwm16B3qKgqRCTCUTwdnVsPVhGDZscoRkfpump",
-    "spaet": true,
-    "t": 1796519715.5327346
-   },
-   {
-    "mint": "2Ker4abdHWP3znwK59BFNUfGBHbQFLrtYEC1VBZCpump",
-    "spaet": true,
-    "t": 1796519718.5784125
-   },
-   {
-    "dauer": 285.7495324611664,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "DjTRXvegpvgn34HibUiGfCZU5fcxLzuQXYdqcehWpump",
-    "name": "LAB GUYS",
-    "sol": 0.10994858400000004,
-    "spaet": false,
-    "symbol": "YELLOWS",
-    "t": 1796519718.8326828
-   },
-   {
-    "mint": "3XZ3g8hCsnGbtJUs15xBYd7HaBsRkvfyTUUK1JgZpqUy",
-    "spaet": true,
-    "t": 1796519727.4841342
-   },
-   {
-    "mint": "8c2jmbi6c6NLJ8BQUz9AYq7mJ7Bbj8V7jFoVsnBrpump",
-    "spaet": true,
-    "t": 1796519827.988407
-   },
    {
     "dauer": 131.3042449951172,
     "ersteller_verkauft": false,
@@ -1027,6 +996,50 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796523185.6247158
+   },
+   {
+    "dauer": 57.250309467315674,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "kRao5q3the9dupRSVt9rMWtsbNejxoHsUVVkpzypump",
+    "name": "Spongebob Squarepants",
+    "sol": 1.7712075329999997,
+    "spaet": false,
+    "symbol": "sponge",
+    "t": 1796523200.220347
+   },
+   {
+    "dauer": 376.1826419830322,
+    "ersteller_verkauft": false,
+    "kaeufer": 173,
+    "mint": "H9qg7PSsTjYrBPfndU1VqpKXwV1wuECKaFHnRTmDpump",
+    "name": "Quantum Inu",
+    "sol": 72.37326064799994,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796523294.5737052
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3gXkbwqpYhY7DMJLycdynFY3TLbzuDrW13ty9oi2pump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796523443.8374608
+   },
+   {
+    "dauer": 204.27257299423218,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "A2E3veoBccLjmqDbye2SiAtAsJ7qENxCdCxUHkZWpump",
+    "name": "Dong Cat",
+    "sol": 0.8273422220000001,
+    "spaet": false,
+    "symbol": "DONGCAT",
+    "t": 1796523474.732139
    }
   ],
   "uebersicht": 1796521344.9660769
