@@ -713,27 +713,16 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3378,
+ "laeufe": 3379,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796564931.4575393,
    1796565895.001421,
    1796566195.1117568,
-   1796567695.799238
+   1796567695.799238,
+   1796568642.843164
   ],
   "stunde": [
-   {
-    "dauer": 249.0725085735321,
-    "ersteller_verkauft": false,
-    "kaeufer": 623,
-    "mint": "CwC78DRUtuvASVh8KJ81suwZfkciAFpm5PsKb9aipump",
-    "name": "bobby",
-    "sol": 81.32664994799978,
-    "spaet": false,
-    "symbol": "bobby",
-    "t": 1796564854.1129985
-   },
    {
     "mint": "5PQL3FEdYwbQABhxUNu6kehzzDX5UWRN3LcxznFWpump",
     "spaet": true,
@@ -927,6 +916,22 @@
     "spaet": false,
     "symbol": "MATOR",
     "t": 1796568287.785692
+   },
+   {
+    "mint": "9n1gF6yspHyXUFErrQpWrVZkeF2h2ANtLLxGx5Yapump",
+    "spaet": true,
+    "t": 1796568406.244593
+   },
+   {
+    "dauer": 299.6258008480072,
+    "ersteller_verkauft": true,
+    "kaeufer": 311,
+    "mint": "XXE3EUxEDqhGcUe62hiSFoBDWMUnUbsUK54bj4wpump",
+    "name": "THE DON",
+    "sol": 84.47677954299992,
+    "spaet": false,
+    "symbol": "DONCAT",
+    "t": 1796568617.4310966
    }
   ],
   "uebersicht": 1796567095.0986345
