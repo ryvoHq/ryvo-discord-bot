@@ -714,23 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3433,
+ "laeufe": 3434,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796582351.3324893
   ],
   "stunde": [
-   {
-    "mint": "7PwKnLArcKrvz2sTJVgxWb2hv3JAqgMdwefzexHspump",
-    "spaet": true,
-    "t": 1796580098.732133
-   },
-   {
-    "mint": "35f1EhhgEjDUSwCqw3F3jYXdouhuvGW9TRg1YaM5pump",
-    "spaet": true,
-    "t": 1796580281.677585
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -944,6 +934,22 @@
     "mint": "9NeCtNkvdmZtb7sUYW3PiHtActJAAEAVozW6sM8apump",
     "spaet": true,
     "t": 1796583561.7135487
+   },
+   {
+    "mint": "D6bNWKeGdQbNMYcM5ohjJ98ZqmphCCQfi41J4BVGpump",
+    "spaet": true,
+    "t": 1796583639.504094
+   },
+   {
+    "dauer": 166.3372859954834,
+    "ersteller_verkauft": true,
+    "kaeufer": 408,
+    "mint": "5cyqixAww7U2LUeYC7pwwbZtdNzxo14bNrTLGJsupump",
+    "name": "Clavicular Coin",
+    "sol": 85.73369082600013,
+    "spaet": false,
+    "symbol": "Clavicular",
+    "t": 1796583669.2137878
    }
   ],
   "uebersicht": 1796582351.3324893
