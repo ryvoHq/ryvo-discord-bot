@@ -720,25 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3483,
+ "laeufe": 3484,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796595170.4754884,
-   1796596716.8217387
+   1796596716.8217387,
+   1796597916.802075
   ],
   "stunde": [
-   {
-    "dauer": 113.66232252120972,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "7QBYtWcxoXUrQAtZok5SuHzNv9HFFdJBtaWZTpNMpump",
-    "name": "wind",
-    "sol": 1.9758432379999986,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1796594160.9396896
-   },
    {
     "mint": "2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump",
     "spaet": true,
@@ -1063,6 +1053,28 @@
     "spaet": false,
     "symbol": "USOV",
     "t": 1796597607.9891243
+   },
+   {
+    "dauer": 225.16464495658875,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "BaP12L5Vt7Lg9zv281KDB8Q6FCoCRboPCL5bWmYUpump",
+    "name": "YOUPUNCH",
+    "sol": 0.4543358460000001,
+    "spaet": false,
+    "symbol": "YOUPUNCH",
+    "t": 1796597640.1506307
+   },
+   {
+    "dauer": 306.40939688682556,
+    "ersteller_verkauft": false,
+    "kaeufer": 932,
+    "mint": "4XBBRyBNag2n3AK2Y8VSU6w4SWwiZjLDJAJiKxGeFgdY",
+    "name": "In Real Life",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "IRL",
+    "t": 1796597678.5496585
    }
   ],
   "uebersicht": 1796597616.6166317
