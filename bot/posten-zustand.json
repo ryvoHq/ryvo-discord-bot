@@ -720,47 +720,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3484,
+ "laeufe": 3485,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796595170.4754884,
    1796596716.8217387,
-   1796597916.802075
+   1796597916.802075,
+   1796598217.442731
   ],
   "stunde": [
-   {
-    "mint": "2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump",
-    "spaet": true,
-    "t": 1796594330.7726996
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
-    "name": "Worthless Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WBTC",
-    "t": 1796594339.6357448
-   },
-   {
-    "dauer": 67.86462545394897,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "9uz5TFhXfHnPBBwJeEeC1zXtiioUWdkckMi7QkePF1dB",
-    "name": "SATOSHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796594350.567731
-   },
-   {
-    "mint": "7oM4aQ3aqJ5Bb6LMgHLb6rs5WLr7SUrw7TxEGtjZpump",
-    "spaet": true,
-    "t": 1796594462.2292175
-   },
    {
     "dauer": 77.42108535766602,
     "ersteller_verkauft": false,
@@ -1075,6 +1044,39 @@
     "spaet": false,
     "symbol": "IRL",
     "t": 1796597678.5496585
+   },
+   {
+    "dauer": 1304.0816769599915,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "4R8vriSTCT9qNyZnHcrG3oEKiswzVXEpexdrbh7Kpump",
+    "name": "Tips$",
+    "sol": 0.046294731000000276,
+    "spaet": false,
+    "symbol": "TP",
+    "t": 1796598013.1220002
+   },
+   {
+    "dauer": 187.19393277168274,
+    "ersteller_verkauft": false,
+    "kaeufer": 416,
+    "mint": "9xvxhXrDStNvBwq4Qer8zTuMhz3Qfd8Woj7CygmwXwfb",
+    "name": "Multi Cycle Cockroach",
+    "sol": 87.96305752499994,
+    "spaet": false,
+    "symbol": "COCK",
+    "t": 1796598074.3443458
+   },
+   {
+    "dauer": 110.03266739845276,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "CEp1JBpciQLkqaPw47KQEiyPdz4iDWCCNTkfw62epump",
+    "name": "CLUTCHPEPE",
+    "sol": 0.17389479499999955,
+    "spaet": false,
+    "symbol": "PEARL",
+    "t": 1796598074.768935
    }
   ],
   "uebersicht": 1796597616.6166317
