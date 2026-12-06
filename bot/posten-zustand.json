@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3241,
+ "laeufe": 3242,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,27 +709,6 @@
    1796530471.4859872
   ],
   "stunde": [
-   {
-    "mint": "8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu",
-    "spaet": true,
-    "t": 1796526966.4955463
-   },
-   {
-    "dauer": 178.71650385856628,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "6D93ZmcF9SzgBisKiGQPteK12YDX4WoiirwfJKSJpump",
-    "name": "rolow",
-    "sol": 0.16982185100000016,
-    "spaet": false,
-    "symbol": "rolow",
-    "t": 1796527047.0534785
-   },
-   {
-    "mint": "39rWHCwrHgVRxEasVic41rtMZ4AucTNY1bTteNYJpump",
-    "spaet": true,
-    "t": 1796527115.0526834
-   },
    {
     "dauer": 8.46374249458313,
     "ersteller_verkauft": false,
@@ -1045,6 +1024,17 @@
     "spaet": false,
     "symbol": "dymatrix",
     "t": 1796530193.3501744
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "XsgDzTzdwxL1Qowme7Y5sv1mDFCEdEX4VwjnJyjpump",
+    "name": "PROJECT VIDA",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VIDA",
+    "t": 1796530697.9664896
    }
   ],
   "uebersicht": 1796529271.1617947
