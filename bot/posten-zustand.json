@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3463,
+ "laeufe": 3464,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -728,17 +728,6 @@
    1796592124.3089397
   ],
   "stunde": [
-   {
-    "dauer": 326.2408034801483,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "JmdeRqJqvA5j7ofUm9c61mnFoKEjHwny94Qv4N6pump",
-    "name": "I NEED CAR PLZ HELP",
-    "sol": -0.18116434299999998,
-    "spaet": false,
-    "symbol": "CAR",
-    "t": 1796588767.0817196
-   },
    {
     "mint": "CzbvcnSJNHr2LooSY7EyGJHnoGaujZJEy1GJMBkppump",
     "spaet": true,
@@ -928,6 +917,28 @@
     "spaet": false,
     "symbol": "SLOP",
     "t": 1796592032.5488482
+   },
+   {
+    "dauer": 153.9095196723938,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "7oA3v7oiyPRXLGWB1oRZwTgbiSeP78cv2Kv6gNQspump",
+    "name": "Loneliness",
+    "sol": 0.11995889100000018,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1796592162.8525457
+   },
+   {
+    "dauer": 2.9608452320098877,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
+    "name": "Singularity Accelerationism",
+    "sol": 84.70906281100005,
+    "spaet": false,
+    "symbol": "s/acc",
+    "t": 1796592376.4073231
    }
   ],
   "uebersicht": 1796590324.2137685
