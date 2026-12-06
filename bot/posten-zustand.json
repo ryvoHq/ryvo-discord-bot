@@ -714,38 +714,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3407,
+ "laeufe": 3408,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796573183.0246692,
    1796575333.3945904,
    1796575633.2554288,
-   1796575633.2554288
+   1796575633.2554288,
+   1796576833.1017096
   ],
   "stunde": [
-   {
-    "dauer": 318.17724895477295,
-    "ersteller_verkauft": false,
-    "kaeufer": 812,
-    "mint": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
-    "name": "MOG",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MOG",
-    "t": 1796573075.0245912
-   },
-   {
-    "dauer": 76.10505199432373,
-    "ersteller_verkauft": false,
-    "kaeufer": 403,
-    "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
-    "name": "Simbacoin",
-    "sol": 85.00536011599978,
-    "spaet": false,
-    "symbol": "SIMBA",
-    "t": 1796573202.9989293
-   },
    {
     "dauer": 180.7962191104889,
     "ersteller_verkauft": true,
@@ -1034,6 +1012,50 @@
     "spaet": false,
     "symbol": "SATOSHI",
     "t": 1796576519.3745224
+   },
+   {
+    "dauer": 89.0265440940857,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "B3c6C5vbbGJjSaV2vQ4EhLZjeJP55cDLK1mb6PeApump",
+    "name": "Buffet Mog",
+    "sol": 0.40917298199999996,
+    "spaet": false,
+    "symbol": "BFMG",
+    "t": 1796576585.325389
+   },
+   {
+    "dauer": 31.584429502487183,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "3f5v4ECJ1jmZJFgYTRDprtQznbFKvs1HxU7tQ5bLzb9u",
+    "name": "A Seal's Last Sight",
+    "sol": 85.00535927400001,
+    "spaet": false,
+    "symbol": "BER",
+    "t": 1796576601.8864868
+   },
+   {
+    "dauer": 1144.8295748233795,
+    "ersteller_verkauft": false,
+    "kaeufer": 532,
+    "mint": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+    "name": "White Elephant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ELEPHANT",
+    "t": 1796576732.8264582
+   },
+   {
+    "dauer": 180.49350953102112,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "J3CMpzkzWY1L9nfaxVpjkNyxMdXKynwpNnXRBnsjpump",
+    "name": "USMS",
+    "sol": 0.21738703900000042,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796576753.3475406
    }
   ],
   "uebersicht": 1796575033.6093473
