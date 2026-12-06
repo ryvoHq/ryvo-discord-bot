@@ -720,70 +720,14 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3482,
+ "laeufe": 3483,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796593969.8086443,
    1796595170.4754884,
    1796596716.8217387
   ],
   "stunde": [
-   {
-    "dauer": 583.3232469558716,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "FWPVvresDasYH6AWULwhXC6ym6GXgkAveMPsqWWCpump",
-    "name": "LMAO",
-    "sol": 1.2276884509999995,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1796593733.9085448
-   },
-   {
-    "dauer": 59.59585499763489,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "6tHSA2kuG3pgaqinfo9me7snidrD8MNVHhwQ4r8Zpump",
-    "name": "MIRA",
-    "sol": 26.919403024999998,
-    "spaet": false,
-    "symbol": "MIRA",
-    "t": 1796593814.6041613
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Ci1i2Sx7Ep96iDc8KmxmVe3BDooEiHf7MnbdwvbTpump",
-    "name": "Worthless Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WBTC",
-    "t": 1796593880.620039
-   },
-   {
-    "dauer": 376.08366560935974,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "FrjSDiwsWSXpZoJv7ogYPbyK6BKMNvgSGpqdTUh6pump",
-    "name": "Christmas Rocket 2026",
-    "sol": 0.3821493619999997,
-    "spaet": false,
-    "symbol": "ChR26",
-    "t": 1796593889.4233394
-   },
-   {
-    "dauer": 481.2040798664093,
-    "ersteller_verkauft": false,
-    "kaeufer": 516,
-    "mint": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
-    "name": "rock bottom",
-    "sol": 85.57499243100004,
-    "spaet": false,
-    "symbol": "bottom",
-    "t": 1796593890.3762167
-   },
    {
     "dauer": 113.66232252120972,
     "ersteller_verkauft": true,
@@ -1076,9 +1020,52 @@
     "spaet": false,
     "symbol": "$SOP",
     "t": 1796597276.6154976
+   },
+   {
+    "mint": "8jeg94u4NWwZZb2eQntfb8gPhourQWr2Vb34Us1mKiaH",
+    "spaet": true,
+    "t": 1796597327.6205125
+   },
+   {
+    "dauer": 40.49675703048706,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "Cu5pYSkqZPydVNTTtvwmMqmjVomdZ9vbpMZ4iKG8pump",
+    "name": "Singularity Inu",
+    "sol": 85.00535907899999,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796597344.042009
+   },
+   {
+    "mint": "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump",
+    "spaet": true,
+    "t": 1796597392.3023663
+   },
+   {
+    "dauer": 197.35410904884338,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "8LiiN8KSQb7fLT1VNven9YFAQ2am6JXGoUwhmCJhpump",
+    "name": "DINOBOTS",
+    "sol": -0.019349247000000326,
+    "spaet": false,
+    "symbol": "DINOBOTS",
+    "t": 1796597556.7179804
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796597607.9891243
    }
   ],
-  "uebersicht": 1796593969.8086443
+  "uebersicht": 1796597616.6166317
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
