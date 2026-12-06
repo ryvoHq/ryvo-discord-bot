@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3237,
+ "laeufe": 3238,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,22 +709,6 @@
    1796529271.1617947
   ],
   "stunde": [
-   {
-    "dauer": 154.74540853500366,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "65eBYGRHkS2BnsykNwfwxZGwjsDTWAMp6SkDZwHPpump",
-    "name": "REAL COIN",
-    "sol": 0.7502863690000017,
-    "spaet": false,
-    "symbol": "REAL",
-    "t": 1796525937.8441985
-   },
-   {
-    "mint": "2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump",
-    "spaet": true,
-    "t": 1796525960.7093406
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1051,6 +1035,17 @@
     "spaet": false,
     "symbol": "HIDELA",
     "t": 1796529257.8423429
+   },
+   {
+    "dauer": 146.31981945037842,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "6KmYEhEZ6kK6ju2tuufDY878KL69EFwvd1MEjtQvo9gB",
+    "name": "koricata",
+    "sol": 2.501560440000002,
+    "spaet": false,
+    "symbol": "KORICA",
+    "t": 1796529534.6525311
    }
   ],
   "uebersicht": 1796529271.1617947
