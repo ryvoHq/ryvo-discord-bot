@@ -720,19 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3468,
+ "laeufe": 3469,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796590923.9595516,
-   1796592124.3089397
+   1796592124.3089397,
+   1796593670.0338986
   ],
   "stunde": [
-   {
-    "mint": "ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump",
-    "spaet": true,
-    "t": 1796589816.2458024
-   },
    {
     "dauer": 80.2044620513916,
     "ersteller_verkauft": true,
@@ -904,6 +900,17 @@
     "mint": "BT3wFi5s2v5qgBP3htwJtTdzdUi8HGvURBb1APVSpump",
     "spaet": true,
     "t": 1796593261.2214155
+   },
+   {
+    "dauer": 498.8202238082886,
+    "ersteller_verkauft": false,
+    "kaeufer": 557,
+    "mint": "GXppWkwSTtZ4HWWUZgUDu2pwLo6L4x5mACXvdsFtTgox",
+    "name": "Singularity Inu",
+    "sol": 82.45936252199958,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796593609.8516262
    }
   ],
   "uebersicht": 1796590324.2137685
