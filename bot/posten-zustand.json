@@ -714,55 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3394,
+ "laeufe": 3395,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796573183.0246692
+  ],
   "stunde": [
-   {
-    "dauer": 777.5198862552643,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "CtQ1ZKZkwSZU3miUAxjrMDtNBRE4ufuXUPXocTGMpump",
-    "name": "Doomed Rocket",
-    "sol": 0.260298871,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1796569396.3901193
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "XMk6abf6eau8nNe9N9hURZAEYRMuf2g8X6gDudRpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1796569476.1716523
-   },
-   {
-    "dauer": 552.8976101875305,
-    "ersteller_verkauft": false,
-    "kaeufer": 190,
-    "mint": "BuqG88GdK21pmCrAQkQnp42iqtSujNMjLqMoQtgQpump",
-    "name": "p=nis",
-    "sol": 85.00239211499994,
-    "spaet": false,
-    "symbol": "P=NIS",
-    "t": 1796569481.9539003
-   },
-   {
-    "dauer": 103.69227766990662,
-    "ersteller_verkauft": false,
-    "kaeufer": 524,
-    "mint": "GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump",
-    "name": "The Market Mover",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Clavicular",
-    "t": 1796569495.5057626
-   },
    {
     "mint": "4jMVmdZqDCBZ6oK3AqgdS1cG8WEtFQzWrggmEbzSpump",
     "spaet": true,
@@ -951,6 +909,17 @@
     "spaet": false,
     "symbol": "P=NIS",
     "t": 1796572831.6597075
+   },
+   {
+    "dauer": 318.17724895477295,
+    "ersteller_verkauft": false,
+    "kaeufer": 812,
+    "mint": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+    "name": "MOG",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MOG",
+    "t": 1796573075.0245912
    }
   ],
   "uebersicht": 1796570742.5240748
