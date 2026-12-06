@@ -701,18 +701,14 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3269,
+ "laeufe": 3270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796537157.6776214
+   1796537157.6776214,
+   1796538403.3213
   ],
   "stunde": [
-   {
-    "mint": "Rh2FUzs3TNdrtpwMtg1er7HSDJ3nXMbEuQ7TxLW9CGU",
-    "spaet": true,
-    "t": 1796534795.7788622
-   },
    {
     "dauer": 364.4512507915497,
     "ersteller_verkauft": true,
@@ -853,6 +849,28 @@
     "mint": "G5tk48csxpTrEujufQWvWPtfwrNVpCqpxEyZ7okFpump",
     "spaet": true,
     "t": 1796537891.5843344
+   },
+   {
+    "dauer": 442.8963785171509,
+    "ersteller_verkauft": false,
+    "kaeufer": 271,
+    "mint": "9fGUUmhHxDubrne6LCSiomD1FW56NxsBfJiF6eMzpump",
+    "name": "The Boys Club",
+    "sol": 88.48117175500019,
+    "spaet": false,
+    "symbol": "BOYSCLUB",
+    "t": 1796538213.682815
+   },
+   {
+    "dauer": 199.45504212379456,
+    "ersteller_verkauft": false,
+    "kaeufer": 112,
+    "mint": "HxuxVuAN7dhBs83HWoJn2A5mL41HHZobrRCfMN1pump",
+    "name": "So Did Jesus",
+    "sol": 84.97934498000002,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1796538300.272687
    }
   ],
   "uebersicht": 1796536557.7769709
