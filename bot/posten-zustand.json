@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3456,
+ "laeufe": 3457,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -728,33 +728,6 @@
    1796587876.2389858
   ],
   "stunde": [
-   {
-    "dauer": 35.05626201629639,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
-    "name": "Laura Sats",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LAURA",
-    "t": 1796586431.4249725
-   },
-   {
-    "dauer": 155.25214219093323,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "DdnZakKJCjFG158N4Hh2EbXjRznQffh893y33Ju2pump",
-    "name": "Green Brotherhood",
-    "sol": -0.00011529000000011502,
-    "spaet": false,
-    "symbol": "GBRO",
-    "t": 1796586700.5792696
-   },
-   {
-    "mint": "7p6PgjaFWtKWYJuPESep66ik1jngrLarRQYCGAwKpump",
-    "spaet": true,
-    "t": 1796586723.5587637
-   },
    {
     "dauer": 217.1935088634491,
     "ersteller_verkauft": false,
@@ -966,9 +939,20 @@
     "mint": "ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump",
     "spaet": true,
     "t": 1796589816.2458024
+   },
+   {
+    "dauer": 80.2044620513916,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump",
+    "name": "huang",
+    "sol": 85.005359369,
+    "spaet": false,
+    "symbol": "huang",
+    "t": 1796590071.8678622
    }
   ],
-  "uebersicht": 1796586018.4439342
+  "uebersicht": 1796590324.2137685
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
