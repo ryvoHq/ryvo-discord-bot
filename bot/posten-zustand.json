@@ -714,30 +714,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3403,
+ "laeufe": 3404,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796573183.0246692,
-   1796575333.3945904
+   1796575333.3945904,
+   1796575633.2554288,
+   1796575633.2554288
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "UqXzWAqXgzrtcnS5CyXKhwU5QSvUH46Ah8iWWVspump",
-    "name": "ConConAI",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ConConAI",
-    "t": 1796571847.472561
-   },
-   {
-    "mint": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
-    "spaet": true,
-    "t": 1796571859.7096524
-   },
    {
     "dauer": 403.9000871181488,
     "ersteller_verkauft": false,
@@ -1004,6 +990,39 @@
     "spaet": false,
     "symbol": "FUCK! ",
     "t": 1796575302.183603
+   },
+   {
+    "dauer": 364.36790776252747,
+    "ersteller_verkauft": false,
+    "kaeufer": 881,
+    "mint": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump",
+    "name": "Nasduck",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Nasduck",
+    "t": 1796575448.141186
+   },
+   {
+    "dauer": 155.82024812698364,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "HfgcBqxY51cVNjDiNzJUq4EhMBzdfvNrsjfSnX4Upump",
+    "name": "$",
+    "sol": 0.07315727700000002,
+    "spaet": false,
+    "symbol": "$",
+    "t": 1796575479.6536033
+   },
+   {
+    "dauer": 342.11325192451477,
+    "ersteller_verkauft": true,
+    "kaeufer": 515,
+    "mint": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
+    "name": "ELEVENPAY",
+    "sol": 86.36266544000016,
+    "spaet": false,
+    "symbol": "ELEVENPAY",
+    "t": 1796575609.69639
    }
   ],
   "uebersicht": 1796575033.6093473
