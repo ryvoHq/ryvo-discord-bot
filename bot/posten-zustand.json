@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3303,
+ "laeufe": 3304,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796546613.6973681
   ],
   "stunde": [
-   {
-    "dauer": 323.9425935745239,
-    "ersteller_verkauft": false,
-    "kaeufer": 163,
-    "mint": "39RAtP3cte7tZEnhMXrLkoQpzd7vm2nXCdJV2j75pump",
-    "name": "So Did Jesus",
-    "sol": 85.04243499999987,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796544255.4710977
-   },
    {
     "dauer": 155.1658296585083,
     "ersteller_verkauft": true,
@@ -1024,6 +1013,22 @@
     "spaet": false,
     "symbol": "bbgun",
     "t": 1796547485.7241929
+   },
+   {
+    "mint": "9hb2WkqGNbDrNkvifD9Q2xes6MdqqVNU1X6NT9RFpump",
+    "spaet": true,
+    "t": 1796547759.6174045
+   },
+   {
+    "dauer": 286.68816590309143,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "ER8sps7XUTSKmbCBDZwDGspUyepDjg57nGPKyd5ipump",
+    "name": "Player vs environment",
+    "sol": 0.10318601800000024,
+    "spaet": false,
+    "symbol": "PvE",
+    "t": 1796547817.6986675
    }
   ],
   "uebersicht": 1796544508.5593998
