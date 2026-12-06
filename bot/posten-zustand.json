@@ -701,20 +701,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3281,
+ "laeufe": 3282,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796538403.3213,
    1796539603.4518967,
-   1796540203.2899773
+   1796540203.2899773,
+   1796541763.052009
   ],
   "stunde": [
-   {
-    "mint": "G5tk48csxpTrEujufQWvWPtfwrNVpCqpxEyZ7okFpump",
-    "spaet": true,
-    "t": 1796537891.5843344
-   },
    {
     "dauer": 442.8963785171509,
     "ersteller_verkauft": false,
@@ -991,6 +987,28 @@
     "spaet": false,
     "symbol": "war",
     "t": 1796541401.1176631
+   },
+   {
+    "dauer": 4.107230186462402,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "G231NVKkdFHz1phfBKp7G54W6rPtYpoourScAoAjpump",
+    "name": "Bird Dog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BIRD DOG",
+    "t": 1796541463.3972812
+   },
+   {
+    "dauer": 626.8228001594543,
+    "ersteller_verkauft": false,
+    "kaeufer": 481,
+    "mint": "ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump",
+    "name": "scum gates",
+    "sol": 85.00536242699991,
+    "spaet": false,
+    "symbol": "SCUM",
+    "t": 1796541586.9317236
    }
   ],
   "uebersicht": 1796540203.2899773
