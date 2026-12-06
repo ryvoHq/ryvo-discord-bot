@@ -704,31 +704,16 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3327,
+ "laeufe": 3328,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796551497.4595377,
    1796551497.4595377,
-   1796553646.600857
+   1796553646.600857,
+   1796554546.1204536
   ],
   "stunde": [
-   {
-    "dauer": 139.47000813484192,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "AiUHRj5W86N6PpyDqU2piqwpsw66ZnHKugtLMraYpump",
-    "name": "Coal",
-    "sol": 0.06198421499999961,
-    "spaet": false,
-    "symbol": "Coal",
-    "t": 1796550742.2503226
-   },
-   {
-    "mint": "Hjowfpq28LnSRuAcykQbzjrdgiUvsk8d9X7vXVGnpump",
-    "spaet": true,
-    "t": 1796550930.8329577
-   },
    {
     "dauer": 1349.0830347537994,
     "ersteller_verkauft": true,
@@ -841,6 +826,17 @@
     "spaet": false,
     "symbol": "G20SNUB",
     "t": 1796554230.5055451
+   },
+   {
+    "dauer": 567.4780299663544,
+    "ersteller_verkauft": true,
+    "kaeufer": 736,
+    "mint": "7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump",
+    "name": "The New X",
+    "sol": 83.40754493899973,
+    "spaet": false,
+    "symbol": "Tweet",
+    "t": 1796554297.1441681
    }
   ],
   "uebersicht": 1796551797.820758
