@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3474,
+ "laeufe": 3475,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -730,17 +730,6 @@
    1796595170.4754884
   ],
   "stunde": [
-   {
-    "dauer": 184.0119504928589,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "4MyRogu8eczAgedv2gfGGqoNVz1RGNswFwq4Pfhmpump",
-    "name": "DOOM COIN",
-    "sol": 0.08774333599999984,
-    "spaet": false,
-    "symbol": "DOOM",
-    "t": 1796591660.2088716
-   },
    {
     "dauer": 199.0135304927826,
     "ersteller_verkauft": false,
@@ -1021,6 +1010,22 @@
     "spaet": false,
     "symbol": "Cockroach",
     "t": 1796595139.3035414
+   },
+   {
+    "dauer": 8.185431241989136,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "GjgrWMh1seqcdMDznhYAyBtmfRA5qFBKWeQiVrg7pump",
+    "name": "Singularity Inu",
+    "sol": 85.00535906200001,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796595248.295307
+   },
+   {
+    "mint": "AyrFBLqT922B2GHr3BhaSzUJCAWzRd9Kfv7Mm5LXpump",
+    "spaet": true,
+    "t": 1796595378.1279957
    }
   ],
   "uebersicht": 1796593969.8086443
