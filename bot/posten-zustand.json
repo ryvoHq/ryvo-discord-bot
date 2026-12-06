@@ -713,26 +713,16 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3374,
+ "laeufe": 3375,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796564931.4575393,
    1796565895.001421,
-   1796566195.1117568
+   1796566195.1117568,
+   1796567695.799238
   ],
   "stunde": [
-   {
-    "dauer": 226.41837549209595,
-    "ersteller_verkauft": true,
-    "kaeufer": 151,
-    "mint": "6DmmMP5gSqT4e6KKFGJD9QEeCmz7kQsZLYuAqBXMpump",
-    "name": "Warren Currency",
-    "sol": 85.00535932899993,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796563837.7606287
-   },
    {
     "dauer": 367.8140215873718,
     "ersteller_verkauft": false,
@@ -915,6 +905,22 @@
     "spaet": false,
     "symbol": "UBF",
     "t": 1796567331.8464153
+   },
+   {
+    "dauer": 314.1514558792114,
+    "ersteller_verkauft": false,
+    "kaeufer": 853,
+    "mint": "3dvngysxuPsTA3CYmWymQ5WP88U4hHWznchsAi4Bpump",
+    "name": "The Miner",
+    "sol": 85.47725473600005,
+    "spaet": false,
+    "symbol": "Miller",
+    "t": 1796567596.4765604
+   },
+   {
+    "mint": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+    "spaet": true,
+    "t": 1796567630.9423525
    }
   ],
   "uebersicht": 1796567095.0986345
