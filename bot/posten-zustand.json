@@ -703,37 +703,14 @@
   "Short BRETT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3322,
+ "laeufe": 3323,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796549360.1183183,
    1796551497.4595377,
    1796551497.4595377
   ],
   "stunde": [
-   {
-    "dauer": 501.9909510612488,
-    "ersteller_verkauft": true,
-    "kaeufer": 633,
-    "mint": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
-    "name": "Picolas Cage",
-    "sol": 85.87636303400014,
-    "spaet": false,
-    "symbol": "PICOLAS",
-    "t": 1796549201.5775735
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JAjjRZ83YPtFF1VsR5g8UY7aYnXZdQi32Yzk1GVZpump",
-    "name": "GORF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GORF",
-    "t": 1796549272.3343601
-   },
    {
     "dauer": 124.7901258468628,
     "ersteller_verkauft": true,
@@ -836,6 +813,16 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1796552364.3635697
+   },
+   {
+    "mint": "9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump",
+    "spaet": true,
+    "t": 1796552758.9709928
+   },
+   {
+    "mint": "FuMGHvZ7Gofjyp5JFTyVxHfkKaGm9Bh42dcNdDHKpump",
+    "spaet": true,
+    "t": 1796552852.0699558
    }
   ],
   "uebersicht": 1796551797.820758
