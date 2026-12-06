@@ -696,7 +696,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3194,
+ "laeufe": 3195,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -705,22 +705,6 @@
    1796517092.5631373
   ],
   "stunde": [
-   {
-    "mint": "6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump",
-    "spaet": true,
-    "t": 1796513868.6860342
-   },
-   {
-    "dauer": 184.7552354335785,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "AGNiDaxBmcoU1B4Y2in24X8eeKiZzidYPeLRf2jepump",
-    "name": "The Stag Inn",
-    "sol": 0.007077474999999964,
-    "spaet": false,
-    "symbol": "INN",
-    "t": 1796514067.3387775
-   },
    {
     "mint": "Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2",
     "spaet": true,
@@ -947,9 +931,25 @@
     "spaet": false,
     "symbol": "$GGCT",
     "t": 1796517341.0760546
+   },
+   {
+    "dauer": 462.97463941574097,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "ArtmUcp9aPttTbN7BtRwa4G4155Ux5CQbR92euRLpump",
+    "name": "Cat Christmas Distruction",
+    "sol": 0.348771415,
+    "spaet": false,
+    "symbol": "Catmas",
+    "t": 1796517533.3201716
+   },
+   {
+    "mint": "ERafUAGd1Lj6irNZAKL888NYWRmH6UwUGkyX564Npump",
+    "spaet": true,
+    "t": 1796517582.409416
    }
   ],
-  "uebersicht": 1796514046.0939584
+  "uebersicht": 1796517692.3903468
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
