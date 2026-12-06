@@ -696,29 +696,13 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3219,
+ "laeufe": 3220,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796521945.165721
   ],
   "stunde": [
-   {
-    "mint": "FhbpfufqPvaPgfk3Zk5EJ2HktiGPHdhnP2E2YUrpump",
-    "spaet": true,
-    "t": 1796520917.302666
-   },
-   {
-    "dauer": 513.7295796871185,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "GEbgrkK6fWiBVjA3YcyZPKcDLorTdzHWGdGsLV9Wpump",
-    "name": "Albanian Digital Dollar",
-    "sol": 0.0034632930000000946,
-    "spaet": false,
-    "symbol": "ALBD$",
-    "t": 1796520950.548911
-   },
    {
     "dauer": 1476.6238265037537,
     "ersteller_verkauft": true,
@@ -1095,6 +1079,28 @@
     "spaet": false,
     "symbol": "$stay",
     "t": 1796524368.2743106
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "tsKceUjhEbBCLkKK4RqQQ6xzJipLrVrpcBncAHwpump",
+    "name": "ABR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796524391.9208527
+   },
+   {
+    "dauer": 244.89080095291138,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "5A6FUT32eyGD6XbityVAr6xMyEPKjx5iXWhTHjicpump",
+    "name": "Toast Falling",
+    "sol": 0.13462595499999985,
+    "spaet": false,
+    "symbol": "Toast",
+    "t": 1796524658.831285
    }
   ],
   "uebersicht": 1796521344.9660769
