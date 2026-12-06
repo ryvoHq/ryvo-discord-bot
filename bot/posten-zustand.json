@@ -701,46 +701,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3316,
+ "laeufe": 3317,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796548160.3258197,
-   1796549360.1183183
+   1796549360.1183183,
+   1796551497.4595377,
+   1796551497.4595377
   ],
   "stunde": [
-   {
-    "mint": "9hb2WkqGNbDrNkvifD9Q2xes6MdqqVNU1X6NT9RFpump",
-    "spaet": true,
-    "t": 1796547759.6174045
-   },
-   {
-    "dauer": 286.68816590309143,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "ER8sps7XUTSKmbCBDZwDGspUyepDjg57nGPKyd5ipump",
-    "name": "Player vs environment",
-    "sol": 0.10318601800000024,
-    "spaet": false,
-    "symbol": "PvE",
-    "t": 1796547817.6986675
-   },
-   {
-    "mint": "3E5VDKsu1iozBEFKfAs9XZYjgV5jEaJyt9JZY6SVpump",
-    "spaet": true,
-    "t": 1796547861.571043
-   },
-   {
-    "dauer": 141.52274894714355,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "EhNQcFsitLzzKJiahHB7ZikHEv5GNSACQdF6VSsepump",
-    "name": "ẽlfont",
-    "sol": 0.10198545399999986,
-    "spaet": false,
-    "symbol": "elfont",
-    "t": 1796547885.751323
-   },
    {
     "mint": "2q8q9reLySMLF3GYjkBx6xfNtP4nAXHmcNuCFVTNpump",
     "spaet": true,
@@ -913,6 +883,39 @@
     "mint": "Hjowfpq28LnSRuAcykQbzjrdgiUvsk8d9X7vXVGnpump",
     "spaet": true,
     "t": 1796550930.8329577
+   },
+   {
+    "dauer": 1349.0830347537994,
+    "ersteller_verkauft": true,
+    "kaeufer": 312,
+    "mint": "DGXqZM4HwpNTVFK7Mm7xXGN1KRmjnYpQgAd9TGtRpump",
+    "name": "Picolas Cage",
+    "sol": 84.51647160399983,
+    "spaet": false,
+    "symbol": "PICOLAS",
+    "t": 1796551216.749467
+   },
+   {
+    "dauer": 508.51117730140686,
+    "ersteller_verkauft": true,
+    "kaeufer": 655,
+    "mint": "8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump",
+    "name": "RIZZMAS3",
+    "sol": 85.40343400599977,
+    "spaet": false,
+    "symbol": "RIZZMAS3",
+    "t": 1796551243.2270913
+   },
+   {
+    "dauer": 90.22506833076477,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "9HSZctF3PdX4gTbEPp4Qg9jiyftBSUtR9NksGXQRpump",
+    "name": "BitGold",
+    "sol": 0.5433586490000003,
+    "spaet": false,
+    "symbol": "BTC RUSH",
+    "t": 1796551308.6046298
    }
   ],
   "uebersicht": 1796548160.3258197
