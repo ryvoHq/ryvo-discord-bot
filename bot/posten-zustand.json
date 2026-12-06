@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3227,
+ "laeufe": 3228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,44 +710,6 @@
    1796526232.2258697
   ],
   "stunde": [
-   {
-    "mint": "HJoTr5woa5nymd8TLmNTv9wBsJsrWMwh5qrinmUrpump",
-    "spaet": true,
-    "t": 1796522960.527273
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "GNs9pY8dgazM7gQVGeYNHmnq1offhg2DbfeoGPTDpump",
-    "name": "PAIN",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "PAIN",
-    "t": 1796523024.6425424
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "LQqEyF7brJ4BK6wUowYaJNCG3M9pvWyHtb83mCupump",
-    "name": "ACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796523185.6247158
-   },
-   {
-    "dauer": 57.250309467315674,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "kRao5q3the9dupRSVt9rMWtsbNejxoHsUVVkpzypump",
-    "name": "Spongebob Squarepants",
-    "sol": 1.7712075329999997,
-    "spaet": false,
-    "symbol": "sponge",
-    "t": 1796523200.220347
-   },
    {
     "dauer": 376.1826419830322,
     "ersteller_verkauft": false,
@@ -1174,6 +1136,28 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1796526500.7701106
+   },
+   {
+    "dauer": 71.06374955177307,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "6JpZptp4gdhWWXyLJw4L3KqcpU8979t9TEXZaPcYpump",
+    "name": "Thats hot",
+    "sol": 3.5359768470000006,
+    "spaet": false,
+    "symbol": "HOT!",
+    "t": 1796526539.9595077
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+    "name": "Quantum Resistant Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qrBTC",
+    "t": 1796526674.077611
    }
   ],
   "uebersicht": 1796524987.6219246
