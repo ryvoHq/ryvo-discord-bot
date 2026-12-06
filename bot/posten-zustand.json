@@ -720,20 +720,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3473,
+ "laeufe": 3474,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796592124.3089397,
    1796593670.0338986,
-   1796593969.8086443
+   1796593969.8086443,
+   1796595170.4754884
   ],
   "stunde": [
-   {
-    "mint": "G4KhpgDDT2B9SzqKGRkbKEPDJ3AEb5y6sht68Ji2pump",
-    "spaet": true,
-    "t": 1796591331.207312
-   },
    {
     "dauer": 184.0119504928589,
     "ersteller_verkauft": true,
@@ -965,6 +961,66 @@
     "mint": "HWDncAnYvM6STmdkMgufvNiTXkQbMo7AAcToGJ2upump",
     "spaet": true,
     "t": 1796594692.9473932
+   },
+   {
+    "dauer": 145.2894606590271,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "D2vNziSoJy8A4x5VL13YWgT6vNzPTZ8o8YN2A4nHpump",
+    "name": "Pill Pill Pill Sahur",
+    "sol": 0.11335622900000004,
+    "spaet": false,
+    "symbol": "TripleP",
+    "t": 1796594900.301196
+   },
+   {
+    "dauer": 76.34686231613159,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "hpBArKtySYx4iVAAL8hbevcHaHDKCfFTF6qcwpcG3kY",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796594917.8082817
+   },
+   {
+    "mint": "3jAiQ3k7HNv79L3fjRQYkm8Gwk7nPhzVcxqGDYefpump",
+    "spaet": true,
+    "t": 1796595000.4033282
+   },
+   {
+    "dauer": 131.23081135749817,
+    "ersteller_verkauft": false,
+    "kaeufer": 526,
+    "mint": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+    "name": "Multi Cycle Cockroach",
+    "sol": 85.45975716999999,
+    "spaet": false,
+    "symbol": "Cockroach",
+    "t": 1796595086.3070252
+   },
+   {
+    "dauer": 52.165971994400024,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "y52kdVeMpr8p5vZF2Bepqh1P1BjwkmsH8GcK8KgzndL",
+    "name": "Multi Cycle Cockroach",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Cockroach",
+    "t": 1796595100.1440027
+   },
+   {
+    "dauer": 198.49618244171143,
+    "ersteller_verkauft": false,
+    "kaeufer": 452,
+    "mint": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
+    "name": "Multi Cycle Cockroach",
+    "sol": 85.04008562800004,
+    "spaet": false,
+    "symbol": "Cockroach",
+    "t": 1796595139.3035414
    }
   ],
   "uebersicht": 1796593969.8086443
