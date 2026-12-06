@@ -713,18 +713,14 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3364,
+ "laeufe": 3365,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796563731.3602011
+   1796563731.3602011,
+   1796564931.4575393
   ],
   "stunde": [
-   {
-    "mint": "2B3DYcQfcqVgb4msbzfQcfxatUz4MzQfxGHTTHRSWekJ",
-    "spaet": true,
-    "t": 1796561126.1186802
-   },
    {
     "dauer": 75.79349851608276,
     "ersteller_verkauft": true,
@@ -866,6 +862,22 @@
     "spaet": false,
     "symbol": "BetOnBlak",
     "t": 1796564253.4300847
+   },
+   {
+    "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
+    "spaet": true,
+    "t": 1796564681.9436674
+   },
+   {
+    "dauer": 249.0725085735321,
+    "ersteller_verkauft": false,
+    "kaeufer": 623,
+    "mint": "CwC78DRUtuvASVh8KJ81suwZfkciAFpm5PsKb9aipump",
+    "name": "bobby",
+    "sol": 81.32664994799978,
+    "spaet": false,
+    "symbol": "bobby",
+    "t": 1796564854.1129985
    }
   ],
   "uebersicht": 1796563431.841078
