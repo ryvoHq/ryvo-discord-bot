@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3411,
+ "laeufe": 3412,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,17 +724,6 @@
    1796576833.1017096
   ],
   "stunde": [
-   {
-    "dauer": 716.1467907428741,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "3X4P3wDx3uR59fuHftW7FC42FFhT16TQBA9A3Fhvpump",
-    "name": "BIBI",
-    "sol": -0.030307205000000052,
-    "spaet": false,
-    "symbol": "BIBI",
-    "t": 1796573902.842037
-   },
    {
     "dauer": 99.84863758087158,
     "ersteller_verkauft": true,
@@ -1035,6 +1024,22 @@
     "spaet": false,
     "symbol": "NYSE",
     "t": 1796577092.0377796
+   },
+   {
+    "dauer": 357.3164117336273,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "ESLR3DNg638kKAKaFmg2m8gn7NvmfgqBnpSXBBaXpump",
+    "name": "Lucia’s Escape",
+    "sol": 0.022319727999999872,
+    "spaet": false,
+    "symbol": "LUCIA",
+    "t": 1796577543.2254612
+   },
+   {
+    "mint": "4dZCeQ6gcZieokfiD1Xg8sUpxC5svotf8CPHyVBYpump",
+    "spaet": true,
+    "t": 1796577744.1484005
    }
   ],
   "uebersicht": 1796575033.6093473
