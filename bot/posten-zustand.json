@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3230,
+ "laeufe": 3231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,28 +710,6 @@
    1796526232.2258697
   ],
   "stunde": [
-   {
-    "dauer": 364.9285726547241,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "3JbUY5ZNvXRdJYdN8kaoG7PCcyjXySLJHkPQFF6jpump",
-    "name": "KIWI",
-    "sol": 0.07603964799999986,
-    "spaet": false,
-    "symbol": "KIWI",
-    "t": 1796523861.367445
-   },
-   {
-    "dauer": 290.27844500541687,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "4SZamL6Tso49Wx64t2Z4YoE44PXEbWfBvCKJi3Kdpump",
-    "name": "PD",
-    "sol": 0.0950508740000003,
-    "spaet": false,
-    "symbol": "PD",
-    "t": 1796524040.0056343
-   },
    {
     "dauer": 465.7969629764557,
     "ersteller_verkauft": true,
@@ -1140,6 +1118,28 @@
     "spaet": false,
     "symbol": "Jesus",
     "t": 1796527349.8746293
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YMZtKPKNp7e8oWVPNCn66UCA6ozPjMuVBU97Mm9pump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796527674.5482805
+   },
+   {
+    "dauer": 107.16405868530273,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2Ghc5GwSEZHNuT5Ffn5ik9FpXZijSZt2q5wFwWZHpump",
+    "name": "AETHERUM",
+    "sol": 4.678303867,
+    "spaet": false,
+    "symbol": "AETH",
+    "t": 1796527707.9732952
    }
   ],
   "uebersicht": 1796524987.6219246
