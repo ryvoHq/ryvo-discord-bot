@@ -720,60 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3476,
+ "laeufe": 3477,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796592124.3089397,
    1796593670.0338986,
    1796593969.8086443,
    1796595170.4754884
   ],
   "stunde": [
-   {
-    "dauer": 199.0135304927826,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "2iXACLWBVwV6pVXaRDH8ua7E9Nd81qdgdapk8REopump",
-    "name": "USMS",
-    "sol": 0.11194376000000017,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796591984.3602796
-   },
-   {
-    "dauer": 2303.369921684265,
-    "ersteller_verkauft": true,
-    "kaeufer": 68,
-    "mint": "JAsZtR53GVv5Sj7Ek7mn7cXRi9UqDnyvvi1W6gmWCLJX",
-    "name": "American Crypto Reserve",
-    "sol": 84.86292638100004,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796592011.117521
-   },
-   {
-    "dauer": 322.36279940605164,
-    "ersteller_verkauft": true,
-    "kaeufer": 714,
-    "mint": "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump",
-    "name": "slopcoin",
-    "sol": 89.13127459799951,
-    "spaet": false,
-    "symbol": "SLOP",
-    "t": 1796592032.5488482
-   },
-   {
-    "dauer": 153.9095196723938,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "7oA3v7oiyPRXLGWB1oRZwTgbiSeP78cv2Kv6gNQspump",
-    "name": "Loneliness",
-    "sol": 0.11995889100000018,
-    "spaet": false,
-    "symbol": "Lone",
-    "t": 1796592162.8525457
-   },
    {
     "dauer": 2.9608452320098877,
     "ersteller_verkauft": false,
@@ -1026,6 +981,22 @@
     "mint": "AyrFBLqT922B2GHr3BhaSzUJCAWzRd9Kfv7Mm5LXpump",
     "spaet": true,
     "t": 1796595378.1279957
+   },
+   {
+    "mint": "HtppQcYY5gjdxq7PwpaSA79WALkcoy1joA4RKAzZpump",
+    "spaet": true,
+    "t": 1796595646.4296403
+   },
+   {
+    "dauer": 7.485848665237427,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "GNG7GTXgGxe5jNSsDb4snHkdaQe4n7Hs33kSwjAapump",
+    "name": "Singularity Inu",
+    "sol": 35.202192412,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796595745.2068217
    }
   ],
   "uebersicht": 1796593969.8086443
