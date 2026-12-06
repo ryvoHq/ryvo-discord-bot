@@ -700,10 +700,11 @@
  "lab_log_tag": "2026-12-05",
  "lab_scan": "2026-12-06",
  "lab_tageslog": [
-  "Short BRETT closed, loss -1.02R"
+  "Short BRETT closed, loss -1.02R",
+  "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3323,
+ "laeufe": 3324,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -711,33 +712,6 @@
    1796551497.4595377
   ],
   "stunde": [
-   {
-    "dauer": 124.7901258468628,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "AyNsT5J3YsXVBwYkRf2h9H3ywPwZ1arj5JyYqJzqpump",
-    "name": "Savage Piranha",
-    "sol": 0.727918595,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796549516.6218755
-   },
-   {
-    "dauer": 10.87838363647461,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump",
-    "name": "Safe Inu",
-    "sol": 85.005359071,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796549644.8966374
-   },
-   {
-    "mint": "GDcphvwESFL12f3ZWwKZJUyXrxqC5rkoY5y1FEwpump",
-    "spaet": true,
-    "t": 1796549702.231675
-   },
    {
     "mint": "GdGTvwC41PtqPK6w11G58KeVF6gKwXZxwc9kJszKpump",
     "spaet": true,
@@ -823,6 +797,22 @@
     "mint": "FuMGHvZ7Gofjyp5JFTyVxHfkKaGm9Bh42dcNdDHKpump",
     "spaet": true,
     "t": 1796552852.0699558
+   },
+   {
+    "dauer": 167.96416544914246,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "6YVESHr6tzNu43htTsD1RomRLgUQ7uPASK6AeZAnpump",
+    "name": "Kangroo",
+    "sol": 1.2739756120000003,
+    "spaet": false,
+    "symbol": "KANG",
+    "t": 1796553079.526898
+   },
+   {
+    "mint": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+    "spaet": true,
+    "t": 1796553233.04388
    }
   ],
   "uebersicht": 1796551797.820758

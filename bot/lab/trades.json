@@ -110,7 +110,7 @@
   "ziel": 40.59785714285715,
   "grund": "Daily close 57.58 below the prior 20-day low 62.34 and below the 50-day average 85.21.",
   "status": "offen",
-  "hoch": 60.084,
+  "hoch": 60.151,
   "tief": 53.174,
   "nachricht": "1578564938857971764"
  },
@@ -139,10 +139,15 @@
   "stop": 0.0032246428571428573,
   "ziel": 0.0017377142857142858,
   "grund": "Daily close 0.0028 below the prior 20-day low 0.0031 and below the 50-day average 0.0042.",
-  "status": "offen",
-  "hoch": 0.003201,
+  "status": "zu",
+  "hoch": 0.003226,
   "tief": 0.002647,
-  "nachricht": "1578564950631391293"
+  "nachricht": "1578564950631391293",
+  "ausgang": "stop",
+  "ausstieg": 0.003226,
+  "geschlossen": "2026-12-06T10:35:46.673013+00:00",
+  "r": -1.01,
+  "lehre": "Stopped after 1 days; best point was +0.2R."
  },
  {
   "id": "2026-12-05-kBONK",
@@ -155,7 +160,7 @@
   "ziel": 0.0011399285714285712,
   "grund": "Daily close 0.0017 below the prior 20-day low 0.0019 and below the 50-day average 0.0026.",
   "status": "offen",
-  "hoch": 0.00178,
+  "hoch": 0.001781,
   "tief": 0.00161,
   "nachricht": "1578564956025262257"
  },
@@ -170,7 +175,7 @@
   "ziel": 0.013826285714285713,
   "grund": "Daily close 0.0219 below the prior 20-day low 0.0229 and below the 50-day average 0.0347.",
   "status": "offen",
-  "hoch": 0.023499,
+  "hoch": 0.02368,
   "tief": 0.02018,
   "nachricht": "1578564961893089301"
  },
@@ -250,7 +255,7 @@
   "ziel": 0.15080214285714286,
   "grund": "Daily close 0.2228 below the prior 20-day low 0.2453 and below the 50-day average 0.3280.",
   "status": "offen",
-  "hoch": 0.23737,
+  "hoch": 0.23823,
   "tief": 0.20967,
   "nachricht": "1578564998148526130"
  },
@@ -265,7 +270,7 @@
   "ziel": 0.0021760714285714283,
   "grund": "Daily close 0.0029 below the prior 20-day low 0.0033 and below the 50-day average 0.0043.",
   "status": "offen",
-  "hoch": 0.00311,
+  "hoch": 0.003115,
   "tief": 0.002776,
   "nachricht": "1578565003387084953"
  }
