@@ -714,24 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3390,
+ "laeufe": 3391,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796568642.843164
   ],
   "stunde": [
-   {
-    "dauer": 149.9843146800995,
-    "ersteller_verkauft": false,
-    "kaeufer": 310,
-    "mint": "EK6NnLLjKHMGitnCTeoxiWLcPuLhnh7iTz3HFvDDpump",
-    "name": "The Quantum Rat",
-    "sol": 82.0524713909999,
-    "spaet": false,
-    "symbol": "MATOR",
-    "t": 1796568287.785692
-   },
    {
     "mint": "9n1gF6yspHyXUFErrQpWrVZkeF2h2ANtLLxGx5Yapump",
     "spaet": true,
@@ -904,6 +893,22 @@
     "mint": "CDk6uWT9n2ZNNzYJU75QK9ELkhPqLEfPn6Verq27pump",
     "spaet": true,
     "t": 1796571491.457066
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UqXzWAqXgzrtcnS5CyXKhwU5QSvUH46Ah8iWWVspump",
+    "name": "ConConAI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ConConAI",
+    "t": 1796571847.472561
+   },
+   {
+    "mint": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+    "spaet": true,
+    "t": 1796571859.7096524
    }
   ],
   "uebersicht": 1796570742.5240748
