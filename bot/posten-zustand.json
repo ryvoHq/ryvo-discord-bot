@@ -714,30 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3388,
+ "laeufe": 3389,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796567695.799238,
    1796568642.843164
   ],
   "stunde": [
-   {
-    "dauer": 314.1514558792114,
-    "ersteller_verkauft": false,
-    "kaeufer": 853,
-    "mint": "3dvngysxuPsTA3CYmWymQ5WP88U4hHWznchsAi4Bpump",
-    "name": "The Miner",
-    "sol": 85.47725473600005,
-    "spaet": false,
-    "symbol": "Miller",
-    "t": 1796567596.4765604
-   },
-   {
-    "mint": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
-    "spaet": true,
-    "t": 1796567630.9423525
-   },
    {
     "dauer": 199.20064544677734,
     "ersteller_verkauft": true,
@@ -906,6 +889,27 @@
     "spaet": false,
     "symbol": "RSG",
     "t": 1796571030.4889927
+   },
+   {
+    "mint": "EAJQzsbVu2gkPpe7FEwNMTbmZCmDfTDZF8W8HZsApump",
+    "spaet": true,
+    "t": 1796571160.5948496
+   },
+   {
+    "dauer": 17.79768943786621,
+    "ersteller_verkauft": true,
+    "kaeufer": 279,
+    "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+    "name": "Gnocchicoin",
+    "sol": 86.1099192069998,
+    "spaet": false,
+    "symbol": "GNOCCHI",
+    "t": 1796571207.3499694
+   },
+   {
+    "mint": "CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump",
+    "spaet": true,
+    "t": 1796571332.4278212
    }
   ],
   "uebersicht": 1796570742.5240748
