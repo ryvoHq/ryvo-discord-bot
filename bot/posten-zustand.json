@@ -701,35 +701,15 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3225,
+ "laeufe": 3226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796524987.6219246,
-   1796525286.8232672
+   1796525286.8232672,
+   1796526232.2258697
   ],
   "stunde": [
-   {
-    "mint": "AubUt9SPCNFCMubuoMhav7k4Wq8zQmy1JVMQB2YKpump",
-    "spaet": true,
-    "t": 1796522520.4335105
-   },
-   {
-    "dauer": 185.71755743026733,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "Ho3jftCbN3B5AAonNtZjGAgGinRNCbrG8xFAfQpupump",
-    "name": "Solana Queen",
-    "sol": 0.05614556599999998,
-    "spaet": false,
-    "symbol": "SOLQueen",
-    "t": 1796522568.7977586
-   },
-   {
-    "mint": "Dm84Gj8Hsar3ZXTdFbmypKe7NyKCbX9HWCZkt9SGpump",
-    "spaet": true,
-    "t": 1796522575.7335267
-   },
    {
     "dauer": 204.76638913154602,
     "ersteller_verkauft": true,
@@ -1118,6 +1098,60 @@
     "spaet": false,
     "symbol": "MRV",
     "t": 1796525659.2666771
+   },
+   {
+    "dauer": 154.74540853500366,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "65eBYGRHkS2BnsykNwfwxZGwjsDTWAMp6SkDZwHPpump",
+    "name": "REAL COIN",
+    "sol": 0.7502863690000017,
+    "spaet": false,
+    "symbol": "REAL",
+    "t": 1796525937.8441985
+   },
+   {
+    "mint": "2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump",
+    "spaet": true,
+    "t": 1796525960.7093406
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6fHJmKruyNYKqYDkbY6Btwdik5EkY1U5QGq8GJTDpump",
+    "name": "Quantum Resistant Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qrBTC",
+    "t": 1796526136.3153872
+   },
+   {
+    "dauer": 524.4636390209198,
+    "ersteller_verkauft": false,
+    "kaeufer": 713,
+    "mint": "A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump",
+    "name": "The Mousetronauts",
+    "sol": 87.0600447359997,
+    "spaet": false,
+    "symbol": "Mousetronauts",
+    "t": 1796526144.9579017
+   },
+   {
+    "mint": "termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY",
+    "spaet": true,
+    "t": 1796526166.5525243
+   },
+   {
+    "dauer": 300.7757565975189,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "A8FGd5wArK5kAj4EUzFFkxqU2yV5C8nKyoQNGSZBe3XG",
+    "name": "Schrödinger‘s Bag",
+    "sol": 85.77121577700005,
+    "spaet": false,
+    "symbol": "Qbag",
+    "t": 1796526207.4921632
    }
   ],
   "uebersicht": 1796524987.6219246
@@ -1157,8 +1191,8 @@
    "zeit": 1796479277.277146
   },
   "fvg:SOL": {
-   "t": 1796425200000,
-   "zeit": 1796429003.7268178
+   "t": 1796522400000,
+   "zeit": 1796526229.6691988
   },
   "fvg:xyz:GOLD": {
    "t": 1796392800000,
