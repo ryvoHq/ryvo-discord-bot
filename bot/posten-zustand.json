@@ -714,18 +714,14 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3402,
+ "laeufe": 3403,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796573183.0246692
+   1796573183.0246692,
+   1796575333.3945904
   ],
   "stunde": [
-   {
-    "mint": "CDk6uWT9n2ZNNzYJU75QK9ELkhPqLEfPn6Verq27pump",
-    "spaet": true,
-    "t": 1796571491.457066
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -975,6 +971,39 @@
     "spaet": false,
     "symbol": "Bavarian",
     "t": 1796574877.6303728
+   },
+   {
+    "dauer": 312.7923438549042,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "2RXjPTt2ADr4cpUybXUeEs6aATh7iyT5rEXSrL73pump",
+    "name": "income",
+    "sol": -0.0726842230000008,
+    "spaet": false,
+    "symbol": "income",
+    "t": 1796575227.9242601
+   },
+   {
+    "dauer": 983.947731256485,
+    "ersteller_verkauft": false,
+    "kaeufer": 729,
+    "mint": "5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump",
+    "name": "Nasdanq",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Nasdanq",
+    "t": 1796575264.7765884
+   },
+   {
+    "dauer": 189.37579369544983,
+    "ersteller_verkauft": false,
+    "kaeufer": 43,
+    "mint": "HnNkKxBJkKLtvSdHSFmWpWKcT4JaeBzeHE2U8CFBpump",
+    "name": "FVCK MAYHEM",
+    "sol": 1.4008558729999971,
+    "spaet": false,
+    "symbol": "FUCK! ",
+    "t": 1796575302.183603
    }
   ],
   "uebersicht": 1796575033.6093473
