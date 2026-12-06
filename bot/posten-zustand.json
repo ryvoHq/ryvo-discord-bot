@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3228,
+ "laeufe": 3229,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,39 +710,6 @@
    1796526232.2258697
   ],
   "stunde": [
-   {
-    "dauer": 376.1826419830322,
-    "ersteller_verkauft": false,
-    "kaeufer": 173,
-    "mint": "H9qg7PSsTjYrBPfndU1VqpKXwV1wuECKaFHnRTmDpump",
-    "name": "Quantum Inu",
-    "sol": 72.37326064799994,
-    "spaet": false,
-    "symbol": "QI",
-    "t": 1796523294.5737052
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3gXkbwqpYhY7DMJLycdynFY3TLbzuDrW13ty9oi2pump",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1796523443.8374608
-   },
-   {
-    "dauer": 204.27257299423218,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "A2E3veoBccLjmqDbye2SiAtAsJ7qENxCdCxUHkZWpump",
-    "name": "Dong Cat",
-    "sol": 0.8273422220000001,
-    "spaet": false,
-    "symbol": "DONGCAT",
-    "t": 1796523474.732139
-   },
    {
     "dauer": 349.8454177379608,
     "ersteller_verkauft": false,
@@ -1158,6 +1125,27 @@
     "spaet": false,
     "symbol": "qrBTC",
     "t": 1796526674.077611
+   },
+   {
+    "mint": "8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu",
+    "spaet": true,
+    "t": 1796526966.4955463
+   },
+   {
+    "dauer": 178.71650385856628,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "6D93ZmcF9SzgBisKiGQPteK12YDX4WoiirwfJKSJpump",
+    "name": "rolow",
+    "sol": 0.16982185100000016,
+    "spaet": false,
+    "symbol": "rolow",
+    "t": 1796527047.0534785
+   },
+   {
+    "mint": "39rWHCwrHgVRxEasVic41rtMZ4AucTNY1bTteNYJpump",
+    "spaet": true,
+    "t": 1796527115.0526834
    }
   ],
   "uebersicht": 1796524987.6219246
