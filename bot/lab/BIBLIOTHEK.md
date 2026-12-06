@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 06.12.2026 10:14 UTC · 2 abgeschlossen · 1 Gewinner · Summe +0.90R · 15 offen
+**Stand:** 06.12.2026 10:20 UTC · 3 abgeschlossen · 1 Gewinner · Summe -0.12R · 14 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -21,6 +21,6 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 12 | FARTCOIN | short | 2026-12-05T00:13 | 0.0573 | 0.0704 | 0.0310 | offen | – | – |  |
 | 13 | PENGU | short | 2026-12-05T00:13 | 0.0033 | 0.0039 | 0.0021 | offen | – | – |  |
 | 14 | MOODENG | short | 2026-12-05T00:13 | 0.0220 | 0.0261 | 0.0138 | offen | – | – |  |
-| 15 | BRETT | short | 2026-12-05T00:13 | 0.0025 | 0.0029 | 0.0017 | offen | – | – |  |
+| 15 | BRETT | short | 2026-12-05T00:13 | 0.0025 | 0.0029 | 0.0017 | zu (stop) | 0.0029 | -1.02 | Stopped after 1 days; best point was +0.3R. |
 | 16 | SPX6900 | short | 2026-12-05T00:13 | 0.2179 | 0.2515 | 0.1508 | offen | – | – |  |
 | 17 | SHIB | short | 2026-12-05T00:13 | 0.0029 | 0.0033 | 0.0022 | offen | – | – |  |

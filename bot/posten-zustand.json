@@ -699,9 +699,11 @@
  "krypto_tag": "2026-12-06",
  "lab_log_tag": "2026-12-05",
  "lab_scan": "2026-12-06",
- "lab_tageslog": [],
+ "lab_tageslog": [
+  "Short BRETT closed, loss -1.02R"
+ ],
  "lab_woche": "2026-W48",
- "laeufe": 3319,
+ "laeufe": 3320,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,44 +712,6 @@
    1796551497.4595377
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6Yn92EP2RUysmYU8Rh1CRXuJ7nhn2rhn4sstxsH5pump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796548569.9619348
-   },
-   {
-    "mint": "Hbq9TxvWnHFohRbJxwfY16KSAuE2orPcPkSwdsSNpump",
-    "spaet": true,
-    "t": 1796548666.0222695
-   },
-   {
-    "dauer": 79.58189368247986,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7Yc7f8cbYbydbRZ1BTvaQWqi6F6U2kebP3AERUe4pump",
-    "name": "Catstar",
-    "sol": 0.18653271699999996,
-    "spaet": false,
-    "symbol": "Catstar",
-    "t": 1796548677.9775517
-   },
-   {
-    "dauer": 262.5045247077942,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "3Na7pyhgibBGTefr97apE4GoZDnbDyD9bKcaitwSpump",
-    "name": "Slyona",
-    "sol": 0.16211724600000005,
-    "spaet": false,
-    "symbol": "SLY",
-    "t": 1796548722.8456182
-   },
    {
     "dauer": 153.58832907676697,
     "ersteller_verkauft": true,
@@ -877,6 +841,17 @@
     "spaet": false,
     "symbol": "BTC RUSH",
     "t": 1796551308.6046298
+   },
+   {
+    "dauer": 104.50666189193726,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "GXYj9213TFkJ47eQKAnxWjWY8B2zcF6xnbFfZsozpump",
+    "name": "GainBro",
+    "sol": 2.871757826,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1796552364.3635697
    }
   ],
   "uebersicht": 1796551797.820758

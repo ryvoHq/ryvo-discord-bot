@@ -110,7 +110,7 @@
   "ziel": 40.59785714285715,
   "grund": "Daily close 57.58 below the prior 20-day low 62.34 and below the 50-day average 85.21.",
   "status": "offen",
-  "hoch": 59.694,
+  "hoch": 59.816,
   "tief": 53.174,
   "nachricht": "1578564938857971764"
  },
@@ -215,7 +215,7 @@
   "ziel": 0.013780000000000004,
   "grund": "Daily close 0.0223 below the prior 20-day low 0.0236 and below the 50-day average 0.0322.",
   "status": "offen",
-  "hoch": 0.024876,
+  "hoch": 0.02494,
   "tief": 0.021715,
   "nachricht": "1578564986601472085"
  },
@@ -229,10 +229,15 @@
   "stop": 0.002867214285714286,
   "ziel": 0.001651571428571429,
   "grund": "Daily close 0.0025 below the prior 20-day low 0.0028 and below the 50-day average 0.0038.",
-  "status": "offen",
-  "hoch": 0.002862,
+  "status": "zu",
+  "hoch": 0.002874,
   "tief": 0.002357,
-  "nachricht": "1578564992247275652"
+  "nachricht": "1578564992247275652",
+  "ausgang": "stop",
+  "ausstieg": 0.002874,
+  "geschlossen": "2026-12-06T10:20:02.185823+00:00",
+  "r": -1.02,
+  "lehre": "Stopped after 1 days; best point was +0.3R."
  },
  {
   "id": "2026-12-05-SPX",
@@ -245,7 +250,7 @@
   "ziel": 0.15080214285714286,
   "grund": "Daily close 0.2228 below the prior 20-day low 0.2453 and below the 50-day average 0.3280.",
   "status": "offen",
-  "hoch": 0.23528,
+  "hoch": 0.23685,
   "tief": 0.20967,
   "nachricht": "1578564998148526130"
  },
