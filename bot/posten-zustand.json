@@ -701,12 +701,13 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3273,
+ "laeufe": 3274,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796537157.6776214,
-   1796538403.3213
+   1796538403.3213,
+   1796539603.4518967
   ],
   "stunde": [
    {
@@ -903,6 +904,61 @@
     "spaet": false,
     "symbol": "PUMP",
     "t": 1796539236.683088
+   },
+   {
+    "dauer": 137.5620436668396,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "7Fzshazqzbp4peowz57HQ4SEmdER8rqHgM5Cpg8Zpump",
+    "name": "MAYHEM TOOK OUR MONEY",
+    "sol": 0.11134132700000038,
+    "spaet": false,
+    "symbol": "$THEIF",
+    "t": 1796539313.4160821
+   },
+   {
+    "dauer": 330.52984166145325,
+    "ersteller_verkauft": false,
+    "kaeufer": 102,
+    "mint": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+    "name": "Spike",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SPIKE",
+    "t": 1796539376.030058
+   },
+   {
+    "dauer": 146.3509156703949,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "36sDbruqz45Qm5kTJqtnGmjxQMLMjyrU9MqHJgpKpump",
+    "name": "Pika",
+    "sol": 1.7486490369999999,
+    "spaet": false,
+    "symbol": "PIKA",
+    "t": 1796539379.6803195
+   },
+   {
+    "dauer": 708.9927177429199,
+    "ersteller_verkauft": false,
+    "kaeufer": 581,
+    "mint": "BkZGxdv9BwMgmeS2Uc9qZy5ThYUUaqTjm4eWF923pump",
+    "name": "Popdog",
+    "sol": 83.0135528229994,
+    "spaet": false,
+    "symbol": "POPDOG",
+    "t": 1796539427.8666117
+   },
+   {
+    "dauer": 250.91335439682007,
+    "ersteller_verkauft": true,
+    "kaeufer": 151,
+    "mint": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+    "name": "BIMA",
+    "sol": 85.00535951000005,
+    "spaet": false,
+    "symbol": "BIMA",
+    "t": 1796539599.1587489
    }
   ],
   "uebersicht": 1796536557.7769709
