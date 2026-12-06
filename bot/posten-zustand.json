@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3430,
+ "laeufe": 3431,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -722,39 +722,6 @@
    1796582351.3324893
   ],
   "stunde": [
-   {
-    "dauer": 684.3369281291962,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "3DEJ9NRvW8wPcXwHbHJJdyf7xvf8Cy9cVRtVn7GXpump",
-    "name": "STILL LOADING 🌀",
-    "sol": 0.04727935300000019,
-    "spaet": false,
-    "symbol": "$LOAD",
-    "t": 1796579375.795879
-   },
-   {
-    "dauer": 84.59825396537781,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
-    "name": "The Runner",
-    "sol": 85.00535906900001,
-    "spaet": false,
-    "symbol": "Hare",
-    "t": 1796579546.4022536
-   },
-   {
-    "dauer": 2207.021227121353,
-    "ersteller_verkauft": false,
-    "kaeufer": 535,
-    "mint": "GEvH6EK2hwcBYvPCtf2A3TL4g7nUw777EyanDPJ2pump",
-    "name": "Quantum Card NeoBank",
-    "sol": 82.62327978199968,
-    "spaet": false,
-    "symbol": "QCard",
-    "t": 1796579609.3521433
-   },
    {
     "dauer": 207.19952607154846,
     "ersteller_verkauft": true,
@@ -948,6 +915,27 @@
     "mint": "BeqjDdbzyQFPYCXRK6YU2rKuZyUrp99HkKcYdqdq6WQu",
     "spaet": true,
     "t": 1796582820.134071
+   },
+   {
+    "dauer": 97.78384566307068,
+    "ersteller_verkauft": true,
+    "kaeufer": 153,
+    "mint": "7dYdQB5gwVu6SC7VGVMJoQ3rS9BDEppsFCD5J9pQpump",
+    "name": "Quantus",
+    "sol": 84.92549473099999,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796582958.8478
+   },
+   {
+    "mint": "3eUjXSs2UBkpTzRnUnN2AJTtGLkKmED77cS6RVKWpump",
+    "spaet": true,
+    "t": 1796583050.0729053
+   },
+   {
+    "mint": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+    "spaet": true,
+    "t": 1796583120.3016324
    }
   ],
   "uebersicht": 1796582351.3324893
