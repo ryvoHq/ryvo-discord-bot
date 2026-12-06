@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3226,
+ "laeufe": 3227,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796526232.2258697
   ],
   "stunde": [
-   {
-    "dauer": 204.76638913154602,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "3GiPVVM7urcjhAaG647WAkJ888uzL4QRkRQS2hAtz4p9",
-    "name": "handbag",
-    "sol": 0.9113645780000009,
-    "spaet": false,
-    "symbol": "handbag",
-    "t": 1796522802.7851186
-   },
    {
     "mint": "HJoTr5woa5nymd8TLmNTv9wBsJsrWMwh5qrinmUrpump",
     "spaet": true,
@@ -1152,6 +1141,39 @@
     "spaet": false,
     "symbol": "Qbag",
     "t": 1796526207.4921632
+   },
+   {
+    "dauer": 128.11835432052612,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "7g3zzCXV6udhRTMBsXrJeQhbUjdDfy7D8oPujWyRpump",
+    "name": "PIG-1",
+    "sol": 84.90659365199998,
+    "spaet": false,
+    "symbol": "PIG-1",
+    "t": 1796526375.7851741
+   },
+   {
+    "dauer": 440.92047595977783,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "EkuTjzVyub6P14wmg1KMoydLHA1JVstvEkyJfXX2pump",
+    "name": "Nidal Hasan Coin",
+    "sol": 0.07933722899999984,
+    "spaet": false,
+    "symbol": "NHC",
+    "t": 1796526384.3812575
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ngZmQj56yXwyKc1dBq3tqXFvQfC33vbTTVYXG7ipump",
+    "name": "NOAF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796526500.7701106
    }
   ],
   "uebersicht": 1796524987.6219246
