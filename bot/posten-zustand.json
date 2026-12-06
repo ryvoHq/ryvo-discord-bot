@@ -696,24 +696,13 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3217,
+ "laeufe": 3218,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796521945.165721
   ],
   "stunde": [
-   {
-    "dauer": 637.8319969177246,
-    "ersteller_verkauft": false,
-    "kaeufer": 203,
-    "mint": "FdhaLMkyADANFtEzHbDXoWuWFcG4uLMmwaZtqe1Bpump",
-    "name": "FIGHT",
-    "sol": 84.51835765099987,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796520350.7227612
-   },
    {
     "dauer": 532.3623886108398,
     "ersteller_verkauft": true,
@@ -1062,6 +1051,28 @@
     "spaet": false,
     "symbol": "GBTC",
     "t": 1796523684.6748066
+   },
+   {
+    "dauer": 364.9285726547241,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "3JbUY5ZNvXRdJYdN8kaoG7PCcyjXySLJHkPQFF6jpump",
+    "name": "KIWI",
+    "sol": 0.07603964799999986,
+    "spaet": false,
+    "symbol": "KIWI",
+    "t": 1796523861.367445
+   },
+   {
+    "dauer": 290.27844500541687,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "4SZamL6Tso49Wx64t2Z4YoE44PXEbWfBvCKJi3Kdpump",
+    "name": "PD",
+    "sol": 0.0950508740000003,
+    "spaet": false,
+    "symbol": "PD",
+    "t": 1796524040.0056343
    }
   ],
   "uebersicht": 1796521344.9660769
