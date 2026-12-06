@@ -714,24 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3422,
+ "laeufe": 3423,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796579882.8724253
   ],
   "stunde": [
-   {
-    "dauer": 0.00043392181396484375,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-    "name": "New York Slut Exchange",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "NYSE",
-    "t": 1796577092.0377796
-   },
    {
     "dauer": 357.3164117336273,
     "ersteller_verkauft": false,
@@ -905,6 +894,22 @@
     "spaet": false,
     "symbol": "CHARLOT",
     "t": 1796580533.7294843
+   },
+   {
+    "dauer": 178.85440921783447,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "2nKWtQ18Jm7puFbk3jCwJz2s9zT5osAw8dvMBnARpump",
+    "name": "nana",
+    "sol": 0.3530158429999992,
+    "spaet": false,
+    "symbol": "nana",
+    "t": 1796580568.7932065
+   },
+   {
+    "mint": "GsMeMxTUAgdCQbU3Lkwcuy57oxsTLvycNg9SKzRaN5ja",
+    "spaet": true,
+    "t": 1796580821.1970208
    }
   ],
   "uebersicht": 1796578682.96704
