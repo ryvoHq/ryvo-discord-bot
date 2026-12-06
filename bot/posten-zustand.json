@@ -714,47 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3421,
+ "laeufe": 3422,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796576833.1017096,
    1796579882.8724253
   ],
   "stunde": [
-   {
-    "dauer": 1144.8295748233795,
-    "ersteller_verkauft": false,
-    "kaeufer": 532,
-    "mint": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
-    "name": "White Elephant",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ELEPHANT",
-    "t": 1796576732.8264582
-   },
-   {
-    "dauer": 180.49350953102112,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "J3CMpzkzWY1L9nfaxVpjkNyxMdXKynwpNnXRBnsjpump",
-    "name": "USMS",
-    "sol": 0.21738703900000042,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796576753.3475406
-   },
-   {
-    "dauer": 133.55629348754883,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "3WL7zGVfPrXLx1LqzF1UGLQDmNX1YHtJtqdsze4Mpump",
-    "name": "Savage Piranha",
-    "sol": 0.25526331900000004,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796576915.6713328
-   },
    {
     "dauer": 0.00043392181396484375,
     "ersteller_verkauft": false,
@@ -912,6 +878,33 @@
     "mint": "7PwKnLArcKrvz2sTJVgxWb2hv3JAqgMdwefzexHspump",
     "spaet": true,
     "t": 1796580098.732133
+   },
+   {
+    "mint": "35f1EhhgEjDUSwCqw3F3jYXdouhuvGW9TRg1YaM5pump",
+    "spaet": true,
+    "t": 1796580281.677585
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+    "name": "PushCoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PushCoin",
+    "t": 1796580473.708884
+   },
+   {
+    "dauer": 227.757061958313,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "ALKAHucZwo2Yp8nVDzKa4CvS4s99CCFEAQ393yg4pump",
+    "name": "CHARLOT",
+    "sol": 0.272778173,
+    "spaet": false,
+    "symbol": "CHARLOT",
+    "t": 1796580533.7294843
    }
   ],
   "uebersicht": 1796578682.96704
