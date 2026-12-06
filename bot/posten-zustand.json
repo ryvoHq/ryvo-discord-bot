@@ -720,54 +720,15 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3450,
+ "laeufe": 3451,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796585118.201151,
    1796586018.4439342,
    1796587576.2994661,
    1796587876.2389858
   ],
   "stunde": [
-   {
-    "mint": "9mqveDudcaw3W11RG5wZfhqNAoPBs5qmNRXJEeRC1UpE",
-    "spaet": true,
-    "t": 1796584900.703443
-   },
-   {
-    "dauer": 51.23278188705444,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
-    "name": "Zanara",
-    "sol": 85.00535907399998,
-    "spaet": false,
-    "symbol": "Zanara",
-    "t": 1796584952.381175
-   },
-   {
-    "dauer": 213.3876392841339,
-    "ersteller_verkauft": false,
-    "kaeufer": 814,
-    "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz",
-    "name": "Tolean",
-    "sol": 78.87144955099967,
-    "spaet": false,
-    "symbol": "Tolean",
-    "t": 1796585066.1905086
-   },
-   {
-    "dauer": 121.00919508934021,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "GBqwg6Mezbj43cv1WwkAkSb7zAL1P1gyoJwgJi69pump",
-    "name": "Artificial Shramp Services",
-    "sol": 0.23752233100000014,
-    "spaet": false,
-    "symbol": "ASS",
-    "t": 1796585104.4211667
-   },
    {
     "dauer": 106.23569917678833,
     "ersteller_verkauft": false,
@@ -995,6 +956,17 @@
     "spaet": false,
     "symbol": "INBRED",
     "t": 1796588189.1446984
+   },
+   {
+    "dauer": 326.2408034801483,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "JmdeRqJqvA5j7ofUm9c61mnFoKEjHwny94Qv4N6pump",
+    "name": "I NEED CAR PLZ HELP",
+    "sol": -0.18116434299999998,
+    "spaet": false,
+    "symbol": "CAR",
+    "t": 1796588767.0817196
    }
   ],
   "uebersicht": 1796586018.4439342
