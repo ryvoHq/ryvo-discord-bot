@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3291,
+ "laeufe": 3292,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,17 +709,6 @@
    1796542063.6546102
   ],
   "stunde": [
-   {
-    "dauer": 157.74895811080933,
-    "ersteller_verkauft": false,
-    "kaeufer": 62,
-    "mint": "7S3633bu4iWcvdrZqBYAvumwTY3rUXs84LTZiAKspump",
-    "name": "FRYQUID",
-    "sol": 85.00535917300003,
-    "spaet": false,
-    "symbol": "FRYQUID",
-    "t": 1796540830.0004325
-   },
    {
     "mint": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
     "spaet": true,
@@ -963,9 +952,20 @@
     "mint": "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58",
     "spaet": true,
     "t": 1796543834.6955633
+   },
+   {
+    "dauer": 323.9425935745239,
+    "ersteller_verkauft": false,
+    "kaeufer": 163,
+    "mint": "39RAtP3cte7tZEnhMXrLkoQpzd7vm2nXCdJV2j75pump",
+    "name": "So Did Jesus",
+    "sol": 85.04243499999987,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1796544255.4710977
    }
   ],
-  "uebersicht": 1796540203.2899773
+  "uebersicht": 1796544508.5593998
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
