@@ -713,27 +713,15 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3373,
+ "laeufe": 3374,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796563731.3602011,
    1796564931.4575393,
    1796565895.001421,
    1796566195.1117568
   ],
   "stunde": [
-   {
-    "dauer": 779.8061184883118,
-    "ersteller_verkauft": true,
-    "kaeufer": 897,
-    "mint": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
-    "name": "Quantum Cracker Fly",
-    "sol": 88.80268204699946,
-    "spaet": false,
-    "symbol": "FLY",
-    "t": 1796563666.096673
-   },
    {
     "dauer": 226.41837549209595,
     "ersteller_verkauft": true,
@@ -905,6 +893,28 @@
     "spaet": false,
     "symbol": "BNUT",
     "t": 1796566458.0563498
+   },
+   {
+    "dauer": 162.99653363227844,
+    "ersteller_verkauft": false,
+    "kaeufer": 515,
+    "mint": "5AYMFBZwmVES9e3zZXxm7EcAy7fUeK8qQ7kWECWTpump",
+    "name": "The Miner",
+    "sol": 82.92234436900014,
+    "spaet": false,
+    "symbol": "MINER",
+    "t": 1796567196.400773
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UdRpeQW12EZ1hqaKfcgttbvotcpF8HW1vT4SGNfpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796567331.8464153
    }
   ],
   "uebersicht": 1796567095.0986345
