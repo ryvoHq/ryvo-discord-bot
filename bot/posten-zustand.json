@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3406,
+ "laeufe": 3407,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,88 +724,6 @@
    1796575633.2554288
   ],
   "stunde": [
-   {
-    "dauer": 90.292888879776,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "Vs5kvWo5bgJuXaHffLkZ8i442txb2u51j8yTSA9pump",
-    "name": "SATOSHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796572635.5602684
-   },
-   {
-    "dauer": 111.16687369346619,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
-    "name": "Testicular",
-    "sol": 85.005359067,
-    "spaet": false,
-    "symbol": "TEST",
-    "t": 1796572672.4291599
-   },
-   {
-    "dauer": 144.9767143726349,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "9YRmnhiJ4ByHKWWdb18AwUpvpPNynPWMp45pbeCBpump",
-    "name": "stupidniggermonkey",
-    "sol": 0.06467377499999993,
-    "spaet": false,
-    "symbol": "wApe",
-    "t": 1796572750.3608232
-   },
-   {
-    "dauer": 471.640517950058,
-    "ersteller_verkauft": false,
-    "kaeufer": 236,
-    "mint": "5EHhN7giEyRnrFnqzuE3ceZRQMyM5htLFWGDHSp2pump",
-    "name": "SOL2.0",
-    "sol": 85.00501625500006,
-    "spaet": false,
-    "symbol": "SOL2.0",
-    "t": 1796572766.9030704
-   },
-   {
-    "dauer": 1.9708573818206787,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9jiuQz2L1gPuo5MeNS6LaNSJnt3M7rtmapGJnUU2DsDp",
-    "name": "MONEYY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1796572811.0792303
-   },
-   {
-    "mint": "6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse",
-    "spaet": true,
-    "t": 1796572815.5105438
-   },
-   {
-    "dauer": 2.0310468673706055,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BwmnAmih87sk456AcHqDYKHCseZAniW6ajqKt8Giy8cN",
-    "name": "ConConAI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ConConAI",
-    "t": 1796572818.6949186
-   },
-   {
-    "dauer": 2.101053476333618,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7Ag57TgjRdvBdNcYG4vS8UFhratEnNm5BEfenY3cbydm",
-    "name": "p=nis",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "P=NIS",
-    "t": 1796572831.6597075
-   },
    {
     "dauer": 318.17724895477295,
     "ersteller_verkauft": false,
@@ -1083,6 +1001,39 @@
     "spaet": false,
     "symbol": "ULTRA",
     "t": 1796576085.0417562
+   },
+   {
+    "dauer": 90.58190369606018,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "ATHaccAvqWYhRvUpRXTbfBYTGjRTvmZuKJ7KaJs1pump",
+    "name": "BitGold",
+    "sol": 0.6575309149999999,
+    "spaet": false,
+    "symbol": "BTC RUSH",
+    "t": 1796576277.5685546
+   },
+   {
+    "dauer": 296.504842042923,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "CbWfaxStVX6mU7sTnEoNW6qx6WkN4urWe24Zo3oPpump",
+    "name": "We're Cooked",
+    "sol": 0.5976680739999964,
+    "spaet": false,
+    "symbol": "PATTIES",
+    "t": 1796576306.626712
+   },
+   {
+    "dauer": 2.661010265350342,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8njySMBbscWwzd4iPouGA9PQu4bHjLo9iBZLWcnypump",
+    "name": "SATOSHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SATOSHI",
+    "t": 1796576519.3745224
    }
   ],
   "uebersicht": 1796575033.6093473
@@ -1138,8 +1089,8 @@
    "zeit": 1796572882.031138
   },
   "smt:BTC:ETH": {
-   "t": 1796551200000,
-   "zeit": 1796554844.9464471
+   "t": 1796572800000,
+   "zeit": 1796576532.7880123
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796569200000,
