@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-06",
  "ebenen_krypto": "2026-12-06",
- "ebenen_trad": "2026-12-05",
+ "ebenen_trad": "2026-12-06",
  "ezb_tag": "2026-12-04",
  "gesehen": [
   "https://www.handelsblatt.com/technik/it-internet/kryptografie-sorgen-ki-firmen-finden-schwaechen-bei-internet-verschluesselung/100275427.html",
@@ -713,35 +713,13 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3341,
+ "laeufe": 3342,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796556724.04589
   ],
   "stunde": [
-   {
-    "dauer": 67.66854524612427,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "BMomL3Uiit445x9iZjreqzajKWbdZUAtWVxBVFCai6k",
-    "name": "Hyper buyandtweet",
-    "sol": 1.9623045219999997,
-    "spaet": false,
-    "symbol": "TWEET",
-    "t": 1796554759.2839444
-   },
-   {
-    "dauer": 117.42441034317017,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "BMohXkBSDvsR8mYaSWgNJQw1ZHbJGXvSofxFgAvGpump",
-    "name": "DICE",
-    "sol": 1.3346495960000002,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1796554903.4306285
-   },
    {
     "dauer": 161.46035242080688,
     "ersteller_verkauft": false,
@@ -908,6 +886,39 @@
     "mint": "Bx7zvAP2ADXDZxyTRwCSLbQpZcw8WE5iSHJtPcyypump",
     "spaet": true,
     "t": 1796557964.236848
+   },
+   {
+    "dauer": 153.71179008483887,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "4v2LfV2Tu1cy7WduFNFLfzNM2guLSgVT1bAFCbGZpump",
+    "name": "goku coin",
+    "sol": 0.07961924099999991,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1796558247.038088
+   },
+   {
+    "dauer": 167.3078544139862,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "5G7j7FowgKsbjmCjxqvx8s1faqxt6kih1iKuv7pTpump",
+    "name": "Bulldog",
+    "sol": 0.10693162299999999,
+    "spaet": false,
+    "symbol": "bulldog",
+    "t": 1796558379.6626966
+   },
+   {
+    "dauer": 476.1658408641815,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "6yBn8WEJS3Vh8xsSV2HTbquEFXzKEPfvd5Kz1237pump",
+    "name": "SHOEBILL",
+    "sol": 0.03959552799999959,
+    "spaet": false,
+    "symbol": "SHOE",
+    "t": 1796558471.6997335
    }
   ],
   "uebersicht": 1796555446.203687
