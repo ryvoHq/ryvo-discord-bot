@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3465,
+ "laeufe": 3466,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -728,17 +728,6 @@
    1796592124.3089397
   ],
   "stunde": [
-   {
-    "dauer": 2.232426881790161,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DWAGC5bbb7ZNFyzthvTzea8CdFL5YN9iAhsXefZURZ2J",
-    "name": "US AIDS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "USAIDS",
-    "t": 1796589170.0496895
-   },
    {
     "dauer": 2.498650312423706,
     "ersteller_verkauft": false,
@@ -934,6 +923,26 @@
     "spaet": false,
     "symbol": "s/acc",
     "t": 1796592376.4073231
+   },
+   {
+    "mint": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+    "spaet": true,
+    "t": 1796592529.0404522
+   },
+   {
+    "mint": "F5pyxdpZJGbnkGdaf4JNUPKaLhJxg2M36NDn2exCpump",
+    "spaet": true,
+    "t": 1796592609.425149
+   },
+   {
+    "mint": "J5ubMZrqiWcRBQ49zXKXnjVJDUHuBq947SmPWhNUpump",
+    "spaet": true,
+    "t": 1796592648.7780833
+   },
+   {
+    "mint": "DKxszCXfmSm8mWmuYYHCfMigiRPLb5eUC6b4d1Dipump",
+    "spaet": true,
+    "t": 1796592735.020735
    }
   ],
   "uebersicht": 1796590324.2137685
