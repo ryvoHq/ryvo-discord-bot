@@ -714,34 +714,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3401,
+ "laeufe": 3402,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796573183.0246692
   ],
   "stunde": [
-   {
-    "mint": "EAJQzsbVu2gkPpe7FEwNMTbmZCmDfTDZF8W8HZsApump",
-    "spaet": true,
-    "t": 1796571160.5948496
-   },
-   {
-    "dauer": 17.79768943786621,
-    "ersteller_verkauft": true,
-    "kaeufer": 279,
-    "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
-    "name": "Gnocchicoin",
-    "sol": 86.1099192069998,
-    "spaet": false,
-    "symbol": "GNOCCHI",
-    "t": 1796571207.3499694
-   },
-   {
-    "mint": "CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump",
-    "spaet": true,
-    "t": 1796571332.4278212
-   },
    {
     "mint": "CDk6uWT9n2ZNNzYJU75QK9ELkhPqLEfPn6Verq27pump",
     "spaet": true,
@@ -963,9 +942,42 @@
     "mint": "98JPxpjLcmecDGE3ATsshjhnwpefjkg5kL8L4ZDzpump",
     "spaet": true,
     "t": 1796574616.3679929
+   },
+   {
+    "dauer": 199.10168433189392,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "C6JUTPeacpM9UMCRBdZM7YxPZX3sjs4YLmJniqVYpump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 0.6366307450000004,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1796574774.0577297
+   },
+   {
+    "dauer": 328.7762997150421,
+    "ersteller_verkauft": true,
+    "kaeufer": 171,
+    "mint": "EvkrPXEiGPpbA3rcZfR3ek91fRwybEuaRtp7fob8pump",
+    "name": "Warren Currency",
+    "sol": 85.01070759599993,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796574833.6380153
+   },
+   {
+    "dauer": 264.92987990379333,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "BtkoYtTsL6Tp6ZYZFcgZyMD4KLsXxXUfDbPJyJipump",
+    "name": "$BAVARIAN",
+    "sol": 0.1218199720000005,
+    "spaet": false,
+    "symbol": "Bavarian",
+    "t": 1796574877.6303728
    }
   ],
-  "uebersicht": 1796570742.5240748
+  "uebersicht": 1796575033.6093473
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
