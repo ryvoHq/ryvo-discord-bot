@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3457,
+ "laeufe": 3458,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -728,28 +728,6 @@
    1796587876.2389858
   ],
   "stunde": [
-   {
-    "dauer": 217.1935088634491,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "AGT1GouwjWaQCdbrHnUMsXitxsUP5rzFaPRfQESEpump",
-    "name": "cool",
-    "sol": 0.057126586000000104,
-    "spaet": false,
-    "symbol": "$cool",
-    "t": 1796586963.1401343
-   },
-   {
-    "dauer": 119.31640362739563,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "4EWLp86fJ2TUhsLRJ7Nw5Wbre2oGiPBJBoPCZgnQpump",
-    "name": "Best Cook",
-    "sol": 0.1478186779999999,
-    "spaet": false,
-    "symbol": "COOK",
-    "t": 1796587004.7023854
-   },
    {
     "dauer": 100.11030459403992,
     "ersteller_verkauft": true,
@@ -950,6 +928,11 @@
     "spaet": false,
     "symbol": "huang",
     "t": 1796590071.8678622
+   },
+   {
+    "mint": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
+    "spaet": true,
+    "t": 1796590326.6923037
    }
   ],
   "uebersicht": 1796590324.2137685
