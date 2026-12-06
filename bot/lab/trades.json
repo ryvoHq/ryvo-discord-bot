@@ -219,10 +219,15 @@
   "stop": 0.0260875,
   "ziel": 0.013780000000000004,
   "grund": "Daily close 0.0223 below the prior 20-day low 0.0236 and below the 50-day average 0.0322.",
-  "status": "offen",
-  "hoch": 0.026,
+  "status": "zu",
+  "hoch": 0.026134,
   "tief": 0.021715,
-  "nachricht": "1578564986601472085"
+  "nachricht": "1578564986601472085",
+  "ausgang": "stop",
+  "ausstieg": 0.026134,
+  "geschlossen": "2026-12-06T23:29:35.804677+00:00",
+  "r": -1.02,
+  "lehre": "Stopped after 2 days; best point was +0.1R."
  },
  {
   "id": "2026-12-05-BRETT",

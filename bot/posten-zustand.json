@@ -717,29 +717,20 @@
  "lab_tageslog": [
   "Short BRETT closed, loss -1.02R",
   "Short PEPE closed, loss -1.01R",
-  "Short SPX6900 closed, loss -1.01R"
+  "Short SPX6900 closed, loss -1.01R",
+  "Short MOODENG closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3490,
+ "laeufe": 3491,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796596716.8217387,
    1796597916.802075,
-   1796598217.442731
+   1796598217.442731,
+   1796599773.080498
   ],
   "stunde": [
-   {
-    "dauer": 39.22020506858826,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "4o5CJVoA3dh8zCW564bqKssba2yX77DUEcmnDGCamvSd",
-    "name": "Oscar the box kitten",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Oscar",
-    "t": 1796596135.4755983
-   },
    {
     "mint": "FCzmHR4xLBF2mduKgs4H4DfCZB49BhSoBuWU3rYeLFM6",
     "spaet": true,
@@ -1042,6 +1033,61 @@
     "mint": "FPdSwTwFPv433feE61FwMyvrF4n3JpzFatsYZgxypump",
     "spaet": true,
     "t": 1796599238.8423622
+   },
+   {
+    "dauer": 170.79081511497498,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "7doiN3g5st9wGS37XiqT1E7H4fMnzig54KpsH1Wupump",
+    "name": "jynxzi",
+    "sol": 0.4668881459999994,
+    "spaet": false,
+    "symbol": "jynxzi",
+    "t": 1796599517.9387808
+   },
+   {
+    "dauer": 32.90234041213989,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+    "name": "In Real Life",
+    "sol": 85.00535907700002,
+    "spaet": false,
+    "symbol": "IRL",
+    "t": 1796599549.4607759
+   },
+   {
+    "dauer": 236.69157814979553,
+    "ersteller_verkauft": false,
+    "kaeufer": 593,
+    "mint": "CqTSXwgHPksQ6RxDMX2kr5TYcejJYAVBQ5h4Nu5ppump",
+    "name": "microsoft",
+    "sol": 87.50179528500006,
+    "spaet": false,
+    "symbol": "microsoft",
+    "t": 1796599572.4417386
+   },
+   {
+    "dauer": 242.19273567199707,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "Evv44biKKffwHPEnKB9SHiPptMrFhzVEy3i6BRjypump",
+    "name": "Call This Shit",
+    "sol": 0.1839698949999993,
+    "spaet": false,
+    "symbol": "CALL",
+    "t": 1796599595.8668683
+   },
+   {
+    "dauer": 136.95682168006897,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "2scmK287mkP4kawHT497phQeKJfE3D6ki7bohPQSpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.22759845600000023,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796599709.5196187
    }
   ],
   "uebersicht": 1796597616.6166317
