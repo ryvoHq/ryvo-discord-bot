@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3414,
+ "laeufe": 3415,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,28 +724,6 @@
    1796576833.1017096
   ],
   "stunde": [
-   {
-    "dauer": 328.7762997150421,
-    "ersteller_verkauft": true,
-    "kaeufer": 171,
-    "mint": "EvkrPXEiGPpbA3rcZfR3ek91fRwybEuaRtp7fob8pump",
-    "name": "Warren Currency",
-    "sol": 85.01070759599993,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796574833.6380153
-   },
-   {
-    "dauer": 264.92987990379333,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "BtkoYtTsL6Tp6ZYZFcgZyMD4KLsXxXUfDbPJyJipump",
-    "name": "$BAVARIAN",
-    "sol": 0.1218199720000005,
-    "spaet": false,
-    "symbol": "Bavarian",
-    "t": 1796574877.6303728
-   },
    {
     "dauer": 312.7923438549042,
     "ersteller_verkauft": true,
@@ -1013,9 +991,20 @@
     "mint": "FTJZpjFx8nxoDmvz89woKZrnTFksyK4z1NmyyNZLpump",
     "spaet": true,
     "t": 1796578138.1330087
+   },
+   {
+    "dauer": 149.24363327026367,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "9pd7ok3krVkgVgEJmjoHQ5rweJf7w8SDWuTRjc28pump",
+    "name": "slow",
+    "sol": 0.21378754800000047,
+    "spaet": false,
+    "symbol": "slow",
+    "t": 1796578437.955463
    }
   ],
-  "uebersicht": 1796575033.6093473
+  "uebersicht": 1796578682.96704
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
