@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-05",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-05",
+ "chart_tag": "2026-12-06",
  "ebenen_krypto": "2026-12-06",
  "ebenen_trad": "2026-12-05",
  "ezb_tag": "2026-12-04",
@@ -696,12 +696,12 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-05",
- "krypto_tag": "2026-12-05",
+ "krypto_tag": "2026-12-06",
  "lab_log_tag": "2026-12-05",
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3276,
+ "laeufe": 3277,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -711,38 +711,6 @@
    1796540203.2899773
   ],
   "stunde": [
-   {
-    "dauer": 74.13954091072083,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "AKkRJqX5MDnFB7LjrkcbE2WPMiHF4LZcPy7foGUmpump",
-    "name": "DOGE PAID",
-    "sol": 0.42511073500000013,
-    "spaet": false,
-    "symbol": "DOGE PAID",
-    "t": 1796536729.422143
-   },
-   {
-    "mint": "CAfWuCBtpoVe6enunVcaMbePTyf8BAKREV2raXL8pump",
-    "spaet": true,
-    "t": 1796536731.6274805
-   },
-   {
-    "mint": "peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk",
-    "spaet": true,
-    "t": 1796536859.0321505
-   },
-   {
-    "dauer": 303.02960562705994,
-    "ersteller_verkauft": false,
-    "kaeufer": 361,
-    "mint": "3q2LVk7PRoMeuLJgvuU5iMrWfWkoNhFycBZn6UFQpump",
-    "name": "The Boys Club",
-    "sol": 87.16505459699995,
-    "spaet": false,
-    "symbol": "BOYSCLUB",
-    "t": 1796536883.5735617
-   },
    {
     "dauer": 253.08834052085876,
     "ersteller_verkauft": true,
@@ -943,6 +911,33 @@
     "spaet": false,
     "symbol": "P=NIS",
     "t": 1796540021.7413218
+   },
+   {
+    "dauer": 224.5551552772522,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "BXmewgjzqGzwMU57MHiskaDJgXfw4vWWbgEEcF64pump",
+    "name": "Suits",
+    "sol": 0.04802200300000041,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796540238.0418463
+   },
+   {
+    "dauer": 175.63253140449524,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "F9jspKuGFWbKgA4LrSvCMJCmicSqnDEqD4hz7UBJpump",
+    "name": "purple",
+    "sol": 0.27747000099999997,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1796540282.322486
+   },
+   {
+    "mint": "G4Xx4wVYU1WRTWzP6qtTqDqZn5EM9xzAZgCHn6UFpump",
+    "spaet": true,
+    "t": 1796540336.7886236
    }
   ],
   "uebersicht": 1796540203.2899773
