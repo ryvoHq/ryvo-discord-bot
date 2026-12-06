@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3258,
+ "laeufe": 3259,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,11 +709,6 @@
    1796534416.014712
   ],
   "stunde": [
-   {
-    "mint": "7snpX31zTePSk6v7nHEgcPYtjnXMB8CuGamCiyDWpump",
-    "spaet": true,
-    "t": 1796531543.7063606
-   },
    {
     "dauer": 99.23169493675232,
     "ersteller_verkauft": true,
@@ -937,6 +932,28 @@
     "spaet": false,
     "symbol": "LEVI",
     "t": 1796534957.9140959
+   },
+   {
+    "dauer": 7.559095144271851,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+    "name": "Pepe Doge",
+    "sol": 85.00535907099997,
+    "spaet": false,
+    "symbol": "POGE",
+    "t": 1796535282.344395
+   },
+   {
+    "dauer": 263.1144094467163,
+    "ersteller_verkauft": false,
+    "kaeufer": 182,
+    "mint": "6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump",
+    "name": "FIGHT",
+    "sol": 85.00535948500001,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796535341.2094274
    }
   ],
   "uebersicht": 1796532915.9449277
