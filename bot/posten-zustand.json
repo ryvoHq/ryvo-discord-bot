@@ -701,45 +701,14 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3236,
+ "laeufe": 3237,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796526232.2258697
+   1796526232.2258697,
+   1796529271.1617947
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "EugkYhyfp7LoPvMADyzEuGUVsUD8hC2hqZdaAGx4pump",
-    "name": "Testicular",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "test",
-    "t": 1796525379.8215091
-   },
-   {
-    "mint": "679HWmjXyetzaERoAu88KwTVmSPnFXvTRJyfUX3Jpump",
-    "spaet": true,
-    "t": 1796525384.8117833
-   },
-   {
-    "mint": "Cz3PNogyCQajeMnsJZ3kwmSCvF8XyeXdCxLhHwkspump",
-    "spaet": true,
-    "t": 1796525550.3316212
-   },
-   {
-    "dauer": 244.00715947151184,
-    "ersteller_verkauft": false,
-    "kaeufer": 198,
-    "mint": "CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump",
-    "name": "Minerva",
-    "sol": 85.15179847699982,
-    "spaet": false,
-    "symbol": "MRV",
-    "t": 1796525659.2666771
-   },
    {
     "dauer": 154.74540853500366,
     "ersteller_verkauft": true,
@@ -994,9 +963,97 @@
     "spaet": false,
     "symbol": "call",
     "t": 1796528957.826657
+   },
+   {
+    "dauer": 495.44214630126953,
+    "ersteller_verkauft": false,
+    "kaeufer": 541,
+    "mint": "G8Jp9yeY35yvepSsoY8WtgSiHCmETmWX9GuwvC9Xpump",
+    "name": "apeoncall",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "call",
+    "t": 1796529028.1974788
+   },
+   {
+    "dauer": 287.3202636241913,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "34RnZEswBaEczt3rAZdQmFPcgJca1x4HZ9axofdSpump",
+    "name": "GOAT retard",
+    "sol": 1.1035395439999998,
+    "spaet": false,
+    "symbol": "FIONNA",
+    "t": 1796529069.668652
+   },
+   {
+    "dauer": 59.89085030555725,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "8tysT8EUjH1bw1MnBaQemLSnDp4JY3NCihF4EM6tpump",
+    "name": "apeoncall",
+    "sol": 11.276230299000005,
+    "spaet": false,
+    "symbol": "kol",
+    "t": 1796529070.936619
+   },
+   {
+    "dauer": 72.56012654304504,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "TPhSiB6uLpLgsRjrxZqneXzRW7CADNhXxBB1RXSpump",
+    "name": "rat.",
+    "sol": 0.195497215,
+    "spaet": false,
+    "symbol": "rat",
+    "t": 1796529087.3067923
+   },
+   {
+    "dauer": 251.9441339969635,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "22xH8yAdwRwQMfP4ccoLosbYFJHScg3ukKLUDSUbpump",
+    "name": "FreakHouse",
+    "sol": 0.2514721789999998,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1796529099.784528
+   },
+   {
+    "dauer": 46.42131519317627,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "3ujP68EhNFZbP6AXuPDp9ZzuyahXgPVm3JjJ29wzpump",
+    "name": "CupseyDVChairmanPoorGoatHPD",
+    "sol": 5.276346222000002,
+    "spaet": false,
+    "symbol": "CALL",
+    "t": 1796529239.0389836
+   },
+   {
+    "dauer": 133.72765922546387,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "8u4jhkbJCwyy83iL6wbK5mxs1PwmSbXUk5pCjF6Ypump",
+    "name": "Worthless Internet Coin",
+    "sol": 0.4555842509999999,
+    "spaet": false,
+    "symbol": "WIC",
+    "t": 1796529248.640929
+   },
+   {
+    "dauer": 59.51600456237793,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5UrgzFSCmanNUGxPKWsPC1aKuANkYCgR7TjcnWBFrDB5",
+    "name": "hidelate",
+    "sol": 1.573241290999999,
+    "spaet": false,
+    "symbol": "HIDELA",
+    "t": 1796529257.8423429
    }
   ],
-  "uebersicht": 1796524987.6219246
+  "uebersicht": 1796529271.1617947
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
