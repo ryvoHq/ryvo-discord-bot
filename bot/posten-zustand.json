@@ -716,27 +716,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3496,
+ "laeufe": 3497,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796597916.802075,
    1796598217.442731,
    1796599773.080498,
-   1796600373.134823
+   1796600373.134823,
+   1796601573.285789
   ],
   "stunde": [
-   {
-    "dauer": 306.40939688682556,
-    "ersteller_verkauft": false,
-    "kaeufer": 932,
-    "mint": "4XBBRyBNag2n3AK2Y8VSU6w4SWwiZjLDJAJiKxGeFgdY",
-    "name": "In Real Life",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "IRL",
-    "t": 1796597678.5496585
-   },
    {
     "dauer": 1304.0816769599915,
     "ersteller_verkauft": false,
@@ -1035,6 +1024,33 @@
     "spaet": false,
     "symbol": "p-ump",
     "t": 1796601170.6165395
+   },
+   {
+    "mint": "CFC3aq6s48sBUWHAnEg7z2KwdzghJGGcuQdAvqpcpnhU",
+    "spaet": true,
+    "t": 1796601275.739157
+   },
+   {
+    "dauer": 562.1666634082794,
+    "ersteller_verkauft": true,
+    "kaeufer": 572,
+    "mint": "2KPvbkkUYr5VFvEx8M9MPr3QzRv6xoCB2RYqmJmrxB1T",
+    "name": "SixBit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SXB",
+    "t": 1796601347.2124
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cus4cb8qG82QwEnPo4msBLvDZyBy4mmCWVCSCk3ypump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1796601569.6961498
    }
   ],
   "uebersicht": 1796601273.2244363
