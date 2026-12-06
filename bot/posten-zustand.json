@@ -701,24 +701,14 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3240,
+ "laeufe": 3241,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796529271.1617947
+   1796529271.1617947,
+   1796530471.4859872
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
-    "name": "Quantum Resistant Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "qrBTC",
-    "t": 1796526674.077611
-   },
    {
     "mint": "8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu",
     "spaet": true,
@@ -1033,6 +1023,28 @@
     "spaet": false,
     "symbol": "Jesus",
     "t": 1796530093.538361
+   },
+   {
+    "dauer": 340.61762976646423,
+    "ersteller_verkauft": false,
+    "kaeufer": 686,
+    "mint": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+    "name": "copycat",
+    "sol": 85.127897721,
+    "spaet": false,
+    "symbol": "copycat",
+    "t": 1796530175.2026985
+   },
+   {
+    "dauer": 214.0598475933075,
+    "ersteller_verkauft": false,
+    "kaeufer": 99,
+    "mint": "EZrT6G6FwYyb7ThvQ5Gjd83o923WtxC9E13MyaZNpump",
+    "name": "dymatrix",
+    "sol": 85.00535935100001,
+    "spaet": false,
+    "symbol": "dymatrix",
+    "t": 1796530193.3501744
    }
   ],
   "uebersicht": 1796529271.1617947
