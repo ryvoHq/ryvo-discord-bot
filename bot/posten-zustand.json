@@ -701,64 +701,15 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3308,
+ "laeufe": 3309,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796545708.3655148,
    1796546613.6973681,
-   1796548160.3258197
+   1796548160.3258197,
+   1796549360.1183183
   ],
   "stunde": [
-   {
-    "dauer": 7.920125246047974,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "AJiH9FREWCguiBNXK9EJfWFHLSeEB5F3UvQkZgdipump",
-    "name": "scum gates",
-    "sol": 85.00535906699997,
-    "spaet": false,
-    "symbol": "SCUM",
-    "t": 1796545506.2039526
-   },
-   {
-    "dauer": 203.90711545944214,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "E2Pt38YP37xgD1N6zXfeDQnRAYBufkLxk9p6txEpepoe",
-    "name": "Yapper",
-    "sol": 0.03781191300000006,
-    "spaet": false,
-    "symbol": "YAPPER",
-    "t": 1796545547.785448
-   },
-   {
-    "mint": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
-    "spaet": true,
-    "t": 1796545558.6529698
-   },
-   {
-    "dauer": 155.52054452896118,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "GML2Gcw73uSdRCxSZk3VspkSGHanF2dmGyix9KiYpump",
-    "name": "$QUANTUM SOL",
-    "sol": 0.21050066600000003,
-    "spaet": false,
-    "symbol": "$QSPK",
-    "t": 1796545568.508943
-   },
-   {
-    "dauer": 358.4370152950287,
-    "ersteller_verkauft": true,
-    "kaeufer": 166,
-    "mint": "8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump",
-    "name": "Global MPC",
-    "sol": 85.06382842700006,
-    "spaet": false,
-    "symbol": "MPC",
-    "t": 1796545654.3417873
-   },
    {
     "dauer": 79.15388870239258,
     "ersteller_verkauft": true,
@@ -1061,6 +1012,28 @@
     "mint": "FxsYYFRHwYUiG2ViMVKqx4TACWYq6BAwyW4kVU94pump",
     "spaet": true,
     "t": 1796548858.8956833
+   },
+   {
+    "dauer": 501.9909510612488,
+    "ersteller_verkauft": true,
+    "kaeufer": 633,
+    "mint": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+    "name": "Picolas Cage",
+    "sol": 85.87636303400014,
+    "spaet": false,
+    "symbol": "PICOLAS",
+    "t": 1796549201.5775735
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JAjjRZ83YPtFF1VsR5g8UY7aYnXZdQi32Yzk1GVZpump",
+    "name": "GORF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GORF",
+    "t": 1796549272.3343601
    }
   ],
   "uebersicht": 1796548160.3258197
