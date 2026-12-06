@@ -701,41 +701,15 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3242,
+ "laeufe": 3243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796529271.1617947,
-   1796530471.4859872
+   1796530471.4859872,
+   1796531071.418587
   ],
   "stunde": [
-   {
-    "dauer": 8.46374249458313,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "FEbm5B5BbYbY5zJ7LoADDHAvSbAXuX8imgVV5CURpump",
-    "name": "PIG-1",
-    "sol": 85.00535906500001,
-    "spaet": false,
-    "symbol": "PIG-1",
-    "t": 1796527180.667985
-   },
-   {
-    "mint": "ERqHNfDXx6JXb7rSVq774pcEqovubpeeMEEyuuhkpump",
-    "spaet": true,
-    "t": 1796527252.9100401
-   },
-   {
-    "dauer": 117.00179243087769,
-    "ersteller_verkauft": true,
-    "kaeufer": 132,
-    "mint": "FhvySALqXj31NpMPeMN2h3jVDSDSS6L6hSL175qspump",
-    "name": "So Did Jesus",
-    "sol": 85.17100560199995,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796527349.8746293
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1035,6 +1009,33 @@
     "spaet": false,
     "symbol": "VIDA",
     "t": 1796530697.9664896
+   },
+   {
+    "mint": "4YBJYfZgcrTZvYJR4gmJMt6X5KCCAZHhugdgYyXypump",
+    "spaet": true,
+    "t": 1796530862.5207021
+   },
+   {
+    "dauer": 141.2480673789978,
+    "ersteller_verkauft": false,
+    "kaeufer": 129,
+    "mint": "BGsbvBEMZG1KGk8mbLjiXPHYtLM8HQ5gLouENNFupump",
+    "name": "Pump Quantum Fepe",
+    "sol": 85.46595572900004,
+    "spaet": false,
+    "symbol": "FEPE",
+    "t": 1796530933.575881
+   },
+   {
+    "dauer": 371.40202617645264,
+    "ersteller_verkauft": false,
+    "kaeufer": 385,
+    "mint": "27uqdfUy6fHR2k2qTgddQXo6pmosayKysFGFvFikpump",
+    "name": "Send It",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SENDIT",
+    "t": 1796530960.2704072
    }
   ],
   "uebersicht": 1796529271.1617947
