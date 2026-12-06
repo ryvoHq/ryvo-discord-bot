@@ -713,8 +713,8 @@
   "Short PEPE closed, loss -1.01R",
   "Short SPX6900 closed, loss -1.01R"
  ],
- "lab_woche": "2026-W48",
- "laeufe": 3419,
+ "lab_woche": "2026-W49",
+ "laeufe": 3420,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -722,28 +722,6 @@
    1796579882.8724253
   ],
   "stunde": [
-   {
-    "dauer": 296.504842042923,
-    "ersteller_verkauft": true,
-    "kaeufer": 56,
-    "mint": "CbWfaxStVX6mU7sTnEoNW6qx6WkN4urWe24Zo3oPpump",
-    "name": "We're Cooked",
-    "sol": 0.5976680739999964,
-    "spaet": false,
-    "symbol": "PATTIES",
-    "t": 1796576306.626712
-   },
-   {
-    "dauer": 2.661010265350342,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8njySMBbscWwzd4iPouGA9PQu4bHjLo9iBZLWcnypump",
-    "name": "SATOSHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796576519.3745224
-   },
    {
     "dauer": 89.0265440940857,
     "ersteller_verkauft": false,
@@ -940,6 +918,22 @@
     "spaet": false,
     "symbol": "B",
     "t": 1796579807.8846462
+   },
+   {
+    "dauer": 73.87789392471313,
+    "ersteller_verkauft": true,
+    "kaeufer": 481,
+    "mint": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump",
+    "name": "Optus",
+    "sol": 85.05595461200002,
+    "spaet": false,
+    "symbol": "Optus",
+    "t": 1796579890.404699
+   },
+   {
+    "mint": "7PwKnLArcKrvz2sTJVgxWb2hv3JAqgMdwefzexHspump",
+    "spaet": true,
+    "t": 1796580098.732133
    }
   ],
   "uebersicht": 1796578682.96704
@@ -983,8 +977,8 @@
    "zeit": 1796526229.6691988
   },
   "fvg:xyz:GOLD": {
-   "t": 1796392800000,
-   "zeit": 1796396413.2591171
+   "t": 1796576400000,
+   "zeit": 1796580182.6377914
   },
   "fvg:xyz:SP500": {
    "t": 1796569200000,
