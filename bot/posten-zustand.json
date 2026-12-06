@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3300,
+ "laeufe": 3301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796546613.6973681
   ],
   "stunde": [
-   {
-    "dauer": 160.94508624076843,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "7b5ccr4DPLvoua4BnFGdwjtrLvMZ2EgTmFG6EX2rpump",
-    "name": "Warren Currency",
-    "sol": 85.00535931099992,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796543158.8146377
-   },
    {
     "mint": "C9Ru1SPJR5MhdYt4ovHnGZNaFE8ftLCdmf7VJLD5pump",
     "spaet": true,
@@ -963,6 +952,27 @@
     "mint": "7CRYd1gptoaNSSeqFvxBFr3nJtTNqzpSvpEjr5QApump",
     "spaet": true,
     "t": 1796546599.0725305
+   },
+   {
+    "mint": "HrN41e7uyJDJbBTCmiW7arMb6fMPVTkvdfHxNhgrpump",
+    "spaet": true,
+    "t": 1796546763.626015
+   },
+   {
+    "mint": "GPxn5tyc9LoenkpyCGeGV5obEq332JBKB13ez8Xjpump",
+    "spaet": true,
+    "t": 1796546799.399975
+   },
+   {
+    "dauer": 220.9599380493164,
+    "ersteller_verkauft": false,
+    "kaeufer": 144,
+    "mint": "Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump",
+    "name": "Warren Currency",
+    "sol": 85.00535930499998,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796546954.8528376
    }
   ],
   "uebersicht": 1796544508.5593998
