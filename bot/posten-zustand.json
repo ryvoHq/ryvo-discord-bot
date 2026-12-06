@@ -720,7 +720,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3436,
+ "laeufe": 3437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -728,28 +728,6 @@
    1796584218.5555847
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ApFrsoM1YU3fJodnzQU2ZU2pcpMhLsQxdoqCEE1Dpump",
-    "name": "AOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AOF",
-    "t": 1796580999.6756647
-   },
-   {
-    "dauer": 223.99249720573425,
-    "ersteller_verkauft": true,
-    "kaeufer": 83,
-    "mint": "3oGMRKP1s3AaRkndBNgQZv5RCDLkmv7n9rE6DWjXpump",
-    "name": "Elon Endorses Bitcoin",
-    "sol": 85.00535917799995,
-    "spaet": false,
-    "symbol": "Elon TRUE",
-    "t": 1796581202.1985545
-   },
    {
     "mint": "AzBFghZsGRfN4naLVWmG7fNqRqvzttxVZjWPtCjLpump",
     "spaet": true,
@@ -967,6 +945,39 @@
     "mint": "CGb6TwUwqWbRmfCAasqK324MmNtXQHkbF5ho7z4Ypump",
     "spaet": true,
     "t": 1796584443.6453784
+   },
+   {
+    "dauer": 181.286541223526,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "GcHdDDbzCe6U6HB4eJVS7JbNHCuuYxxDHe4Ws5thpump",
+    "name": "USMS",
+    "sol": 0.3538942339999999,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796584603.9535239
+   },
+   {
+    "dauer": 0.20217657089233398,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9KaZzfhaLxa1TyS3Bj9A47tc8pK93XJySEwtSxBtBsb3",
+    "name": "Clavicular Coin",
+    "sol": 85.00535905800001,
+    "spaet": false,
+    "symbol": "Clavicular",
+    "t": 1796584637.100122
+   },
+   {
+    "dauer": 163.10435366630554,
+    "ersteller_verkauft": false,
+    "kaeufer": 761,
+    "mint": "HRCqjmrfZwg76rJZG6WPgHCSpPYV9o5M793MzrwdSArJ",
+    "name": "Zanara",
+    "sol": 73.36202899999944,
+    "spaet": false,
+    "symbol": "Zanara",
+    "t": 1796584745.4107144
    }
   ],
   "uebersicht": 1796582351.3324893
