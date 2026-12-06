@@ -693,10 +693,10 @@
  "indizes_tag": "2026-12-05",
  "krypto_tag": "2026-12-05",
  "lab_log_tag": "2026-12-05",
- "lab_scan": "2026-12-05",
+ "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3187,
+ "laeufe": 3188,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -705,11 +705,6 @@
    1796514945.3418121
   ],
   "stunde": [
-   {
-    "mint": "5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump",
-    "spaet": true,
-    "t": 1796512142.387098
-   },
    {
     "dauer": 13.752192735671997,
     "ersteller_verkauft": false,
@@ -1003,6 +998,27 @@
     "spaet": false,
     "symbol": "TOLY",
     "t": 1796515405.6721957
+   },
+   {
+    "dauer": 124.69331192970276,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "HMv8T8Jps9LMpZGj5TSqYs8UGzy1jCuVapX2uoJvpump",
+    "name": "La Misery",
+    "sol": 0.02982891999999958,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1796515604.3696196
+   },
+   {
+    "mint": "7hbfGfrLNmQNwzepntyoz3qdBPa6PeqJjbiWTL1UnSbc",
+    "spaet": true,
+    "t": 1796515682.3096814
+   },
+   {
+    "mint": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+    "spaet": true,
+    "t": 1796515748.58843
    }
   ],
   "uebersicht": 1796514046.0939584
