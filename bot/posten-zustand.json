@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3313,
+ "laeufe": 3314,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,27 +709,6 @@
    1796549360.1183183
   ],
   "stunde": [
-   {
-    "mint": "HrN41e7uyJDJbBTCmiW7arMb6fMPVTkvdfHxNhgrpump",
-    "spaet": true,
-    "t": 1796546763.626015
-   },
-   {
-    "mint": "GPxn5tyc9LoenkpyCGeGV5obEq332JBKB13ez8Xjpump",
-    "spaet": true,
-    "t": 1796546799.399975
-   },
-   {
-    "dauer": 220.9599380493164,
-    "ersteller_verkauft": false,
-    "kaeufer": 144,
-    "mint": "Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump",
-    "name": "Warren Currency",
-    "sol": 85.00535930499998,
-    "spaet": false,
-    "symbol": "Warren",
-    "t": 1796546954.8528376
-   },
    {
     "mint": "AWu3ZHNRBzofMMSmTxJmApMXYky93fHmdx4o9GYYpump",
     "spaet": true,
@@ -978,6 +957,17 @@
     "mint": "GdGTvwC41PtqPK6w11G58KeVF6gKwXZxwc9kJszKpump",
     "spaet": true,
     "t": 1796550064.5846126
+   },
+   {
+    "dauer": 166.24165844917297,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "6zbdyXriGXubFYtZqyp9Vmm7TJu7hivuzmonVv2spump",
+    "name": "goodnight ",
+    "sol": 0.43671172000000014,
+    "spaet": false,
+    "symbol": "gn",
+    "t": 1796550341.0295653
    }
   ],
   "uebersicht": 1796548160.3258197
