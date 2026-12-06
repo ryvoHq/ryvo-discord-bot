@@ -713,30 +713,15 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3335,
+ "laeufe": 3336,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796553646.600857,
-   1796554546.1204536
+   1796554546.1204536,
+   1796556724.04589
   ],
   "stunde": [
-   {
-    "mint": "FuMGHvZ7Gofjyp5JFTyVxHfkKaGm9Bh42dcNdDHKpump",
-    "spaet": true,
-    "t": 1796552852.0699558
-   },
-   {
-    "dauer": 167.96416544914246,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "6YVESHr6tzNu43htTsD1RomRLgUQ7uPASK6AeZAnpump",
-    "name": "Kangroo",
-    "sol": 1.2739756120000003,
-    "spaet": false,
-    "symbol": "KANG",
-    "t": 1796553079.526898
-   },
    {
     "mint": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
     "spaet": true,
@@ -876,6 +861,33 @@
     "mint": "EomDmbtyPvQJUhmjvALbLtnMX1jwUVxbcdiqtC2kpump",
     "spaet": true,
     "t": 1796555847.7930176
+   },
+   {
+    "dauer": 259.81927824020386,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "5PLQ2LUyiDZUx9gJL4fHh8a3opYpgJhVeYeDqP9Wpump",
+    "name": "Warren Currency",
+    "sol": 85.00535933100004,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796556513.997001
+   },
+   {
+    "dauer": 300.6982502937317,
+    "ersteller_verkauft": false,
+    "kaeufer": 626,
+    "mint": "Bfmhr12fQ4YG5xHYNjTS3fVVjJkC584jrfR7v7krFcxw",
+    "name": "Hampter",
+    "sol": 83.19895503699965,
+    "spaet": false,
+    "symbol": "Hampter",
+    "t": 1796556586.4563258
+   },
+   {
+    "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump",
+    "spaet": true,
+    "t": 1796556627.3397324
    }
   ],
   "uebersicht": 1796555446.203687
