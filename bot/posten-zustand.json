@@ -714,35 +714,14 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3418,
+ "laeufe": 3419,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796576833.1017096
+   1796576833.1017096,
+   1796579882.8724253
   ],
   "stunde": [
-   {
-    "dauer": 209.7762632369995,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "63uvp6YxcWtbgkHS2F9JZiyJUT7R742EYDBckGTdpump",
-    "name": "ULTRAPAID",
-    "sol": 0.5079773099999999,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1796576085.0417562
-   },
-   {
-    "dauer": 90.58190369606018,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "ATHaccAvqWYhRvUpRXTbfBYTGjRTvmZuKJ7KaJs1pump",
-    "name": "BitGold",
-    "sol": 0.6575309149999999,
-    "spaet": false,
-    "symbol": "BTC RUSH",
-    "t": 1796576277.5685546
-   },
    {
     "dauer": 296.504842042923,
     "ersteller_verkauft": true,
@@ -928,6 +907,39 @@
     "spaet": false,
     "symbol": "Hare",
     "t": 1796579546.4022536
+   },
+   {
+    "dauer": 2207.021227121353,
+    "ersteller_verkauft": false,
+    "kaeufer": 535,
+    "mint": "GEvH6EK2hwcBYvPCtf2A3TL4g7nUw777EyanDPJ2pump",
+    "name": "Quantum Card NeoBank",
+    "sol": 82.62327978199968,
+    "spaet": false,
+    "symbol": "QCard",
+    "t": 1796579609.3521433
+   },
+   {
+    "dauer": 207.19952607154846,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9kVHzDSanf3YhrhGNm6KU2hhjbz7S97JVUz5ood1pump",
+    "name": "QUANTISTIC COMPUTER",
+    "sol": 0.11010622299999888,
+    "spaet": false,
+    "symbol": "QNTC",
+    "t": 1796579779.0180328
+   },
+   {
+    "dauer": 424.8742127418518,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "G6LhP2E7L9kWFseGs6PsTFhhE2xXLQZzEBhJ5zBvpump",
+    "name": "BOB",
+    "sol": 0.27399362199999966,
+    "spaet": false,
+    "symbol": "B",
+    "t": 1796579807.8846462
    }
   ],
   "uebersicht": 1796578682.96704
