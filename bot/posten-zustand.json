@@ -701,54 +701,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3282,
+ "laeufe": 3283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796538403.3213,
    1796539603.4518967,
    1796540203.2899773,
-   1796541763.052009
+   1796541763.052009,
+   1796542063.6546102
   ],
   "stunde": [
-   {
-    "dauer": 442.8963785171509,
-    "ersteller_verkauft": false,
-    "kaeufer": 271,
-    "mint": "9fGUUmhHxDubrne6LCSiomD1FW56NxsBfJiF6eMzpump",
-    "name": "The Boys Club",
-    "sol": 88.48117175500019,
-    "spaet": false,
-    "symbol": "BOYSCLUB",
-    "t": 1796538213.682815
-   },
-   {
-    "dauer": 199.45504212379456,
-    "ersteller_verkauft": false,
-    "kaeufer": 112,
-    "mint": "HxuxVuAN7dhBs83HWoJn2A5mL41HHZobrRCfMN1pump",
-    "name": "So Did Jesus",
-    "sol": 84.97934498000002,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796538300.272687
-   },
-   {
-    "dauer": 72.68874311447144,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "A9YFPJHtkoZ36kz9jR5JXsKr8vED9F3Xu5ef7zYApump",
-    "name": "Looksmax CATE",
-    "sol": 1.455851017,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1796538415.6860688
-   },
-   {
-    "mint": "4bQ4iQVCWasX3ARNGDUa9cnndNbXDqyBpZgF2Bn3pump",
-    "spaet": true,
-    "t": 1796538424.3955126
-   },
    {
     "dauer": 309.5180559158325,
     "ersteller_verkauft": false,
@@ -1009,6 +971,39 @@
     "spaet": false,
     "symbol": "SCUM",
     "t": 1796541586.9317236
+   },
+   {
+    "dauer": 151.040593624115,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "EVJ8qrwQEU9oxExyW8u7cTYhQf7CVBKVdfWtb7pwpump",
+    "name": "Fatcatbrokedabench",
+    "sol": 0.22276936799999983,
+    "spaet": false,
+    "symbol": "FCB",
+    "t": 1796541837.5812528
+   },
+   {
+    "dauer": 1098.2186686992645,
+    "ersteller_verkauft": false,
+    "kaeufer": 978,
+    "mint": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+    "name": "scum gates",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SCUM",
+    "t": 1796541850.905864
+   },
+   {
+    "dauer": 177.5359296798706,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "625ojazRD1v4qibg6edZ6T4GkzhJk2QGhzwYaCPDpump",
+    "name": "andrefullports",
+    "sol": 0.09083198000000027,
+    "spaet": false,
+    "symbol": "s5",
+    "t": 1796542043.6238918
    }
   ],
   "uebersicht": 1796540203.2899773
