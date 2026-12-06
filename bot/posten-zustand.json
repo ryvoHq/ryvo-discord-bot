@@ -720,31 +720,16 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3469,
+ "laeufe": 3470,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796590923.9595516,
    1796592124.3089397,
-   1796593670.0338986
+   1796593670.0338986,
+   1796593969.8086443
   ],
   "stunde": [
-   {
-    "dauer": 80.2044620513916,
-    "ersteller_verkauft": true,
-    "kaeufer": 163,
-    "mint": "AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump",
-    "name": "huang",
-    "sol": 85.005359369,
-    "spaet": false,
-    "symbol": "huang",
-    "t": 1796590071.8678622
-   },
-   {
-    "mint": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
-    "spaet": true,
-    "t": 1796590326.6923037
-   },
    {
     "dauer": 263.4414258003235,
     "ersteller_verkauft": true,
@@ -911,9 +896,64 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1796593609.8516262
+   },
+   {
+    "dauer": 583.3232469558716,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "FWPVvresDasYH6AWULwhXC6ym6GXgkAveMPsqWWCpump",
+    "name": "LMAO",
+    "sol": 1.2276884509999995,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1796593733.9085448
+   },
+   {
+    "dauer": 59.59585499763489,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "6tHSA2kuG3pgaqinfo9me7snidrD8MNVHhwQ4r8Zpump",
+    "name": "MIRA",
+    "sol": 26.919403024999998,
+    "spaet": false,
+    "symbol": "MIRA",
+    "t": 1796593814.6041613
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ci1i2Sx7Ep96iDc8KmxmVe3BDooEiHf7MnbdwvbTpump",
+    "name": "Worthless Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WBTC",
+    "t": 1796593880.620039
+   },
+   {
+    "dauer": 376.08366560935974,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "FrjSDiwsWSXpZoJv7ogYPbyK6BKMNvgSGpqdTUh6pump",
+    "name": "Christmas Rocket 2026",
+    "sol": 0.3821493619999997,
+    "spaet": false,
+    "symbol": "ChR26",
+    "t": 1796593889.4233394
+   },
+   {
+    "dauer": 481.2040798664093,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+    "name": "rock bottom",
+    "sol": 85.57499243100004,
+    "spaet": false,
+    "symbol": "bottom",
+    "t": 1796593890.3762167
    }
   ],
-  "uebersicht": 1796590324.2137685
+  "uebersicht": 1796593969.8086443
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
