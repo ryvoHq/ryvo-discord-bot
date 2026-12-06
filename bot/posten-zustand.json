@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-05",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-05",
- "ebenen_krypto": "2026-12-05",
+ "ebenen_krypto": "2026-12-06",
  "ebenen_trad": "2026-12-05",
  "ezb_tag": "2026-12-04",
  "gesehen": [
@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3263,
+ "laeufe": 3264,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,17 +709,6 @@
    1796534416.014712
   ],
   "stunde": [
-   {
-    "dauer": 529.4387471675873,
-    "ersteller_verkauft": false,
-    "kaeufer": 147,
-    "mint": "3CWHCbTn6YWP3Hw2dkP661RkmiYSPuXkjwnXLm3Wpump",
-    "name": "So Did Jesus",
-    "sol": 85.00535936200002,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796533256.3920312
-   },
    {
     "dauer": 295.54717350006104,
     "ersteller_verkauft": false,
@@ -900,6 +889,60 @@
     "spaet": false,
     "symbol": "RICK",
     "t": 1796536142.3521938
+   },
+   {
+    "dauer": 84.1117103099823,
+    "ersteller_verkauft": false,
+    "kaeufer": 152,
+    "mint": "Gap3VRg346KEzPbM7txxhq8RfCEaKpN68MqsCFNHpump",
+    "name": "Quantum Inu",
+    "sol": 85.0053592840001,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796536558.888784
+   },
+   {
+    "dauer": 210.48755526542664,
+    "ersteller_verkauft": true,
+    "kaeufer": 176,
+    "mint": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+    "name": "Treasures Finance",
+    "sol": 81.79647069800004,
+    "spaet": false,
+    "symbol": "Treasures",
+    "t": 1796536563.977739
+   },
+   {
+    "dauer": 601.2582395076752,
+    "ersteller_verkauft": true,
+    "kaeufer": 181,
+    "mint": "CMs3Vd5qbawJKdepmu9GZJnSzNqBn2ABbBdrWSk6pump",
+    "name": "Quantus",
+    "sol": 85.010398779,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796536578.936828
+   },
+   {
+    "dauer": 74.13954091072083,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "AKkRJqX5MDnFB7LjrkcbE2WPMiHF4LZcPy7foGUmpump",
+    "name": "DOGE PAID",
+    "sol": 0.42511073500000013,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1796536729.422143
+   },
+   {
+    "mint": "CAfWuCBtpoVe6enunVcaMbePTyf8BAKREV2raXL8pump",
+    "spaet": true,
+    "t": 1796536731.6274805
+   },
+   {
+    "mint": "peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk",
+    "spaet": true,
+    "t": 1796536859.0321505
    }
   ],
   "uebersicht": 1796536557.7769709
