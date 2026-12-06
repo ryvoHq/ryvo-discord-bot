@@ -720,11 +720,12 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3462,
+ "laeufe": 3463,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796590923.9595516
+   1796590923.9595516,
+   1796592124.3089397
   ],
   "stunde": [
    {
@@ -894,6 +895,39 @@
     "spaet": false,
     "symbol": "DOOM",
     "t": 1796591660.2088716
+   },
+   {
+    "dauer": 199.0135304927826,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2iXACLWBVwV6pVXaRDH8ua7E9Nd81qdgdapk8REopump",
+    "name": "USMS",
+    "sol": 0.11194376000000017,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1796591984.3602796
+   },
+   {
+    "dauer": 2303.369921684265,
+    "ersteller_verkauft": true,
+    "kaeufer": 68,
+    "mint": "JAsZtR53GVv5Sj7Ek7mn7cXRi9UqDnyvvi1W6gmWCLJX",
+    "name": "American Crypto Reserve",
+    "sol": 84.86292638100004,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796592011.117521
+   },
+   {
+    "dauer": 322.36279940605164,
+    "ersteller_verkauft": true,
+    "kaeufer": 714,
+    "mint": "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump",
+    "name": "slopcoin",
+    "sol": 89.13127459799951,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1796592032.5488482
    }
   ],
   "uebersicht": 1796590324.2137685
