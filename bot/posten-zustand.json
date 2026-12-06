@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3283,
+ "laeufe": 3284,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -711,17 +711,6 @@
    1796542063.6546102
   ],
   "stunde": [
-   {
-    "dauer": 309.5180559158325,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "4WnGk1BfSqcGoHawirpyKNSQMsREVsWPNbawwW5apump",
-    "name": "Tesla official",
-    "sol": 84.79204274799994,
-    "spaet": false,
-    "symbol": "Tesla",
-    "t": 1796538533.5172286
-   },
    {
     "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
     "spaet": true,
@@ -1004,6 +993,17 @@
     "spaet": false,
     "symbol": "s5",
     "t": 1796542043.6238918
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DsoKnnKUjjAbRS2fZAPszamwfGTqFRMkfnYX98G5pump",
+    "name": "GEP",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GEP",
+    "t": 1796542320.691502
    }
   ],
   "uebersicht": 1796540203.2899773
