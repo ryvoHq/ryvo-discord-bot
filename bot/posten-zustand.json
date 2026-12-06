@@ -701,48 +701,15 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3306,
+ "laeufe": 3307,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796545108.16021,
    1796545708.3655148,
    1796546613.6973681,
    1796548160.3258197
   ],
   "stunde": [
-   {
-    "dauer": 698.6756529808044,
-    "ersteller_verkauft": false,
-    "kaeufer": 629,
-    "mint": "6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd",
-    "name": "I will succeed because I am...",
-    "sol": 83.16755229799979,
-    "spaet": false,
-    "symbol": "insane",
-    "t": 1796544950.4652483
-   },
-   {
-    "dauer": 124.91262030601501,
-    "ersteller_verkauft": false,
-    "kaeufer": 378,
-    "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump",
-    "name": "Elfont",
-    "sol": 83.97629207999985,
-    "spaet": false,
-    "symbol": "ELFONT",
-    "t": 1796544982.40821
-   },
-   {
-    "mint": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
-    "spaet": true,
-    "t": 1796545076.2591891
-   },
-   {
-    "mint": "B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump",
-    "spaet": true,
-    "t": 1796545138.932068
-   },
    {
     "dauer": 1204.5628950595856,
     "ersteller_verkauft": true,
@@ -1051,6 +1018,44 @@
     "spaet": false,
     "symbol": "GTAVI",
     "t": 1796548094.8035595
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6Yn92EP2RUysmYU8Rh1CRXuJ7nhn2rhn4sstxsH5pump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796548569.9619348
+   },
+   {
+    "mint": "Hbq9TxvWnHFohRbJxwfY16KSAuE2orPcPkSwdsSNpump",
+    "spaet": true,
+    "t": 1796548666.0222695
+   },
+   {
+    "dauer": 79.58189368247986,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "7Yc7f8cbYbydbRZ1BTvaQWqi6F6U2kebP3AERUe4pump",
+    "name": "Catstar",
+    "sol": 0.18653271699999996,
+    "spaet": false,
+    "symbol": "Catstar",
+    "t": 1796548677.9775517
+   },
+   {
+    "dauer": 262.5045247077942,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "3Na7pyhgibBGTefr97apE4GoZDnbDyD9bKcaitwSpump",
+    "name": "Slyona",
+    "sol": 0.16211724600000005,
+    "spaet": false,
+    "symbol": "SLY",
+    "t": 1796548722.8456182
    }
   ],
   "uebersicht": 1796548160.3258197
