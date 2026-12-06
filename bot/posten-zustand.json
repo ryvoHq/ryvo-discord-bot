@@ -714,7 +714,7 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3405,
+ "laeufe": 3406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,17 +724,6 @@
    1796575633.2554288
   ],
   "stunde": [
-   {
-    "dauer": 403.9000871181488,
-    "ersteller_verkauft": false,
-    "kaeufer": 98,
-    "mint": "6AaggPResZF71XDLwMhS2wkvvTHFxpjR6QjSPtRwpump",
-    "name": "FIGHT",
-    "sol": 85.00535923500003,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796572469.9958818
-   },
    {
     "dauer": 90.292888879776,
     "ersteller_verkauft": false,
@@ -1083,6 +1072,17 @@
     "spaet": false,
     "symbol": "Blip",
     "t": 1796575911.3548434
+   },
+   {
+    "dauer": 209.7762632369995,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "63uvp6YxcWtbgkHS2F9JZiyJUT7R742EYDBckGTdpump",
+    "name": "ULTRAPAID",
+    "sol": 0.5079773099999999,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796576085.0417562
    }
   ],
   "uebersicht": 1796575033.6093473
