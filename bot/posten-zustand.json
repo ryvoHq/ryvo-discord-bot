@@ -710,10 +710,11 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [
   "Short BRETT closed, loss -1.02R",
-  "Short PEPE closed, loss -1.01R"
+  "Short PEPE closed, loss -1.01R",
+  "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3386,
+ "laeufe": 3387,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -721,28 +722,6 @@
    1796568642.843164
   ],
   "stunde": [
-   {
-    "dauer": 162.99653363227844,
-    "ersteller_verkauft": false,
-    "kaeufer": 515,
-    "mint": "5AYMFBZwmVES9e3zZXxm7EcAy7fUeK8qQ7kWECWTpump",
-    "name": "The Miner",
-    "sol": 82.92234436900014,
-    "spaet": false,
-    "symbol": "MINER",
-    "t": 1796567196.400773
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "UdRpeQW12EZ1hqaKfcgttbvotcpF8HW1vT4SGNfpump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796567331.8464153
-   },
    {
     "dauer": 314.1514558792114,
     "ersteller_verkauft": false,
@@ -916,6 +895,17 @@
     "mint": "7Sj8V13APkN8jUGz6UzR9yVWwbQNhoLfATEjnLX8pump",
     "spaet": true,
     "t": 1796570420.32068
+   },
+   {
+    "dauer": 438.19177627563477,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "2RWM8NH4qd8Yu55RG92T6vvUELE1hYUp8FGUf9CTpump",
+    "name": "RANDOM SHITCOIN GENERATOR",
+    "sol": 0.06876302499999987,
+    "spaet": false,
+    "symbol": "RSG",
+    "t": 1796571030.4889927
    }
   ],
   "uebersicht": 1796570742.5240748
