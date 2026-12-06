@@ -713,29 +713,13 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3350,
+ "laeufe": 3351,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796558824.3979824
   ],
   "stunde": [
-   {
-    "dauer": 178.1596748828888,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "6WEHSB9Ro44qf4ScJGe4WsHzdA1YK66xSrdxPXRHpump",
-    "name": "SUS DUCK 🦆",
-    "sol": 0.08555402499999971,
-    "spaet": false,
-    "symbol": "$SUSDUCK",
-    "t": 1796557168.7238517
-   },
-   {
-    "mint": "4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump",
-    "spaet": true,
-    "t": 1796557230.7798293
-   },
    {
     "dauer": 270.38643169403076,
     "ersteller_verkauft": true,
@@ -1049,6 +1033,22 @@
     "spaet": false,
     "symbol": "QROLL",
     "t": 1796560008.9954212
+   },
+   {
+    "mint": "CoD5BmbE8pGoy3jfr672ExiWgogsrhsCXAFYeR65pump",
+    "spaet": true,
+    "t": 1796560788.3978398
+   },
+   {
+    "dauer": 1547.1093327999115,
+    "ersteller_verkauft": false,
+    "kaeufer": 176,
+    "mint": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+    "name": "Minerva",
+    "sol": 84.99709860400017,
+    "spaet": false,
+    "symbol": "MRV",
+    "t": 1796560855.134619
    }
   ],
   "uebersicht": 1796559770.774401
@@ -1069,7 +1069,7 @@
   "WIF": 1796475338.0823486,
   "XRP": 1796560377.0922198,
   "kBONK": 1796424691.6215265,
-  "kPEPE": 1796424393.6692154,
+  "kPEPE": 1796560979.6565459,
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796391570.0243092,
