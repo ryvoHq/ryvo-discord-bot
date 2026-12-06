@@ -713,65 +713,13 @@
   "Short PEPE closed, loss -1.01R"
  ],
  "lab_woche": "2026-W48",
- "laeufe": 3360,
+ "laeufe": 3361,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796563731.3602011
+  ],
   "stunde": [
-   {
-    "dauer": 360.1859312057495,
-    "ersteller_verkauft": true,
-    "kaeufer": 82,
-    "mint": "4oyvi1qgnJUjpLgU2P6vroz84q46ZV4tYCZjXpK1pump",
-    "name": "BitFlower",
-    "sol": 0.0844319320000005,
-    "spaet": false,
-    "symbol": "BTF",
-    "t": 1796559882.2304416
-   },
-   {
-    "dauer": 934.5697348117828,
-    "ersteller_verkauft": true,
-    "kaeufer": 42,
-    "mint": "7U7hZuXAfFvKUK2Fw6VPPPeweZhYHYmt5m5wmBgDpump",
-    "name": "Hambruh",
-    "sol": 0.031664709999999964,
-    "spaet": false,
-    "symbol": "HAMBRUH",
-    "t": 1796559903.9746764
-   },
-   {
-    "mint": "AbaGAWYQV6csv66u7GD2JghyK4kBFdpyJjZuYLDvpump",
-    "spaet": true,
-    "t": 1796559943.323313
-   },
-   {
-    "dauer": 440.35412192344666,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "EbCA35PaNkETRuJ7D4C1hBbk5HejJrTAPtLj3UYtpump",
-    "name": "BTC million",
-    "sol": 0.045325518999999946,
-    "spaet": false,
-    "symbol": "Btc",
-    "t": 1796559955.569739
-   },
-   {
-    "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-    "spaet": true,
-    "t": 1796560003.5511255
-   },
-   {
-    "dauer": 0.0003826618194580078,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-    "name": "Quantum Troll",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "QROLL",
-    "t": 1796560008.9954212
-   },
    {
     "mint": "CoD5BmbE8pGoy3jfr672ExiWgogsrhsCXAFYeR65pump",
     "spaet": true,
@@ -901,6 +849,17 @@
     "mint": "AmeGDFVQc4rvCdkMAfZdSKy2zdhcpsuXfMV8Cpd6pump",
     "spaet": true,
     "t": 1796562688.8304963
+   },
+   {
+    "dauer": 779.8061184883118,
+    "ersteller_verkauft": true,
+    "kaeufer": 897,
+    "mint": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
+    "name": "Quantum Cracker Fly",
+    "sol": 88.80268204699946,
+    "spaet": false,
+    "symbol": "FLY",
+    "t": 1796563666.096673
    }
   ],
   "uebersicht": 1796563431.841078
