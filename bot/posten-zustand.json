@@ -701,26 +701,16 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3304,
+ "laeufe": 3305,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796545108.16021,
    1796545708.3655148,
-   1796546613.6973681
+   1796546613.6973681,
+   1796548160.3258197
   ],
   "stunde": [
-   {
-    "dauer": 155.1658296585083,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "9tXwG3dBAgs5eM9HhCr9swGuHenVh36LyrF6bpaVpump",
-    "name": "🍌 BANANA WIZARD",
-    "sol": 0.26902887499999956,
-    "spaet": false,
-    "symbol": "$BWIZ",
-    "t": 1796544544.3783476
-   },
    {
     "dauer": 734.6450157165527,
     "ersteller_verkauft": false,
@@ -1029,9 +1019,63 @@
     "spaet": false,
     "symbol": "PvE",
     "t": 1796547817.6986675
+   },
+   {
+    "mint": "3E5VDKsu1iozBEFKfAs9XZYjgV5jEaJyt9JZY6SVpump",
+    "spaet": true,
+    "t": 1796547861.571043
+   },
+   {
+    "dauer": 141.52274894714355,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "EhNQcFsitLzzKJiahHB7ZikHEv5GNSACQdF6VSsepump",
+    "name": "ẽlfont",
+    "sol": 0.10198545399999986,
+    "spaet": false,
+    "symbol": "elfont",
+    "t": 1796547885.751323
+   },
+   {
+    "mint": "2q8q9reLySMLF3GYjkBx6xfNtP4nAXHmcNuCFVTNpump",
+    "spaet": true,
+    "t": 1796547986.2773027
+   },
+   {
+    "dauer": 919.244558095932,
+    "ersteller_verkauft": false,
+    "kaeufer": 803,
+    "mint": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+    "name": "Picolas Cage ",
+    "sol": 83.27919865999982,
+    "spaet": false,
+    "symbol": "Picolas",
+    "t": 1796548040.6683357
+   },
+   {
+    "dauer": 192.46165323257446,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "9Ecp4L2vfpCZp8Emje3ajouuMMzYngJ5vRgoh7QApump",
+    "name": "Slyona",
+    "sol": 0.36163734900000005,
+    "spaet": false,
+    "symbol": "SLY",
+    "t": 1796548085.6552374
+   },
+   {
+    "dauer": 141.4427149295807,
+    "ersteller_verkauft": false,
+    "kaeufer": 148,
+    "mint": "ByvHW1CThZ7QNmudHyRAGgD27Edhw1CCFgYgsZiupump",
+    "name": "Official Grand Theft Auto VI",
+    "sol": 85.00535932299988,
+    "spaet": false,
+    "symbol": "GTAVI",
+    "t": 1796548094.8035595
    }
   ],
-  "uebersicht": 1796544508.5593998
+  "uebersicht": 1796548160.3258197
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
