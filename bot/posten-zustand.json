@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3271,
+ "laeufe": 3272,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -709,28 +709,6 @@
    1796538403.3213
   ],
   "stunde": [
-   {
-    "dauer": 7.559095144271851,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
-    "name": "Pepe Doge",
-    "sol": 85.00535907099997,
-    "spaet": false,
-    "symbol": "POGE",
-    "t": 1796535282.344395
-   },
-   {
-    "dauer": 263.1144094467163,
-    "ersteller_verkauft": false,
-    "kaeufer": 182,
-    "mint": "6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump",
-    "name": "FIGHT",
-    "sol": 85.00535948500001,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796535341.2094274
-   },
    {
     "dauer": 138.30351996421814,
     "ersteller_verkauft": true,
@@ -887,6 +865,22 @@
     "spaet": false,
     "symbol": "Tesla",
     "t": 1796538533.5172286
+   },
+   {
+    "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+    "spaet": true,
+    "t": 1796538766.9263544
+   },
+   {
+    "dauer": 271.4728455543518,
+    "ersteller_verkauft": true,
+    "kaeufer": 188,
+    "mint": "DUTNWP69SwoJBc3EMoyRy9tj73y4DJSffF2BpiZpump",
+    "name": "FIGHT",
+    "sol": 85.00535968700002,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796538829.8613296
    }
   ],
   "uebersicht": 1796536557.7769709
