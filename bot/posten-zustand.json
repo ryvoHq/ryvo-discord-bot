@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3279,
+ "laeufe": 3280,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796540203.2899773
   ],
   "stunde": [
-   {
-    "dauer": 253.08834052085876,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "EeDwjzVJW3TMg1ap3iJ7f7PJECdBxPEMv6sZW2Xfpump",
-    "name": "Swag",
-    "sol": 0.07636395499999965,
-    "spaet": false,
-    "symbol": "Swag",
-    "t": 1796537291.3979886
-   },
    {
     "mint": "9gPX5NRVrcoPaUpXwGVjovxwqfjzeXrsTUb33ir1pump",
     "spaet": true,
@@ -953,6 +942,49 @@
     "spaet": false,
     "symbol": "FRYQUID",
     "t": 1796540830.0004325
+   },
+   {
+    "mint": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+    "spaet": true,
+    "t": 1796540911.9309447
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GtuUZiP8avXGz8v6F2RwbpZw2Ay2dd5Z88gh7SApump",
+    "name": "QuStream",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QST",
+    "t": 1796540919.9404914
+   },
+   {
+    "mint": "F6uZtsTBMWQMP4WHGH69b5wcEaPRz3iT4VsnLrW8pump",
+    "spaet": true,
+    "t": 1796541016.9202812
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Rb4z6uXUn8a3c7iV772Ytrcj7NvnQQobR4YfsVxpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796541125.575509
+   },
+   {
+    "dauer": 374.2685070037842,
+    "ersteller_verkauft": true,
+    "kaeufer": 41,
+    "mint": "HfuY9iC2888ppxcLa3sj4nypwAg2k4MPsw8TxrT7pump",
+    "name": "Another RUG",
+    "sol": 0.12181242399999996,
+    "spaet": false,
+    "symbol": "RUGME",
+    "t": 1796541143.3981516
    }
   ],
   "uebersicht": 1796540203.2899773
