@@ -712,16 +712,11 @@
  ],
  "indizes_tag": "2026-12-06",
  "krypto_tag": "2026-12-06",
- "lab_log_tag": "2026-12-05",
+ "lab_log_tag": "2026-12-06",
  "lab_scan": "2026-12-06",
- "lab_tageslog": [
-  "Short BRETT closed, loss -1.02R",
-  "Short PEPE closed, loss -1.01R",
-  "Short SPX6900 closed, loss -1.01R",
-  "Short MOODENG closed, loss -1.02R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3495,
+ "laeufe": 3496,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -731,44 +726,6 @@
    1796600373.134823
   ],
   "stunde": [
-   {
-    "mint": "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump",
-    "spaet": true,
-    "t": 1796597392.3023663
-   },
-   {
-    "dauer": 197.35410904884338,
-    "ersteller_verkauft": true,
-    "kaeufer": 42,
-    "mint": "8LiiN8KSQb7fLT1VNven9YFAQ2am6JXGoUwhmCJhpump",
-    "name": "DINOBOTS",
-    "sol": -0.019349247000000326,
-    "spaet": false,
-    "symbol": "DINOBOTS",
-    "t": 1796597556.7179804
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796597607.9891243
-   },
-   {
-    "dauer": 225.16464495658875,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "BaP12L5Vt7Lg9zv281KDB8Q6FCoCRboPCL5bWmYUpump",
-    "name": "YOUPUNCH",
-    "sol": 0.4543358460000001,
-    "spaet": false,
-    "symbol": "YOUPUNCH",
-    "t": 1796597640.1506307
-   },
    {
     "dauer": 306.40939688682556,
     "ersteller_verkauft": false,
@@ -1056,9 +1013,31 @@
     "spaet": false,
     "symbol": "TREND",
     "t": 1796600839.290102
+   },
+   {
+    "dauer": 240.48522090911865,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "AadxvQQs5YuAJziMPo9mr1LRuWZVg18QDp1BubAMpump",
+    "name": "RISE",
+    "sol": -0.007099023000000124,
+    "spaet": false,
+    "symbol": "RISERS",
+    "t": 1796601072.6282227
+   },
+   {
+    "dauer": 71.99125027656555,
+    "ersteller_verkauft": false,
+    "kaeufer": 219,
+    "mint": "DLtLg6nsDmHK5Cr6nEvZU6qcXPw4RV4cCPQ39Mcpump",
+    "name": "p-ump",
+    "sol": 85.45219815199997,
+    "spaet": false,
+    "symbol": "p-ump",
+    "t": 1796601170.6165395
    }
   ],
-  "uebersicht": 1796597616.6166317
+  "uebersicht": 1796601273.2244363
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
