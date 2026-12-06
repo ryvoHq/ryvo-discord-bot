@@ -701,7 +701,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3307,
+ "laeufe": 3308,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -710,17 +710,6 @@
    1796548160.3258197
   ],
   "stunde": [
-   {
-    "dauer": 1204.5628950595856,
-    "ersteller_verkauft": true,
-    "kaeufer": 401,
-    "mint": "3aSMwK6X1b4xXjnVn3C7BzxjZfw9a3PZgthdu1uLpump",
-    "name": "wifmas",
-    "sol": 85.35799369999985,
-    "spaet": false,
-    "symbol": "wifmas",
-    "t": 1796545444.7976234
-   },
    {
     "dauer": 7.920125246047974,
     "ersteller_verkauft": false,
@@ -1056,6 +1045,22 @@
     "spaet": false,
     "symbol": "SLY",
     "t": 1796548722.8456182
+   },
+   {
+    "dauer": 153.58832907676697,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "5VxLXfiTnf9ZWse7xKnmZqe8udATibfoSbVmYTN8pump",
+    "name": "PepeStandsWithJenson",
+    "sol": 1.1975289729999992,
+    "spaet": false,
+    "symbol": "PEPESWJ",
+    "t": 1796548800.9648492
+   },
+   {
+    "mint": "FxsYYFRHwYUiG2ViMVKqx4TACWYq6BAwyW4kVU94pump",
+    "spaet": true,
+    "t": 1796548858.8956833
    }
   ],
   "uebersicht": 1796548160.3258197
