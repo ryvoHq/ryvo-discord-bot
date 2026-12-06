@@ -696,7 +696,7 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3198,
+ "laeufe": 3199,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -705,33 +705,6 @@
    1796518593.1163259
   ],
   "stunde": [
-   {
-    "mint": "5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump",
-    "spaet": true,
-    "t": 1796514993.9126663
-   },
-   {
-    "dauer": 299.2495217323303,
-    "ersteller_verkauft": true,
-    "kaeufer": 570,
-    "mint": "2ppiPiFSXJy9zFbV62QSDr5zpRKAws4yzdbun5n5pump",
-    "name": "The Solana Bull",
-    "sol": 83.05885654499963,
-    "spaet": false,
-    "symbol": "TOLY",
-    "t": 1796515154.7850728
-   },
-   {
-    "dauer": 241.34995698928833,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "8uezV6V5MRPTPMWrJT9kuRU3ZWgpzFGaiW1EtnqUpump",
-    "name": "Nest Egg",
-    "sol": 0.18198537499999962,
-    "spaet": false,
-    "symbol": "NEGG",
-    "t": 1796515158.907347
-   },
    {
     "dauer": 136.11016416549683,
     "ersteller_verkauft": false,
@@ -1041,6 +1014,55 @@
     "spaet": false,
     "symbol": "nut",
     "t": 1796518556.7793338
+   },
+   {
+    "dauer": 124.16677188873291,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "3UnxiqYsFbFf2G3B5hQa8KALjLDiqCHkikbg4xLLpump",
+    "name": "Savage Piranha",
+    "sol": 0.5755561690000001,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1796518654.0414224
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "PrTbtF2f8hobyyCmCrdtY1qJEPGiycC37BrRX7qpump",
+    "name": "CI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CIES",
+    "t": 1796518668.068071
+   },
+   {
+    "dauer": 435.7156765460968,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "B8mA4rRHa74W6NjaBDsG54iGQXTKfLL63ayQf7fepump",
+    "name": "wrappedape",
+    "sol": 0.23740038300000058,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1796518833.2637181
+   },
+   {
+    "mint": "EwExB35xszNMKiiUmzU1TsURnwZQs1fpKLx4MzWwqyCQ",
+    "spaet": true,
+    "t": 1796518840.078697
+   },
+   {
+    "dauer": 2.2094602584838867,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B8ksG9tnEHyrmYshYtUYUgjfJBXgx2if9VPofLsDmdGr",
+    "name": "VortexDeployer.com",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Vortex",
+    "t": 1796518868.249725
    }
   ],
   "uebersicht": 1796517692.3903468
