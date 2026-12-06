@@ -701,26 +701,14 @@
  "lab_scan": "2026-12-06",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3294,
+ "laeufe": 3295,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796541763.052009,
    1796542063.6546102,
    1796545108.16021
   ],
   "stunde": [
-   {
-    "dauer": 626.8228001594543,
-    "ersteller_verkauft": false,
-    "kaeufer": 481,
-    "mint": "ApTxdEaWWuQuG36QR5CUsPr8u7TbmCRDArtn8VcDpump",
-    "name": "scum gates",
-    "sol": 85.00536242699991,
-    "spaet": false,
-    "symbol": "SCUM",
-    "t": 1796541586.9317236
-   },
    {
     "dauer": 151.040593624115,
     "ersteller_verkauft": true,
@@ -959,6 +947,11 @@
     "mint": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
     "spaet": true,
     "t": 1796545076.2591891
+   },
+   {
+    "mint": "B5jBN67btxX6Bc1boek8uAGprvr7sdXSe1SKkRgTpump",
+    "spaet": true,
+    "t": 1796545138.932068
    }
   ],
   "uebersicht": 1796544508.5593998
