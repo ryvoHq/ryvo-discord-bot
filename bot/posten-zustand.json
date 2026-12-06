@@ -696,32 +696,15 @@
  "lab_scan": "2026-12-05",
  "lab_tageslog": [],
  "lab_woche": "2026-W48",
- "laeufe": 3186,
+ "laeufe": 3187,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796511900.6025002,
    1796512801.101709,
    1796514645.3632863,
    1796514945.3418121
   ],
   "stunde": [
-   {
-    "dauer": 464.42541575431824,
-    "ersteller_verkauft": false,
-    "kaeufer": 768,
-    "mint": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
-    "name": "Dodo the Black Swan",
-    "sol": 84.55724677799954,
-    "spaet": false,
-    "symbol": "DODO",
-    "t": 1796511653.6170187
-   },
-   {
-    "mint": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
-    "spaet": true,
-    "t": 1796511914.701985
-   },
    {
     "mint": "5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump",
     "spaet": true,
@@ -1009,6 +992,17 @@
     "spaet": false,
     "symbol": "NEGG",
     "t": 1796515158.907347
+   },
+   {
+    "dauer": 136.11016416549683,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "7fcrtUgbAPveCsK7t5h1wyZz3ZJp5bXdetwX4xZnpump",
+    "name": "The Solana Bull",
+    "sol": 6.147920679,
+    "spaet": false,
+    "symbol": "TOLY",
+    "t": 1796515405.6721957
    }
   ],
   "uebersicht": 1796514046.0939584
