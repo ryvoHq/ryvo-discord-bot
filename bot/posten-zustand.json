@@ -720,41 +720,13 @@
   "Short SPX6900 closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3460,
+ "laeufe": 3461,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796587876.2389858,
    1796590923.9595516
   ],
   "stunde": [
-   {
-    "mint": "DehSbqp8kC5KUzDasnmh2Hg1QLRYCtA5Ydvr4Rkppump",
-    "spaet": true,
-    "t": 1796587751.324893
-   },
-   {
-    "dauer": 175.7924563884735,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "CMN8GwTqCbnCwnShA6K4nF3iryfdexEeXvJV5t4Ypump",
-    "name": "PUMP NILO",
-    "sol": 0.6255334009999999,
-    "spaet": false,
-    "symbol": "NILo",
-    "t": 1796587766.8983555
-   },
-   {
-    "dauer": 727.8512532711029,
-    "ersteller_verkauft": false,
-    "kaeufer": 808,
-    "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
-    "name": "AI decelerationism",
-    "sol": 59.02316477299975,
-    "spaet": false,
-    "symbol": "ai/dec",
-    "t": 1796587773.534653
-   },
    {
     "dauer": 370.2865295410156,
     "ersteller_verkauft": true,
@@ -928,6 +900,11 @@
     "spaet": false,
     "symbol": "HC",
     "t": 1796591172.6849167
+   },
+   {
+    "mint": "G4KhpgDDT2B9SzqKGRkbKEPDJ3AEb5y6sht68Ji2pump",
+    "spaet": true,
+    "t": 1796591331.207312
    }
   ],
   "uebersicht": 1796590324.2137685
