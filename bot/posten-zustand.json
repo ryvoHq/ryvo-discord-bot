@@ -723,38 +723,11 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3515,
+ "laeufe": 3516,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 198.79497909545898,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "GaX56wkTgbR4KDhwTtDyj2yk6ERtNXWYFQYw9k1mpump",
-    "name": "ROACH",
-    "sol": -0.10716894599999977,
-    "spaet": false,
-    "symbol": "ROACH",
-    "t": 1796603143.7847252
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
-    "name": "BottomCoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1796603162.1745243
-   },
-   {
-    "mint": "3VjamghN7nqsiGHjafgjJvApJfmefrezmnGvULVWpump",
-    "spaet": true,
-    "t": 1796603198.031025
-   },
    {
     "mint": "2QSLxBDQLaUVj7BninE5WUdwJFQghg2TfSNQUsWc3dYT",
     "spaet": true,
@@ -1031,6 +1004,39 @@
     "spaet": false,
     "symbol": "BTC ",
     "t": 1796606311.9492428
+   },
+   {
+    "dauer": 947.4176568984985,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "FCB7QztyhFkpdwmdB8Jpdw8zAtrnnkGbZRvh6fs2pump",
+    "name": "The Immigrants",
+    "sol": 0.2902592700000002,
+    "spaet": false,
+    "symbol": "IMM",
+    "t": 1796606638.1251125
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EC3z2cTb3tydZ5CpL3UjpqJHLMSJu4Fvu3b1E7Tpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796606658.232032
+   },
+   {
+    "dauer": 127.52321648597717,
+    "ersteller_verkauft": true,
+    "kaeufer": 192,
+    "mint": "HdK6AZgWm83HjsdB14kxKPWKQGUf8D7S1JAet9CSuV2i",
+    "name": "THE•BITCOINER",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1796606720.410307
    }
   ],
   "uebersicht": 1796605604.1240146
