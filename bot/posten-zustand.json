@@ -738,39 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3757,
+ "laeufe": 3758,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796670675.6997025
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
-    "spaet": true,
-    "t": 1796670442.4552321
-   },
-   {
-    "dauer": 1071.6518211364746,
-    "ersteller_verkauft": true,
-    "kaeufer": 588,
-    "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
-    "name": "QKey",
-    "sol": 79.57016224199965,
-    "spaet": false,
-    "symbol": "QKey",
-    "t": 1796670507.0610714
-   },
-   {
-    "mint": "GAZkzLDViRSMWbAKqaoqwahQy1JHjTLYmSDNmE3Spump",
-    "spaet": true,
-    "t": 1796670628.405647
-   },
-   {
-    "mint": "45qqCBk4FADippqJ6s76SsSykPctspKijRtPzmtKpump",
-    "spaet": true,
-    "t": 1796670681.901332
-   },
    {
     "mint": "AWN19mNMLiGwFMqDJnkMZmMLWGy9nmmfxDJqwi8QiaXH",
     "spaet": true,
@@ -869,9 +841,25 @@
     "spaet": false,
     "symbol": "ECHR",
     "t": 1796673943.9891624
+   },
+   {
+    "mint": "2xWbJrHyWiwFXt9WRjV2rwZVXJ7UuVfSX7RDjxvgpump",
+    "spaet": true,
+    "t": 1796674147.4012866
+   },
+   {
+    "dauer": 52.840272426605225,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "HW4cFQPseEd7NQVda17gAaDoYRLq4Xjgo6LgeDL3pump",
+    "name": "DERPCAT",
+    "sol": 8.640202452,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796674199.686753
    }
   ],
-  "uebersicht": 1796670675.6997025
+  "uebersicht": 1796674320.9082732
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
