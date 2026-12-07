@@ -725,25 +725,13 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3554,
+ "laeufe": 3555,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796613791.562072,
    1796615939.6542532
   ],
   "stunde": [
-   {
-    "dauer": 718.1971483230591,
-    "ersteller_verkauft": false,
-    "kaeufer": 791,
-    "mint": "8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump",
-    "name": "The KOL Files",
-    "sol": 82.50796470200014,
-    "spaet": false,
-    "symbol": "KOLFILES",
-    "t": 1796613726.4617174
-   },
    {
     "mint": "BRaNW59W843jR2frrcv4fcWzrmWv3gQhL98S27bGpump",
     "spaet": true,
@@ -1086,6 +1074,17 @@
     "mint": "DHmf9sMdqiAt8vxNXK938WUXTp27uv8FbTU4B9napump",
     "spaet": true,
     "t": 1796617142.3630238
+   },
+   {
+    "dauer": 8.665179014205933,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "yPuQdriLNdyq8CoWBqbbgJB5RmQFzU1stjgAjPUpump",
+    "name": "A Meme Coin",
+    "sol": 85.005359075,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1796617288.0527272
    }
   ],
   "uebersicht": 1796616538.9875708
