@@ -716,7 +716,7 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3504,
+ "laeufe": 3505,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -725,44 +725,6 @@
    1796602529.496535
   ],
   "stunde": [
-   {
-    "dauer": 503.63909244537354,
-    "ersteller_verkauft": false,
-    "kaeufer": 135,
-    "mint": "2djMEvTLZtTkUCspdYd8L7xiAYpPNVigCCMRNnKZpump",
-    "name": "PQC  MIGRATION   Panic",
-    "sol": 84.77897457799997,
-    "spaet": false,
-    "symbol": "PQC-Panic",
-    "t": 1796599896.2247906
-   },
-   {
-    "dauer": 162.55410861968994,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "4wjNhJpqcTaB7hiuGLVw25tsUELMLHqHwuKbWnSRpump",
-    "name": "NVIDIACEO",
-    "sol": 0.07964962400000011,
-    "spaet": false,
-    "symbol": "HUANG",
-    "t": 1796599941.4817126
-   },
-   {
-    "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump",
-    "spaet": true,
-    "t": 1796599943.898492
-   },
-   {
-    "dauer": 72.46846318244934,
-    "ersteller_verkauft": false,
-    "kaeufer": 200,
-    "mint": "3dNUmxtnkBe9NfUy8Nky1zVGL7vpAVZvdVWrSdVApump",
-    "name": "Sukicoin",
-    "sol": 85.03199385,
-    "spaet": false,
-    "symbol": "Suki",
-    "t": 1796600084.173994
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1122,6 +1084,39 @@
     "spaet": false,
     "symbol": "DOGE PAID",
     "t": 1796603310.314801
+   },
+   {
+    "dauer": 60.34630513191223,
+    "ersteller_verkauft": false,
+    "kaeufer": 196,
+    "mint": "DUwKs6wdi1BzRW5hKogSYpDPtHesLLWVzzR4sKU4pump",
+    "name": "Sukicoin",
+    "sol": 84.97588116900005,
+    "spaet": false,
+    "symbol": "Suki",
+    "t": 1796603547.6813896
+   },
+   {
+    "dauer": 91.2304048538208,
+    "ersteller_verkauft": false,
+    "kaeufer": 425,
+    "mint": "atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T",
+    "name": "United States Dog Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "USDC",
+    "t": 1796603557.146959
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "u41ACdph7zgvw6TGngt57FDDNSHsFR6eVX4JPoNpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796603576.8326154
    }
   ],
   "uebersicht": 1796601273.2244363
