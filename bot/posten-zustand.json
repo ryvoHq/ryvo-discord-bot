@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3799,
+ "laeufe": 3800,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -746,27 +746,6 @@
    1796684152.3439417
   ],
   "stunde": [
-   {
-    "mint": "53D5FAJcNPECYRs8Zm1N5x8K9msqARBvAsawjaacpump",
-    "spaet": true,
-    "t": 1796682340.3705037
-   },
-   {
-    "dauer": 107.11069297790527,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5S5CRoAfbXgEzUFfuzPuxBdjfbPidgJyso8jCXaTpump",
-    "name": "The Boyz",
-    "sol": -0.02357182899999989,
-    "spaet": false,
-    "symbol": "WHATUP",
-    "t": 1796682347.103662
-   },
-   {
-    "mint": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
-    "spaet": true,
-    "t": 1796682387.293191
-   },
    {
     "dauer": 290.0082688331604,
     "ersteller_verkauft": false,
@@ -982,9 +961,31 @@
     "mint": "AVsrtQ8rfZ5o5YdzF2XetuRfStgFSqMZ1oGpvB9vpump",
     "spaet": true,
     "t": 1796685600.6187775
+   },
+   {
+    "dauer": 261.04138255119324,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "DvH4nj6aiEe97KoePGKfpv7YYfP7giAnNDxxBZjepump",
+    "name": "Gucci Rick",
+    "sol": 0.2894897130000001,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796685874.4892418
+   },
+   {
+    "dauer": 1234.4729356765747,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "4oHaXmZ5F3ewsrGSeeT5UvF8xSdGJ4jofFpeDvNZpump",
+    "name": "Nalacoin",
+    "sol": 0.0594551779999996,
+    "spaet": false,
+    "symbol": "NALA",
+    "t": 1796685949.5344515
    }
   ],
-  "uebersicht": 1796682353.5979707
+  "uebersicht": 1796686002.592548
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
