@@ -726,7 +726,7 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3567,
+ "laeufe": 3568,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -736,17 +736,6 @@
    1796620538.8131218
   ],
   "stunde": [
-   {
-    "dauer": 8.665179014205933,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "yPuQdriLNdyq8CoWBqbbgJB5RmQFzU1stjgAjPUpump",
-    "name": "A Meme Coin",
-    "sol": 85.005359075,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1796617288.0527272
-   },
    {
     "dauer": 35.71102261543274,
     "ersteller_verkauft": false,
@@ -1101,6 +1090,11 @@
     "spaet": false,
     "symbol": "FUCK",
     "t": 1796620722.5862126
+   },
+   {
+    "mint": "8EbqmzMbxNDMFhp53JaFy5bwCgT4ecprzAzKiE6Spump",
+    "spaet": true,
+    "t": 1796621133.4345467
    }
   ],
   "uebersicht": 1796620838.9131913
