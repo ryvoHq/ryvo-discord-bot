@@ -726,34 +726,13 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3605,
+ "laeufe": 3606,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796628725.861631
   ],
   "stunde": [
-   {
-    "mint": "5ZiefBdvztGtfTcPEjfjuuyM3eFoMfDz8wNdwqnBpump",
-    "spaet": true,
-    "t": 1796627959.6528804
-   },
-   {
-    "mint": "AEBxS2wrMW34XYwo9T8Mr6ACD2YS5bLvQHSd94aqpump",
-    "spaet": true,
-    "t": 1796627988.797065
-   },
-   {
-    "dauer": 336.4264175891876,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "BNgEV8cb3VnnC3wR6rkeeM7pM1x5ZE19XQDvUy9Vpump",
-    "name": "ULTRAPAID",
-    "sol": 0.12095836600000283,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1796628146.2345393
-   },
    {
     "dauer": 83.44250392913818,
     "ersteller_verkauft": false,
@@ -904,9 +883,20 @@
     "mint": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
     "spaet": true,
     "t": 1796631401.4948921
+   },
+   {
+    "dauer": 245.597918510437,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "3R26RRuGUrzJuxLYoa39xjN7ntbTjtboXs8rJWnEpump",
+    "name": "GREEN MONDAY",
+    "sol": 0.6698132259999978,
+    "spaet": false,
+    "symbol": "GMONDAY",
+    "t": 1796631705.6385055
    }
   ],
-  "uebersicht": 1796628125.7801778
+  "uebersicht": 1796631781.7415285
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
