@@ -725,26 +725,16 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3535,
+ "laeufe": 3536,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796609247.1807792,
    1796609247.1807792,
-   1796610446.6833491
+   1796610446.6833491,
+   1796612291.9386635
   ],
   "stunde": [
-   {
-    "dauer": 744.5854866504669,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "2fmhYZg2dqngj8DCBjykwqiPjVHfnaWW9EsWxAahpump",
-    "name": "Ghost Money",
-    "sol": 0.11897698100000005,
-    "spaet": false,
-    "symbol": "GhostMoney",
-    "t": 1796608684.117216
-   },
    {
     "mint": "W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH",
     "spaet": true,
@@ -995,6 +985,48 @@
     "spaet": false,
     "symbol": "BRAINROT",
     "t": 1796611725.2146018
+   },
+   {
+    "mint": "5oyWszfoSVZDDtabdX4979Steu5khhHGnSSy1UX2pump",
+    "spaet": true,
+    "t": 1796612026.5095408
+   },
+   {
+    "mint": "ZRwAfoMvG82gwEAeB9fEPkYJuRHX4m4TcYpA9agpump",
+    "spaet": true,
+    "t": 1796612062.1589055
+   },
+   {
+    "mint": "UTBLWADtnewbbhsnQN22biQ5WHFK7mzXWPTspPgpump",
+    "spaet": true,
+    "t": 1796612139.495001
+   },
+   {
+    "dauer": 1081.1933434009552,
+    "ersteller_verkauft": false,
+    "kaeufer": 493,
+    "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+    "name": "feetchain",
+    "sol": 85.18061387500002,
+    "spaet": false,
+    "symbol": "feetchain",
+    "t": 1796612182.338975
+   },
+   {
+    "mint": "Huir2QJNqtrkNP3nxFXYGFgYUhjW4jBxBQ4qY7wZpump",
+    "spaet": true,
+    "t": 1796612219.4542425
+   },
+   {
+    "dauer": 444.3230719566345,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "6MeKTPHzzpdC9J3xLrPd6E7iwJzPhbCmkCYiR4aDpump",
+    "name": "BOOB5",
+    "sol": 1.5874941359999997,
+    "spaet": false,
+    "symbol": "github",
+    "t": 1796612229.235933
    }
   ],
   "uebersicht": 1796609247.1807792
