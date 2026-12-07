@@ -716,7 +716,7 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3501,
+ "laeufe": 3502,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -726,27 +726,6 @@
    1796602529.496535
   ],
   "stunde": [
-   {
-    "mint": "6KLmQ13C4vqRguM3wL2fcZY2aEUxCvnWhM3xT3NTpump",
-    "spaet": true,
-    "t": 1796598972.93923
-   },
-   {
-    "mint": "5izJ6UALxJK7CG2hpFinJTrAjxwxFXdrKgDqArBzpump",
-    "spaet": true,
-    "t": 1796599063.2118201
-   },
-   {
-    "dauer": 102.30071759223938,
-    "ersteller_verkauft": false,
-    "kaeufer": 452,
-    "mint": "MSXTrUa1BRrs38HnF9dFkbRmKxFDZ4T7E2iYcLUtqeS",
-    "name": "MSX6900",
-    "sol": 80.11647143700002,
-    "spaet": false,
-    "symbol": "MSX",
-    "t": 1796599098.0400486
-   },
    {
     "mint": "FPdSwTwFPv433feE61FwMyvrF4n3JpzFatsYZgxypump",
     "spaet": true,
@@ -1095,6 +1074,61 @@
     "spaet": false,
     "symbol": "WORTHLESS",
     "t": 1796602479.5385
+   },
+   {
+    "dauer": 238.67786693572998,
+    "ersteller_verkauft": true,
+    "kaeufer": 235,
+    "mint": "Emhs7ziwLB6VQDjftdzGTkpRywhCHm9ejP4B8qMApump",
+    "name": "Elon & Jensen: Vindication",
+    "sol": 84.59216096799999,
+    "spaet": false,
+    "symbol": "VIND",
+    "t": 1796602649.3218496
+   },
+   {
+    "dauer": 547.3629131317139,
+    "ersteller_verkauft": true,
+    "kaeufer": 143,
+    "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
+    "name": "Fort Hood Justice",
+    "sol": 84.23673868600002,
+    "spaet": false,
+    "symbol": "Fort Hood",
+    "t": 1796602740.7684102
+   },
+   {
+    "dauer": 1027.7794768810272,
+    "ersteller_verkauft": false,
+    "kaeufer": 639,
+    "mint": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC",
+    "name": "Cuba Take Over",
+    "sol": 86.29935723399994,
+    "spaet": false,
+    "symbol": "CTO",
+    "t": 1796602755.8397062
+   },
+   {
+    "dauer": 269.21459317207336,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "J33Q3m2yneaCHFt4F79wo34sdHHjz5yivkraKJPopump",
+    "name": "Worthless Coin",
+    "sol": 0.9357238389999976,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1796602796.3393269
+   },
+   {
+    "dauer": 108.4609375,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "7u3RiZ94LdG8UJbCQ7rUQZNahMeDj8MZ3GxhuYoVpump",
+    "name": "GOLD EGG",
+    "sol": 0.41235355800000023,
+    "spaet": false,
+    "symbol": "GOLD",
+    "t": 1796602825.2702057
    }
   ],
   "uebersicht": 1796601273.2244363
