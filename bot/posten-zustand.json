@@ -738,27 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3715,
+ "laeufe": 3716,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "CCpGbF8sn2uvft7UHJF8DUxp2NvLvd32Zyp6Sxms9fEf",
-    "spaet": true,
-    "t": 1796658687.6087942
-   },
-   {
-    "dauer": 2.8628082275390625,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "GHcDXfY72jJL9mt8w6WC4Py2Fg5tfMMBa4caAP2LCEuY",
-    "name": "Justice For Poppy",
-    "sol": 85.00535914699998,
-    "spaet": false,
-    "symbol": "POPPY",
-    "t": 1796658825.2625248
-   },
    {
     "mint": "DR6gpYX2g5fLzfBKvnSW7jPFX4mFmpj6hhoJPfywpump",
     "spaet": true,
@@ -879,9 +863,25 @@
     "spaet": false,
     "symbol": "POPPY",
     "t": 1796662065.399174
+   },
+   {
+    "dauer": 3.6732444763183594,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5tzowRjbXxFwu97jGzUDpNMPhLSDwg3tyQvpzzFcFEbo",
+    "name": "Justice For Poppy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "POPPY",
+    "t": 1796662159.8151257
+   },
+   {
+    "mint": "6xqs8DdZ1Ks5xAeLvSuMLHiq4uuAeJbHVXy9cvEkfi4Q",
+    "spaet": true,
+    "t": 1796662164.9095228
    }
   ],
-  "uebersicht": 1796658813.329634
+  "uebersicht": 1796662458.6735797
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
