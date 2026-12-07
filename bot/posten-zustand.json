@@ -725,42 +725,14 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3550,
+ "laeufe": 3551,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796612891.9206533,
    1796613791.562072,
    1796615939.6542532
   ],
   "stunde": [
-   {
-    "dauer": 182.22316455841064,
-    "ersteller_verkauft": true,
-    "kaeufer": 455,
-    "mint": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump",
-    "name": "0xB00B5",
-    "sol": 82.94596473399989,
-    "spaet": false,
-    "symbol": "0xB00B5",
-    "t": 1796612750.824768
-   },
-   {
-    "mint": "Cn1mz98BrbYz7A3ZGWF7HN68XNKf2xryK2gxjpCTpump",
-    "spaet": true,
-    "t": 1796612753.1519701
-   },
-   {
-    "dauer": 539.9915640354156,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "A11n4q7fDH9bUWdeXNT7rWMxFQGoGUwsDnBapYCPpump",
-    "name": "Chaotic Rocket",
-    "sol": 1.7365043839999998,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796612891.2357721
-   },
    {
     "dauer": 240.73401880264282,
     "ersteller_verkauft": true,
@@ -1082,9 +1054,53 @@
     "spaet": false,
     "symbol": "UBF",
     "t": 1796616230.6889145
+   },
+   {
+    "dauer": 91.54410719871521,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
+    "name": "Jensen Is Back",
+    "sol": 85.24158778999998,
+    "spaet": false,
+    "symbol": "JENSEN",
+    "t": 1796616343.8992739
+   },
+   {
+    "dauer": 103.0815122127533,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
+    "name": "dogbaton",
+    "sol": 0.43035020299999976,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1796616389.9632568
+   },
+   {
+    "dauer": 85.19571924209595,
+    "ersteller_verkauft": false,
+    "kaeufer": 59,
+    "mint": "5KSSvTVCoCuxStR8bmeUJqsNyDzkVKMixLPTAadkpump",
+    "name": "Baroz The Criminal",
+    "sol": 85.00535916699995,
+    "spaet": false,
+    "symbol": "BAROZ",
+    "t": 1796616406.9584966
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+    "name": "Bitcoin Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BI",
+    "t": 1796616445.5835433
    }
   ],
-  "uebersicht": 1796612891.9206533
+  "uebersicht": 1796616538.9875708
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
