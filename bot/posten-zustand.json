@@ -723,22 +723,11 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3521,
+ "laeufe": 3522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 28.333940744400024,
-    "ersteller_verkauft": false,
-    "kaeufer": 200,
-    "mint": "6vUw5SMFvCsXWB59C8u9jREDqptV435XLjnFFkJpump",
-    "name": "Just A Lil Pump",
-    "sol": 85.00535960300003,
-    "spaet": false,
-    "symbol": "LILPUMP",
-    "t": 1796604502.864716
-   },
    {
     "mint": "9jkEWXHQYcrJEcC2tcoWfURnKFw2ZWwXXMiRK1Z1pump",
     "spaet": true,
@@ -969,6 +958,33 @@
     "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
     "spaet": true,
     "t": 1796607965.1282709
+   },
+   {
+    "mint": "3FVnFu6iP6wUPm6tYC6JramquyYT5nwyCdi99w6kJ8du",
+    "spaet": true,
+    "t": 1796608166.5835428
+   },
+   {
+    "dauer": 217.1032474040985,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FQcywhmG5Jb7eYoqSbjtrcdbcdSRqBmbMLayc6djpump",
+    "name": "Jensen Candle",
+    "sol": 0.16193233799999987,
+    "spaet": false,
+    "symbol": "HUANG",
+    "t": 1796608197.954012
+   },
+   {
+    "dauer": 10.513193130493164,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump",
+    "name": "Bitcoiner",
+    "sol": 85.00535906300001,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1796608219.2496586
    }
   ],
   "uebersicht": 1796605604.1240146
