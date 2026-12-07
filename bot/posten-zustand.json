@@ -738,29 +738,14 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3792,
+ "laeufe": 3793,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796683252.4368293
+   1796683252.4368293,
+   1796684152.3439417
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump",
-    "name": "A Meme Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1796680458.8877442
-   },
-   {
-    "mint": "BEnnp5gfsYsXN7Wtsb6sz4VifHadcDRfuUVe2WVxBwFk",
-    "spaet": true,
-    "t": 1796680533.516112
-   },
    {
     "dauer": 171.6086528301239,
     "ersteller_verkauft": true,
@@ -948,6 +933,39 @@
     "spaet": false,
     "symbol": "washington",
     "t": 1796683839.2052734
+   },
+   {
+    "dauer": 48.929808378219604,
+    "ersteller_verkauft": false,
+    "kaeufer": 260,
+    "mint": "43vt1SjwiUQrcqCS7ypVx4Lysp7vtnVbHiNVECwppump",
+    "name": "Washington",
+    "sol": 85.00535971599993,
+    "spaet": false,
+    "symbol": "Washington",
+    "t": 1796683944.8431022
+   },
+   {
+    "dauer": 246.74559426307678,
+    "ersteller_verkauft": true,
+    "kaeufer": 51,
+    "mint": "24ufBsM6n6T418oBTjHnnyuyea1j2CNrhTtYhiUZpump",
+    "name": "AINER NET sky",
+    "sol": 0.325508612,
+    "spaet": false,
+    "symbol": "AIMEE",
+    "t": 1796684061.031146
+   },
+   {
+    "dauer": 238.2470042705536,
+    "ersteller_verkauft": false,
+    "kaeufer": 466,
+    "mint": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
+    "name": "Washington",
+    "sol": 73.68878529299985,
+    "spaet": false,
+    "symbol": "Washington",
+    "t": 1796684116.934829
    }
   ],
   "uebersicht": 1796682353.5979707
