@@ -738,16 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3714,
+ "laeufe": 3715,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "4562yH5J63ffNSXpjUA1ARViJNi4BK49mGpAYr1Ypump",
-    "spaet": true,
-    "t": 1796658295.1536038
-   },
    {
     "mint": "CCpGbF8sn2uvft7UHJF8DUxp2NvLvd32Zyp6Sxms9fEf",
     "spaet": true,
@@ -862,6 +857,28 @@
     "spaet": false,
     "symbol": "jeff",
     "t": 1796661847.725316
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump",
+    "name": "Quantum Laura",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QAURA",
+    "t": 1796661991.48728
+   },
+   {
+    "dauer": 3.1679635047912598,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DJETW8Xi3qWMSWwLJ3hEmvMeVKTrKss5DTRnMHnTogTq",
+    "name": "Justice For Poppy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "POPPY",
+    "t": 1796662065.399174
    }
   ],
   "uebersicht": 1796658813.329634
