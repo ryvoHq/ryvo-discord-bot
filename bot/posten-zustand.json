@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3680,
+ "laeufe": 3681,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -747,11 +747,6 @@
    1796652282.375491
   ],
   "stunde": [
-   {
-    "mint": "HgcjwZBcGrvJtKDEgiKsZeK9qakYGTwoZx9Czhngpump",
-    "spaet": true,
-    "t": 1796648897.6052577
-   },
    {
     "mint": "EZzTkrHpFZr89TkqQFno5QBwXJFU3JFbmnL22zuEpump",
     "spaet": true,
@@ -999,6 +994,44 @@
     "spaet": false,
     "symbol": "BASALT",
     "t": 1796652264.0527823
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RG6EUDKasP8Kr1hYwxjWGyPKNwq17NjEnH6Pjbmpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796652368.0869918
+   },
+   {
+    "mint": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+    "spaet": true,
+    "t": 1796652542.8481774
+   },
+   {
+    "dauer": 434.7670178413391,
+    "ersteller_verkauft": true,
+    "kaeufer": 183,
+    "mint": "E7gKuLKjS2V1oZKEFnhkajQqNVj3o57w2rRxSCEFpump",
+    "name": "FIGHT",
+    "sol": 85.00535951000012,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796652546.216953
+   },
+   {
+    "dauer": 243.46672224998474,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "4YGpAdsDpvVU4TyHxunn3WAXzfZeK6enNrN3nKvApump",
+    "name": "$ANSEM",
+    "sol": 3.461982353000001,
+    "spaet": false,
+    "symbol": "$ANSEM",
+    "t": 1796652567.63404
    }
   ],
   "uebersicht": 1796651378.6243825
