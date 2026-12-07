@@ -738,55 +738,13 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3676,
+ "laeufe": 3677,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796649207.4728746
   ],
   "stunde": [
-   {
-    "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump",
-    "spaet": true,
-    "t": 1796647478.8240817
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BgR9qXJ3wYrpa3cecxk2f9E9kndoMAYoK6TRmygCpump",
-    "name": "Clavicular Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CLAVICULAR",
-    "t": 1796647486.0322757
-   },
-   {
-    "dauer": 2.453521251678467,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "2QaCMPE2ZntENJULhhivYB7dBuBPdtvwJ9n8Ug3fpump",
-    "name": "The Black Hacker",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Ansem",
-    "t": 1796647523.0896978
-   },
-   {
-    "mint": "GAaoUZzuFF77AHvxSYbEc8wgtcqSc8RpBowv1s2Jpump",
-    "spaet": true,
-    "t": 1796647544.4114397
-   },
-   {
-    "mint": "FFtSPenYnfdi3ouSuQWRGmZxEmKkTvJpUKVrm1TknRgz",
-    "spaet": true,
-    "t": 1796647599.2113607
-   },
-   {
-    "mint": "2XRHepAGUYggp9sbj5a1MQNk4dB8vZqKyqDuAQdApump",
-    "spaet": true,
-    "t": 1796647661.9031014
-   },
    {
     "mint": "HhW6xh469D7Wq8t2qE5x9hhyK9UVDbqPynrvEGgwpump",
     "spaet": true,
@@ -952,9 +910,31 @@
     "spaet": false,
     "symbol": "LABY",
     "t": 1796650825.9847143
+   },
+   {
+    "dauer": 169.55634331703186,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "Ff27AmS4y3fwRaCrVkkFssU7MM5ptQW3uwnnzGCgpump",
+    "name": "TNukes",
+    "sol": 0.14398148100000008,
+    "spaet": false,
+    "symbol": "DOA",
+    "t": 1796651229.7697551
+   },
+   {
+    "dauer": 0.0008022785186767578,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+    "name": "Baby Lou",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "LOU",
+    "t": 1796651247.0866122
    }
   ],
-  "uebersicht": 1796647366.2267077
+  "uebersicht": 1796651378.6243825
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
