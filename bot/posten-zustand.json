@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3529,
+ "laeufe": 3530,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,11 +734,6 @@
    1796610446.6833491
   ],
   "stunde": [
-   {
-    "mint": "Ewq1nAhEuVAE3S9coXqsfgYpnZyvgJVJLgqdyRhbpump",
-    "spaet": true,
-    "t": 1796607094.7636487
-   },
    {
     "dauer": 452.5268802642822,
     "ersteller_verkauft": false,
@@ -1020,6 +1015,33 @@
     "spaet": false,
     "symbol": "HMONEY",
     "t": 1796610431.6588223
+   },
+   {
+    "dauer": 37.43358778953552,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "83BVbhXG9i6rJLUeRrY2rnxAR89caVbq5yqV5tDqpump",
+    "name": "We're Cooked",
+    "sol": 22.717090007,
+    "spaet": false,
+    "symbol": "COOKED",
+    "t": 1796610450.946777
+   },
+   {
+    "dauer": 228.7886893749237,
+    "ersteller_verkauft": false,
+    "kaeufer": 170,
+    "mint": "ADdBjEamAwUaeEbyt1jjPxij1d5v74ynhLJ3LKrppump",
+    "name": "So Did Jesus",
+    "sol": 85.00535941899997,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1796610520.0698931
+   },
+   {
+    "mint": "SghT7p86NwKzjd3RwmaSzQsxBydTvdvQU9mjqdHETCH",
+    "spaet": true,
+    "t": 1796610584.5380008
    }
   ],
   "uebersicht": 1796609247.1807792
