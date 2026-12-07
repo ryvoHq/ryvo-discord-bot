@@ -726,7 +726,7 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3566,
+ "laeufe": 3567,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -736,16 +736,6 @@
    1796620538.8131218
   ],
   "stunde": [
-   {
-    "mint": "EVqs2sYaSxErZMQgKpPHVUTGvJCsKFUZFJi4Tw1BRo8Z",
-    "spaet": true,
-    "t": 1796617095.9132414
-   },
-   {
-    "mint": "DHmf9sMdqiAt8vxNXK938WUXTp27uv8FbTU4B9napump",
-    "spaet": true,
-    "t": 1796617142.3630238
-   },
    {
     "dauer": 8.665179014205933,
     "ersteller_verkauft": false,
@@ -1100,9 +1090,20 @@
     "spaet": false,
     "symbol": "TREND",
     "t": 1796620524.6197248
+   },
+   {
+    "dauer": 302.06860184669495,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "6TZxvFR291J11PRk3U4RgenkMzaF5BPYn6rrymmTpump",
+    "name": "Well Fuck",
+    "sol": 0.19043619299999792,
+    "spaet": false,
+    "symbol": "FUCK",
+    "t": 1796620722.5862126
    }
   ],
-  "uebersicht": 1796616538.9875708
+  "uebersicht": 1796620838.9131913
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
