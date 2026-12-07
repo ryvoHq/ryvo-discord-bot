@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3549,
+ "laeufe": 3550,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,28 +734,6 @@
    1796615939.6542532
   ],
   "stunde": [
-   {
-    "dauer": 922.030912399292,
-    "ersteller_verkauft": false,
-    "kaeufer": 201,
-    "mint": "Hq879NDJvQKiEh2tth7ftuwhTeKWuiazhNoyw4Xpump",
-    "name": "Jensen Is Back",
-    "sol": 85.03837531699996,
-    "spaet": false,
-    "symbol": "JENSEN",
-    "t": 1796612382.8940256
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G7GLFbHv4sG87o2JY5AQvKbmfdsNyDtZbRF7R341pump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1796612384.9379866
-   },
    {
     "dauer": 182.22316455841064,
     "ersteller_verkauft": true,
@@ -1071,6 +1049,39 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796615911.9799614
+   },
+   {
+    "dauer": 158.1023349761963,
+    "ersteller_verkauft": false,
+    "kaeufer": 520,
+    "mint": "CDKMA1gJSA8yE24LbUwmwX7eJZtCs85Kv5pUC8Egpump",
+    "name": "A Meme Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1796616121.300437
+   },
+   {
+    "dauer": 104.20241570472717,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "3tZw7s8vDr2QdmrZt3FPewkVaMoqZbgQg4fKz6cCpump",
+    "name": "premarket coyote",
+    "sol": 0.6283574099999998,
+    "spaet": false,
+    "symbol": "b4opn",
+    "t": 1796616219.6085865
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "256yB3g9FHFLCSXGZuGD7w52vCeD7vJ4cLJzcEzFpump",
+    "name": "United Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796616230.6889145
    }
   ],
   "uebersicht": 1796612891.9206533
@@ -1106,8 +1117,8 @@
    "zeit": 1796429003.7268178
   },
   "fvg:ETH": {
-   "t": 1796475600000,
-   "zeit": 1796479277.277146
+   "t": 1796612400000,
+   "zeit": 1796616238.3388872
   },
   "fvg:SOL": {
    "t": 1796522400000,
