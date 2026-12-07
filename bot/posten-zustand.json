@@ -738,26 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3721,
+ "laeufe": 3722,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
-    "spaet": true,
-    "t": 1796660120.311847
-   },
-   {
-    "mint": "GjSYxA4g19MNEDXqzcW8Lw5DthgDwcTJ9NRL6Zz1pump",
-    "spaet": true,
-    "t": 1796660327.64947
-   },
-   {
-    "mint": "GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump",
-    "spaet": true,
-    "t": 1796660339.1616235
-   },
    {
     "mint": "Gz1cHarrKxt4RDsG9J2gYngbSE6CduhneZzmuofqpump",
     "spaet": true,
@@ -890,6 +875,38 @@
     "mint": "4XpMaqZmaLYa3ms4UaBqfykzrop2sejDhLp7ViVhpump",
     "spaet": true,
     "t": 1796663426.7639794
+   },
+   {
+    "dauer": 19.00018858909607,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5TZMorQLQDPDxMfBEmFUpxCnPoT28Yo7FkR4WJSwNw3Z",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796663756.957228
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump",
+    "name": "A Meme Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1796663770.8085551
+   },
+   {
+    "mint": "8sV1jjFk658xzbbG9cuRsGsoKHMtXXzYKEoJN3pFpump",
+    "spaet": true,
+    "t": 1796663900.6088438
+   },
+   {
+    "mint": "CbeGDKAQb1aKqpiaqrvLC8w335w9TK7H9L4nwS2teF2b",
+    "spaet": true,
+    "t": 1796663917.1967132
    }
   ],
   "uebersicht": 1796662458.6735797
