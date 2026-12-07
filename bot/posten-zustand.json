@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3533,
+ "laeufe": 3534,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,26 +734,6 @@
    1796610446.6833491
   ],
   "stunde": [
-   {
-    "mint": "EroLyPvJCvRxodYB1mPZtc277XPGEudGXJ2oJrUhpump",
-    "spaet": true,
-    "t": 1796607793.1865642
-   },
-   {
-    "mint": "H9FCzYD9UByKy42x976v3GWiaZWikhgeZWXLjDUXpump",
-    "spaet": true,
-    "t": 1796607850.05845
-   },
-   {
-    "mint": "9f4HiJmNYhYWaSAsXia6btFyDDP3fjgPs4MShCKSpump",
-    "spaet": true,
-    "t": 1796607935.3778124
-   },
-   {
-    "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
-    "spaet": true,
-    "t": 1796607965.1282709
-   },
    {
     "mint": "3FVnFu6iP6wUPm6tYC6JramquyYT5nwyCdi99w6kJ8du",
     "spaet": true,
@@ -1009,6 +989,28 @@
     "spaet": false,
     "symbol": "github",
     "t": 1796611312.8119326
+   },
+   {
+    "dauer": 83.74985456466675,
+    "ersteller_verkauft": false,
+    "kaeufer": 199,
+    "mint": "FTjRgFpxBLA7FVojcvL4Ba56JgN9vm9p3uATJSkmpump",
+    "name": "Pois",
+    "sol": 85.00535936999994,
+    "spaet": false,
+    "symbol": "Pois",
+    "t": 1796611536.875153
+   },
+   {
+    "dauer": 172.39721035957336,
+    "ersteller_verkauft": false,
+    "kaeufer": 165,
+    "mint": "2CQ1q6p3mkydB6EenFK5qxHVbxMytknrWQnbojm6pump",
+    "name": "Quantus",
+    "sol": 84.71525867500006,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796611546.019301
    }
   ],
   "uebersicht": 1796609247.1807792
