@@ -738,12 +738,13 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3659,
+ "laeufe": 3660,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796644017.2071722,
-   1796644315.1708474
+   1796644315.1708474,
+   1796646765.7131033
   ],
   "stunde": [
    {
@@ -893,6 +894,28 @@
     "mint": "95SkUfSkSUJbTXVUUwF7bAu5x5FGpP64bMVQNs5Epump",
     "spaet": true,
     "t": 1796645789.4678838
+   },
+   {
+    "dauer": 205.65656185150146,
+    "ersteller_verkauft": true,
+    "kaeufer": 288,
+    "mint": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+    "name": "PQCrypto",
+    "sol": 85.19021995799999,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796646517.580106
+   },
+   {
+    "dauer": 153.68752527236938,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "FBVTjuFoRswKb4eBiJqg2ucoYYQk1M5At7Qj4VBrpump",
+    "name": "one piece",
+    "sol": 0.11241846700000002,
+    "spaet": false,
+    "symbol": "Gear",
+    "t": 1796646635.0242925
    }
   ],
   "uebersicht": 1796643715.6355772
