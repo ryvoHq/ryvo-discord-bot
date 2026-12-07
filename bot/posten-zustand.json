@@ -726,24 +726,13 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3579,
+ "laeufe": 3580,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796622038.818927
   ],
   "stunde": [
-   {
-    "dauer": 302.06860184669495,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "6TZxvFR291J11PRk3U4RgenkMzaF5BPYn6rrymmTpump",
-    "name": "Well Fuck",
-    "sol": 0.19043619299999792,
-    "spaet": false,
-    "symbol": "FUCK",
-    "t": 1796620722.5862126
-   },
    {
     "mint": "8EbqmzMbxNDMFhp53JaFy5bwCgT4ecprzAzKiE6Spump",
     "spaet": true,
@@ -876,9 +865,36 @@
     "spaet": false,
     "symbol": "DOF",
     "t": 1796623768.4664032
+   },
+   {
+    "mint": "VbSjDAqa9vyeQR79aoR6mppFybYmQvmS1E47XMWpump",
+    "spaet": true,
+    "t": 1796624306.4711967
+   },
+   {
+    "dauer": 197.60204410552979,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "BruTwnZih1YdSWcUKQr5Y1jY1uFA3k28TPzsiGFjpump",
+    "name": "Mayhem Farmer",
+    "sol": 0.5929594250000001,
+    "spaet": false,
+    "symbol": "TRUST",
+    "t": 1796624365.6921558
+   },
+   {
+    "dauer": 133.51802158355713,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "9VoxZXEUxxgSp7gf3qo9NtWAyZYFQxHDK7MpfDJ62JR7",
+    "name": "Manifest A Sendor",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MAS",
+    "t": 1796624467.1153738
    }
   ],
-  "uebersicht": 1796620838.9131913
+  "uebersicht": 1796624483.9709113
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
