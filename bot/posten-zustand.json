@@ -726,48 +726,14 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3561,
+ "laeufe": 3562,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796615939.6542532,
    1796618390.2972696,
    1796618990.386177
   ],
   "stunde": [
-   {
-    "dauer": 197.05826926231384,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "7DA6TuucKhimWTguf8oqxqkDL4bCMUnTtgQbAEbjpump",
-    "name": "premarket coyote",
-    "sol": 0.09587855499999982,
-    "spaet": false,
-    "symbol": "b4opn",
-    "t": 1796615802.1116467
-   },
-   {
-    "dauer": 83.2442512512207,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "F6ETcr7Lp6czLNjdchHF1d2yws6Hccx28yBHJ6i1pump",
-    "name": "So Did Jesus",
-    "sol": 85.00535932300002,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796615896.3836153
-   },
-   {
-    "dauer": 53.872610569000244,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "9xbdswqY1iohXHVq3VdyyDz1GVdF1MyadKnkTk78B2hy",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796615911.9799614
-   },
    {
     "dauer": 158.1023349761963,
     "ersteller_verkauft": false,
@@ -1106,6 +1072,17 @@
     "spaet": false,
     "symbol": "BAROZ",
     "t": 1796619270.095741
+   },
+   {
+    "dauer": 245.60984301567078,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "7Qvh4dh5MVQGahCPYTLoPDgyWXH1G2oq9qqcMvdapump",
+    "name": "The Amazon Monkey",
+    "sol": 0.06967287199999984,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1796619507.4406915
    }
   ],
   "uebersicht": 1796616538.9875708
