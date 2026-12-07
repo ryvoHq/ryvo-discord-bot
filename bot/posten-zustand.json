@@ -716,7 +716,7 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3509,
+ "laeufe": 3510,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,33 +724,6 @@
    1796602529.496535
   ],
   "stunde": [
-   {
-    "dauer": 71.99125027656555,
-    "ersteller_verkauft": false,
-    "kaeufer": 219,
-    "mint": "DLtLg6nsDmHK5Cr6nEvZU6qcXPw4RV4cCPQ39Mcpump",
-    "name": "p-ump",
-    "sol": 85.45219815199997,
-    "spaet": false,
-    "symbol": "p-ump",
-    "t": 1796601170.6165395
-   },
-   {
-    "mint": "CFC3aq6s48sBUWHAnEg7z2KwdzghJGGcuQdAvqpcpnhU",
-    "spaet": true,
-    "t": 1796601275.739157
-   },
-   {
-    "dauer": 562.1666634082794,
-    "ersteller_verkauft": true,
-    "kaeufer": 572,
-    "mint": "2KPvbkkUYr5VFvEx8M9MPr3QzRv6xoCB2RYqmJmrxB1T",
-    "name": "SixBit",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SXB",
-    "t": 1796601347.2124
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1149,6 +1122,32 @@
     "spaet": false,
     "symbol": "LILPUMP",
     "t": 1796604502.864716
+   },
+   {
+    "mint": "9jkEWXHQYcrJEcC2tcoWfURnKFw2ZWwXXMiRK1Z1pump",
+    "spaet": true,
+    "t": 1796604754.1285224
+   },
+   {
+    "mint": "iesfizG2std3n9fNueSLqCS8vRmHh1EW2s1ntB8pump",
+    "spaet": true,
+    "t": 1796604795.9548066
+   },
+   {
+    "dauer": 37.56631064414978,
+    "ersteller_verkauft": true,
+    "kaeufer": 264,
+    "mint": "7GvyeySTsMwjYCHsiExyP8DBBma8C6gJwCXdEPGfpump",
+    "name": "rootfree",
+    "sol": 84.72533917499993,
+    "spaet": false,
+    "symbol": "rootfree",
+    "t": 1796604818.804693
+   },
+   {
+    "mint": "8kb5x9SBR6Us9xn3cbGtc9azhyfJjNVTeoCL9fDBpump",
+    "spaet": true,
+    "t": 1796604946.7134407
    }
   ],
   "uebersicht": 1796601273.2244363
