@@ -737,22 +737,11 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3634,
+ "laeufe": 3635,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 127.58679413795471,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "522Dk6NcDCN2JqusjCfWkAApW3kfdWhA3CggsJJupump",
-    "name": "santas red outfi",
-    "sol": 0.097757714,
-    "spaet": false,
-    "symbol": "speedo",
-    "t": 1796635973.086663
-   },
    {
     "mint": "5gLjNah68GsPfyA9ugemhwpuhnrzBVHrTum9Zceppump",
     "spaet": true,
@@ -951,6 +940,33 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796639453.7689793
+   },
+   {
+    "dauer": 401.8450858592987,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "5cWPfiuA8eBf53CnpKHf3PwzPphbEHwvBP9qoUGdpump",
+    "name": "Trending",
+    "sol": 0.34869135299999937,
+    "spaet": false,
+    "symbol": "TREND",
+    "t": 1796639474.9154744
+   },
+   {
+    "dauer": 54.328957319259644,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6LQQbeLEkJd18XbpXrQZbmo5puXKMSC28ewuvjZDnMrZ",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796639664.6537526
+   },
+   {
+    "mint": "2sWsi1mDChono7ek5n8YEC5BVU5KYsWtBx5Sm1Mp27mU",
+    "spaet": true,
+    "t": 1796639722.8853633
    }
   ],
   "uebersicht": 1796636416.8949265
