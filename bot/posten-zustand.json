@@ -721,18 +721,15 @@
  "krypto_tag": "2026-12-06",
  "lab_log_tag": "2026-12-06",
  "lab_scan": "2026-12-07",
- "lab_tageslog": [],
+ "lab_tageslog": [
+  "Short SHIB closed, loss -1.04R"
+ ],
  "lab_woche": "2026-W49",
- "laeufe": 3523,
+ "laeufe": 3524,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "FTeikmhD7rszjE6ouaDhHjuwL7m6UZCY5sF6kkhbLVLU",
-    "spaet": true,
-    "t": 1796605148.5973363
-   },
    {
     "dauer": 6.927403926849365,
     "ersteller_verkauft": false,
@@ -948,6 +945,33 @@
     "spaet": false,
     "symbol": "BITCOINER",
     "t": 1796608219.2496586
+   },
+   {
+    "dauer": 744.5854866504669,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "2fmhYZg2dqngj8DCBjykwqiPjVHfnaWW9EsWxAahpump",
+    "name": "Ghost Money",
+    "sol": 0.11897698100000005,
+    "spaet": false,
+    "symbol": "GhostMoney",
+    "t": 1796608684.117216
+   },
+   {
+    "mint": "W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH",
+    "spaet": true,
+    "t": 1796608873.2901113
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fy8csRWQ4W6E7mrHQSyGQp5bPccSTf5YpwMVsXkxpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796608875.60145
    }
   ],
   "uebersicht": 1796605604.1240146
@@ -1007,8 +1031,8 @@
    "zeit": 1796576532.7880123
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796569200000,
-   "zeit": 1796572882.031138
+   "t": 1796605200000,
+   "zeit": 1796608945.166741
   }
  },
  "status_nachricht": "1575110333385801839",

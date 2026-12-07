@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 07.12.2026 01:57 UTC · 6 abgeschlossen · 1 Gewinner · Summe -3.16R · 11 offen
+**Stand:** 07.12.2026 02:02 UTC · 7 abgeschlossen · 1 Gewinner · Summe -4.20R · 10 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -23,4 +23,4 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 14 | MOODENG | short | 2026-12-05T00:13 | 0.0220 | 0.0261 | 0.0138 | zu (stop) | 0.0261 | -1.02 | Stopped after 2 days; best point was +0.1R. |
 | 15 | BRETT | short | 2026-12-05T00:13 | 0.0025 | 0.0029 | 0.0017 | zu (stop) | 0.0029 | -1.02 | Stopped after 1 days; best point was +0.3R. |
 | 16 | SPX6900 | short | 2026-12-05T00:13 | 0.2179 | 0.2515 | 0.1508 | zu (stop) | 0.2516 | -1.01 | Stopped after 2 days; best point was +0.2R. |
-| 17 | SHIB | short | 2026-12-05T00:13 | 0.0029 | 0.0033 | 0.0022 | offen | – | – |  |
+| 17 | SHIB | short | 2026-12-05T00:13 | 0.0029 | 0.0033 | 0.0022 | zu (stop) | 0.0033 | -1.04 | Stopped after 2 days; best point was +0.3R. |
