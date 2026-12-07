@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3525,
+ "laeufe": 3526,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -733,33 +733,6 @@
    1796609247.1807792
   ],
   "stunde": [
-   {
-    "mint": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
-    "spaet": true,
-    "t": 1796605668.6536155
-   },
-   {
-    "dauer": 1.8755309581756592,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "uSxcnt14rg7gLa1LCnwfs4i6kCaeASWmrhuWK14pump",
-    "name": "Bitcoiner",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITCOINER",
-    "t": 1796605778.4227993
-   },
-   {
-    "dauer": 167.1009123325348,
-    "ersteller_verkauft": false,
-    "kaeufer": 175,
-    "mint": "8PPu8hp1CTssEJtwF8iL1qX2AZWpDjmcMG81Cydapump",
-    "name": "FIGHT",
-    "sol": 85.00535948100007,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796605945.224353
-   },
    {
     "dauer": 596.069244146347,
     "ersteller_verkauft": false,
@@ -986,6 +959,61 @@
     "spaet": false,
     "symbol": "0xB00B5",
     "t": 1796609106.5414424
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DnfNRX2zzuqJRfUdRVYofw1Bneppkvkx6V8PGiQ4pump",
+    "name": "Quantum Resistant Ledger",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1796609350.1858711
+   },
+   {
+    "dauer": 118.43263721466064,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FmpEakMwjdT8QKZTsP92oPoZoEL5dubXqxWJ7MeTpump",
+    "name": "BOOB5",
+    "sol": 0.09490647199999999,
+    "spaet": false,
+    "symbol": "github",
+    "t": 1796609411.761643
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+    "name": "PumpFrog",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PumpFrog",
+    "t": 1796609501.020539
+   },
+   {
+    "dauer": 153.79636907577515,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "55AQ5npWeKz7Vtp9XE4AZp4Wbq65VyuZ4TzRgUzpump",
+    "name": "Loneliness",
+    "sol": 0.1508811399999999,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1796609511.901015
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump",
+    "name": "Bitcoiner",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1796609540.7710195
    }
   ],
   "uebersicht": 1796609247.1807792
