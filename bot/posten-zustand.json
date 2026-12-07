@@ -725,35 +725,13 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3556,
+ "laeufe": 3557,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796615939.6542532
   ],
   "stunde": [
-   {
-    "dauer": 440.1173686981201,
-    "ersteller_verkauft": false,
-    "kaeufer": 173,
-    "mint": "C3o11GjsvinaRaWcB1KePiSr2HTAuc3koBeq2CpWpump",
-    "name": "Jensen Is Back",
-    "sol": 85.50007211000025,
-    "spaet": false,
-    "symbol": "JENSEN",
-    "t": 1796614466.646727
-   },
-   {
-    "dauer": 227.6417694091797,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "4w9JDqNh7vz99Z2gsFeSeKecgAjqu8XT5K89VA3zpump",
-    "name": "Baroz The Criminal",
-    "sol": 84.95597668899998,
-    "spaet": false,
-    "symbol": "BAROZ",
-    "t": 1796614482.6442137
-   },
    {
     "mint": "GLUxBrAp16xL7fE2sfhhgpRCwfutrWzBGZsLGvGepump",
     "spaet": true,
@@ -1124,6 +1102,50 @@
     "spaet": false,
     "symbol": "BAROZ",
     "t": 1796617771.1807697
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+    "name": "A Meme Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEME",
+    "t": 1796617837.7080977
+   },
+   {
+    "dauer": 227.27925944328308,
+    "ersteller_verkauft": true,
+    "kaeufer": 168,
+    "mint": "F7DdQEcanb4fatGnUquBifVgiE4u8fE6weKApELhpump",
+    "name": "Jensen Is Back",
+    "sol": 85.005359389,
+    "spaet": false,
+    "symbol": "JENSEN",
+    "t": 1796617865.4859462
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MJsgFaMYQ7pAevazW8aw9Qp5GKTP8CVd1dsW3drpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796617922.6555498
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ce6ZGrieCjdWtyQtKPx1p9KC9XbirhZEsZEebyELpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "A C R ",
+    "t": 1796617950.1592798
    }
   ],
   "uebersicht": 1796616538.9875708
