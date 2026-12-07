@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3553,
+ "laeufe": 3554,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -733,17 +733,6 @@
    1796615939.6542532
   ],
   "stunde": [
-   {
-    "dauer": 427.03438448905945,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "36kE2FxDyjtonR76Vzv8oDyP8fTk7hFqrRwQBPDapump",
-    "name": "BTC 20k 2028 :)",
-    "sol": 0.10224536599999981,
-    "spaet": false,
-    "symbol": "BTC20k",
-    "t": 1796613416.82248
-   },
    {
     "dauer": 718.1971483230591,
     "ersteller_verkauft": false,
@@ -1087,6 +1076,16 @@
     "spaet": false,
     "symbol": "AMC",
     "t": 1796616762.4279985
+   },
+   {
+    "mint": "EVqs2sYaSxErZMQgKpPHVUTGvJCsKFUZFJi4Tw1BRo8Z",
+    "spaet": true,
+    "t": 1796617095.9132414
+   },
+   {
+    "mint": "DHmf9sMdqiAt8vxNXK938WUXTp27uv8FbTU4B9napump",
+    "spaet": true,
+    "t": 1796617142.3630238
    }
   ],
   "uebersicht": 1796616538.9875708
