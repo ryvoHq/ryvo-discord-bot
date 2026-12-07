@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3527,
+ "laeufe": 3528,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -733,17 +733,6 @@
    1796609247.1807792
   ],
   "stunde": [
-   {
-    "dauer": 291.59260606765747,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "3Kq3khyACbmh5L9cD6JEQAjR44HK73xfpbhrBfgkpump",
-    "name": "SAT Sat The Cat ",
-    "sol": 0.06401481999999976,
-    "spaet": false,
-    "symbol": "BTC ",
-    "t": 1796606311.9492428
-   },
    {
     "dauer": 947.4176568984985,
     "ersteller_verkauft": false,
@@ -1019,6 +1008,28 @@
     "mint": "2t53TsymrxPbCS4YhUoePmJ5M28opeZQbraxB6hypump",
     "spaet": true,
     "t": 1796609811.9581478
+   },
+   {
+    "dauer": 331.2339496612549,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "DzvVcwsorm8ekF6xwnbz9G5RXdTDeX6ha9wvQYvnpump",
+    "name": "thicc apple",
+    "sol": 0.07491576999999994,
+    "spaet": false,
+    "symbol": "thicc",
+    "t": 1796609977.4060972
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5GutZewVRHQ8QwShWdwcpqWJF3RAs6AE8FRDZmUUpump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796609992.8017313
    }
   ],
   "uebersicht": 1796609247.1807792
