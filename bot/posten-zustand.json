@@ -738,12 +738,13 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3778,
+ "laeufe": 3779,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796677367.3199768,
-   1796678267.8492217
+   1796678267.8492217,
+   1796680125.56492
   ],
   "stunde": [
    {
@@ -840,6 +841,55 @@
     "spaet": false,
     "symbol": "GOV WASTE",
     "t": 1796679664.9562109
+   },
+   {
+    "mint": "Bhga2N2znd9AffhcyNWmW76ZFWh9Ern3ZFAAwCCTEvpw",
+    "spaet": true,
+    "t": 1796679891.6223724
+   },
+   {
+    "dauer": 182.72359895706177,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "GJospsT2mN6J8vtjihrdmPiC6ziScGvsHL6tjKHmpump",
+    "name": "Doomed Rocket",
+    "sol": -0.08368198000000066,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1796680015.262064
+   },
+   {
+    "dauer": 43.42007493972778,
+    "ersteller_verkauft": false,
+    "kaeufer": 117,
+    "mint": "36WDbGi1LLxbJ6aMo9YfkoTpgbrUgVbDv2xfzJgipump",
+    "name": "Christmas Monkey",
+    "sol": 38.721780060000015,
+    "spaet": false,
+    "symbol": "RICHIE",
+    "t": 1796680085.5128021
+   },
+   {
+    "dauer": 999.5890061855316,
+    "ersteller_verkauft": false,
+    "kaeufer": 825,
+    "mint": "BRmV93rjoW4vXevkpgsbp5SUN5iyR31y1dewqdkypump",
+    "name": "horse on a tree",
+    "sol": 63.98766858399935,
+    "spaet": false,
+    "symbol": "HOT",
+    "t": 1796680110.2022212
+   },
+   {
+    "dauer": 152.63247060775757,
+    "ersteller_verkauft": true,
+    "kaeufer": 373,
+    "mint": "BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump",
+    "name": "Axolotlcoin",
+    "sol": 42.89547080199995,
+    "spaet": false,
+    "symbol": "AXOLOTL",
+    "t": 1796680123.2830014
    }
   ],
   "uebersicht": 1796677967.443573
