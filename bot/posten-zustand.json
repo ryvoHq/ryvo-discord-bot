@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3801,
+ "laeufe": 3802,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -746,22 +746,6 @@
    1796684152.3439417
   ],
   "stunde": [
-   {
-    "dauer": 1088.8316299915314,
-    "ersteller_verkauft": true,
-    "kaeufer": 206,
-    "mint": "3x5Ph5R378iMBXKY2YD7iUEHCevbMJUWVpHTv8Uepump",
-    "name": "Quantum SOL",
-    "sol": 84.27730262399994,
-    "spaet": false,
-    "symbol": "QSOL",
-    "t": 1796682782.83347
-   },
-   {
-    "mint": "pVumwjZFBB1LzqDjaYdtSz8gSvcUAdeAYHCXReW7xhe",
-    "spaet": true,
-    "t": 1796682802.623336
-   },
    {
     "dauer": 484.34145975112915,
     "ersteller_verkauft": false,
@@ -1004,6 +988,17 @@
     "mint": "9TdQKLwEU9f8rLVCTLue9hoFTtaBUfT7eNdtL5Dqpump",
     "spaet": true,
     "t": 1796686273.7578676
+   },
+   {
+    "dauer": 42.094996213912964,
+    "ersteller_verkauft": false,
+    "kaeufer": 208,
+    "mint": "9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v",
+    "name": "Argentina Peso",
+    "sol": 85.00535980399991,
+    "spaet": false,
+    "symbol": "ARS",
+    "t": 1796686584.6955087
    }
   ],
   "uebersicht": 1796686002.592548
