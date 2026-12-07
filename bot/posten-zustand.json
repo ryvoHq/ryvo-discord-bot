@@ -738,38 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3733,
+ "laeufe": 3734,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 19.00018858909607,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "5TZMorQLQDPDxMfBEmFUpxCnPoT28Yo7FkR4WJSwNw3Z",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796663756.957228
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump",
-    "name": "A Meme Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1796663770.8085551
-   },
-   {
-    "mint": "8sV1jjFk658xzbbG9cuRsGsoKHMtXXzYKEoJN3pFpump",
-    "spaet": true,
-    "t": 1796663900.6088438
-   },
    {
     "mint": "CbeGDKAQb1aKqpiaqrvLC8w335w9TK7H9L4nwS2teF2b",
     "spaet": true,
@@ -889,6 +862,28 @@
     "mint": "9NePco4xoGxDWZRnDooApypBdqrwzZW4zE1QwJaxpump",
     "spaet": true,
     "t": 1796667085.7421029
+   },
+   {
+    "dauer": 169.76111459732056,
+    "ersteller_verkauft": true,
+    "kaeufer": 111,
+    "mint": "6Kv1B8RoZ68dfRcJAeCFfx5EaEqnzVLGQJ2VpjJwpump",
+    "name": "Quantum SOL",
+    "sol": 82.39112573000008,
+    "spaet": false,
+    "symbol": "QSOL",
+    "t": 1796667313.6830044
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796667362.4250998
    }
   ],
   "uebersicht": 1796666911.8786087
