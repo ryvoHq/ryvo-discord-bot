@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3780,
+ "laeufe": 3781,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -747,22 +747,6 @@
    1796680125.56492
   ],
   "stunde": [
-   {
-    "dauer": 336.36507534980774,
-    "ersteller_verkauft": false,
-    "kaeufer": 269,
-    "mint": "CWMNqcyTdBQWXaanYbBkWQmmnD38nwBqeCuvB8n3NVh7",
-    "name": "NET Dollar™",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NET",
-    "t": 1796677093.6574142
-   },
-   {
-    "mint": "Cg88HgrzQXXRJSX2oJSRK2p5Zjv1vf15dB4zqwz5Rf7j",
-    "spaet": true,
-    "t": 1796677099.281528
-   },
    {
     "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
     "spaet": true,
@@ -895,6 +879,38 @@
     "mint": "2tN3wYLt4xEVXLZSANUQK9Y6XGU5355bDqibPW1Spump",
     "spaet": true,
     "t": 1796680169.7752025
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump",
+    "name": "A Meme Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1796680458.8877442
+   },
+   {
+    "mint": "BEnnp5gfsYsXN7Wtsb6sz4VifHadcDRfuUVe2WVxBwFk",
+    "spaet": true,
+    "t": 1796680533.516112
+   },
+   {
+    "dauer": 171.6086528301239,
+    "ersteller_verkauft": true,
+    "kaeufer": 92,
+    "mint": "2wLSMMEYRmG2ZojBsFbH6DGUfMED33u1CUW7WY9fpump",
+    "name": "Trillion Dollar Waste",
+    "sol": 10.725101109,
+    "spaet": false,
+    "symbol": "GOV WASTE",
+    "t": 1796680696.5492115
+   },
+   {
+    "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
+    "spaet": true,
+    "t": 1796680709.67829
    }
   ],
   "uebersicht": 1796677967.443573
