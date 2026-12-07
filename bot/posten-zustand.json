@@ -726,22 +726,11 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3593,
+ "laeufe": 3594,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 337.73055362701416,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "3xs22ejwB3hYdszMJFNDUNyUdm96gXmnv77RLCyqpump",
-    "name": "MoonGoat",
-    "sol": 1.6905727519999993,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1796624767.1860545
-   },
    {
     "dauer": 36.63433814048767,
     "ersteller_verkauft": false,
@@ -883,6 +872,39 @@
     "mint": "AEBxS2wrMW34XYwo9T8Mr6ACD2YS5bLvQHSd94aqpump",
     "spaet": true,
     "t": 1796627988.797065
+   },
+   {
+    "dauer": 336.4264175891876,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "BNgEV8cb3VnnC3wR6rkeeM7pM1x5ZE19XQDvUy9Vpump",
+    "name": "ULTRAPAID",
+    "sol": 0.12095836600000283,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796628146.2345393
+   },
+   {
+    "dauer": 83.44250392913818,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "F2zQU2JimEdND3SqEn4Fz6mNZxnZNkXRoNrJwMj9pump",
+    "name": "The Amazon Monkey",
+    "sol": 0.7597071190000007,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1796628182.1661134
+   },
+   {
+    "dauer": 465.7976450920105,
+    "ersteller_verkauft": false,
+    "kaeufer": 191,
+    "mint": "6AZwAM4uDRDsZ1PLUtQ43gzkv18bxACEVYznriWkpump",
+    "name": "Quantus",
+    "sol": 84.85770355200009,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796628224.3460698
    }
   ],
   "uebersicht": 1796628125.7801778
