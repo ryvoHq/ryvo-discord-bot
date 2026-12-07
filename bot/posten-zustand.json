@@ -726,7 +726,7 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3564,
+ "laeufe": 3565,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -735,50 +735,6 @@
    1796619890.3354244
   ],
   "stunde": [
-   {
-    "dauer": 91.54410719871521,
-    "ersteller_verkauft": false,
-    "kaeufer": 157,
-    "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
-    "name": "Jensen Is Back",
-    "sol": 85.24158778999998,
-    "spaet": false,
-    "symbol": "JENSEN",
-    "t": 1796616343.8992739
-   },
-   {
-    "dauer": 103.0815122127533,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
-    "name": "dogbaton",
-    "sol": 0.43035020299999976,
-    "spaet": false,
-    "symbol": "dogbaton",
-    "t": 1796616389.9632568
-   },
-   {
-    "dauer": 85.19571924209595,
-    "ersteller_verkauft": false,
-    "kaeufer": 59,
-    "mint": "5KSSvTVCoCuxStR8bmeUJqsNyDzkVKMixLPTAadkpump",
-    "name": "Baroz The Criminal",
-    "sol": 85.00535916699995,
-    "spaet": false,
-    "symbol": "BAROZ",
-    "t": 1796616406.9584966
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
-    "name": "Bitcoin Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BI",
-    "t": 1796616445.5835433
-   },
    {
     "dauer": 23.21875309944153,
     "ersteller_verkauft": false,
@@ -1084,6 +1040,33 @@
     "spaet": false,
     "symbol": "USOV",
     "t": 1796619682.3517063
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "PCa3oKjtTP5WNmyc6tz3NgfeKqraaCU7LDwuq6npump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796620018.8974595
+   },
+   {
+    "dauer": 0.01993393898010254,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "C1vY6dMdxPbBZTHAdgtVYYNR5Ev8gmGe4kxuF1u8pump",
+    "name": "LAURA",
+    "sol": 85.005359073,
+    "spaet": false,
+    "symbol": "LAURA",
+    "t": 1796620040.3160906
+   },
+   {
+    "mint": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+    "spaet": true,
+    "t": 1796620140.3912733
    }
   ],
   "uebersicht": 1796616538.9875708
