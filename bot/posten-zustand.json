@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-07",
  "ebenen_krypto": "2026-12-07",
- "ebenen_trad": "2026-12-06",
+ "ebenen_trad": "2026-12-07",
  "ezb_tag": "2026-12-04",
  "gesehen": [
   "https://www.moneycontrol.com/news/business/banks/a-pre-emptive-strike-on-inflation-14097847.html",
@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3653,
+ "laeufe": 3654,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -746,28 +746,6 @@
    1796644315.1708474
   ],
   "stunde": [
-   {
-    "dauer": 289.73039388656616,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "Q65o9BPtsYYpmRMHyh3bsqx2kCGdrdiwaCA4CQwpump",
-    "name": "SUPER IPER DUPER COIN",
-    "sol": 0.08410838899999998,
-    "spaet": false,
-    "symbol": "SIDC",
-    "t": 1796641148.2478843
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DCBmg7rht4Nq97Hk9MLwQojaNxBqMN5VP5unYjFapump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796641184.2017448
-   },
    {
     "mint": "DPauHest5aEpXr8YLvqRf9Yu9AoUk9iSsua82nr8pump",
     "spaet": true,
@@ -928,6 +906,26 @@
     "mint": "4KjEna5oqpt4ZaL219FKU6PHbE76gMBJnRFUwroxpump",
     "spaet": true,
     "t": 1796644662.783311
+   },
+   {
+    "mint": "HQgkJbNgSkbA8MGVeBfsvCoKYiKKY5uk35NCrA5ypump",
+    "spaet": true,
+    "t": 1796644745.1949139
+   },
+   {
+    "mint": "G7zhDvTL6wmDHioudgwpvq9K59VxJ17w85zPSkNXpump",
+    "spaet": true,
+    "t": 1796644763.4065263
+   },
+   {
+    "mint": "81mfkqpUSE1uR2GpAwibJjH3YB9N1QVCz6w12rYGpump",
+    "spaet": true,
+    "t": 1796644855.5418677
+   },
+   {
+    "mint": "EadTTPKJTpF7JLKv82yzT4Y86mGanJc5DASKv5z8pump",
+    "spaet": true,
+    "t": 1796644949.7640896
    }
   ],
   "uebersicht": 1796643715.6355772
@@ -963,8 +961,8 @@
    "zeit": 1796429003.7268178
   },
   "fvg:ETH": {
-   "t": 1796612400000,
-   "zeit": 1796616238.3388872
+   "t": 1796641200000,
+   "zeit": 1796644964.5566847
   },
   "fvg:SOL": {
    "t": 1796522400000,
