@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3534,
+ "laeufe": 3535,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,33 +734,6 @@
    1796610446.6833491
   ],
   "stunde": [
-   {
-    "mint": "3FVnFu6iP6wUPm6tYC6JramquyYT5nwyCdi99w6kJ8du",
-    "spaet": true,
-    "t": 1796608166.5835428
-   },
-   {
-    "dauer": 217.1032474040985,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FQcywhmG5Jb7eYoqSbjtrcdbcdSRqBmbMLayc6djpump",
-    "name": "Jensen Candle",
-    "sol": 0.16193233799999987,
-    "spaet": false,
-    "symbol": "HUANG",
-    "t": 1796608197.954012
-   },
-   {
-    "dauer": 10.513193130493164,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump",
-    "name": "Bitcoiner",
-    "sol": 85.00535906300001,
-    "spaet": false,
-    "symbol": "BITCOINER",
-    "t": 1796608219.2496586
-   },
    {
     "dauer": 744.5854866504669,
     "ersteller_verkauft": false,
@@ -1011,6 +984,17 @@
     "spaet": false,
     "symbol": "QTC",
     "t": 1796611546.019301
+   },
+   {
+    "dauer": 833.2650918960571,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "2T9RG2YNHXHkh8SpLiiZc12rejt3dhbfEEzrM8vppump",
+    "name": "BRAINROT COIN",
+    "sol": 0.6940660239999997,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1796611725.2146018
    }
   ],
   "uebersicht": 1796609247.1807792
