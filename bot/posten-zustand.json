@@ -716,36 +716,16 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3500,
+ "laeufe": 3501,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796599773.080498,
    1796600373.134823,
-   1796601573.285789
+   1796601573.285789,
+   1796602529.496535
   ],
   "stunde": [
-   {
-    "mint": "ALdUGPGZRUjJSJrmHThckHkqFZgzWZjSNE2wJK2tpump",
-    "spaet": true,
-    "t": 1796598739.7896545
-   },
-   {
-    "dauer": 14.14531946182251,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "FFqU66Hag3BpAujxi6y4xypwVa6Dj6ycKdSy2RVcpump",
-    "name": "In Real Life",
-    "sol": 85.00535906800002,
-    "spaet": false,
-    "symbol": "IRL",
-    "t": 1796598785.2886095
-   },
-   {
-    "mint": "HLVaXmDYGrVNGYpoFDJ1CLNjQzNTGqNkdk81Mw6n6qZm",
-    "spaet": true,
-    "t": 1796598866.4186895
-   },
    {
     "mint": "6KLmQ13C4vqRguM3wL2fcZY2aEUxCvnWhM3xT3NTpump",
     "spaet": true,
@@ -1044,6 +1024,77 @@
     "spaet": false,
     "symbol": "GTAVI",
     "t": 1796602098.9685023
+   },
+   {
+    "dauer": 165.83415031433105,
+    "ersteller_verkauft": false,
+    "kaeufer": 410,
+    "mint": "F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump",
+    "name": ".ass",
+    "sol": 80.28739026199989,
+    "spaet": false,
+    "symbol": ".ass",
+    "t": 1796602273.9257972
+   },
+   {
+    "dauer": 64.57425475120544,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "GrKyErgD7XcmxVJ5BD4JXgo2igHafns42ay4XLGxpump",
+    "name": "Pika",
+    "sol": 0.3998156770000002,
+    "spaet": false,
+    "symbol": "PIKA",
+    "t": 1796602332.9688323
+   },
+   {
+    "dauer": 53.14341425895691,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HHAgweV7rjMZJ8HzPkbM3kCYPAzVqKs2F33qDnUvpump",
+    "name": "Bitflower🌻",
+    "sol": 0.39941805799999996,
+    "spaet": false,
+    "symbol": "BTF",
+    "t": 1796602350.43375
+   },
+   {
+    "mint": "5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump",
+    "spaet": true,
+    "t": 1796602379.66511
+   },
+   {
+    "dauer": 374.74067306518555,
+    "ersteller_verkauft": false,
+    "kaeufer": 367,
+    "mint": "9pyRghaYjeS4qbKC5TxQmK8jf5oMcW2FXpPdpQfepkHY",
+    "name": "the boy who saved crypto",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "sminem",
+    "t": 1796602420.4827223
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+    "name": "Schrodinger",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SCHROD",
+    "t": 1796602470.0908055
+   },
+   {
+    "dauer": 126.19658875465393,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "ELuNiLLGjM218fqECnB3cJE6GrrLEKGhZzXnkh8Hpump",
+    "name": "Worthless Coin",
+    "sol": 0.5835175519999998,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1796602479.5385
    }
   ],
   "uebersicht": 1796601273.2244363
