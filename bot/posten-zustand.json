@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3546,
+ "laeufe": 3547,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,39 +734,6 @@
    1796613791.562072
   ],
   "stunde": [
-   {
-    "dauer": 83.74985456466675,
-    "ersteller_verkauft": false,
-    "kaeufer": 199,
-    "mint": "FTjRgFpxBLA7FVojcvL4Ba56JgN9vm9p3uATJSkmpump",
-    "name": "Pois",
-    "sol": 85.00535936999994,
-    "spaet": false,
-    "symbol": "Pois",
-    "t": 1796611536.875153
-   },
-   {
-    "dauer": 172.39721035957336,
-    "ersteller_verkauft": false,
-    "kaeufer": 165,
-    "mint": "2CQ1q6p3mkydB6EenFK5qxHVbxMytknrWQnbojm6pump",
-    "name": "Quantus",
-    "sol": 84.71525867500006,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796611546.019301
-   },
-   {
-    "dauer": 833.2650918960571,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "2T9RG2YNHXHkh8SpLiiZc12rejt3dhbfEEzrM8vppump",
-    "name": "BRAINROT COIN",
-    "sol": 0.6940660239999997,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1796611725.2146018
-   },
    {
     "mint": "5oyWszfoSVZDDtabdX4979Steu5khhHGnSSy1UX2pump",
     "spaet": true,
@@ -998,6 +965,55 @@
     "spaet": false,
     "symbol": "b4opn",
     "t": 1796615029.2570653
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sinp3FLUBfTbB95YbpErcaWMhseckaaP9Z2LYjxpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796615141.2809818
+   },
+   {
+    "mint": "EYN2bLNtLJuso889bKuBxZR61T2fxteZxJnT7BS4pump",
+    "spaet": true,
+    "t": 1796615225.3274772
+   },
+   {
+    "dauer": 23.28079056739807,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GJ3gZ93Kc5Qy73aUteo2nUnbxhGukRv3TffN4qqbfcLS",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796615275.5840042
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3VGb8Ybwh26k3VHDKUjjGuX1qr4ei9cACrrMUcPypump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1796615295.7215624
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "gF9dBuFerSNcD4F37EZnXqKouPxejU1pjMzM32Ppump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796615301.870837
    }
   ],
   "uebersicht": 1796612891.9206533
