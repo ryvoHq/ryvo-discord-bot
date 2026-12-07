@@ -726,38 +726,11 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3592,
+ "laeufe": 3593,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "VbSjDAqa9vyeQR79aoR6mppFybYmQvmS1E47XMWpump",
-    "spaet": true,
-    "t": 1796624306.4711967
-   },
-   {
-    "dauer": 197.60204410552979,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "BruTwnZih1YdSWcUKQr5Y1jY1uFA3k28TPzsiGFjpump",
-    "name": "Mayhem Farmer",
-    "sol": 0.5929594250000001,
-    "spaet": false,
-    "symbol": "TRUST",
-    "t": 1796624365.6921558
-   },
-   {
-    "dauer": 133.51802158355713,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "9VoxZXEUxxgSp7gf3qo9NtWAyZYFQxHDK7MpfDJ62JR7",
-    "name": "Manifest A Sendor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MAS",
-    "t": 1796624467.1153738
-   },
    {
     "dauer": 337.73055362701416,
     "ersteller_verkauft": false,
@@ -900,9 +873,19 @@
     "mint": "H3UaLnqKHX2rhcEsNx5suCNi3wBJiA7AjnSn8mJLpump",
     "spaet": true,
     "t": 1796627657.0066803
+   },
+   {
+    "mint": "5ZiefBdvztGtfTcPEjfjuuyM3eFoMfDz8wNdwqnBpump",
+    "spaet": true,
+    "t": 1796627959.6528804
+   },
+   {
+    "mint": "AEBxS2wrMW34XYwo9T8Mr6ACD2YS5bLvQHSd94aqpump",
+    "spaet": true,
+    "t": 1796627988.797065
    }
   ],
-  "uebersicht": 1796624483.9709113
+  "uebersicht": 1796628125.7801778
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
