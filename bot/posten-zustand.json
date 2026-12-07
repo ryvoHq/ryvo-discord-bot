@@ -747,35 +747,11 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3806,
+ "laeufe": 3807,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796684152.3439417
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 246.74559426307678,
-    "ersteller_verkauft": true,
-    "kaeufer": 51,
-    "mint": "24ufBsM6n6T418oBTjHnnyuyea1j2CNrhTtYhiUZpump",
-    "name": "AINER NET sky",
-    "sol": 0.325508612,
-    "spaet": false,
-    "symbol": "AIMEE",
-    "t": 1796684061.031146
-   },
-   {
-    "dauer": 238.2470042705536,
-    "ersteller_verkauft": false,
-    "kaeufer": 466,
-    "mint": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
-    "name": "Washington",
-    "sol": 73.68878529299985,
-    "spaet": false,
-    "symbol": "Washington",
-    "t": 1796684116.934829
-   },
    {
     "dauer": 138.3962848186493,
     "ersteller_verkauft": false,
@@ -1007,6 +983,27 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1796687442.1086402
+   },
+   {
+    "mint": "6tyr9VNojJyYJd2h8XbZJQqQTWBttkarXHgzvDU7pump",
+    "spaet": true,
+    "t": 1796687745.0008202
+   },
+   {
+    "dauer": 150.24402284622192,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "Ak3MZBjtU3fVEo1aLxbUf213XXBtyt2WdTjzfmr4pump",
+    "name": "makemerich",
+    "sol": 2.301871608,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796687745.952942
+   },
+   {
+    "mint": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+    "spaet": true,
+    "t": 1796687766.2757668
    }
   ],
   "uebersicht": 1796686002.592548
