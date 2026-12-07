@@ -716,25 +716,13 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3510,
+ "laeufe": 3511,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796601573.285789,
    1796602529.496535
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Cus4cb8qG82QwEnPo4msBLvDZyBy4mmCWVCSCk3ypump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1796601569.6961498
-   },
    {
     "dauer": 93.05747961997986,
     "ersteller_verkauft": true,
@@ -1148,6 +1136,22 @@
     "mint": "8kb5x9SBR6Us9xn3cbGtc9azhyfJjNVTeoCL9fDBpump",
     "spaet": true,
     "t": 1796604946.7134407
+   },
+   {
+    "dauer": 103.14181065559387,
+    "ersteller_verkauft": false,
+    "kaeufer": 442,
+    "mint": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+    "name": "Thesis The Frog",
+    "sol": 84.39099648999984,
+    "spaet": false,
+    "symbol": "Thesis",
+    "t": 1796605029.8305767
+   },
+   {
+    "mint": "FTeikmhD7rszjE6ouaDhHjuwL7m6UZCY5sF6kkhbLVLU",
+    "spaet": true,
+    "t": 1796605148.5973363
    }
   ],
   "uebersicht": 1796601273.2244363
