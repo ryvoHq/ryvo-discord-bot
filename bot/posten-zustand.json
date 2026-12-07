@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3547,
+ "laeufe": 3548,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,11 +734,6 @@
    1796613791.562072
   ],
   "stunde": [
-   {
-    "mint": "5oyWszfoSVZDDtabdX4979Steu5khhHGnSSy1UX2pump",
-    "spaet": true,
-    "t": 1796612026.5095408
-   },
    {
     "mint": "ZRwAfoMvG82gwEAeB9fEPkYJuRHX4m4TcYpA9agpump",
     "spaet": true,
@@ -1014,6 +1009,50 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1796615301.870837
+   },
+   {
+    "dauer": 34.867841482162476,
+    "ersteller_verkauft": false,
+    "kaeufer": 149,
+    "mint": "AsGwGbFa2uMchUzJvfesd49uocTWTM6dtPKnupUPpump",
+    "name": "Prian",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Prian",
+    "t": 1796615342.730768
+   },
+   {
+    "dauer": 229.47590231895447,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "5fMmwQgeJMbYbQ5HXjXFwPTpHxGMEANn2356GPmFpump",
+    "name": "Trending",
+    "sol": 1.0770342510000008,
+    "spaet": false,
+    "symbol": "TREND",
+    "t": 1796615514.468962
+   },
+   {
+    "dauer": 30.126927852630615,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8ZYRnhf6z63qGnbYnoEXPk9TBVPgVYG81Qw62Gdr7W4X",
+    "name": "Quantum Inu",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1796615524.214228
+   },
+   {
+    "dauer": 307.1174201965332,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "7Zvk9ckQuqjxn9twH86BijetEoxtmgTF67KG3G6npump",
+    "name": "premarket coyote",
+    "sol": -0.012950546000000993,
+    "spaet": false,
+    "symbol": "b4opn",
+    "t": 1796615549.8636382
    }
   ],
   "uebersicht": 1796612891.9206533
