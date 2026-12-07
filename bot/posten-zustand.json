@@ -737,21 +737,13 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3635,
+ "laeufe": 3636,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796640070.6682756
+  ],
   "stunde": [
-   {
-    "mint": "5gLjNah68GsPfyA9ugemhwpuhnrzBVHrTum9Zceppump",
-    "spaet": true,
-    "t": 1796636373.159978
-   },
-   {
-    "mint": "DCKwoHpSn3yqndDngg7nmK3AdTsn1Umwaz4nCLcVJTKp",
-    "spaet": true,
-    "t": 1796636420.5122163
-   },
    {
     "mint": "FWHCek4dzHZ6MZMVdF5RtWxv5Y8nBm7E2fx8ndJ4pump",
     "spaet": true,
@@ -967,9 +959,20 @@
     "mint": "2sWsi1mDChono7ek5n8YEC5BVU5KYsWtBx5Sm1Mp27mU",
     "spaet": true,
     "t": 1796639722.8853633
+   },
+   {
+    "dauer": 321.012389421463,
+    "ersteller_verkauft": true,
+    "kaeufer": 266,
+    "mint": "Ymj8DPq8hePQuh2EtGfqQj9d7eyU2tVEVpUDyNTpump",
+    "name": "Just Decided",
+    "sol": 85.01755123199996,
+    "spaet": false,
+    "symbol": "DECIDED",
+    "t": 1796639777.9695628
    }
   ],
-  "uebersicht": 1796636416.8949265
+  "uebersicht": 1796640070.6682756
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
