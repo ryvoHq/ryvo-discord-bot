@@ -738,60 +738,14 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3692,
+ "laeufe": 3693,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796652282.375491,
-   1796652282.375491,
    1796653177.5868928,
    1796655463.2765832
   ],
   "stunde": [
-   {
-    "dauer": 887.7924783229828,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "BHGCr75BaUkM5wrc1UJ4mxqJw68Q1TYmnTjV76Popump",
-    "name": "TNukes",
-    "sol": 0.09573119700000021,
-    "spaet": false,
-    "symbol": "DOA",
-    "t": 1796652167.6692421
-   },
-   {
-    "dauer": 261.0707104206085,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "J2FUsteciPcq6zdESsULoo4RSmg8Zm8tvLzXAtdepump",
-    "name": "$ANSEM",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "$ANSEM",
-    "t": 1796652233.0322487
-   },
-   {
-    "dauer": 261.161004781723,
-    "ersteller_verkauft": true,
-    "kaeufer": 491,
-    "mint": "9mx55thYawijZRJchDxT8WtdUrEbDBbt9Uw4vKkH7Z7C",
-    "name": "Basalt",
-    "sol": 84.85417799399967,
-    "spaet": false,
-    "symbol": "BASALT",
-    "t": 1796652264.0527823
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "RG6EUDKasP8Kr1hYwxjWGyPKNwq17NjEnH6Pjbmpump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796652368.0869918
-   },
    {
     "mint": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
     "spaet": true,
@@ -937,6 +891,32 @@
     "mint": "bEX7T7zWDzWjc6hMdUpph4kAmXMerHEvGZQnZ6cpump",
     "spaet": true,
     "t": 1796655617.1661994
+   },
+   {
+    "mint": "EY1fQJQnMVhjhj9WiTAt5HsF6DHxfq26sCqgEfSipump",
+    "spaet": true,
+    "t": 1796655783.218507
+   },
+   {
+    "dauer": 49.711267948150635,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3T8F1iaHF6sEQCjsDUhdbZEFAcPDRgrgtBFczZ5vTaRL",
+    "name": "LARPCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LARP",
+    "t": 1796655810.7847393
+   },
+   {
+    "mint": "Cz2EA8GGA6foCjDjmat92opmXb7YdQ9hhtm2ybQNpump",
+    "spaet": true,
+    "t": 1796655840.6609907
+   },
+   {
+    "mint": "2rxEToTVD8soRPoMH1aDXa6cyVPzLjLSdddB2bFgpump",
+    "spaet": true,
+    "t": 1796656017.3302677
    }
   ],
   "uebersicht": 1796655163.226854
