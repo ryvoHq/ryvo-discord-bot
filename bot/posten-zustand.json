@@ -737,22 +737,11 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3630,
+ "laeufe": 3631,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 87.12165236473083,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "GT3Qe2r3AG8ZvyacqC7kpbEo4m1NgJuzkFP6ZAmupump",
-    "name": "Looksmax CATE",
-    "sol": 0.46241142400000024,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1796634922.527693
-   },
    {
     "mint": "71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump",
     "spaet": true,
@@ -848,6 +837,22 @@
     "spaet": false,
     "symbol": "TREND",
     "t": 1796637857.1629636
+   },
+   {
+    "mint": "272cX3MQXJWGJFJR7qyMqDFWmMGhVwxB2jhL27iFpump",
+    "spaet": true,
+    "t": 1796638393.2797556
+   },
+   {
+    "dauer": 139.34559845924377,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "GX5PUzKv1Zpd9ff5YNxiHi8WguDLaB9BhxJsBaUKpump",
+    "name": "Trending",
+    "sol": 0.46100347699999955,
+    "spaet": false,
+    "symbol": "TREND",
+    "t": 1796638485.952269
    }
   ],
   "uebersicht": 1796636416.8949265
