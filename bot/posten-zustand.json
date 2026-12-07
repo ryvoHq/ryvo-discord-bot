@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3774,
+ "laeufe": 3775,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -746,11 +746,6 @@
    1796678267.8492217
   ],
   "stunde": [
-   {
-    "mint": "2goYR83rVTaihHzKmZ4vNSTQVNkmrdr5efZ5T8qKpump",
-    "spaet": true,
-    "t": 1796675167.1428852
-   },
    {
     "mint": "3CXigm5pEeuvTP1gcaqKrZJdknzpxmBEiTxQLm5Vpump",
     "spaet": true,
@@ -829,6 +824,17 @@
     "mint": "cuV1NqMiRypXknXd3kmRQdECTrjPL5STbPMTCk9pump",
     "spaet": true,
     "t": 1796678262.4117966
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Bq2C4MVV6gYoEWyBNP4YGwLwc4PPi4TpVbDiFwkDpump",
+    "name": "GORF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GORF",
+    "t": 1796678882.3596342
    }
   ],
   "uebersicht": 1796677967.443573
