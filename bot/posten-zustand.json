@@ -726,47 +726,15 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3562,
+ "laeufe": 3563,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796618390.2972696,
-   1796618990.386177
+   1796618990.386177,
+   1796619890.3354244
   ],
   "stunde": [
-   {
-    "dauer": 158.1023349761963,
-    "ersteller_verkauft": false,
-    "kaeufer": 520,
-    "mint": "CDKMA1gJSA8yE24LbUwmwX7eJZtCs85Kv5pUC8Egpump",
-    "name": "A Meme Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1796616121.300437
-   },
-   {
-    "dauer": 104.20241570472717,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "3tZw7s8vDr2QdmrZt3FPewkVaMoqZbgQg4fKz6cCpump",
-    "name": "premarket coyote",
-    "sol": 0.6283574099999998,
-    "spaet": false,
-    "symbol": "b4opn",
-    "t": 1796616219.6085865
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "256yB3g9FHFLCSXGZuGD7w52vCeD7vJ4cLJzcEzFpump",
-    "name": "United Bitcoin Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796616230.6889145
-   },
    {
     "dauer": 91.54410719871521,
     "ersteller_verkauft": false,
@@ -1083,6 +1051,39 @@
     "spaet": false,
     "symbol": "ELIZABETH",
     "t": 1796619507.4406915
+   },
+   {
+    "dauer": 251.71246337890625,
+    "ersteller_verkauft": true,
+    "kaeufer": 543,
+    "mint": "7xeTJSZNQVB6oCbGb6UDozfRwiXRbzPs4tQKkLevpump",
+    "name": "A Christmas Miracle",
+    "sol": 84.8098054479997,
+    "spaet": false,
+    "symbol": "Miracle",
+    "t": 1796619627.2341163
+   },
+   {
+    "dauer": 297.63035702705383,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "8WN8whN2Q1WoY7QPjjscR34DfdCP1iVkNoUCRFZPpump",
+    "name": "BOOB5",
+    "sol": 0.14159929700000035,
+    "spaet": false,
+    "symbol": "github",
+    "t": 1796619681.8973167
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "64RAhMkFeqy3WjERfbYEPCWa2rWj9ggVzkg5oAGcpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796619682.3517063
    }
   ],
   "uebersicht": 1796616538.9875708
@@ -1150,5 +1151,5 @@
  "swing_tag": "2026-12-06",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-06"
+ "thread_tag": "2026-12-07"
 }
