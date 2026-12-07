@@ -716,67 +716,13 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3511,
+ "laeufe": 3512,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796602529.496535
   ],
   "stunde": [
-   {
-    "dauer": 93.05747961997986,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "8gwSXkwfeQA88T5boV1CHQ7vMGofVxSJijpHAUb5pump",
-    "name": "stonksen",
-    "sol": 0.8623809630000006,
-    "spaet": false,
-    "symbol": "$juang",
-    "t": 1796601804.3402958
-   },
-   {
-    "dauer": 134.59506058692932,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "F9L1i9AGC5gg4tVbz8abETcqnfvwYMhviFQ5fmYyW4cv",
-    "name": "Sat the Cat",
-    "sol": 1.5287168929999992,
-    "spaet": false,
-    "symbol": "SAT",
-    "t": 1796601825.232624
-   },
-   {
-    "mint": "2ZV7hTgPb2TURWWqkqtmP1aUNrcgK8x3bCXSdU1jpump",
-    "spaet": true,
-    "t": 1796601840.4966886
-   },
-   {
-    "dauer": 81.23971390724182,
-    "ersteller_verkauft": false,
-    "kaeufer": 157,
-    "mint": "9tHtQ5JYRgAJU4E9KoETejXccEToCPFahf3g15uKpump",
-    "name": "Sukicoin",
-    "sol": 84.841853074,
-    "spaet": false,
-    "symbol": "Suki",
-    "t": 1796601872.4937105
-   },
-   {
-    "mint": "DxuRaWAKKNzHLXUVrp39sZL9Q47NytZM1YbQTr8bpump",
-    "spaet": true,
-    "t": 1796601964.5374937
-   },
-   {
-    "dauer": 127.20310401916504,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "Af4T8KbjjQNadyiUmHJRgUTjTfT26rU5VfTTJ3PBw1uk",
-    "name": "MikuDollHangin",
-    "sol": 1.3563274599999995,
-    "spaet": false,
-    "symbol": "MDH",
-    "t": 1796601974.4920862
-   },
    {
     "dauer": 91.54448556900024,
     "ersteller_verkauft": true,
@@ -1152,9 +1098,25 @@
     "mint": "FTeikmhD7rszjE6ouaDhHjuwL7m6UZCY5sF6kkhbLVLU",
     "spaet": true,
     "t": 1796605148.5973363
+   },
+   {
+    "dauer": 6.927403926849365,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "6e71hfGbiN48PyUYZEUofwnhoTbeoYvCs2CtMs15b7HK",
+    "name": "THE BITCOINER",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1796605416.4393299
+   },
+   {
+    "mint": "2p7HREemhFaknyuKZVJEiKtDv7Hh1akCkp4Kb2SYpump",
+    "spaet": true,
+    "t": 1796605512.5210104
    }
   ],
-  "uebersicht": 1796601273.2244363
+  "uebersicht": 1796605604.1240146
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1176,7 +1138,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796391570.0243092,
-  "xyz:NVDA": 1796567101.8396502,
+  "xyz:NVDA": 1796605608.9442816,
   "xyz:SILVER": 1796403159.2019155,
   "xyz:TSLA": 1796043467.0678923,
   "xyz:XYZ100": 1795791003.9843273
