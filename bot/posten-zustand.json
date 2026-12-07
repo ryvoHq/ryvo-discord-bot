@@ -726,7 +726,7 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3577,
+ "laeufe": 3578,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,33 +734,6 @@
    1796622038.818927
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "PCa3oKjtTP5WNmyc6tz3NgfeKqraaCU7LDwuq6npump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796620018.8974595
-   },
-   {
-    "dauer": 0.01993393898010254,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "C1vY6dMdxPbBZTHAdgtVYYNR5Ev8gmGe4kxuF1u8pump",
-    "name": "LAURA",
-    "sol": 85.005359073,
-    "spaet": false,
-    "symbol": "LAURA",
-    "t": 1796620040.3160906
-   },
-   {
-    "mint": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
-    "spaet": true,
-    "t": 1796620140.3912733
-   },
    {
     "mint": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
     "spaet": true,
@@ -942,6 +915,22 @@
     "mint": "7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump",
     "spaet": true,
     "t": 1796623284.8016365
+   },
+   {
+    "mint": "7ygh2MxFZU8riDovP5JzuwxEUE2uXB2pJrcgQvzZpump",
+    "spaet": true,
+    "t": 1796623706.8586264
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MUPNeKmc9Ck3KSHeyjKC3DpETq3b8cUUd9TCvtopump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1796623768.4664032
    }
   ],
   "uebersicht": 1796620838.9131913
