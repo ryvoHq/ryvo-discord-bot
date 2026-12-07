@@ -725,43 +725,15 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3537,
+ "laeufe": 3538,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796609247.1807792,
-   1796609247.1807792,
    1796610446.6833491,
-   1796612291.9386635
+   1796612291.9386635,
+   1796612891.9206533
   ],
   "stunde": [
-   {
-    "dauer": 334.11935234069824,
-    "ersteller_verkauft": true,
-    "kaeufer": 501,
-    "mint": "H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump",
-    "name": "Quantum Boobs",
-    "sol": 83.20460554699979,
-    "spaet": false,
-    "symbol": "B00B5",
-    "t": 1796609049.6461878
-   },
-   {
-    "mint": "AcyReodKVvVhvVrXs9ecHwnUKRDq3fhxqZyDVAVypump",
-    "spaet": true,
-    "t": 1796609099.5369093
-   },
-   {
-    "dauer": 229.88168215751648,
-    "ersteller_verkauft": true,
-    "kaeufer": 307,
-    "mint": "97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump",
-    "name": "Quantum Boobs",
-    "sol": 82.4457117979998,
-    "spaet": false,
-    "symbol": "0xB00B5",
-    "t": 1796609106.5414424
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1033,9 +1005,36 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1796612384.9379866
+   },
+   {
+    "dauer": 182.22316455841064,
+    "ersteller_verkauft": true,
+    "kaeufer": 455,
+    "mint": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump",
+    "name": "0xB00B5",
+    "sol": 82.94596473399989,
+    "spaet": false,
+    "symbol": "0xB00B5",
+    "t": 1796612750.824768
+   },
+   {
+    "mint": "Cn1mz98BrbYz7A3ZGWF7HN68XNKf2xryK2gxjpCTpump",
+    "spaet": true,
+    "t": 1796612753.1519701
+   },
+   {
+    "dauer": 539.9915640354156,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "A11n4q7fDH9bUWdeXNT7rWMxFQGoGUwsDnBapYCPpump",
+    "name": "Chaotic Rocket",
+    "sol": 1.7365043839999998,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796612891.2357721
    }
   ],
-  "uebersicht": 1796609247.1807792
+  "uebersicht": 1796612891.9206533
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
