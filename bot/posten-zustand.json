@@ -713,10 +713,10 @@
  "indizes_tag": "2026-12-06",
  "krypto_tag": "2026-12-06",
  "lab_log_tag": "2026-12-06",
- "lab_scan": "2026-12-06",
+ "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3499,
+ "laeufe": 3500,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -725,33 +725,6 @@
    1796601573.285789
   ],
   "stunde": [
-   {
-    "dauer": 594.2779712677002,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "Edncg1666bxSETXsES6UCyFLbn7f6vKpBAsxD2TUpump",
-    "name": "DINOBOTS",
-    "sol": 0.0224063540000002,
-    "spaet": false,
-    "symbol": "DINOBOTS",
-    "t": 1796598448.389489
-   },
-   {
-    "dauer": 245.86233234405518,
-    "ersteller_verkauft": false,
-    "kaeufer": 129,
-    "mint": "3vn8ibcmYoqMWnJHFDtS6uiTc91xTrS2D5boKxYrpump",
-    "name": "fomo",
-    "sol": 85.00535913299998,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796598487.420677
-   },
-   {
-    "mint": "3uuegWt7XZHvfCRQdL3SxyWJgTY3t6p37nKqD76upump",
-    "spaet": true,
-    "t": 1796598610.0753777
-   },
    {
     "mint": "ALdUGPGZRUjJSJrmHThckHkqFZgzWZjSNE2wJK2tpump",
     "spaet": true,
@@ -1044,6 +1017,33 @@
     "spaet": false,
     "symbol": "Suki",
     "t": 1796601872.4937105
+   },
+   {
+    "mint": "DxuRaWAKKNzHLXUVrp39sZL9Q47NytZM1YbQTr8bpump",
+    "spaet": true,
+    "t": 1796601964.5374937
+   },
+   {
+    "dauer": 127.20310401916504,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "Af4T8KbjjQNadyiUmHJRgUTjTfT26rU5VfTTJ3PBw1uk",
+    "name": "MikuDollHangin",
+    "sol": 1.3563274599999995,
+    "spaet": false,
+    "symbol": "MDH",
+    "t": 1796601974.4920862
+   },
+   {
+    "dauer": 91.54448556900024,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "E8HVRprRUCxZgFJxXtKCwWVtg8rwxNVh1efjCUDRFjxt",
+    "name": "GTA VI Christmas Is Near",
+    "sol": 0.905488718,
+    "spaet": false,
+    "symbol": "GTAVI",
+    "t": 1796602098.9685023
    }
   ],
   "uebersicht": 1796601273.2244363
