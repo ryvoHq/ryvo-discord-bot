@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3558,
+ "laeufe": 3559,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -733,28 +733,6 @@
    1796618390.2972696
   ],
   "stunde": [
-   {
-    "dauer": 310.15249371528625,
-    "ersteller_verkauft": true,
-    "kaeufer": 230,
-    "mint": "7h43xmSXJQzfDoeTc9bcVYyBD3Dw6dFncNn1m5typump",
-    "name": "Fishy Bill",
-    "sol": 85.00489832199999,
-    "spaet": false,
-    "symbol": "FISHBILL",
-    "t": 1796614985.3039572
-   },
-   {
-    "dauer": 282.16327238082886,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "FQqmSK2XGCjg7hB4rhRa7DEKrpksA7eCWBccofcgpump",
-    "name": "premarket coyote",
-    "sol": 0.13188986800000002,
-    "spaet": false,
-    "symbol": "b4opn",
-    "t": 1796615029.2570653
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1148,6 +1126,33 @@
     "spaet": false,
     "symbol": "hoss",
     "t": 1796618298.321291
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6eTapXavMaodL3ZFNQdv4hNRrVVTncFthFsCUs85pump",
+    "name": "Satoshi Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796618423.4823163
+   },
+   {
+    "dauer": 135.5846869945526,
+    "ersteller_verkauft": false,
+    "kaeufer": 146,
+    "mint": "AepKuFdWgDtEo7zJcoDWUm8MU2JvN1fgG18D3NRzpump",
+    "name": "So Did Jesus",
+    "sol": 85.00535933699997,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1796618459.068618
+   },
+   {
+    "mint": "CyND16Ef1CofrnN6PUYYV8j6DrdLVj9DTEhr6D3cpump",
+    "spaet": true,
+    "t": 1796618505.3342004
    }
   ],
   "uebersicht": 1796616538.9875708
