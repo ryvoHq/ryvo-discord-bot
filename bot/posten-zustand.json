@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3536,
+ "laeufe": 3537,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -735,22 +735,6 @@
    1796612291.9386635
   ],
   "stunde": [
-   {
-    "mint": "W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH",
-    "spaet": true,
-    "t": 1796608873.2901113
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fy8csRWQ4W6E7mrHQSyGQp5bPccSTf5YpwMVsXkxpump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1796608875.60145
-   },
    {
     "dauer": 334.11935234069824,
     "ersteller_verkauft": true,
@@ -1027,6 +1011,28 @@
     "spaet": false,
     "symbol": "github",
     "t": 1796612229.235933
+   },
+   {
+    "dauer": 922.030912399292,
+    "ersteller_verkauft": false,
+    "kaeufer": 201,
+    "mint": "Hq879NDJvQKiEh2tth7ftuwhTeKWuiazhNoyw4Xpump",
+    "name": "Jensen Is Back",
+    "sol": 85.03837531699996,
+    "spaet": false,
+    "symbol": "JENSEN",
+    "t": 1796612382.8940256
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G7GLFbHv4sG87o2JY5AQvKbmfdsNyDtZbRF7R341pump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796612384.9379866
    }
   ],
   "uebersicht": 1796609247.1807792
@@ -1070,8 +1076,8 @@
    "zeit": 1796526229.6691988
   },
   "fvg:xyz:GOLD": {
-   "t": 1796576400000,
-   "zeit": 1796580182.6377914
+   "t": 1796608800000,
+   "zeit": 1796612590.675909
   },
   "fvg:xyz:SP500": {
    "t": 1796569200000,
@@ -1082,8 +1088,8 @@
    "zeit": 1796572882.031138
   },
   "smt:BTC:ETH": {
-   "t": 1796572800000,
-   "zeit": 1796576532.7880123
+   "t": 1796608800000,
+   "zeit": 1796612590.675909
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796605200000,
