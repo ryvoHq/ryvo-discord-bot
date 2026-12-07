@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-06",
+ "aktien_tag": "2026-12-07",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-07",
  "ebenen_krypto": "2026-12-07",
@@ -738,24 +738,14 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3768,
+ "laeufe": 3769,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796674621.2471035
+   1796674621.2471035,
+   1796677367.3199768
   ],
   "stunde": [
-   {
-    "dauer": 156.71271085739136,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "HYxi9r2o8ihEbGd8RXVymRD2x8tH6kvAiNa7UztXpump",
-    "name": "Screaming Vandal",
-    "sol": 0.9794753680000012,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1796673561.7974176
-   },
    {
     "mint": "GZ7MmDdJG6QQMBpTY84hoUQTGpn1h7LqdWKwrcxUpump",
     "spaet": true,
@@ -850,6 +840,22 @@
     "mint": "BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump",
     "spaet": true,
     "t": 1796676794.0482063
+   },
+   {
+    "dauer": 336.36507534980774,
+    "ersteller_verkauft": false,
+    "kaeufer": 269,
+    "mint": "CWMNqcyTdBQWXaanYbBkWQmmnD38nwBqeCuvB8n3NVh7",
+    "name": "NET Dollar™",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NET",
+    "t": 1796677093.6574142
+   },
+   {
+    "mint": "Cg88HgrzQXXRJSX2oJSRK2p5Zjv1vf15dB4zqwz5Rf7j",
+    "spaet": true,
+    "t": 1796677099.281528
    }
   ],
   "uebersicht": 1796674320.9082732
