@@ -738,53 +738,11 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3743,
+ "laeufe": 3744,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8t6k2x8L55EqgGMN8R9Hk7Um2Q3wq11ptameiV7gpump",
-    "spaet": true,
-    "t": 1796666488.5803099
-   },
-   {
-    "mint": "6oyg7VE49AvFBfRFyyvgv5mpg9kPRxTuP55mqgropump",
-    "spaet": true,
-    "t": 1796666505.4279022
-   },
-   {
-    "dauer": 91.98527026176453,
-    "ersteller_verkauft": true,
-    "kaeufer": 209,
-    "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
-    "name": "Pikku",
-    "sol": 23.62385366800002,
-    "spaet": false,
-    "symbol": "Pikku",
-    "t": 1796666656.1732302
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3mJBCKFgUHa8UHGt1bY388tk2yPkv53cvb5DjQp8pump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1796666657.919498
-   },
-   {
-    "mint": "GATwyGgF5SqTZfUrhGgV3F3Vu9XADNKvRKD5iXH3pump",
-    "spaet": true,
-    "t": 1796666687.2878537
-   },
-   {
-    "mint": "5ASmZWiQYgxgfkwmabfdPZBMYiV5Zso4itsNCNKCpump",
-    "spaet": true,
-    "t": 1796666698.1824436
-   },
    {
     "mint": "6tVpgXm3HdkSEKeSV5WbZMody75DtUfUqefoF77Npump",
     "spaet": true,
@@ -904,6 +862,11 @@
     "mint": "FVgiaR7UNGp1M2cHLdsCia1oDpeU3EU8SypJbSFqpump",
     "spaet": true,
     "t": 1796669752.8189688
+   },
+   {
+    "mint": "DWeLxmdSLa4CN6s5NCzdanGWapvG141vhSb7MGLcpump",
+    "spaet": true,
+    "t": 1796670374.4996912
    }
   ],
   "uebersicht": 1796666911.8786087
@@ -963,8 +926,8 @@
    "zeit": 1796612590.675909
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796644800000,
-   "zeit": 1796648605.4462814
+   "t": 1796666400000,
+   "zeit": 1796670374.6218576
   }
  },
  "status_nachricht": "1575110333385801839",
