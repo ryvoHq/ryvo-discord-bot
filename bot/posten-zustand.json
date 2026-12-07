@@ -723,66 +723,11 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3520,
+ "laeufe": 3521,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 277.1897044181824,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "6KGFarcNjfrULgLpJA4QYsk2Y82dFbEbRSo2991rpump",
-    "name": "trench life",
-    "sol": 0.9869316049999992,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1796604170.3121011
-   },
-   {
-    "dauer": 119.00089907646179,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "9wLRmm2ohPDcdC1kFzBGJeivzt9XVVidM4CfXHFZpump",
-    "name": "USDC",
-    "sol": 0.5101766779999999,
-    "spaet": false,
-    "symbol": "USDC",
-    "t": 1796604200.1553488
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-    "name": "Forever Laura",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "LAURA",
-    "t": 1796604346.7540705
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Gd3Ev3CgEdjpoqmEGsPv48sQgNpdRTwEwxKA5jPpump",
-    "name": "United States Oil Ventures",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796604358.7672179
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "xPT1WLkBZKj6pfyt8donEh41v8JzzqgruvDXgicpump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796604414.1148381
-   },
    {
     "dauer": 28.333940744400024,
     "ersteller_verkauft": false,
@@ -1004,6 +949,26 @@
     "spaet": false,
     "symbol": "$MFRG",
     "t": 1796607492.5022535
+   },
+   {
+    "mint": "EroLyPvJCvRxodYB1mPZtc277XPGEudGXJ2oJrUhpump",
+    "spaet": true,
+    "t": 1796607793.1865642
+   },
+   {
+    "mint": "H9FCzYD9UByKy42x976v3GWiaZWikhgeZWXLjDUXpump",
+    "spaet": true,
+    "t": 1796607850.05845
+   },
+   {
+    "mint": "9f4HiJmNYhYWaSAsXia6btFyDDP3fjgPs4MShCKSpump",
+    "spaet": true,
+    "t": 1796607935.3778124
+   },
+   {
+    "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
+    "spaet": true,
+    "t": 1796607965.1282709
    }
   ],
   "uebersicht": 1796605604.1240146
