@@ -716,7 +716,7 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3507,
+ "laeufe": 3508,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -724,28 +724,6 @@
    1796602529.496535
   ],
   "stunde": [
-   {
-    "dauer": 149.51328468322754,
-    "ersteller_verkauft": false,
-    "kaeufer": 594,
-    "mint": "EsL5Pr3ESL9jZztTWXbwjFpzizttwCWDiia6huTjpump",
-    "name": "Baby Hippo",
-    "sol": 79.46179328900004,
-    "spaet": false,
-    "symbol": "LULU",
-    "t": 1796600777.9861932
-   },
-   {
-    "dauer": 322.1746473312378,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "ChNDfcx1JUjkDDNeDKYcsaJ6DrVxqrk2JUkvsASnpump",
-    "name": "Trending",
-    "sol": 0.0729364610000004,
-    "spaet": false,
-    "symbol": "TREND",
-    "t": 1796600839.290102
-   },
    {
     "dauer": 240.48522090911865,
     "ersteller_verkauft": true,
@@ -1138,6 +1116,50 @@
     "spaet": false,
     "symbol": "USDC",
     "t": 1796604200.1553488
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+    "name": "Forever Laura",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LAURA",
+    "t": 1796604346.7540705
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Gd3Ev3CgEdjpoqmEGsPv48sQgNpdRTwEwxKA5jPpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796604358.7672179
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "xPT1WLkBZKj6pfyt8donEh41v8JzzqgruvDXgicpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796604414.1148381
+   },
+   {
+    "dauer": 28.333940744400024,
+    "ersteller_verkauft": false,
+    "kaeufer": 200,
+    "mint": "6vUw5SMFvCsXWB59C8u9jREDqptV435XLjnFFkJpump",
+    "name": "Just A Lil Pump",
+    "sol": 85.00535960300003,
+    "spaet": false,
+    "symbol": "LILPUMP",
+    "t": 1796604502.864716
    }
   ],
   "uebersicht": 1796601273.2244363
