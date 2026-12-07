@@ -738,7 +738,7 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3691,
+ "laeufe": 3692,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -748,17 +748,6 @@
    1796655463.2765832
   ],
   "stunde": [
-   {
-    "dauer": 380.5489773750305,
-    "ersteller_verkauft": true,
-    "kaeufer": 379,
-    "mint": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
-    "name": "PAW AND ORDER",
-    "sol": 80.55346561500001,
-    "spaet": false,
-    "symbol": "PAWORDER",
-    "t": 1796652091.380091
-   },
    {
     "dauer": 887.7924783229828,
     "ersteller_verkauft": false,
@@ -938,6 +927,16 @@
     "spaet": false,
     "symbol": "Ollie",
     "t": 1796655353.066862
+   },
+   {
+    "mint": "6RaEvzxd6cat5G7KK8NGDhk7Yzcc3aaK2vNp6ttwpump",
+    "spaet": true,
+    "t": 1796655553.7594533
+   },
+   {
+    "mint": "bEX7T7zWDzWjc6hMdUpph4kAmXMerHEvGZQnZ6cpump",
+    "spaet": true,
+    "t": 1796655617.1661994
    }
   ],
   "uebersicht": 1796655163.226854
