@@ -743,48 +743,17 @@
  ],
  "indizes_tag": "2026-12-07",
  "krypto_tag": "2026-12-07",
- "lab_log_tag": "2026-12-06",
+ "lab_log_tag": "2026-12-07",
  "lab_scan": "2026-12-07",
- "lab_tageslog": [
-  "Short SHIB closed, loss -1.04R",
-  "Short BONK closed, loss -1.01R",
-  "Long TSLA closed, loss -1.70R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3804,
+ "laeufe": 3805,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796684152.3439417
   ],
   "stunde": [
-   {
-    "dauer": 242.65038776397705,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "7tLt2ujGwuQTRRVG6JfZrAQQb1BZgRRdpbKQxKAzpump",
-    "name": "AINER NET sky",
-    "sol": 1.5238407910000005,
-    "spaet": false,
-    "symbol": "AIMEE",
-    "t": 1796683724.0671928
-   },
-   {
-    "mint": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
-    "spaet": true,
-    "t": 1796683810.242741
-   },
-   {
-    "dauer": 66.1150770187378,
-    "ersteller_verkauft": false,
-    "kaeufer": 406,
-    "mint": "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump",
-    "name": "washington",
-    "sol": 85.00536027199986,
-    "spaet": false,
-    "symbol": "washington",
-    "t": 1796683839.2052734
-   },
    {
     "dauer": 48.929808378219604,
     "ersteller_verkauft": false,
@@ -1016,6 +985,39 @@
     "spaet": false,
     "symbol": "$SAD",
     "t": 1796686875.009686
+   },
+   {
+    "dauer": 965.2929303646088,
+    "ersteller_verkauft": false,
+    "kaeufer": 217,
+    "mint": "47dQ6JgMYjmNzR9YL6v8jsh2FJvcca53k5mTGUEppump",
+    "name": "Bullseyes DAO",
+    "sol": 89.43940163500012,
+    "spaet": false,
+    "symbol": "◎_◎",
+    "t": 1796687274.2883902
+   },
+   {
+    "dauer": 7.499074459075928,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796687296.4298158
+   },
+   {
+    "dauer": 112.35817122459412,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5V21MqiGmpWprukryaVDiPAH5PRBKLn9wXpqCsKdpump",
+    "name": "makemerich",
+    "sol": 1.659793919999999,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796687442.1086402
    }
   ],
   "uebersicht": 1796686002.592548
