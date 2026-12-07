@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3526,
+ "laeufe": 3527,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -733,28 +733,6 @@
    1796609247.1807792
   ],
   "stunde": [
-   {
-    "dauer": 596.069244146347,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "9y45gPT4cyCKCeg5kCDevvdMq9KrBNu8XrP1sdbvpump",
-    "name": "Ice Bitcoin ",
-    "sol": 0.5120535740000004,
-    "spaet": false,
-    "symbol": "ICEBTC",
-    "t": 1796606087.5701487
-   },
-   {
-    "dauer": 134.7282681465149,
-    "ersteller_verkauft": false,
-    "kaeufer": 153,
-    "mint": "CdtvLrCU1T4Yia8gZffrPvdAFFuF3xhqtQUpXQEjpump",
-    "name": "So Did Jesus",
-    "sol": 85.00535931399989,
-    "spaet": false,
-    "symbol": "Jesus",
-    "t": 1796606145.5433888
-   },
    {
     "dauer": 291.59260606765747,
     "ersteller_verkauft": false,
@@ -1014,6 +992,33 @@
     "spaet": false,
     "symbol": "BITCOINER",
     "t": 1796609540.7710195
+   },
+   {
+    "dauer": 263.97926354408264,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "Eyk1sA5spTecnTkY92Vdo4QxwgNdSDuyJ8BLKdvZpump",
+    "name": "AURACOIN",
+    "sol": 0.08610428399999998,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796609659.9780066
+   },
+   {
+    "dauer": 359.0356206893921,
+    "ersteller_verkauft": true,
+    "kaeufer": 137,
+    "mint": "44CMskLRK9mgpTfcMZMuVNVcvMgoGdxRoPRz82Dfpump",
+    "name": "Satoshi Fake News",
+    "sol": 85.00535925999993,
+    "spaet": false,
+    "symbol": "Satoshi",
+    "t": 1796609716.9490104
+   },
+   {
+    "mint": "2t53TsymrxPbCS4YhUoePmJ5M28opeZQbraxB6hypump",
+    "spaet": true,
+    "t": 1796609811.9581478
    }
   ],
   "uebersicht": 1796609247.1807792
