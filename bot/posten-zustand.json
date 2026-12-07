@@ -725,7 +725,7 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3532,
+ "laeufe": 3533,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -734,17 +734,6 @@
    1796610446.6833491
   ],
   "stunde": [
-   {
-    "dauer": 259.38499784469604,
-    "ersteller_verkauft": true,
-    "kaeufer": 51,
-    "mint": "D1e3LVHf6G4YbVysLQK2UrwtJUunJdLuw8xuHW8Jpump",
-    "name": "🐸 Moon Frog",
-    "sol": 0.20213970699999897,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1796607492.5022535
-   },
    {
     "mint": "EroLyPvJCvRxodYB1mPZtc277XPGEudGXJ2oJrUhpump",
     "spaet": true,
@@ -998,6 +987,28 @@
     "mint": "SghT7p86NwKzjd3RwmaSzQsxBydTvdvQU9mjqdHETCH",
     "spaet": true,
     "t": 1796610584.5380008
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ej8DUXugodN2MboGhN6VgFAapAxbf6V2VGLSJRtYpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796611177.0380824
+   },
+   {
+    "dauer": 408.6891129016876,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Hms1wxytWs1YPDJ8NUqseUUggF8DMo5M5hXT9Rkspump",
+    "name": "BOOB5",
+    "sol": 0.6723851279999999,
+    "spaet": false,
+    "symbol": "github",
+    "t": 1796611312.8119326
    }
   ],
   "uebersicht": 1796609247.1807792
