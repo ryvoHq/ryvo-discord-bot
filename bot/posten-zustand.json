@@ -726,10 +726,12 @@
   "Short BONK closed, loss -1.01R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3594,
+ "laeufe": 3595,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796628725.861631
+  ],
   "stunde": [
    {
     "dauer": 36.63433814048767,
@@ -905,6 +907,38 @@
     "spaet": false,
     "symbol": "QTC",
     "t": 1796628224.3460698
+   },
+   {
+    "dauer": 133.35610556602478,
+    "ersteller_verkauft": false,
+    "kaeufer": 167,
+    "mint": "Bk7sKaAJVHRozayJLX6YxXkmdNHezUoTCH4kTgA7pump",
+    "name": "Blip",
+    "sol": 85.005359342,
+    "spaet": false,
+    "symbol": "Blip",
+    "t": 1796628476.8615227
+   },
+   {
+    "mint": "B24ufNsBUBZuT4ZaiuqdfF28mHA72Z99KVF11PSbpump",
+    "spaet": true,
+    "t": 1796628635.329962
+   },
+   {
+    "dauer": 1052.6030533313751,
+    "ersteller_verkauft": false,
+    "kaeufer": 317,
+    "mint": "2ZRumwPfWVmRzow8vmbirPYgY6jT5FQtAcEJHFuQUGjd",
+    "name": "Goon God",
+    "sol": 85.00536040099993,
+    "spaet": false,
+    "symbol": "GOON",
+    "t": 1796628651.1404538
+   },
+   {
+    "mint": "4gSTUNpQcMDa4NtgTnvewfCvSAxdLaRpiEZmc74ipump",
+    "spaet": true,
+    "t": 1796628717.4220502
    }
   ],
   "uebersicht": 1796628125.7801778
