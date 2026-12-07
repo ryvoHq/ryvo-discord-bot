@@ -44,10 +44,15 @@
   "stop": 388.6625,
   "ziel": 459.78499999999997,
   "grund": "Daily close 412.6 above the prior 20-day high 404.8 and above the 50-day average 379.8.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 429.5,
-  "tief": 402.93,
-  "nachricht": "1577114549860044933"
+  "tief": 372.48,
+  "nachricht": "1577114549860044933",
+  "ausgang": "stop",
+  "ausstieg": 372.48,
+  "geschlossen": "2026-12-07T11:46:58.580021+00:00",
+  "r": -1.7,
+  "lehre": "Stopped after 6 days; best point was +0.7R."
  },
  {
   "id": "2026-12-04-BTC",

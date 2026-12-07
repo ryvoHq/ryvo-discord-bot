@@ -734,30 +734,17 @@
  "lab_scan": "2026-12-07",
  "lab_tageslog": [
   "Short SHIB closed, loss -1.04R",
-  "Short BONK closed, loss -1.01R"
+  "Short BONK closed, loss -1.01R",
+  "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3649,
+ "laeufe": 3650,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796644017.2071722
+  ],
   "stunde": [
-   {
-    "mint": "6q5HRqybFWtS3p8F2t1hKPZq4VTbsuFe82FV7WEGpump",
-    "spaet": true,
-    "t": 1796640145.1584404
-   },
-   {
-    "dauer": 9.37569808959961,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HiH6qf2zTzW66WU4kAYc2vvn3WwPgWZiNyD3w2aLHbbg",
-    "name": "Bitcoiner",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITCOINER",
-    "t": 1796640347.5081742
-   },
    {
     "dauer": 289.73039388656616,
     "ersteller_verkauft": true,
@@ -838,6 +825,50 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1796643314.6390917
+   },
+   {
+    "dauer": 923.8049697875977,
+    "ersteller_verkauft": true,
+    "kaeufer": 924,
+    "mint": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+    "name": "The Artist",
+    "sol": 84.78863246599948,
+    "spaet": false,
+    "symbol": "Marcello",
+    "t": 1796643797.3435042
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ehtoVASRpb7kxvYj8JvztBXaoPj5qr8sxUvN9TFpump",
+    "name": "AOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AOF",
+    "t": 1796643813.8205273
+   },
+   {
+    "dauer": 107.87476968765259,
+    "ersteller_verkauft": true,
+    "kaeufer": 326,
+    "mint": "91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump",
+    "name": "Roe Deer GYAAAAT",
+    "sol": 85.00536006799993,
+    "spaet": false,
+    "symbol": "GYAT",
+    "t": 1796643954.4862642
+   },
+   {
+    "dauer": 265.1216449737549,
+    "ersteller_verkauft": false,
+    "kaeufer": 189,
+    "mint": "CcFZVamxvPSFJTczLAKwk5vTTsgCNTqhMhg2USM8pump",
+    "name": "FIGHT",
+    "sol": 85.00535959700008,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796643966.5187914
    }
   ],
   "uebersicht": 1796643715.6355772
@@ -864,7 +895,7 @@
   "xyz:GOLD": 1796391570.0243092,
   "xyz:NVDA": 1796605608.9442816,
   "xyz:SILVER": 1796607753.9732375,
-  "xyz:TSLA": 1796043467.0678923,
+  "xyz:TSLA": 1796644020.035401,
   "xyz:XYZ100": 1795791003.9843273
  },
  "signale": {
