@@ -725,27 +725,14 @@
   "Short SHIB closed, loss -1.04R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3524,
+ "laeufe": 3525,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796609247.1807792,
+   1796609247.1807792
+  ],
   "stunde": [
-   {
-    "dauer": 6.927403926849365,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "6e71hfGbiN48PyUYZEUofwnhoTbeoYvCs2CtMs15b7HK",
-    "name": "THE BITCOINER",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITCOINER",
-    "t": 1796605416.4393299
-   },
-   {
-    "mint": "2p7HREemhFaknyuKZVJEiKtDv7Hh1akCkp4Kb2SYpump",
-    "spaet": true,
-    "t": 1796605512.5210104
-   },
    {
     "mint": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
     "spaet": true,
@@ -972,9 +959,36 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1796608875.60145
+   },
+   {
+    "dauer": 334.11935234069824,
+    "ersteller_verkauft": true,
+    "kaeufer": 501,
+    "mint": "H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump",
+    "name": "Quantum Boobs",
+    "sol": 83.20460554699979,
+    "spaet": false,
+    "symbol": "B00B5",
+    "t": 1796609049.6461878
+   },
+   {
+    "mint": "AcyReodKVvVhvVrXs9ecHwnUKRDq3fhxqZyDVAVypump",
+    "spaet": true,
+    "t": 1796609099.5369093
+   },
+   {
+    "dauer": 229.88168215751648,
+    "ersteller_verkauft": true,
+    "kaeufer": 307,
+    "mint": "97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump",
+    "name": "Quantum Boobs",
+    "sol": 82.4457117979998,
+    "spaet": false,
+    "symbol": "0xB00B5",
+    "t": 1796609106.5414424
    }
   ],
-  "uebersicht": 1796605604.1240146
+  "uebersicht": 1796609247.1807792
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
