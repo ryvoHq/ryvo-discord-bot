@@ -95,7 +95,7 @@
   "ziel": 1064.0285714285715,
   "grund": "Daily close 1,413.7 below the prior 20-day low 1,480.2 and below the 50-day average 2,032.1.",
   "status": "offen",
-  "hoch": 1474.8,
+  "hoch": 1480.6,
   "tief": 1257.0,
   "nachricht": "1578564932457472131"
  },
@@ -159,10 +159,15 @@
   "stop": 0.0019335357142857142,
   "ziel": 0.0011399285714285712,
   "grund": "Daily close 0.0017 below the prior 20-day low 0.0019 and below the 50-day average 0.0026.",
-  "status": "offen",
-  "hoch": 0.001921,
+  "status": "zu",
+  "hoch": 0.001934,
   "tief": 0.00161,
-  "nachricht": "1578564956025262257"
+  "nachricht": "1578564956025262257",
+  "ausgang": "stop",
+  "ausstieg": 0.001934,
+  "geschlossen": "2026-12-07T04:49:52.304505+00:00",
+  "r": -1.01,
+  "lehre": "Stopped after 2 days; best point was +0.2R."
  },
  {
   "id": "2026-12-05-POPCAT",

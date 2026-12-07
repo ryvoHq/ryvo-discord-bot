@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 07.12.2026 04:44 UTC · 7 abgeschlossen · 1 Gewinner · Summe -4.20R · 10 offen
+**Stand:** 07.12.2026 04:49 UTC · 8 abgeschlossen · 1 Gewinner · Summe -5.21R · 9 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 7 | SOL | short | 2026-12-05T00:13 | 56.48 | 64.42 | 40.60 | offen | – | – |  |
 | 8 | DOGE | short | 2026-12-05T00:13 | 0.0459 | 0.0522 | 0.0335 | offen | – | – |  |
 | 9 | PEPE | short | 2026-12-05T00:13 | 0.0027 | 0.0032 | 0.0017 | zu (stop) | 0.0032 | -1.01 | Stopped after 1 days; best point was +0.2R. |
-| 10 | BONK | short | 2026-12-05T00:13 | 0.0017 | 0.0019 | 0.0011 | offen | – | – |  |
+| 10 | BONK | short | 2026-12-05T00:13 | 0.0017 | 0.0019 | 0.0011 | zu (stop) | 0.0019 | -1.01 | Stopped after 2 days; best point was +0.2R. |
 | 11 | POPCAT | short | 2026-12-05T00:13 | 0.0212 | 0.0249 | 0.0138 | offen | – | – |  |
 | 12 | FARTCOIN | short | 2026-12-05T00:13 | 0.0573 | 0.0704 | 0.0310 | offen | – | – |  |
 | 13 | PENGU | short | 2026-12-05T00:13 | 0.0033 | 0.0039 | 0.0021 | offen | – | – |  |
