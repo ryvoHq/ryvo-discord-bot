@@ -738,18 +738,13 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3752,
+ "laeufe": 3753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796670675.6997025
   ],
   "stunde": [
-   {
-    "mint": "4NWDY2895SgbaMavpsBTqT7HUhhDZdKDUuQqbYsDpump",
-    "spaet": true,
-    "t": 1796669001.253304
-   },
    {
     "mint": "GTXgF1mCw2vceYdzRAKS2ETc4y993NqmyDa6Crxwpump",
     "spaet": true,
@@ -842,6 +837,17 @@
     "spaet": false,
     "symbol": "WORTH",
     "t": 1796672361.8038266
+   },
+   {
+    "dauer": 101.63542127609253,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "6yUCGEUzcmCHFcsQuETz4ms3tun4NwcqYSjJySM3pump",
+    "name": "100x mayhem mode",
+    "sol": 1.3974648390000006,
+    "spaet": false,
+    "symbol": "100x",
+    "t": 1796672612.7768888
    }
   ],
   "uebersicht": 1796670675.6997025
