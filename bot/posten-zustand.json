@@ -738,32 +738,13 @@
   "Long TSLA closed, loss -1.70R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3744,
+ "laeufe": 3745,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796670675.6997025
+  ],
   "stunde": [
-   {
-    "mint": "6tVpgXm3HdkSEKeSV5WbZMody75DtUfUqefoF77Npump",
-    "spaet": true,
-    "t": 1796666953.7313278
-   },
-   {
-    "mint": "EcmRKMzd3HuyA4ND8nDVtYQuQXUHcGpwwW2y1o3pump",
-    "spaet": true,
-    "t": 1796666996.5097995
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7ydEGFVw6HPRU6MteaHAroexy88dX3AUWDwdue8spump",
-    "name": "United Bitcoin Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796667005.2322183
-   },
    {
     "mint": "9NePco4xoGxDWZRnDooApypBdqrwzZW4zE1QwJaxpump",
     "spaet": true,
@@ -867,9 +848,30 @@
     "mint": "DWeLxmdSLa4CN6s5NCzdanGWapvG141vhSb7MGLcpump",
     "spaet": true,
     "t": 1796670374.4996912
+   },
+   {
+    "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
+    "spaet": true,
+    "t": 1796670442.4552321
+   },
+   {
+    "dauer": 1071.6518211364746,
+    "ersteller_verkauft": true,
+    "kaeufer": 588,
+    "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
+    "name": "QKey",
+    "sol": 79.57016224199965,
+    "spaet": false,
+    "symbol": "QKey",
+    "t": 1796670507.0610714
+   },
+   {
+    "mint": "GAZkzLDViRSMWbAKqaoqwahQy1JHjTLYmSDNmE3Spump",
+    "spaet": true,
+    "t": 1796670628.405647
    }
   ],
-  "uebersicht": 1796666911.8786087
+  "uebersicht": 1796670675.6997025
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
