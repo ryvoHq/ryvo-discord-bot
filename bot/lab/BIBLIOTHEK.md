@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 07.12.2026 04:09 UTC · 7 abgeschlossen · 1 Gewinner · Summe -4.20R · 10 offen
+**Stand:** 07.12.2026 04:14 UTC · 7 abgeschlossen · 1 Gewinner · Summe -4.20R · 10 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
