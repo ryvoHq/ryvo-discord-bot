@@ -747,24 +747,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3851,
+ "laeufe": 3852,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796699479.6843452
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CMLiUbEi2CRejHX1vY9PBbD3SThKRghheCGNDm8pump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796696615.1442857
-   },
    {
     "dauer": 50.936606645584106,
     "ersteller_verkauft": false,
@@ -998,6 +987,11 @@
     "mint": "2F8hjHVbB6XQGMA18DwHutzE3gRLzaP1ykkcFGUypump",
     "spaet": true,
     "t": 1796700051.3335707
+   },
+   {
+    "mint": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+    "spaet": true,
+    "t": 1796700305.5189
    }
   ],
   "uebersicht": 1796697680.8125803
