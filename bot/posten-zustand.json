@@ -762,7 +762,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3950,
+ "laeufe": 3951,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -770,50 +770,6 @@
    1796761732.9125788
   ],
   "stunde": [
-   {
-    "dauer": 541.1961777210236,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "78xqbjLPvJd8jQ3Vfy2ijoJgPttMwG5Dpc1tD8dEpump",
-    "name": "21 Million Secrets",
-    "sol": 85.00535910899997,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796758197.2817616
-   },
-   {
-    "dauer": 1346.5988833904266,
-    "ersteller_verkauft": true,
-    "kaeufer": 216,
-    "mint": "E1YxwuP3DiTEbiMRBhR8N2VBtM6D8RJ2Hg4Ecc2ypump",
-    "name": "Frank Miller Legacy",
-    "sol": 87.34315865299995,
-    "spaet": false,
-    "symbol": "R.I.P FRANK",
-    "t": 1796758251.0621648
-   },
-   {
-    "dauer": 1050.5876848697662,
-    "ersteller_verkauft": true,
-    "kaeufer": 153,
-    "mint": "ETHBLCdszhEVerqFhrTwn5cGxrzDvQeh5ye4vUt1pump",
-    "name": "Elon Gives Back",
-    "sol": 82.19348270200004,
-    "spaet": false,
-    "symbol": "ELON CARES",
-    "t": 1796758418.9620066
-   },
-   {
-    "dauer": 1618.4145150184631,
-    "ersteller_verkauft": false,
-    "kaeufer": 68,
-    "mint": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
-    "name": "Seekia",
-    "sol": 83.41787436500005,
-    "spaet": false,
-    "symbol": "SEEKIA",
-    "t": 1796758420.7498891
-   },
    {
     "dauer": 325.9556393623352,
     "ersteller_verkauft": true,
@@ -1079,6 +1035,21 @@
     "spaet": false,
     "symbol": "moshc0re",
     "t": 1796761587.5152447
+   },
+   {
+    "mint": "4mAvKD6iqwPbSMkbzPpt6q1BMwr8R3BBhJpYm1pSpump",
+    "spaet": true,
+    "t": 1796761820.1146204
+   },
+   {
+    "mint": "4FJV4q91bVKACenUUV8rTdm4fh5WRWd1DyRs9M9FzRS7",
+    "spaet": true,
+    "t": 1796761958.18315
+   },
+   {
+    "mint": "9cALtkyZjeNydfUEv6SFsqGaChFJzeia8Y15g5hZpump",
+    "spaet": true,
+    "t": 1796762021.2572231
    }
   ],
   "uebersicht": 1796758975.4799912
