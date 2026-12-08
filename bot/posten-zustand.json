@@ -760,10 +760,12 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3900,
+ "laeufe": 3901,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796748009.5941985
+  ],
   "stunde": [
    {
     "mint": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
@@ -1072,6 +1074,33 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1796747678.8593585
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3BsQf7iguEQKr4jdC7X5xZ1Vde1oRimPyoHA2dNRpump",
+    "name": "Etchy",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ETCHY",
+    "t": 1796747799.0359435
+   },
+   {
+    "mint": "D8nWcqir2A4YgZrs8uc5PabRzGBvXH7DT2iM1fo6pump",
+    "spaet": true,
+    "t": 1796747866.450353
+   },
+   {
+    "dauer": 230.04578161239624,
+    "ersteller_verkauft": true,
+    "kaeufer": 250,
+    "mint": "Cpj5YdYxv76CDtGa2qogPgNaVNfLkAt1joA85Khpump",
+    "name": "Welp Boy",
+    "sol": 91.83255840700002,
+    "spaet": false,
+    "symbol": "WELPBOY",
+    "t": 1796747934.960867
    }
   ],
   "uebersicht": 1796747362.7515862
