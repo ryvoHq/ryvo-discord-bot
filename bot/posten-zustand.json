@@ -747,16 +747,11 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3811,
+ "laeufe": 3812,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "AVsrtQ8rfZ5o5YdzF2XetuRfStgFSqMZ1oGpvB9vpump",
-    "spaet": true,
-    "t": 1796685600.6187775
-   },
    {
     "dauer": 261.04138255119324,
     "ersteller_verkauft": true,
@@ -988,6 +983,28 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1796688505.2242024
+   },
+   {
+    "dauer": 62.17284846305847,
+    "ersteller_verkauft": true,
+    "kaeufer": 437,
+    "mint": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+    "name": "The Caller",
+    "sol": 63.630714010999675,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1796689082.1043134
+   },
+   {
+    "dauer": 2.838198184967041,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CEUy8yRHaXp3gXYTvWYoZ3f4r9ahMYLk2A1XQdEE7rQJ",
+    "name": "npc",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "npc",
+    "t": 1796689111.45092
    }
   ],
   "uebersicht": 1796686002.592548
