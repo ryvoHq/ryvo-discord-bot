@@ -184,10 +184,15 @@
   "stop": 0.024939357142857145,
   "ziel": 0.013826285714285713,
   "grund": "Daily close 0.0219 below the prior 20-day low 0.0229 and below the 50-day average 0.0347.",
-  "status": "offen",
-  "hoch": 0.024892,
+  "status": "zu",
+  "hoch": 0.025005,
   "tief": 0.02018,
-  "nachricht": "1578564961893089301"
+  "nachricht": "1578564961893089301",
+  "ausgang": "stop",
+  "ausstieg": 0.025005,
+  "geschlossen": "2026-12-08T18:12:00.577752+00:00",
+  "r": -1.02,
+  "lehre": "Stopped after 4 days; best point was +0.3R."
  },
  {
   "id": "2026-12-05-FARTCOIN",
