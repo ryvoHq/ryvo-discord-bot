@@ -760,34 +760,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3905,
+ "laeufe": 3906,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796748009.5941985
   ],
   "stunde": [
-   {
-    "dauer": 1211.2749886512756,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "LY7YuKr2m14qnLpKTa3fFzrCfmvtkPVFJ8DVPezpump",
-    "name": "FrostPup",
-    "sol": -0.32686659299999987,
-    "spaet": false,
-    "symbol": "FPUP",
-    "t": 1796745620.6418345
-   },
-   {
-    "mint": "5TjMEzdd8RZhdA2UnGGkqbp9Qf47kGkjaRzMtCFyNza3",
-    "spaet": true,
-    "t": 1796745719.7856991
-   },
-   {
-    "mint": "8hmzzVwiPkh5iPUb8A4GoZ23aBnKW5YYjex8LDkVpump",
-    "spaet": true,
-    "t": 1796745770.3621333
-   },
    {
     "mint": "HN7hC9MZqjnXPK6SmDzgLNVSpY5AMQYLU2vLAPvzpump",
     "spaet": true,
@@ -1056,6 +1035,28 @@
     "spaet": false,
     "symbol": "QTC",
     "t": 1796749055.8649292
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump",
+    "name": "hug",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "hug",
+    "t": 1796749226.9864717
+   },
+   {
+    "dauer": 1423.22550034523,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "637BfBdNF2yvzwd2Hz3zXLHyrih1VvXK8921qU4Vpump",
+    "name": "BetOnBlack",
+    "sol": 7.145886184999997,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1796749366.1880453
    }
   ],
   "uebersicht": 1796747362.7515862
