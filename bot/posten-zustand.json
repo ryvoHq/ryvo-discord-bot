@@ -747,38 +747,11 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3841,
+ "laeufe": 3842,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump",
-    "spaet": true,
-    "t": 1796693878.0056803
-   },
-   {
-    "dauer": 107.54025650024414,
-    "ersteller_verkauft": false,
-    "kaeufer": 202,
-    "mint": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump",
-    "name": "MOGMAS",
-    "sol": 82.62197103699988,
-    "spaet": false,
-    "symbol": "MOGMAS",
-    "t": 1796693902.9858
-   },
-   {
-    "dauer": 17.50687313079834,
-    "ersteller_verkauft": true,
-    "kaeufer": 163,
-    "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-    "name": "BALLHOG",
-    "sol": 85.0053594069999,
-    "spaet": false,
-    "symbol": "ballhog",
-    "t": 1796693918.6881793
-   },
    {
     "dauer": 101.6641047000885,
     "ersteller_verkauft": true,
@@ -1020,9 +993,36 @@
     "spaet": false,
     "symbol": "Cichio",
     "t": 1796697375.7395067
+   },
+   {
+    "mint": "4Aa3ojHLMmNXgbrNEkzaDuVgNvZwG1cNdyhwonZvpump",
+    "spaet": true,
+    "t": 1796697383.3668447
+   },
+   {
+    "dauer": 88.61336922645569,
+    "ersteller_verkauft": false,
+    "kaeufer": 419,
+    "mint": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+    "name": "Sheep Intelligence",
+    "sol": 85.79071813900006,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1796697440.8506699
+   },
+   {
+    "dauer": 0.0005204677581787109,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+    "name": "MEMELESS COIN",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEMELESS",
+    "t": 1796697505.173484
    }
   ],
-  "uebersicht": 1796693388.5554945
+  "uebersicht": 1796697680.8125803
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
