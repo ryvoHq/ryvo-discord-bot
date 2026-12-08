@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-07",
+ "aktien_tag": "2026-12-08",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-08",
  "ebenen_krypto": "2026-12-08",
@@ -777,39 +777,13 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3956,
+ "laeufe": 3957,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796761732.9125788
   ],
   "stunde": [
-   {
-    "mint": "3nKZDUU7wM4EDxWsJYiU5REUWQHBb6xiLcyKp7SMWfAm",
-    "spaet": true,
-    "t": 1796759802.64024
-   },
-   {
-    "mint": "DeFyZ2SppAqiLGahmx4Cb7XZrj1w7cTezsiqwyHVpump",
-    "spaet": true,
-    "t": 1796759810.4583433
-   },
-   {
-    "dauer": 279.9971022605896,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "9nam2Z6TsLgM8caiRALESLaC9Q4AVmNFTQ4y7wivpump",
-    "name": "tespace",
-    "sol": 0.0560142730000002,
-    "spaet": false,
-    "symbol": "$tespace",
-    "t": 1796759969.1561077
-   },
-   {
-    "mint": "FKk57Kk5z5ZFN3wt9bftSqbTiecPYxXiFVhm9rT5pump",
-    "spaet": true,
-    "t": 1796759974.611706
-   },
    {
     "mint": "7aP5gS32ZTFEGadBmw3mScsStn1VQXg2ZoTiA3gppump",
     "spaet": true,
@@ -1034,6 +1008,27 @@
     "mint": "C99TvCAWzafDc1nUJfrCSLzuW1SdU4FTSJBJNabipump",
     "spaet": true,
     "t": 1796763301.8937304
+   },
+   {
+    "mint": "HDqBpzQ4Wd7bJhJrEKAGyM4qVp96NJoMHGZisbQwpump",
+    "spaet": true,
+    "t": 1796763310.2779644
+   },
+   {
+    "dauer": 152.00386238098145,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "46FZWjuqkhzfCgqyxBNdkHuBcNubh7vZUi5c5qkupump",
+    "name": "BITCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCOIN",
+    "t": 1796763573.357913
+   },
+   {
+    "mint": "5j1gvTV268CnYqe4CZbeKYHsumUjc1nqDkNzvfu7pump",
+    "spaet": true,
+    "t": 1796763602.0864563
    }
   ],
   "uebersicht": 1796762633.6579897
