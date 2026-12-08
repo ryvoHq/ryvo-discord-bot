@@ -777,25 +777,13 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3962,
+ "laeufe": 3963,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796761732.9125788,
    1796763903.7253158
   ],
   "stunde": [
-   {
-    "dauer": 2.6054201126098633,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "EXm488BYQXFeN1m26i7Hoc8cV2i3ADCcPtauXW77pump",
-    "name": "moshc0re",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "moshc0re",
-    "t": 1796761587.5152447
-   },
    {
     "mint": "4mAvKD6iqwPbSMkbzPpt6q1BMwr8R3BBhJpYm1pSpump",
     "spaet": true,
@@ -1124,6 +1112,44 @@
     "spaet": false,
     "symbol": "BITPE",
     "t": 1796765017.7864478
+   },
+   {
+    "dauer": 397.74289202690125,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "4GYy4fAcMd5FAAS4HjKHp3oxvoYFZrT5kMnikw1xpump",
+    "name": "JUMP COIN",
+    "sol": 0.12215658100000018,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1796765143.6580563
+   },
+   {
+    "mint": "GWW8oPDfXhzBk7osfmAVeigVvv4B2e7ZmMpSmhKEpump",
+    "spaet": true,
+    "t": 1796765268.3302171
+   },
+   {
+    "dauer": 136.5080976486206,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "2vN1hLNktM4Wmo3JptPrYwGhZoW8YRAZXYq8e8vvpump",
+    "name": "DUCKY",
+    "sol": 0.19750881299999995,
+    "spaet": false,
+    "symbol": "YCK",
+    "t": 1796765388.7741694
+   },
+   {
+    "dauer": 225.94807624816895,
+    "ersteller_verkauft": true,
+    "kaeufer": 177,
+    "mint": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+    "name": "Aztec",
+    "sol": 84.90659399899997,
+    "spaet": false,
+    "symbol": "Aztec",
+    "t": 1796765395.6994596
    }
   ],
   "uebersicht": 1796762633.6579897
