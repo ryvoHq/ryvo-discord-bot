@@ -747,22 +747,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3818,
+ "laeufe": 3819,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796691288.808966
+  ],
   "stunde": [
-   {
-    "dauer": 112.35817122459412,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "5V21MqiGmpWprukryaVDiPAH5PRBKLn9wXpqCsKdpump",
-    "name": "makemerich",
-    "sol": 1.659793919999999,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1796687442.1086402
-   },
    {
     "mint": "6tyr9VNojJyYJd2h8XbZJQqQTWBttkarXHgzvDU7pump",
     "spaet": true,
@@ -977,6 +968,61 @@
     "spaet": false,
     "symbol": "Ax",
     "t": 1796690880.7402894
+   },
+   {
+    "dauer": 358.673348903656,
+    "ersteller_verkauft": false,
+    "kaeufer": 72,
+    "mint": "7hgUTrhCMHQAcXJXPyffkWzcvzpATfbVxcQzraYTpump",
+    "name": "Axolotl",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AXOLOTL",
+    "t": 1796691082.7436688
+   },
+   {
+    "dauer": 289.76398158073425,
+    "ersteller_verkauft": true,
+    "kaeufer": 550,
+    "mint": "Dru4XGRiNuAfgDCtE8mCadiyfjUqq2V3a9vDEWijpump",
+    "name": "The Grindoor",
+    "sol": 69.82769533999983,
+    "spaet": false,
+    "symbol": "CUPSEY",
+    "t": 1796691113.0609655
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7xBHwvXGFHgtUzdaHfV21vYiD9rd6Lsqsk1WH8JDpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796691133.3707054
+   },
+   {
+    "dauer": 80.2122642993927,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "3XMcnzi98Cz1f4FdUjyb8E7NEwwBvUZNgM7JHKBHpump",
+    "name": "otl",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "otl",
+    "t": 1796691200.9530892
+   },
+   {
+    "dauer": 212.66785645484924,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "9SdEECgxPmS2ACVco53hLxoe7iqRpUxPg3pp6b3Bpump",
+    "name": "makemerich",
+    "sol": 0.41972996800000006,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796691215.9996428
    }
   ],
   "uebersicht": 1796689651.6086354
