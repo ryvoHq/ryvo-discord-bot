@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3972,
+ "laeufe": 3973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -786,22 +786,6 @@
    1796767856.1846888
   ],
   "stunde": [
-   {
-    "dauer": 93.29878044128418,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "3y9c51SDmcwpCR2B1AWyKvSMfBpj4UT49BJBaxE6pump",
-    "name": "purple Santa",
-    "sol": 0.437712889,
-    "spaet": false,
-    "symbol": "PSA",
-    "t": 1796764285.444672
-   },
-   {
-    "mint": "7EajiKtsNvPeHCYt9AcdWT9X4kKDdCqQ8P4aX9wBpump",
-    "spaet": true,
-    "t": 1796764444.289102
-   },
    {
     "dauer": 552.9783275127411,
     "ersteller_verkauft": true,
@@ -1287,6 +1271,33 @@
     "mint": "FTiKMVopfo2aChoTHTV5Qv7vrSPH4umKvNW4WEqvW5ME",
     "spaet": true,
     "t": 1796767775.618466
+   },
+   {
+    "dauer": 348.1861803531647,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "CTgdRCuqeZBVuwEgtLWj4Nz4wk8YA8UM71vbfASupump",
+    "name": "DICE",
+    "sol": 0.5526568690000008,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1796767863.3174078
+   },
+   {
+    "dauer": 46.57096219062805,
+    "ersteller_verkauft": true,
+    "kaeufer": 162,
+    "mint": "CV1aBF7D6xj31JYMYg6j572yAzsKFjQwVjadLi3Zpump",
+    "name": "The Stoic Trader",
+    "sol": 84.71202637199995,
+    "spaet": false,
+    "symbol": "STOIC",
+    "t": 1796767887.8909223
+   },
+   {
+    "mint": "6UiR4eiFRK2KPW6DYmwcw2nxCtxqcwbb4NwjwPqSqUvc",
+    "spaet": true,
+    "t": 1796768086.8889093
    }
   ],
   "uebersicht": 1796766656.3855312
