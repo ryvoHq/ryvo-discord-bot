@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3869,
+ "laeufe": 3870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -769,16 +769,6 @@
    1796738907.506442
   ],
   "stunde": [
-   {
-    "mint": "CE5dG9iD6hvegw197UdLd2ZUcKzEur3Ytkdj9tLtpump",
-    "spaet": true,
-    "t": 1796735318.604672
-   },
-   {
-    "mint": "BV9HqJsfcHpQYqqf7rAmMBfo7jkP25C7uAkEeSgFpump",
-    "spaet": true,
-    "t": 1796735410.9581149
-   },
    {
     "dauer": 344.792489528656,
     "ersteller_verkauft": false,
@@ -926,6 +916,17 @@
     "spaet": false,
     "symbol": "Shitcoin",
     "t": 1796738635.2270312
+   },
+   {
+    "dauer": 39.59193253517151,
+    "ersteller_verkauft": false,
+    "kaeufer": 147,
+    "mint": "FoMxKcKnbGigkqHYN1uxGhpLK1XcuYJmXahGwExaQGPP",
+    "name": "Robcoin",
+    "sol": 85.03498909299985,
+    "spaet": false,
+    "symbol": "RBC",
+    "t": 1796739020.4262998
    }
   ],
   "uebersicht": 1796736157.9396005
