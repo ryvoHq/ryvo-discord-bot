@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3890,
+ "laeufe": 3891,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -768,22 +768,6 @@
    1796743544.4761033
   ],
   "stunde": [
-   {
-    "dauer": 58.2013475894928,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "53Ap38sBdykxjYnHDn77ZarYbpnGgGVDHSoMwbwFpump",
-    "name": "fun",
-    "sol": 1.173483739,
-    "spaet": false,
-    "symbol": "fun",
-    "t": 1796741463.7512898
-   },
-   {
-    "mint": "6eqwP75VSQBphDD61H6gPu9afTcaUSQywTWq9Pgppump",
-    "spaet": true,
-    "t": 1796741629.8976388
-   },
    {
     "mint": "4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump",
     "spaet": true,
@@ -1095,6 +1079,38 @@
     "mint": "AadXNSQjRMaSXLtr8je5HptySYg8nM9jc2fsHDBKpump",
     "spaet": true,
     "t": 1796744872.037874
+   },
+   {
+    "mint": "6d9Lf9scJFwW3QfSj9jR7d5kV1VjEVpH1m3KFCQkpump",
+    "spaet": true,
+    "t": 1796745018.7913973
+   },
+   {
+    "dauer": 0.0007195472717285156,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "8VFwVqq8Log4u8VDianiMUYcc6pon3ULxNAjNstpump",
+    "name": "Fred",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Fred",
+    "t": 1796745166.5959814
+   },
+   {
+    "dauer": 233.82998299598694,
+    "ersteller_verkauft": true,
+    "kaeufer": 221,
+    "mint": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+    "name": "Jackpot Cat",
+    "sol": 84.05586533599998,
+    "spaet": false,
+    "symbol": "JACKPOTCAT",
+    "t": 1796745168.5090508
+   },
+   {
+    "mint": "8WwRKyeyDUNk1mbtmpL9CuW9a9S5SRjnMTfuX55ipump",
+    "spaet": true,
+    "t": 1796745205.793749
    }
   ],
   "uebersicht": 1796743544.4761033
