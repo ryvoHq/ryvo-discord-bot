@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3961,
+ "laeufe": 3962,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,28 +785,6 @@
    1796763903.7253158
   ],
   "stunde": [
-   {
-    "dauer": 319.17275738716125,
-    "ersteller_verkauft": true,
-    "kaeufer": 137,
-    "mint": "73KHciMvaTEvEtF6h3jFzxj5zMRh2eX4sGUJ7KhHpump",
-    "name": "MrBeast",
-    "sol": 85.00535914299999,
-    "spaet": false,
-    "symbol": "MrBeast",
-    "t": 1796761207.4261973
-   },
-   {
-    "dauer": 1098.713989019394,
-    "ersteller_verkauft": true,
-    "kaeufer": 433,
-    "mint": "93MkfL61eAqQ1ZqpaDKdNWZkc9xZRBeuBRoP4FgYpump",
-    "name": "Billy The Bass",
-    "sol": 88.25252730000007,
-    "spaet": false,
-    "symbol": "BILLY",
-    "t": 1796761477.6217246
-   },
    {
     "dauer": 2.6054201126098633,
     "ersteller_verkauft": false,
@@ -1130,6 +1108,22 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1796764753.4214525
+   },
+   {
+    "mint": "6xGHn52u5NDnKrrujHoDPewd9XghLq8ftF1vsv2Npump",
+    "spaet": true,
+    "t": 1796764949.0153022
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1796765017.7864478
    }
   ],
   "uebersicht": 1796762633.6579897
