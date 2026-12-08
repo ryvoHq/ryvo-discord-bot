@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3958,
+ "laeufe": 3959,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,39 +785,6 @@
    1796763903.7253158
   ],
   "stunde": [
-   {
-    "dauer": 7.227242946624756,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
-    "name": "SPURDO",
-    "sol": 85.00535929300005,
-    "spaet": false,
-    "symbol": "SPURDO",
-    "t": 1796760416.0870552
-   },
-   {
-    "dauer": 583.3672752380371,
-    "ersteller_verkauft": false,
-    "kaeufer": 160,
-    "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
-    "name": "Starknet",
-    "sol": 84.88593787399999,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796760425.1183045
-   },
-   {
-    "dauer": 204.72660660743713,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "64QRBR4H9EKLmRRFreuJTqMAyi36uafnSjMVvSR5pump",
-    "name": "The Chosen",
-    "sol": -0.017072086999999854,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1796760526.1401062
-   },
    {
     "dauer": 185.62806797027588,
     "ersteller_verkauft": true,
@@ -1058,6 +1025,44 @@
     "spaet": false,
     "symbol": "Quantmaxxing",
     "t": 1796763846.4982874
+   },
+   {
+    "mint": "AMp8jfBW5pMyYSe3ya5TbkcjeBtkcKS1rzK889Mupump",
+    "spaet": true,
+    "t": 1796763933.8054562
+   },
+   {
+    "dauer": 603.6720454692841,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "EA8q9Hjc7BiAAqoYWgmutiuFqJiCa16adt1dfEdRpump",
+    "name": "Weird Cat",
+    "sol": 0.23917362699999986,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1796764070.695181
+   },
+   {
+    "dauer": 458.093008518219,
+    "ersteller_verkauft": true,
+    "kaeufer": 133,
+    "mint": "7Y6cm4heQmfe2rEqzBpBpfQ3NRp9qwy1PcHvvbAgpump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.35270829499996,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796764118.6819148
+   },
+   {
+    "dauer": 280.78717947006226,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "AnAQP9zuFCZrxgPpZavrLcRp19PLQb5RWPTCfzsepump",
+    "name": "MoonGoat",
+    "sol": 0.9135505150000001,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1796764175.909322
    }
   ],
   "uebersicht": 1796762633.6579897
