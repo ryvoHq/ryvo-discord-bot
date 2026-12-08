@@ -762,7 +762,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3952,
+ "laeufe": 3953,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -770,39 +770,6 @@
    1796761732.9125788
   ],
   "stunde": [
-   {
-    "dauer": 325.9556393623352,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "42dotpiC55hg5SiQv31bmqgfvsS34wA9jYY4Jp4gpump",
-    "name": "allahu Akbar",
-    "sol": 0.07328578800000016,
-    "spaet": false,
-    "symbol": "amin",
-    "t": 1796758775.1547534
-   },
-   {
-    "dauer": 119.94518089294434,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "BvjvLpKpSJ8dHGYHdkiUK7wQHkHnDb3AuQPARD4Bpump",
-    "name": "purple Santa",
-    "sol": 0.08281644099999975,
-    "spaet": false,
-    "symbol": "PRSA",
-    "t": 1796758787.7774768
-   },
-   {
-    "dauer": 210.9851038455963,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "7fMAaRnZorLyptDZsWMQkrxncVfZcwyiUEM9BiDDpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796758869.5550663
-   },
    {
     "dauer": 72.89840841293335,
     "ersteller_verkauft": false,
@@ -1077,9 +1044,19 @@
     "mint": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
     "spaet": true,
     "t": 1796762127.0189974
+   },
+   {
+    "mint": "BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump",
+    "spaet": true,
+    "t": 1796762395.4995759
+   },
+   {
+    "mint": "6vi63H1cvDf9uNtSL91vCEA6es5HJbMCi8qySJkVpump",
+    "spaet": true,
+    "t": 1796762411.773054
    }
   ],
-  "uebersicht": 1796758975.4799912
+  "uebersicht": 1796762633.6579897
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
