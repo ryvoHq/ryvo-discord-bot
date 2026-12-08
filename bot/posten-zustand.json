@@ -762,29 +762,15 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3936,
+ "laeufe": 3937,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796755313.520546
+   1796755313.520546,
+   1796758075.0988922,
+   1796758075.0988922
   ],
   "stunde": [
-   {
-    "dauer": 365.59037828445435,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "Bp4puzLAgj9V7zacrtHG2Yd2tKHhFQ82BR16BDH8pump",
-    "name": "EVILcoin",
-    "sol": 13.343401172999977,
-    "spaet": false,
-    "symbol": "EVIL",
-    "t": 1796754329.5000386
-   },
-   {
-    "mint": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
-    "spaet": true,
-    "t": 1796754391.1443367
-   },
    {
     "mint": "E4XpmeGC3W8tYHsMnctNzXtTKxrE2wUvs9F4svWjpump",
     "spaet": true,
@@ -983,6 +969,39 @@
     "spaet": false,
     "symbol": "SOLANA",
     "t": 1796757739.0284045
+   },
+   {
+    "dauer": 239.70012974739075,
+    "ersteller_verkauft": true,
+    "kaeufer": 582,
+    "mint": "EZMThqq3XJvwjhZSYWUQyvKSwQk8TQaWMpgJvkeKpump",
+    "name": "cepsey",
+    "sol": 84.05945783399986,
+    "spaet": false,
+    "symbol": "cepsey",
+    "t": 1796757922.1055331
+   },
+   {
+    "dauer": 584.2065930366516,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "tLp7EgCeqZdxQiKBJzCSUo6Jtmzenf1HzmTQkLCpump",
+    "name": "QUAIT",
+    "sol": 0.2160671909999996,
+    "spaet": false,
+    "symbol": "QT",
+    "t": 1796758014.6281874
+   },
+   {
+    "dauer": 1326.7408466339111,
+    "ersteller_verkauft": false,
+    "kaeufer": 953,
+    "mint": "BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd",
+    "name": "21 Million Secrets",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SATOSHI",
+    "t": 1796758041.511047
    }
   ],
   "uebersicht": 1796755313.520546
