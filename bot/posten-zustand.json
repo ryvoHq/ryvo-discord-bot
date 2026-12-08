@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3883,
+ "laeufe": 3884,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -768,17 +768,6 @@
    1796742944.8495557
   ],
   "stunde": [
-   {
-    "dauer": 783.5724301338196,
-    "ersteller_verkauft": true,
-    "kaeufer": 509,
-    "mint": "mDmMJCh2M68yNDHpLLKbcX8qdCfavgfmmPNQz33pump",
-    "name": "Stick Lit",
-    "sol": 84.72881614400009,
-    "spaet": false,
-    "symbol": "STICKLIT",
-    "t": 1796739625.4608982
-   },
    {
     "dauer": 29.253689527511597,
     "ersteller_verkauft": false,
@@ -978,6 +967,48 @@
     "spaet": false,
     "symbol": "José",
     "t": 1796742786.5771143
+   },
+   {
+    "mint": "9fKmkTwQWJT9L3nvzb7A3aLg3B2wNJoCsEnVkmgLpump",
+    "spaet": true,
+    "t": 1796742990.6909785
+   },
+   {
+    "mint": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+    "spaet": true,
+    "t": 1796743032.514941
+   },
+   {
+    "mint": "2Tk96KFRA1NE3gT87twhyrmjPcsPue54ZigCiNFnpump",
+    "spaet": true,
+    "t": 1796743081.6772702
+   },
+   {
+    "dauer": 0.00046825408935546875,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
+    "name": "Hoe Hoe Hoe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HOE",
+    "t": 1796743119.6207886
+   },
+   {
+    "mint": "ELqYGPwKMe72oFoMunL7ZTykGjAMBggf7r7pD5Uapump",
+    "spaet": true,
+    "t": 1796743143.926951
+   },
+   {
+    "dauer": 344.5844945907593,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "Hmbz9sKjYCQmReHSXa7CVwtvRN9BfHT6M8yEiXPopump",
+    "name": "Late Filing",
+    "sol": -0.49969021099999905,
+    "spaet": false,
+    "symbol": "LATE",
+    "t": 1796743225.45268
    }
   ],
   "uebersicht": 1796739807.4884582
