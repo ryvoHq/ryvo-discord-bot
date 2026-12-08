@@ -760,24 +760,14 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3882,
+ "laeufe": 3883,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796739807.4884582
+   1796739807.4884582,
+   1796742944.8495557
   ],
   "stunde": [
-   {
-    "dauer": 427.0389823913574,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "Bq7LqXRyGW29aNcSStNQRxc34b5jq3bqgqhkrtnWpump",
-    "name": "Shitcoin",
-    "sol": 0.1524007020000006,
-    "spaet": false,
-    "symbol": "Shitcoin",
-    "t": 1796739279.688329
-   },
    {
     "dauer": 783.5724301338196,
     "ersteller_verkauft": true,
@@ -928,6 +918,66 @@
     "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
     "spaet": true,
     "t": 1796742477.166515
+   },
+   {
+    "dauer": 2.660149574279785,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "D5i3vJCgLCmwjFQK28uYSmfu9vwpFag7ohD3DFr52RaY",
+    "name": "Hold",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HOLD",
+    "t": 1796742689.6141362
+   },
+   {
+    "dauer": 5.066587448120117,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5QKhJHhLfLgVYuihFFFHFMRdSxKTs2AJfcG5YjDhp5se",
+    "name": "rot",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "rot",
+    "t": 1796742712.168895
+   },
+   {
+    "mint": "F6UQm2MUzkN23y6AG7WPaeV8MxQrDx5dpaqSwQo4pump",
+    "spaet": true,
+    "t": 1796742714.5205138
+   },
+   {
+    "dauer": 2.8018784523010254,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "K3DvgcoM8VQjL1rMDL9eCjAPeqjmzQBoNLQoMpP8tBv",
+    "name": "glon",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "glon",
+    "t": 1796742738.6640556
+   },
+   {
+    "dauer": 2.591417074203491,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CfUnS7KXVYKQGKA6BM4LyQyAZFo82sVzAVXjpHvm9HyR",
+    "name": "npc",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "npc",
+    "t": 1796742767.3176386
+   },
+   {
+    "dauer": 247.4472472667694,
+    "ersteller_verkauft": false,
+    "kaeufer": 758,
+    "mint": "9ydivdHdXJ9jhGWNA6h5EScM8csuj4v8UAwAHw8ypump",
+    "name": "José Luis",
+    "sol": 84.61098677999945,
+    "spaet": false,
+    "symbol": "José",
+    "t": 1796742786.5771143
    }
   ],
   "uebersicht": 1796739807.4884582
