@@ -760,37 +760,14 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3880,
+ "laeufe": 3881,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796738607.5311353,
    1796738907.506442,
    1796739807.4884582
   ],
   "stunde": [
-   {
-    "dauer": 207.94287085533142,
-    "ersteller_verkauft": true,
-    "kaeufer": 655,
-    "mint": "FXyVjm4ZUZ23MSPAZ8fAgFwMgudSCF3aNYshJ3AUpump",
-    "name": "Dugecoin",
-    "sol": 84.81841286700008,
-    "spaet": false,
-    "symbol": "Duge",
-    "t": 1796738492.3990278
-   },
-   {
-    "dauer": 183.8905692100525,
-    "ersteller_verkauft": false,
-    "kaeufer": 662,
-    "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-    "name": "Shitcoin",
-    "sol": 82.56506401699981,
-    "spaet": false,
-    "symbol": "Shitcoin",
-    "t": 1796738635.2270312
-   },
    {
     "dauer": 39.59193253517151,
     "ersteller_verkauft": false,
@@ -926,6 +903,38 @@
     "spaet": false,
     "symbol": "PUMPMAS",
     "t": 1796742001.9933238
+   },
+   {
+    "dauer": 196.05998992919922,
+    "ersteller_verkauft": true,
+    "kaeufer": 171,
+    "mint": "Gg7UhBQNHTc31djTFccWgV4R5CDWrbs3qxSUCbBcpump",
+    "name": "Starknet",
+    "sol": 84.99947931999989,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796742090.7726681
+   },
+   {
+    "dauer": 145.57565784454346,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "6aoExEcEVPirJKzEqhLWD8h8ojHowVDCDkSDUqFupump",
+    "name": "SATOSHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SATOSHI",
+    "t": 1796742212.4777784
+   },
+   {
+    "mint": "2qk4tJYPaxzrML587G1YdS9wYuK7gGueJmjkXLXNpump",
+    "spaet": true,
+    "t": 1796742217.6008036
+   },
+   {
+    "mint": "4zFRrGTp3ygnBFGkAgU8srktXwoS5HxHvybbktrVvnRD",
+    "spaet": true,
+    "t": 1796742273.0802045
    }
   ],
   "uebersicht": 1796739807.4884582
