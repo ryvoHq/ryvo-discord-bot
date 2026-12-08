@@ -762,7 +762,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3945,
+ "laeufe": 3946,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -771,22 +771,6 @@
    1796759575.2028682
   ],
   "stunde": [
-   {
-    "dauer": 176.97896194458008,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "FRDhSw9H566mXYm9nzCvCMfmNcSJHJokzBD8Hd3Qpump",
-    "name": "CHARLOT",
-    "sol": 0.1404340609999997,
-    "spaet": false,
-    "symbol": "CHARLOT",
-    "t": 1796756779.5279796
-   },
-   {
-    "mint": "CfNJoKcQZVH7KJajdc9e8Go5KXYJXDsaGJ3xv5NFpump",
-    "spaet": true,
-    "t": 1796756846.9724455
-   },
    {
     "mint": "41S5NacGeTm7RFKR9wkMmTMUahdYihEGaLsyDKqNpump",
     "spaet": true,
@@ -1047,6 +1031,39 @@
     "mint": "7aP5gS32ZTFEGadBmw3mScsStn1VQXg2ZoTiA3gppump",
     "spaet": true,
     "t": 1796760078.3076668
+   },
+   {
+    "dauer": 7.227242946624756,
+    "ersteller_verkauft": false,
+    "kaeufer": 127,
+    "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
+    "name": "SPURDO",
+    "sol": 85.00535929300005,
+    "spaet": false,
+    "symbol": "SPURDO",
+    "t": 1796760416.0870552
+   },
+   {
+    "dauer": 583.3672752380371,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
+    "name": "Starknet",
+    "sol": 84.88593787399999,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796760425.1183045
+   },
+   {
+    "dauer": 204.72660660743713,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "64QRBR4H9EKLmRRFreuJTqMAyi36uafnSjMVvSR5pump",
+    "name": "The Chosen",
+    "sol": -0.017072086999999854,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1796760526.1401062
    }
   ],
   "uebersicht": 1796758975.4799912
