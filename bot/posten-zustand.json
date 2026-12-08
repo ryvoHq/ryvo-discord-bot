@@ -762,25 +762,15 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3926,
+ "laeufe": 3927,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796752563.8512592,
-   1796752864.113745
+   1796752864.113745,
+   1796755313.520546
   ],
   "stunde": [
-   {
-    "dauer": 117.618412733078,
-    "ersteller_verkauft": false,
-    "kaeufer": 500,
-    "mint": "eMEiRyWAcyoHS2B8R78ZPYTqTW5Fa5fam1oHhGnpump",
-    "name": "Buy And Retire",
-    "sol": 85.33789633199983,
-    "spaet": false,
-    "symbol": "42069K",
-    "t": 1796751614.0969598
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1017,9 +1007,42 @@
     "spaet": false,
     "symbol": "TESLA XMAS",
     "t": 1796754942.4801176
+   },
+   {
+    "dauer": 79.32526993751526,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "7moJubnJG5fgmLsEKqSgi8L9WrWa2hbL69zRXwt2pump",
+    "name": "JUMP COIN",
+    "sol": 16.103563423000004,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1796755047.1881196
+   },
+   {
+    "dauer": 208.24304723739624,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "FQ2UDfYHzspahUNwwLeojGiNMrtvEQ8XquQSuEVopump",
+    "name": "Savage Piranha",
+    "sol": -0.07285069600000005,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1796755171.2508833
+   },
+   {
+    "dauer": 623.7929356098175,
+    "ersteller_verkauft": false,
+    "kaeufer": 679,
+    "mint": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+    "name": "ジェジェ",
+    "sol": 91.63610426999921,
+    "spaet": false,
+    "symbol": "Jeje",
+    "t": 1796755266.1054847
    }
   ],
-  "uebersicht": 1796751663.7896912
+  "uebersicht": 1796755313.520546
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
