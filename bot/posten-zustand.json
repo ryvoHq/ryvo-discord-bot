@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3967,
+ "laeufe": 3968,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -786,17 +786,6 @@
    1796765703.6082284
   ],
   "stunde": [
-   {
-    "dauer": 140.00244545936584,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "9QVh4gLEUTHQSxD3jMY3k8wMyVmvASh56uN6nL7mpump",
-    "name": "The Chosen",
-    "sol": 0.269770593,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1796763015.8403738
-   },
    {
     "mint": "bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W",
     "spaet": true,
@@ -1214,9 +1203,53 @@
     "spaet": false,
     "symbol": "att",
     "t": 1796766261.934275
+   },
+   {
+    "dauer": 162.28727459907532,
+    "ersteller_verkauft": false,
+    "kaeufer": 434,
+    "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+    "name": "Hearing Rumors",
+    "sol": 82.8248812219998,
+    "spaet": false,
+    "symbol": "RUMORS",
+    "t": 1796766415.5950868
+   },
+   {
+    "dauer": 271.6099817752838,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "dYooXSx7h2kP28ekYeP8aD6a6si9SrqApNXFSBRpump",
+    "name": "ANUBISCAT",
+    "sol": 0.212202356999999,
+    "spaet": false,
+    "symbol": "$ANUCAT",
+    "t": 1796766467.3078651
+   },
+   {
+    "dauer": 22.136746883392334,
+    "ersteller_verkauft": false,
+    "kaeufer": 170,
+    "mint": "8i9Arz14egzMPV9r9Geodf1nwhPQDWv68BUTdNpnpump",
+    "name": "Justice for Huss Girl",
+    "sol": 85.0053594740001,
+    "spaet": false,
+    "symbol": "DAN",
+    "t": 1796766629.2320998
+   },
+   {
+    "dauer": 292.77464056015015,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "9fpWb3Z8up8czyZYXyyr7vha4kmbwmsrG4F4Bmtvpump",
+    "name": "I",
+    "sol": 1.2893038549999998,
+    "spaet": false,
+    "symbol": "I",
+    "t": 1796766634.9695466
    }
   ],
-  "uebersicht": 1796762633.6579897
+  "uebersicht": 1796766656.3855312
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
