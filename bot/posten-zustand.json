@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3879,
+ "laeufe": 3880,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -769,28 +769,6 @@
    1796739807.4884582
   ],
   "stunde": [
-   {
-    "dauer": 73.34154295921326,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "53ESeFvfqmZWtYpZLbZj71t3AsNxfpxr9Jgumsnpump",
-    "name": "Fyro",
-    "sol": 85.005359063,
-    "spaet": false,
-    "symbol": "FYRO",
-    "t": 1796738180.262051
-   },
-   {
-    "dauer": 0.00072479248046875,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Z8MXE4bhS8TDTFJ1pzJrUUJSK9Z5jKXyVyBUCNMpump",
-    "name": "Post-Quantum Meme",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PQM",
-    "t": 1796738297.912285
-   },
    {
     "dauer": 207.94287085533142,
     "ersteller_verkauft": true,
@@ -921,6 +899,33 @@
     "mint": "6eqwP75VSQBphDD61H6gPu9afTcaUSQywTWq9Pgppump",
     "spaet": true,
     "t": 1796741629.8976388
+   },
+   {
+    "mint": "4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump",
+    "spaet": true,
+    "t": 1796741892.6513355
+   },
+   {
+    "dauer": 574.7847044467926,
+    "ersteller_verkauft": true,
+    "kaeufer": 139,
+    "mint": "AMeDcGhhfxNomQbAGKwRm7zcTrAWob44S4icCi4upump",
+    "name": "fomo",
+    "sol": 84.69955417299994,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796741915.9407952
+   },
+   {
+    "dauer": 155.37690329551697,
+    "ersteller_verkauft": true,
+    "kaeufer": 88,
+    "mint": "CpJWgsQfUbczMh21LL8osBWie2ih5sC9gUGayQJcpump",
+    "name": "PUMPMAS",
+    "sol": 64.64319675800003,
+    "spaet": false,
+    "symbol": "PUMPMAS",
+    "t": 1796742001.9933238
    }
   ],
   "uebersicht": 1796739807.4884582
@@ -976,8 +981,8 @@
    "zeit": 1796652279.52311
   },
   "smt:BTC:ETH": {
-   "t": 1796608800000,
-   "zeit": 1796612590.675909
+   "t": 1796738400000,
+   "zeit": 1796742043.624552
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796666400000,
