@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3911,
+ "laeufe": 3912,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -768,27 +768,6 @@
    1796750109.57593
   ],
   "stunde": [
-   {
-    "dauer": 171.77168703079224,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "9EraTTbc5SFzjef4mdakefZwjKs1La8FWw8rxzFipump",
-    "name": "Soljack",
-    "sol": 0.12335004200000055,
-    "spaet": false,
-    "symbol": "$SLJK",
-    "t": 1796747241.9989393
-   },
-   {
-    "mint": "B18DcWn8Cakkqtyp7UiN3SMiXtgFUdEMxBNfa6Appump",
-    "spaet": true,
-    "t": 1796747347.4334311
-   },
-   {
-    "mint": "6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump",
-    "spaet": true,
-    "t": 1796747421.6750116
-   },
    {
     "mint": "DpLhNB35HSmbNWcw8sSikw8JWWJSjnCCuTq3h8g9BYhs",
     "spaet": true,
@@ -1068,6 +1047,28 @@
     "spaet": false,
     "symbol": "401k",
     "t": 1796750740.7642305
+   },
+   {
+    "dauer": 145.0830934047699,
+    "ersteller_verkauft": false,
+    "kaeufer": 130,
+    "mint": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+    "name": "Buy and retire",
+    "sol": 85.00535937199997,
+    "spaet": false,
+    "symbol": "401k",
+    "t": 1796750942.84068
+   },
+   {
+    "dauer": 64.17961001396179,
+    "ersteller_verkauft": false,
+    "kaeufer": 149,
+    "mint": "B8XorrYdsy8rSJdpt7bkHRjuVzt1ZT8jiEKUnRF2GzWb",
+    "name": "PUMPMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PUMPMAS",
+    "t": 1796751063.4424303
    }
   ],
   "uebersicht": 1796747362.7515862
