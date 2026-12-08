@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3892,
+ "laeufe": 3893,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -768,44 +768,6 @@
    1796743544.4761033
   ],
   "stunde": [
-   {
-    "dauer": 155.37690329551697,
-    "ersteller_verkauft": true,
-    "kaeufer": 88,
-    "mint": "CpJWgsQfUbczMh21LL8osBWie2ih5sC9gUGayQJcpump",
-    "name": "PUMPMAS",
-    "sol": 64.64319675800003,
-    "spaet": false,
-    "symbol": "PUMPMAS",
-    "t": 1796742001.9933238
-   },
-   {
-    "dauer": 196.05998992919922,
-    "ersteller_verkauft": true,
-    "kaeufer": 171,
-    "mint": "Gg7UhBQNHTc31djTFccWgV4R5CDWrbs3qxSUCbBcpump",
-    "name": "Starknet",
-    "sol": 84.99947931999989,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796742090.7726681
-   },
-   {
-    "dauer": 145.57565784454346,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "6aoExEcEVPirJKzEqhLWD8h8ojHowVDCDkSDUqFupump",
-    "name": "SATOSHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796742212.4777784
-   },
-   {
-    "mint": "2qk4tJYPaxzrML587G1YdS9wYuK7gGueJmjkXLXNpump",
-    "spaet": true,
-    "t": 1796742217.6008036
-   },
    {
     "mint": "4zFRrGTp3ygnBFGkAgU8srktXwoS5HxHvybbktrVvnRD",
     "spaet": true,
@@ -1116,6 +1078,38 @@
     "mint": "8Ee3wD9Pht1TMQHofHkkgjF1vNpdZ51N3qYxhuD9DHM9",
     "spaet": true,
     "t": 1796745456.7151172
+   },
+   {
+    "dauer": 14.125104427337646,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "DS8EwFNmEweAeAwg1sESJXPcsN8WbkGEK2vcw3Rhpump",
+    "name": "Pox Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "POXCAT",
+    "t": 1796745593.036889
+   },
+   {
+    "dauer": 1211.2749886512756,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "LY7YuKr2m14qnLpKTa3fFzrCfmvtkPVFJ8DVPezpump",
+    "name": "FrostPup",
+    "sol": -0.32686659299999987,
+    "spaet": false,
+    "symbol": "FPUP",
+    "t": 1796745620.6418345
+   },
+   {
+    "mint": "5TjMEzdd8RZhdA2UnGGkqbp9Qf47kGkjaRzMtCFyNza3",
+    "spaet": true,
+    "t": 1796745719.7856991
+   },
+   {
+    "mint": "8hmzzVwiPkh5iPUb8A4GoZ23aBnKW5YYjex8LDkVpump",
+    "spaet": true,
+    "t": 1796745770.3621333
    }
   ],
   "uebersicht": 1796743544.4761033
@@ -1147,16 +1141,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796659200000,
-   "zeit": 1796662802.9343934
+   "t": 1796742000000,
+   "zeit": 1796745862.5172386
   },
   "fvg:ETH": {
-   "t": 1796641200000,
-   "zeit": 1796644964.5566847
+   "t": 1796742000000,
+   "zeit": 1796745862.5172386
   },
   "fvg:SOL": {
-   "t": 1796522400000,
-   "zeit": 1796526229.6691988
+   "t": 1796742000000,
+   "zeit": 1796745862.5172386
   },
   "fvg:xyz:GOLD": {
    "t": 1796608800000,
