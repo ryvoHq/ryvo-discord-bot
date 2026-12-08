@@ -747,72 +747,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3819,
+ "laeufe": 3820,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796691288.808966
   ],
   "stunde": [
-   {
-    "mint": "6tyr9VNojJyYJd2h8XbZJQqQTWBttkarXHgzvDU7pump",
-    "spaet": true,
-    "t": 1796687745.0008202
-   },
-   {
-    "dauer": 150.24402284622192,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "Ak3MZBjtU3fVEo1aLxbUf213XXBtyt2WdTjzfmr4pump",
-    "name": "makemerich",
-    "sol": 2.301871608,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1796687745.952942
-   },
-   {
-    "mint": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
-    "spaet": true,
-    "t": 1796687766.2757668
-   },
-   {
-    "dauer": 1.3277487754821777,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3zU3EkcmdrEuubSMUZetbF3gfWJ9R4GrVEECtxivhDjF",
-    "name": "dog",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "dog",
-    "t": 1796687879.427882
-   },
-   {
-    "dauer": 1.2420496940612793,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DPNVS557t24NkgDBmBwiXRJaENoK1udZsNizVp8weCnT",
-    "name": "cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "cat",
-    "t": 1796687898.0518425
-   },
-   {
-    "mint": "3bHdzRNZr1cKmsBeQq92hPh8ui2abN5ayWtGGvcLpump",
-    "spaet": true,
-    "t": 1796687914.2274482
-   },
-   {
-    "dauer": 129.82822918891907,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "6ySL4E7LTTWkzC2KpMhaKiYgjsnaNVjmQEw2p6Kepump",
-    "name": "chair",
-    "sol": 0.6368231580000001,
-    "spaet": false,
-    "symbol": "ch",
-    "t": 1796687943.4905744
-   },
    {
     "mint": "8tDiwK5rsXS6M2KxdPUhUeFJ52uvCmZkoTEXpjE8pD8L",
     "spaet": true,
@@ -1023,6 +964,33 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1796691215.9996428
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+    "name": "SpaceX Squirrel",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Squirrel",
+    "t": 1796691313.1030974
+   },
+   {
+    "mint": "2r2HxNgKguYZoqnqoGRCpNEpxxG4bHoZMM8q3V3kpump",
+    "spaet": true,
+    "t": 1796691330.4898095
+   },
+   {
+    "dauer": 39.93836855888367,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "C6rBC1AtcBACzcuKQguTRFMEVVToxEFCFvqEKWL2pump",
+    "name": "DERPCAT",
+    "sol": 21.734446317000003,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796691499.2494032
    }
   ],
   "uebersicht": 1796689651.6086354
