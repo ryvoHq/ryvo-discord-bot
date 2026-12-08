@@ -762,7 +762,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3937,
+ "laeufe": 3938,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -771,11 +771,6 @@
    1796758075.0988922
   ],
   "stunde": [
-   {
-    "mint": "E4XpmeGC3W8tYHsMnctNzXtTKxrE2wUvs9F4svWjpump",
-    "spaet": true,
-    "t": 1796754627.2868826
-   },
    {
     "mint": "GoVUzvLNMChLmgQvJybh9RHvQ4a8WApBuUmDmPmTpump",
     "spaet": true,
@@ -1002,6 +997,33 @@
     "spaet": false,
     "symbol": "SATOSHI",
     "t": 1796758041.511047
+   },
+   {
+    "mint": "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA",
+    "spaet": true,
+    "t": 1796758123.085894
+   },
+   {
+    "dauer": 541.1961777210236,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "78xqbjLPvJd8jQ3Vfy2ijoJgPttMwG5Dpc1tD8dEpump",
+    "name": "21 Million Secrets",
+    "sol": 85.00535910899997,
+    "spaet": false,
+    "symbol": "SATOSHI",
+    "t": 1796758197.2817616
+   },
+   {
+    "dauer": 1346.5988833904266,
+    "ersteller_verkauft": true,
+    "kaeufer": 216,
+    "mint": "E1YxwuP3DiTEbiMRBhR8N2VBtM6D8RJ2Hg4Ecc2ypump",
+    "name": "Frank Miller Legacy",
+    "sol": 87.34315865299995,
+    "spaet": false,
+    "symbol": "R.I.P FRANK",
+    "t": 1796758251.0621648
    }
   ],
   "uebersicht": 1796755313.520546
