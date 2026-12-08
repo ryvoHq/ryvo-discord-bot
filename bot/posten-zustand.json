@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3985,
+ "laeufe": 3986,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -787,16 +787,6 @@
    1796771512.7464418
   ],
   "stunde": [
-   {
-    "mint": "6UiR4eiFRK2KPW6DYmwcw2nxCtxqcwbb4NwjwPqSqUvc",
-    "spaet": true,
-    "t": 1796768086.8889093
-   },
-   {
-    "mint": "3hDvW3ENT4JUErPXwa7BySX6c69ZJ7iFBirbznN72CYz",
-    "spaet": true,
-    "t": 1796768185.1632001
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1164,6 +1154,55 @@
     "spaet": false,
     "symbol": "$MILLER",
     "t": 1796771484.5388875
+   },
+   {
+    "dauer": 129.42283725738525,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "5APRjqonV2PGmR31yTz6qUZrv1RYvF2Sc2W67355pump",
+    "name": "The American Party",
+    "sol": 85.005359098,
+    "spaet": false,
+    "symbol": "AMERICA",
+    "t": 1796771593.3429945
+   },
+   {
+    "dauer": 186.58387303352356,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "GuQASSvSEophMb3PmtHiMUs1mvRE54CoPQoHLWvxpump",
+    "name": "SUS DUCK 🦆",
+    "sol": 0.18385263700000026,
+    "spaet": false,
+    "symbol": "$SUSDUCK",
+    "t": 1796771604.2875342
+   },
+   {
+    "mint": "G52PmVX9Lm2ywfDkQEMH2d5DmcvvqyCG1UcUNL5Kpump",
+    "spaet": true,
+    "t": 1796771676.528904
+   },
+   {
+    "dauer": 496.6632649898529,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "2A3yUfZnR78wCywDwpCstruyUFVmZivoNPnWBwTJpump",
+    "name": "Buy the rumor sell the news",
+    "sol": 0.09096115299999981,
+    "spaet": false,
+    "symbol": "RUMOR",
+    "t": 1796771733.571098
+   },
+   {
+    "dauer": 469.427693605423,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "7ZVsqVC4pdj98RkiFR4ByZnQVRxyjG8obBF5A8z8pump",
+    "name": "pika pika ",
+    "sol": 0.004943588000000068,
+    "spaet": false,
+    "symbol": "pikachu",
+    "t": 1796771753.8567834
    }
   ],
   "uebersicht": 1796770312.5573387
