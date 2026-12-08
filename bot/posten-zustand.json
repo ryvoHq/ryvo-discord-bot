@@ -777,7 +777,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3968,
+ "laeufe": 3969,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -786,32 +786,6 @@
    1796765703.6082284
   ],
   "stunde": [
-   {
-    "mint": "bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W",
-    "spaet": true,
-    "t": 1796763117.0452309
-   },
-   {
-    "dauer": 92.45198559761047,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "J1PH8xsJ4PNmkNfEnd7unGppP3vUagpSmZowxprkpump",
-    "name": "monke",
-    "sol": 0.25043371899999944,
-    "spaet": false,
-    "symbol": "monke",
-    "t": 1796763217.1267674
-   },
-   {
-    "mint": "C99TvCAWzafDc1nUJfrCSLzuW1SdU4FTSJBJNabipump",
-    "spaet": true,
-    "t": 1796763301.8937304
-   },
-   {
-    "mint": "HDqBpzQ4Wd7bJhJrEKAGyM4qVp96NJoMHGZisbQwpump",
-    "spaet": true,
-    "t": 1796763310.2779644
-   },
    {
     "dauer": 152.00386238098145,
     "ersteller_verkauft": true,
@@ -1247,6 +1221,39 @@
     "spaet": false,
     "symbol": "I",
     "t": 1796766634.9695466
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+    "name": "Universal Epic Income",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "UEI",
+    "t": 1796766739.4455287
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump",
+    "name": "Cepsey",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Cepsey",
+    "t": 1796766857.1338158
+   },
+   {
+    "dauer": 136.58421802520752,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "J9iEVJuJAN3DapZLnoisuJPKgVVTGgSkvWu3YL5Vpump",
+    "name": "MoonGoat",
+    "sol": 0.11396264900000003,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1796766945.2302678
    }
   ],
   "uebersicht": 1796766656.3855312
