@@ -762,47 +762,13 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3930,
+ "laeufe": 3931,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796752864.113745,
    1796755313.520546
   ],
   "stunde": [
-   {
-    "dauer": 689.1395571231842,
-    "ersteller_verkauft": true,
-    "kaeufer": 698,
-    "mint": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
-    "name": "Snack Patrol",
-    "sol": 81.66915157599982,
-    "spaet": false,
-    "symbol": "SNACKK9",
-    "t": 1796752677.1226957
-   },
-   {
-    "dauer": 829.5035383701324,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "3WizXvDYGXjPddH69po6m86QqRCW9B3duUYEQqwNpump",
-    "name": "Screaming Vandal",
-    "sol": 0.29648907400000124,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1796752754.616622
-   },
-   {
-    "dauer": 0.0005371570587158203,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
-    "name": "Shitcat",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SHITCAT",
-    "t": 1796752755.1658783
-   },
    {
     "dauer": 217.3684482574463,
     "ersteller_verkauft": false,
@@ -1016,6 +982,33 @@
     "spaet": false,
     "symbol": "MAMA",
     "t": 1796756191.3468926
+   },
+   {
+    "dauer": 198.259929895401,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "HneqrYFXm1jptJcvVX8kEjnuVM8DTrDA5FgdL5s9pump",
+    "name": "Doomed Rocket",
+    "sol": 24.348454765000007,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1796756359.203586
+   },
+   {
+    "mint": "CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit",
+    "spaet": true,
+    "t": 1796756395.4925685
+   },
+   {
+    "dauer": 77.85724639892578,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "84E8cBva96MbDMmZCFeCoatAUWniKEf1nAyJCw7Hpump",
+    "name": "GainBro",
+    "sol": 0.674143768,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1796756454.6525452
    }
   ],
   "uebersicht": 1796755313.520546
