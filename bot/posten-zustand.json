@@ -777,47 +777,15 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3981,
+ "laeufe": 3982,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796767856.1846888,
-   1796770312.5573387
+   1796770312.5573387,
+   1796770612.453484
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
-    "name": "Universal Epic Income",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "UEI",
-    "t": 1796766739.4455287
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump",
-    "name": "Cepsey",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Cepsey",
-    "t": 1796766857.1338158
-   },
-   {
-    "dauer": 136.58421802520752,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "J9iEVJuJAN3DapZLnoisuJPKgVVTGgSkvWu3YL5Vpump",
-    "name": "MoonGoat",
-    "sol": 0.11396264900000003,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1796766945.2302678
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1229,6 +1197,33 @@
     "mint": "Ex7EbpMmwQr6Zir9P7pjXkBET6SJvytrWLbkicAHpump",
     "spaet": true,
     "t": 1796770266.0614233
+   },
+   {
+    "mint": "GRx5KZZE6DNR1mBJAWcVXSpEu7EWcFX3u525SUd5pump",
+    "spaet": true,
+    "t": 1796770408.3448942
+   },
+   {
+    "dauer": 192.3093991279602,
+    "ersteller_verkauft": false,
+    "kaeufer": 757,
+    "mint": "A6bUhaWAxaq2Sv2e1wPSf6VXqN5hxhZ4LLMtGBXBpump",
+    "name": "Paper Hands",
+    "sol": 84.90758303900002,
+    "spaet": false,
+    "symbol": "SODL",
+    "t": 1796770454.8284624
+   },
+   {
+    "dauer": 64.57572793960571,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "7KUZehPr5gZE5DPfnq6gQCZ92c2AmPybfSpgaCG3pump",
+    "name": "CaptainPussPuss",
+    "sol": 0.1765689079999998,
+    "spaet": false,
+    "symbol": "PussPuss",
+    "t": 1796770542.4547033
    }
   ],
   "uebersicht": 1796770312.5573387
