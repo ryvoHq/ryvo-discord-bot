@@ -760,7 +760,7 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3919,
+ "laeufe": 3920,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -769,39 +769,6 @@
    1796752864.113745
   ],
   "stunde": [
-   {
-    "dauer": 44.99606943130493,
-    "ersteller_verkauft": false,
-    "kaeufer": 323,
-    "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-    "name": "SHIPORDIE",
-    "sol": 84.03865253399995,
-    "spaet": false,
-    "symbol": "SHIPORDIE",
-    "t": 1796749598.8219259
-   },
-   {
-    "dauer": 152.10598254203796,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
-    "name": "FreakHouse",
-    "sol": 4.8833321849999995,
-    "spaet": false,
-    "symbol": "FHC",
-    "t": 1796749833.2386842
-   },
-   {
-    "dauer": 1697.9228582382202,
-    "ersteller_verkauft": true,
-    "kaeufer": 478,
-    "mint": "AefCmTJjNNxC5vABu3H3Q8NttRNMFNRuTMDeb9bCWKGE",
-    "name": "Olive",
-    "sol": 102.56079938199998,
-    "spaet": false,
-    "symbol": "Olive",
-    "t": 1796749837.1965349
-   },
    {
     "dauer": 418.9801504611969,
     "ersteller_verkauft": false,
@@ -1084,6 +1051,27 @@
     "spaet": false,
     "symbol": "Poppy",
     "t": 1796753124.5783908
+   },
+   {
+    "mint": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+    "spaet": true,
+    "t": 1796753272.6927047
+   },
+   {
+    "mint": "Fi7CKU86PSdr4HjMLRP4KBbftxct3pTSVYGTr6Umpump",
+    "spaet": true,
+    "t": 1796753401.389221
+   },
+   {
+    "dauer": 40.64331364631653,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "6BtL3fXL1c9ujiaKxzYauaZ932HTyaL91qGE7YTVpump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 1.4018109810000001,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1796753423.6440177
    }
   ],
   "uebersicht": 1796751663.7896912
