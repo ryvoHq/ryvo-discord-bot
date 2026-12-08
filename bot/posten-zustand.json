@@ -760,26 +760,16 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3871,
+ "laeufe": 3872,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796737057.5661814,
    1796738607.5311353,
-   1796738907.506442
+   1796738907.506442,
+   1796739807.4884582
   ],
   "stunde": [
-   {
-    "dauer": 344.792489528656,
-    "ersteller_verkauft": false,
-    "kaeufer": 155,
-    "mint": "HXAMSVY2GUMudgQLGZap9DmtT1iCXJeYx5s89qQhpump",
-    "name": "Memes Into Money",
-    "sol": 84.624014524,
-    "spaet": false,
-    "symbol": "MIM",
-    "t": 1796736124.0831075
-   },
    {
     "dauer": 682.2463903427124,
     "ersteller_verkauft": true,
@@ -938,9 +928,31 @@
     "spaet": false,
     "symbol": "Shitcoin",
     "t": 1796739279.688329
+   },
+   {
+    "dauer": 783.5724301338196,
+    "ersteller_verkauft": true,
+    "kaeufer": 509,
+    "mint": "mDmMJCh2M68yNDHpLLKbcX8qdCfavgfmmPNQz33pump",
+    "name": "Stick Lit",
+    "sol": 84.72881614400009,
+    "spaet": false,
+    "symbol": "STICKLIT",
+    "t": 1796739625.4608982
+   },
+   {
+    "dauer": 29.253689527511597,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+    "name": "The 9 Lazarean Bisons",
+    "sol": 85.00535907199999,
+    "spaet": false,
+    "symbol": "BISONS",
+    "t": 1796739665.812349
    }
   ],
-  "uebersicht": 1796736157.9396005
+  "uebersicht": 1796739807.4884582
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
