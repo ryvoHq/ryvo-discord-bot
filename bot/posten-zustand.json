@@ -760,49 +760,15 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3874,
+ "laeufe": 3875,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796737057.5661814,
    1796738607.5311353,
    1796738907.506442,
    1796739807.4884582
   ],
   "stunde": [
-   {
-    "dauer": 297.9730553627014,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump",
-    "name": "Space Dog",
-    "sol": 63.796814577999974,
-    "spaet": false,
-    "symbol": "SPACEDOG",
-    "t": 1796736838.737522
-   },
-   {
-    "dauer": 443.80442547798157,
-    "ersteller_verkauft": false,
-    "kaeufer": 525,
-    "mint": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
-    "name": "GO",
-    "sol": 85.172917295,
-    "spaet": false,
-    "symbol": "GO",
-    "t": 1796736876.4069884
-   },
-   {
-    "dauer": 861.994323015213,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "CJx24g6XkQqfveYFcuWJNxxcH2VyxkdRPHK1cr4spump",
-    "name": "SAD CAT",
-    "sol": 0.15850817299999959,
-    "spaet": false,
-    "symbol": "$SAD",
-    "t": 1796737068.5346863
-   },
    {
     "mint": "6UXt4NcYcMXK9dAPCSvAuB3zsy7JQbC4iC3ncK9Jpump",
     "spaet": true,
@@ -950,6 +916,22 @@
     "spaet": false,
     "symbol": "Swooney",
     "t": 1796740052.5073922
+   },
+   {
+    "mint": "AcBvAgk45fGrqvdGwQUs78jyZxrYkLUMTnkqSbLDpump",
+    "spaet": true,
+    "t": 1796740583.8130019
+   },
+   {
+    "dauer": 443.7681953907013,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "F9AcQE6ws1YCrTV4jbdiHTW1SLAXGtaTMT1DX7XNpump",
+    "name": "RF3 COIN",
+    "sol": 85.00535919199997,
+    "spaet": false,
+    "symbol": "RF3",
+    "t": 1796740672.0877671
    }
   ],
   "uebersicht": 1796739807.4884582
