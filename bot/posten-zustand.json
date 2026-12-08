@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-08",
  "ebenen_krypto": "2026-12-08",
  "ebenen_trad": "2026-12-08",
- "ezb_tag": "2026-12-07",
+ "ezb_tag": "2026-12-08",
  "gesehen": [
   "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-so-holen-sich-bitcoin-anleger-verluste-zurueck/100179901.html",
   "https://www.koreatimes.co.kr/business/tech-science/20261208/calls-growing-for-korea-to-spur-transition-to-post-quantum-cryptography",
@@ -760,25 +760,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3881,
+ "laeufe": 3882,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796738907.506442,
    1796739807.4884582
   ],
   "stunde": [
-   {
-    "dauer": 39.59193253517151,
-    "ersteller_verkauft": false,
-    "kaeufer": 147,
-    "mint": "FoMxKcKnbGigkqHYN1uxGhpLK1XcuYJmXahGwExaQGPP",
-    "name": "Robcoin",
-    "sol": 85.03498909299985,
-    "spaet": false,
-    "symbol": "RBC",
-    "t": 1796739020.4262998
-   },
    {
     "dauer": 427.0389823913574,
     "ersteller_verkauft": false,
@@ -935,6 +923,11 @@
     "mint": "4zFRrGTp3ygnBFGkAgU8srktXwoS5HxHvybbktrVvnRD",
     "spaet": true,
     "t": 1796742273.0802045
+   },
+   {
+    "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+    "spaet": true,
+    "t": 1796742477.166515
    }
   ],
   "uebersicht": 1796739807.4884582
