@@ -760,18 +760,14 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3916,
+ "laeufe": 3917,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796750109.57593
+   1796750109.57593,
+   1796752563.8512592
   ],
   "stunde": [
-   {
-    "mint": "GqK5dKJaVeU3zUV2T42UyEvMYMGUCiSatBJSJvn4pump",
-    "spaet": true,
-    "t": 1796748914.450081
-   },
    {
     "dauer": 197.58144402503967,
     "ersteller_verkauft": false,
@@ -1021,6 +1017,39 @@
     "spaet": false,
     "symbol": "NOTHING",
     "t": 1796752193.1637673
+   },
+   {
+    "dauer": 429.9451787471771,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4V8ajnnHqRitjy1KBxtevXSXdBBHVCEZCpbXoACHpump",
+    "name": "Screaming Vandal",
+    "sol": 2.0398216860000002,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796752430.8990862
+   },
+   {
+    "dauer": 762.5757253170013,
+    "ersteller_verkauft": true,
+    "kaeufer": 430,
+    "mint": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+    "name": "Mymo",
+    "sol": 85.05860246000005,
+    "spaet": false,
+    "symbol": "Mymo",
+    "t": 1796752478.882703
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump",
+    "name": "Shitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "STC",
+    "t": 1796752535.408878
    }
   ],
   "uebersicht": 1796751663.7896912
