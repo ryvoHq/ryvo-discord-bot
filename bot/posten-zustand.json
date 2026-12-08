@@ -760,36 +760,15 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3917,
+ "laeufe": 3918,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796750109.57593,
-   1796752563.8512592
+   1796752563.8512592,
+   1796752864.113745
   ],
   "stunde": [
-   {
-    "dauer": 197.58144402503967,
-    "ersteller_verkauft": false,
-    "kaeufer": 178,
-    "mint": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
-    "name": "Quantus",
-    "sol": 80.65558501100007,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796749055.8649292
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump",
-    "name": "hug",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "hug",
-    "t": 1796749226.9864717
-   },
    {
     "dauer": 1423.22550034523,
     "ersteller_verkauft": true,
@@ -1050,6 +1029,39 @@
     "spaet": false,
     "symbol": "STC",
     "t": 1796752535.408878
+   },
+   {
+    "dauer": 689.1395571231842,
+    "ersteller_verkauft": true,
+    "kaeufer": 698,
+    "mint": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+    "name": "Snack Patrol",
+    "sol": 81.66915157599982,
+    "spaet": false,
+    "symbol": "SNACKK9",
+    "t": 1796752677.1226957
+   },
+   {
+    "dauer": 829.5035383701324,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "3WizXvDYGXjPddH69po6m86QqRCW9B3duUYEQqwNpump",
+    "name": "Screaming Vandal",
+    "sol": 0.29648907400000124,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796752754.616622
+   },
+   {
+    "dauer": 0.0005371570587158203,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
+    "name": "Shitcat",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SHITCAT",
+    "t": 1796752755.1658783
    }
   ],
   "uebersicht": 1796751663.7896912
