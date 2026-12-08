@@ -762,7 +762,7 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3928,
+ "laeufe": 3929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -771,17 +771,6 @@
    1796755313.520546
   ],
   "stunde": [
-   {
-    "dauer": 0.0004792213439941406,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
-    "name": "Buy and Do Nothing",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "NOTHING",
-    "t": 1796752193.1637673
-   },
    {
     "dauer": 429.9451787471771,
     "ersteller_verkauft": false,
@@ -1018,6 +1007,38 @@
     "spaet": false,
     "symbol": "Jeje",
     "t": 1796755266.1054847
+   },
+   {
+    "dauer": 126.94561672210693,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "6mWdi6rdgt2wm4agJo5vWbdpDkUoSMGV6haytruUpump",
+    "name": "Hat",
+    "sol": 0.40394101399999993,
+    "spaet": false,
+    "symbol": "doginhat",
+    "t": 1796755743.9532447
+   },
+   {
+    "mint": "Riq9RfkkjdVPWtH9nW7nfcJ7B7KURT5QZco7p49Re74",
+    "spaet": true,
+    "t": 1796755782.9517016
+   },
+   {
+    "dauer": 328.5669786930084,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "HhgNHeiGbgS8qnRJWaj5XpiJYnNxNcQ2FZ3vGdzrpump",
+    "name": "allahu Akbar",
+    "sol": 0.23328032800000006,
+    "spaet": false,
+    "symbol": "amin",
+    "t": 1796755783.419487
+   },
+   {
+    "mint": "B5jQcziLHvjCMktxQnwwvS6XPy7wGUwUiSBGjmVaP3nG",
+    "spaet": true,
+    "t": 1796755818.2261708
    }
   ],
   "uebersicht": 1796755313.520546
