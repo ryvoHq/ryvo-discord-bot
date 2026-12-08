@@ -760,29 +760,14 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3907,
+ "laeufe": 3908,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796748009.5941985
+   1796748009.5941985,
+   1796750109.57593
   ],
   "stunde": [
-   {
-    "dauer": 58.91269874572754,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
-    "name": "mumble",
-    "sol": 85.00535935799994,
-    "spaet": false,
-    "symbol": "mumble",
-    "t": 1796746305.347104
-   },
-   {
-    "mint": "53MCLPJhQ58ABoJNDmYSewWtqpgEQKMG1mWYjPmapump",
-    "spaet": true,
-    "t": 1796746482.9145234
-   },
    {
     "dauer": 608.127822637558,
     "ersteller_verkauft": true,
@@ -1036,6 +1021,66 @@
     "spaet": false,
     "symbol": "SHIPORDIE",
     "t": 1796749598.8219259
+   },
+   {
+    "dauer": 152.10598254203796,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
+    "name": "FreakHouse",
+    "sol": 4.8833321849999995,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1796749833.2386842
+   },
+   {
+    "dauer": 1697.9228582382202,
+    "ersteller_verkauft": true,
+    "kaeufer": 478,
+    "mint": "AefCmTJjNNxC5vABu3H3Q8NttRNMFNRuTMDeb9bCWKGE",
+    "name": "Olive",
+    "sol": 102.56079938199998,
+    "spaet": false,
+    "symbol": "Olive",
+    "t": 1796749837.1965349
+   },
+   {
+    "dauer": 418.9801504611969,
+    "ersteller_verkauft": false,
+    "kaeufer": 164,
+    "mint": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
+    "name": "Satoshi Inu",
+    "sol": 81.97287789799995,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796749869.3439386
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kb4ggx2xnizAefhu3YRgJMShaEs1gYpARsfaQ6Upump",
+    "name": "World Energy Crisis",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WEC",
+    "t": 1796749995.5436492
+   },
+   {
+    "dauer": 1618.17773270607,
+    "ersteller_verkauft": false,
+    "kaeufer": 158,
+    "mint": "C4Vdc1QLvXRhLhe8bgKKCXcx3UKzN1TnPQjwZL3TB1GW",
+    "name": "AI Agent Army",
+    "sol": 13.484994369999997,
+    "spaet": false,
+    "symbol": "AGENT",
+    "t": 1796750007.9821198
+   },
+   {
+    "mint": "FXDADohFPmxEy9aWgQHgEwGRRGXW1prGmYUoUqt6pump",
+    "spaet": true,
+    "t": 1796750027.3919876
    }
   ],
   "uebersicht": 1796747362.7515862
