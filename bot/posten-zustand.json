@@ -760,51 +760,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3914,
+ "laeufe": 3915,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796750109.57593
   ],
   "stunde": [
-   {
-    "dauer": 381.021360874176,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "5vX4ZtgsiCaZ2G844HBQ4mbbbeaN8Rnk74E8F8cnpump",
-    "name": "monkey",
-    "sol": 0.31407784,
-    "spaet": false,
-    "symbol": "MON",
-    "t": 1796748077.7132125
-   },
-   {
-    "dauer": 86.28041362762451,
-    "ersteller_verkauft": false,
-    "kaeufer": 121,
-    "mint": "GFdVYJLdJRaWwLYTnYhwFG3sjpsKUXPqch3esf7Zpump",
-    "name": "AI Stonk",
-    "sol": 91.45503672700002,
-    "spaet": false,
-    "symbol": "AIStonk",
-    "t": 1796748097.9726148
-   },
-   {
-    "mint": "GHmcqgFdh2KEQ1ZGoS7LB4QnKEw32hsAH2gMLr2ypump",
-    "spaet": true,
-    "t": 1796748128.1971645
-   },
-   {
-    "dauer": 110.5319664478302,
-    "ersteller_verkauft": false,
-    "kaeufer": 437,
-    "mint": "C22Vxj3MRxMMgyTddHEWcwHMybEUQHwc1sWZgBzTSSFb",
-    "name": "Olive",
-    "sol": 94.02429556599999,
-    "spaet": false,
-    "symbol": "Olive",
-    "t": 1796748255.340235
-   },
    {
     "mint": "9UaXufwyPYtJbs7SETNijyzeB587ohMUzD9a7LZLpump",
     "spaet": true,
@@ -1047,6 +1009,28 @@
     "spaet": false,
     "symbol": "42069K",
     "t": 1796751614.0969598
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qUfQhnHWiX5e9PJZzyKEkMesnaqWrvnhAcbcQQHpump",
+    "name": "GORF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GORF",
+    "t": 1796751808.5796938
+   },
+   {
+    "dauer": 228.4071364402771,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "5tbNKLs9nmXdfWjxRLLMmoBiWri4CGKgT3jyimq2pump",
+    "name": "FixedFloat Is Jewish",
+    "sol": 0.3899744400000001,
+    "spaet": false,
+    "symbol": "FFIJ",
+    "t": 1796751889.3454
    }
   ],
   "uebersicht": 1796751663.7896912
