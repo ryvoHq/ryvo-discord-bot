@@ -747,33 +747,11 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3812,
+ "laeufe": 3813,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 261.04138255119324,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "DvH4nj6aiEe97KoePGKfpv7YYfP7giAnNDxxBZjepump",
-    "name": "Gucci Rick",
-    "sol": 0.2894897130000001,
-    "spaet": false,
-    "symbol": "RICK",
-    "t": 1796685874.4892418
-   },
-   {
-    "dauer": 1234.4729356765747,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "4oHaXmZ5F3ewsrGSeeT5UvF8xSdGJ4jofFpeDvNZpump",
-    "name": "Nalacoin",
-    "sol": 0.0594551779999996,
-    "spaet": false,
-    "symbol": "NALA",
-    "t": 1796685949.5344515
-   },
    {
     "dauer": 217.28413033485413,
     "ersteller_verkauft": true,
@@ -1005,9 +983,25 @@
     "spaet": false,
     "symbol": "npc",
     "t": 1796689111.45092
+   },
+   {
+    "dauer": 412.7710015773773,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "2xPj95wHHDuDcbWugTi3PAC7y3HobHgtXp5Xko8Lpump",
+    "name": "Screaming Vandal",
+    "sol": 0.23978951600000042,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796689353.170966
+   },
+   {
+    "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+    "spaet": true,
+    "t": 1796689580.8059213
    }
   ],
-  "uebersicht": 1796686002.592548
+  "uebersicht": 1796689651.6086354
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
