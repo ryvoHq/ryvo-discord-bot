@@ -777,35 +777,13 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3978,
+ "laeufe": 3979,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796767856.1846888
   ],
   "stunde": [
-   {
-    "dauer": 11.047214269638062,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
-    "name": "Clownflare",
-    "sol": 85.00535907100002,
-    "spaet": false,
-    "symbol": "Clownflare",
-    "t": 1796765838.8411374
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
-    "name": "Santa Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1796766104.5155973
-   },
    {
     "mint": "7jdWGUSddUCA2HicmcZmHXLGyQX2VasXoiqCnaTgpump",
     "spaet": true,
@@ -1214,6 +1192,22 @@
     "spaet": false,
     "symbol": "$LOAD",
     "t": 1796769250.5408845
+   },
+   {
+    "dauer": 99.40059804916382,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BjJ6CyAj53E4vuZQdJbqp3bUwg8X1vbdgnhQqWGHpump",
+    "name": "CaptainPussPuss",
+    "sol": 0.17874205900000012,
+    "spaet": false,
+    "symbol": "PussPuss",
+    "t": 1796769439.469453
+   },
+   {
+    "mint": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+    "spaet": true,
+    "t": 1796769495.740667
    }
   ],
   "uebersicht": 1796766656.3855312
