@@ -760,34 +760,13 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3915,
+ "laeufe": 3916,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796750109.57593
   ],
   "stunde": [
-   {
-    "mint": "9UaXufwyPYtJbs7SETNijyzeB587ohMUzD9a7LZLpump",
-    "spaet": true,
-    "t": 1796748384.0101655
-   },
-   {
-    "mint": "8ebM8FDfWQ5CYVBvMX6R5GQcoNhQcnZc7nR4KkE4pump",
-    "spaet": true,
-    "t": 1796748541.9891984
-   },
-   {
-    "dauer": 105.21402978897095,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "3J3k5uqdhpsxQWvHZducLV2hbwEg4EhEh44Q3hUUpump",
-    "name": "MoonGoat",
-    "sol": 0.2854047130000001,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1796748632.5817668
-   },
    {
     "mint": "GqK5dKJaVeU3zUV2T42UyEvMYMGUCiSatBJSJvn4pump",
     "spaet": true,
@@ -1031,6 +1010,17 @@
     "spaet": false,
     "symbol": "FFIJ",
     "t": 1796751889.3454
+   },
+   {
+    "dauer": 0.0004792213439941406,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+    "name": "Buy and Do Nothing",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "NOTHING",
+    "t": 1796752193.1637673
    }
   ],
   "uebersicht": 1796751663.7896912
