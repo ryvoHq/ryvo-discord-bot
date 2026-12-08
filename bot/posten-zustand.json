@@ -760,10 +760,12 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3861,
+ "laeufe": 3862,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796737057.5661814
+  ],
   "stunde": [
    {
     "mint": "As4ai6Rfy8LfY6ecZA9tpTpUtbhyYNaNF1SfQBgkphwh",
@@ -817,6 +819,28 @@
     "spaet": false,
     "symbol": "QTC",
     "t": 1796736550.7798383
+   },
+   {
+    "dauer": 297.9730553627014,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump",
+    "name": "Space Dog",
+    "sol": 63.796814577999974,
+    "spaet": false,
+    "symbol": "SPACEDOG",
+    "t": 1796736838.737522
+   },
+   {
+    "dauer": 443.80442547798157,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+    "name": "GO",
+    "sol": 85.172917295,
+    "spaet": false,
+    "symbol": "GO",
+    "t": 1796736876.4069884
    }
   ],
   "uebersicht": 1796736157.9396005
