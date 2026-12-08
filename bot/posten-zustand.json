@@ -777,18 +777,14 @@
   "Short POPCAT closed, loss -1.02R"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 3957,
+ "laeufe": 3958,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796761732.9125788
+   1796761732.9125788,
+   1796763903.7253158
   ],
   "stunde": [
-   {
-    "mint": "7aP5gS32ZTFEGadBmw3mScsStn1VQXg2ZoTiA3gppump",
-    "spaet": true,
-    "t": 1796760078.3076668
-   },
    {
     "dauer": 7.227242946624756,
     "ersteller_verkauft": false,
@@ -1029,6 +1025,39 @@
     "mint": "5j1gvTV268CnYqe4CZbeKYHsumUjc1nqDkNzvfu7pump",
     "spaet": true,
     "t": 1796763602.0864563
+   },
+   {
+    "dauer": 120.4189863204956,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "C7tstBJjHhe3kqCB2LNHmGdRRADoJqhzwAEbVpNrpump",
+    "name": "KAPPA",
+    "sol": 0.5664781539999998,
+    "spaet": false,
+    "symbol": "KAPPA",
+    "t": 1796763727.111951
+   },
+   {
+    "dauer": 0.0012400150299072266,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+    "name": "Buy and Retire",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "401k",
+    "t": 1796763839.882276
+   },
+   {
+    "dauer": 256.41353487968445,
+    "ersteller_verkauft": false,
+    "kaeufer": 1030,
+    "mint": "GfnSm9qtopCCSQUwBtJiV7atZzVkW47n1FpYe6TKpump",
+    "name": "Quantmaxxing",
+    "sol": 82.60696283399962,
+    "spaet": false,
+    "symbol": "Quantmaxxing",
+    "t": 1796763846.4982874
    }
   ],
   "uebersicht": 1796762633.6579897
