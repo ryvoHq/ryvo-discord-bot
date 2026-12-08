@@ -760,19 +760,15 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3868,
+ "laeufe": 3869,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796737057.5661814,
-   1796738607.5311353
+   1796738607.5311353,
+   1796738907.506442
   ],
   "stunde": [
-   {
-    "mint": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
-    "spaet": true,
-    "t": 1796735078.2531867
-   },
    {
     "mint": "CE5dG9iD6hvegw197UdLd2ZUcKzEur3Ytkdj9tLtpump",
     "spaet": true,
@@ -919,6 +915,17 @@
     "spaet": false,
     "symbol": "Duge",
     "t": 1796738492.3990278
+   },
+   {
+    "dauer": 183.8905692100525,
+    "ersteller_verkauft": false,
+    "kaeufer": 662,
+    "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
+    "name": "Shitcoin",
+    "sol": 82.56506401699981,
+    "spaet": false,
+    "symbol": "Shitcoin",
+    "t": 1796738635.2270312
    }
   ],
   "uebersicht": 1796736157.9396005
