@@ -787,23 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4223,
+ "laeufe": 4224,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796835840.743858
+   1796835840.743858,
+   1796838282.5466568
   ],
   "stunde": [
-   {
-    "mint": "DeKcvE7xuqrWWHMQAJGMMxnj2q8QBZSgWtxfakcgpump",
-    "spaet": true,
-    "t": 1796834515.9861093
-   },
-   {
-    "mint": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
-    "spaet": true,
-    "t": 1796834640.300132
-   },
    {
     "mint": "41UtrPUNdDqFhMFs7Apis3XHZLY2anEQyEf5FF5qpump",
     "spaet": true,
@@ -1109,6 +1100,33 @@
     "spaet": false,
     "symbol": "TYRION",
     "t": 1796837921.9198527
+   },
+   {
+    "dauer": 400.890118598938,
+    "ersteller_verkauft": true,
+    "kaeufer": 352,
+    "mint": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+    "name": "9:58 Cat",
+    "sol": 88.16159556599996,
+    "spaet": false,
+    "symbol": "958CAT",
+    "t": 1796838178.701027
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump",
+    "name": "Sad Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SadCat",
+    "t": 1796838191.161262
+   },
+   {
+    "mint": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+    "spaet": true,
+    "t": 1796838246.8232622
    }
   ],
   "uebersicht": 1796835238.9777849
