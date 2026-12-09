@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4249,
+ "laeufe": 4250,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,32 +811,6 @@
    1796844970.9844022
   ],
   "stunde": [
-   {
-    "dauer": 148.24155402183533,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "26qF1zNWXAMhYGiq1iMbRYTYYPM6DFCme7LtGd4cpump",
-    "name": "Empire",
-    "sol": 2.4401961849999982,
-    "spaet": false,
-    "symbol": "EMp",
-    "t": 1796841739.5063689
-   },
-   {
-    "mint": "J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC",
-    "spaet": true,
-    "t": 1796841817.4342055
-   },
-   {
-    "mint": "6AfhvxuB3w3deWgFsS2ALfBh4pc3aXbehiiAfiDupump",
-    "spaet": true,
-    "t": 1796841857.6439307
-   },
-   {
-    "mint": "Db8FC8SwAMMntmNYu7qgAevEaefcYubyJcNtp9wwpump",
-    "spaet": true,
-    "t": 1796841897.2016075
-   },
    {
     "dauer": 841.3590919971466,
     "ersteller_verkauft": false,
@@ -1085,6 +1059,38 @@
     "spaet": false,
     "symbol": "SIAM",
     "t": 1796844970.9725199
+   },
+   {
+    "dauer": 187.39306116104126,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "EwGqYLeTyJRNtAGsvHD44GmnJKo3bKQBraYyCgA5pump",
+    "name": "cat cow",
+    "sol": -2.0821898280000015,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796845306.529817
+   },
+   {
+    "mint": "9r2yPQZq4bx9FkC56gWbdj4bFgEhjAz7UmhmLn8Upump",
+    "spaet": true,
+    "t": 1796845352.1714437
+   },
+   {
+    "dauer": 106.12012076377869,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "7MB5yB8g4J55eofq2H431xsPWnSeZKDmcPEwCt2Ypump",
+    "name": "STILL LOADING 🌀",
+    "sol": 0.2978254500000001,
+    "spaet": false,
+    "symbol": "$LOAD",
+    "t": 1796845413.0270224
+   },
+   {
+    "mint": "DAYHit5txCPfrJ9K5AEfhNBhMDu2Xyv11wMoR5v8pump",
+    "spaet": true,
+    "t": 1796845467.223783
    }
   ],
   "uebersicht": 1796842526.2517354
