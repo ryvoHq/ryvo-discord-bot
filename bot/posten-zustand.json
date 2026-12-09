@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4273,
+ "laeufe": 4274,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796849254.7138178
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9SLHmLMjyaXp5vuq4pkPdpvoLhce7iTyEMAR8qy6pump",
-    "name": "CLAWDE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CLAWDE",
-    "t": 1796848113.6713872
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
-    "name": "Bitcoin Reversal",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "REVBTC",
-    "t": 1796848160.80206
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1096,6 +1074,33 @@
     "spaet": false,
     "symbol": "EVIL",
     "t": 1796851433.2912102
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+    "name": "CLAWDE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAWDE",
+    "t": 1796851739.3958967
+   },
+   {
+    "mint": "FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump",
+    "spaet": true,
+    "t": 1796851772.895916
+   },
+   {
+    "dauer": 69.60252285003662,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "6VeCetrGakeYzMHCg2zVsTuRbkLNymysSZRSFtZrpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796851914.4805
    }
   ],
   "uebersicht": 1796850154.3898551
