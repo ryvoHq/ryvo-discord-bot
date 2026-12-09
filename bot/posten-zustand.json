@@ -775,59 +775,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4016,
+ "laeufe": 4017,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796776715.143186,
    1796778273.4230177,
    1796778873.6279607,
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "dauer": 1207.5044574737549,
-    "ersteller_verkauft": false,
-    "kaeufer": 176,
-    "mint": "7vJZNHLZKUsZRTfaAJ8G7GdvcGxzoBQv3cGBzECRpump",
-    "name": "PAR",
-    "sol": 83.86264490200004,
-    "spaet": false,
-    "symbol": "PAR",
-    "t": 1796776615.7218823
-   },
-   {
-    "dauer": 355.9162948131561,
-    "ersteller_verkauft": false,
-    "kaeufer": 574,
-    "mint": "GZvd6jMBvatTv3hadFZwxkvwQqoZK2W8taB9ifke65rm",
-    "name": "MAXX",
-    "sol": 87.57387034599988,
-    "spaet": false,
-    "symbol": "MAXX",
-    "t": 1796776633.9016142
-   },
-   {
-    "dauer": 94.77104020118713,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "Am6GqsquDJikDLNQKTczz2ip7nksFvB7LdnP2x6gpump",
-    "name": "reddit guy ",
-    "sol": 0.4350383479999998,
-    "spaet": false,
-    "symbol": "RDGY",
-    "t": 1796776641.2988951
-   },
-   {
-    "mint": "G4pobRLEB6nD2oPVLWCBFoZpdfhCFYaCXVNyrdfBpump",
-    "spaet": true,
-    "t": 1796776666.7074153
-   },
-   {
-    "mint": "9uWzMZPjmXNsAdcbMHYnjNXsLzGg4WQWRk6LJjRTpump",
-    "spaet": true,
-    "t": 1796776686.1981127
-   },
    {
     "dauer": 1196.6880986690521,
     "ersteller_verkauft": true,
@@ -1097,6 +1053,17 @@
     "spaet": false,
     "symbol": "cap",
     "t": 1796780059.744843
+   },
+   {
+    "dauer": 119.73821306228638,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "B8weVYCJJPKKzzDATGJrciEN25nnKYshExuRHmAApump",
+    "name": "Check Engine Cat",
+    "sol": 0.23111950399999986,
+    "spaet": false,
+    "symbol": "CELCAT",
+    "t": 1796780095.5930703
    }
   ],
   "uebersicht": 1796777614.628698
