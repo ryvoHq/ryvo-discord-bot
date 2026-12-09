@@ -775,29 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4026,
+ "laeufe": 4027,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796779773.5264947
+   1796779773.5264947,
+   1796783129.602328
   ],
   "stunde": [
-   {
-    "dauer": 93.68798351287842,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "5rFfGVdpcGPGroNyAVcBaaGya3cPLRPbD7vud5kSpump",
-    "name": "Clavicular",
-    "sol": 85.00535908500005,
-    "spaet": false,
-    "symbol": "CLAV",
-    "t": 1796779236.0820012
-   },
-   {
-    "mint": "HdyPGw7Reeccpti8WUeTyisUV8Uh5CygGbVrZupPpump",
-    "spaet": true,
-    "t": 1796779509.6870046
-   },
    {
     "dauer": 333.39189529418945,
     "ersteller_verkauft": false,
@@ -1030,6 +1015,44 @@
     "spaet": false,
     "symbol": "TRENCHERS",
     "t": 1796782815.7610898
+   },
+   {
+    "dauer": 256.2845449447632,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "636uG9mezcEuxygnJtrZrL59pYiHcmXtpkWxbXM7pump",
+    "name": "buzz cut",
+    "sol": 1.060501595000001,
+    "spaet": false,
+    "symbol": "buzz",
+    "t": 1796782898.681892
+   },
+   {
+    "mint": "EBXPb2ika59m8SRuM69hsrP9zSntCfgpUMjasud4pump",
+    "spaet": true,
+    "t": 1796782926.2663553
+   },
+   {
+    "dauer": 339.5750939846039,
+    "ersteller_verkauft": false,
+    "kaeufer": 577,
+    "mint": "627WnCNfPxKyzJBQ32cmwYPPebnWv6udu1yd4iXYborn",
+    "name": "born",
+    "sol": 70.70426828999973,
+    "spaet": false,
+    "symbol": "BORN",
+    "t": 1796783037.978864
+   },
+   {
+    "dauer": 280.6299686431885,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "Ba3Di18UpQzZLLSnn5t1cTShgFfHyoPnhT69n85xpump",
+    "name": "banana boss",
+    "sol": 0.29485732500000006,
+    "spaet": false,
+    "symbol": "$banana",
+    "t": 1796783049.4292393
    }
   ],
   "uebersicht": 1796782229.6383443
