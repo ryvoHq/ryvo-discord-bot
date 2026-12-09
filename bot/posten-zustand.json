@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4241,
+ "laeufe": 4242,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,17 +795,6 @@
    1796842226.528862
   ],
   "stunde": [
-   {
-    "dauer": 205.81679844856262,
-    "ersteller_verkauft": false,
-    "kaeufer": 163,
-    "mint": "9yt2mPbcitJLFqzmDn9bmQHDBXRzEjarmZ1JUkpEpump",
-    "name": "Asian Lives Matter",
-    "sol": 85.0053593159999,
-    "spaet": false,
-    "symbol": "ALM",
-    "t": 1796839452.9191477
-   },
    {
     "mint": "4fqiHCL3uEcF1s5DxirYu9RKfu53xn22euBHCDgvpump",
     "spaet": true,
@@ -1028,6 +1017,22 @@
     "spaet": false,
     "symbol": "AU79",
     "t": 1796842816.315765
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B7x2aUdw65PJTCSkMRR3miHebKWMkYF5ppCFqdvjpump",
+    "name": "Bitcoin Reversal",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "REVBTC",
+    "t": 1796842912.9593277
+   },
+   {
+    "mint": "Axad6uA9KheJQGCzeAgJNc1SGjbCvhPMdPHWuVnFLsvx",
+    "spaet": true,
+    "t": 1796842952.605969
    }
   ],
   "uebersicht": 1796842526.2517354
@@ -1053,7 +1058,7 @@
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796391570.0243092,
   "xyz:NVDA": 1796820148.173793,
-  "xyz:SILVER": 1796607753.9732375,
+  "xyz:SILVER": 1796843172.2543104,
   "xyz:TSLA": 1796740417.138499,
   "xyz:XYZ100": 1795791003.9843273
  },
