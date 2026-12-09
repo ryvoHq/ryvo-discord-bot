@@ -787,24 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4160,
+ "laeufe": 4161,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 7.686067342758179,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
-    "name": "updog",
-    "sol": 85.00535908000005,
-    "spaet": false,
-    "symbol": "UPDOG",
-    "t": 1796816964.8748684
-   },
    {
     "mint": "BN6FfkLzpTzaHSLnpiqz6oxShJeV3n7FNzuh5QGXpump",
     "spaet": true,
@@ -945,6 +934,17 @@
     "spaet": false,
     "symbol": "Dem",
     "t": 1796820190.868121
+   },
+   {
+    "dauer": 226.49380707740784,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "Dd8CEyo1PmtwPznWjD4eaD3CHJnMUbiepEhme6Eapump",
+    "name": "GERM",
+    "sol": 0.39664998600000045,
+    "spaet": false,
+    "symbol": "GERM",
+    "t": 1796820469.520789
    }
   ],
   "uebersicht": 1796819846.1386836
