@@ -803,32 +803,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4268,
+ "laeufe": 4269,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796847112.6564226,
    1796847712.3331106,
    1796848612.5088496,
    1796849254.7138178
   ],
   "stunde": [
-   {
-    "dauer": 1251.0734026432037,
-    "ersteller_verkauft": false,
-    "kaeufer": 654,
-    "mint": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
-    "name": "McAfee Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "McAfee",
-    "t": 1796846887.556865
-   },
-   {
-    "mint": "Hd98ieki8vLM62PHGtGRyhs1bPSaW819q4Mm5woXpump",
-    "spaet": true,
-    "t": 1796846940.628643
-   },
    {
     "mint": "Dgy8nw8wyF9jYyy7B7iWEsVoxiih8joT8bnpioUTKKeX",
     "spaet": true,
@@ -1044,6 +1027,38 @@
     "spaet": false,
     "symbol": "QNTS",
     "t": 1796850257.6419077
+   },
+   {
+    "dauer": 62.47973036766052,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "27gmmS5SRPGP6EK4pbbUuSTurcgwyKZefUB7Cp3Vpump",
+    "name": "Mayhem God",
+    "sol": 12.130793301999988,
+    "spaet": false,
+    "symbol": "MrBlank",
+    "t": 1796850586.5710292
+   },
+   {
+    "mint": "DKghmnkmiJB4oeUQEoDvop4autqCZZdJDYMygcmwpump",
+    "spaet": true,
+    "t": 1796850633.492569
+   },
+   {
+    "mint": "F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWuihKDspump",
+    "spaet": true,
+    "t": 1796850709.6200473
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6s3ErX77pwZ2CUvzBGdDJ3wbHxaigYqz3fJBBbeHpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796850722.0611005
    }
   ],
   "uebersicht": 1796850154.3898551
