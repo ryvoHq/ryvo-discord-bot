@@ -803,29 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4279,
+ "laeufe": 4280,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796852897.565834
   ],
   "stunde": [
-   {
-    "mint": "7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump",
-    "spaet": true,
-    "t": 1796849941.9383886
-   },
-   {
-    "dauer": 167.55946969985962,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "5kgs6Yohj16VC4x9BRqVa8t5CGBnkqqb3qRF8SwMpump",
-    "name": "crash",
-    "sol": -0.00463905700000005,
-    "spaet": false,
-    "symbol": "MCSFT",
-    "t": 1796850155.266819
-   },
    {
     "dauer": 0.9048891067504883,
     "ersteller_verkauft": false,
@@ -1116,9 +1100,30 @@
     "spaet": false,
     "symbol": "HOLD",
     "t": 1796853494.0932055
+   },
+   {
+    "mint": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+    "spaet": true,
+    "t": 1796853550.8136458
+   },
+   {
+    "mint": "5dM4faQderxsKJTudh36TAUPk2YXDnCaBXuBU6yppump",
+    "spaet": true,
+    "t": 1796853606.6483383
+   },
+   {
+    "dauer": 522.7259206771851,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "5BmSMtSjRk6yAwhUKFazS677JL9R82E6PDj3731gpump",
+    "name": "FIGHT",
+    "sol": 84.75556808900005,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796853796.7922297
    }
   ],
-  "uebersicht": 1796850154.3898551
+  "uebersicht": 1796853798.8873844
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1159,8 +1164,8 @@
    "zeit": 1796825067.1556623
   },
   "fvg:xyz:GOLD": {
-   "t": 1796788800000,
-   "zeit": 1796792572.2381878
+   "t": 1796850000000,
+   "zeit": 1796853796.9701648
   },
   "fvg:xyz:SP500": {
    "t": 1796648400000,
@@ -1180,7 +1185,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-08",
+ "swing_tag": "2026-12-09",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-09"
