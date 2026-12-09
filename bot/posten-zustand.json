@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4021,
+ "laeufe": 4022,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -784,39 +784,6 @@
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "dauer": 266.677127122879,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "Fczq9AMawwLp7iyeJgBTrmcBaZn4qL4BShK52cYLpump",
-    "name": "DUCKY",
-    "sol": 0.5790259170000033,
-    "spaet": false,
-    "symbol": "DCKY",
-    "t": 1796777781.6423712
-   },
-   {
-    "dauer": 115.12278509140015,
-    "ersteller_verkauft": false,
-    "kaeufer": 560,
-    "mint": "A3PVNgrEKVNN9MxFSe23vfigtUbbG2JnuQ51dRRWpump",
-    "name": "NEW",
-    "sol": 82.48259641899989,
-    "spaet": false,
-    "symbol": "NEW",
-    "t": 1796777850.9752784
-   },
-   {
-    "dauer": 196.37704992294312,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "GRxeh4qnNGS6dvZTDubHhiJRXndHGsEL7kmZyYr2pump",
-    "name": "DUCKY",
-    "sol": 0.3613124050000006,
-    "spaet": false,
-    "symbol": "DCKY",
-    "t": 1796777861.7615345
-   },
    {
     "mint": "APn5nbo27dZdNwqLwAMxKo7Er1naP6qxcPARRCoYpump",
     "spaet": true,
@@ -1092,6 +1059,49 @@
     "spaet": false,
     "symbol": "AU79",
     "t": 1796781268.0370884
+   },
+   {
+    "dauer": 157.52948760986328,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "sn8fyTatNisSWDmyzVVaH9x6Wj7B7xyNofKQeaCpump",
+    "name": "Gucci Rick",
+    "sol": 0.10412085499999998,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796781353.5638227
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5pZHTszf1fhytoBTqg6Juyf9pco8bABUX5VVcUiApump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796781363.5667732
+   },
+   {
+    "mint": "2qvLHBgHburQaX5sMR69FByq49c6ngu6Kjho5zZ7pump",
+    "spaet": true,
+    "t": 1796781378.3438115
+   },
+   {
+    "dauer": 229.2679603099823,
+    "ersteller_verkauft": false,
+    "kaeufer": 176,
+    "mint": "E77xdjxedvNPk7dVDysZUppFyJR3i9yz9fhybRpYpump",
+    "name": "Bitcoin Cat",
+    "sol": 84.68849892999991,
+    "spaet": false,
+    "symbol": "BITCAT",
+    "t": 1796781444.3020763
+   },
+   {
+    "mint": "GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump",
+    "spaet": true,
+    "t": 1796781501.0486186
    }
   ],
   "uebersicht": 1796777614.628698
