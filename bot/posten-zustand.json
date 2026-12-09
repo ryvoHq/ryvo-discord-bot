@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4269,
+ "laeufe": 4270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,16 +812,6 @@
    1796849254.7138178
   ],
   "stunde": [
-   {
-    "mint": "Dgy8nw8wyF9jYyy7B7iWEsVoxiih8joT8bnpioUTKKeX",
-    "spaet": true,
-    "t": 1796847307.500402
-   },
-   {
-    "mint": "6iYeAi7QEigj1YqQHmziZau2t8ix1nVAEtDEVu3Lpump",
-    "spaet": true,
-    "t": 1796847311.141741
-   },
    {
     "dauer": 225.84529638290405,
     "ersteller_verkauft": false,
@@ -1059,6 +1049,39 @@
     "spaet": false,
     "symbol": "USOV",
     "t": 1796850722.0611005
+   },
+   {
+    "dauer": 267.0880742073059,
+    "ersteller_verkauft": true,
+    "kaeufer": 196,
+    "mint": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
+    "name": "Sonic 4: Speed Rush",
+    "sol": 83.72846412599995,
+    "spaet": false,
+    "symbol": "SONIC4",
+    "t": 1796850773.1205378
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "pMNqwvWoNTVsxahvgA5cEh5tTJBiRRTtWbreBy5pump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796850877.3623424
+   },
+   {
+    "dauer": 182.2737910747528,
+    "ersteller_verkauft": false,
+    "kaeufer": 169,
+    "mint": "97roKcsj2izVnusUfBUBmA11oSvGk7ajEiUQEp22TkRE",
+    "name": "Quantiss",
+    "sol": 83.89071963299976,
+    "spaet": false,
+    "symbol": "QNTS",
+    "t": 1796850894.8013902
    }
   ],
   "uebersicht": 1796850154.3898551
