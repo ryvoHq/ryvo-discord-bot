@@ -787,35 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4172,
+ "laeufe": 4173,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796823787.9042718
   ],
   "stunde": [
-   {
-    "dauer": 528.6534328460693,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "9msZPuswZ7bmnQuXftuA3tVch4XkFMnkz3LmJS3opump",
-    "name": "Democrat",
-    "sol": 0.13584334500000053,
-    "spaet": false,
-    "symbol": "Dem",
-    "t": 1796820190.868121
-   },
-   {
-    "dauer": 226.49380707740784,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "Dd8CEyo1PmtwPznWjD4eaD3CHJnMUbiepEhme6Eapump",
-    "name": "GERM",
-    "sol": 0.39664998600000045,
-    "spaet": false,
-    "symbol": "GERM",
-    "t": 1796820469.520789
-   },
    {
     "mint": "key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ",
     "spaet": true,
@@ -1033,6 +1011,33 @@
     "spaet": false,
     "symbol": "Rockstar",
     "t": 1796823665.8706977
+   },
+   {
+    "dauer": 203.22795939445496,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "5Ev3KLjxfCdubo7xk3hQPnyGvzPTBKbdu2WVniuGpump",
+    "name": "Peecoin",
+    "sol": 85.00535910500001,
+    "spaet": false,
+    "symbol": "P",
+    "t": 1796823944.1222043
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796823944.630628
+   },
+   {
+    "mint": "DvxZVgkWDarpQUC1kGKiaHw4dpMK2bNfhjFqw8ujpump",
+    "spaet": true,
+    "t": 1796824075.3363004
    }
   ],
   "uebersicht": 1796823488.2293077
