@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4031,
+ "laeufe": 4032,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,17 +783,6 @@
    1796784029.7081256
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9rEK8McQ8LU94ECXjz9znj24CzBLcbUtHdmhLYUmpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796780557.8332224
-   },
    {
     "dauer": 729.275936126709,
     "ersteller_verkauft": true,
@@ -1009,6 +998,17 @@
     "spaet": false,
     "symbol": "BAGBREACH",
     "t": 1796783765.5312464
+   },
+   {
+    "dauer": 65.7239990234375,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "3CHcHKFFjPRUVbQmUJSitvCPEmmP4xyxX4A7kRzvpump",
+    "name": "Shitcoin",
+    "sol": 0.927429822,
+    "spaet": false,
+    "symbol": "Shitcoin",
+    "t": 1796784357.5729063
    }
   ],
   "uebersicht": 1796782229.6383443
