@@ -787,27 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4167,
+ "laeufe": 4168,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 50.6087281703949,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "BYYJmq3AYk4KcSywJXggsxT2G9UgZ96VFEL8XerLpump",
-    "name": "Nura",
-    "sol": 0.6568289549999999,
-    "spaet": false,
-    "symbol": "Nura",
-    "t": 1796818757.9345899
-   },
-   {
-    "mint": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi",
-    "spaet": true,
-    "t": 1796818837.4877849
-   },
    {
     "mint": "6hHyxkYQqHM58Bh26B2fEy1qzVAvjQHo6SMmyQzBpump",
     "spaet": true,
@@ -981,6 +965,28 @@
     "spaet": false,
     "symbol": "UBF",
     "t": 1796822081.7226489
+   },
+   {
+    "dauer": 166.83378148078918,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "DEYgUnkF4k4AYBwxSxauL2hSiQDHEZtvd1VZUbCGpump",
+    "name": "Crackcoin",
+    "sol": 85.00535910400008,
+    "spaet": false,
+    "symbol": "Crack",
+    "t": 1796822306.5289097
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3cX7A3nmKFGjSwtX8U4ozb1TwhtZeEqg6jwPLvJgpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796822349.4852448
    }
   ],
   "uebersicht": 1796819846.1386836
