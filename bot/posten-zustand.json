@@ -803,40 +803,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4303,
+ "laeufe": 4304,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796859299.99152
+   1796859299.99152,
+   1796860500.3218098
   ],
   "stunde": [
-   {
-    "mint": "8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump",
-    "spaet": true,
-    "t": 1796856636.6074057
-   },
-   {
-    "dauer": 10.770119428634644,
-    "ersteller_verkauft": false,
-    "kaeufer": 175,
-    "mint": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
-    "name": "Neuralese.gg",
-    "sol": 85.00535946000005,
-    "spaet": false,
-    "symbol": "NRLS",
-    "t": 1796856682.5662887
-   },
-   {
-    "dauer": 58.78915238380432,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "3yj6Db6HfJSczfj4VyfMeE8ftkQgjQAqLxADMHU8pump",
-    "name": "PepTistic",
-    "sol": 0.9529740320000002,
-    "spaet": false,
-    "symbol": "TISTIC",
-    "t": 1796856759.3148727
-   },
    {
     "dauer": 68.00928735733032,
     "ersteller_verkauft": false,
@@ -1048,6 +1022,39 @@
     "spaet": false,
     "symbol": "SATINU",
     "t": 1796859508.7790751
+   },
+   {
+    "dauer": 349.40062284469604,
+    "ersteller_verkauft": false,
+    "kaeufer": 568,
+    "mint": "811v4FerP6cky2TZMLpPFz24vXMRpjPccQX51rvzpump",
+    "name": "Yuzucoin",
+    "sol": 80.87739274699993,
+    "spaet": false,
+    "symbol": "YUZU",
+    "t": 1796860217.6892314
+   },
+   {
+    "dauer": 215.9732482433319,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "5fWgLT8KsbzfY7fGA5VdaMNxEWSdWh2odQ6j4ysHpump",
+    "name": "Maxx",
+    "sol": 1.1862041710000033,
+    "spaet": false,
+    "symbol": "MAXX",
+    "t": 1796860240.3399398
+   },
+   {
+    "dauer": 701.2395527362823,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "2gS1pPK3vHMRXNoaRzqH3mtaMdNrv8kV9MrvURXQpump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.08527471599999997,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1796860344.0136232
    }
   ],
   "uebersicht": 1796857437.062658
