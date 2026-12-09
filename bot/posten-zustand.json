@@ -775,40 +775,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4025,
+ "laeufe": 4026,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "dauer": 0.18763208389282227,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "7TijEhATUhXG15eJqQgH8tNPLc27ANWnYuWReQ5Upump",
-    "name": "Clavicular",
-    "sol": 85.00535906,
-    "spaet": false,
-    "symbol": "CLAV",
-    "t": 1796779050.1154952
-   },
-   {
-    "mint": "CY3eEcFq7n1RfEvTGep8jYVgGNzqZ8q4LKkSU3xopump",
-    "spaet": true,
-    "t": 1796779067.35482
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796779126.4668658
-   },
    {
     "dauer": 93.68798351287842,
     "ersteller_verkauft": false,
@@ -1030,6 +1003,33 @@
     "mint": "78SRckk2kwh7D9zENUzYytk9zkHy16nde7bocNRXZDzG",
     "spaet": true,
     "t": 1796782394.1167088
+   },
+   {
+    "dauer": 304.5803349018097,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "5Eyz4QV4MZWsq7XsGeaMsce4cp51n71umJHexVRFpump",
+    "name": "banana boss",
+    "sol": -0.17336386500000042,
+    "spaet": false,
+    "symbol": "$banana",
+    "t": 1796782568.2803473
+   },
+   {
+    "mint": "EEqGoHQcTt1TJAJrUran5cJXVDksmYcoWxoADx25pump",
+    "spaet": true,
+    "t": 1796782675.0339663
+   },
+   {
+    "dauer": 424.05227851867676,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "65u7VgGjdJZfrZN3ouXZWTxzXdqA123ZXznG1Pg9pump",
+    "name": "TRENCHERS",
+    "sol": 0.13165073600000002,
+    "spaet": false,
+    "symbol": "TRENCHERS",
+    "t": 1796782815.7610898
    }
   ],
   "uebersicht": 1796782229.6383443
