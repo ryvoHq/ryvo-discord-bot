@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4015,
+ "laeufe": 4016,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,61 +785,6 @@
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "dauer": 498.3398597240448,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "4XNm5xMhnBFofqPHrJjaRQc4NTGVb94BFDPa9GTYpump",
-    "name": "TestCoin",
-    "sol": 0.12195573500000217,
-    "spaet": false,
-    "symbol": "TC",
-    "t": 1796776189.9197462
-   },
-   {
-    "dauer": 73.73858141899109,
-    "ersteller_verkauft": false,
-    "kaeufer": 273,
-    "mint": "9Ps74Sn3k4k79y59UnjunHdav4XR6EHsXm5RHqzxpump",
-    "name": "MAXX",
-    "sol": 85.00535985599997,
-    "spaet": false,
-    "symbol": "MAXX",
-    "t": 1796776220.9548213
-   },
-   {
-    "dauer": 70.53078126907349,
-    "ersteller_verkauft": false,
-    "kaeufer": 205,
-    "mint": "2QGvSBmfjGLFCNB8g5ZGnpabKEJBiVaqMmCeC1Jypump",
-    "name": "MAX",
-    "sol": 85.00535979699994,
-    "spaet": false,
-    "symbol": "MAX",
-    "t": 1796776288.7299125
-   },
-   {
-    "dauer": 459.2230761051178,
-    "ersteller_verkauft": false,
-    "kaeufer": 209,
-    "mint": "4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump",
-    "name": "NEW",
-    "sol": 85.005359665,
-    "spaet": false,
-    "symbol": "NEW",
-    "t": 1796776334.3081524
-   },
-   {
-    "dauer": 188.15755891799927,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "7vHNYKMJEb2q9xyqKxfss8PRLCouwrL16xDmkB3tpump",
-    "name": "MAX",
-    "sol": 0.2705571419999993,
-    "spaet": false,
-    "symbol": "MAX",
-    "t": 1796776402.7136455
-   },
    {
     "dauer": 1207.5044574737549,
     "ersteller_verkauft": false,
@@ -1131,6 +1076,27 @@
     "spaet": false,
     "symbol": "ZOO",
     "t": 1796779672.0056658
+   },
+   {
+    "mint": "8KHuzz5oLCRHyXVJKQhB6TRzKEH9k2BE3mpeisyipump",
+    "spaet": true,
+    "t": 1796779852.988099
+   },
+   {
+    "mint": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm",
+    "spaet": true,
+    "t": 1796779886.619846
+   },
+   {
+    "dauer": 166.96237230300903,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "CSfqJbs3B8TuY6mcbhbH9ELz4aYewyrKkVnmrXcjpump",
+    "name": "dog wif cap",
+    "sol": 6.186522213000001,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1796780059.744843
    }
   ],
   "uebersicht": 1796777614.628698
