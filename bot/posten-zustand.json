@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4036,
+ "laeufe": 4037,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,28 +785,6 @@
    1796785572.2486086
   ],
   "stunde": [
-   {
-    "dauer": 254.89133882522583,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "4diJ5pvzEt5VwMmhNa8Nv9K6T1pvbcUhszuKzstbpump",
-    "name": "FineWine",
-    "sol": 0.7067144379999937,
-    "spaet": false,
-    "symbol": "FW",
-    "t": 1796781980.4823172
-   },
-   {
-    "dauer": 172.51486682891846,
-    "ersteller_verkauft": true,
-    "kaeufer": 42,
-    "mint": "GdvS95RqsRWo3so7r9FLgvFJnG9QA5awNJNUBXm7pump",
-    "name": "Whopper",
-    "sol": 0.5534436860000016,
-    "spaet": false,
-    "symbol": "Whopper",
-    "t": 1796782158.1166806
-   },
    {
     "mint": "78SRckk2kwh7D9zENUzYytk9zkHy16nde7bocNRXZDzG",
     "spaet": true,
@@ -1011,9 +989,31 @@
     "spaet": false,
     "symbol": "NERUON",
     "t": 1796785360.3655655
+   },
+   {
+    "dauer": 141.0810980796814,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "Ck6nMYZkM1P4kRBQeG1QW4NK4c5pWnw3KZnu3Utupump",
+    "name": "IM CUMMIMG",
+    "sol": 0.9217848720000004,
+    "spaet": false,
+    "symbol": "CUMMING",
+    "t": 1796785788.2544625
+   },
+   {
+    "dauer": 111.35132551193237,
+    "ersteller_verkauft": false,
+    "kaeufer": 87,
+    "mint": "FFjZbLzAcPqAAtbuUHUvPkCNd9icHzZcUGyT2CvUpump",
+    "name": "Tiny Christmas",
+    "sol": 84.59823284800002,
+    "spaet": false,
+    "symbol": "TINYMAS",
+    "t": 1796785848.8889055
    }
   ],
-  "uebersicht": 1796782229.6383443
+  "uebersicht": 1796785871.9521716
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
