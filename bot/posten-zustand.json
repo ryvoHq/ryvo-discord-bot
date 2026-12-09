@@ -787,16 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4197,
+ "laeufe": 4198,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "GuvCjhyZJvEJkhsLtWGHgdFMDPmSnYT3gJLQBaCApump",
-    "spaet": true,
-    "t": 1796827005.506289
-   },
    {
     "mint": "7jZbMNY9hzJyfpsDuxLb2KVJ4BS66jLHzyuwy66Jdj9G",
     "spaet": true,
@@ -1003,6 +998,28 @@
     "mint": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
     "spaet": true,
     "t": 1796830500.815528
+   },
+   {
+    "dauer": 220.47086548805237,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "4GFGK2FEMj5TrjaFxfmrvRAXySujANz4Jbpj1Lj9pump",
+    "name": "Suits",
+    "sol": 0.16257476999999995,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796830849.747471
+   },
+   {
+    "dauer": 267.43604469299316,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "HQ62vqRsq18uGMsXduxHdP5f54kG4sYEus7ifcghpump",
+    "name": "WEB3 mayhem",
+    "sol": 0.024181344999999868,
+    "spaet": false,
+    "symbol": "MAYHEM G",
+    "t": 1796830853.734301
    }
   ],
   "uebersicht": 1796827167.6022139
