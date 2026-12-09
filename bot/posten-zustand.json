@@ -787,25 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4092,
+ "laeufe": 4093,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796798092.0751858,
    1796798991.972049
   ],
   "stunde": [
-   {
-    "dauer": 1471.8074300289154,
-    "ersteller_verkauft": true,
-    "kaeufer": 593,
-    "mint": "C8gsSYo7toXcNhxUPeM4hVTyWmnsBmAzBtdFMYe5pump",
-    "name": "Burn",
-    "sol": 84.74387847999986,
-    "spaet": false,
-    "symbol": "BURN",
-    "t": 1796797959.4435513
-   },
    {
     "dauer": 888.0946848392487,
     "ersteller_verkauft": false,
@@ -990,6 +978,28 @@
     "spaet": false,
     "symbol": "MC",
     "t": 1796801402.7257342
+   },
+   {
+    "dauer": 171.09523487091064,
+    "ersteller_verkauft": false,
+    "kaeufer": 117,
+    "mint": "GLHPh7tjC5BJvfLmgM2XyUnTvp6hcVAVdou9bAoApump",
+    "name": "ASMLcompany",
+    "sol": 84.72822240700002,
+    "spaet": false,
+    "symbol": "ASML",
+    "t": 1796801692.6140764
+   },
+   {
+    "dauer": 279.42440271377563,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "AD8XCHQkWM55GZygnrxZiqjLgYwTrtXDp5Q33kezpump",
+    "name": "CATECOIN",
+    "sol": 0.9457926719999998,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796801753.4376256
    }
   ],
   "uebersicht": 1796800885.7120447
@@ -1000,7 +1010,7 @@
   "DOGE": 1796424691.6215265,
   "ETH": 1796560377.0922198,
   "FARTCOIN": 1796424691.6215265,
-  "HYPE": 1796648307.9038415,
+  "HYPE": 1796801791.4992034,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
