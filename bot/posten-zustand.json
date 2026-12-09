@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4238,
+ "laeufe": 4239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,55 +795,6 @@
    1796842226.528862
   ],
   "stunde": [
-   {
-    "dauer": 117.12736439704895,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7mYyPmHUPL7gUGQfFhJPWXQLo3F7Ut74oafgXQvZpump",
-    "name": "Solana Queen",
-    "sol": 0.35640654799999966,
-    "spaet": false,
-    "symbol": "SOLQUEEN",
-    "t": 1796838732.4908245
-   },
-   {
-    "dauer": 87.76659297943115,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "5fpavMzkErGY45bNvzURgyToBQA7hSV2eNquDVj1pump",
-    "name": "Red Giga B",
-    "sol": 3.671431661,
-    "spaet": false,
-    "symbol": "RGB",
-    "t": 1796838755.3490813
-   },
-   {
-    "mint": "7mYyPmHUPL7gUGQfFhJPWXQLo3F7Ut74oafgXQvZpump",
-    "spaet": true,
-    "t": 1796838808.0143974
-   },
-   {
-    "dauer": 400.35684037208557,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
-    "name": "TYRION",
-    "sol": 84.69148042200001,
-    "spaet": false,
-    "symbol": "TYRION",
-    "t": 1796838846.6788344
-   },
-   {
-    "dauer": 0.0006132125854492188,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
-    "name": "UPDUCK",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UPDUCK",
-    "t": 1796838897.9642682
-   },
    {
     "dauer": 137.63438320159912,
     "ersteller_verkauft": false,
@@ -1094,9 +1045,14 @@
     "spaet": false,
     "symbol": "FOMOCAT",
     "t": 1796842178.6216874
+   },
+   {
+    "mint": "7yjBaeb1c5nx3md5YFrC6XcWadrAS8tzCDLwX778pump",
+    "spaet": true,
+    "t": 1796842420.769284
    }
   ],
-  "uebersicht": 1796838882.260592
+  "uebersicht": 1796842526.2517354
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
