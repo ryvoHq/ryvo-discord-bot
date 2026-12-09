@@ -787,36 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4152,
+ "laeufe": 4153,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796814646.131424,
    1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 135.31332540512085,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "EPzNQgjhKxmQpeNDzVK8MkgQAJXTqewM7khtriDNpump",
-    "name": "AL CAT-AEDA",
-    "sol": 1.3100104490000002,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1796814534.685146
-   },
-   {
-    "dauer": 109.83468818664551,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "8im7acKxQ6goYoHhNpEwiZ524sV5tGGGFxVLodsYpump",
-    "name": "pegokin",
-    "sol": 0.5604734899999994,
-    "spaet": false,
-    "symbol": "pegokin",
-    "t": 1796814599.3085115
-   },
    {
     "dauer": 102.2352864742279,
     "ersteller_verkauft": true,
@@ -957,6 +934,11 @@
     "spaet": false,
     "symbol": "DOF",
     "t": 1796817983.6643958
+   },
+   {
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "spaet": true,
+    "t": 1796818213.6144347
    }
   ],
   "uebersicht": 1796816197.37457
