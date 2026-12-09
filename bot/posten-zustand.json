@@ -803,35 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4278,
+ "laeufe": 4279,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796852897.565834
   ],
   "stunde": [
-   {
-    "dauer": 179.44315814971924,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "GbUMoUXUbrJHTUbHq2gwj7fx6KuDyRCywVxLiU8wpump",
-    "name": "The Merge",
-    "sol": 86.754789224,
-    "spaet": false,
-    "symbol": "MERGE",
-    "t": 1796849613.8501072
-   },
-   {
-    "dauer": 144.07153153419495,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "8T7CRNRFzor9WC4JtEHZ7rMuNgpjW7yus8wTP7knpump",
-    "name": "crash",
-    "sol": 0.1054071899999994,
-    "spaet": false,
-    "symbol": "MCSFT",
-    "t": 1796849742.4350731
-   },
    {
     "mint": "7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump",
     "spaet": true,
@@ -1111,6 +1089,33 @@
     "mint": "56eSVWVjGDJs6qRoNHT1RPq6U74TkjT55NFEnXc9pump",
     "spaet": true,
     "t": 1796853121.9172938
+   },
+   {
+    "dauer": 22.745128870010376,
+    "ersteller_verkauft": true,
+    "kaeufer": 363,
+    "mint": "3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump",
+    "name": "Attention Flywheel",
+    "sol": 85.00535965800016,
+    "spaet": false,
+    "symbol": "FOMOBALL",
+    "t": 1796853309.1943283
+   },
+   {
+    "mint": "GEBRmWpW2AKbxyBKxg4ZPP6yAtgTM6RPZZSBHcx3veWw",
+    "spaet": true,
+    "t": 1796853417.0716484
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+    "name": "HOLD Act",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HOLD",
+    "t": 1796853494.0932055
    }
   ],
   "uebersicht": 1796850154.3898551
