@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4077,
+ "laeufe": 4078,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -797,49 +797,6 @@
    1796796892.0044184
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4Ri7UoVspPDiUr5G6pTtzH8LzodNTkHi7UTbJMxapump",
-    "name": "American Crypto Reserv e",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ACR",
-    "t": 1796793298.6154752
-   },
-   {
-    "dauer": 128.53222465515137,
-    "ersteller_verkauft": true,
-    "kaeufer": 176,
-    "mint": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
-    "name": "Snack Narc",
-    "sol": 85.00535919399994,
-    "spaet": false,
-    "symbol": "SNACKNARC",
-    "t": 1796793401.9266677
-   },
-   {
-    "mint": "7sY1hzH7pc4sM4sVq5RcUrU2NnFQ234RcybeFWjpump",
-    "spaet": true,
-    "t": 1796793446.1170115
-   },
-   {
-    "mint": "HhSBj6AJcPCcZbG9vgyB1jXEq1p1VuuQhSq6pnwCpump",
-    "spaet": true,
-    "t": 1796793556.4931197
-   },
-   {
-    "dauer": 330.9707372188568,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "3DeH1oHGBBxX2aoBL6hdE6Asyzb1XnmBRLVYWbLSpump",
-    "name": "STENKS",
-    "sol": 20.504111723000022,
-    "spaet": false,
-    "symbol": "STENKS",
-    "t": 1796793585.5204017
-   },
    {
     "dauer": 192.70933651924133,
     "ersteller_verkauft": true,
@@ -1084,9 +1041,64 @@
     "spaet": false,
     "symbol": "SEAL",
     "t": 1796796831.0668445
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CxyDhfec29FPDYr7QR7qvRHAAfVw6gBCratPHkgxpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796796919.4405003
+   },
+   {
+    "dauer": 87.09719753265381,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "8Zzpa6LG8aLJwDyLiWSNeqKDC4E8NrG3XgBfa87opump",
+    "name": "carpet coin",
+    "sol": 0.20343956900000001,
+    "spaet": false,
+    "symbol": "carpet",
+    "t": 1796796941.3667438
+   },
+   {
+    "dauer": 34.13071942329407,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "EfENp4BQkbpLXz42CFLexWW58hY6zigKrDy95X51pump",
+    "name": "attention",
+    "sol": 2.4956094150000006,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1796797038.9321058
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2UChAaEkN9u8fGVWEd9DUVLX8UakBDtDbcfkH5qppump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796797095.1150718
+   },
+   {
+    "dauer": 281.781715631485,
+    "ersteller_verkauft": false,
+    "kaeufer": 487,
+    "mint": "Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump",
+    "name": "®️",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "®️",
+    "t": 1796797173.11947
    }
   ],
-  "uebersicht": 1796793173.1645381
+  "uebersicht": 1796797191.7883606
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
