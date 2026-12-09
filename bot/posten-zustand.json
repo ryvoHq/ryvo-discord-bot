@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4189,
+ "laeufe": 4190,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,22 +796,6 @@
    1796826267.648848
   ],
   "stunde": [
-   {
-    "mint": "F8gy4Tg5h5AodqHH2XqcRYcdKd7196yhgiB6K1KJpump",
-    "spaet": true,
-    "t": 1796825039.7635193
-   },
-   {
-    "dauer": 758.1584160327911,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "FhWztB3NUAMSkszL9NBnmgvaXXpim8is8mpaRodgpump",
-    "name": "Megan Fox",
-    "sol": 0.08135186600000019,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1796825074.2636251
-   },
    {
     "dauer": 79.51970934867859,
     "ersteller_verkauft": false,
@@ -1044,6 +1028,33 @@
     "mint": "GC9boGdNBUxnQbk4oFo7fUGADF6BCuno6Hu2q75Qpump",
     "spaet": true,
     "t": 1796828315.3035865
+   },
+   {
+    "dauer": 170.96368646621704,
+    "ersteller_verkauft": false,
+    "kaeufer": 181,
+    "mint": "4gdcVtPSRpNDppRB3XrWRS2qeu1w3PbH5c4LBbRUpump",
+    "name": "Protocol 145",
+    "sol": 77.57326095499978,
+    "spaet": false,
+    "symbol": "P145",
+    "t": 1796828557.317361
+   },
+   {
+    "mint": "6ek8SA6Gkm1iZRXLQfJr6XjFduK9ZeQa9EBmDGMLpump",
+    "spaet": true,
+    "t": 1796828677.6315634
+   },
+   {
+    "dauer": 1071.9257695674896,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "9Z9wYR3D9bczVoBe5VXEoudKK1iiWX2niyzSa5fhpump",
+    "name": "$GTA6 Coin Solana",
+    "sol": 84.93927447400004,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796828680.4034028
    }
   ],
   "uebersicht": 1796827167.6022139
