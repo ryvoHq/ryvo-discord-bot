@@ -803,29 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4277,
+ "laeufe": 4278,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796852897.565834
   ],
   "stunde": [
-   {
-    "mint": "DxmGwrbKeeeJvDxR3iKDBXeupRzNKMJkuvmvNE5npump",
-    "spaet": true,
-    "t": 1796849372.4916275
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DE2NzoQFHybNmFpE5CTwtYcRfUeoYtGAEG9XtEi3pump",
-    "name": "American Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AOF",
-    "t": 1796849383.6295936
-   },
    {
     "dauer": 179.44315814971924,
     "ersteller_verkauft": false,
@@ -1100,6 +1084,33 @@
     "spaet": false,
     "symbol": "MSFT",
     "t": 1796852877.265763
+   },
+   {
+    "dauer": 105.20070886611938,
+    "ersteller_verkauft": false,
+    "kaeufer": 477,
+    "mint": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+    "name": "Vanish labs",
+    "sol": 86.62114176299991,
+    "spaet": false,
+    "symbol": "Vanish",
+    "t": 1796853039.083485
+   },
+   {
+    "dauer": 124.04442381858826,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "EM5U7VUgD1A8qMYyhgmWpmvH2eeX8HAXDxnpCSbhpump",
+    "name": "Business",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XBusiness",
+    "t": 1796853107.5247066
+   },
+   {
+    "mint": "56eSVWVjGDJs6qRoNHT1RPq6U74TkjT55NFEnXc9pump",
+    "spaet": true,
+    "t": 1796853121.9172938
    }
   ],
   "uebersicht": 1796850154.3898551
