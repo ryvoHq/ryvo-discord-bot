@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4212,
+ "laeufe": 4213,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,72 +795,6 @@
    1796832666.0410762
   ],
   "stunde": [
-   {
-    "dauer": 294.7599399089813,
-    "ersteller_verkauft": false,
-    "kaeufer": 170,
-    "mint": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
-    "name": "Pumpball",
-    "sol": 85.16770513899998,
-    "spaet": false,
-    "symbol": "Pumpball",
-    "t": 1796831395.7181911
-   },
-   {
-    "dauer": 956.106214761734,
-    "ersteller_verkauft": true,
-    "kaeufer": 146,
-    "mint": "H2Xet1NTbzederPYN4goYQdKNYGwvrgtd9Y6yavpump",
-    "name": "Post-Quantum Cat",
-    "sol": 84.72800097900003,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796831405.7000334
-   },
-   {
-    "dauer": 140.50840377807617,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "E2haTafsYii7yT2o6bqH8JCRusMRXg2EVxgVtFVpump",
-    "name": "You guys are getting paid?",
-    "sol": 0.33821322799999987,
-    "spaet": false,
-    "symbol": "GETPAID",
-    "t": 1796831416.875144
-   },
-   {
-    "dauer": 187.6054446697235,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "HsAdHb7mJS987A1n4mJrBWsGbegPDiubn3GfQwidpump",
-    "name": "Chaotic Rocket",
-    "sol": 0.0383281659999999,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796831420.7616599
-   },
-   {
-    "dauer": 334.9987030029297,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "9sNyWBGaCRkby2rPSpLfgxHNn3GboZu8uxk6yaEGpump",
-    "name": "EXIT",
-    "sol": 1.6576637410000001,
-    "spaet": false,
-    "symbol": "$EXIT$",
-    "t": 1796831440.1338744
-   },
-   {
-    "dauer": 382.88113713264465,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "p7q94otCv51pgKGBvEG2GPb4WtfbHP3HezhfnwHpump",
-    "name": "Top Rapist",
-    "sol": 1.1772934989999997,
-    "spaet": false,
-    "symbol": "TateRape",
-    "t": 1796831481.0170243
-   },
    {
     "mint": "FreWLKPqWUJ8XWvzY34UXFJRrbUvAE4C1V7r1n1Lpump",
     "spaet": true,
@@ -1151,9 +1085,25 @@
     "spaet": false,
     "symbol": "$HOHO",
     "t": 1796834813.7196531
+   },
+   {
+    "dauer": 228.45944905281067,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "GEZm5vN1vfQr84CUDTy2Qtviw2JDmNLs9rE2cvYwpump",
+    "name": "cat cow",
+    "sol": 0.3345159789999998,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796835129.1687734
+   },
+   {
+    "mint": "8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump",
+    "spaet": true,
+    "t": 1796835179.1398993
    }
   ],
-  "uebersicht": 1796831466.1161346
+  "uebersicht": 1796835238.9777849
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
