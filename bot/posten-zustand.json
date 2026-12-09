@@ -775,45 +775,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4028,
+ "laeufe": 4029,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796783129.602328
   ],
   "stunde": [
-   {
-    "mint": "8KHuzz5oLCRHyXVJKQhB6TRzKEH9k2BE3mpeisyipump",
-    "spaet": true,
-    "t": 1796779852.988099
-   },
-   {
-    "mint": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm",
-    "spaet": true,
-    "t": 1796779886.619846
-   },
-   {
-    "dauer": 166.96237230300903,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "CSfqJbs3B8TuY6mcbhbH9ELz4aYewyrKkVnmrXcjpump",
-    "name": "dog wif cap",
-    "sol": 6.186522213000001,
-    "spaet": false,
-    "symbol": "cap",
-    "t": 1796780059.744843
-   },
-   {
-    "dauer": 119.73821306228638,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "B8weVYCJJPKKzzDATGJrciEN25nnKYshExuRHmAApump",
-    "name": "Check Engine Cat",
-    "sol": 0.23111950399999986,
-    "spaet": false,
-    "symbol": "CELCAT",
-    "t": 1796780095.5930703
-   },
    {
     "dauer": 288.66420698165894,
     "ersteller_verkauft": false,
@@ -1019,6 +987,27 @@
     "spaet": false,
     "symbol": "$banana",
     "t": 1796783049.4292393
+   },
+   {
+    "mint": "GqxeDjk7dxPYmLcn2Z9YN1rMFvP2aNgMCJEGBLFXpump",
+    "spaet": true,
+    "t": 1796783486.37678
+   },
+   {
+    "dauer": 2068.227923631668,
+    "ersteller_verkauft": true,
+    "kaeufer": 160,
+    "mint": "8u4GJ5fxxCBPT2ZHEkukqQocgqwfWvZzTUQYvaxtpump",
+    "name": "PQC_Post-quantum cryptography",
+    "sol": 84.45855456200006,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796783507.344607
+   },
+   {
+    "mint": "HhRSohRKqacUmsNRhJ1USAnbgSMMfgHaCXQQRLj2uxTQ",
+    "spaet": true,
+    "t": 1796783605.6225104
    }
   ],
   "uebersicht": 1796782229.6383443
