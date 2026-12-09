@@ -787,27 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4185,
+ "laeufe": 4186,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796823787.9042718,
    1796825367.74089,
    1796826267.648848,
    1796826267.648848
   ],
   "stunde": [
-   {
-    "dauer": 686.4241738319397,
-    "ersteller_verkauft": true,
-    "kaeufer": 145,
-    "mint": "HcL3LTCZj9cWWtrosibvaVUNRK8pRXzMFXMEZMdQpump",
-    "name": "Rockstar Games",
-    "sol": 85.00535914400007,
-    "spaet": false,
-    "symbol": "Rockstar",
-    "t": 1796823665.8706977
-   },
    {
     "dauer": 203.22795939445496,
     "ersteller_verkauft": false,
@@ -1025,6 +1013,11 @@
     "mint": "GuvCjhyZJvEJkhsLtWGHgdFMDPmSnYT3gJLQBaCApump",
     "spaet": true,
     "t": 1796827005.506289
+   },
+   {
+    "mint": "7jZbMNY9hzJyfpsDuxLb2KVJ4BS66jLHzyuwy66Jdj9G",
+    "spaet": true,
+    "t": 1796827363.8667421
    }
   ],
   "uebersicht": 1796827167.6022139
@@ -1033,7 +1026,7 @@
   "BRETT": 1796424691.6215265,
   "BTC": 1796657919.5698905,
   "DOGE": 1796424691.6215265,
-  "ETH": 1796560377.0922198,
+  "ETH": 1796827526.0325878,
   "FARTCOIN": 1796424691.6215265,
   "HYPE": 1796822889.8110354,
   "MOODENG": 1796424691.6215265,
