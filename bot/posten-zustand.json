@@ -787,10 +787,12 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4171,
+ "laeufe": 4172,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796823787.9042718
+  ],
   "stunde": [
    {
     "dauer": 528.6534328460693,
@@ -998,6 +1000,39 @@
     "spaet": false,
     "symbol": "G$nake",
     "t": 1796823105.9493082
+   },
+   {
+    "dauer": 1010.7661447525024,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "ghus8dcxFJakW9kN7FxvkQuo7VgSNpNWYRsEunwpump",
+    "name": "13 Quantum Computers",
+    "sol": 0.03492270200000001,
+    "spaet": false,
+    "symbol": "13QUANTUM",
+    "t": 1796823556.2081695
+   },
+   {
+    "dauer": 356.463787317276,
+    "ersteller_verkauft": false,
+    "kaeufer": 481,
+    "mint": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+    "name": "P=PE",
+    "sol": 85.00536079099983,
+    "spaet": false,
+    "symbol": "P=PE",
+    "t": 1796823617.1134522
+   },
+   {
+    "dauer": 686.4241738319397,
+    "ersteller_verkauft": true,
+    "kaeufer": 145,
+    "mint": "HcL3LTCZj9cWWtrosibvaVUNRK8pRXzMFXMEZMdQpump",
+    "name": "Rockstar Games",
+    "sol": 85.00535914400007,
+    "spaet": false,
+    "symbol": "Rockstar",
+    "t": 1796823665.8706977
    }
   ],
   "uebersicht": 1796823488.2293077
