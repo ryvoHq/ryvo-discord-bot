@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4292,
+ "laeufe": 4293,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -813,27 +813,6 @@
    1796856537.239365
   ],
   "stunde": [
-   {
-    "mint": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
-    "spaet": true,
-    "t": 1796853550.8136458
-   },
-   {
-    "mint": "5dM4faQderxsKJTudh36TAUPk2YXDnCaBXuBU6yppump",
-    "spaet": true,
-    "t": 1796853606.6483383
-   },
-   {
-    "dauer": 522.7259206771851,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "5BmSMtSjRk6yAwhUKFazS677JL9R82E6PDj3731gpump",
-    "name": "FIGHT",
-    "sol": 84.75556808900005,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796853796.7922297
-   },
    {
     "dauer": 346.8575656414032,
     "ersteller_verkauft": false,
@@ -1143,9 +1122,58 @@
     "spaet": false,
     "symbol": "#FYM",
     "t": 1796856922.8078423
+   },
+   {
+    "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+    "spaet": true,
+    "t": 1796857155.6094437
+   },
+   {
+    "dauer": 478.52953577041626,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+    "name": "$1 and a dream",
+    "sol": 85.00535911799997,
+    "spaet": false,
+    "symbol": "$1",
+    "t": 1796857219.0208359
+   },
+   {
+    "dauer": 1455.756977558136,
+    "ersteller_verkauft": false,
+    "kaeufer": 336,
+    "mint": "2jHeSWvdyV9ZDgfG6p41GGxSHqYumZKzkSBiE1r9SyRe",
+    "name": "Hitlerite Fapping Machine",
+    "sol": 98.81659749599994,
+    "spaet": false,
+    "symbol": "HFM",
+    "t": 1796857330.6042032
+   },
+   {
+    "dauer": 36.721925497055054,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "4SdvBkC22xFXr83gBLzBGE3SvGcDoHxMdiMP6CYSpump",
+    "name": "mayhem",
+    "sol": 14.266667602999995,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1796857376.073098
+   },
+   {
+    "dauer": 295.51799392700195,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "6xGKtCmEKgAWhBSSdj6cUprhRdA2tZgusnT1DhHSpump",
+    "name": "Starknet",
+    "sol": 84.70145396599997,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796857433.7957315
    }
   ],
-  "uebersicht": 1796853798.8873844
+  "uebersicht": 1796857437.062658
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
