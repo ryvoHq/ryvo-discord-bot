@@ -787,24 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4147,
+ "laeufe": 4148,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796814646.131424
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "WEwBpi7fLoByGDdkocz4G64pGBeX4PfNiBqz2Zwpump",
-    "name": "National Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOAF",
-    "t": 1796813424.0582752
-   },
    {
     "dauer": 1108.9810066223145,
     "ersteller_verkauft": true,
@@ -945,6 +934,17 @@
     "spaet": false,
     "symbol": "HNR",
     "t": 1796816348.1925256
+   },
+   {
+    "dauer": 7.686067342758179,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+    "name": "updog",
+    "sol": 85.00535908000005,
+    "spaet": false,
+    "symbol": "UPDOG",
+    "t": 1796816964.8748684
    }
   ],
   "uebersicht": 1796816197.37457
