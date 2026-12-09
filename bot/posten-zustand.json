@@ -775,41 +775,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4003,
+ "laeufe": 4004,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796773958.3346956,
-   1796774558.6619954
+   1796774558.6619954,
+   1796776715.143186
   ],
   "stunde": [
-   {
-    "dauer": 168.15226078033447,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "CCFr8bfhXU1g9SGQZVVwvytxMJRhMGotALoQD673pump",
-    "name": "MORTGAGE FROG",
-    "sol": 0.43623836900000024,
-    "spaet": false,
-    "symbol": "MORTFROG",
-    "t": 1796772953.5936413
-   },
-   {
-    "dauer": 8.864380598068237,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "2XbN9NmPNg42gmC25J7MnpW8WLpGT19pmrap4ATnpump",
-    "name": "The American Party",
-    "sol": 85.00535907200002,
-    "spaet": false,
-    "symbol": "AMERICA",
-    "t": 1796772998.1605265
-   },
-   {
-    "mint": "E5te8yMQFk3T28cBgjAu37EEwmXofbo7RtTWGRDcKWcL",
-    "spaet": true,
-    "t": 1796773029.771881
-   },
    {
     "mint": "kWU17J3U5uGw4GTg4NnJY3J1PBUF6evRpCTNob1pump",
     "spaet": true,
@@ -1137,6 +1111,49 @@
     "spaet": false,
     "symbol": "MAX",
     "t": 1796776402.7136455
+   },
+   {
+    "dauer": 1207.5044574737549,
+    "ersteller_verkauft": false,
+    "kaeufer": 176,
+    "mint": "7vJZNHLZKUsZRTfaAJ8G7GdvcGxzoBQv3cGBzECRpump",
+    "name": "PAR",
+    "sol": 83.86264490200004,
+    "spaet": false,
+    "symbol": "PAR",
+    "t": 1796776615.7218823
+   },
+   {
+    "dauer": 355.9162948131561,
+    "ersteller_verkauft": false,
+    "kaeufer": 574,
+    "mint": "GZvd6jMBvatTv3hadFZwxkvwQqoZK2W8taB9ifke65rm",
+    "name": "MAXX",
+    "sol": 87.57387034599988,
+    "spaet": false,
+    "symbol": "MAXX",
+    "t": 1796776633.9016142
+   },
+   {
+    "dauer": 94.77104020118713,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "Am6GqsquDJikDLNQKTczz2ip7nksFvB7LdnP2x6gpump",
+    "name": "reddit guy ",
+    "sol": 0.4350383479999998,
+    "spaet": false,
+    "symbol": "RDGY",
+    "t": 1796776641.2988951
+   },
+   {
+    "mint": "G4pobRLEB6nD2oPVLWCBFoZpdfhCFYaCXVNyrdfBpump",
+    "spaet": true,
+    "t": 1796776666.7074153
+   },
+   {
+    "mint": "9uWzMZPjmXNsAdcbMHYnjNXsLzGg4WQWRk6LJjRTpump",
+    "spaet": true,
+    "t": 1796776686.1981127
    }
   ],
   "uebersicht": 1796773958.3346956
