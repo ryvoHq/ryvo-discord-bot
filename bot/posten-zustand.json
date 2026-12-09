@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-09",
  "ebenen_krypto": "2026-12-09",
- "ebenen_trad": "2026-12-08",
+ "ebenen_trad": "2026-12-09",
  "ezb_tag": "2026-12-08",
  "gesehen": [
   "https://www.moneycontrol.com/news/business/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision-2-14099330.html",
@@ -787,24 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4149,
+ "laeufe": 4150,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796814646.131424
+   1796814646.131424,
+   1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 1108.9810066223145,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "4ZaJf3Wb1mgKnwrWoj1reJyF1Y1hv277nJqgNwaupump",
-    "name": "wizko",
-    "sol": 85.00535912500001,
-    "spaet": false,
-    "symbol": "wizko",
-    "t": 1796814053.8699446
-   },
    {
     "dauer": 149.82261419296265,
     "ersteller_verkauft": true,
@@ -961,6 +951,17 @@
     "spaet": false,
     "symbol": "$CCOW",
     "t": 1796817383.0233152
+   },
+   {
+    "dauer": 608.9464416503906,
+    "ersteller_verkauft": false,
+    "kaeufer": 625,
+    "mint": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy",
+    "name": "Pumpball",
+    "sol": 85.00536138600005,
+    "spaet": false,
+    "symbol": "Pumpball",
+    "t": 1796817399.0088694
    }
   ],
   "uebersicht": 1796816197.37457
