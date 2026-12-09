@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4090,
+ "laeufe": 4091,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,28 +795,6 @@
    1796798991.972049
   ],
   "stunde": [
-   {
-    "dauer": 279.66517305374146,
-    "ersteller_verkauft": true,
-    "kaeufer": 279,
-    "mint": "6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m",
-    "name": "RegScript",
-    "sol": 85.00536023599969,
-    "spaet": false,
-    "symbol": "®️",
-    "t": 1796797357.5602798
-   },
-   {
-    "dauer": 21.02139663696289,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "8n9ffpYfXK8beKaN7JePv8rDiAGWE7zPBTYNeYLupump",
-    "name": "cig",
-    "sol": 3.3531515689999996,
-    "spaet": false,
-    "symbol": "cig",
-    "t": 1796797412.1063473
-   },
    {
     "dauer": 1471.8074300289154,
     "ersteller_verkauft": true,
@@ -974,6 +952,22 @@
     "mint": "9QxMSHZe9pjnDnn9FvFExEG3Sia5SbYBU3Nbwk6Wpump",
     "spaet": true,
     "t": 1796800857.8030086
+   },
+   {
+    "mint": "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump",
+    "spaet": true,
+    "t": 1796801029.8998218
+   },
+   {
+    "dauer": 154.14391684532166,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "E9JaM3WAoWz2wMArKYgAPu66hSxgi2TxUKsHa71gpump",
+    "name": "MAN",
+    "sol": 0.20197452100000035,
+    "spaet": false,
+    "symbol": "#1",
+    "t": 1796801100.5371745
    }
   ],
   "uebersicht": 1796800885.7120447
