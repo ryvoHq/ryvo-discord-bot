@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4001,
+ "laeufe": 4002,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,27 +783,6 @@
    1796774558.6619954
   ],
   "stunde": [
-   {
-    "dauer": 289.32562494277954,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "AfwCvMD34w2ZoLEir5ekbryGPvmqt4BKFJrhRzRkpump",
-    "name": "The American Party",
-    "sol": 85.00535910300003,
-    "spaet": false,
-    "symbol": "AMERICA",
-    "t": 1796772351.5254583
-   },
-   {
-    "mint": "9QXCS9m8UZ5vQkzBmAEwMKFBbg1L9hqsutePRsJZdozk",
-    "spaet": true,
-    "t": 1796772355.765862
-   },
-   {
-    "mint": "5wqHe7FrqvTzz87Ti3KTyypeFbv8mMPFf3rA8Evdpump",
-    "spaet": true,
-    "t": 1796772432.1201317
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1081,6 +1060,55 @@
     "spaet": false,
     "symbol": "AMEP",
     "t": 1796775762.6568427
+   },
+   {
+    "dauer": 89.0046272277832,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "FnwPvQEJQGeLWw2p1gCx8ECBU1aMsMFDKPnbq7fRpump",
+    "name": "official xiri coin",
+    "sol": 9.841188238999997,
+    "spaet": false,
+    "symbol": "XIRI",
+    "t": 1796775818.821447
+   },
+   {
+    "dauer": 269.5843343734741,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "ANKM9tCSWtF7XomGrgBpNucLvijNwoMJAYZ2qQ6dpump",
+    "name": "Gucci Rick",
+    "sol": 0.3400648930000001,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796775856.0664907
+   },
+   {
+    "dauer": 80.52931618690491,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "GLT2V39dLGTJ27twSX4L5YsX9FKywiN7o88qTCifpump",
+    "name": "official puxm xiri coin",
+    "sol": 8.086802966000002,
+    "spaet": false,
+    "symbol": "puxm",
+    "t": 1796776021.137505
+   },
+   {
+    "dauer": 301.2686650753021,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
+    "name": "Hearing Rumors",
+    "sol": 84.97441184800003,
+    "spaet": false,
+    "symbol": "RUMORS",
+    "t": 1796776026.1377888
+   },
+   {
+    "mint": "6iy1t8FaSAdSQbPgrTjgpGKhiz2mZzEu8FFTQZyJsLR7",
+    "spaet": true,
+    "t": 1796776052.4460335
    }
   ],
   "uebersicht": 1796773958.3346956
