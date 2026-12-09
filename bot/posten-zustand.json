@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4262,
+ "laeufe": 4263,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,22 +812,6 @@
    1796848612.5088496
   ],
   "stunde": [
-   {
-    "dauer": 187.39306116104126,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "EwGqYLeTyJRNtAGsvHD44GmnJKo3bKQBraYyCgA5pump",
-    "name": "cat cow",
-    "sol": -2.0821898280000015,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1796845306.529817
-   },
-   {
-    "mint": "9r2yPQZq4bx9FkC56gWbdj4bFgEhjAz7UmhmLn8Upump",
-    "spaet": true,
-    "t": 1796845352.1714437
-   },
    {
     "dauer": 106.12012076377869,
     "ersteller_verkauft": true,
@@ -971,6 +955,32 @@
     "spaet": false,
     "symbol": "DOGE PAID",
     "t": 1796848575.720473
+   },
+   {
+    "mint": "DC5cXqm8Yds2vDjkPWkWF8QwtY9oAmRfNsrnpfgNpump",
+    "spaet": true,
+    "t": 1796848684.1248722
+   },
+   {
+    "dauer": 122.53582501411438,
+    "ersteller_verkauft": false,
+    "kaeufer": 331,
+    "mint": "6ztXAaWFxnoYhhnG4NWQap9sAPbX79R6GKVszZV3pump",
+    "name": "Sprinkles",
+    "sol": 64.76727587799985,
+    "spaet": false,
+    "symbol": "Sprinkles",
+    "t": 1796848796.1396158
+   },
+   {
+    "mint": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+    "spaet": true,
+    "t": 1796848853.8940256
+   },
+   {
+    "mint": "91PBPvjrM451vJEstp88QJJtRNMBnt4Zqct9DcDBpump",
+    "spaet": true,
+    "t": 1796848890.64256
    }
   ],
   "uebersicht": 1796846516.4624283
