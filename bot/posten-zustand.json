@@ -787,36 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4070,
+ "laeufe": 4071,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796794132.6977036,
-   1796794432.72935
+   1796794432.72935,
+   1796795332.706205
   ],
   "stunde": [
-   {
-    "dauer": 138.80710101127625,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "DETnrgM25okgwuHipPNixojjV8EKfM6Cs5Hf6jNfpump",
-    "name": "猫",
-    "sol": 0.17302592400000008,
-    "spaet": false,
-    "symbol": "猫",
-    "t": 1796791540.7929096
-   },
-   {
-    "dauer": 196.76281905174255,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "29miqKUCms41KA4jZHUu7ibEtN4RSHJ4znwQJmkrpump",
-    "name": "DERPCAT",
-    "sol": 2.2121845650000003,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1796791624.7205203
-   },
    {
     "dauer": 164.7866621017456,
     "ersteller_verkauft": false,
@@ -1093,6 +1072,28 @@
     "spaet": false,
     "symbol": "ForeFork",
     "t": 1796794945.9297707
+   },
+   {
+    "dauer": 1666.892301082611,
+    "ersteller_verkauft": true,
+    "kaeufer": 488,
+    "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+    "name": "Lean Directory",
+    "sol": 82.849264505,
+    "spaet": false,
+    "symbol": "LDR",
+    "t": 1796795125.9304018
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "58WpYfJ7oKKWm5ZyeyJSfLubbgRMMsan4QUwWowapump",
+    "name": "American Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1796795209.8588507
    }
   ],
   "uebersicht": 1796793173.1645381
