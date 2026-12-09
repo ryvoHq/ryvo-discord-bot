@@ -787,47 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4216,
+ "laeufe": 4217,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796832666.0410762,
    1796835840.743858
   ],
   "stunde": [
-   {
-    "dauer": 88.22073340415955,
-    "ersteller_verkauft": false,
-    "kaeufer": 164,
-    "mint": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
-    "name": "401K Coin",
-    "sol": 85.00535954200004,
-    "spaet": false,
-    "symbol": "401K",
-    "t": 1796832590.0297425
-   },
-   {
-    "dauer": 146.04318284988403,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "6FqJJjigycr31s51ohFhkjYxeWUXWWTErS77SYkHpump",
-    "name": "JUMP COIN",
-    "sol": 0.09030860100000027,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1796832691.1538355
-   },
-   {
-    "dauer": 242.69390153884888,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "6ZjhxLNX2YsXBRuVDsS1vTk8HqUArVQPsfMmMG43pump",
-    "name": "TEST",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TEST",
-    "t": 1796832779.1772382
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1078,6 +1044,33 @@
     "spaet": false,
     "symbol": "CAPY",
     "t": 1796836065.0119324
+   },
+   {
+    "dauer": 214.37723445892334,
+    "ersteller_verkauft": false,
+    "kaeufer": 178,
+    "mint": "2EKe1NJP5Bmbbjmv579wQjavNNzocsgBDdTYV6xSpump",
+    "name": "Bitcoin Bob",
+    "sol": 70.72012523999996,
+    "spaet": false,
+    "symbol": "BOB",
+    "t": 1796836322.308963
+   },
+   {
+    "dauer": 132.10068345069885,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "EQdN6ChAYRvZaAzdUMQSVRVJVsyya1WoHbtmFvxLpump",
+    "name": "SATOSHI",
+    "sol": 0.32048550200000003,
+    "spaet": false,
+    "symbol": "SATS",
+    "t": 1796836425.9300766
+   },
+   {
+    "mint": "4wLcXexBHMmGofhDtNjPr7tdBEJXariFb4U46i2Xpump",
+    "spaet": true,
+    "t": 1796836434.1506877
    }
   ],
   "uebersicht": 1796835238.9777849
