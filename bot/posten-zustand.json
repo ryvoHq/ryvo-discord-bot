@@ -787,44 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4169,
+ "laeufe": 4170,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump",
-    "name": "National Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOAF",
-    "t": 1796819312.600607
-   },
-   {
-    "dauer": 1374.8622105121613,
-    "ersteller_verkauft": true,
-    "kaeufer": 131,
-    "mint": "Hb5s5bPHF9mkari6gK9BXUBLqgZa96UAqjFJNkXMpump",
-    "name": "Starknet",
-    "sol": 85.00073016499995,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796819537.3215258
-   },
-   {
-    "dauer": 119.5089042186737,
-    "ersteller_verkauft": false,
-    "kaeufer": 157,
-    "mint": "75z3YdSwFwxMSsVjhQyBpWQVz8pEVJBfKkBVb1T1pump",
-    "name": "Bitcoin Cat",
-    "sol": 85.00535934099996,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1796819588.2447534
-   },
    {
     "dauer": 528.6534328460693,
     "ersteller_verkauft": false,
@@ -982,6 +949,55 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796822349.4852448
+   },
+   {
+    "dauer": 27.570028066635132,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "7VdF8G4vfbRajUxBJhNY3xWSbxn5WFET5sQoLDKqpump",
+    "name": "Crackcoin",
+    "sol": 85.00535908300002,
+    "spaet": false,
+    "symbol": "Crack",
+    "t": 1796822903.9286602
+   },
+   {
+    "dauer": 1731.8780608177185,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Htk3RJbWXavUbMh6R9X5ZyC4vXZgoADNT4s1Ug5Npump",
+    "name": "Megan Fox",
+    "sol": 0.376389303,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1796822911.508051
+   },
+   {
+    "mint": "CYm7DFLFWmWY7F1y4CyuZZfTohksc3JhYkkuMXgHEthd",
+    "spaet": true,
+    "t": 1796823016.4309807
+   },
+   {
+    "dauer": 254.0510618686676,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "6u9c9gzmwTL1gqbukuvGE7sgEASVL8NzBfhSuLNrpump",
+    "name": "The Amazon Monkey",
+    "sol": 0.07308756399999985,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1796823067.1569624
+   },
+   {
+    "dauer": 168.26905369758606,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "39K7LEYJLoSZTsy55ZPNkJkbG2kycEHfWj8n2Daepump",
+    "name": "The Good SNAKE 🐍",
+    "sol": 0.2340707639999995,
+    "spaet": false,
+    "symbol": "G$nake",
+    "t": 1796823105.9493082
    }
   ],
   "uebersicht": 1796819846.1386836
