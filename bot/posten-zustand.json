@@ -787,35 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4111,
+ "laeufe": 4112,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796804544.5591948,
-   1796805144.4790728
+   1796805144.4790728,
+   1796807002.4075038
   ],
   "stunde": [
-   {
-    "dauer": 148.17558121681213,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "9njRsepW7ktWHuVtXnF7tiaryF4XVmdnHmnZCvnRpump",
-    "name": "$LUTS",
-    "sol": 0.451956235,
-    "spaet": false,
-    "symbol": "$LUTS",
-    "t": 1796803180.3882182
-   },
-   {
-    "mint": "J4DKi7yCk9AuPhRne2PdAsPGk4Ai3sLqFDuxq5NMpump",
-    "spaet": true,
-    "t": 1796803311.2117665
-   },
-   {
-    "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump",
-    "spaet": true,
-    "t": 1796803335.4441986
-   },
    {
     "mint": "3vdJoBtgxYz7DKT7C3jpUZkTYVUCiEXFxX5LQzBdpump",
     "spaet": true,
@@ -993,6 +973,22 @@
     "spaet": false,
     "symbol": "Treasures",
     "t": 1796806596.0520725
+   },
+   {
+    "mint": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE",
+    "spaet": true,
+    "t": 1796806739.9583933
+   },
+   {
+    "dauer": 288.8624584674835,
+    "ersteller_verkauft": true,
+    "kaeufer": 341,
+    "mint": "f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump",
+    "name": "Miracle Tip",
+    "sol": 85.01029755500008,
+    "spaet": false,
+    "symbol": "MIRACLETIP",
+    "t": 1796806960.2730663
    }
   ],
   "uebersicht": 1796804544.5591948
@@ -1028,8 +1024,8 @@
    "zeit": 1796745862.5172386
   },
   "fvg:ETH": {
-   "t": 1796742000000,
-   "zeit": 1796745862.5172386
+   "t": 1796803200000,
+   "zeit": 1796807000.548693
   },
   "fvg:SOL": {
    "t": 1796742000000,
