@@ -787,27 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4066,
+ "laeufe": 4067,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796794132.6977036
+  ],
   "stunde": [
-   {
-    "mint": "6VECjQk9bReD5qcZrzhPMgU3Qho3SowKm5FZTFzUpump",
-    "spaet": true,
-    "t": 1796790386.9483604
-   },
-   {
-    "dauer": 5.657242774963379,
-    "ersteller_verkauft": false,
-    "kaeufer": 81,
-    "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
-    "name": "Retail",
-    "sol": 85.00535918700005,
-    "spaet": false,
-    "symbol": "Retail",
-    "t": 1796790442.781695
-   },
    {
     "dauer": 173.07346057891846,
     "ersteller_verkauft": false,
@@ -1030,6 +1016,50 @@
     "spaet": false,
     "symbol": "Outsiders",
     "t": 1796793772.4953086
+   },
+   {
+    "dauer": 150.86636996269226,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "GNcXUrWDpfp5cJGqX9N2Smckm7aF6RkEumdABacspump",
+    "name": "do you know the muffin man",
+    "sol": 0.22718981299999835,
+    "spaet": false,
+    "symbol": "gingy",
+    "t": 1796793863.120248
+   },
+   {
+    "dauer": 242.32117891311646,
+    "ersteller_verkauft": false,
+    "kaeufer": 463,
+    "mint": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+    "name": "quantumaxinu",
+    "sol": 85.69941220499996,
+    "spaet": false,
+    "symbol": "max",
+    "t": 1796793929.9279644
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5uPwD3JCtc3VjTji6iN5HW6EwnMkgiqzjqzYL9CEpump",
+    "name": "The Cupsey Files",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1796794029.2882826
+   },
+   {
+    "dauer": 46.8093523979187,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "Gw3Kw4cQb5KPgtcpejjZRBbJggqhvmkiB3LfTfKPpump",
+    "name": "spinning duck",
+    "sol": 0.7721370679999999,
+    "spaet": false,
+    "symbol": "ducks",
+    "t": 1796794103.6433368
    }
   ],
   "uebersicht": 1796793173.1645381
