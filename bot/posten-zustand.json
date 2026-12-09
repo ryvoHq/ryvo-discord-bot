@@ -775,25 +775,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4051,
+ "laeufe": 4052,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796787071.9130511,
-   1796788626.4666321
+   1796788626.4666321,
+   1796790125.6792233
   ],
   "stunde": [
-   {
-    "dauer": 274.15109038352966,
-    "ersteller_verkauft": false,
-    "kaeufer": 139,
-    "mint": "B9vz6oi8dEhJ4kr2xGLH1oFDMPKEa3uepz9fKwzspump",
-    "name": "Saturn",
-    "sol": 85.00535940599997,
-    "spaet": false,
-    "symbol": "Saturn",
-    "t": 1796786321.659003
-   },
    {
     "dauer": 473.53398728370667,
     "ersteller_verkauft": true,
@@ -1075,6 +1065,33 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1796789822.068278
+   },
+   {
+    "dauer": 1191.1334118843079,
+    "ersteller_verkauft": false,
+    "kaeufer": 922,
+    "mint": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+    "name": "Bunker",
+    "sol": 86.22573532499973,
+    "spaet": false,
+    "symbol": "BUNKER",
+    "t": 1796789896.0342162
+   },
+   {
+    "mint": "B7RspPsxkDwnr1QAzY8zpGxkTTbkiM2kbbHL2V1epump",
+    "spaet": true,
+    "t": 1796789958.2706118
+   },
+   {
+    "dauer": 64.58634281158447,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "71BXApY65wocDeBe3h8y8vaxdJLMnLXnhvLVqkdjpump",
+    "name": "GIGACAT",
+    "sol": 1.2040412000000007,
+    "spaet": false,
+    "symbol": "GIGACAT",
+    "t": 1796789993.4656513
    }
   ],
   "uebersicht": 1796789525.7855287
