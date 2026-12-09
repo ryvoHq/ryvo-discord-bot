@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4186,
+ "laeufe": 4187,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,33 +796,6 @@
    1796826267.648848
   ],
   "stunde": [
-   {
-    "dauer": 203.22795939445496,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "5Ev3KLjxfCdubo7xk3hQPnyGvzPTBKbdu2WVniuGpump",
-    "name": "Peecoin",
-    "sol": 85.00535910500001,
-    "spaet": false,
-    "symbol": "P",
-    "t": 1796823944.1222043
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796823944.630628
-   },
-   {
-    "mint": "DvxZVgkWDarpQUC1kGKiaHw4dpMK2bNfhjFqw8ujpump",
-    "spaet": true,
-    "t": 1796824075.3363004
-   },
    {
     "dauer": 111.12102103233337,
     "ersteller_verkauft": false,
@@ -1018,6 +991,22 @@
     "mint": "7jZbMNY9hzJyfpsDuxLb2KVJ4BS66jLHzyuwy66Jdj9G",
     "spaet": true,
     "t": 1796827363.8667421
+   },
+   {
+    "dauer": 115.0150260925293,
+    "ersteller_verkauft": false,
+    "kaeufer": 473,
+    "mint": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+    "name": "Penisqueefcoin",
+    "sol": 85.37826839099961,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796827581.661507
+   },
+   {
+    "mint": "B2vDZ2h1EKgzKBNZCWsr6iLwwoqUPu9CEoRKaGPEpump",
+    "spaet": true,
+    "t": 1796827597.4001362
    }
   ],
   "uebersicht": 1796827167.6022139
