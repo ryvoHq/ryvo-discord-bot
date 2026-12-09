@@ -787,36 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4080,
+ "laeufe": 4081,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796794432.72935,
    1796795332.706205,
-   1796796892.0044184
+   1796796892.0044184,
+   1796798092.0751858
   ],
   "stunde": [
-   {
-    "dauer": 306.87205958366394,
-    "ersteller_verkauft": false,
-    "kaeufer": 427,
-    "mint": "CddDnKfzyKqS8bEnbe6MtXcRfwifK41Y8zw5hv4Wpump",
-    "name": "The Leader",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Cupsey",
-    "t": 1796794217.9218206
-   },
-   {
-    "mint": "Hn8xXfkZEhqeKxkeLK5BjisUWiXFANhKHzWYs7aRpump",
-    "spaet": true,
-    "t": 1796794377.2317097
-   },
-   {
-    "mint": "2vJpSEmLdwp9z5P9weMy8HmbX44bzA9mQGL2bd59edoU",
-    "spaet": true,
-    "t": 1796794397.8943217
-   },
    {
     "dauer": 795.7429420948029,
     "ersteller_verkauft": true,
@@ -1045,6 +1024,17 @@
     "spaet": false,
     "symbol": "cig",
     "t": 1796797412.1063473
+   },
+   {
+    "dauer": 1471.8074300289154,
+    "ersteller_verkauft": true,
+    "kaeufer": 593,
+    "mint": "C8gsSYo7toXcNhxUPeM4hVTyWmnsBmAzBtdFMYe5pump",
+    "name": "Burn",
+    "sol": 84.74387847999986,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1796797959.4435513
    }
   ],
   "uebersicht": 1796797191.7883606
