@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4207,
+ "laeufe": 4208,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,37 +796,6 @@
    1796832666.0410762
   ],
   "stunde": [
-   {
-    "mint": "FXJVK7JFDHHnGZ24L2YFWyLjwNHCdh4eNLc5dUyZpump",
-    "spaet": true,
-    "t": 1796829865.0885327
-   },
-   {
-    "mint": "7bMsq72sb1aQHCFA6AJJsMqCHQweP3V1wfPCamJppump",
-    "spaet": true,
-    "t": 1796829866.9489686
-   },
-   {
-    "mint": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
-    "spaet": true,
-    "t": 1796829996.4586756
-   },
-   {
-    "mint": "7wEVuCNgCkXtCcTUaTFa5BR2KZJwWaf5UrE74yFmpump",
-    "spaet": true,
-    "t": 1796830104.3326359
-   },
-   {
-    "dauer": 867.7255766391754,
-    "ersteller_verkauft": true,
-    "kaeufer": 131,
-    "mint": "2p6gQF1yAc3byfDXHqA5F3DymfzZMhoMZJb5bKmPpump",
-    "name": "Rockstar Games",
-    "sol": 85.37444423900011,
-    "spaet": false,
-    "symbol": "Rockstar",
-    "t": 1796830104.77383
-   },
    {
     "mint": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
     "spaet": true,
@@ -1178,6 +1147,43 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1796833240.1134295
+   },
+   {
+    "mint": "3rbh7vzmyMgSmgssKHLn8iprVbsNgnWEj4h98hQhpump",
+    "spaet": true,
+    "t": 1796833529.5713656
+   },
+   {
+    "dauer": 61.24418115615845,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "3zeW6PkS2FPB7x5F2EBbq89i9caXeNPWFwS8ckLopump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796833529.9737594
+   },
+   {
+    "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+    "spaet": true,
+    "t": 1796833535.401787
+   },
+   {
+    "dauer": 62.82087182998657,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "ETDoK2jyajgp9TaKVuscKZqU5m1XvzvdgbgBtRbfpump",
+    "name": "Simpson",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "#Omer",
+    "t": 1796833700.4917483
+   },
+   {
+    "mint": "FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump",
+    "spaet": true,
+    "t": 1796833707.5708988
    }
   ],
   "uebersicht": 1796831466.1161346
