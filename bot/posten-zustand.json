@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4245,
+ "laeufe": 4246,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796842226.528862
   ],
   "stunde": [
-   {
-    "dauer": 449.9174919128418,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "HUqW6WCFX9XKcqbMFZTxeuB4iNxTKTfgaW2CThXppump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796840597.8387804
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "TgNPno6PUeXSrhraBRKa89F9U74pjcxGGVELiskpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796840626.3950486
-   },
    {
     "dauer": 316.7297115325928,
     "ersteller_verkauft": true,
@@ -1061,13 +1039,73 @@
     "spaet": false,
     "symbol": "fomo",
     "t": 1796843993.5786834
+   },
+   {
+    "dauer": 131.28967213630676,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "AfsnbZrCq8QbjiT7ZuDcvaryUb8rsTkQazJKNhugpump",
+    "name": "WISHMAW",
+    "sol": -0.7859370830000001,
+    "spaet": false,
+    "symbol": "WISHES",
+    "t": 1796844074.0799367
+   },
+   {
+    "dauer": 603.595059633255,
+    "ersteller_verkauft": false,
+    "kaeufer": 121,
+    "mint": "AcRgtYKayaex9tw7XnhdqKadwSPwykcWJTaQwYXdNmnS",
+    "name": "Dog Invest",
+    "sol": 82.77059585699995,
+    "spaet": false,
+    "symbol": "401K9",
+    "t": 1796844103.975326
+   },
+   {
+    "dauer": 179.79264569282532,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "2YPae3r7wD2uSAhi6GUzofijfA9kUievFqNYDg5Jpump",
+    "name": "Screaming Vandal",
+    "sol": 0.290729871,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796844127.6554248
+   },
+   {
+    "dauer": 139.22308540344238,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "E7WXC38roavCP9WAc9wBeJd4wW2VwNZzMiM5v5qRpump",
+    "name": "Loneliness",
+    "sol": 0.3884709970000001,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1796844183.8384254
+   },
+   {
+    "mint": "1WsNXU2dx8tEXajGYF3B82kKnZUa9DovmRQMunZpump",
+    "spaet": true,
+    "t": 1796844234.6534688
+   },
+   {
+    "dauer": 98.18741250038147,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CVCHzrGiG85cMD7nRWAMyj3qkCiAY6rK4HbfGjPNpump",
+    "name": "WISHMAW",
+    "sol": 0.3889758800000003,
+    "spaet": false,
+    "symbol": "WISHES",
+    "t": 1796844325.7338061
    }
   ],
   "uebersicht": 1796842526.2517354
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1796657919.5698905,
+  "BTC": 1796844372.8313212,
   "DOGE": 1796424691.6215265,
   "ETH": 1796827526.0325878,
   "FARTCOIN": 1796424691.6215265,
