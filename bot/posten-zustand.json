@@ -787,46 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4177,
+ "laeufe": 4178,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796823787.9042718
+   1796823787.9042718,
+   1796825367.74089
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FerzNxmioLceao92GsDKpDqVgm2sYuma1zTKtoBpump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796821721.302068
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "YjxT5aZyL917M8e192KkT2G5KQVDw7eQRZYS54ypump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1796821733.8435526
-   },
-   {
-    "dauer": 109.01593065261841,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "FpcZSDtKix94qVFJKNuTrCh6SWN23J3S6inCw5rmpump",
-    "name": "No Community Coin",
-    "sol": 0.10974944599999992,
-    "spaet": false,
-    "symbol": "$NOCOM",
-    "t": 1796821754.7284236
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1022,6 +990,50 @@
     "mint": "F8gy4Tg5h5AodqHH2XqcRYcdKd7196yhgiB6K1KJpump",
     "spaet": true,
     "t": 1796825039.7635193
+   },
+   {
+    "dauer": 758.1584160327911,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "FhWztB3NUAMSkszL9NBnmgvaXXpim8is8mpaRodgpump",
+    "name": "Megan Fox",
+    "sol": 0.08135186600000019,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1796825074.2636251
+   },
+   {
+    "dauer": 79.51970934867859,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump",
+    "name": "One coin to unite the trenches",
+    "sol": 85.00535908600001,
+    "spaet": false,
+    "symbol": "one",
+    "t": 1796825237.6638885
+   },
+   {
+    "dauer": 342.5151777267456,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5gNupSpoe9quKoaPE8yzQiCszYgmBFJbnSTkhgqjpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 0.27014021600000027,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1796825247.3078716
+   },
+   {
+    "dauer": 370.6402826309204,
+    "ersteller_verkauft": false,
+    "kaeufer": 746,
+    "mint": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+    "name": "One coin to unite the trenches",
+    "sol": 94.88818097099995,
+    "spaet": false,
+    "symbol": "one",
+    "t": 1796825333.8438058
    }
   ],
   "uebersicht": 1796823488.2293077
