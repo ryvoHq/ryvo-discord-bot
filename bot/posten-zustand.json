@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4032,
+ "laeufe": 4033,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,17 +783,6 @@
    1796784029.7081256
   ],
   "stunde": [
-   {
-    "dauer": 729.275936126709,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "CrWWJLHqqjSCPGMdTBFLsH8YcA5GwrtFBppe3GLUpump",
-    "name": "GTAAAA66666666666666666",
-    "sol": 0.29195008899999975,
-    "spaet": false,
-    "symbol": "GT$$$$$AA",
-    "t": 1796780906.6135316
-   },
    {
     "mint": "871RGEDQ6CBF4Yg6C6S6cU6iAaKqA3NRtNuMvxrN7ahw",
     "spaet": true,
@@ -1009,6 +998,43 @@
     "spaet": false,
     "symbol": "Shitcoin",
     "t": 1796784357.5729063
+   },
+   {
+    "mint": "FfUwB9z2kvEWfLXf4bpJYR1WnePuin2Mh8mgi4YVCALL",
+    "spaet": true,
+    "t": 1796784409.9194586
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+    "name": "Clavicular",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1796784417.2179163
+   },
+   {
+    "mint": "4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump",
+    "spaet": true,
+    "t": 1796784499.1907868
+   },
+   {
+    "dauer": 0.0003914833068847656,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "B7ieTSRbwEUYS9Ad8jWNMGvs645mFiJz4eJQkb94pump",
+    "name": "Official Lilpump Coin",
+    "sol": 85.005359068,
+    "spaet": false,
+    "symbol": "LILPUMP",
+    "t": 1796784539.3041887
+   },
+   {
+    "mint": "53scVy3RLcTRUQ2BEVmkHtnJytUr6WmRKozn7a17pump",
+    "spaet": true,
+    "t": 1796784563.821547
    }
   ],
   "uebersicht": 1796782229.6383443
