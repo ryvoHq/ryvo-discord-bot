@@ -803,37 +803,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4260,
+ "laeufe": 4261,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796844970.9844022,
    1796847112.6564226,
-   1796847712.3331106
+   1796847712.3331106,
+   1796848612.5088496
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5ak8nkhs2wNGCPPEiDfbm73LzBHEXWC6ZvgsUKiFpump",
-    "name": "Bitcoin Reversal",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "REVBTC",
-    "t": 1796844842.1802702
-   },
-   {
-    "dauer": 809.0679407119751,
-    "ersteller_verkauft": true,
-    "kaeufer": 376,
-    "mint": "EznYKSiRSTvzEGzPCVPftRgXMwkXdzoJ54C7vBGUpump",
-    "name": "Love of Siam",
-    "sol": 84.90516208800022,
-    "spaet": false,
-    "symbol": "SIAM",
-    "t": 1796844970.9725199
-   },
    {
     "dauer": 187.39306116104126,
     "ersteller_verkauft": true,
@@ -960,6 +938,39 @@
     "spaet": false,
     "symbol": "REVBTC",
     "t": 1796848160.80206
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yRpJ32RNkPVDF8p8MT1bRDi13sYhS7dXWkbk7TKpump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796848441.2345526
+   },
+   {
+    "dauer": 424.93685126304626,
+    "ersteller_verkauft": false,
+    "kaeufer": 643,
+    "mint": "TownffxXfWGkJnYwsaA8UASh4bP5jkpcotpLDW2bu1Z",
+    "name": "Infinite Rocky",
+    "sol": 75.04877289199983,
+    "spaet": false,
+    "symbol": "Rocky",
+    "t": 1796848544.3283706
+   },
+   {
+    "dauer": 169.39289808273315,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "7suLmxoHPRnJx6pJjTar8umU6WaZhK2aZnYtDHAupump",
+    "name": "DOGE PAID",
+    "sol": 0.17075187600000044,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1796848575.720473
    }
   ],
   "uebersicht": 1796846516.4624283
