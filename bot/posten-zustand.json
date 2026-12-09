@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4127,
+ "laeufe": 4128,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,17 +795,6 @@
    1796810673.6172721
   ],
   "stunde": [
-   {
-    "dauer": 790.1646468639374,
-    "ersteller_verkauft": false,
-    "kaeufer": 561,
-    "mint": "BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump",
-    "name": "The Dwarf Planet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TESSTNO-2",
-    "t": 1796807808.1356905
-   },
    {
     "dauer": 1298.878739118576,
     "ersteller_verkauft": true,
@@ -994,6 +983,22 @@
     "spaet": false,
     "symbol": "FOOD",
     "t": 1796811093.4812226
+   },
+   {
+    "dauer": 241.91589498519897,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "JBVgqXSJwsLdEj1ZjsLEikwv7iPG4PvdQikgQue9pump",
+    "name": "Feral Specter",
+    "sol": 0.2526070020000002,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1796811483.9562244
+   },
+   {
+    "mint": "8VejkALhEugVM6Q5GGgcXJmaH3TbFmMpoArhNN6Apump",
+    "spaet": true,
+    "t": 1796811527.6778066
    }
   ],
   "uebersicht": 1796808201.1772685
