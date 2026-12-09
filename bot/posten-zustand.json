@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4114,
+ "laeufe": 4115,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -797,22 +797,6 @@
    1796807300.9626918
   ],
   "stunde": [
-   {
-    "dauer": 148.72995924949646,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "CZfhsPJXpMWWLPVfwyqT5Spho6hXVPfaizbYBjHLpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796804026.0381312
-   },
-   {
-    "mint": "6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump",
-    "spaet": true,
-    "t": 1796804233.7255824
-   },
    {
     "dauer": 123.09366106987,
     "ersteller_verkauft": false,
@@ -1018,6 +1002,17 @@
     "spaet": false,
     "symbol": "MIM",
     "t": 1796807554.7303252
+   },
+   {
+    "dauer": 790.1646468639374,
+    "ersteller_verkauft": false,
+    "kaeufer": 561,
+    "mint": "BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump",
+    "name": "The Dwarf Planet",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TESSTNO-2",
+    "t": 1796807808.1356905
    }
   ],
   "uebersicht": 1796804544.5591948
