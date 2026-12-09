@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4178,
+ "laeufe": 4179,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,33 +795,6 @@
    1796825367.74089
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6UM9RWxM7j5LZFmR4EzAugDjtgxaV7q5TMLguSMpump",
-    "name": "WCSR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WCSR",
-    "t": 1796821942.9819298
-   },
-   {
-    "dauer": 603.0338859558105,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "7k5kSVmMKdqaG81cCrALaxqNsyPsPsyCiJWSCchHpump",
-    "name": "ULTRAPAID",
-    "sol": 0.2057250290000004,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1796821984.0201313
-   },
-   {
-    "mint": "GpouGgSg9oFxHaGbFVRngKRGTypiigRX5DBfTtTupump",
-    "spaet": true,
-    "t": 1796822022.6044803
-   },
    {
     "dauer": 246.8115255832672,
     "ersteller_verkauft": true,
@@ -1034,6 +1007,33 @@
     "spaet": false,
     "symbol": "one",
     "t": 1796825333.8438058
+   },
+   {
+    "dauer": 207.18995261192322,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "EEYViMZuJ3ceecRP1jVC63HGARs541xdQyNJ8PCGpump",
+    "name": "NASA",
+    "sol": -0.03981292,
+    "spaet": false,
+    "symbol": "Nasa",
+    "t": 1796825465.2115626
+   },
+   {
+    "mint": "9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh",
+    "spaet": true,
+    "t": 1796825506.0387404
+   },
+   {
+    "dauer": 53.419145345687866,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "4CQpsXo5jtkTpnuPpquCRyxyQRcuP3FXzfQUaZPbpump",
+    "name": "UNITE COIN",
+    "sol": 0.4732858790000001,
+    "spaet": false,
+    "symbol": "UNITE",
+    "t": 1796825559.676672
    }
   ],
   "uebersicht": 1796823488.2293077
