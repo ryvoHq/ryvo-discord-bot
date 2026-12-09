@@ -775,26 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4048,
+ "laeufe": 4049,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796785572.2486086,
    1796787071.9130511,
    1796788626.4666321
   ],
   "stunde": [
-   {
-    "dauer": 424.1482982635498,
-    "ersteller_verkauft": false,
-    "kaeufer": 635,
-    "mint": "3E3mvb6eCgJHuQSp6iZJ1nejivQJDr3cU7QhSmtG9VPa",
-    "name": "Neruon Agent",
-    "sol": 84.95622501999983,
-    "spaet": false,
-    "symbol": "NERUON",
-    "t": 1796785360.3655655
-   },
    {
     "dauer": 141.0810980796814,
     "ersteller_verkauft": false,
@@ -1032,6 +1020,39 @@
     "spaet": false,
     "symbol": "EKOTEK",
     "t": 1796788857.860352
+   },
+   {
+    "dauer": 163.20554780960083,
+    "ersteller_verkauft": false,
+    "kaeufer": 471,
+    "mint": "5i34vAvGi1Gkhc47EoWCg8pcDaCYYV3YzQSMnugcpump",
+    "name": "el gato",
+    "sol": 82.78019546299997,
+    "spaet": false,
+    "symbol": "gato",
+    "t": 1796789028.5670226
+   },
+   {
+    "dauer": 174.93844056129456,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "AypTVPqQsQ8SJqJZcUBa2QZaaX973PnNQeWDFN5Gpump",
+    "name": "Screaming Vandal",
+    "sol": 0.1647333519999996,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796789120.3238633
+   },
+   {
+    "dauer": 74.81248593330383,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "GBWp2XoeV2i4iUdac6kUXgdNDnPjTVk5JysZfgUPpump",
+    "name": "Eat Shit and PEPE",
+    "sol": 0.35673731299999994,
+    "spaet": false,
+    "symbol": "SHITPEPE",
+    "t": 1796789180.8335998
    }
   ],
   "uebersicht": 1796785871.9521716
