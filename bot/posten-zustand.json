@@ -803,63 +803,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4257,
+ "laeufe": 4258,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796844970.9844022,
-   1796847112.6564226
+   1796847112.6564226,
+   1796847712.3331106
   ],
   "stunde": [
-   {
-    "mint": "7MMcAAcKP3xK6CfK3kf9j3QqAUUKtr9f4taAwuP5pump",
-    "spaet": true,
-    "t": 1796843876.8084433
-   },
-   {
-    "dauer": 364.3696460723877,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "E9Um9dn3g76KWQrYkNfRznYzQU7AR66xj3u9VJMhpump",
-    "name": "SUPER HIGH RISE MAYHEM PUMP",
-    "sol": 0.04352184399999982,
-    "spaet": false,
-    "symbol": "#UP",
-    "t": 1796843952.6119943
-   },
-   {
-    "dauer": 795.1853575706482,
-    "ersteller_verkauft": true,
-    "kaeufer": 143,
-    "mint": "4ArZAgGUzD38c8KCTrH6pZMwe1hfeiyEG2PP2jNrpump",
-    "name": "fomo",
-    "sol": 84.6019135309999,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796843993.5786834
-   },
-   {
-    "dauer": 131.28967213630676,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "AfsnbZrCq8QbjiT7ZuDcvaryUb8rsTkQazJKNhugpump",
-    "name": "WISHMAW",
-    "sol": -0.7859370830000001,
-    "spaet": false,
-    "symbol": "WISHES",
-    "t": 1796844074.0799367
-   },
-   {
-    "dauer": 603.595059633255,
-    "ersteller_verkauft": false,
-    "kaeufer": 121,
-    "mint": "AcRgtYKayaex9tw7XnhdqKadwSPwykcWJTaQwYXdNmnS",
-    "name": "Dog Invest",
-    "sol": 82.77059585699995,
-    "spaet": false,
-    "symbol": "401K9",
-    "t": 1796844103.975326
-   },
    {
     "dauer": 179.79264569282532,
     "ersteller_verkauft": false,
@@ -1040,6 +992,28 @@
     "mint": "6iYeAi7QEigj1YqQHmziZau2t8ix1nVAEtDEVu3Lpump",
     "spaet": true,
     "t": 1796847311.141741
+   },
+   {
+    "dauer": 225.84529638290405,
+    "ersteller_verkauft": false,
+    "kaeufer": 441,
+    "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+    "name": "Solana Stimmy",
+    "sol": 79.29192072199987,
+    "spaet": false,
+    "symbol": "Stimmy",
+    "t": 1796847455.6499543
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
+    "name": "The Cupsey Files",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1796847663.0195382
    }
   ],
   "uebersicht": 1796846516.4624283
@@ -1064,7 +1038,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796843472.3788996,
-  "xyz:NVDA": 1796820148.173793,
+  "xyz:NVDA": 1796847713.8896933,
   "xyz:SILVER": 1796843172.2543104,
   "xyz:TSLA": 1796740417.138499,
   "xyz:XYZ100": 1795791003.9843273
