@@ -787,19 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4203,
+ "laeufe": 4204,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796831165.571056,
-   1796832366.1523626
+   1796832366.1523626,
+   1796832666.0410762
   ],
   "stunde": [
-   {
-    "mint": "EKQL8eCQ8PHiXnjQSqobyxH7BVdVmhncyVMbAVSXpump",
-    "spaet": true,
-    "t": 1796828813.9548872
-   },
    {
     "mint": "Eufra9Xm9daYu4hwFrTtdivwMGy22yBWQ8P2PWALpump",
     "spaet": true,
@@ -1115,6 +1111,39 @@
     "spaet": false,
     "symbol": "$CAT",
     "t": 1796832237.1998823
+   },
+   {
+    "dauer": 675.0193507671356,
+    "ersteller_verkauft": true,
+    "kaeufer": 135,
+    "mint": "ZJ1bHt2Les94tAYccFpsL61W9dJgACXfkLK6aojpump",
+    "name": "SpaceX",
+    "sol": 86.64548672999999,
+    "spaet": false,
+    "symbol": "SpaceX",
+    "t": 1796832423.2252645
+   },
+   {
+    "dauer": 240.2091944217682,
+    "ersteller_verkauft": false,
+    "kaeufer": 583,
+    "mint": "Fv6dzhJ4W4hxtENqJkPyae31iDVjdRgzAEFCuPURpump",
+    "name": "titsbuttasscoin",
+    "sol": 84.30948368199971,
+    "spaet": false,
+    "symbol": "titsbuttass",
+    "t": 1796832442.086178
+   },
+   {
+    "dauer": 88.22073340415955,
+    "ersteller_verkauft": false,
+    "kaeufer": 164,
+    "mint": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+    "name": "401K Coin",
+    "sol": 85.00535954200004,
+    "spaet": false,
+    "symbol": "401K",
+    "t": 1796832590.0297425
    }
   ],
   "uebersicht": 1796831466.1161346
