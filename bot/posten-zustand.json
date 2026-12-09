@@ -787,22 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4100,
+ "laeufe": 4101,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 37.07082390785217,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "7bFY8SD7pX5ojLma8ZfdusRVr9hEBKPM7eCCchzspump",
-    "name": "Q",
-    "sol": 50.46304793200001,
-    "spaet": false,
-    "symbol": "Q",
-    "t": 1796800203.676669
-   },
    {
     "dauer": 262.2061097621918,
     "ersteller_verkauft": true,
@@ -975,6 +964,17 @@
     "mint": "3vdJoBtgxYz7DKT7C3jpUZkTYVUCiEXFxX5LQzBdpump",
     "spaet": true,
     "t": 1796803635.1544228
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "rNP2o76s551BTvHSKxES2EDCkFsFzNqvcJqhzzJpump",
+    "name": "Groktora",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTORA",
+    "t": 1796803828.2463868
    }
   ],
   "uebersicht": 1796800885.7120447
