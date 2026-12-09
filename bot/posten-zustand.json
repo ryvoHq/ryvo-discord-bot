@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4300,
+ "laeufe": 4301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -813,27 +813,6 @@
    1796859299.99152
   ],
   "stunde": [
-   {
-    "dauer": 67.70349168777466,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "C6xjBFyuEe68VbxKS3H6NfAvpQnjyPHDzzzi5bBppump",
-    "name": "mayhem",
-    "sol": 19.669093918999998,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1796855756.064859
-   },
-   {
-    "mint": "FZySEnMoxVcvKTYm5HbdpepiwLH8JetjiFqCqMbtpump",
-    "spaet": true,
-    "t": 1796855889.4560914
-   },
-   {
-    "mint": "DSUr5GVHyAPS1GogpJ8LxyW3y9vp73qEpwdjvPgkpump",
-    "spaet": true,
-    "t": 1796855985.8590834
-   },
    {
     "dauer": 119.40477657318115,
     "ersteller_verkauft": true,
@@ -1132,6 +1111,39 @@
     "spaet": false,
     "symbol": "uinhim",
     "t": 1796859232.953916
+   },
+   {
+    "dauer": 1092.2241311073303,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "DJbfP3f2K91Jg7ZWBZQUZvT3GPwYsxkMnYDLd8aPpump",
+    "name": "CAPITOL",
+    "sol": 2.0925542209999994,
+    "spaet": false,
+    "symbol": "CAPITOL",
+    "t": 1796859397.8549228
+   },
+   {
+    "dauer": 674.2753183841705,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "8VYzcNw8CbhhTDhDyYr6pBaedM8zYUwhkY71EgZhpump",
+    "name": "1ero",
+    "sol": 0.25610314700000003,
+    "spaet": false,
+    "symbol": "1ero",
+    "t": 1796859490.5378096
+   },
+   {
+    "dauer": 64.35830092430115,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "ByAK1q851duwFs83vSE3gx3bNvMrXSsU2YTieirUpump",
+    "name": "SATINU",
+    "sol": 6.802865712,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796859508.7790751
    }
   ],
   "uebersicht": 1796857437.062658
