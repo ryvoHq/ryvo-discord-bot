@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4150,
+ "laeufe": 4151,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,22 +795,6 @@
    1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 149.82261419296265,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "Hq7P9vi6mUv3W44aNC8ifci25pqNqTMBUjEY2t4Hpump",
-    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
-    "sol": 0.2889346,
-    "spaet": false,
-    "symbol": "FOMOCAT",
-    "t": 1796814111.7016518
-   },
-   {
-    "mint": "E2kyYhfNgRydVda8gEoj2YkjVbL9oyhBBqv8FHYhpump",
-    "spaet": true,
-    "t": 1796814349.4206939
-   },
    {
     "dauer": 1199.9844484329224,
     "ersteller_verkauft": false,
@@ -962,6 +946,28 @@
     "spaet": false,
     "symbol": "Pumpball",
     "t": 1796817399.0088694
+   },
+   {
+    "dauer": 548.5458390712738,
+    "ersteller_verkauft": true,
+    "kaeufer": 133,
+    "mint": "GjWgwRkcsusqgkM71hmnReDgQFywNqcnbN4JsDA4pump",
+    "name": "PQC_Post-quantum cryptography",
+    "sol": 85.00535918300002,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796817757.2343493
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "V2d8iaqhHmocgpZRtANNfYBU1ZvVo2DktrY7HBnpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1796817983.6643958
    }
   ],
   "uebersicht": 1796816197.37457
