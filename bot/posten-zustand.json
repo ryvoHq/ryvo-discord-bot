@@ -775,58 +775,16 @@
  "lab_scan": "2026-12-08",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 3995,
+ "laeufe": 3996,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796771512.7464418,
    1796771512.7464418,
-   1796773958.3346956
+   1796773958.3346956,
+   1796774558.6619954
   ],
   "stunde": [
-   {
-    "dauer": 21.750936031341553,
-    "ersteller_verkauft": false,
-    "kaeufer": 150,
-    "mint": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
-    "name": "Party of America",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AMERICA",
-    "t": 1796770843.0945373
-   },
-   {
-    "dauer": 284.3984441757202,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "ENHVk3qdtugWM5hdJUpwWnHrc2gySzKsyMBwKUofpump",
-    "name": "SOL",
-    "sol": 0.08735094099999985,
-    "spaet": false,
-    "symbol": "soalna",
-    "t": 1796770853.108683
-   },
-   {
-    "dauer": 195.96483445167542,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "AnYL1bjNAEWVNe97RFBKMaFQinrajAt8f6wehvMFpump",
-    "name": "LOKI",
-    "sol": 0.16841216400000006,
-    "spaet": false,
-    "symbol": "LOKI",
-    "t": 1796770874.1972117
-   },
-   {
-    "mint": "Ad9gK8yrducA9DpKuFD7ji4PZTHYynBb9L13PGZXpump",
-    "spaet": true,
-    "t": 1796770905.6214006
-   },
-   {
-    "mint": "A1JHhsLhGDZQ29diWkQf2oxuNUBD2FF4rfum3vqMpump",
-    "spaet": true,
-    "t": 1796770943.600927
-   },
    {
     "mint": "3VE2eJkzKpjnP7Fa8dKzmENbvj41YM3qHonw6h18pump",
     "spaet": true,
@@ -1137,6 +1095,17 @@
     "spaet": false,
     "symbol": "$LAST",
     "t": 1796774211.6993687
+   },
+   {
+    "dauer": 229.437744140625,
+    "ersteller_verkauft": true,
+    "kaeufer": 352,
+    "mint": "DsKYXzGrt38R3wS5N17qZJLdBZgn99TSi8FdMLJapump",
+    "name": "liquidcalls",
+    "sol": 83.27093393200002,
+    "spaet": false,
+    "symbol": "CALLS",
+    "t": 1796774519.3327768
    }
   ],
   "uebersicht": 1796773958.3346956
