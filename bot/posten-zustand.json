@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4053,
+ "laeufe": 4054,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -784,17 +784,6 @@
    1796790125.6792233
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
-    "name": "DugeCoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DUGE",
-    "t": 1796786775.6762946
-   },
    {
     "dauer": 234.22884726524353,
     "ersteller_verkauft": true,
@@ -1081,6 +1070,22 @@
     "spaet": false,
     "symbol": "GIGACAT",
     "t": 1796789993.4656513
+   },
+   {
+    "mint": "6VECjQk9bReD5qcZrzhPMgU3Qho3SowKm5FZTFzUpump",
+    "spaet": true,
+    "t": 1796790386.9483604
+   },
+   {
+    "dauer": 5.657242774963379,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
+    "name": "Retail",
+    "sol": 85.00535918700005,
+    "spaet": false,
+    "symbol": "Retail",
+    "t": 1796790442.781695
    }
   ],
   "uebersicht": 1796789525.7855287
