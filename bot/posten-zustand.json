@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4113,
+ "laeufe": 4114,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -797,17 +797,6 @@
    1796807300.9626918
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "rNP2o76s551BTvHSKxES2EDCkFsFzNqvcJqhzzJpump",
-    "name": "Groktora",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTORA",
-    "t": 1796803828.2463868
-   },
    {
     "dauer": 148.72995924949646,
     "ersteller_verkauft": false,
@@ -996,6 +985,39 @@
     "spaet": false,
     "symbol": "AVOIDCAT",
     "t": 1796807096.7824259
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "XhA1g55D6uJMxPwp8dTvxRQSYU6yEQnPAFzv7Gvpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796807323.986454
+   },
+   {
+    "dauer": 78.76339030265808,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "b4X3CmpU2WxdqBsM4KmtSJNnjTcgZ4Krx7sLZpnpump",
+    "name": "MoonChacha",
+    "sol": 0.4722126730000002,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1796807336.9656587
+   },
+   {
+    "dauer": 179.65922689437866,
+    "ersteller_verkauft": true,
+    "kaeufer": 178,
+    "mint": "C36QJjy1eY2j4je3jSg1GBHCW6Fb7ZACACQ7FnS7pump",
+    "name": "Memes Into Money",
+    "sol": 85.19908008099999,
+    "spaet": false,
+    "symbol": "MIM",
+    "t": 1796807554.7303252
    }
   ],
   "uebersicht": 1796804544.5591948
