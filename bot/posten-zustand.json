@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4000,
+ "laeufe": 4001,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,16 +783,6 @@
    1796774558.6619954
   ],
   "stunde": [
-   {
-    "mint": "8XRGKmjRQ1xw4CcHvyFaGudpWRaBMFMGRpV9dc6Zpump",
-    "spaet": true,
-    "t": 1796771923.116403
-   },
-   {
-    "mint": "E8aqPbLWCMXNXeapLdQphyPXoZYxxdmHSrTYf9Uhpump",
-    "spaet": true,
-    "t": 1796772171.2801943
-   },
    {
     "dauer": 289.32562494277954,
     "ersteller_verkauft": false,
@@ -1058,6 +1048,39 @@
     "mint": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
     "spaet": true,
     "t": 1796775348.810281
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump",
+    "name": "Butt Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ButtInu",
+    "t": 1796775639.5294967
+   },
+   {
+    "dauer": 316.2548234462738,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "7NN5MVEhaddw3AdnNCdYMKdQhFn6pNAJrWf2Nzqjpump",
+    "name": "Soljack",
+    "sol": 0.15313340599999997,
+    "spaet": false,
+    "symbol": "$SLJK",
+    "t": 1796775711.94543
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+    "name": "The American Party",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMEP",
+    "t": 1796775762.6568427
    }
   ],
   "uebersicht": 1796773958.3346956
