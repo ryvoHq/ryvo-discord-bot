@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4225,
+ "laeufe": 4226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,22 +795,6 @@
    1796838282.5466568
   ],
   "stunde": [
-   {
-    "dauer": 228.45944905281067,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "GEZm5vN1vfQr84CUDTy2Qtviw2JDmNLs9rE2cvYwpump",
-    "name": "cat cow",
-    "sol": 0.3345159789999998,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1796835129.1687734
-   },
-   {
-    "mint": "8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump",
-    "spaet": true,
-    "t": 1796835179.1398993
-   },
    {
     "dauer": 187.63292336463928,
     "ersteller_verkauft": false,
@@ -1127,9 +1111,47 @@
     "spaet": false,
     "symbol": "BOB",
     "t": 1796838475.6953762
+   },
+   {
+    "dauer": 117.12736439704895,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "7mYyPmHUPL7gUGQfFhJPWXQLo3F7Ut74oafgXQvZpump",
+    "name": "Solana Queen",
+    "sol": 0.35640654799999966,
+    "spaet": false,
+    "symbol": "SOLQUEEN",
+    "t": 1796838732.4908245
+   },
+   {
+    "dauer": 87.76659297943115,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "5fpavMzkErGY45bNvzURgyToBQA7hSV2eNquDVj1pump",
+    "name": "Red Giga B",
+    "sol": 3.671431661,
+    "spaet": false,
+    "symbol": "RGB",
+    "t": 1796838755.3490813
+   },
+   {
+    "mint": "7mYyPmHUPL7gUGQfFhJPWXQLo3F7Ut74oafgXQvZpump",
+    "spaet": true,
+    "t": 1796838808.0143974
+   },
+   {
+    "dauer": 400.35684037208557,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+    "name": "TYRION",
+    "sol": 84.69148042200001,
+    "spaet": false,
+    "symbol": "TYRION",
+    "t": 1796838846.6788344
    }
   ],
-  "uebersicht": 1796835238.9777849
+  "uebersicht": 1796838882.260592
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
