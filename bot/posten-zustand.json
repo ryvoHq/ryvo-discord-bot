@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4037,
+ "laeufe": 4038,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,22 +785,6 @@
    1796785572.2486086
   ],
   "stunde": [
-   {
-    "mint": "78SRckk2kwh7D9zENUzYytk9zkHy16nde7bocNRXZDzG",
-    "spaet": true,
-    "t": 1796782394.1167088
-   },
-   {
-    "dauer": 304.5803349018097,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "5Eyz4QV4MZWsq7XsGeaMsce4cp51n71umJHexVRFpump",
-    "name": "banana boss",
-    "sol": -0.17336386500000042,
-    "spaet": false,
-    "symbol": "$banana",
-    "t": 1796782568.2803473
-   },
    {
     "mint": "EEqGoHQcTt1TJAJrUran5cJXVDksmYcoWxoADx25pump",
     "spaet": true,
@@ -1011,6 +995,33 @@
     "spaet": false,
     "symbol": "TINYMAS",
     "t": 1796785848.8889055
+   },
+   {
+    "dauer": 490.76895332336426,
+    "ersteller_verkauft": false,
+    "kaeufer": 192,
+    "mint": "7M9uomawQtnTJK8MvsjkN4C41ZQRA7pRwUDucUKxpump",
+    "name": "FIGHT",
+    "sol": 84.20747641099992,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796785955.640521
+   },
+   {
+    "mint": "95iAy8tDPsQNrFffFCPEc2J2TdsGzFeZVmCkoPT8pump",
+    "spaet": true,
+    "t": 1796785986.0590122
+   },
+   {
+    "dauer": 232.0787115097046,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "HzEZkm8TLuWCF4EYSxBQ2qu98atGcPCyqEmngp6Vpump",
+    "name": "banana boss",
+    "sol": 0.184736977,
+    "spaet": false,
+    "symbol": "$banana",
+    "t": 1796786020.7180455
    }
   ],
   "uebersicht": 1796785871.9521716
