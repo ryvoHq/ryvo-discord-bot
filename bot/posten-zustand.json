@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4205,
+ "laeufe": 4206,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,33 +796,6 @@
    1796832666.0410762
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
-    "name": "The Cupsey Files",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Cupsey",
-    "t": 1796829388.4920108
-   },
-   {
-    "dauer": 1539.976832151413,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "Hfc5AnrXtyyvwGjr4xpAuQkiYUWaRuWSqZDjfYYBpump",
-    "name": "mogger",
-    "sol": 0.0674832380000001,
-    "spaet": false,
-    "symbol": "BP",
-    "t": 1796829403.1846082
-   },
-   {
-    "mint": "Jh8466hfR6MQH34a8yvarRUBndFUUEHsvPeFcd4pump",
-    "spaet": true,
-    "t": 1796829565.2473013
-   },
    {
     "mint": "FXJVK7JFDHHnGZ24L2YFWyLjwNHCdh4eNLc5dUyZpump",
     "spaet": true,
@@ -1178,6 +1151,33 @@
     "spaet": false,
     "symbol": "RICK",
     "t": 1796832964.222683
+   },
+   {
+    "mint": "J1dAfArHhJfB4dEpknvdKRLAJREsWwJ2VXHANV6dpump",
+    "spaet": true,
+    "t": 1796832994.722884
+   },
+   {
+    "dauer": 95.51596879959106,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "EGCSvWYMZwytyKTAFe9bNBN4WNLzRHPohPayLPbupump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1796832998.4705076
+   },
+   {
+    "dauer": 222.46941137313843,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2QRmR7dBrYeuJx4W3Qcg1ybyHTwHVy2v7yKXaQzopump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 0.08355751899999989,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1796833240.1134295
    }
   ],
   "uebersicht": 1796831466.1161346
