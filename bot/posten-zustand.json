@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4120,
+ "laeufe": 4121,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,28 +796,6 @@
    1796808802.1648552
   ],
   "stunde": [
-   {
-    "dauer": 82.55969858169556,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "AtcyDax53qpy6JcTdKDeLKfxLCpk7smgx6JLyq1Upump",
-    "name": "HDG",
-    "sol": 0.1721449119999999,
-    "spaet": false,
-    "symbol": "HDG",
-    "t": 1796805671.0029557
-   },
-   {
-    "dauer": 162.6572506427765,
-    "ersteller_verkauft": false,
-    "kaeufer": 50,
-    "mint": "2KXGohd932Z2GKF5zm9s1FJhuTMGdRh2xwkqvhLCpump",
-    "name": "White Lives Matter",
-    "sol": 85.00535911100002,
-    "spaet": false,
-    "symbol": "WLM",
-    "t": 1796805673.0895488
-   },
    {
     "mint": "G53wdYzXrop23BDSmM3Q6AjYLcoo9LpYRhi6iySZpump",
     "spaet": true,
@@ -996,6 +974,49 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796809156.673587
+   },
+   {
+    "mint": "HRsSKak5xV8exszBTx6o6kjPKHgKrQNk4rSuoXRMpump",
+    "spaet": true,
+    "t": 1796809204.7590919
+   },
+   {
+    "dauer": 282.1780605316162,
+    "ersteller_verkauft": true,
+    "kaeufer": 166,
+    "mint": "F8BzYeXcSQtemJxTW7JHNhQdQ8A7SYQaucNSrTwmpump",
+    "name": "Bitcoin Cat",
+    "sol": 85.00535945899995,
+    "spaet": false,
+    "symbol": "BITCAT",
+    "t": 1796809242.2042835
+   },
+   {
+    "mint": "AyRvJPCTVrhbUjcKABN7ZTXwyrKnexJBtKvMSDoGpump",
+    "spaet": true,
+    "t": 1796809340.9537637
+   },
+   {
+    "dauer": 292.6020770072937,
+    "ersteller_verkauft": true,
+    "kaeufer": 145,
+    "mint": "EpmbxS7mh3fPWNJJ5jkAQhZm69Dy8cwUWomLbNDupump",
+    "name": "Teneo Protocol",
+    "sol": 76.95696454199998,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1796809379.369887
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "gyba3G6nPiyysEXipzJUJwFZ2j7ZSRYBhMwkMnypump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1796809451.0575178
    }
   ],
   "uebersicht": 1796808201.1772685
