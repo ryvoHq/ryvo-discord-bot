@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4047,
+ "laeufe": 4048,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -999,6 +999,39 @@
     "spaet": false,
     "symbol": "GrenCAT",
     "t": 1796788562.837241
+   },
+   {
+    "dauer": 161.71266436576843,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "kLXMhGWMzwCoc6iZewWdDfiR2VRQqk1oo23iTgkpump",
+    "name": "poo",
+    "sol": 0.14303740099999981,
+    "spaet": false,
+    "symbol": "poo",
+    "t": 1796788631.554158
+   },
+   {
+    "dauer": 124.51909112930298,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump",
+    "name": "goku coin",
+    "sol": 0.4827276919999999,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1796788756.0602012
+   },
+   {
+    "dauer": 38.894720792770386,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "85QPdZcfCZvfaHFvAfqpcyPmpYdXjsZiD7fWamitpump",
+    "name": "Ecotek",
+    "sol": 7.280552127,
+    "spaet": false,
+    "symbol": "EKOTEK",
+    "t": 1796788857.860352
    }
   ],
   "uebersicht": 1796785871.9521716
@@ -1054,8 +1087,8 @@
    "zeit": 1796652279.52311
   },
   "smt:BTC:ETH": {
-   "t": 1796738400000,
-   "zeit": 1796742043.624552
+   "t": 1796785200000,
+   "zeit": 1796788924.8757172
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796781600000,
