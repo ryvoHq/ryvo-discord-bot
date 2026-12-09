@@ -787,51 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4202,
+ "laeufe": 4203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796831165.571056
+   1796831165.571056,
+   1796832366.1523626
   ],
   "stunde": [
-   {
-    "dauer": 170.96368646621704,
-    "ersteller_verkauft": false,
-    "kaeufer": 181,
-    "mint": "4gdcVtPSRpNDppRB3XrWRS2qeu1w3PbH5c4LBbRUpump",
-    "name": "Protocol 145",
-    "sol": 77.57326095499978,
-    "spaet": false,
-    "symbol": "P145",
-    "t": 1796828557.317361
-   },
-   {
-    "mint": "6ek8SA6Gkm1iZRXLQfJr6XjFduK9ZeQa9EBmDGMLpump",
-    "spaet": true,
-    "t": 1796828677.6315634
-   },
-   {
-    "dauer": 1071.9257695674896,
-    "ersteller_verkauft": false,
-    "kaeufer": 143,
-    "mint": "9Z9wYR3D9bczVoBe5VXEoudKK1iiWX2niyzSa5fhpump",
-    "name": "$GTA6 Coin Solana",
-    "sol": 84.93927447400004,
-    "spaet": false,
-    "symbol": "GTA6 Coin",
-    "t": 1796828680.4034028
-   },
-   {
-    "dauer": 181.07816767692566,
-    "ersteller_verkauft": true,
-    "kaeufer": 165,
-    "mint": "Fz8amdNLgy9sg8QEuY2hFRUk7gbcYZtkKaiWQ5Appump",
-    "name": "Bitcoin Cat",
-    "sol": 85.00535939000007,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1796828729.6228006
-   },
    {
     "mint": "EKQL8eCQ8PHiXnjQSqobyxH7BVdVmhncyVMbAVSXpump",
     "spaet": true,
@@ -1130,6 +1093,28 @@
     "mint": "55GtUm3pHzGfn8Hsjd2qQUcBNZcGQ3Bam4hLbMRwpump",
     "spaet": true,
     "t": 1796831971.3022752
+   },
+   {
+    "dauer": 548.1586103439331,
+    "ersteller_verkauft": false,
+    "kaeufer": 421,
+    "mint": "AueKXSMko4euB6yVSjS6oaF25Z7Ep6eepAaiFi8RWBeh",
+    "name": "Justice for D4vd",
+    "sol": 85.43434989499983,
+    "spaet": false,
+    "symbol": "D4vd",
+    "t": 1796832106.3064065
+   },
+   {
+    "dauer": 217.34397625923157,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "CRMpiYRkL7QnYKfUcx4mQsb9yGr5g9KkSX96Vt83pump",
+    "name": "CATECOIN",
+    "sol": 0.09858534399999958,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796832237.1998823
    }
   ],
   "uebersicht": 1796831466.1161346
