@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4108,
+ "laeufe": 4109,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,28 +795,6 @@
    1796805144.4790728
   ],
   "stunde": [
-   {
-    "dauer": 228.08722162246704,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "7Vg5NHqpaqGCrgPsRwgCqS8geAjzGfiB3nLQGzuspump",
-    "name": "DERPCAT",
-    "sol": 0.1938822399999999,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1796802302.4136944
-   },
-   {
-    "dauer": 710.0383162498474,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "Gkr5HNNd5BouYqskTbvGKRRJo9FuRkp15WAJJVzApump",
-    "name": "$LUTS",
-    "sol": 0.11974199399999995,
-    "spaet": false,
-    "symbol": "$LUTS",
-    "t": 1796802420.643804
-   },
    {
     "dauer": 176.78436088562012,
     "ersteller_verkauft": false,
@@ -983,6 +961,27 @@
     "spaet": false,
     "symbol": "WLM",
     "t": 1796805673.0895488
+   },
+   {
+    "mint": "G53wdYzXrop23BDSmM3Q6AjYLcoo9LpYRhi6iySZpump",
+    "spaet": true,
+    "t": 1796805919.813367
+   },
+   {
+    "mint": "CHCpa5kk8t4CpEFvfx7pzryk9NsdQeRyDAhpFPDupump",
+    "spaet": true,
+    "t": 1796805965.1899416
+   },
+   {
+    "dauer": 202.8596580028534,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "75hFwZZrX8LStBXVgqMAn2xuQG4kmfkMSCsA9mfCpump",
+    "name": "ShibaRider",
+    "sol": 0.11695631500000016,
+    "spaet": false,
+    "symbol": "$SHBR ",
+    "t": 1796806006.9564857
    }
   ],
   "uebersicht": 1796804544.5591948
