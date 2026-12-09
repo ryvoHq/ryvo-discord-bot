@@ -787,20 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4117,
+ "laeufe": 4118,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796805144.4790728,
    1796807002.4075038,
-   1796807300.9626918
+   1796807300.9626918,
+   1796808802.1648552
   ],
   "stunde": [
-   {
-    "mint": "2CgUz3hp8x1dhAu5sXcqHSyobxasnbh1iNx6VLAdpump",
-    "spaet": true,
-    "t": 1796804928.0599985
-   },
    {
     "dauer": 90.3460521697998,
     "ersteller_verkauft": false,
@@ -958,6 +953,44 @@
     "spaet": false,
     "symbol": "FOMOCAT",
     "t": 1796808466.5744262
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump",
+    "name": "XDC NETWORK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XDC NET",
+    "t": 1796808546.0055883
+   },
+   {
+    "dauer": 251.67641758918762,
+    "ersteller_verkauft": true,
+    "kaeufer": 181,
+    "mint": "Ez29Nigg172XU8VpZaZ6bH3t3hkTcpBFQqe8wUFrpump",
+    "name": "Quantus",
+    "sol": 78.33928999299995,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1796808587.7079408
+   },
+   {
+    "mint": "GtFrGhX8zi7Tvi6F7sSqe7r6tqZSDkfSJMjixEtnETCH",
+    "spaet": true,
+    "t": 1796808707.0625372
+   },
+   {
+    "dauer": 1612.4433145523071,
+    "ersteller_verkauft": true,
+    "kaeufer": 388,
+    "mint": "DyiNyKdkaNR5zzC6bXXX9sSep2RUpn3cuCojCPJJYGtX",
+    "name": "Wikie & Keijo",
+    "sol": 85.00536075400008,
+    "spaet": false,
+    "symbol": "W&K",
+    "t": 1796808711.8451705
    }
   ],
   "uebersicht": 1796808201.1772685
