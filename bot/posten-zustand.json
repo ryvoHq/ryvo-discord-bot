@@ -787,46 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4095,
+ "laeufe": 4096,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796798991.972049
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 250.57231736183167,
-    "ersteller_verkauft": false,
-    "kaeufer": 429,
-    "mint": "4MuvGJSX5WKqJ9FT5kvJ35vbKjgWkH8SKWuVJFUBpump",
-    "name": "The Indomitable Bull",
-    "sol": 82.9168667989999,
-    "spaet": false,
-    "symbol": "BULL",
-    "t": 1796798831.4937177
-   },
-   {
-    "dauer": 118.35753107070923,
-    "ersteller_verkauft": true,
-    "kaeufer": 157,
-    "mint": "ZvZvaWgg1NnnC5JDCXaQGCAcphaKZJ9bjQ4HyBEpump",
-    "name": "Melon Cat",
-    "sol": 85.66144906100001,
-    "spaet": false,
-    "symbol": "MelonCat",
-    "t": 1796798951.7132044
-   },
-   {
-    "dauer": 61.319835901260376,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "APvN1gYE8xVBtmCvPRjg9orn9bbf4tRvckdTFq2Rpump",
-    "name": "Q",
-    "sol": 21.13232355,
-    "spaet": false,
-    "symbol": "Q",
-    "t": 1796798989.0015874
-   },
    {
     "dauer": 44.43328404426575,
     "ersteller_verkauft": false,
@@ -989,6 +954,28 @@
     "spaet": false,
     "symbol": "DERP",
     "t": 1796802302.4136944
+   },
+   {
+    "dauer": 710.0383162498474,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "Gkr5HNNd5BouYqskTbvGKRRJo9FuRkp15WAJJVzApump",
+    "name": "$LUTS",
+    "sol": 0.11974199399999995,
+    "spaet": false,
+    "symbol": "$LUTS",
+    "t": 1796802420.643804
+   },
+   {
+    "dauer": 176.78436088562012,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "Cm24E4ho8Jd6fLqnfpyHkza4zjEMfBikXuCvvWZzpump",
+    "name": "attention",
+    "sol": 0.21412061699999957,
+    "spaet": false,
+    "symbol": "attention",
+    "t": 1796802557.20869
    }
   ],
   "uebersicht": 1796800885.7120447
