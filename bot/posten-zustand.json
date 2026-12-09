@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4056,
+ "laeufe": 4057,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,27 +783,6 @@
    1796790125.6792233
   ],
   "stunde": [
-   {
-    "dauer": 368.9671974182129,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "Z1FXb5pBmX9h8wsh5gsj1Ai5UwsgugPAYqypuMfpump",
-    "name": "Google Gemini",
-    "sol": 85.00535912999995,
-    "spaet": false,
-    "symbol": "Gemini",
-    "t": 1796787538.5582142
-   },
-   {
-    "mint": "5KBh7kVDU66fTRBbhCWBb1fVuTqRa3X7Qqstv8xypump",
-    "spaet": true,
-    "t": 1796787696.3735976
-   },
-   {
-    "mint": "jD2BVGeiECrF8VvkmQrQtL6iDSWg1YYCoy8y92Jpump",
-    "spaet": true,
-    "t": 1796787700.5980809
-   },
    {
     "mint": "5n9nYAoYwsU4oSRmd1eCiqNWAw9wKGWfcZNee6Fwpump",
     "spaet": true,
@@ -1070,6 +1049,17 @@
     "spaet": false,
     "symbol": "GT$$$$$AA",
     "t": 1796790578.2493596
+   },
+   {
+    "dauer": 197.6526083946228,
+    "ersteller_verkauft": false,
+    "kaeufer": 152,
+    "mint": "EowVwW933LpDLQqHLEosoeQmq9twRJnZwH6JAeXLpump",
+    "name": "ASMLcompany",
+    "sol": 85.00535936599998,
+    "spaet": false,
+    "symbol": "ASML",
+    "t": 1796791372.6947355
    }
   ],
   "uebersicht": 1796789525.7855287
