@@ -787,35 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4104,
+ "laeufe": 4105,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796804544.5591948
+   1796804544.5591948,
+   1796805144.4790728
   ],
   "stunde": [
-   {
-    "dauer": 151.04547572135925,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "5fMHgxpBY9eg7XuxS84XYCEaHy4bE4u69ZjS13Xupump",
-    "name": "SANTA HAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SANTA HAT",
-    "t": 1796801254.6171906
-   },
-   {
-    "dauer": 121.07943081855774,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "49WzijeZgnhFathaKpJGsjssiYFWrSFJbpHFqFrSpump",
-    "name": "MANCurrency",
-    "sol": 0.4727850779999995,
-    "spaet": false,
-    "symbol": "MC",
-    "t": 1796801402.7257342
-   },
    {
     "dauer": 171.09523487091064,
     "ersteller_verkauft": false,
@@ -999,6 +978,22 @@
     "mint": "FcqhcP7ULFftAP3va1yLBCHKb1SjxCjhtfs8MXTupump",
     "spaet": true,
     "t": 1796804786.7259545
+   },
+   {
+    "dauer": 524.5315029621124,
+    "ersteller_verkauft": true,
+    "kaeufer": 516,
+    "mint": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+    "name": "Fart Cam",
+    "sol": 85.18076181799988,
+    "spaet": false,
+    "symbol": "FARTCAM",
+    "t": 1796804877.822859
+   },
+   {
+    "mint": "2CgUz3hp8x1dhAu5sXcqHSyobxasnbh1iNx6VLAdpump",
+    "spaet": true,
+    "t": 1796804928.0599985
    }
   ],
   "uebersicht": 1796804544.5591948
