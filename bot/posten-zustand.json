@@ -787,16 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4198,
+ "laeufe": 4199,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796831165.571056
+  ],
   "stunde": [
-   {
-    "mint": "7jZbMNY9hzJyfpsDuxLb2KVJ4BS66jLHzyuwy66Jdj9G",
-    "spaet": true,
-    "t": 1796827363.8667421
-   },
    {
     "dauer": 115.0150260925293,
     "ersteller_verkauft": false,
@@ -1020,6 +1017,38 @@
     "spaet": false,
     "symbol": "MAYHEM G",
     "t": 1796830853.734301
+   },
+   {
+    "mint": "FvJLEcQbcvuwjDhLPXeL9yYzuPUz267eYdpq4iyepump",
+    "spaet": true,
+    "t": 1796830921.8883445
+   },
+   {
+    "dauer": 87.94690704345703,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9aQ9FL4rwjUctPcRMKjzDHQc9vTDmf6qLu5sem7vpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.9869299479999996,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796831002.09085
+   },
+   {
+    "dauer": 522.1466536521912,
+    "ersteller_verkauft": true,
+    "kaeufer": 524,
+    "mint": "41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM",
+    "name": "Top Groomer",
+    "sol": 85.84490731600047,
+    "spaet": false,
+    "symbol": "TopG",
+    "t": 1796831062.76816
+   },
+   {
+    "mint": "EhdUhWkzipLGxoKChwyWhDpPUvqAqfMoN7R7UinViYfK",
+    "spaet": true,
+    "t": 1796831154.8791902
    }
   ],
   "uebersicht": 1796827167.6022139
