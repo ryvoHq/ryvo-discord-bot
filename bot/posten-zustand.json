@@ -775,13 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4040,
+ "laeufe": 4041,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796784029.7081256,
    1796784971.7475333,
-   1796785572.2486086
+   1796785572.2486086,
+   1796787071.9130511
   ],
   "stunde": [
    {
@@ -989,6 +990,33 @@
     "spaet": false,
     "symbol": "ALIENWARE",
     "t": 1796786547.6708786
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+    "name": "DugeCoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DUGE",
+    "t": 1796786775.6762946
+   },
+   {
+    "dauer": 234.22884726524353,
+    "ersteller_verkauft": true,
+    "kaeufer": 670,
+    "mint": "5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump",
+    "name": "topblast",
+    "sol": 86.59627765799958,
+    "spaet": false,
+    "symbol": "topblast",
+    "t": 1796786941.066275
+   },
+   {
+    "mint": "G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb",
+    "spaet": true,
+    "t": 1796786946.3338387
    }
   ],
   "uebersicht": 1796785871.9521716
