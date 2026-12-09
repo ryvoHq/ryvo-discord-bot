@@ -775,40 +775,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4062,
+ "laeufe": 4063,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796790125.6792233
   ],
   "stunde": [
-   {
-    "mint": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
-    "spaet": true,
-    "t": 1796789286.35219
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "SzCg1jebP3Cjjcovz9Pb6bFr4vC47Z48tUSchNhpump",
-    "name": "GORF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GORF",
-    "t": 1796789354.2902002
-   },
-   {
-    "dauer": 159.6584484577179,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "ENyZd3RT81ybuk8g5fLmTqhFHknHmvsr2YRenD5ipump",
-    "name": "greatest coin alive",
-    "sol": 1.6013546270000039,
-    "spaet": false,
-    "symbol": "GREAT",
-    "t": 1796789491.1395707
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -999,9 +972,47 @@
     "spaet": false,
     "symbol": "sleepy",
     "t": 1796792809.4706156
+   },
+   {
+    "dauer": 218.14348149299622,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "29nbvNckDMVZjqLfzStPxGGTTeYqAFjhmaxUZr4Ypump",
+    "name": "Suits",
+    "sol": 0.9063227829999999,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796792915.5956671
+   },
+   {
+    "mint": "Brxsmf3bDtuxntpezdXmKfRA8rmjr9SD9BBrgH3hpump",
+    "spaet": true,
+    "t": 1796793048.3007016
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796793086.8205335
+   },
+   {
+    "dauer": 763.1530795097351,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump",
+    "name": "Commander Sosa",
+    "sol": 0.06673637700000004,
+    "spaet": false,
+    "symbol": "COSA",
+    "t": 1796793123.1522944
    }
   ],
-  "uebersicht": 1796789525.7855287
+  "uebersicht": 1796793173.1645381
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
