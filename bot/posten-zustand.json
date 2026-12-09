@@ -787,27 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4102,
+ "laeufe": 4103,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796804544.5591948
+  ],
   "stunde": [
-   {
-    "dauer": 54.69816875457764,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "28ddXn3BmAU8zkRw5RH9cReBDnNvtz8mw76oJQC2pump",
-    "name": "rgb cat",
-    "sol": 0.2680401799999998,
-    "spaet": false,
-    "symbol": "RGBCAT",
-    "t": 1796800765.401087
-   },
-   {
-    "mint": "9QxMSHZe9pjnDnn9FvFExEG3Sia5SbYBU3Nbwk6Wpump",
-    "spaet": true,
-    "t": 1796800857.8030086
-   },
    {
     "mint": "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump",
     "spaet": true,
@@ -975,9 +961,47 @@
     "mint": "6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump",
     "spaet": true,
     "t": 1796804233.7255824
+   },
+   {
+    "dauer": 123.09366106987,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "4qYYL16gFT6Cj3uqfCsMNJUfUfaaV4edt41BcDkNpump",
+    "name": "®",
+    "sol": 85.00535909500005,
+    "spaet": false,
+    "symbol": "®",
+    "t": 1796804324.4501185
+   },
+   {
+    "dauer": 536.9966678619385,
+    "ersteller_verkauft": false,
+    "kaeufer": 524,
+    "mint": "8Zu3Xszi5tYpuu78uJZQWpxckUjCa24q5CHKKP5WRhua",
+    "name": "pigonputer",
+    "sol": 83.65550048199961,
+    "spaet": false,
+    "symbol": "puter",
+    "t": 1796804403.984287
+   },
+   {
+    "mint": "BFnN2YxgGaV4TLMBPjPmFzrF3uXToKcWRfB7SMwRpump",
+    "spaet": true,
+    "t": 1796804407.5531178
+   },
+   {
+    "dauer": 83.32982587814331,
+    "ersteller_verkauft": true,
+    "kaeufer": 284,
+    "mint": "6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump",
+    "name": "pigonterminal",
+    "sol": 85.04541566999984,
+    "spaet": false,
+    "symbol": "terminal",
+    "t": 1796804408.7943785
    }
   ],
-  "uebersicht": 1796800885.7120447
+  "uebersicht": 1796804544.5591948
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
