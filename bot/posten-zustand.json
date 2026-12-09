@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4012,
+ "laeufe": 4013,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -784,11 +784,6 @@
    1796778873.6279607
   ],
   "stunde": [
-   {
-    "mint": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
-    "spaet": true,
-    "t": 1796775348.810281
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1152,6 +1147,33 @@
     "spaet": false,
     "symbol": "vrl",
     "t": 1796778846.2420824
+   },
+   {
+    "dauer": 0.18763208389282227,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "7TijEhATUhXG15eJqQgH8tNPLc27ANWnYuWReQ5Upump",
+    "name": "Clavicular",
+    "sol": 85.00535906,
+    "spaet": false,
+    "symbol": "CLAV",
+    "t": 1796779050.1154952
+   },
+   {
+    "mint": "CY3eEcFq7n1RfEvTGep8jYVgGNzqZ8q4LKkSU3xopump",
+    "spaet": true,
+    "t": 1796779067.35482
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796779126.4668658
    }
   ],
   "uebersicht": 1796777614.628698
