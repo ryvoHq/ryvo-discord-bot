@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4023,
+ "laeufe": 4024,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,33 +783,6 @@
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "mint": "5dB94oVQoJtfUhQR2NWFxEvRUifQZxbSmGzuNySgpump",
-    "spaet": true,
-    "t": 1796778342.449673
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2k8WcqHDJ1wQT7jUWqNbUQRYefJ23dNgWqpvLhk7pump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796778404.050089
-   },
-   {
-    "dauer": 185.55008745193481,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "CLbkKsJKcPk3AhrezzguZbAVeHznaWoydKwCjTfdpump",
-    "name": "Tailed",
-    "sol": 0.087626068,
-    "spaet": false,
-    "symbol": "TAILED",
-    "t": 1796778457.6932354
-   },
    {
     "dauer": 154.16051292419434,
     "ersteller_verkauft": true,
@@ -1102,9 +1075,31 @@
     "spaet": false,
     "symbol": "ACR",
     "t": 1796781731.9667177
+   },
+   {
+    "dauer": 254.89133882522583,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "4diJ5pvzEt5VwMmhNa8Nv9K6T1pvbcUhszuKzstbpump",
+    "name": "FineWine",
+    "sol": 0.7067144379999937,
+    "spaet": false,
+    "symbol": "FW",
+    "t": 1796781980.4823172
+   },
+   {
+    "dauer": 172.51486682891846,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "GdvS95RqsRWo3so7r9FLgvFJnG9QA5awNJNUBXm7pump",
+    "name": "Whopper",
+    "sol": 0.5534436860000016,
+    "spaet": false,
+    "symbol": "Whopper",
+    "t": 1796782158.1166806
    }
   ],
-  "uebersicht": 1796777614.628698
+  "uebersicht": 1796782229.6383443
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
