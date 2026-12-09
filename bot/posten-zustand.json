@@ -787,35 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4176,
+ "laeufe": 4177,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796823787.9042718
   ],
   "stunde": [
-   {
-    "dauer": 130.14247155189514,
-    "ersteller_verkauft": false,
-    "kaeufer": 496,
-    "mint": "FxPbgbRGBSjuZw2rzp9Muwx3r6FMKXiZDLckHsYGdmM8",
-    "name": "Strong Floor No Ceiling",
-    "sol": 84.26338412399988,
-    "spaet": false,
-    "symbol": "SFNC",
-    "t": 1796821241.535725
-   },
-   {
-    "dauer": 117.9192304611206,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "3HBJ1Ddc7mzsUpRonwYxwUqjoajWy6hMTivuqZ95pump",
-    "name": "BOON",
-    "sol": 0.1494638009999999,
-    "spaet": false,
-    "symbol": "$BOOnR",
-    "t": 1796821334.9706597
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1039,6 +1017,11 @@
     "spaet": false,
     "symbol": "P",
     "t": 1796824504.7873864
+   },
+   {
+    "mint": "F8gy4Tg5h5AodqHH2XqcRYcdKd7196yhgiB6K1KJpump",
+    "spaet": true,
+    "t": 1796825039.7635193
    }
   ],
   "uebersicht": 1796823488.2293077
@@ -1070,16 +1053,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796742000000,
-   "zeit": 1796745862.5172386
+   "t": 1796821200000,
+   "zeit": 1796825067.1556623
   },
   "fvg:ETH": {
-   "t": 1796803200000,
-   "zeit": 1796807000.548693
+   "t": 1796821200000,
+   "zeit": 1796825067.1556623
   },
   "fvg:SOL": {
-   "t": 1796742000000,
-   "zeit": 1796745862.5172386
+   "t": 1796821200000,
+   "zeit": 1796825067.1556623
   },
   "fvg:xyz:GOLD": {
    "t": 1796788800000,
