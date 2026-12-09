@@ -787,35 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4156,
+ "laeufe": 4157,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 135.7974889278412,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "2G2GkMCUvqUQpiXCbfFbZMJme782YnwK3kuUmZWRpump",
-    "name": "BADDY",
-    "sol": 0.35878478700000005,
-    "spaet": false,
-    "symbol": "BADDY",
-    "t": 1796815682.4616244
-   },
-   {
-    "dauer": 8.358870506286621,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "7N9qFiz3g1aP5ebmZ8VVGFeomnDNd4zmc7cu498Upump",
-    "name": "updog",
-    "sol": 85.00535907600005,
-    "spaet": false,
-    "symbol": "UPDOG",
-    "t": 1796815769.201395
-   },
    {
     "dauer": 141.62010860443115,
     "ersteller_verkauft": false,
@@ -950,6 +928,28 @@
     "mint": "6hHyxkYQqHM58Bh26B2fEy1qzVAvjQHo6SMmyQzBpump",
     "spaet": true,
     "t": 1796819086.9453428
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796819312.600607
+   },
+   {
+    "dauer": 1374.8622105121613,
+    "ersteller_verkauft": true,
+    "kaeufer": 131,
+    "mint": "Hb5s5bPHF9mkari6gK9BXUBLqgZa96UAqjFJNkXMpump",
+    "name": "Starknet",
+    "sol": 85.00073016499995,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796819537.3215258
    }
   ],
   "uebersicht": 1796816197.37457
