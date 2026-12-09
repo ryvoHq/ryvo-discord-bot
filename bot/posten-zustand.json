@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4293,
+ "laeufe": 4294,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -813,39 +813,6 @@
    1796856537.239365
   ],
   "stunde": [
-   {
-    "dauer": 346.8575656414032,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "G82AFxuv4xYwQMbm6pmisHmjc9sHPneBwFBNEoiBpump",
-    "name": "Paradox",
-    "sol": 0.39111173400000065,
-    "spaet": false,
-    "symbol": "PRDX",
-    "t": 1796853875.3259687
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796853941.2338831
-   },
-   {
-    "dauer": 92.24756693840027,
-    "ersteller_verkauft": true,
-    "kaeufer": 700,
-    "mint": "8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump",
-    "name": "Maxx",
-    "sol": 84.65336065399978,
-    "spaet": false,
-    "symbol": "MAXX",
-    "t": 1796854080.5774343
-   },
    {
     "dauer": 89.44986510276794,
     "ersteller_verkauft": false,
@@ -1171,6 +1138,39 @@
     "spaet": false,
     "symbol": "Starknet",
     "t": 1796857433.7957315
+   },
+   {
+    "dauer": 69.44322276115417,
+    "ersteller_verkauft": false,
+    "kaeufer": 356,
+    "mint": "DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump",
+    "name": "Crime Take Over",
+    "sol": 83.66736181299996,
+    "spaet": false,
+    "symbol": "CTO",
+    "t": 1796857478.8687844
+   },
+   {
+    "dauer": 77.60443258285522,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump",
+    "name": "mayhem",
+    "sol": 16.126992084999994,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1796857496.7830508
+   },
+   {
+    "dauer": 72.3757746219635,
+    "ersteller_verkauft": true,
+    "kaeufer": 353,
+    "mint": "J468Vk8YqseyESyqszRzDJr1QeJyk1J9hjkky5ksfoek",
+    "name": "Vyro",
+    "sol": 87.06551658100003,
+    "spaet": false,
+    "symbol": "Vyro",
+    "t": 1796857717.828612
    }
   ],
   "uebersicht": 1796857437.062658
