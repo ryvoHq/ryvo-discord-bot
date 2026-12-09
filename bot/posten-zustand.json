@@ -787,24 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4067,
+ "laeufe": 4068,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796794132.6977036
+   1796794132.6977036,
+   1796794432.72935
   ],
   "stunde": [
-   {
-    "dauer": 173.07346057891846,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "G2iUYr2juT1BcktNNgHx2QPbz6aYJwuTqfEjD5Gmpump",
-    "name": "GTAAAA66666666666666666",
-    "sol": 4.617547493,
-    "spaet": false,
-    "symbol": "GT$$$$$AA",
-    "t": 1796790578.2493596
-   },
    {
     "dauer": 197.6526083946228,
     "ersteller_verkauft": false,
@@ -1060,6 +1050,38 @@
     "spaet": false,
     "symbol": "ducks",
     "t": 1796794103.6433368
+   },
+   {
+    "dauer": 33.32518434524536,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "DG5thVvnhfHfN93TKkaMYwYcofdoSUBh7CzyunhZpump",
+    "name": "CAPMOGGER",
+    "sol": 37.509472774,
+    "spaet": false,
+    "symbol": "CAPYMOG",
+    "t": 1796794182.5642633
+   },
+   {
+    "dauer": 306.87205958366394,
+    "ersteller_verkauft": false,
+    "kaeufer": 427,
+    "mint": "CddDnKfzyKqS8bEnbe6MtXcRfwifK41Y8zw5hv4Wpump",
+    "name": "The Leader",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1796794217.9218206
+   },
+   {
+    "mint": "Hn8xXfkZEhqeKxkeLK5BjisUWiXFANhKHzWYs7aRpump",
+    "spaet": true,
+    "t": 1796794377.2317097
+   },
+   {
+    "mint": "2vJpSEmLdwp9z5P9weMy8HmbX44bzA9mQGL2bd59edoU",
+    "spaet": true,
+    "t": 1796794397.8943217
    }
   ],
   "uebersicht": 1796793173.1645381
