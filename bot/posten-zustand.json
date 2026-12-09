@@ -787,18 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4201,
+ "laeufe": 4202,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796831165.571056
   ],
   "stunde": [
-   {
-    "mint": "GC9boGdNBUxnQbk4oFo7fUGADF6BCuno6Hu2q75Qpump",
-    "spaet": true,
-    "t": 1796828315.3035865
-   },
    {
     "dauer": 170.96368646621704,
     "ersteller_verkauft": false,
@@ -1103,6 +1098,38 @@
     "mint": "Fc2nT8XVXnhS1qbFwkUE4xQ3W6mHvyTt9GhEPXvYpump",
     "spaet": true,
     "t": 1796831716.2732217
+   },
+   {
+    "dauer": 83.62450528144836,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "Gr5ELcjcyD9gLVeQwHFCXMxJqqNBdbRzB6m8zRjQpump",
+    "name": "PIKACHU",
+    "sol": 0.6428985489999997,
+    "spaet": false,
+    "symbol": "PKA",
+    "t": 1796831773.7439997
+   },
+   {
+    "mint": "FitWUdmY9Qi6WkYonyebLGHFHX9ziWfgcFEoXiCepump",
+    "spaet": true,
+    "t": 1796831881.3202693
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kdAZ8A8wSFgN55ex3E5tN3quEY4GLzF9EKMX33cpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796831927.5840392
+   },
+   {
+    "mint": "55GtUm3pHzGfn8Hsjd2qQUcBNZcGQ3Bam4hLbMRwpump",
+    "spaet": true,
+    "t": 1796831971.3022752
    }
   ],
   "uebersicht": 1796831466.1161346
@@ -1154,8 +1181,8 @@
    "zeit": 1796652279.52311
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796648400000,
-   "zeit": 1796652279.52311
+   "t": 1796828400000,
+   "zeit": 1796832065.2025208
   },
   "smt:BTC:ETH": {
    "t": 1796806800000,
