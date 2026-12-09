@@ -787,40 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4199,
+ "laeufe": 4200,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796831165.571056
   ],
   "stunde": [
-   {
-    "dauer": 115.0150260925293,
-    "ersteller_verkauft": false,
-    "kaeufer": 473,
-    "mint": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
-    "name": "Penisqueefcoin",
-    "sol": 85.37826839099961,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796827581.661507
-   },
-   {
-    "mint": "B2vDZ2h1EKgzKBNZCWsr6iLwwoqUPu9CEoRKaGPEpump",
-    "spaet": true,
-    "t": 1796827597.4001362
-   },
-   {
-    "dauer": 223.52367877960205,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "BHRUDmQtk9cBjcuPr836qzF7UURy2zh2QqPTQWVopump",
-    "name": "Sonic4",
-    "sol": 1.0778072630000008,
-    "spaet": false,
-    "symbol": "SONIC",
-    "t": 1796827851.5337946
-   },
    {
     "dauer": 169.98414492607117,
     "ersteller_verkauft": false,
@@ -1049,9 +1022,90 @@
     "mint": "EhdUhWkzipLGxoKChwyWhDpPUvqAqfMoN7R7UinViYfK",
     "spaet": true,
     "t": 1796831154.8791902
+   },
+   {
+    "mint": "3nVTgbPcyp7d48SJ4Thn5o1bc21yETvPouT82pWFpump",
+    "spaet": true,
+    "t": 1796831191.3047137
+   },
+   {
+    "dauer": 141.69862413406372,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "7fS9sUSEXHhXe8muYv4rbSBsYjzyQHCr2MYYWNkFpump",
+    "name": "Lisa",
+    "sol": 0.8835220890000003,
+    "spaet": false,
+    "symbol": "MoonaLisa",
+    "t": 1796831211.780356
+   },
+   {
+    "mint": "3xuBrmjxCYqkTLhqUWW22JyrDxHmUMG1KEs7FatKvNY5",
+    "spaet": true,
+    "t": 1796831246.9598641
+   },
+   {
+    "mint": "HBDKaWB2dw8d16jk1SQGsMcFEm9zm6dru8CeELUpp6F9",
+    "spaet": true,
+    "t": 1796831269.4038186
+   },
+   {
+    "dauer": 294.7599399089813,
+    "ersteller_verkauft": false,
+    "kaeufer": 170,
+    "mint": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+    "name": "Pumpball",
+    "sol": 85.16770513899998,
+    "spaet": false,
+    "symbol": "Pumpball",
+    "t": 1796831395.7181911
+   },
+   {
+    "dauer": 956.106214761734,
+    "ersteller_verkauft": true,
+    "kaeufer": 146,
+    "mint": "H2Xet1NTbzederPYN4goYQdKNYGwvrgtd9Y6yavpump",
+    "name": "Post-Quantum Cat",
+    "sol": 84.72800097900003,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796831405.7000334
+   },
+   {
+    "dauer": 140.50840377807617,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "E2haTafsYii7yT2o6bqH8JCRusMRXg2EVxgVtFVpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.33821322799999987,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1796831416.875144
+   },
+   {
+    "dauer": 187.6054446697235,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HsAdHb7mJS987A1n4mJrBWsGbegPDiubn3GfQwidpump",
+    "name": "Chaotic Rocket",
+    "sol": 0.0383281659999999,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796831420.7616599
+   },
+   {
+    "dauer": 334.9987030029297,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "9sNyWBGaCRkby2rPSpLfgxHNn3GboZu8uxk6yaEGpump",
+    "name": "EXIT",
+    "sol": 1.6576637410000001,
+    "spaet": false,
+    "symbol": "$EXIT$",
+    "t": 1796831440.1338744
    }
   ],
-  "uebersicht": 1796827167.6022139
+  "uebersicht": 1796831466.1161346
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
