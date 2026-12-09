@@ -787,24 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4139,
+ "laeufe": 4140,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796814646.131424
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "w75VLijRLM8htHvzg3zaQC3nR7G3waSS7K4ndTYpump",
-    "name": "Foodcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOOD",
-    "t": 1796811093.4812226
-   },
    {
     "dauer": 241.91589498519897,
     "ersteller_verkauft": true,
@@ -902,6 +891,27 @@
     "spaet": false,
     "symbol": "pegokin",
     "t": 1796814599.3085115
+   },
+   {
+    "dauer": 102.2352864742279,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3YucNfhKpJSsMdd1X3tijrgeZCLjHeN9mcNXKLpUpump",
+    "name": "Hello,world",
+    "sol": 0.17845709499999984,
+    "spaet": false,
+    "symbol": "HI",
+    "t": 1796814861.6101952
+   },
+   {
+    "mint": "5K6GFDuXPWsrUoSWWCm3cXiiCkTEt8jW76H8mvLipump",
+    "spaet": true,
+    "t": 1796814900.8937347
+   },
+   {
+    "mint": "8geytFKYb4D7F6hAeupFHLZy2a5Y7uzCNs84Y6YGpump",
+    "spaet": true,
+    "t": 1796814944.3074071
    }
   ],
   "uebersicht": 1796811872.8251934
