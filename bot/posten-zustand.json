@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4287,
+ "laeufe": 4288,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,33 +811,6 @@
    1796855637.168698
   ],
   "stunde": [
-   {
-    "dauer": 7.596741676330566,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "8t84pijrhruwCoD7Bwq93cVmCM2uoVhGDnGoUWvppump",
-    "name": "HOLD Act",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HOLD",
-    "t": 1796852058.780314
-   },
-   {
-    "dauer": 8.757452011108398,
-    "ersteller_verkauft": false,
-    "kaeufer": 105,
-    "mint": "4fiYywK7fvpA4v6BgYL5FTBYv5iR85aFpxF2aHRKpump",
-    "name": "HOLD Act",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HOLD",
-    "t": 1796852063.3209412
-   },
-   {
-    "mint": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
-    "spaet": true,
-    "t": 1796852149.687305
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1124,6 +1097,38 @@
     "spaet": false,
     "symbol": "34%",
     "t": 1796855562.8576128
+   },
+   {
+    "dauer": 136.31463623046875,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "9ovCASVqiZWjQytKZQEPBjW9yomGC5VRr1tnrJX1pump",
+    "name": "Drunk Cat",
+    "sol": 1.3946331449999998,
+    "spaet": false,
+    "symbol": "DRUNK",
+    "t": 1796855673.7098355
+   },
+   {
+    "mint": "Gcg3oEqnPWK8URE95SpJ9VFuqFB2iBQ1WMMqXkPFpump",
+    "spaet": true,
+    "t": 1796855691.0451608
+   },
+   {
+    "dauer": 67.70349168777466,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "C6xjBFyuEe68VbxKS3H6NfAvpQnjyPHDzzzi5bBppump",
+    "name": "mayhem",
+    "sol": 19.669093918999998,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1796855756.064859
+   },
+   {
+    "mint": "FZySEnMoxVcvKTYm5HbdpepiwLH8JetjiFqCqMbtpump",
+    "spaet": true,
+    "t": 1796855889.4560914
    }
   ],
   "uebersicht": 1796853798.8873844
