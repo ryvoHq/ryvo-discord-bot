@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4038,
+ "laeufe": 4039,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -785,22 +785,6 @@
    1796785572.2486086
   ],
   "stunde": [
-   {
-    "mint": "EEqGoHQcTt1TJAJrUran5cJXVDksmYcoWxoADx25pump",
-    "spaet": true,
-    "t": 1796782675.0339663
-   },
-   {
-    "dauer": 424.05227851867676,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "65u7VgGjdJZfrZN3ouXZWTxzXdqA123ZXznG1Pg9pump",
-    "name": "TRENCHERS",
-    "sol": 0.13165073600000002,
-    "spaet": false,
-    "symbol": "TRENCHERS",
-    "t": 1796782815.7610898
-   },
    {
     "dauer": 256.2845449447632,
     "ersteller_verkauft": true,
@@ -1022,6 +1006,17 @@
     "spaet": false,
     "symbol": "$banana",
     "t": 1796786020.7180455
+   },
+   {
+    "dauer": 274.15109038352966,
+    "ersteller_verkauft": false,
+    "kaeufer": 139,
+    "mint": "B9vz6oi8dEhJ4kr2xGLH1oFDMPKEa3uepz9fKwzspump",
+    "name": "Saturn",
+    "sol": 85.00535940599997,
+    "spaet": false,
+    "symbol": "Saturn",
+    "t": 1796786321.659003
    }
   ],
   "uebersicht": 1796785871.9521716
