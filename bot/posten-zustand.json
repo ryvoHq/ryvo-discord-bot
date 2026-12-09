@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4259,
+ "laeufe": 4260,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,33 +812,6 @@
    1796847712.3331106
   ],
   "stunde": [
-   {
-    "dauer": 67.73861837387085,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "8A8SSiggEhfJL1zY9yL5Hn7qLRNsaj4uMGMd83Jgpump",
-    "name": "FreakHouse",
-    "sol": 0.05446151500000007,
-    "spaet": false,
-    "symbol": "FHC",
-    "t": 1796844637.2349308
-   },
-   {
-    "dauer": 316.68398118019104,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "5FHjEiNMLcU4hJtrVmbC7vc6FMH5wUmaVWZJSGzQpump",
-    "name": "useSolvo",
-    "sol": 1.324677738999999,
-    "spaet": false,
-    "symbol": "SOLVO",
-    "t": 1796844698.5567544
-   },
-   {
-    "mint": "DeFdY5VhkBpUpinnHTkBNMYMpn1SqGXzCyQt477Kpump",
-    "spaet": true,
-    "t": 1796844707.0543568
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -965,6 +938,28 @@
     "spaet": false,
     "symbol": "Cupsey",
     "t": 1796847663.0195382
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9SLHmLMjyaXp5vuq4pkPdpvoLhce7iTyEMAR8qy6pump",
+    "name": "CLAWDE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAWDE",
+    "t": 1796848113.6713872
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+    "name": "Bitcoin Reversal",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "REVBTC",
+    "t": 1796848160.80206
    }
   ],
   "uebersicht": 1796846516.4624283
