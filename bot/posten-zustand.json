@@ -787,18 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4137,
+ "laeufe": 4138,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796810673.6172721
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "JAkE3ex77R7BRFS7XT5QfnKcP1cG5MLa8pHfcy49pump",
-    "spaet": true,
-    "t": 1796810576.5246332
-   },
    {
     "dauer": 330.5890922546387,
     "ersteller_verkauft": false,
@@ -858,6 +851,28 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1796813424.0582752
+   },
+   {
+    "dauer": 1108.9810066223145,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "4ZaJf3Wb1mgKnwrWoj1reJyF1Y1hv277nJqgNwaupump",
+    "name": "wizko",
+    "sol": 85.00535912500001,
+    "spaet": false,
+    "symbol": "wizko",
+    "t": 1796814053.8699446
+   },
+   {
+    "dauer": 149.82261419296265,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Hq7P9vi6mUv3W44aNC8ifci25pqNqTMBUjEY2t4Hpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 0.2889346,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1796814111.7016518
    }
   ],
   "uebersicht": 1796811872.8251934
