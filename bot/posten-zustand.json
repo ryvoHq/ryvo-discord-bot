@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4192,
+ "laeufe": 4193,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,28 +795,6 @@
    1796826267.648848
   ],
   "stunde": [
-   {
-    "dauer": 135.01490545272827,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "2KMTKPPwqcM4a6pxpAaRhxGhURp7ovNoK2k1LeVipump",
-    "name": "Mr p",
-    "sol": 0.39973832700000017,
-    "spaet": false,
-    "symbol": "señor p",
-    "t": 1796825915.9069648
-   },
-   {
-    "dauer": 492.1587951183319,
-    "ersteller_verkauft": true,
-    "kaeufer": 464,
-    "mint": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
-    "name": "Burnout",
-    "sol": 84.76091500899986,
-    "spaet": false,
-    "symbol": "BURNOUT",
-    "t": 1796825973.137271
-   },
    {
     "dauer": 615.4455072879791,
     "ersteller_verkauft": false,
@@ -1042,6 +1020,33 @@
     "spaet": false,
     "symbol": "att",
     "t": 1796829306.338852
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+    "name": "The Cupsey Files",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1796829388.4920108
+   },
+   {
+    "dauer": 1539.976832151413,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "Hfc5AnrXtyyvwGjr4xpAuQkiYUWaRuWSqZDjfYYBpump",
+    "name": "mogger",
+    "sol": 0.0674832380000001,
+    "spaet": false,
+    "symbol": "BP",
+    "t": 1796829403.1846082
+   },
+   {
+    "mint": "Jh8466hfR6MQH34a8yvarRUBndFUUEHsvPeFcd4pump",
+    "spaet": true,
+    "t": 1796829565.2473013
    }
   ],
   "uebersicht": 1796827167.6022139
