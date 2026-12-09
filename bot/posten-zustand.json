@@ -787,29 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4157,
+ "laeufe": 4158,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796817700.8745024
   ],
   "stunde": [
-   {
-    "dauer": 141.62010860443115,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "4CuKoC8PNCfr72cghxGxzMSabZc4UcLUGHGNztZrrxHw",
-    "name": "updog",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "UPDOG",
-    "t": 1796816020.0198781
-   },
-   {
-    "mint": "4PVLbCx8LMCGD5suNMErLsuzXAZVRuT2AS89pfN8pump",
-    "spaet": true,
-    "t": 1796816113.972954
-   },
    {
     "dauer": 271.95471119880676,
     "ersteller_verkauft": true,
@@ -950,9 +934,20 @@
     "spaet": false,
     "symbol": "Starknet",
     "t": 1796819537.3215258
+   },
+   {
+    "dauer": 119.5089042186737,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "75z3YdSwFwxMSsVjhQyBpWQVz8pEVJBfKkBVb1T1pump",
+    "name": "Bitcoin Cat",
+    "sol": 85.00535934099996,
+    "spaet": false,
+    "symbol": "BITCAT",
+    "t": 1796819588.2447534
    }
   ],
-  "uebersicht": 1796816197.37457
+  "uebersicht": 1796819846.1386836
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
