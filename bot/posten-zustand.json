@@ -775,69 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4006,
+ "laeufe": 4007,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796773958.3346956,
    1796774558.6619954,
    1796776715.143186
   ],
   "stunde": [
-   {
-    "dauer": 365.67275500297546,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "5NANUJ9PmMHE14X1u7ABVSpAQSf3d8zDCWVLNC8Lpump",
-    "name": "El-Sayed",
-    "sol": 0.12489393899999995,
-    "spaet": false,
-    "symbol": "El-Sayed",
-    "t": 1796773793.5127487
-   },
-   {
-    "mint": "rh34an9TEWYyXhdgMxr23FZBzJfrzDZCt7xopDtpump",
-    "spaet": true,
-    "t": 1796773814.830302
-   },
-   {
-    "dauer": 20.317102193832397,
-    "ersteller_verkauft": false,
-    "kaeufer": 156,
-    "mint": "3yT4kYEcQKbyJzxWc8F97TtdWjF1Cy7wvPVX5x93pump",
-    "name": "The Black Outperformer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Ansem",
-    "t": 1796773865.5314033
-   },
-   {
-    "dauer": 348.9445300102234,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "A9Ehpa3JXraw1PJBiqaTrbJP4sgBsM7QJovi5qawpump",
-    "name": "SILENT SEAL",
-    "sol": 0.05331232899999977,
-    "spaet": false,
-    "symbol": "SILENTSEAL",
-    "t": 1796773869.616391
-   },
-   {
-    "dauer": 1517.1281185150146,
-    "ersteller_verkauft": false,
-    "kaeufer": 441,
-    "mint": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
-    "name": "みお Mio",
-    "sol": 86.6473235379999,
-    "spaet": false,
-    "symbol": "Mio",
-    "t": 1796773875.6370928
-   },
-   {
-    "mint": "3kEwVvGayhyTuMR99pLn5pmqXURLCoW9HyUafkGvpump",
-    "spaet": true,
-    "t": 1796773930.6873524
-   },
    {
     "mint": "jTUMCDuhmh7AxgdvSFNYTheqqSYzPbyUTwXqDeyUpky",
     "spaet": true,
@@ -1138,9 +1083,20 @@
     "mint": "9uWzMZPjmXNsAdcbMHYnjNXsLzGg4WQWRk6LJjRTpump",
     "spaet": true,
     "t": 1796776686.1981127
+   },
+   {
+    "dauer": 1196.6880986690521,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "DTbWFJf4zcD93xjpmPuDkBaLktfxKMrFDEMLVbVjpump",
+    "name": "STEW V2",
+    "sol": 0.08714116000000005,
+    "spaet": false,
+    "symbol": "STEW2",
+    "t": 1796777506.6762054
    }
   ],
-  "uebersicht": 1796773958.3346956
+  "uebersicht": 1796777614.628698
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
