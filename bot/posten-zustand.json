@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4086,
+ "laeufe": 4087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,22 +796,6 @@
    1796798991.972049
   ],
   "stunde": [
-   {
-    "dauer": 172.80922889709473,
-    "ersteller_verkauft": true,
-    "kaeufer": 192,
-    "mint": "FKgkViQHpRbHmTmG4V2zusTxvDVNyU4TAnjJErmDpump",
-    "name": "Memes Into Money",
-    "sol": 85.00535948399994,
-    "spaet": false,
-    "symbol": "MIM",
-    "t": 1796796190.5363429
-   },
-   {
-    "mint": "GeJr2JJBxQP1oWsL3b3exbUYtyj1CasajukqeaARpump",
-    "spaet": true,
-    "t": 1796796322.6322503
-   },
    {
     "dauer": 72.3550660610199,
     "ersteller_verkauft": true,
@@ -1019,6 +1003,33 @@
     "spaet": false,
     "symbol": "Q",
     "t": 1796798989.0015874
+   },
+   {
+    "dauer": 44.43328404426575,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "CDiSSUHWBdR3HZULNWgegBP6G3f8dqxtCNTgMzuEpump",
+    "name": "Q",
+    "sol": 64.72047263699999,
+    "spaet": false,
+    "symbol": "Q",
+    "t": 1796799732.701796
+   },
+   {
+    "mint": "CvyCSkoZaPaNMWcrdJsg6cL4DNYd7h1aiChd1hu8pump",
+    "spaet": true,
+    "t": 1796799738.8224602
+   },
+   {
+    "dauer": 119.87056589126587,
+    "ersteller_verkauft": false,
+    "kaeufer": 112,
+    "mint": "FoYpyAxqUSrCrkznium9P3RKQbMd2VHora9f9FKbpump",
+    "name": "Starknet",
+    "sol": 85.08160122700005,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796799915.985087
    }
   ],
   "uebersicht": 1796797191.7883606
