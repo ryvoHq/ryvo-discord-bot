@@ -787,24 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4219,
+ "laeufe": 4220,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796835840.743858
   ],
   "stunde": [
-   {
-    "dauer": 222.46941137313843,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "2QRmR7dBrYeuJx4W3Qcg1ybyHTwHVy2v7yKXaQzopump",
-    "name": "🍌 BANANA WIZARD",
-    "sol": 0.08355751899999989,
-    "spaet": false,
-    "symbol": "$BWIZ",
-    "t": 1796833240.1134295
-   },
    {
     "mint": "3rbh7vzmyMgSmgssKHLn8iprVbsNgnWEj4h98hQhpump",
     "spaet": true,
@@ -1054,6 +1043,22 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796836778.281547
+   },
+   {
+    "mint": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+    "spaet": true,
+    "t": 1796837067.3626707
+   },
+   {
+    "dauer": 354.90888690948486,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "2CofXzGXd6NhKpmByNY59o2Kg2ajJ68myZ4dNrq8pump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.00535913000003,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796837072.7683232
    }
   ],
   "uebersicht": 1796835238.9777849
