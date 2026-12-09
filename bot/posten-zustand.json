@@ -787,22 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4099,
+ "laeufe": 4100,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 119.87056589126587,
-    "ersteller_verkauft": false,
-    "kaeufer": 112,
-    "mint": "FoYpyAxqUSrCrkznium9P3RKQbMd2VHora9f9FKbpump",
-    "name": "Starknet",
-    "sol": 85.08160122700005,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796799915.985087
-   },
    {
     "dauer": 37.07082390785217,
     "ersteller_verkauft": true,
@@ -981,6 +970,11 @@
     "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump",
     "spaet": true,
     "t": 1796803335.4441986
+   },
+   {
+    "mint": "3vdJoBtgxYz7DKT7C3jpUZkTYVUCiEXFxX5LQzBdpump",
+    "spaet": true,
+    "t": 1796803635.1544228
    }
   ],
   "uebersicht": 1796800885.7120447
