@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4105,
+ "laeufe": 4106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,39 +795,6 @@
    1796805144.4790728
   ],
   "stunde": [
-   {
-    "dauer": 171.09523487091064,
-    "ersteller_verkauft": false,
-    "kaeufer": 117,
-    "mint": "GLHPh7tjC5BJvfLmgM2XyUnTvp6hcVAVdou9bAoApump",
-    "name": "ASMLcompany",
-    "sol": 84.72822240700002,
-    "spaet": false,
-    "symbol": "ASML",
-    "t": 1796801692.6140764
-   },
-   {
-    "dauer": 279.42440271377563,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "AD8XCHQkWM55GZygnrxZiqjLgYwTrtXDp5Q33kezpump",
-    "name": "CATECOIN",
-    "sol": 0.9457926719999998,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1796801753.4376256
-   },
-   {
-    "dauer": 67.34795689582825,
-    "ersteller_verkauft": false,
-    "kaeufer": 115,
-    "mint": "6w3HoyWgnLrtucrN4bk73Z8N9gFpsU9k2V1oYo6dpump",
-    "name": "Starknet",
-    "sol": 85.00535927300002,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796801814.7586715
-   },
    {
     "dauer": 146.21221804618835,
     "ersteller_verkauft": true,
@@ -994,6 +961,17 @@
     "mint": "2CgUz3hp8x1dhAu5sXcqHSyobxasnbh1iNx6VLAdpump",
     "spaet": true,
     "t": 1796804928.0599985
+   },
+   {
+    "dauer": 90.3460521697998,
+    "ersteller_verkauft": false,
+    "kaeufer": 322,
+    "mint": "8rgfaEwaSmvfUUxJp6azXJ6WSqESwfFUTXMGcEeBpump",
+    "name": "Gilbert The Squirrel",
+    "sol": 85.00535989199982,
+    "spaet": false,
+    "symbol": "Gilbert",
+    "t": 1796805336.7864544
    }
   ],
   "uebersicht": 1796804544.5591948
