@@ -787,40 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4230,
+ "laeufe": 4231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796838282.5466568
   ],
   "stunde": [
-   {
-    "dauer": 214.37723445892334,
-    "ersteller_verkauft": false,
-    "kaeufer": 178,
-    "mint": "2EKe1NJP5Bmbbjmv579wQjavNNzocsgBDdTYV6xSpump",
-    "name": "Bitcoin Bob",
-    "sol": 70.72012523999996,
-    "spaet": false,
-    "symbol": "BOB",
-    "t": 1796836322.308963
-   },
-   {
-    "dauer": 132.10068345069885,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "EQdN6ChAYRvZaAzdUMQSVRVJVsyya1WoHbtmFvxLpump",
-    "name": "SATOSHI",
-    "sol": 0.32048550200000003,
-    "spaet": false,
-    "symbol": "SATS",
-    "t": 1796836425.9300766
-   },
-   {
-    "mint": "4wLcXexBHMmGofhDtNjPr7tdBEJXariFb4U46i2Xpump",
-    "spaet": true,
-    "t": 1796836434.1506877
-   },
    {
     "mint": "EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB",
     "spaet": true,
@@ -1150,6 +1123,11 @@
     "mint": "4fqiHCL3uEcF1s5DxirYu9RKfu53xn22euBHCDgvpump",
     "spaet": true,
     "t": 1796839799.8868783
+   },
+   {
+    "mint": "9xA6WbzPtRL6uN21xePWFuzzHCxxPVnf8kVAXkwwpump",
+    "spaet": true,
+    "t": 1796839904.7251244
    }
   ],
   "uebersicht": 1796838882.260592
