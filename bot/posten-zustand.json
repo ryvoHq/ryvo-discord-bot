@@ -787,33 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4166,
+ "laeufe": 4167,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 112.49067854881287,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "8jUQRvC9WxHodMfbBfrDUeGYsXTGaPrZ9MMz67pDpump",
-    "name": "chair",
-    "sol": 1.825169285,
-    "spaet": false,
-    "symbol": "ch",
-    "t": 1796818399.3828123
-   },
-   {
-    "dauer": 61.413962841033936,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "BQyq9t7efS5ryb2WTzXVnGdh4JwFCEQ2cp8u6NFxpump",
-    "name": "Solana Queen",
-    "sol": 0.7735005309999997,
-    "spaet": false,
-    "symbol": "SQ",
-    "t": 1796818545.7003002
-   },
    {
     "dauer": 50.6087281703949,
     "ersteller_verkauft": false,
@@ -976,6 +954,33 @@
     "spaet": false,
     "symbol": "ULTRA",
     "t": 1796821984.0201313
+   },
+   {
+    "mint": "GpouGgSg9oFxHaGbFVRngKRGTypiigRX5DBfTtTupump",
+    "spaet": true,
+    "t": 1796822022.6044803
+   },
+   {
+    "dauer": 246.8115255832672,
+    "ersteller_verkauft": true,
+    "kaeufer": 156,
+    "mint": "9HjHpR4RPkqfTK5APpREaVb22rHV49vyQz6YEsiVpump",
+    "name": "Memes Into Money",
+    "sol": 84.770422434,
+    "spaet": false,
+    "symbol": "MIM",
+    "t": 1796822079.333326
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "TXNtQsRHDp2v39hNUbXQ8Dhn42wNg68zQ3NjJ8bpump",
+    "name": "United Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796822081.7226489
    }
   ],
   "uebersicht": 1796819846.1386836
