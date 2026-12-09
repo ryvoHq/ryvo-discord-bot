@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4020,
+ "laeufe": 4021,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -784,27 +784,6 @@
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "dauer": 1196.6880986690521,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "DTbWFJf4zcD93xjpmPuDkBaLktfxKMrFDEMLVbVjpump",
-    "name": "STEW V2",
-    "sol": 0.08714116000000005,
-    "spaet": false,
-    "symbol": "STEW2",
-    "t": 1796777506.6762054
-   },
-   {
-    "mint": "923DCgHiT4PEvY77obH53dbt15Cz4QvJDQi5jx28cwC1",
-    "spaet": true,
-    "t": 1796777664.6875732
-   },
-   {
-    "mint": "FpS2PsihkU7YfobVoWsZdFKgkzcRLn4uJaUWRo5Mpump",
-    "spaet": true,
-    "t": 1796777702.7668495
-   },
    {
     "dauer": 266.677127122879,
     "ersteller_verkauft": true,
@@ -1097,6 +1076,22 @@
     "spaet": false,
     "symbol": "GT$$$$$AA",
     "t": 1796780906.6135316
+   },
+   {
+    "mint": "871RGEDQ6CBF4Yg6C6S6cU6iAaKqA3NRtNuMvxrN7ahw",
+    "spaet": true,
+    "t": 1796781129.333112
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ry6JNmyUZ4BehgEg64iGkVJjww4mmWuUXHFAdegpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796781268.0370884
    }
   ],
   "uebersicht": 1796777614.628698
