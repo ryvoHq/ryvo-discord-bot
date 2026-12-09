@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4122,
+ "laeufe": 4123,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,17 +796,6 @@
    1796808802.1648552
   ],
   "stunde": [
-   {
-    "dauer": 14.628265619277954,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "EvNNQN8NThNGvdKmmPjYhVx2a97bDaT4f1DjTsAxpump",
-    "name": "White Lives Matter",
-    "sol": 85.00535907900004,
-    "spaet": false,
-    "symbol": "WLM",
-    "t": 1796806261.505315
-   },
    {
     "dauer": 107.55653810501099,
     "ersteller_verkauft": false,
@@ -1018,6 +1007,27 @@
     "spaet": false,
     "symbol": "SATOSHI",
     "t": 1796809754.4193425
+   },
+   {
+    "mint": "FXKsFwxFy7h9fNe4YDURqVMqr2YxrZncVhswuHgLpump",
+    "spaet": true,
+    "t": 1796809782.057857
+   },
+   {
+    "mint": "DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump",
+    "spaet": true,
+    "t": 1796809904.1035094
+   },
+   {
+    "dauer": 286.2044975757599,
+    "ersteller_verkauft": false,
+    "kaeufer": 168,
+    "mint": "C7618fXy6iwL9WNx7h5TYHSUWsbr8WCfFND8wDhbpump",
+    "name": "Warren Currency",
+    "sol": 85.00535943799994,
+    "spaet": false,
+    "symbol": "Warren",
+    "t": 1796810057.4516973
    }
   ],
   "uebersicht": 1796808201.1772685
