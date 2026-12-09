@@ -787,29 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4221,
+ "laeufe": 4222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796835840.743858
   ],
   "stunde": [
-   {
-    "dauer": 30.636911630630493,
-    "ersteller_verkauft": true,
-    "kaeufer": 391,
-    "mint": "Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31",
-    "name": "Dr. Patchup",
-    "sol": 85.00535999199994,
-    "spaet": false,
-    "symbol": "Patchup",
-    "t": 1796833852.0267346
-   },
-   {
-    "mint": "Ax6ujKSuiRTdbwN23TGg4ee8v7Gc6TaQ56aLMqRmpump",
-    "spaet": true,
-    "t": 1796834032.7569435
-   },
    {
     "dauer": 44.75717258453369,
     "ersteller_verkauft": true,
@@ -1049,6 +1033,49 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1796837365.6042893
+   },
+   {
+    "dauer": 182.2797453403473,
+    "ersteller_verkauft": true,
+    "kaeufer": 151,
+    "mint": "C1CATjnXhzrbL3iJ9AmBhBcMogSdEFfoSTcb8a2Mpump",
+    "name": "Starknet",
+    "sol": 85.153798841,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796837426.7776053
+   },
+   {
+    "mint": "FTSGPJvv9pCNyrtMsNbdjCafZwVEUHfAzd21fJXupump",
+    "spaet": true,
+    "t": 1796837538.343035
+   },
+   {
+    "dauer": 142.97158527374268,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "d56HMKMuNut4YY5Ae9YwEi6qTeyAYiwbg1sdpvipump",
+    "name": "STENKS",
+    "sol": 1.5710817709999982,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796837571.4438484
+   },
+   {
+    "mint": "AB9uarWfMF2RvfGbYPVRmva7rT1BqdqRRe8wpZzwpump",
+    "spaet": true,
+    "t": 1796837661.9119987
+   },
+   {
+    "dauer": 82.75400352478027,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4Mv3Rr6He6bgFnVLCqAmiiCBX4iwp2uTyqcLPKkMpump",
+    "name": "VRL",
+    "sol": 2.852394318,
+    "spaet": false,
+    "symbol": "vrl",
+    "t": 1796837682.0756462
    }
   ],
   "uebersicht": 1796835238.9777849
