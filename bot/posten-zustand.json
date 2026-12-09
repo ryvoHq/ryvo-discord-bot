@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4002,
+ "laeufe": 4003,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,44 +783,6 @@
    1796774558.6619954
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump",
-    "name": "Party of America",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AMERICA",
-    "t": 1796772578.206939
-   },
-   {
-    "dauer": 507.95300698280334,
-    "ersteller_verkauft": true,
-    "kaeufer": 197,
-    "mint": "CFdW6m2FLenKCctc7GSCH7quYY7JPe64vw8pH6jmpump",
-    "name": "Saturn",
-    "sol": 84.3049921179999,
-    "spaet": false,
-    "symbol": "STRN",
-    "t": 1796772672.494906
-   },
-   {
-    "dauer": 165.94000840187073,
-    "ersteller_verkauft": true,
-    "kaeufer": 450,
-    "mint": "DW38oP4LfESJhSnEaXLFonb2TQD2RTcf6p8k6iWipump",
-    "name": "FTX 2.0",
-    "sol": 85.2287818850003,
-    "spaet": false,
-    "symbol": "FTX2.0",
-    "t": 1796772716.9205956
-   },
-   {
-    "mint": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
-    "spaet": true,
-    "t": 1796772772.6678255
-   },
    {
     "dauer": 168.15226078033447,
     "ersteller_verkauft": true,
@@ -1109,6 +1071,72 @@
     "mint": "6iy1t8FaSAdSQbPgrTjgpGKhiz2mZzEu8FFTQZyJsLR7",
     "spaet": true,
     "t": 1796776052.4460335
+   },
+   {
+    "dauer": 189.63985562324524,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8K4MhgVksxfEDueSaTLfXRjegX6xo2tCUAkKFEh1pump",
+    "name": "Suits",
+    "sol": 0.20986271100000034,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796776148.3309343
+   },
+   {
+    "dauer": 498.3398597240448,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "4XNm5xMhnBFofqPHrJjaRQc4NTGVb94BFDPa9GTYpump",
+    "name": "TestCoin",
+    "sol": 0.12195573500000217,
+    "spaet": false,
+    "symbol": "TC",
+    "t": 1796776189.9197462
+   },
+   {
+    "dauer": 73.73858141899109,
+    "ersteller_verkauft": false,
+    "kaeufer": 273,
+    "mint": "9Ps74Sn3k4k79y59UnjunHdav4XR6EHsXm5RHqzxpump",
+    "name": "MAXX",
+    "sol": 85.00535985599997,
+    "spaet": false,
+    "symbol": "MAXX",
+    "t": 1796776220.9548213
+   },
+   {
+    "dauer": 70.53078126907349,
+    "ersteller_verkauft": false,
+    "kaeufer": 205,
+    "mint": "2QGvSBmfjGLFCNB8g5ZGnpabKEJBiVaqMmCeC1Jypump",
+    "name": "MAX",
+    "sol": 85.00535979699994,
+    "spaet": false,
+    "symbol": "MAX",
+    "t": 1796776288.7299125
+   },
+   {
+    "dauer": 459.2230761051178,
+    "ersteller_verkauft": false,
+    "kaeufer": 209,
+    "mint": "4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump",
+    "name": "NEW",
+    "sol": 85.005359665,
+    "spaet": false,
+    "symbol": "NEW",
+    "t": 1796776334.3081524
+   },
+   {
+    "dauer": 188.15755891799927,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "7vHNYKMJEb2q9xyqKxfss8PRLCouwrL16xDmkB3tpump",
+    "name": "MAX",
+    "sol": 0.2705571419999993,
+    "spaet": false,
+    "symbol": "MAX",
+    "t": 1796776402.7136455
    }
   ],
   "uebersicht": 1796773958.3346956
