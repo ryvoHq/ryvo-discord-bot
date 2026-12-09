@@ -787,58 +787,16 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4076,
+ "laeufe": 4077,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796794132.6977036,
    1796794432.72935,
-   1796795332.706205
+   1796795332.706205,
+   1796796892.0044184
   ],
   "stunde": [
-   {
-    "mint": "Brxsmf3bDtuxntpezdXmKfRA8rmjr9SD9BBrgH3hpump",
-    "spaet": true,
-    "t": 1796793048.3007016
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796793086.8205335
-   },
-   {
-    "dauer": 763.1530795097351,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump",
-    "name": "Commander Sosa",
-    "sol": 0.06673637700000004,
-    "spaet": false,
-    "symbol": "COSA",
-    "t": 1796793123.1522944
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ACgXXHF1jagWvoeRgT7jHaoVWG95TminGWP4EbLgpump",
-    "name": "The Cupsey Files",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Cupsey",
-    "t": 1796793237.8882124
-   },
-   {
-    "mint": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6",
-    "spaet": true,
-    "t": 1796793279.5598505
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1104,6 +1062,28 @@
     "mint": "AVjeqizoKLoFYptKYxqwvmmqZYEr8uGFmR61Kf7epump",
     "spaet": true,
     "t": 1796796577.834584
+   },
+   {
+    "dauer": 80.96979761123657,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump",
+    "name": "this the one retterbomb",
+    "sol": 0.8170912509999951,
+    "spaet": false,
+    "symbol": "retterbomb",
+    "t": 1796796744.045302
+   },
+   {
+    "dauer": 439.00087571144104,
+    "ersteller_verkauft": false,
+    "kaeufer": 400,
+    "mint": "DSFiRfNjtCBZ9i542SiP45h1UuWAvAfQJFFv1wnzpump",
+    "name": "Sealcoin",
+    "sol": 84.98066912999992,
+    "spaet": false,
+    "symbol": "SEAL",
+    "t": 1796796831.0668445
    }
   ],
   "uebersicht": 1796793173.1645381
