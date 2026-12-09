@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4126,
+ "laeufe": 4127,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -795,17 +795,6 @@
    1796810673.6172721
   ],
   "stunde": [
-   {
-    "dauer": 179.65922689437866,
-    "ersteller_verkauft": true,
-    "kaeufer": 178,
-    "mint": "C36QJjy1eY2j4je3jSg1GBHCW6Fb7ZACACQ7FnS7pump",
-    "name": "Memes Into Money",
-    "sol": 85.19908008099999,
-    "spaet": false,
-    "symbol": "MIM",
-    "t": 1796807554.7303252
-   },
    {
     "dauer": 790.1646468639374,
     "ersteller_verkauft": false,
@@ -983,6 +972,28 @@
     "mint": "JAkE3ex77R7BRFS7XT5QfnKcP1cG5MLa8pHfcy49pump",
     "spaet": true,
     "t": 1796810576.5246332
+   },
+   {
+    "dauer": 330.5890922546387,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "HBHEhWfNzUqFRb1MkcvzMQNST1Lw4xcVePDUB8qmpump",
+    "name": "Lean Compiler",
+    "sol": 3.016709810000001,
+    "spaet": false,
+    "symbol": "LEAN",
+    "t": 1796810992.1613016
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "w75VLijRLM8htHvzg3zaQC3nR7G3waSS7K4ndTYpump",
+    "name": "Foodcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOOD",
+    "t": 1796811093.4812226
    }
   ],
   "uebersicht": 1796808201.1772685
