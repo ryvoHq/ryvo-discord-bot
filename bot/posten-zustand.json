@@ -787,12 +787,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4180,
+ "laeufe": 4181,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796823787.9042718,
-   1796825367.74089
+   1796825367.74089,
+   1796826267.648848,
+   1796826267.648848
   ],
   "stunde": [
    {
@@ -1001,6 +1003,28 @@
     "spaet": false,
     "symbol": "señor p",
     "t": 1796825915.9069648
+   },
+   {
+    "dauer": 492.1587951183319,
+    "ersteller_verkauft": true,
+    "kaeufer": 464,
+    "mint": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+    "name": "Burnout",
+    "sol": 84.76091500899986,
+    "spaet": false,
+    "symbol": "BURNOUT",
+    "t": 1796825973.137271
+   },
+   {
+    "dauer": 615.4455072879791,
+    "ersteller_verkauft": false,
+    "kaeufer": 474,
+    "mint": "Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef",
+    "name": "Post Quantum Cat",
+    "sol": 86.20360086499971,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796826147.3558693
    }
   ],
   "uebersicht": 1796823488.2293077
