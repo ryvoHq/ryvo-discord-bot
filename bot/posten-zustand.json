@@ -803,52 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4274,
+ "laeufe": 4275,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796848612.5088496,
    1796849254.7138178
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "yRpJ32RNkPVDF8p8MT1bRDi13sYhS7dXWkbk7TKpump",
-    "name": "National Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOAF",
-    "t": 1796848441.2345526
-   },
-   {
-    "dauer": 424.93685126304626,
-    "ersteller_verkauft": false,
-    "kaeufer": 643,
-    "mint": "TownffxXfWGkJnYwsaA8UASh4bP5jkpcotpLDW2bu1Z",
-    "name": "Infinite Rocky",
-    "sol": 75.04877289199983,
-    "spaet": false,
-    "symbol": "Rocky",
-    "t": 1796848544.3283706
-   },
-   {
-    "dauer": 169.39289808273315,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "7suLmxoHPRnJx6pJjTar8umU6WaZhK2aZnYtDHAupump",
-    "name": "DOGE PAID",
-    "sol": 0.17075187600000044,
-    "spaet": false,
-    "symbol": "DOGE PAID",
-    "t": 1796848575.720473
-   },
-   {
-    "mint": "DC5cXqm8Yds2vDjkPWkWF8QwtY9oAmRfNsrnpfgNpump",
-    "spaet": true,
-    "t": 1796848684.1248722
-   },
    {
     "dauer": 122.53582501411438,
     "ersteller_verkauft": false,
@@ -1101,6 +1062,33 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796851914.4805
+   },
+   {
+    "dauer": 7.596741676330566,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "8t84pijrhruwCoD7Bwq93cVmCM2uoVhGDnGoUWvppump",
+    "name": "HOLD Act",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HOLD",
+    "t": 1796852058.780314
+   },
+   {
+    "dauer": 8.757452011108398,
+    "ersteller_verkauft": false,
+    "kaeufer": 105,
+    "mint": "4fiYywK7fvpA4v6BgYL5FTBYv5iR85aFpxF2aHRKpump",
+    "name": "HOLD Act",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HOLD",
+    "t": 1796852063.3209412
+   },
+   {
+    "mint": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+    "spaet": true,
+    "t": 1796852149.687305
    }
   ],
   "uebersicht": 1796850154.3898551
