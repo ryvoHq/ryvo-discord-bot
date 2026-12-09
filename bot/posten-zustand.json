@@ -787,20 +787,16 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4112,
+ "laeufe": 4113,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796804544.5591948,
    1796805144.4790728,
-   1796807002.4075038
+   1796807002.4075038,
+   1796807300.9626918
   ],
   "stunde": [
-   {
-    "mint": "3vdJoBtgxYz7DKT7C3jpUZkTYVUCiEXFxX5LQzBdpump",
-    "spaet": true,
-    "t": 1796803635.1544228
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -989,6 +985,17 @@
     "spaet": false,
     "symbol": "MIRACLETIP",
     "t": 1796806960.2730663
+   },
+   {
+    "dauer": 433.96500968933105,
+    "ersteller_verkauft": true,
+    "kaeufer": 367,
+    "mint": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+    "name": "Avoidant Cat",
+    "sol": 85.00535941099999,
+    "spaet": false,
+    "symbol": "AVOIDCAT",
+    "t": 1796807096.7824259
    }
   ],
   "uebersicht": 1796804544.5591948
