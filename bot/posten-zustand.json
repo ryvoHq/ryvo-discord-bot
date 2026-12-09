@@ -787,34 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4229,
+ "laeufe": 4230,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796838282.5466568
   ],
   "stunde": [
-   {
-    "mint": "3SQVD1C9X3v5RUqrtvBqh5We4DN3e2B2vtCSAewCpump",
-    "spaet": true,
-    "t": 1796835975.4760904
-   },
-   {
-    "mint": "6fRXRZR3fMypzsi7PXB2rLVgvgie59UpGH7QdT3Tpump",
-    "spaet": true,
-    "t": 1796836031.3316338
-   },
-   {
-    "dauer": 37.254104137420654,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Aq4MW1Mi432Pqtqiby3J74v6rhhLJsWA2gxktrMJpump",
-    "name": "Capybara",
-    "sol": 1.4876585820000006,
-    "spaet": false,
-    "symbol": "CAPY",
-    "t": 1796836065.0119324
-   },
    {
     "dauer": 214.37723445892334,
     "ersteller_verkauft": false,
@@ -1166,6 +1145,11 @@
     "spaet": false,
     "symbol": "ALM",
     "t": 1796839452.9191477
+   },
+   {
+    "mint": "4fqiHCL3uEcF1s5DxirYu9RKfu53xn22euBHCDgvpump",
+    "spaet": true,
+    "t": 1796839799.8868783
    }
   ],
   "uebersicht": 1796838882.260592
