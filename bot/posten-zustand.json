@@ -787,16 +787,11 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4165,
+ "laeufe": 4166,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-    "spaet": true,
-    "t": 1796818213.6144347
-   },
    {
     "dauer": 112.49067854881287,
     "ersteller_verkauft": false,
@@ -926,6 +921,61 @@
     "spaet": false,
     "symbol": "$BOOnR",
     "t": 1796821334.9706597
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FerzNxmioLceao92GsDKpDqVgm2sYuma1zTKtoBpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796821721.302068
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YjxT5aZyL917M8e192KkT2G5KQVDw7eQRZYS54ypump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1796821733.8435526
+   },
+   {
+    "dauer": 109.01593065261841,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "FpcZSDtKix94qVFJKNuTrCh6SWN23J3S6inCw5rmpump",
+    "name": "No Community Coin",
+    "sol": 0.10974944599999992,
+    "spaet": false,
+    "symbol": "$NOCOM",
+    "t": 1796821754.7284236
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6UM9RWxM7j5LZFmR4EzAugDjtgxaV7q5TMLguSMpump",
+    "name": "WCSR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WCSR",
+    "t": 1796821942.9819298
+   },
+   {
+    "dauer": 603.0338859558105,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "7k5kSVmMKdqaG81cCrALaxqNsyPsPsyCiJWSCchHpump",
+    "name": "ULTRAPAID",
+    "sol": 0.2057250290000004,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1796821984.0201313
    }
   ],
   "uebersicht": 1796819846.1386836
