@@ -803,35 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4282,
+ "laeufe": 4283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796852897.565834
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "pMNqwvWoNTVsxahvgA5cEh5tTJBiRRTtWbreBy5pump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AU79",
-    "t": 1796850877.3623424
-   },
-   {
-    "dauer": 182.2737910747528,
-    "ersteller_verkauft": false,
-    "kaeufer": 169,
-    "mint": "97roKcsj2izVnusUfBUBmA11oSvGk7ajEiUQEp22TkRE",
-    "name": "Quantiss",
-    "sol": 83.89071963299976,
-    "spaet": false,
-    "symbol": "QNTS",
-    "t": 1796850894.8013902
-   },
    {
     "mint": "9rupuJKcWS19ZajhkV7tejWL79v7mR7HG9pp4pBMpump",
     "spaet": true,
@@ -1111,6 +1089,28 @@
     "spaet": false,
     "symbol": "TRUMPBULL",
     "t": 1796854238.330053
+   },
+   {
+    "dauer": 27.237648010253906,
+    "ersteller_verkauft": true,
+    "kaeufer": 184,
+    "mint": "93VvtLtHevRVp5srXAXkpPaLPS7Cp8T3b7GHsiKpump",
+    "name": "Togi Coin",
+    "sol": 85.31881625600008,
+    "spaet": false,
+    "symbol": "TOGI",
+    "t": 1796854669.8487442
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "XX8ht4EjoNfadGnTWBtMb4em7ShAWiAGEqnvudYpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796854686.8548195
    }
   ],
   "uebersicht": 1796853798.8873844
