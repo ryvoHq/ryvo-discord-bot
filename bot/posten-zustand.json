@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4078,
+ "laeufe": 4079,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -797,39 +797,6 @@
    1796796892.0044184
   ],
   "stunde": [
-   {
-    "dauer": 192.70933651924133,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "AG27p9ic1zhzCiiAv4nyrHa6BsvHbgzDxFFWEQGYpump",
-    "name": "one piece",
-    "sol": 0.39686410999999966,
-    "spaet": false,
-    "symbol": "Gear",
-    "t": 1796793617.2406187
-   },
-   {
-    "dauer": 36.00069808959961,
-    "ersteller_verkauft": false,
-    "kaeufer": 97,
-    "mint": "JAGu7sx4o7hY38uhB9MrpRCceS62aKPEcdGuvB2dpump",
-    "name": "The Outsiders",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Outsiders",
-    "t": 1796793772.4953086
-   },
-   {
-    "dauer": 150.86636996269226,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "GNcXUrWDpfp5cJGqX9N2Smckm7aF6RkEumdABacspump",
-    "name": "do you know the muffin man",
-    "sol": 0.22718981299999835,
-    "spaet": false,
-    "symbol": "gingy",
-    "t": 1796793863.120248
-   },
    {
     "dauer": 242.32117891311646,
     "ersteller_verkauft": false,
@@ -1096,6 +1063,33 @@
     "spaet": false,
     "symbol": "®️",
     "t": 1796797173.11947
+   },
+   {
+    "mint": "8CMDVsHuCY1r2LDZ9AoGCjjvHEqtK9RE7scpwQf8pump",
+    "spaet": true,
+    "t": 1796797239.5092025
+   },
+   {
+    "dauer": 279.66517305374146,
+    "ersteller_verkauft": true,
+    "kaeufer": 279,
+    "mint": "6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m",
+    "name": "RegScript",
+    "sol": 85.00536023599969,
+    "spaet": false,
+    "symbol": "®️",
+    "t": 1796797357.5602798
+   },
+   {
+    "dauer": 21.02139663696289,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "8n9ffpYfXK8beKaN7JePv8rDiAGWE7zPBTYNeYLupump",
+    "name": "cig",
+    "sol": 3.3531515689999996,
+    "spaet": false,
+    "symbol": "cig",
+    "t": 1796797412.1063473
    }
   ],
   "uebersicht": 1796797191.7883606
