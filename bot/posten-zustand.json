@@ -787,35 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4094,
+ "laeufe": 4095,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796798991.972049
   ],
   "stunde": [
-   {
-    "dauer": 73.06275224685669,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "6t8vkpU4ppko7mWPXL8vuDGMkAP7eAUHA2f3af2ypump",
-    "name": "Q",
-    "sol": 23.238638222999995,
-    "spaet": false,
-    "symbol": "Q",
-    "t": 1796798545.7711833
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JzxxUGvPe2FtPQR2BfQxxxWr757boWMJiVw6YPupump",
-    "name": "USFF🔥",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1796798760.124632
-   },
    {
     "dauer": 250.57231736183167,
     "ersteller_verkauft": false,
@@ -1000,6 +978,17 @@
     "spaet": false,
     "symbol": "der",
     "t": 1796801935.7908254
+   },
+   {
+    "dauer": 228.08722162246704,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "7Vg5NHqpaqGCrgPsRwgCqS8geAjzGfiB3nLQGzuspump",
+    "name": "DERPCAT",
+    "sol": 0.1938822399999999,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796802302.4136944
    }
   ],
   "uebersicht": 1796800885.7120447
