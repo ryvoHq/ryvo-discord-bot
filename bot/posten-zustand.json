@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4183,
+ "laeufe": 4184,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -797,17 +797,6 @@
    1796826267.648848
   ],
   "stunde": [
-   {
-    "dauer": 1010.7661447525024,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "ghus8dcxFJakW9kN7FxvkQuo7VgSNpNWYRsEunwpump",
-    "name": "13 Quantum Computers",
-    "sol": 0.03492270200000001,
-    "spaet": false,
-    "symbol": "13QUANTUM",
-    "t": 1796823556.2081695
-   },
    {
     "dauer": 356.463787317276,
     "ersteller_verkauft": false,
@@ -1031,9 +1020,25 @@
     "spaet": false,
     "symbol": "BetOnBlak",
     "t": 1796826714.1165535
+   },
+   {
+    "dauer": 568.9705724716187,
+    "ersteller_verkauft": false,
+    "kaeufer": 141,
+    "mint": "7Ge3iWJEfLA1fTFtEUvCe4P1BgNVKRNb6TLF54KYpump",
+    "name": "$GTA6 Coin Solana",
+    "sol": 86.37109528700009,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796826894.4621527
+   },
+   {
+    "mint": "GuvCjhyZJvEJkhsLtWGHgdFMDPmSnYT3gJLQBaCApump",
+    "spaet": true,
+    "t": 1796827005.506289
    }
   ],
-  "uebersicht": 1796823488.2293077
+  "uebersicht": 1796827167.6022139
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
