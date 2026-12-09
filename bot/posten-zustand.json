@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4265,
+ "laeufe": 4266,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,6 +1000,28 @@
     "spaet": false,
     "symbol": "AOF",
     "t": 1796849383.6295936
+   },
+   {
+    "dauer": 179.44315814971924,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "GbUMoUXUbrJHTUbHq2gwj7fx6KuDyRCywVxLiU8wpump",
+    "name": "The Merge",
+    "sol": 86.754789224,
+    "spaet": false,
+    "symbol": "MERGE",
+    "t": 1796849613.8501072
+   },
+   {
+    "dauer": 144.07153153419495,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "8T7CRNRFzor9WC4JtEHZ7rMuNgpjW7yus8wTP7knpump",
+    "name": "crash",
+    "sol": 0.1054071899999994,
+    "spaet": false,
+    "symbol": "MCSFT",
+    "t": 1796849742.4350731
    }
   ],
   "uebersicht": 1796846516.4624283
