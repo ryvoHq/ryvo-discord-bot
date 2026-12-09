@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4288,
+ "laeufe": 4289,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,33 +811,6 @@
    1796855637.168698
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
-    "name": "HOLD Act",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "HOLD",
-    "t": 1796852446.8603811
-   },
-   {
-    "dauer": 6.014214992523193,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "2JHVKFXj98D2vnTj8bjKwFsw3HsfXywznYvJG4Z3pump",
-    "name": "$1 and a dream",
-    "sol": 85.005359216,
-    "spaet": false,
-    "symbol": "1",
-    "t": 1796852500.7803366
-   },
-   {
-    "mint": "GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump",
-    "spaet": true,
-    "t": 1796852587.6882122
-   },
    {
     "dauer": 263.7472310066223,
     "ersteller_verkauft": false,
@@ -1129,6 +1102,22 @@
     "mint": "FZySEnMoxVcvKTYm5HbdpepiwLH8JetjiFqCqMbtpump",
     "spaet": true,
     "t": 1796855889.4560914
+   },
+   {
+    "mint": "DSUr5GVHyAPS1GogpJ8LxyW3y9vp73qEpwdjvPgkpump",
+    "spaet": true,
+    "t": 1796855985.8590834
+   },
+   {
+    "dauer": 119.40477657318115,
+    "ersteller_verkauft": true,
+    "kaeufer": 349,
+    "mint": "CRJgPD96PJykCdyKr8ePcvuj16QPko1HuRdpfqaTpump",
+    "name": "frens",
+    "sol": 84.76239488499994,
+    "spaet": false,
+    "symbol": "frens",
+    "t": 1796856127.2962246
    }
   ],
   "uebersicht": 1796853798.8873844
