@@ -775,36 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4022,
+ "laeufe": 4023,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796778273.4230177,
    1796778873.6279607,
    1796779773.5264947
   ],
   "stunde": [
-   {
-    "mint": "APn5nbo27dZdNwqLwAMxKo7Er1naP6qxcPARRCoYpump",
-    "spaet": true,
-    "t": 1796778112.0667126
-   },
-   {
-    "dauer": 184.7509937286377,
-    "ersteller_verkauft": true,
-    "kaeufer": 292,
-    "mint": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
-    "name": "Clavicular Coin",
-    "sol": 75.91121146799999,
-    "spaet": false,
-    "symbol": "CLAVICULAR",
-    "t": 1796778165.6500356
-   },
-   {
-    "mint": "CeT3MjUpNPaxWfsmnTNPJXHW7a8XWe8M1u6BYH9apump",
-    "spaet": true,
-    "t": 1796778278.629439
-   },
    {
     "mint": "5dB94oVQoJtfUhQR2NWFxEvRUifQZxbSmGzuNySgpump",
     "spaet": true,
@@ -1102,6 +1080,28 @@
     "mint": "GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump",
     "spaet": true,
     "t": 1796781501.0486186
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G3ggBWd6DoyvveR41qZpMpFBPECSHTraddtY6wxpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796781689.5862682
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ArWPQfTKoxE6cyZWt1t6h8juTCeU2zaa9zVoSG3Hpump",
+    "name": "ACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796781731.9667177
    }
   ],
   "uebersicht": 1796777614.628698
