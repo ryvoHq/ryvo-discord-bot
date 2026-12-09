@@ -787,24 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4222,
+ "laeufe": 4223,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796835840.743858
   ],
   "stunde": [
-   {
-    "dauer": 44.75717258453369,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "2qEQGJxwFctMn74UUgvJJAngaKWPDrfPBoLRq7W1pump",
-    "name": "................................",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "..........",
-    "t": 1796834213.2234204
-   },
    {
     "mint": "DeKcvE7xuqrWWHMQAJGMMxnj2q8QBZSgWtxfakcgpump",
     "spaet": true,
@@ -1076,6 +1065,50 @@
     "spaet": false,
     "symbol": "vrl",
     "t": 1796837682.0756462
+   },
+   {
+    "dauer": 0.0004832744598388672,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump",
+    "name": "Biscuits",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "BISCUITS",
+    "t": 1796837769.0157886
+   },
+   {
+    "dauer": 155.46907830238342,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "BBE5j2dbjmHc1zjwjHBbiY1eJYvNR8oXS3J79zCkpump",
+    "name": "VRL",
+    "sol": 2.2902666810000016,
+    "spaet": false,
+    "symbol": "vrl",
+    "t": 1796837864.2299545
+   },
+   {
+    "dauer": 33.47701048851013,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump",
+    "name": "STOP ASIAN HATE",
+    "sol": 85.00535908699999,
+    "spaet": false,
+    "symbol": "SAH",
+    "t": 1796837906.0689933
+   },
+   {
+    "dauer": 28.78509259223938,
+    "ersteller_verkauft": true,
+    "kaeufer": 262,
+    "mint": "7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump",
+    "name": "TYRION",
+    "sol": 85.005359695,
+    "spaet": false,
+    "symbol": "TYRION",
+    "t": 1796837921.9198527
    }
   ],
   "uebersicht": 1796835238.9777849
