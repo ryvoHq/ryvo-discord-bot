@@ -775,30 +775,14 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4009,
+ "laeufe": 4010,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796774558.6619954,
-   1796776715.143186
+   1796776715.143186,
+   1796778273.4230177
   ],
   "stunde": [
-   {
-    "dauer": 229.437744140625,
-    "ersteller_verkauft": true,
-    "kaeufer": 352,
-    "mint": "DsKYXzGrt38R3wS5N17qZJLdBZgn99TSi8FdMLJapump",
-    "name": "liquidcalls",
-    "sol": 83.27093393200002,
-    "spaet": false,
-    "symbol": "CALLS",
-    "t": 1796774519.3327768
-   },
-   {
-    "mint": "E5fSMxo1uy8tGGTwSnShwNqQYoXNbMRmxA8aLtDppump",
-    "spaet": true,
-    "t": 1796774578.6951916
-   },
    {
     "mint": "5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ",
     "spaet": true,
@@ -1089,6 +1073,22 @@
     "spaet": false,
     "symbol": "DCKY",
     "t": 1796777861.7615345
+   },
+   {
+    "mint": "APn5nbo27dZdNwqLwAMxKo7Er1naP6qxcPARRCoYpump",
+    "spaet": true,
+    "t": 1796778112.0667126
+   },
+   {
+    "dauer": 184.7509937286377,
+    "ersteller_verkauft": true,
+    "kaeufer": 292,
+    "mint": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+    "name": "Clavicular Coin",
+    "sol": 75.91121146799999,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1796778165.6500356
    }
   ],
   "uebersicht": 1796777614.628698
