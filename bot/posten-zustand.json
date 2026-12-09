@@ -787,41 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4214,
+ "laeufe": 4215,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796832366.1523626,
-   1796832666.0410762
+   1796832666.0410762,
+   1796835840.743858
   ],
   "stunde": [
-   {
-    "mint": "55GtUm3pHzGfn8Hsjd2qQUcBNZcGQ3Bam4hLbMRwpump",
-    "spaet": true,
-    "t": 1796831971.3022752
-   },
-   {
-    "dauer": 548.1586103439331,
-    "ersteller_verkauft": false,
-    "kaeufer": 421,
-    "mint": "AueKXSMko4euB6yVSjS6oaF25Z7Ep6eepAaiFi8RWBeh",
-    "name": "Justice for D4vd",
-    "sol": 85.43434989499983,
-    "spaet": false,
-    "symbol": "D4vd",
-    "t": 1796832106.3064065
-   },
-   {
-    "dauer": 217.34397625923157,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "CRMpiYRkL7QnYKfUcx4mQsb9yGr5g9KkSX96Vt83pump",
-    "name": "CATECOIN",
-    "sol": 0.09858534399999958,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1796832237.1998823
-   },
    {
     "dauer": 675.0193507671356,
     "ersteller_verkauft": true,
@@ -1085,6 +1059,22 @@
     "spaet": false,
     "symbol": "vrl",
     "t": 1796835507.8180747
+   },
+   {
+    "dauer": 734.9722943305969,
+    "ersteller_verkauft": true,
+    "kaeufer": 825,
+    "mint": "7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump",
+    "name": "401K",
+    "sol": 77.81779019499977,
+    "spaet": false,
+    "symbol": "401K",
+    "t": 1796835733.6205037
+   },
+   {
+    "mint": "92KNGmdn6LVQYqokRB1WgtVEANADx32aKEw7VnUhpump",
+    "spaet": true,
+    "t": 1796835761.40163
    }
   ],
   "uebersicht": 1796835238.9777849
@@ -1140,8 +1130,8 @@
    "zeit": 1796832065.2025208
   },
   "smt:BTC:ETH": {
-   "t": 1796806800000,
-   "zeit": 1796810671.695606
+   "t": 1796832000000,
+   "zeit": 1796835838.0345433
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796781600000,
