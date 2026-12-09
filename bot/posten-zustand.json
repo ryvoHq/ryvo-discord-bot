@@ -775,35 +775,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4060,
+ "laeufe": 4061,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796790125.6792233
   ],
   "stunde": [
-   {
-    "dauer": 124.51909112930298,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump",
-    "name": "goku coin",
-    "sol": 0.4827276919999999,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1796788756.0602012
-   },
-   {
-    "dauer": 38.894720792770386,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "85QPdZcfCZvfaHFvAfqpcyPmpYdXjsZiD7fWamitpump",
-    "name": "Ecotek",
-    "sol": 7.280552127,
-    "spaet": false,
-    "symbol": "EKOTEK",
-    "t": 1796788857.860352
-   },
    {
     "dauer": 163.20554780960083,
     "ersteller_verkauft": false,
@@ -994,6 +972,55 @@
     "spaet": false,
     "symbol": "DERP",
     "t": 1796791624.7205203
+   },
+   {
+    "dauer": 164.7866621017456,
+    "ersteller_verkauft": false,
+    "kaeufer": 176,
+    "mint": "8JheN6Viw5qFa9kQAQoEMBpEEWMMge9Ua4bcLc16pump",
+    "name": "DugeCoin",
+    "sol": 85.005359349,
+    "spaet": false,
+    "symbol": "DUGE",
+    "t": 1796792425.596364
+   },
+   {
+    "dauer": 611.3201975822449,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "8mrpLA4CKoUgRuTkmPTXHxwUxANnvceBaNoKGSsJpump",
+    "name": "PARCIFAL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PARCIFAL",
+    "t": 1796792460.5762968
+   },
+   {
+    "mint": "9yuZA291g5Nkm5grmduVVdhZdigjRoEWRZym6siQpump",
+    "spaet": true,
+    "t": 1796792522.0571759
+   },
+   {
+    "dauer": 318.1219403743744,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "Cm2BMUoR5mek141JpC91dTqgf6YKDHJzaJyjUNXPpump",
+    "name": "DOGE PAID",
+    "sol": 0.3038700969999999,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1796792532.5139325
+   },
+   {
+    "dauer": 196.0737111568451,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2CVgeunwhfPhAtq4iuBi5mV7ktrNBjpxSJ5KVMLBpump",
+    "name": "ZUCKERQUAD",
+    "sol": 0.13163040700000003,
+    "spaet": false,
+    "symbol": "fartquad",
+    "t": 1796792539.111675
    }
   ],
   "uebersicht": 1796789525.7855287
@@ -1037,8 +1064,8 @@
    "zeit": 1796745862.5172386
   },
   "fvg:xyz:GOLD": {
-   "t": 1796608800000,
-   "zeit": 1796612590.675909
+   "t": 1796788800000,
+   "zeit": 1796792572.2381878
   },
   "fvg:xyz:SP500": {
    "t": 1796648400000,
@@ -1061,5 +1088,5 @@
  "swing_tag": "2026-12-08",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-08"
+ "thread_tag": "2026-12-09"
 }
