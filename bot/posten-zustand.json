@@ -775,7 +775,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4049,
+ "laeufe": 4050,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -783,28 +783,6 @@
    1796788626.4666321
   ],
   "stunde": [
-   {
-    "dauer": 141.0810980796814,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "Ck6nMYZkM1P4kRBQeG1QW4NK4c5pWnw3KZnu3Utupump",
-    "name": "IM CUMMIMG",
-    "sol": 0.9217848720000004,
-    "spaet": false,
-    "symbol": "CUMMING",
-    "t": 1796785788.2544625
-   },
-   {
-    "dauer": 111.35132551193237,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "FFjZbLzAcPqAAtbuUHUvPkCNd9icHzZcUGyT2CvUpump",
-    "name": "Tiny Christmas",
-    "sol": 84.59823284800002,
-    "spaet": false,
-    "symbol": "TINYMAS",
-    "t": 1796785848.8889055
-   },
    {
     "dauer": 490.76895332336426,
     "ersteller_verkauft": false,
@@ -1053,9 +1031,36 @@
     "spaet": false,
     "symbol": "SHITPEPE",
     "t": 1796789180.8335998
+   },
+   {
+    "mint": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+    "spaet": true,
+    "t": 1796789286.35219
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "SzCg1jebP3Cjjcovz9Pb6bFr4vC47Z48tUSchNhpump",
+    "name": "GORF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GORF",
+    "t": 1796789354.2902002
+   },
+   {
+    "dauer": 159.6584484577179,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "ENyZd3RT81ybuk8g5fLmTqhFHknHmvsr2YRenD5ipump",
+    "name": "greatest coin alive",
+    "sol": 1.6013546270000039,
+    "spaet": false,
+    "symbol": "GREAT",
+    "t": 1796789491.1395707
    }
   ],
-  "uebersicht": 1796785871.9521716
+  "uebersicht": 1796789525.7855287
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
