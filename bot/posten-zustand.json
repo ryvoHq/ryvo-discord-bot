@@ -787,40 +787,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4134,
+ "laeufe": 4135,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796810673.6172721
   ],
   "stunde": [
-   {
-    "dauer": 208.69660258293152,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "G69PRVQrcMarfg4kYAnLsyoHBb3hvdRMTNCnBdotpump",
-    "name": "STENKS",
-    "sol": 0.07592852199999937,
-    "spaet": false,
-    "symbol": "STENKS",
-    "t": 1796809699.1275468
-   },
-   {
-    "dauer": 333.9183597564697,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "FKfTKo1TVy8Fkf8MXVXa6fit6etDSatPjKHo39gApump",
-    "name": "I AM SATOSHI!",
-    "sol": 0.08672125899999966,
-    "spaet": false,
-    "symbol": "SATOSHI",
-    "t": 1796809754.4193425
-   },
-   {
-    "mint": "FXKsFwxFy7h9fNe4YDURqVMqr2YxrZncVhswuHgLpump",
-    "spaet": true,
-    "t": 1796809782.057857
-   },
    {
     "mint": "DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump",
     "spaet": true,
@@ -901,6 +874,17 @@
     "spaet": false,
     "symbol": "USPR",
     "t": 1796812211.4204972
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "WEwBpi7fLoByGDdkocz4G64pGBeX4PfNiBqz2Zwpump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1796813424.0582752
    }
   ],
   "uebersicht": 1796811872.8251934
