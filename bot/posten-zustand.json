@@ -787,7 +787,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4119,
+ "laeufe": 4120,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -796,17 +796,6 @@
    1796808802.1648552
   ],
   "stunde": [
-   {
-    "dauer": 90.3460521697998,
-    "ersteller_verkauft": false,
-    "kaeufer": 322,
-    "mint": "8rgfaEwaSmvfUUxJp6azXJ6WSqESwfFUTXMGcEeBpump",
-    "name": "Gilbert The Squirrel",
-    "sol": 85.00535989199982,
-    "spaet": false,
-    "symbol": "Gilbert",
-    "t": 1796805336.7864544
-   },
    {
     "dauer": 82.55969858169556,
     "ersteller_verkauft": true,
@@ -991,6 +980,22 @@
     "spaet": false,
     "symbol": "W&K",
     "t": 1796808711.8451705
+   },
+   {
+    "mint": "E8RHggPEgkVEjHMaGeXnG4teHAMKQM5zUobPfcVTpump",
+    "spaet": true,
+    "t": 1796808920.957345
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "w28Paenddx2WxG6JWx4MeYwd8NGWD3XZLKdVm65pump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796809156.673587
    }
   ],
   "uebersicht": 1796808201.1772685
