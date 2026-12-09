@@ -803,24 +803,13 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4280,
+ "laeufe": 4281,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796852897.565834
   ],
   "stunde": [
-   {
-    "dauer": 0.9048891067504883,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
-    "name": "Quantiss",
-    "sol": 85.00535906100001,
-    "spaet": false,
-    "symbol": "QNTS",
-    "t": 1796850257.6419077
-   },
    {
     "dauer": 62.47973036766052,
     "ersteller_verkauft": true,
@@ -1121,6 +1110,39 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1796853796.7922297
+   },
+   {
+    "dauer": 346.8575656414032,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "G82AFxuv4xYwQMbm6pmisHmjc9sHPneBwFBNEoiBpump",
+    "name": "Paradox",
+    "sol": 0.39111173400000065,
+    "spaet": false,
+    "symbol": "PRDX",
+    "t": 1796853875.3259687
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796853941.2338831
+   },
+   {
+    "dauer": 92.24756693840027,
+    "ersteller_verkauft": true,
+    "kaeufer": 700,
+    "mint": "8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump",
+    "name": "Maxx",
+    "sol": 84.65336065399978,
+    "spaet": false,
+    "symbol": "MAXX",
+    "t": 1796854080.5774343
    }
   ],
   "uebersicht": 1796853798.8873844
