@@ -787,26 +787,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4124,
+ "laeufe": 4125,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796807002.4075038,
    1796807300.9626918,
-   1796808802.1648552
+   1796808802.1648552,
+   1796810673.6172721
   ],
   "stunde": [
-   {
-    "dauer": 288.8624584674835,
-    "ersteller_verkauft": true,
-    "kaeufer": 341,
-    "mint": "f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump",
-    "name": "Miracle Tip",
-    "sol": 85.01029755500008,
-    "spaet": false,
-    "symbol": "MIRACLETIP",
-    "t": 1796806960.2730663
-   },
    {
     "dauer": 433.96500968933105,
     "ersteller_verkauft": true,
@@ -1012,6 +1001,22 @@
     "spaet": false,
     "symbol": "Warren",
     "t": 1796810057.4516973
+   },
+   {
+    "dauer": 816.2679827213287,
+    "ersteller_verkauft": false,
+    "kaeufer": 845,
+    "mint": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+    "name": "The Hero Father",
+    "sol": 81.37145895099978,
+    "spaet": false,
+    "symbol": "JOSE",
+    "t": 1796810401.621784
+   },
+   {
+    "mint": "JAkE3ex77R7BRFS7XT5QfnKcP1cG5MLa8pHfcy49pump",
+    "spaet": true,
+    "t": 1796810576.5246332
    }
   ],
   "uebersicht": 1796808201.1772685
@@ -1067,8 +1072,8 @@
    "zeit": 1796652279.52311
   },
   "smt:BTC:ETH": {
-   "t": 1796785200000,
-   "zeit": 1796788924.8757172
+   "t": 1796806800000,
+   "zeit": 1796810671.695606
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796781600000,
