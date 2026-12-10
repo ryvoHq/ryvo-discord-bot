@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4351,
+ "laeufe": 4352,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,17 +811,6 @@
    1796873039.3788588
   ],
   "stunde": [
-   {
-    "dauer": 117.04581880569458,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "EzPeh1cF5SEEEgnmDA2o3arhh1JgVUr5HuFiLLYDpump",
-    "name": "makemerich",
-    "sol": 0.6480897950000012,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1796869866.7201402
-   },
    {
     "mint": "5mpUanRkqBqQbRFfR7TJP6VkCt21Mvh2kzSEkB8Xpump",
     "spaet": true,
@@ -1098,6 +1087,44 @@
     "mint": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
     "spaet": true,
     "t": 1796873227.9643257
+   },
+   {
+    "dauer": 42.56582999229431,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "7TUezNrMsSz6udoPCET6RYhJEZCLCqvTs31DPpCSpump",
+    "name": "in game",
+    "sol": 60.802132333,
+    "spaet": false,
+    "symbol": "ingame",
+    "t": 1796873394.3777099
+   },
+   {
+    "dauer": 183.72401309013367,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "7ZihxwexkexCu1XMxcviMppk9U3mfc8bwS8jtrzupump",
+    "name": "BRAINROT COIN",
+    "sol": 0.24131101900000024,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1796873530.4360726
+   },
+   {
+    "dauer": 0.0005342960357666016,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "3jYRhLUjbTFhfEosdgWNrVR6n7Yr5cA4kvqTwLBwpump",
+    "name": "Post-Quantum Pepe",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "PEQE",
+    "t": 1796873557.273343
+   },
+   {
+    "mint": "5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump",
+    "spaet": true,
+    "t": 1796873634.6368365
    }
   ],
   "uebersicht": 1796873039.3788588
