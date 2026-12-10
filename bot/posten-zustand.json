@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4380,
+ "laeufe": 4381,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,17 +811,6 @@
    1796880384.1213434
   ],
   "stunde": [
-   {
-    "dauer": 628.531576871872,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "FZgVJxSyZMU8xJKpn4qUByY89ZtEBDrvGsYjMYF9pump",
-    "name": "Screaming Vandal",
-    "sol": -0.32818497399999935,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1796878196.9710717
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1146,6 +1135,44 @@
     "mint": "2dfomSVqEQD1prvbJ4AZqmKVtzVtamUuSFQWjsyWpump",
     "spaet": true,
     "t": 1796881506.5811625
+   },
+   {
+    "mint": "CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump",
+    "spaet": true,
+    "t": 1796881606.5357232
+   },
+   {
+    "dauer": 195.1653504371643,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "6XjdR7baERs3yB2rkAony8BsAVoKmxMCt6qtwtuXpump",
+    "name": "Speedrun to 10B",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "10B",
+    "t": 1796881684.5248349
+   },
+   {
+    "dauer": 319.399165391922,
+    "ersteller_verkauft": false,
+    "kaeufer": 141,
+    "mint": "JDC7S7ums8wPLiTBZwQ3VYcs5fxLqGUTyJbHScYjpump",
+    "name": "GTA6 Coin Solana",
+    "sol": 85.00538657899995,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796881841.1025012
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5gg3WcEUiLcffyfdio7MM1MLfsEvPm8qxrgW3HL5pump",
+    "name": "Hold My Fork",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HOLDMFORK",
+    "t": 1796881862.8756948
    }
   ],
   "uebersicht": 1796880983.8885236
