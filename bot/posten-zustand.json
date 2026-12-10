@@ -830,13 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4454,
+ "laeufe": 4455,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796899293.7643886,
    1796900493.577689,
-   1796902050.0878077
+   1796902050.0878077,
+   1796902350.2152674
   ],
   "stunde": [
    {
@@ -1029,6 +1030,28 @@
     "spaet": false,
     "symbol": "$MOOTS",
     "t": 1796901966.7944663
+   },
+   {
+    "dauer": 985.7624928951263,
+    "ersteller_verkauft": true,
+    "kaeufer": 597,
+    "mint": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+    "name": "Crypto Confession",
+    "sol": 86.89381122899982,
+    "spaet": false,
+    "symbol": "CONFESS",
+    "t": 1796902164.2544932
+   },
+   {
+    "dauer": 1002.4966375827789,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "GBUTkuEvxKpgAWrUBHz1ha5j7H7Bbq4vC1dPYcfBpump",
+    "name": "makemerich",
+    "sol": 0.28213518200000015,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796902265.6375422
    }
   ],
   "uebersicht": 1796899593.680191
