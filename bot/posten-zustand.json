@@ -803,31 +803,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4370,
+ "laeufe": 4371,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796875485.6505961,
    1796876729.425897,
-   1796876729.425897
+   1796876729.425897,
+   1796879129.2453403
   ],
   "stunde": [
-   {
-    "dauer": 1082.0572271347046,
-    "ersteller_verkauft": false,
-    "kaeufer": 627,
-    "mint": "E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump",
-    "name": "Clavmas",
-    "sol": 84.28699655600133,
-    "spaet": false,
-    "symbol": "Clavmas",
-    "t": 1796875378.53032
-   },
-   {
-    "mint": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
-    "spaet": true,
-    "t": 1796875502.396218
-   },
    {
     "dauer": 0.004709959030151367,
     "ersteller_verkauft": false,
@@ -1121,6 +1105,104 @@
     "mint": "6kTo9rj7SG7Z2U3Q8EwfPsU2jSE9UCdE9WoAhnunpump",
     "spaet": true,
     "t": 1796878825.6444821
+   },
+   {
+    "dauer": 120.20945692062378,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "2m3y9p6cLugGdtmLzUM2pLNKQuKi2RWYa7FmybmZpump",
+    "name": "Looksmax CATE",
+    "sol": 0.45601680799999994,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1796878852.5781307
+   },
+   {
+    "dauer": 81.52768969535828,
+    "ersteller_verkauft": false,
+    "kaeufer": 116,
+    "mint": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+    "name": "BOXABL",
+    "sol": 85.00535925599999,
+    "spaet": false,
+    "symbol": "BOXABL",
+    "t": 1796878885.4170501
+   },
+   {
+    "dauer": 386.8517870903015,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "FmQDbb7K7uyjEsKgaQUBeVwMTcu943RSutUeD9mtpump",
+    "name": "cat cow",
+    "sol": 0.11352229000000007,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1796878898.9918013
+   },
+   {
+    "dauer": 1120.6411187648773,
+    "ersteller_verkauft": false,
+    "kaeufer": 799,
+    "mint": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+    "name": "Quantum Solana",
+    "sol": 72.7654313170001,
+    "spaet": false,
+    "symbol": "QSOL",
+    "t": 1796878908.461333
+   },
+   {
+    "dauer": 292.6410231590271,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "87q7dYtMjNob2UGKohFd6rGgQLZeaWGmSdfiLodMpump",
+    "name": "100x mayhem mode",
+    "sol": 0.040821503999999814,
+    "spaet": false,
+    "symbol": "100x",
+    "t": 1796878923.61379
+   },
+   {
+    "dauer": 276.3738021850586,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "HvZsufK8Nn47AnKpEpxWQ9Rq1BGEsYoQaeUfp1bHpump",
+    "name": "Looksmax CATE",
+    "sol": 0.10154447100000004,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1796878958.5619323
+   },
+   {
+    "dauer": 427.54527521133423,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "ABJMursiXqtf4vnR1GTWtr4MCqusQ32ko9vzDoADpump",
+    "name": "HUNG DOG ",
+    "sol": 0.17391169799999998,
+    "spaet": false,
+    "symbol": "HUNG",
+    "t": 1796878988.6438365
+   },
+   {
+    "dauer": 144.66266584396362,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "9JtF99EoC63ZC3irYkZaJUrFabsZeiM9nTPzRJXapump",
+    "name": "67%",
+    "sol": 0.3542226129999996,
+    "spaet": false,
+    "symbol": "SXSN",
+    "t": 1796879064.580829
+   },
+   {
+    "mint": "5dUj39tXaguDumeGCPAhY8g4DuL1yNc7MU6zH3uEpump",
+    "spaet": true,
+    "t": 1796879077.1848912
+   },
+   {
+    "mint": "5DcyBEAo2tmjSwZetEvrK1xsvXuUzZYZJq7hZvtnpump",
+    "spaet": true,
+    "t": 1796879128.8896735
    }
   ],
   "uebersicht": 1796877329.653881
