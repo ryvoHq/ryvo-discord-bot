@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4422,
+ "laeufe": 4423,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,22 +838,6 @@
    1796892272.9122176
   ],
   "stunde": [
-   {
-    "dauer": 128.80332016944885,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "62nonSWpcR6enijBM5gh6tVVz6un33p1333bHm5tpump",
-    "name": "Pump to million daddy",
-    "sol": 0.2672826749999999,
-    "spaet": false,
-    "symbol": "HeLn",
-    "t": 1796889582.518818
-   },
-   {
-    "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump",
-    "spaet": true,
-    "t": 1796889685.0814607
-   },
    {
     "dauer": 254.28276586532593,
     "ersteller_verkauft": true,
@@ -1035,6 +1019,17 @@
     "spaet": false,
     "symbol": "Starknet",
     "t": 1796892623.7716198
+   },
+   {
+    "dauer": 379.859662771225,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "J56QpgzNBhKmQnbgCx5qqdnmy7eZMYSvacoTMm9Rpump",
+    "name": "Hugs Not Rugs",
+    "sol": 0.25109548699999995,
+    "spaet": false,
+    "symbol": "HNR",
+    "t": 1796893386.6474643
    }
   ],
   "uebersicht": 1796892272.9122176
@@ -1090,8 +1085,8 @@
    "zeit": 1796871837.8301356
   },
   "smt:BTC:ETH": {
-   "t": 1796832000000,
-   "zeit": 1796835838.0345433
+   "t": 1796889600000,
+   "zeit": 1796893472.1249862
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796864400000,
