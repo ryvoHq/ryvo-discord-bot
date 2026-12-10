@@ -803,24 +803,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4401,
+ "laeufe": 4402,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796885225.7293036,
-   1796886175.8913612
+   1796886175.8913612,
+   1796887676.869787
   ],
   "stunde": [
-   {
-    "mint": "CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump",
-    "spaet": true,
-    "t": 1796883857.6962209
-   },
-   {
-    "mint": "E8FEUmNVVNGwE3XpJJ8phUW8BEiciWSvjN8s4kZnpump",
-    "spaet": true,
-    "t": 1796884004.5864215
-   },
    {
     "dauer": 78.5433497428894,
     "ersteller_verkauft": true,
@@ -977,6 +968,17 @@
     "spaet": false,
     "symbol": "ALM",
     "t": 1796887128.308224
+   },
+   {
+    "dauer": 1508.462863445282,
+    "ersteller_verkauft": true,
+    "kaeufer": 964,
+    "mint": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump",
+    "name": "satoshipad.io",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "satoshipad",
+    "t": 1796887629.790929
    }
   ],
   "uebersicht": 1796884625.5841844
