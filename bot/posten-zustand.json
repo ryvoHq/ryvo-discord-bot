@@ -830,53 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4611,
+ "laeufe": 4612,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796943949.0931997,
    1796945148.0833218,
-   1796945747.9535775
+   1796945747.9535775,
+   1796946048.262986
   ],
   "stunde": [
-   {
-    "mint": "CLhBhMewfNfv6dJJJLav2eqTW6oXMWkQ2qC6xKrWpump",
-    "spaet": true,
-    "t": 1796942204.1456509
-   },
-   {
-    "dauer": 11.389891147613525,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9c7BZa9sQ64Kc18M3gc47CfvPvQ3sYtbQskBnGFppump",
-    "name": "test",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1796942218.264037
-   },
-   {
-    "dauer": 173.30696153640747,
-    "ersteller_verkauft": true,
-    "kaeufer": 328,
-    "mint": "5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump",
-    "name": "Callouts",
-    "sol": 85.105271205,
-    "spaet": false,
-    "symbol": "Callouts",
-    "t": 1796942361.8048205
-   },
-   {
-    "dauer": 139.19231748580933,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "7ev4PRr5mbtx3CWv8YsnuQnfbkEgb7hY4GvFns8Jpump",
-    "name": "WRAPPED TRUMP",
-    "sol": 0.6901630250000002,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1796942417.299306
-   },
    {
     "dauer": 431.89251923561096,
     "ersteller_verkauft": true,
@@ -1274,6 +1237,83 @@
     "spaet": false,
     "symbol": "ss",
     "t": 1796945726.6627545
+   },
+   {
+    "dauer": 24.06131410598755,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BWKnNRsmj6nPdXKck9ZK5MeHLD9WuUVFUn1V9aKdpump",
+    "name": "LUNARFANG",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LUNARFANG",
+    "t": 1796945754.0547597
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+    "name": "Quantum Wojak",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QWOJAK",
+    "t": 1796945766.5966663
+   },
+   {
+    "dauer": 3.3405628204345703,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EZJiwG1e5rgdaxRnhkC5ydzqZe8cVuxPDnNmg8tKfDU6",
+    "name": "asd",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "asd",
+    "t": 1796945937.0661635
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+    "name": "Clavtoshi",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAVTOSHI",
+    "t": 1796945969.72388
+   },
+   {
+    "dauer": 259.0673928260803,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "FMfk834hqSVDFoUMGipJVn6qw5DbCtD1R8aMoio1pump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.2656268840000005,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1796945970.3109424
+   },
+   {
+    "dauer": 468.9970564842224,
+    "ersteller_verkauft": false,
+    "kaeufer": 496,
+    "mint": "VyNpLdEEMKweVqz4acvpc7yPG7MfNGkd8Xtw7hopump",
+    "name": "Meme Coin Factory",
+    "sol": 87.0896755109998,
+    "spaet": false,
+    "symbol": "FACTORY",
+    "t": 1796945979.1593072
+   },
+   {
+    "dauer": 3.5245957374572754,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5uQXPTWQVnZ5dvCbiZj7UG6GcAxDx6hKwMTqaYgMFCQ9",
+    "name": "nen",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "nen",
+    "t": 1796945993.490845
    }
   ],
   "uebersicht": 1796945447.9972715
