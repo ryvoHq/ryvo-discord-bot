@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4374,
+ "laeufe": 4375,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,22 +812,6 @@
    1796879129.2453403
   ],
   "stunde": [
-   {
-    "mint": "GC8HFFLxDfLRNAA1sbog2Utuw3goMrFdDEWEPVZ2pump",
-    "spaet": true,
-    "t": 1796876424.358904
-   },
-   {
-    "dauer": 96.5756995677948,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "He66Z4b8NbeofXetcwJR71MYnUNRbKmAGZdguuX9pump",
-    "name": "attention",
-    "sol": 0.24622007999999995,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1796876480.1801612
-   },
    {
     "dauer": 406.58221650123596,
     "ersteller_verkauft": true,
@@ -1174,6 +1158,28 @@
     "spaet": false,
     "symbol": "millioner",
     "t": 1796879745.4206593
+   },
+   {
+    "dauer": 275.16822934150696,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "6vPMEcGiLmyyVey9VfGU4AuYsRT523qG3F8JHNzdpump",
+    "name": "chair",
+    "sol": 1.2992634870000013,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1796879802.5299582
+   },
+   {
+    "dauer": 327.05530738830566,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "5rV9rWUtMXjufNkvtLj7zQiYuvU3MnJsf6pAykR8pump",
+    "name": "Quantum Inu",
+    "sol": 84.90535908700001,
+    "spaet": false,
+    "symbol": "Qubit",
+    "t": 1796879928.983655
    }
   ],
   "uebersicht": 1796877329.653881
