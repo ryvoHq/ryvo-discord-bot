@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4570,
+ "laeufe": 4571,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,28 +839,6 @@
    1796933794.408705
   ],
   "stunde": [
-   {
-    "dauer": 951.0893383026123,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "BNMjARHoCS5yaiBdmBkYaa1voDzhzFuM6eXuoMoMpump",
-    "name": "ROBOT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROBOT",
-    "t": 1796930674.9133534
-   },
-   {
-    "dauer": 19.63805603981018,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "5RczDnyj5RJp1ickfh4EL9TP6htjYdAzzoxi7hapump",
-    "name": "GainBro",
-    "sol": 5.734041953000001,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1796930678.081796
-   },
    {
     "dauer": 811.6307873725891,
     "ersteller_verkauft": false,
@@ -1254,6 +1232,22 @@
     "mint": "8HnyEiThycP9xjcYEuHh7Zy3MSQHTfHmc2ZH6Xdvpump",
     "spaet": true,
     "t": 1796934014.1191666
+   },
+   {
+    "mint": "4mAMLKB9LpNProymx8XM24w1ZvFRJBLtTcjkSXKGpump",
+    "spaet": true,
+    "t": 1796934159.348538
+   },
+   {
+    "dauer": 0.0008835792541503906,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+    "name": "Anime Bitcoin",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "ABTC",
+    "t": 1796934299.7796104
    }
   ],
   "uebersicht": 1796934094.6780765
