@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4405,
+ "laeufe": 4406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,17 +812,6 @@
    1796887676.869787
   ],
   "stunde": [
-   {
-    "dauer": 272.61796736717224,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "6urHkMJQC7x9d6pQduHzN5pSKLkoSHmnHhmtEV1Apump",
-    "name": "Quantum P=NIS",
-    "sol": 0.06973899399999998,
-    "spaet": false,
-    "symbol": "P=NIS+QTM",
-    "t": 1796884765.6829321
-   },
    {
     "dauer": 2769.5113179683685,
     "ersteller_verkauft": true,
@@ -951,6 +940,21 @@
     "spaet": false,
     "symbol": "$Analsyt",
     "t": 1796888261.1175613
+   },
+   {
+    "mint": "9AuGcudwGkvj6s9j8TXhvyFqt9RcMdjHWXQvE78Spump",
+    "spaet": true,
+    "t": 1796888325.4723833
+   },
+   {
+    "mint": "BrX9MeWHdisVhyzHynZkB8EVZXu5A5ZcFMq1vfFNpump",
+    "spaet": true,
+    "t": 1796888343.7861927
+   },
+   {
+    "mint": "2tST7rr4Hx2DXokwZtEga8ZoPEorVQQsEkRKUAtrpump",
+    "spaet": true,
+    "t": 1796888566.050085
    }
   ],
   "uebersicht": 1796888276.4737024
