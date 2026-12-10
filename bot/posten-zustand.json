@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4516,
+ "laeufe": 4517,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,33 +838,6 @@
    1796918816.109598
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fmkptp3iiX56KU7d1oQtBWitrzUrnDiRFR8h26CNpump",
-    "name": "Groov",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GROOV",
-    "t": 1796915583.2385447
-   },
-   {
-    "mint": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC",
-    "spaet": true,
-    "t": 1796915632.8415065
-   },
-   {
-    "dauer": 234.5589952468872,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "HXoFGqrZcPRpeaQoqnZMrxAD2G3bBNfhBoawia6opump",
-    "name": "HANS",
-    "sol": 0.5098412529999995,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1796915668.2527883
-   },
    {
     "mint": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
     "spaet": true,
@@ -1082,6 +1055,22 @@
     "mint": "95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw",
     "spaet": true,
     "t": 1796919145.4250095
+   },
+   {
+    "dauer": 59.13630485534668,
+    "ersteller_verkauft": true,
+    "kaeufer": 230,
+    "mint": "BrmTWjnU3XGL1hPUdF7euDTArFmzyxB3RPRLJnHgpump",
+    "name": "SOLQBIT",
+    "sol": 82.90864041700009,
+    "spaet": false,
+    "symbol": "SOLQBIT",
+    "t": 1796919282.6130137
+   },
+   {
+    "mint": "8AaC4JN1RPifxykkvLcMARBcxEqSfBGZL3gWkfHWpump",
+    "spaet": true,
+    "t": 1796919431.594273
    }
   ],
   "uebersicht": 1796918516.0695245
