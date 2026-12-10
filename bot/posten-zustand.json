@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4306,
+ "laeufe": 4307,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,61 +812,6 @@
    1796860800.4044807
   ],
   "stunde": [
-   {
-    "dauer": 1455.756977558136,
-    "ersteller_verkauft": false,
-    "kaeufer": 336,
-    "mint": "2jHeSWvdyV9ZDgfG6p41GGxSHqYumZKzkSBiE1r9SyRe",
-    "name": "Hitlerite Fapping Machine",
-    "sol": 98.81659749599994,
-    "spaet": false,
-    "symbol": "HFM",
-    "t": 1796857330.6042032
-   },
-   {
-    "dauer": 36.721925497055054,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "4SdvBkC22xFXr83gBLzBGE3SvGcDoHxMdiMP6CYSpump",
-    "name": "mayhem",
-    "sol": 14.266667602999995,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1796857376.073098
-   },
-   {
-    "dauer": 295.51799392700195,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "6xGKtCmEKgAWhBSSdj6cUprhRdA2tZgusnT1DhHSpump",
-    "name": "Starknet",
-    "sol": 84.70145396599997,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796857433.7957315
-   },
-   {
-    "dauer": 69.44322276115417,
-    "ersteller_verkauft": false,
-    "kaeufer": 356,
-    "mint": "DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump",
-    "name": "Crime Take Over",
-    "sol": 83.66736181299996,
-    "spaet": false,
-    "symbol": "CTO",
-    "t": 1796857478.8687844
-   },
-   {
-    "dauer": 77.60443258285522,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump",
-    "name": "mayhem",
-    "sol": 16.126992084999994,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1796857496.7830508
-   },
    {
     "dauer": 72.3757746219635,
     "ersteller_verkauft": true,
@@ -1062,6 +1007,11 @@
     "spaet": false,
     "symbol": "DOG",
     "t": 1796860712.3875675
+   },
+   {
+    "mint": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+    "spaet": true,
+    "t": 1796861042.8269837
    }
   ],
   "uebersicht": 1796857437.062658
