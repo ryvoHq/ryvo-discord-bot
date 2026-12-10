@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4544,
+ "laeufe": 4545,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,17 +838,6 @@
    1796926775.1396058
   ],
   "stunde": [
-   {
-    "dauer": 665.7940549850464,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "FkMTVgx67wZzLh9t49VGfvAV2DfoNKMHYBRQStMepump",
-    "name": "BTC ▲ 40%",
-    "sol": 0.08234849199999988,
-    "spaet": false,
-    "symbol": "BTC ",
-    "t": 1796923725.1516237
-   },
    {
     "dauer": 399.16382932662964,
     "ersteller_verkauft": false,
@@ -1097,6 +1086,22 @@
     "spaet": false,
     "symbol": "TRENCHES",
     "t": 1796926678.9537945
+   },
+   {
+    "mint": "BnkDy1o5hGrUSUYRvXYH6TnGZoisgyBn7cfFqsFppump",
+    "spaet": true,
+    "t": 1796927141.4846087
+   },
+   {
+    "dauer": 163.29924941062927,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "CNzyB1i4N4QA3bWEeXema7T9gPcTxyXpnhGz1ti6pump",
+    "name": "CHARLOT",
+    "sol": 0.6441860960000004,
+    "spaet": false,
+    "symbol": "CHARLOT",
+    "t": 1796927315.762492
    }
   ],
   "uebersicht": 1796926775.1396058
