@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4346,
+ "laeufe": 4347,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796871845.6826012
   ],
   "stunde": [
-   {
-    "dauer": 402.71250653266907,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "7syqdVYfnVU7iNABsuKasATHbnBVcdv2s2UjfFYPpump",
-    "name": "CHODE ",
-    "sol": 0.058094401000000004,
-    "spaet": false,
-    "symbol": "$CHODE ",
-    "t": 1796868714.3058743
-   },
-   {
-    "dauer": 1082.0797114372253,
-    "ersteller_verkauft": false,
-    "kaeufer": 388,
-    "mint": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
-    "name": "Schrödinger's Fart",
-    "sol": 88.69942362899997,
-    "spaet": false,
-    "symbol": "qFART",
-    "t": 1796868768.9528453
-   },
    {
     "dauer": 370.43681478500366,
     "ersteller_verkauft": false,
@@ -1077,6 +1055,49 @@
     "spaet": false,
     "symbol": "Starknet",
     "t": 1796872130.6903737
+   },
+   {
+    "mint": "EfqX32tqoFYxYGEeyLuWPDMNNM9VGgzVCRYc3oa2gZ7z",
+    "spaet": true,
+    "t": 1796872168.5716672
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8PzPNFJGUnE18FYdTtFnLTGXBPmbgE1S7WxuSS9Wpump",
+    "name": "American Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ACR",
+    "t": 1796872283.2462788
+   },
+   {
+    "dauer": 134.1345555782318,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "EaU4oKaEbbax4sQSSFkokV43T8YiJojqFtA4WLSMpump",
+    "name": "Looksmax CATE",
+    "sol": 0.331237946,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1796872315.7283437
+   },
+   {
+    "mint": "96sKt7ZXVx7aJZzVF4yAa6MypZit4qQejDHbQr5Gpump",
+    "spaet": true,
+    "t": 1796872336.6341267
+   },
+   {
+    "dauer": 86.20478439331055,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "5fmzzUwM4WzeizDmPjMeJvBvtsMFsjQYh1879b4upump",
+    "name": "$CHIMPSHOT",
+    "sol": 0.20354318899999993,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1796872370.2912643
    }
   ],
   "uebersicht": 1796869341.1678665
