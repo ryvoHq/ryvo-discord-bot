@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4553,
+ "laeufe": 4554,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,17 +840,6 @@
    1796929527.920567
   ],
   "stunde": [
-   {
-    "dauer": 21.509749174118042,
-    "ersteller_verkauft": false,
-    "kaeufer": 76,
-    "mint": "2hPRscuLNyPxSjsxsfPvbLvMRGmNhbPVn93YoW2Jpump",
-    "name": "Nigga Theory",
-    "sol": 85.00535937100003,
-    "spaet": false,
-    "symbol": "NT",
-    "t": 1796926080.492304
-   },
    {
     "mint": "BgfsMhEyJVJSwiQDYDyFN5uRjMkDbDXPtHTW2mUCFqqj",
     "spaet": true,
@@ -1007,6 +996,44 @@
     "spaet": false,
     "symbol": "FREEMAP",
     "t": 1796929455.6806352
+   },
+   {
+    "mint": "3RNFgk2HbmdKht88ccpaHQUhoDT6nCJCimijEJq9pump",
+    "spaet": true,
+    "t": 1796929547.9794376
+   },
+   {
+    "dauer": 316.1229591369629,
+    "ersteller_verkauft": false,
+    "kaeufer": 462,
+    "mint": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+    "name": "The Unc",
+    "sol": 85.5310927270001,
+    "spaet": false,
+    "symbol": "Unc",
+    "t": 1796929655.0137959
+   },
+   {
+    "dauer": 29.002830982208252,
+    "ersteller_verkauft": true,
+    "kaeufer": 229,
+    "mint": "6JC537oM6gjrjU8jUPBwUfuNkUYuBezGE8pvWqekpump",
+    "name": "pumptuber.fun",
+    "sol": 85.00535976700003,
+    "spaet": false,
+    "symbol": "PumpTube",
+    "t": 1796929659.8633647
+   },
+   {
+    "dauer": 109.21175169944763,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "5H9o2EsNUbzoXtERp49VR9JetFBA6MZBrJVoRy7xpump",
+    "name": "cherry",
+    "sol": 0.6165737420000004,
+    "spaet": false,
+    "symbol": "$cherry",
+    "t": 1796929768.2528512
    }
   ],
   "uebersicht": 1796926775.1396058
