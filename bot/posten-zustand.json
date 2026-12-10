@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-10",
  "ebenen_krypto": "2026-12-10",
  "ebenen_trad": "2026-12-10",
- "ezb_tag": "2026-12-09",
+ "ezb_tag": "2026-12-10",
  "gesehen": [
   "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
   "https://www.handelsblatt.com/politik/deutschland/verbraucherpreise-inflationsrate-weiter-gesunken-keine-trendwende-fuer-2027/100276630.html",
@@ -830,35 +830,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4499,
+ "laeufe": 4500,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796914246.753662
   ],
   "stunde": [
-   {
-    "dauer": 411.4287714958191,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "2Bt4q5GbLGdQ1Rdk8Xf49spjLJdYbKx1PC8Nnxn8pump",
-    "name": "attention",
-    "sol": 6.589090121000001,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1796911015.4455218
-   },
-   {
-    "dauer": 431.56569266319275,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "VrftC9ZAeYNnCUCZwoumFph4vagPiwH6cJau8u5pump",
-    "name": "QUANTUM TTT",
-    "sol": 0.08355505499999985,
-    "spaet": false,
-    "symbol": "$QTTT",
-    "t": 1796911217.2249956
-   },
    {
     "mint": "9HsN3g2jVtrF6frLwTzu2bvGTHs8qEYEvWWrpMJWpump",
     "spaet": true,
@@ -1199,9 +1177,25 @@
     "spaet": false,
     "symbol": "MAYHEM G",
     "t": 1796914533.0974407
+   },
+   {
+    "dauer": 202.74788427352905,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "BkikaG4su5cuPZhXFShzg3ANHGTjCFWvTfQd6gm1pump",
+    "name": "run it to 1m",
+    "sol": 3.7292702540000002,
+    "spaet": false,
+    "symbol": "1mmc",
+    "t": 1796914604.31748
+   },
+   {
+    "mint": "Duk1BGKTXGXvvNkSgSVTCn1h9H28nLf7ccoyLTWqpump",
+    "spaet": true,
+    "t": 1796914772.729802
    }
   ],
-  "uebersicht": 1796911196.734919
+  "uebersicht": 1796914846.3306043
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
