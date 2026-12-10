@@ -830,16 +830,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4585,
+ "laeufe": 4586,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796938728.9362824
+  ],
   "stunde": [
-   {
-    "mint": "ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump",
-    "spaet": true,
-    "t": 1796935064.837585
-   },
    {
     "dauer": 310.48794174194336,
     "ersteller_verkauft": true,
@@ -1128,6 +1125,71 @@
     "spaet": false,
     "symbol": "NOVA",
     "t": 1796938407.42295
+   },
+   {
+    "dauer": 55.33487582206726,
+    "ersteller_verkauft": false,
+    "kaeufer": 248,
+    "mint": "7c56NK51LEHC3XC7GBDLDsn1z7nx5NFtmxLVz93Jpump",
+    "name": "Apollocoin",
+    "sol": 77.05562398299986,
+    "spaet": false,
+    "symbol": "APOLLO",
+    "t": 1796938428.5305338
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "61tS4dmdDSDz3vMK28oPULzZHA8qvQWY8kkgJaHopump",
+    "name": "Quantum Wojak",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QWOJAK",
+    "t": 1796938512.9974852
+   },
+   {
+    "mint": "CEvCpeNLN8zFrHReyxtTJN4T33ZFTo7Q95xPmQuVpump",
+    "spaet": true,
+    "t": 1796938520.8074126
+   },
+   {
+    "dauer": 196.92480659484863,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "8CoAqwBgsH3jRey19m3c1xtTyYe7QrxwXqKENaJWpump",
+    "name": "GOOGLE AI",
+    "sol": 0.3112017029999997,
+    "spaet": false,
+    "symbol": "GOOGLA",
+    "t": 1796938583.9743137
+   },
+   {
+    "dauer": 949.0080649852753,
+    "ersteller_verkauft": false,
+    "kaeufer": 782,
+    "mint": "6wdXQHxijnT7VFPhwo8eSgx91ia5K2Usizq8JgVQQubW",
+    "name": "Delusional Optimist",
+    "sol": 70.47439167799973,
+    "spaet": false,
+    "symbol": "OPTIMIST",
+    "t": 1796938621.8600273
+   },
+   {
+    "mint": "E2KXGgiznofDqYugwu9VtjdAt1XXRFMFg1JjpEUTpump",
+    "spaet": true,
+    "t": 1796938705.9288325
+   },
+   {
+    "dauer": 175.49232459068298,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "853JRRySqw2SSEbAM7YSb2En5EEjYm1vipbpv9eapump",
+    "name": "mountain",
+    "sol": 0.062475233000000456,
+    "spaet": false,
+    "symbol": "MNT",
+    "t": 1796938727.1252725
    }
   ],
   "uebersicht": 1796938128.9266272
