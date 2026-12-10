@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4519,
+ "laeufe": 4520,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,17 +839,6 @@
    1796919781.0638082
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HhPb5Keg37nuShAo1L6pkNfUSZoyswD4hwrZsEkpump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1796916520.989374
-   },
    {
     "dauer": 200.4855194091797,
     "ersteller_verkauft": false,
@@ -1128,6 +1117,22 @@
     "spaet": false,
     "symbol": "HopeBob",
     "t": 1796920070.6674206
+   },
+   {
+    "dauer": 125.25222754478455,
+    "ersteller_verkauft": false,
+    "kaeufer": 187,
+    "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+    "name": "bob",
+    "sol": 68.15637857399992,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1796920098.4994137
+   },
+   {
+    "mint": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+    "spaet": true,
+    "t": 1796920099.3995988
    }
   ],
   "uebersicht": 1796918516.0695245
