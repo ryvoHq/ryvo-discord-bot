@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4489,
+ "laeufe": 4490,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,28 +840,6 @@
    1796910596.8220356
   ],
   "stunde": [
-   {
-    "dauer": 57.12794852256775,
-    "ersteller_verkauft": false,
-    "kaeufer": 60,
-    "mint": "BuzPdBKwVomYcpwsz1fHBhHaBn6hshXfmzCX9R5Apump",
-    "name": "Quantus",
-    "sol": 85.00535914400001,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796908276.344312
-   },
-   {
-    "dauer": 202.38151121139526,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "ACSmuMWamvbnhc7nYKG5UL7G5953diJqMLx5niyqpump",
-    "name": "FatBoss",
-    "sol": 2.6789214800000067,
-    "spaet": false,
-    "symbol": "FatBoss",
-    "t": 1796908343.831106
-   },
    {
     "mint": "5DiCQSVHdXPLUW2DpPKc9pVrX93mxzC4Jxo8Hq7tpump",
     "spaet": true,
@@ -1050,6 +1028,44 @@
     "mint": "7h8F5KzrrJDxzjSnUCqLR4LmosDmH7akKf8SGuWapump",
     "spaet": true,
     "t": 1796911765.516966
+   },
+   {
+    "dauer": 102.2043080329895,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8rovqcmRhRibodJ2Qw1j7EvvTz5tTABD5LJbkkQjpump",
+    "name": "wind",
+    "sol": 1.120445805,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1796911868.3769333
+   },
+   {
+    "mint": "Cd1AyfiyfAFKz7qELpnQsMK3BXCfbHwAvhx6ZKjTpump",
+    "spaet": true,
+    "t": 1796911977.7560318
+   },
+   {
+    "dauer": 21.85456156730652,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "4iSmkVkjFtLkFf15C8YGHWEbGVmV9DfyTTAoRB5rpump",
+    "name": "trench life",
+    "sol": 42.155713515,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796912016.6867628
+   },
+   {
+    "dauer": 557.086540222168,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "Fe5eKZk3JpCpFRgeM2MR16phvApqTnkY1BgRXpCRpump",
+    "name": "CATECOIN",
+    "sol": 0.2955848780000003,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796912094.4856915
    }
   ],
   "uebersicht": 1796911196.734919
