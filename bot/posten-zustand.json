@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4488,
+ "laeufe": 4489,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,28 +840,6 @@
    1796910596.8220356
   ],
   "stunde": [
-   {
-    "dauer": 279.5873019695282,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "7Rka5CVTq5X5nV3B1SBB7V5jHo6menjmB6Xfec11pump",
-    "name": "Starknet",
-    "sol": 85.00535913400006,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796908185.8772845
-   },
-   {
-    "dauer": 108.91018915176392,
-    "ersteller_verkauft": true,
-    "kaeufer": 158,
-    "mint": "5cMuArYMprTU8w7BjMH4zevMngt4KCr5DBh3SknVpump",
-    "name": "ZetaChain",
-    "sol": 85.005359459,
-    "spaet": false,
-    "symbol": "Zeta",
-    "t": 1796908190.7316432
-   },
    {
     "dauer": 57.12794852256775,
     "ersteller_verkauft": false,
@@ -1056,6 +1034,22 @@
     "spaet": false,
     "symbol": "$bab!",
     "t": 1796911409.609306
+   },
+   {
+    "dauer": 34.50152587890625,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "4gJocpF1ZGgenJzbynhfTL6J2PryAms5mtLrjKsfpump",
+    "name": "Weird Cat",
+    "sol": 25.866793516,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1796911500.1694276
+   },
+   {
+    "mint": "7h8F5KzrrJDxzjSnUCqLR4LmosDmH7akKf8SGuWapump",
+    "spaet": true,
+    "t": 1796911765.516966
    }
   ],
   "uebersicht": 1796911196.734919
