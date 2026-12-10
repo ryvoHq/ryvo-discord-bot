@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4607,
+ "laeufe": 4608,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,33 +839,6 @@
    1796943949.0931997
   ],
   "stunde": [
-   {
-    "dauer": 246.47526359558105,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "3Cg8QT3oN4eD9fiaWKuP8a5Hrx9WtvMXdztszArBpump",
-    "name": "TRUTHCOIN",
-    "sol": 0.10161808899999997,
-    "spaet": false,
-    "symbol": "TRUTH",
-    "t": 1796941024.7467623
-   },
-   {
-    "mint": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
-    "spaet": true,
-    "t": 1796941107.9160872
-   },
-   {
-    "dauer": 115.86161255836487,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "Nw3Y11cjjZYqzPfw1GNcybWrcAUxmyMYSujiRuMpump",
-    "name": "MIRA",
-    "sol": 0.04934270999999999,
-    "spaet": false,
-    "symbol": "MIRA",
-    "t": 1796941112.3606994
-   },
    {
     "dauer": 618.4233860969543,
     "ersteller_verkauft": false,
@@ -1165,6 +1138,11 @@
     "spaet": false,
     "symbol": "Dog Think",
     "t": 1796944280.3200665
+   },
+   {
+    "mint": "4S99x14oBwc3u1zs1jheb5ov1osCzRzXMmzJLYBgpump",
+    "spaet": true,
+    "t": 1796944564.7072592
    }
   ],
   "uebersicht": 1796941800.950513
