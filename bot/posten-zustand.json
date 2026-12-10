@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4379,
+ "laeufe": 4380,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,39 +811,6 @@
    1796880384.1213434
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9nD7XR5oMTmgYTNhoRDDtpEyzvA3TtedwFd5EUi7pump",
-    "name": "United States Oil Ventures",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1796877691.7780507
-   },
-   {
-    "dauer": 231.87762689590454,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "2KetFboTxS4VLYqMqVU991Crpx2zuBGuyArt9pr8pump",
-    "name": "LARP",
-    "sol": 0.07283343600000006,
-    "spaet": false,
-    "symbol": "larp",
-    "t": 1796877738.5925448
-   },
-   {
-    "dauer": 30.574402570724487,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "3q4mCLKKY9tYuGc4gcH2XvVqwWpfVabPn5pkhAMbpump",
-    "name": "KEEP ON MAKING APES",
-    "sol": 13.392703135000005,
-    "spaet": false,
-    "symbol": "$ApeApe",
-    "t": 1796877767.5769434
-   },
    {
     "dauer": 628.531576871872,
     "ersteller_verkauft": false,
@@ -1152,6 +1119,33 @@
     "spaet": false,
     "symbol": "millioner",
     "t": 1796881071.5801115
+   },
+   {
+    "dauer": 92.32109522819519,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "9vLACrUMNzcQ3REcbsL6Wb3YJ9JCAWr4EfGjs8kfpump",
+    "name": "speedrun",
+    "sol": 0.18683562800000003,
+    "spaet": false,
+    "symbol": "speedrun",
+    "t": 1796881407.3962317
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2BrESBScrGgefRfCbSJMRTgmYELerkpC2Mmi988Vpump",
+    "name": "UBF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796881409.6490774
+   },
+   {
+    "mint": "2dfomSVqEQD1prvbJ4AZqmKVtzVtamUuSFQWjsyWpump",
+    "spaet": true,
+    "t": 1796881506.5811625
    }
   ],
   "uebersicht": 1796880983.8885236
