@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4310,
+ "laeufe": 4311,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -813,17 +813,6 @@
    1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 92.38231635093689,
-    "ersteller_verkauft": false,
-    "kaeufer": 110,
-    "mint": "6UqkLavZA8fmhP8iGzmZcHzWxC9CqkLauiF1Xn3apump",
-    "name": "Quantus",
-    "sol": 85.10897872000005,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1796858476.2661798
-   },
    {
     "mint": "7LD4cVSabpWnRZ2Y8yU681M29N2RKUWWsQUgYKnvpump",
     "spaet": true,
@@ -1023,6 +1012,32 @@
     "spaet": false,
     "symbol": "perps",
     "t": 1796861969.4178648
+   },
+   {
+    "mint": "7JX7dZ42uHvrdsbpv7iWyGuHbRLik1uqSXjWzWiNpump",
+    "spaet": true,
+    "t": 1796862063.585447
+   },
+   {
+    "mint": "2KALWc1YyoKsjRA5qtkgUJQA8BRgPuqpmqB5FCfsxQDd",
+    "spaet": true,
+    "t": 1796862069.3241227
+   },
+   {
+    "dauer": 1011.0350525379181,
+    "ersteller_verkauft": false,
+    "kaeufer": 460,
+    "mint": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+    "name": "Kimera Chems",
+    "sol": 84.33974494799992,
+    "spaet": false,
+    "symbol": "KIMERA",
+    "t": 1796862194.6222985
+   },
+   {
+    "mint": "HH1irQPprQXbVh1dzAmcEC1g41pmbP25UPTewWmWpump",
+    "spaet": true,
+    "t": 1796862239.6680756
    }
   ],
   "uebersicht": 1796862053.316854
