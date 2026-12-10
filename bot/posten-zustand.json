@@ -803,26 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4317,
+ "laeufe": 4318,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796860500.3218098,
    1796860800.4044807,
    1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 701.2395527362823,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "2gS1pPK3vHMRXNoaRzqH3mtaMdNrv8kV9MrvURXQpump",
-    "name": "Alien Shiba Inux",
-    "sol": 0.08527471599999997,
-    "spaet": false,
-    "symbol": "INUX",
-    "t": 1796860344.0136232
-   },
    {
     "dauer": 36.052311182022095,
     "ersteller_verkauft": false,
@@ -1047,6 +1035,39 @@
     "mint": "Dyie9LukixmNPyLYbqwKBxo16H7cMjH16tAPUjHg9z3j",
     "spaet": true,
     "t": 1796863626.751519
+   },
+   {
+    "dauer": 82.4394781589508,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "GSxsTYUrmVQMF6VP3zyrk95mF4VwEoB2fS4qpsHepump",
+    "name": "Loneliness",
+    "sol": 3.515639029,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1796864038.9776418
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sFm722dKufDwrXFukYmbFGcG3GGwhftEzDgG9Mdpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1796864120.7522016
+   },
+   {
+    "dauer": 93.77458953857422,
+    "ersteller_verkauft": false,
+    "kaeufer": 444,
+    "mint": "7gWgxwfcHjx834ghhk3oEHew8zmmD1NHcScyntqYpump",
+    "name": "Solana Cult",
+    "sol": 87.34561331899994,
+    "spaet": false,
+    "symbol": "◎",
+    "t": 1796864126.0624883
    }
   ],
   "uebersicht": 1796862053.316854
@@ -1071,7 +1092,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796843472.3788996,
-  "xyz:NVDA": 1796847713.8896933,
+  "xyz:NVDA": 1796864196.5211928,
   "xyz:SILVER": 1796843172.2543104,
   "xyz:TSLA": 1796740417.138499,
   "xyz:XYZ100": 1795791003.9843273
