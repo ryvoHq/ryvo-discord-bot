@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4521,
+ "laeufe": 4522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,33 +840,6 @@
    1796920681.2365677
   ],
   "stunde": [
-   {
-    "mint": "DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump",
-    "spaet": true,
-    "t": 1796917150.8850694
-   },
-   {
-    "dauer": 76.25038003921509,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "4FHbD5iohML2Vg4gfUygzNbjoxjQMRsvdbnoK2Tepump",
-    "name": "YUMMY INU",
-    "sol": 0.24554068399999993,
-    "spaet": false,
-    "symbol": "YUMMY",
-    "t": 1796917153.5668163
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8iaiHNz11FSwZrWFWbXmgCYoGqm2sUCoPP2UaE59pump",
-    "name": "Quantum Doge",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QOGE",
-    "t": 1796917308.7641912
-   },
    {
     "mint": "HoheJdnhPH4hmTN938U9Vq58RDAGyKsZBcF3jBECpump",
     "spaet": true,
@@ -1119,6 +1092,28 @@
     "spaet": false,
     "symbol": "call",
     "t": 1796920574.943067
+   },
+   {
+    "dauer": 92.36497759819031,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "NKH2xY6x8qVqoA6xkWHZG1gMGJo3f92f4pY9u5opump",
+    "name": "grishinka",
+    "sol": 0.9708707589999999,
+    "spaet": false,
+    "symbol": "greg",
+    "t": 1796920684.0079396
+   },
+   {
+    "dauer": 94.52635550498962,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "42S4C7aytQRRRXLbQ76dNovsTtPgbMr7acxPB3hZpump",
+    "name": "Get Rich Once",
+    "sol": 0.16214194199999987,
+    "spaet": false,
+    "symbol": "GRO",
+    "t": 1796920695.481108
    }
   ],
   "uebersicht": 1796918516.0695245
