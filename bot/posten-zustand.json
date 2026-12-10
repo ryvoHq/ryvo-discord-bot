@@ -803,37 +803,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4309,
+ "laeufe": 4310,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796859299.99152,
    1796860500.3218098,
-   1796860800.4044807
+   1796860800.4044807,
+   1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 172.97678112983704,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "Ho6jEn5MUCc3xM89zFU1uwxFZVqKU1mUbuvbiFwDpump",
-    "name": "DONALD PUMP",
-    "sol": 0.21935367300000025,
-    "spaet": false,
-    "symbol": "DOPUM",
-    "t": 1796858369.551533
-   },
-   {
-    "dauer": 249.51114058494568,
-    "ersteller_verkauft": false,
-    "kaeufer": 417,
-    "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-    "name": "Quantum Pepe",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796858446.0866928
-   },
    {
     "dauer": 92.38231635093689,
     "ersteller_verkauft": false,
@@ -1022,9 +1001,31 @@
     "spaet": false,
     "symbol": "Satoeshi",
     "t": 1796861499.8395858
+   },
+   {
+    "dauer": 363.94520330429077,
+    "ersteller_verkauft": true,
+    "kaeufer": 335,
+    "mint": "GVu3zFS23qgmedyQjUkotdTZnwiTwVVsMA7FymCYFjVR",
+    "name": "Apple",
+    "sol": 62.978958060999936,
+    "spaet": false,
+    "symbol": "Apple",
+    "t": 1796861881.23326
+   },
+   {
+    "dauer": 150.80613541603088,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "5wEQSqsHxwnk24nRW3eYCZ7kF5ksibDnMV2tNdNApump",
+    "name": "i trade perps",
+    "sol": 0.08599479799999987,
+    "spaet": false,
+    "symbol": "perps",
+    "t": 1796861969.4178648
    }
   ],
-  "uebersicht": 1796857437.062658
+  "uebersicht": 1796862053.316854
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
