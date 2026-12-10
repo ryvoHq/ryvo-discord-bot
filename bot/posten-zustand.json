@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4557,
+ "laeufe": 4558,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,33 +839,6 @@
    1796929527.920567
   ],
   "stunde": [
-   {
-    "mint": "BnkDy1o5hGrUSUYRvXYH6TnGZoisgyBn7cfFqsFppump",
-    "spaet": true,
-    "t": 1796927141.4846087
-   },
-   {
-    "dauer": 163.29924941062927,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "CNzyB1i4N4QA3bWEeXema7T9gPcTxyXpnhGz1ti6pump",
-    "name": "CHARLOT",
-    "sol": 0.6441860960000004,
-    "spaet": false,
-    "symbol": "CHARLOT",
-    "t": 1796927315.762492
-   },
-   {
-    "dauer": 249.8009557723999,
-    "ersteller_verkauft": true,
-    "kaeufer": 546,
-    "mint": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
-    "name": "Satoshi Coin",
-    "sol": 57.7224995299998,
-    "spaet": false,
-    "symbol": "STC",
-    "t": 1796927418.3164036
-   },
    {
     "mint": "5TSwj2vgDD77Zkdw1X1K72CvgSxanSysWgGpm6CHpump",
     "spaet": true,
@@ -1126,6 +1099,39 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1796930678.081796
+   },
+   {
+    "dauer": 811.6307873725891,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "rZrVbBDw9XNyj2MqLtbRVaScpk29rykhceWFvPVpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796930958.1744487
+   },
+   {
+    "dauer": 1148.2329030036926,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "3t2k4skVfj12PvAX5FmQHeup4yAAaqCRKiZeMg7Xpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796930985.9393656
+   },
+   {
+    "dauer": 1220.00554728508,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "8Ve2SfNd7cXdMwqbtcxnbUvKtV21kgesZC6x5Jnrpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796931012.2380202
    }
   ],
   "uebersicht": 1796930427.6350086
