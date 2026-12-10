@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-10",
  "ebenen_krypto": "2026-12-10",
- "ebenen_trad": "2026-12-09",
+ "ebenen_trad": "2026-12-10",
  "ezb_tag": "2026-12-09",
  "gesehen": [
   "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
@@ -830,27 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4461,
+ "laeufe": 4462,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796900493.577689,
    1796902050.0878077,
    1796902350.2152674,
-   1796903549.8679411
+   1796903549.8679411,
+   1796904212.4269283
   ],
   "stunde": [
-   {
-    "dauer": 556.4398379325867,
-    "ersteller_verkauft": true,
-    "kaeufer": 510,
-    "mint": "46e9bGiGfhQy4QeuLLS1a23ZHBTbYaUkKcWbUfhJpump",
-    "name": "moots chat",
-    "sol": 81.75467322299978,
-    "spaet": false,
-    "symbol": "moots",
-    "t": 1796900449.6275501
-   },
    {
     "mint": "6psfy62okjtvkNXtZ1PG3gZ63KaYRH6LxjyGHUwipump",
     "spaet": true,
@@ -1063,6 +1052,28 @@
     "spaet": false,
     "symbol": "ALM",
     "t": 1796903865.5034018
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "k5RE6JU9tT2PnFizkrbhFDThSmwjaH5woG7Lhmcpump",
+    "name": "Santa Hat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTAHAT",
+    "t": 1796904149.3036406
+   },
+   {
+    "dauer": 569.0010554790497,
+    "ersteller_verkauft": true,
+    "kaeufer": 920,
+    "mint": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump",
+    "name": "Snowball",
+    "sol": 85.16149808900036,
+    "spaet": false,
+    "symbol": "Snowball",
+    "t": 1796904202.0783687
    }
   ],
   "uebersicht": 1796903250.3039365
