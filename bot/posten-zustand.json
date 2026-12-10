@@ -830,27 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4555,
+ "laeufe": 4556,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796926775.1396058,
    1796927674.9788094,
    1796928628.0390375,
    1796929527.920567
   ],
   "stunde": [
-   {
-    "dauer": 14.464754819869995,
-    "ersteller_verkauft": false,
-    "kaeufer": 192,
-    "mint": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump",
-    "name": "The Trenches",
-    "sol": 85.00535946400005,
-    "spaet": false,
-    "symbol": "TRENCHES",
-    "t": 1796926678.9537945
-   },
    {
     "mint": "BnkDy1o5hGrUSUYRvXYH6TnGZoisgyBn7cfFqsFppump",
     "spaet": true,
@@ -1045,9 +1033,75 @@
     "spaet": false,
     "symbol": "subagent",
     "t": 1796929989.0634167
+   },
+   {
+    "dauer": 84.41664409637451,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "B2KfjpPAFhjoFoWrdSE1wA9jFGvvncwtmqFxiXsApump",
+    "name": "makemerich",
+    "sol": 0.8120653000000001,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1796930244.122934
+   },
+   {
+    "dauer": 324.9583055973053,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "DarJJyTSYj7QDPWTUJnP45EuEuM5RrAQCEFUK9d1pump",
+    "name": "MrBeast",
+    "sol": 84.82576329900004,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1796930285.8772593
+   },
+   {
+    "dauer": 54.93673777580261,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "JCgBhmFSgFwCnYnhGBrpME77kv5nUyEPMj8K3gfqpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796930294.6230488
+   },
+   {
+    "dauer": 24.08039617538452,
+    "ersteller_verkauft": true,
+    "kaeufer": 229,
+    "mint": "9omGpqm3eHVMJD9Dc3M9dmxSocDFaK8kGWezr9H5pump",
+    "name": "Durio Umudei",
+    "sol": 85.005359655,
+    "spaet": false,
+    "symbol": "Durio",
+    "t": 1796930331.1189303
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dzrLQhJ8qt8MAocmEEfWsF6dxuVW4BmnJkdBZc8pump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1796930357.2734652
+   },
+   {
+    "dauer": 706.8577105998993,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "GsYrRfQC6Bk979A2jcNfESoBbbNPZWWGsQNdcFjXpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796930374.4222612
    }
   ],
-  "uebersicht": 1796926775.1396058
+  "uebersicht": 1796930427.6350086
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
