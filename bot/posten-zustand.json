@@ -830,41 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4520,
+ "laeufe": 4521,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796917615.6128826,
    1796918816.109598,
-   1796919781.0638082
+   1796919781.0638082,
+   1796920681.2365677
   ],
   "stunde": [
-   {
-    "dauer": 200.4855194091797,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "AUgQCvpJF4HMoqGMH3HqjrbHD4Q9ybsPJGKz2B1Wpump",
-    "name": "Crazy Critters",
-    "sol": 0.2263072299999999,
-    "spaet": false,
-    "symbol": "cray",
-    "t": 1796916841.9952476
-   },
-   {
-    "mint": "EGKwNV9pYeL7YriEimcEVvcW7djfuuLywyaozrtcpump",
-    "spaet": true,
-    "t": 1796916969.9715722
-   },
-   {
-    "mint": "AYXk9DpAPPS1auGsiD2ZMtjRJSzzvVw8KpqVjdUxpump",
-    "spaet": true,
-    "t": 1796916983.0646846
-   },
-   {
-    "mint": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
-    "spaet": true,
-    "t": 1796917010.9390137
-   },
    {
     "mint": "DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump",
     "spaet": true,
@@ -1133,6 +1108,17 @@
     "mint": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
     "spaet": true,
     "t": 1796920099.3995988
+   },
+   {
+    "dauer": 756.5044741630554,
+    "ersteller_verkauft": false,
+    "kaeufer": 949,
+    "mint": "8H6ab2dcyzsVskP3LK6q5eQrX9q7N2eVW2bvivxapump",
+    "name": "apeandcall",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "call",
+    "t": 1796920574.943067
    }
   ],
   "uebersicht": 1796918516.0695245
