@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4502,
+ "laeufe": 4503,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,55 +838,6 @@
    1796915150.066954
   ],
   "stunde": [
-   {
-    "dauer": 102.2043080329895,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "8rovqcmRhRibodJ2Qw1j7EvvTz5tTABD5LJbkkQjpump",
-    "name": "wind",
-    "sol": 1.120445805,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1796911868.3769333
-   },
-   {
-    "mint": "Cd1AyfiyfAFKz7qELpnQsMK3BXCfbHwAvhx6ZKjTpump",
-    "spaet": true,
-    "t": 1796911977.7560318
-   },
-   {
-    "dauer": 21.85456156730652,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "4iSmkVkjFtLkFf15C8YGHWEbGVmV9DfyTTAoRB5rpump",
-    "name": "trench life",
-    "sol": 42.155713515,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1796912016.6867628
-   },
-   {
-    "dauer": 557.086540222168,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "Fe5eKZk3JpCpFRgeM2MR16phvApqTnkY1BgRXpCRpump",
-    "name": "CATECOIN",
-    "sol": 0.2955848780000003,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1796912094.4856915
-   },
-   {
-    "dauer": 28.940122604370117,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "E3hxytZ1dsATcb9ADhuYEG1oRJeJzeTFDSXvm6CSpump",
-    "name": "Solana Queen",
-    "sol": 17.118920125,
-    "spaet": false,
-    "symbol": "SOLQUEEN",
-    "t": 1796912120.0713732
-   },
    {
     "dauer": 1617.7532272338867,
     "ersteller_verkauft": false,
@@ -1247,6 +1198,49 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1796915342.7338862
+   },
+   {
+    "mint": "Drbh5v4ZRGsN9xNrXvezKMp84XGFL2rbddhPz1WEpump",
+    "spaet": true,
+    "t": 1796915575.457118
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9ypeC3YWy48gTi3E97PYgrFnJ32GPtv4xUhMMFFdpump",
+    "name": "Chibelle",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CHIBL",
+    "t": 1796915580.8853369
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fmkptp3iiX56KU7d1oQtBWitrzUrnDiRFR8h26CNpump",
+    "name": "Groov",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GROOV",
+    "t": 1796915583.2385447
+   },
+   {
+    "mint": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC",
+    "spaet": true,
+    "t": 1796915632.8415065
+   },
+   {
+    "dauer": 234.5589952468872,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "HXoFGqrZcPRpeaQoqnZMrxAD2G3bBNfhBoawia6opump",
+    "name": "HANS",
+    "sol": 0.5098412529999995,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796915668.2527883
    }
   ],
   "uebersicht": 1796914846.3306043
