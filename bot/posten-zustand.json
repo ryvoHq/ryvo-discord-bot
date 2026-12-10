@@ -830,13 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4458,
+ "laeufe": 4459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796900493.577689,
    1796902050.0878077,
-   1796902350.2152674
+   1796902350.2152674,
+   1796903549.8679411
   ],
   "stunde": [
    {
@@ -1040,6 +1041,28 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796902761.2449894
+   },
+   {
+    "dauer": 1553.275265455246,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "5z5eFHn6SyNCPPHBPRDjcc2SSF68tWiS2fAqrTSupump",
+    "name": "Suits",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796903306.7867439
+   },
+   {
+    "dauer": 2561.028259754181,
+    "ersteller_verkauft": true,
+    "kaeufer": 493,
+    "mint": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH",
+    "name": "HypnoToad",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HYPNOTOAD",
+    "t": 1796903506.335044
    }
   ],
   "uebersicht": 1796903250.3039365
