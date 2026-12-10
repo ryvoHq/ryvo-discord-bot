@@ -803,47 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4318,
+ "laeufe": 4319,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796860800.4044807,
    1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 36.052311182022095,
-    "ersteller_verkauft": false,
-    "kaeufer": 125,
-    "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
-    "name": "Spartan",
-    "sol": 84.76879732800003,
-    "spaet": false,
-    "symbol": "SPRTN",
-    "t": 1796860689.190069
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "92mAPP4UCEWsmn18Eicm6Qbic7byY3sxYMHnbZsFpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1796860707.1330965
-   },
-   {
-    "dauer": 1934.7027459144592,
-    "ersteller_verkauft": false,
-    "kaeufer": 759,
-    "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG",
-    "name": "Decentralized Onchain Gains",
-    "sol": 85.71436332699994,
-    "spaet": false,
-    "symbol": "DOG",
-    "t": 1796860712.3875675
-   },
    {
     "mint": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
     "spaet": true,
@@ -1068,6 +1034,33 @@
     "spaet": false,
     "symbol": "◎",
     "t": 1796864126.0624883
+   },
+   {
+    "dauer": 130.89057874679565,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "DRRusjB2mi4xQQfMPzAZRHFtTwqGCaQ7nw3FgQXgpump",
+    "name": "CollegeDebtCoin",
+    "sol": 0.8409309439999986,
+    "spaet": false,
+    "symbol": "DBT",
+    "t": 1796864329.1786811
+   },
+   {
+    "dauer": 91.16264653205872,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "FqtcH3oPCPj5rB12hzcQ6a7PnaurJ9Lm7fGJV6o4pump",
+    "name": "Feral Specter",
+    "sol": 1.6292332589999938,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1796864480.9008608
+   },
+   {
+    "mint": "HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump",
+    "spaet": true,
+    "t": 1796864482.9288461
    }
   ],
   "uebersicht": 1796862053.316854
