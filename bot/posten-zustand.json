@@ -830,58 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4610,
+ "laeufe": 4611,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796942101.958752,
    1796943949.0931997,
-   1796945148.0833218
+   1796945148.0833218,
+   1796945747.9535775
   ],
   "stunde": [
-   {
-    "dauer": 251.36710715293884,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "EmQeWd17RxycQLJkpMfkkUDcNNyEVRS1StfpYudEpump",
-    "name": "$CHIMPSHOT",
-    "sol": 0.18460725999999997,
-    "spaet": false,
-    "symbol": "CHIMP",
-    "t": 1796941886.2988431
-   },
-   {
-    "dauer": 724.0201122760773,
-    "ersteller_verkauft": false,
-    "kaeufer": 557,
-    "mint": "CYnsBxn3dCL7VhmnjtibvkQsha4uQ3T1Mt2QKHNkpump",
-    "name": "minecat",
-    "sol": 79.43587907500014,
-    "spaet": false,
-    "symbol": "minecat",
-    "t": 1796941988.8767514
-   },
-   {
-    "mint": "EN6sMRzpAPTnQXu3qEqRtini3GCnbuBi5xkXbzytpump",
-    "spaet": true,
-    "t": 1796942092.6745608
-   },
-   {
-    "mint": "BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3",
-    "spaet": true,
-    "t": 1796942124.3997319
-   },
-   {
-    "dauer": 199.55181217193604,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "kwT2rpgf4rEsD11XHgFyaQHwW4MNW2J6ugScPmApump",
-    "name": "Chaotic Rocket",
-    "sol": 0.014725192999999987,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796942138.9331214
-   },
    {
     "mint": "CLhBhMewfNfv6dJJJLav2eqTW6oXMWkQ2qC6xKrWpump",
     "spaet": true,
@@ -1251,6 +1208,72 @@
     "spaet": false,
     "symbol": "PRDX",
     "t": 1796945353.4119833
+   },
+   {
+    "dauer": 797.8690500259399,
+    "ersteller_verkauft": true,
+    "kaeufer": 408,
+    "mint": "2bVmDbnL7j4dSb8zZsT3aHn8i8TbkNYXteB3GUHbpump",
+    "name": "Proof Of Concept",
+    "sol": 75.80655950499992,
+    "spaet": false,
+    "symbol": "POC",
+    "t": 1796945453.6443188
+   },
+   {
+    "dauer": 4.267279148101807,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9T8nkY9s1mPgf33gEV7J3qMVBuA9mZyQGCCpWjqipump",
+    "name": "PEEV INU.",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PPI",
+    "t": 1796945478.7707486
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3dEqouc8HHgAsk3MQBQpUPAxxcUwbh7UNx1GsG2tpump",
+    "name": "Clavtoshi",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAVTOSHI",
+    "t": 1796945486.6366944
+   },
+   {
+    "dauer": 468.7860195636749,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "Hyr3cRocbPMdYLnoDFnmEStzFJyU4J3ZJMeN6qsnpump",
+    "name": "Duck You FOMO",
+    "sol": 0.09427680399999983,
+    "spaet": false,
+    "symbol": "Duckfomo",
+    "t": 1796945710.7760866
+   },
+   {
+    "dauer": 55.809715032577515,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "9NDQzdVFBfWcLL2A5p9rxr6D54ZeDr7sp7r8FRa7pump",
+    "name": "goku coin",
+    "sol": 0.605144841,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1796945715.3951573
+   },
+   {
+    "dauer": 1.3714094161987305,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5YtRD3S5b39tTKtMogFsYUu4SakKTNoWL7jWxU2VzcnG",
+    "name": "ss",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ss",
+    "t": 1796945726.6627545
    }
   ],
   "uebersicht": 1796945447.9972715
