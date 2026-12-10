@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4512,
+ "laeufe": 4513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,16 +838,6 @@
    1796917615.6128826
   ],
   "stunde": [
-   {
-    "mint": "Duk1BGKTXGXvvNkSgSVTCn1h9H28nLf7ccoyLTWqpump",
-    "spaet": true,
-    "t": 1796914772.729802
-   },
-   {
-    "mint": "CE26pUbg9prnemAiMz4vRECXWN8bLYu7fpYQpL4Vpump",
-    "spaet": true,
-    "t": 1796914894.5076563
-   },
    {
     "dauer": 54.561108350753784,
     "ersteller_verkauft": false,
@@ -1119,9 +1109,30 @@
     "spaet": false,
     "symbol": "THICC",
     "t": 1796918190.1482928
+   },
+   {
+    "mint": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+    "spaet": true,
+    "t": 1796918345.0879753
+   },
+   {
+    "dauer": 168.26971411705017,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+    "name": "Bibicоin",
+    "sol": 84.86479838699974,
+    "spaet": false,
+    "symbol": "bbCоin",
+    "t": 1796918428.710821
+   },
+   {
+    "mint": "43GLTZfUJ4nJzi2JR7zX7JmKL6rMb1hDpgcsdH9Lpump",
+    "spaet": true,
+    "t": 1796918455.5549598
    }
   ],
-  "uebersicht": 1796914846.3306043
+  "uebersicht": 1796918516.0695245
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1178,8 +1189,8 @@
    "zeit": 1796893472.1249862
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796864400000,
-   "zeit": 1796868139.549822
+   "t": 1796914800000,
+   "zeit": 1796918514.4254272
   }
  },
  "status_nachricht": "1575110333385801839",
