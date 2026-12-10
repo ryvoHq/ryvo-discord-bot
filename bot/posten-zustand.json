@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4490,
+ "laeufe": 4491,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,11 +840,6 @@
    1796910596.8220356
   ],
   "stunde": [
-   {
-    "mint": "5DiCQSVHdXPLUW2DpPKc9pVrX93mxzC4Jxo8Hq7tpump",
-    "spaet": true,
-    "t": 1796908666.7091541
-   },
    {
     "dauer": 1841.4903848171234,
     "ersteller_verkauft": false,
@@ -1066,6 +1061,39 @@
     "spaet": false,
     "symbol": "$CAT",
     "t": 1796912094.4856915
+   },
+   {
+    "dauer": 28.940122604370117,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "E3hxytZ1dsATcb9ADhuYEG1oRJeJzeTFDSXvm6CSpump",
+    "name": "Solana Queen",
+    "sol": 17.118920125,
+    "spaet": false,
+    "symbol": "SOLQUEEN",
+    "t": 1796912120.0713732
+   },
+   {
+    "dauer": 1617.7532272338867,
+    "ersteller_verkauft": false,
+    "kaeufer": 697,
+    "mint": "7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump",
+    "name": "Jeff",
+    "sol": 88.2208206249998,
+    "spaet": false,
+    "symbol": "Jeff",
+    "t": 1796912245.2294784
+   },
+   {
+    "dauer": 170.633713722229,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "Aew62u5WFJb1ctxeHcqwfseGGqnia15uMjSvJ1rgpump",
+    "name": "SUPERBOWL 61",
+    "sol": 85.00535910600006,
+    "spaet": false,
+    "symbol": "SUPERBOWL",
+    "t": 1796912342.0065618
    }
   ],
   "uebersicht": 1796911196.734919
