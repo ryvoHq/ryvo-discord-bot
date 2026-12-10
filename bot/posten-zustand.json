@@ -803,47 +803,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4362,
+ "laeufe": 4363,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796873039.3788588,
-   1796875485.6505961
+   1796875485.6505961,
+   1796876729.425897,
+   1796876729.425897
   ],
   "stunde": [
-   {
-    "dauer": 371.218049287796,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "B2mPzCw4a6gYzmHWxCbNxmZDBcokpv15XeYdgj6Xpump",
-    "name": "SATINU",
-    "sol": 0.16897710599999965,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1796872855.5116808
-   },
-   {
-    "dauer": 1637.8436450958252,
-    "ersteller_verkauft": true,
-    "kaeufer": 149,
-    "mint": "35okTutEFZt1wRTqcjAhb9LR3UEhP1emSXdF355Ypump",
-    "name": "FIGHT",
-    "sol": 22.528660765,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796872884.124935
-   },
-   {
-    "dauer": 341.47278690338135,
-    "ersteller_verkauft": false,
-    "kaeufer": 111,
-    "mint": "AQLSUuMdsvrRpRYPsGZrtwaAvi3P3m5T2PUWtNygpump",
-    "name": "HWELLA",
-    "sol": 85.00535947300008,
-    "spaet": false,
-    "symbol": "HWELLA",
-    "t": 1796872954.0014403
-   },
    {
     "mint": "E3sUnv8Wsceu62EAFhSXkrNjcZnJtGeapuau11gmpump",
     "spaet": true,
@@ -1101,6 +1069,55 @@
     "mint": "GC8HFFLxDfLRNAA1sbog2Utuw3goMrFdDEWEPVZ2pump",
     "spaet": true,
     "t": 1796876424.358904
+   },
+   {
+    "dauer": 96.5756995677948,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "He66Z4b8NbeofXetcwJR71MYnUNRbKmAGZdguuX9pump",
+    "name": "attention",
+    "sol": 0.24622007999999995,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1796876480.1801612
+   },
+   {
+    "dauer": 406.58221650123596,
+    "ersteller_verkauft": true,
+    "kaeufer": 322,
+    "mint": "66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump",
+    "name": "Nebula",
+    "sol": 73.99990914299994,
+    "spaet": false,
+    "symbol": "NEBULA",
+    "t": 1796876577.9436584
+   },
+   {
+    "dauer": 319.96187376976013,
+    "ersteller_verkauft": false,
+    "kaeufer": 544,
+    "mint": "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump",
+    "name": "Quantum Doge",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1796876599.8094606
+   },
+   {
+    "mint": "37KYa8WSVrciZ61coZrsUZn3Q7791c5H9qbEbxvqpump",
+    "spaet": true,
+    "t": 1796876649.847114
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Hx4ecnhGsxuA5AuUfprWG3rVCg8SRxD5oM5vLwLQpump",
+    "name": "Groktora",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTORA",
+    "t": 1796876717.4432392
    }
   ],
   "uebersicht": 1796873039.3788588
