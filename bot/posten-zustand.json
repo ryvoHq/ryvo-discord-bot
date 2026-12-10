@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4518,
+ "laeufe": 4519,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,11 +839,6 @@
    1796919781.0638082
   ],
   "stunde": [
-   {
-    "mint": "2GsbATPSnwCABP2wxRxacrTSar891sXVYV2wqxXEpump",
-    "spaet": true,
-    "t": 1796916456.4898698
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1078,6 +1073,61 @@
     "spaet": false,
     "symbol": "Inu",
     "t": 1796919612.9118214
+   },
+   {
+    "dauer": 125.13104057312012,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "BvPa8g93JJpsQyfzCSffAjqYW5LzUjoKne9CL1S5acUp",
+    "name": "Dream of Elon",
+    "sol": 0.25151730400000005,
+    "spaet": false,
+    "symbol": "DREAM",
+    "t": 1796919810.702314
+   },
+   {
+    "dauer": 635.6465427875519,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "BBAR4fX2yfUvvaNRtBDCUSbha2BfgngSMmVGuTuFpump",
+    "name": "QPILLY",
+    "sol": -0.15167251300000056,
+    "spaet": false,
+    "symbol": "QPILLY",
+    "t": 1796919814.9138048
+   },
+   {
+    "dauer": 155.0824851989746,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "52TWejobkRCn39vmhsQu1SsWb3XgxT6gD4YFJxWgpump",
+    "name": "Blizzard Crisis",
+    "sol": 85.00535909799999,
+    "spaet": false,
+    "symbol": "RIP BLIZZ",
+    "t": 1796919950.0425053
+   },
+   {
+    "dauer": 682.1093661785126,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "3yhp2HUibQuLXjaFghwEDLEtMZBckWzqXcuXTA5tpump",
+    "name": "JUMP COIN",
+    "sol": 0.15543691400000015,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1796920003.3813186
+   },
+   {
+    "dauer": 174.94502902030945,
+    "ersteller_verkauft": false,
+    "kaeufer": 457,
+    "mint": "EAQ1YmvPqsipV4kBezbPfSUtJQ3yvVYmno2iQiG2pump",
+    "name": "Hopecore SpongeBob",
+    "sol": 84.76372671999978,
+    "spaet": false,
+    "symbol": "HopeBob",
+    "t": 1796920070.6674206
    }
   ],
   "uebersicht": 1796918516.0695245
