@@ -830,28 +830,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4495,
+ "laeufe": 4496,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796910596.8220356
   ],
   "stunde": [
-   {
-    "mint": "Geb61y3n8s3K2QLftrKiYj8s3SXunAmkuess1eyYpump",
-    "spaet": true,
-    "t": 1796909755.9671395
-   },
-   {
-    "mint": "2gWBexDrr3QmFBeQtrTB3Z1TmhJQ28zji4a4xo11pump",
-    "spaet": true,
-    "t": 1796909924.3223746
-   },
-   {
-    "mint": "2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump",
-    "spaet": true,
-    "t": 1796909998.6422303
-   },
    {
     "dauer": 604.2877058982849,
     "ersteller_verkauft": true,
@@ -1117,6 +1102,28 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1796913294.6366546
+   },
+   {
+    "dauer": 39.79438281059265,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "EZvDFefgV7bYX9iaoFDaM57rioyzUpDUaBGtBdxspump",
+    "name": "trash",
+    "sol": 9.517197987,
+    "spaet": false,
+    "symbol": "trash",
+    "t": 1796913430.7803931
+   },
+   {
+    "dauer": 306.25208497047424,
+    "ersteller_verkauft": false,
+    "kaeufer": 191,
+    "mint": "6L1PaWHmWNjxRj6gr5nkvZEZzqXfT3SqLAriQVNapump",
+    "name": "Pumpball",
+    "sol": 85.00535945399997,
+    "spaet": false,
+    "symbol": "Pumpball",
+    "t": 1796913486.2562637
    }
   ],
   "uebersicht": 1796911196.734919
@@ -1143,8 +1150,8 @@
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1796864196.5211928,
   "xyz:SILVER": 1796865397.4132535,
-  "xyz:TSLA": 1796740417.138499,
-  "xyz:XYZ100": 1796867243.2429347
+  "xyz:TSLA": 1796913647.9270172,
+  "xyz:XYZ100": 1796913647.9270172
  },
  "signale": {
   "fvg:BTC": {
