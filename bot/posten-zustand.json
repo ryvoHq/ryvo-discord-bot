@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4508,
+ "laeufe": 4509,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,28 +838,6 @@
    1796915150.066954
   ],
   "stunde": [
-   {
-    "dauer": 39.79438281059265,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "EZvDFefgV7bYX9iaoFDaM57rioyzUpDUaBGtBdxspump",
-    "name": "trash",
-    "sol": 9.517197987,
-    "spaet": false,
-    "symbol": "trash",
-    "t": 1796913430.7803931
-   },
-   {
-    "dauer": 306.25208497047424,
-    "ersteller_verkauft": false,
-    "kaeufer": 191,
-    "mint": "6L1PaWHmWNjxRj6gr5nkvZEZzqXfT3SqLAriQVNapump",
-    "name": "Pumpball",
-    "sol": 85.00535945399997,
-    "spaet": false,
-    "symbol": "Pumpball",
-    "t": 1796913486.2562637
-   },
    {
     "dauer": 182.06167316436768,
     "ersteller_verkauft": true,
@@ -1180,6 +1158,33 @@
     "mint": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
     "spaet": true,
     "t": 1796917010.9390137
+   },
+   {
+    "mint": "DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump",
+    "spaet": true,
+    "t": 1796917150.8850694
+   },
+   {
+    "dauer": 76.25038003921509,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "4FHbD5iohML2Vg4gfUygzNbjoxjQMRsvdbnoK2Tepump",
+    "name": "YUMMY INU",
+    "sol": 0.24554068399999993,
+    "spaet": false,
+    "symbol": "YUMMY",
+    "t": 1796917153.5668163
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8iaiHNz11FSwZrWFWbXmgCYoGqm2sUCoPP2UaE59pump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1796917308.7641912
    }
   ],
   "uebersicht": 1796914846.3306043
