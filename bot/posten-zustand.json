@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4395,
+ "laeufe": 4396,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796885225.7293036
   ],
   "stunde": [
-   {
-    "dauer": 1569.1082730293274,
-    "ersteller_verkauft": true,
-    "kaeufer": 178,
-    "mint": "8uVjw9q5F6WcxZ4jX99WXkjPskYfTRGuHjQYNd8ypump",
-    "name": "ASMLcompany",
-    "sol": 84.8563156350001,
-    "spaet": false,
-    "symbol": "ASML",
-    "t": 1796881995.0032625
-   },
-   {
-    "dauer": 108.69079232215881,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "5FeYUL3xcattJBFtKnNuXwDfseb4vpNdEyVMWp26pump",
-    "name": "LAB",
-    "sol": 0.9374245480000003,
-    "spaet": false,
-    "symbol": "LAB",
-    "t": 1796882129.4110372
-   },
    {
     "dauer": 77.65343189239502,
     "ersteller_verkauft": false,
@@ -1015,6 +993,17 @@
     "mint": "8YVqMurAzVQ8qyhQvZnHvtaHGzmc6UxLkZhJFEUTpump",
     "spaet": true,
     "t": 1796885548.2663898
+   },
+   {
+    "dauer": 213.32339668273926,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "3t5pn4c9Guag2kJXEFpoXVZA2zkzmFVfhyYeTdg8pump",
+    "name": "GOOP HEAD",
+    "sol": 0.32078399100000016,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1796885584.857096
    }
   ],
   "uebersicht": 1796884625.5841844
