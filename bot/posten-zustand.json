@@ -830,13 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4532,
+ "laeufe": 4533,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796920681.2365677,
    1796921581.1702306,
-   1796923127.8140745
+   1796923127.8140745,
+   1796924027.7320082
   ],
   "stunde": [
    {
@@ -1063,6 +1064,55 @@
     "spaet": false,
     "symbol": "BTC ",
     "t": 1796923725.1516237
+   },
+   {
+    "dauer": 399.16382932662964,
+    "ersteller_verkauft": false,
+    "kaeufer": 609,
+    "mint": "E5y271et5Vg3czf9zFAeeNTGSSSQHyCxtrBiygvBpump",
+    "name": "Pumpchan",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "IRIAM",
+    "t": 1796923865.4368804
+   },
+   {
+    "dauer": 656.9471366405487,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7ZjhusnhEkcnhE4vnysmb4UTNyVdu8rxH6Dhkzk5pump",
+    "name": "nova_popstar",
+    "sol": 0.874753493000001,
+    "spaet": false,
+    "symbol": "NOVA",
+    "t": 1796923935.382962
+   },
+   {
+    "dauer": 0.30129146575927734,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+    "name": "Mittens",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "Mittens",
+    "t": 1796923976.4046295
+   },
+   {
+    "mint": "HWrawjGcwh9dkFdyBeVFWsuGGdiQt1Cgf7X5frmGso4W",
+    "spaet": true,
+    "t": 1796924003.756929
+   },
+   {
+    "dauer": 310.54034090042114,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "ExQdsucmVmY64jdy8vsacwRDQ6dJqSp6q6gimzK6pump",
+    "name": "Pumpchan",
+    "sol": 60.73991252699999,
+    "spaet": false,
+    "symbol": "PUMPCHAN",
+    "t": 1796924020.5325625
    }
   ],
   "uebersicht": 1796923127.8140745
