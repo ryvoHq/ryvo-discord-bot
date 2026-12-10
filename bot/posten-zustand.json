@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-09",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-09",
+ "chart_tag": "2026-12-10",
  "ebenen_krypto": "2026-12-10",
  "ebenen_trad": "2026-12-09",
  "ezb_tag": "2026-12-09",
@@ -798,35 +798,20 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-09",
- "krypto_tag": "2026-12-09",
+ "krypto_tag": "2026-12-10",
  "lab_log_tag": "2026-12-09",
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4396,
+ "laeufe": 4397,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796883425.3919406,
-   1796885225.7293036
+   1796885225.7293036,
+   1796886175.8913612
   ],
   "stunde": [
-   {
-    "dauer": 77.65343189239502,
-    "ersteller_verkauft": false,
-    "kaeufer": 68,
-    "mint": "851MCYC4PYDZzWKxRquBX4EPwrLf3w98FFpc3gYvpump",
-    "name": "Mousley",
-    "sol": 85.00535918400007,
-    "spaet": false,
-    "symbol": "Mousley",
-    "t": 1796882441.2615857
-   },
-   {
-    "mint": "fnLjnSL3bJ72hwmmxPbX4cGpUEcZYmUHdUD5N1Wpump",
-    "spaet": true,
-    "t": 1796882565.9715698
-   },
    {
     "mint": "3FbpHChu36qdiE2CfPHc6BpyZbgxAbMoPjLAgqyspump",
     "spaet": true,
@@ -1004,6 +989,28 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1796885584.857096
+   },
+   {
+    "dauer": 661.610433101654,
+    "ersteller_verkauft": true,
+    "kaeufer": 598,
+    "mint": "CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump",
+    "name": " 2027",
+    "sol": 79.51058446999977,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1796885944.8135846
+   },
+   {
+    "dauer": 130.3199212551117,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "BTQn6Q5BfRKvGNiWhWCz7HZSmiZ34UMzm4Ua33YBJXgV",
+    "name": "Cyber Bonk Labs",
+    "sol": 2.4011122179999993,
+    "spaet": false,
+    "symbol": "CYBE",
+    "t": 1796886071.4614015
    }
   ],
   "uebersicht": 1796884625.5841844
