@@ -803,23 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4348,
+ "laeufe": 4349,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796871845.6826012
+   1796871845.6826012,
+   1796873039.3788588
   ],
   "stunde": [
-   {
-    "mint": "7Gnbof5Hw4iv6CkiSY6y8mtcPvUKcEPkgrQ5ds4ipump",
-    "spaet": true,
-    "t": 1796869151.6537454
-   },
-   {
-    "mint": "B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump",
-    "spaet": true,
-    "t": 1796869166.5153182
-   },
    {
     "dauer": 73.83131384849548,
     "ersteller_verkauft": false,
@@ -1075,9 +1066,53 @@
     "spaet": false,
     "symbol": "CHIMP",
     "t": 1796872370.2912643
+   },
+   {
+    "dauer": 1247.6444027423859,
+    "ersteller_verkauft": false,
+    "kaeufer": 693,
+    "mint": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+    "name": "Qauntum Doge",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QDOGE",
+    "t": 1796872788.1378515
+   },
+   {
+    "dauer": 371.218049287796,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "B2mPzCw4a6gYzmHWxCbNxmZDBcokpv15XeYdgj6Xpump",
+    "name": "SATINU",
+    "sol": 0.16897710599999965,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1796872855.5116808
+   },
+   {
+    "dauer": 1637.8436450958252,
+    "ersteller_verkauft": true,
+    "kaeufer": 149,
+    "mint": "35okTutEFZt1wRTqcjAhb9LR3UEhP1emSXdF355Ypump",
+    "name": "FIGHT",
+    "sol": 22.528660765,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796872884.124935
+   },
+   {
+    "dauer": 341.47278690338135,
+    "ersteller_verkauft": false,
+    "kaeufer": 111,
+    "mint": "AQLSUuMdsvrRpRYPsGZrtwaAvi3P3m5T2PUWtNygpump",
+    "name": "HWELLA",
+    "sol": 85.00535947300008,
+    "spaet": false,
+    "symbol": "HWELLA",
+    "t": 1796872954.0014403
    }
   ],
-  "uebersicht": 1796869341.1678665
+  "uebersicht": 1796873039.3788588
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
