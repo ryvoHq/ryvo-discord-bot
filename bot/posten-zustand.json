@@ -830,25 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4471,
+ "laeufe": 4472,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796903549.8679411,
-   1796904212.4269283
+   1796904212.4269283,
+   1796906954.6817217
   ],
   "stunde": [
-   {
-    "dauer": 1553.275265455246,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "5z5eFHn6SyNCPPHBPRDjcc2SSF68tWiS2fAqrTSupump",
-    "name": "Suits",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796903306.7867439
-   },
    {
     "dauer": 2561.028259754181,
     "ersteller_verkauft": true,
@@ -978,6 +968,33 @@
     "mint": "AaDgm6NjN8fgbFnc7kPEHhYzEtRz6i3qY6qH3TQdsqUj",
     "spaet": true,
     "t": 1796906605.8634458
+   },
+   {
+    "dauer": 13.50865650177002,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "BUDvxXMKSHEyBNNfEVU5hu9HuAyoKDsbk88uQ6udpump",
+    "name": "Gigolo",
+    "sol": 17.773696724,
+    "spaet": false,
+    "symbol": "$Gigolo",
+    "t": 1796906777.3226242
+   },
+   {
+    "mint": "6vmi7ky4GDkTCR21xX2UdER9GsCn56jSkbxWgr3Dpump",
+    "spaet": true,
+    "t": 1796906817.5750852
+   },
+   {
+    "dauer": 237.41513776779175,
+    "ersteller_verkauft": true,
+    "kaeufer": 270,
+    "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+    "name": "Free the Grinch",
+    "sol": 70.5269068009999,
+    "spaet": false,
+    "symbol": "FREEGRINCH",
+    "t": 1796906915.8312526
    }
   ],
   "uebersicht": 1796903250.3039365
