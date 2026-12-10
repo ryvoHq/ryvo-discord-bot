@@ -800,10 +800,10 @@
  "indizes_tag": "2026-12-09",
  "krypto_tag": "2026-12-09",
  "lab_log_tag": "2026-12-09",
- "lab_scan": "2026-12-09",
+ "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4307,
+ "laeufe": 4308,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,22 +812,6 @@
    1796860800.4044807
   ],
   "stunde": [
-   {
-    "dauer": 72.3757746219635,
-    "ersteller_verkauft": true,
-    "kaeufer": 353,
-    "mint": "J468Vk8YqseyESyqszRzDJr1QeJyk1J9hjkky5ksfoek",
-    "name": "Vyro",
-    "sol": 87.06551658100003,
-    "spaet": false,
-    "symbol": "Vyro",
-    "t": 1796857717.828612
-   },
-   {
-    "mint": "3DYQkYBJbyEVziKPdp3PBwLPbaBDby4Ps3V6zJbepump",
-    "spaet": true,
-    "t": 1796857838.2782176
-   },
    {
     "dauer": 35.33957552909851,
     "ersteller_verkauft": false,
@@ -1012,6 +996,37 @@
     "mint": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
     "spaet": true,
     "t": 1796861042.8269837
+   },
+   {
+    "mint": "2M2RDWb4CAYxZSfDEzKqAF4hCNQirKQn7HmqoPugpump",
+    "spaet": true,
+    "t": 1796861262.976156
+   },
+   {
+    "mint": "GKhrjFBptEAv6NhyqHsV1jY1McB54wKYwrq4QP92pump",
+    "spaet": true,
+    "t": 1796861289.2418852
+   },
+   {
+    "dauer": 206.06759071350098,
+    "ersteller_verkauft": false,
+    "kaeufer": 135,
+    "mint": "AvHtgqPwb5fpWxvR7PRqRKhtqs4vVzjsha3dpt3ppump",
+    "name": "FIGHT",
+    "sol": 82.33851635400002,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1796861306.8215861
+   },
+   {
+    "mint": "CM7w9rqCuAmcFuXGJBaAgZuwxVaWhjB6LHTSLx46pump",
+    "spaet": true,
+    "t": 1796861307.9421864
+   },
+   {
+    "mint": "EG2s3D8sr4TWoYVJjbSexxTLxWqBJRww1iFdR4xapump",
+    "spaet": true,
+    "t": 1796861443.7274632
    }
   ],
   "uebersicht": 1796857437.062658
