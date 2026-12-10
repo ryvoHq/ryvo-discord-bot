@@ -830,48 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4527,
+ "laeufe": 4528,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796918816.109598,
    1796919781.0638082,
    1796920681.2365677,
    1796921581.1702306
   ],
   "stunde": [
-   {
-    "dauer": 1350.6070601940155,
-    "ersteller_verkauft": false,
-    "kaeufer": 685,
-    "mint": "EUVe6amNF8WTLLy5mtDa8ShGky7p6mMCFxxf2iV7pump",
-    "name": "The Nestlé Heist",
-    "sol": 84.00295106200002,
-    "spaet": false,
-    "symbol": "Nestlé",
-    "t": 1796918650.5727284
-   },
-   {
-    "mint": "MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump",
-    "spaet": true,
-    "t": 1796918732.2763047
-   },
-   {
-    "dauer": 120.37259292602539,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump",
-    "name": "Haaland Hair",
-    "sol": 0.3194404920000002,
-    "spaet": false,
-    "symbol": "HALH",
-    "t": 1796918736.5004807
-   },
-   {
-    "mint": "E2jM2aU7XX5ELQA6S7kS81zTM35R4wUtDGFNpcmqpump",
-    "spaet": true,
-    "t": 1796918768.6370478
-   },
    {
     "mint": "95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw",
     "spaet": true,
@@ -1086,6 +1053,17 @@
     "mint": "6L7VfE42D5w229LLhcCdK7Scw2yQZA2NVszgqP1Mpump",
     "spaet": true,
     "t": 1796922223.170938
+   },
+   {
+    "dauer": 0.0007464885711669922,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1796922467.9075553
    }
   ],
   "uebersicht": 1796918516.0695245
