@@ -830,32 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4491,
+ "laeufe": 4492,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796909054.464915,
    1796909654.8938963,
    1796909654.8938963,
    1796910596.8220356
   ],
   "stunde": [
-   {
-    "dauer": 1841.4903848171234,
-    "ersteller_verkauft": false,
-    "kaeufer": 857,
-    "mint": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
-    "name": "0xTraction",
-    "sol": 82.76141991899979,
-    "spaet": false,
-    "symbol": "0xTraction",
-    "t": 1796908953.561714
-   },
-   {
-    "mint": "CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump",
-    "spaet": true,
-    "t": 1796909079.4877791
-   },
    {
     "dauer": 55.33817219734192,
     "ersteller_verkauft": false,
@@ -1094,6 +1077,55 @@
     "spaet": false,
     "symbol": "SUPERBOWL",
     "t": 1796912342.0065618
+   },
+   {
+    "dauer": 159.45184516906738,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "8bRYqutRYqMPLwneeCRdqnmnDHi42mStxVKfp4Z9pump",
+    "name": "ONEVIDIA",
+    "sol": 0.10440182700000016,
+    "spaet": false,
+    "symbol": "ONE",
+    "t": 1796912444.5121324
+   },
+   {
+    "dauer": 89.41972208023071,
+    "ersteller_verkauft": true,
+    "kaeufer": 198,
+    "mint": "26TLViHePAYSQTdAFr63YKL89j2u7uyCHu9coruzpump",
+    "name": "SOLSEC",
+    "sol": 84.30061014100005,
+    "spaet": false,
+    "symbol": "SOLSEC",
+    "t": 1796912476.194341
+   },
+   {
+    "dauer": 64.55321288108826,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "EoBWi8VJ3QJJrYH77mRoF4UVcg1ZgAMwxQaaKK7bpump",
+    "name": "Threesome trenches",
+    "sol": 25.659160170000003,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796912551.3708293
+   },
+   {
+    "dauer": 28.330016374588013,
+    "ersteller_verkauft": false,
+    "kaeufer": 110,
+    "mint": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+    "name": "Atomic Debt",
+    "sol": 85.289637088,
+    "spaet": false,
+    "symbol": "AtomDebt",
+    "t": 1796912644.532108
+   },
+   {
+    "mint": "Fmg4q6NMNpM6PKvHJs7PHEnZ9Fyn83QMbQFd4eVJNJXc",
+    "spaet": true,
+    "t": 1796912663.3799846
    }
   ],
   "uebersicht": 1796911196.734919
