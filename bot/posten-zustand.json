@@ -830,30 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4549,
+ "laeufe": 4550,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796926775.1396058,
-   1796927674.9788094
+   1796927674.9788094,
+   1796928628.0390375
   ],
   "stunde": [
-   {
-    "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
-    "spaet": true,
-    "t": 1796924812.502268
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
-    "name": "Bitcoin Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1796925021.274407
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1025,6 +1010,28 @@
     "mint": "DVzFwjZxFJaPia7WCbXZ3boivAqrHwURECsfXwzWpump",
     "spaet": true,
     "t": 1796928116.3443549
+   },
+   {
+    "dauer": 65.61482763290405,
+    "ersteller_verkauft": true,
+    "kaeufer": 216,
+    "mint": "6G3ZEVzLqW75s7bUnpNFdCo9CKMUcgsLpRio2EuVpump",
+    "name": "METAKID",
+    "sol": 85.00535979300012,
+    "spaet": false,
+    "symbol": "METAKID",
+    "t": 1796928353.2688308
+   },
+   {
+    "dauer": 437.74234533309937,
+    "ersteller_verkauft": false,
+    "kaeufer": 485,
+    "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump",
+    "name": "trust me bro",
+    "sol": 86.32657423899983,
+    "spaet": false,
+    "symbol": "trust",
+    "t": 1796928497.7713108
    }
   ],
   "uebersicht": 1796926775.1396058
