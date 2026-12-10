@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4504,
+ "laeufe": 4505,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,50 +838,6 @@
    1796915150.066954
   ],
   "stunde": [
-   {
-    "dauer": 1617.7532272338867,
-    "ersteller_verkauft": false,
-    "kaeufer": 697,
-    "mint": "7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump",
-    "name": "Jeff",
-    "sol": 88.2208206249998,
-    "spaet": false,
-    "symbol": "Jeff",
-    "t": 1796912245.2294784
-   },
-   {
-    "dauer": 170.633713722229,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "Aew62u5WFJb1ctxeHcqwfseGGqnia15uMjSvJ1rgpump",
-    "name": "SUPERBOWL 61",
-    "sol": 85.00535910600006,
-    "spaet": false,
-    "symbol": "SUPERBOWL",
-    "t": 1796912342.0065618
-   },
-   {
-    "dauer": 159.45184516906738,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "8bRYqutRYqMPLwneeCRdqnmnDHi42mStxVKfp4Z9pump",
-    "name": "ONEVIDIA",
-    "sol": 0.10440182700000016,
-    "spaet": false,
-    "symbol": "ONE",
-    "t": 1796912444.5121324
-   },
-   {
-    "dauer": 89.41972208023071,
-    "ersteller_verkauft": true,
-    "kaeufer": 198,
-    "mint": "26TLViHePAYSQTdAFr63YKL89j2u7uyCHu9coruzpump",
-    "name": "SOLSEC",
-    "sol": 84.30061014100005,
-    "spaet": false,
-    "symbol": "SOLSEC",
-    "t": 1796912476.194341
-   },
    {
     "dauer": 64.55321288108826,
     "ersteller_verkauft": true,
@@ -1241,6 +1197,11 @@
     "spaet": false,
     "symbol": "HANS",
     "t": 1796915668.2527883
+   },
+   {
+    "mint": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+    "spaet": true,
+    "t": 1796915940.8387
    }
   ],
   "uebersicht": 1796914846.3306043
