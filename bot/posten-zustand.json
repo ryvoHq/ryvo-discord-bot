@@ -830,42 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4608,
+ "laeufe": 4609,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796941500.939004,
    1796942101.958752,
-   1796943949.0931997
+   1796943949.0931997,
+   1796945148.0833218
   ],
   "stunde": [
-   {
-    "dauer": 618.4233860969543,
-    "ersteller_verkauft": false,
-    "kaeufer": 470,
-    "mint": "D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump",
-    "name": "hour.bid",
-    "sol": 88.03704704600001,
-    "spaet": false,
-    "symbol": "HOURBID",
-    "t": 1796941259.9079735
-   },
-   {
-    "mint": "6TC1UXjKzwmhzvdgBJdL87u87Wvsq5Qeg2rA6o7Hpump",
-    "spaet": true,
-    "t": 1796941340.3594394
-   },
-   {
-    "dauer": 99.65537643432617,
-    "ersteller_verkauft": true,
-    "kaeufer": 408,
-    "mint": "GFpXf5zsmttPZMZV7rAwdGSFZy8RaJ8C5qSaVcipump",
-    "name": "billy",
-    "sol": 71.46621077200001,
-    "spaet": false,
-    "symbol": "billy",
-    "t": 1796941481.9480603
-   },
    {
     "dauer": 166.0958218574524,
     "ersteller_verkauft": true,
@@ -1143,6 +1116,37 @@
     "mint": "4S99x14oBwc3u1zs1jheb5ov1osCzRzXMmzJLYBgpump",
     "spaet": true,
     "t": 1796944564.7072592
+   },
+   {
+    "mint": "KsQRbt69tXBNTTrtHs9FXNVtePdMkfg6i7ijgvfpump",
+    "spaet": true,
+    "t": 1796944859.3028882
+   },
+   {
+    "mint": "5BxjZnrxnCg7LUV7Qb9v8m3Jexc97bYwdtRJVYUJpump",
+    "spaet": true,
+    "t": 1796944861.206346
+   },
+   {
+    "mint": "7VRdgARmhEbnTYz91m2Zb9vWRBgQwKKXWbKDWAXUsKQh",
+    "spaet": true,
+    "t": 1796944942.8078682
+   },
+   {
+    "dauer": 592.6153330802917,
+    "ersteller_verkauft": false,
+    "kaeufer": 727,
+    "mint": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+    "name": "GWOAT",
+    "sol": 75.58733519999936,
+    "spaet": false,
+    "symbol": "GWOAT",
+    "t": 1796945000.6780694
+   },
+   {
+    "mint": "2A1HpuLtwfcUM5NJRLFz17J2xa1mxShDa6HPDtp3URSo",
+    "spaet": true,
+    "t": 1796945129.8765993
    }
   ],
   "uebersicht": 1796941800.950513
