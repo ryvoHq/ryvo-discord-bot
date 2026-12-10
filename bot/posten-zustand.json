@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4367,
+ "laeufe": 4368,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,11 +812,6 @@
    1796876729.425897
   ],
   "stunde": [
-   {
-    "mint": "H32GSqXu6qJkEQhE29qqeYa72G8DKykZBuXFXTsWHtGz",
-    "spaet": true,
-    "t": 1796874390.7064486
-   },
    {
     "dauer": 136.23616647720337,
     "ersteller_verkauft": true,
@@ -1137,6 +1132,17 @@
     "spaet": false,
     "symbol": "$ApeApe",
     "t": 1796877767.5769434
+   },
+   {
+    "dauer": 628.531576871872,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "FZgVJxSyZMU8xJKpn4qUByY89ZtEBDrvGsYjMYF9pump",
+    "name": "Screaming Vandal",
+    "sol": -0.32818497399999935,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1796878196.9710717
    }
   ],
   "uebersicht": 1796877329.653881
