@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4365,
+ "laeufe": 4366,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,11 +812,6 @@
    1796876729.425897
   ],
   "stunde": [
-   {
-    "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
-    "spaet": true,
-    "t": 1796873750.99784
-   },
    {
     "dauer": 939.8408355712891,
     "ersteller_verkauft": true,
@@ -1103,6 +1098,50 @@
     "spaet": false,
     "symbol": "Dump",
     "t": 1796877224.6732519
+   },
+   {
+    "dauer": 206.41088151931763,
+    "ersteller_verkauft": false,
+    "kaeufer": 99,
+    "mint": "7X2YDoSDxnwYnuxg3FX36hf6HA7BniGCJ7afCnn5pump",
+    "name": "Mousley",
+    "sol": 85.33928126499997,
+    "spaet": false,
+    "symbol": "Mousley",
+    "t": 1796877378.781919
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump",
+    "name": "Hearing Rumors",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "RUMORS",
+    "t": 1796877447.108642
+   },
+   {
+    "dauer": 0.051802635192871094,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump",
+    "name": "Post-Quantum Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PEQE",
+    "t": 1796877599.442423
+   },
+   {
+    "dauer": 30.819188117980957,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "C2UfHhX27updLjNkANJGGazCyzwCyLE4GEon6EaYpump",
+    "name": "Dress Princess Diana",
+    "sol": 21.081789473,
+    "spaet": false,
+    "symbol": "Dress",
+    "t": 1796877615.1857207
    }
   ],
   "uebersicht": 1796877329.653881
