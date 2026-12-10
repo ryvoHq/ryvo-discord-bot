@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4589,
+ "laeufe": 4590,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,28 +838,6 @@
    1796939328.7786052
   ],
   "stunde": [
-   {
-    "dauer": 172.00241374969482,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "7R6jQJZdJdidHbmYnkXaqtmCcwTZXLfw3op2FFnbpump",
-    "name": "cherry",
-    "sol": 0.1444628920000004,
-    "spaet": false,
-    "symbol": "$cherry",
-    "t": 1796936136.9531267
-   },
-   {
-    "dauer": 71.48583722114563,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "3N7keLS8xgStDmy7KkUQJN1Ptg9iq8nVv8QGcbFfpump",
-    "name": "beefcoin",
-    "sol": 6.782418981999999,
-    "spaet": false,
-    "symbol": "beefy",
-    "t": 1796936286.8895068
-   },
    {
     "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
     "spaet": true,
@@ -1184,6 +1162,44 @@
     "spaet": false,
     "symbol": "$GOAT",
     "t": 1796939619.8056848
+   },
+   {
+    "dauer": 481.88067626953125,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "ByvZ2CaMcdFDi1SttHP6zoeRsEVhebDzu32m7MSUpump",
+    "name": "Rabbit",
+    "sol": 0.10464641200000023,
+    "spaet": false,
+    "symbol": "rabbit",
+    "t": 1796939774.8491216
+   },
+   {
+    "mint": "AW9tx9b8rMWtuwCAnJmkXvqQXNd8e4scYzMLKmx14DWy",
+    "spaet": true,
+    "t": 1796939887.676651
+   },
+   {
+    "dauer": 136.58176231384277,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+    "name": "cryptoshekel",
+    "sol": 83.64125900799998,
+    "spaet": false,
+    "symbol": "cryptoshekel",
+    "t": 1796939890.6032934
+   },
+   {
+    "dauer": 253.91089725494385,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "6ppFqseTcw7496oC1myX9JAKDPVbxrThJLMEhATipump",
+    "name": "buzz cut",
+    "sol": 0.8775947500000004,
+    "spaet": false,
+    "symbol": "buzz",
+    "t": 1796939927.0253882
    }
   ],
   "uebersicht": 1796938128.9266272
