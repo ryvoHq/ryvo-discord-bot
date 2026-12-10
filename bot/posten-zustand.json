@@ -830,49 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4530,
+ "laeufe": 4531,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796919781.0638082,
    1796920681.2365677,
    1796921581.1702306,
    1796923127.8140745
   ],
   "stunde": [
-   {
-    "dauer": 377.63852071762085,
-    "ersteller_verkauft": false,
-    "kaeufer": 576,
-    "mint": "CPGhhTrBisGxv7eQbn1LLBx7kqfWaD5uGb3tcQ4Mzf8W",
-    "name": "Meme of the Year",
-    "sol": 85.24230776099986,
-    "spaet": false,
-    "symbol": "Inu",
-    "t": 1796919612.9118214
-   },
-   {
-    "dauer": 125.13104057312012,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "BvPa8g93JJpsQyfzCSffAjqYW5LzUjoKne9CL1S5acUp",
-    "name": "Dream of Elon",
-    "sol": 0.25151730400000005,
-    "spaet": false,
-    "symbol": "DREAM",
-    "t": 1796919810.702314
-   },
-   {
-    "dauer": 635.6465427875519,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "BBAR4fX2yfUvvaNRtBDCUSbha2BfgngSMmVGuTuFpump",
-    "name": "QPILLY",
-    "sol": -0.15167251300000056,
-    "spaet": false,
-    "symbol": "QPILLY",
-    "t": 1796919814.9138048
-   },
    {
     "dauer": 155.0824851989746,
     "ersteller_verkauft": false,
@@ -1119,6 +1085,22 @@
     "mint": "9gQSAG4y44LB7XBRmstFg1ZrW9omqr4nVmrSwTjRV5L2",
     "spaet": true,
     "t": 1796923097.050918
+   },
+   {
+    "mint": "CqCG8rAg3NsZLFYcN3VPGWEvUFVB7Kp3ha64XAyxpump",
+    "spaet": true,
+    "t": 1796923173.7387233
+   },
+   {
+    "dauer": 9.637744903564453,
+    "ersteller_verkauft": false,
+    "kaeufer": 90,
+    "mint": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump",
+    "name": "Pumpchan",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PUMPCHAN",
+    "t": 1796923353.2413979
    }
   ],
   "uebersicht": 1796923127.8140745
