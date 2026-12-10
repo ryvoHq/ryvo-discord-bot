@@ -803,24 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4321,
+ "laeufe": 4322,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 136.12621998786926,
-    "ersteller_verkauft": false,
-    "kaeufer": 474,
-    "mint": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
-    "name": "Satoeshi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Satoeshi",
-    "t": 1796861499.8395858
-   },
    {
     "dauer": 363.94520330429077,
     "ersteller_verkauft": true,
@@ -1073,6 +1062,17 @@
     "mint": "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump",
     "spaet": true,
     "t": 1796865059.2305248
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MyvmyMijnEZMaUF4K8dbu34LWuHBPPQhv67W11Apump",
+    "name": "MoveMint",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MINT",
+    "t": 1796865366.5575392
    }
   ],
   "uebersicht": 1796862053.316854
@@ -1098,7 +1098,7 @@
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796843472.3788996,
   "xyz:NVDA": 1796864196.5211928,
-  "xyz:SILVER": 1796843172.2543104,
+  "xyz:SILVER": 1796865397.4132535,
   "xyz:TSLA": 1796740417.138499,
   "xyz:XYZ100": 1795791003.9843273
  },
