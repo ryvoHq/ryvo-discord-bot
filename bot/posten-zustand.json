@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4339,
+ "laeufe": 4340,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,66 +811,6 @@
    1796869041.29751
   ],
   "stunde": [
-   {
-    "mint": "9gdwjvgU92aR1j5CvMCNePErTFXAe9VoqcptfFLVpump",
-    "spaet": true,
-    "t": 1796866486.7627738
-   },
-   {
-    "dauer": 20.5497727394104,
-    "ersteller_verkauft": false,
-    "kaeufer": 168,
-    "mint": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
-    "name": "krakla",
-    "sol": 84.39623049500004,
-    "spaet": false,
-    "symbol": "krakla",
-    "t": 1796866575.4465137
-   },
-   {
-    "dauer": 796.8220160007477,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "HRcVByoBMVBqD9QwNoy4cAQGcntSWhSecrZvc6Ripump",
-    "name": "mayhem time",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "$12345",
-    "t": 1796866590.2636697
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HbFz9wBbcxzToVUbGzyNFQ4Wyc3ge6hebSHTewQxpump",
-    "name": "GORF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GORF",
-    "t": 1796866610.7733216
-   },
-   {
-    "dauer": 682.5668747425079,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "Ho9WUB1Jz6s1VsL6RMa5ce2tfUYUNM63fcVE1cWnpump",
-    "name": "Savage Piranha",
-    "sol": 0.27046712800000006,
-    "spaet": false,
-    "symbol": "SAVPIR",
-    "t": 1796866613.7738502
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "XMskqPrbeMvLXtDLZBEgSHCbnprFnrebQgotNEwpump",
-    "name": "ABR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1796866703.2439573
-   },
    {
     "dauer": 584.5154538154602,
     "ersteller_verkauft": false,
@@ -1108,6 +1048,11 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1796869866.7201402
+   },
+   {
+    "mint": "5mpUanRkqBqQbRFfR7TJP6VkCt21Mvh2kzSEkB8Xpump",
+    "spaet": true,
+    "t": 1796870093.3584602
    }
   ],
   "uebersicht": 1796869341.1678665
