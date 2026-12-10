@@ -830,58 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4597,
+ "laeufe": 4598,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796938728.9362824,
    1796939328.7786052,
-   1796941500.939004
+   1796941500.939004,
+   1796942101.958752
   ],
   "stunde": [
-   {
-    "mint": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
-    "spaet": true,
-    "t": 1796938212.629254
-   },
-   {
-    "dauer": 25.791324138641357,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "2jmLZdDwHZN8kXDXVYtMoLYwc4EEQyA8j9HFsKLqpump",
-    "name": "MoonChacha",
-    "sol": 24.214341462,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1796938274.4834547
-   },
-   {
-    "mint": "7PYSXgHJPhwgntftp8RUhBU3jcf36dKnr2G5EjNMpump",
-    "spaet": true,
-    "t": 1796938299.9997122
-   },
-   {
-    "dauer": 204.42587208747864,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "Doxjpfv9CPYiVsJL28H9Rof5Ean2ffoAbGJRmHdupump",
-    "name": "claudia 2.0",
-    "sol": 0.7138881819999995,
-    "spaet": false,
-    "symbol": "NOVA",
-    "t": 1796938407.42295
-   },
-   {
-    "dauer": 55.33487582206726,
-    "ersteller_verkauft": false,
-    "kaeufer": 248,
-    "mint": "7c56NK51LEHC3XC7GBDLDsn1z7nx5NFtmxLVz93Jpump",
-    "name": "Apollocoin",
-    "sol": 77.05562398299986,
-    "spaet": false,
-    "symbol": "APOLLO",
-    "t": 1796938428.5305338
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1192,6 +1150,44 @@
     "spaet": false,
     "symbol": "billy",
     "t": 1796941481.9480603
+   },
+   {
+    "dauer": 166.0958218574524,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "C1yqALMSST98R3Cs99n7eppoVGBePAYMe1zdXQ1Rpump",
+    "name": "Satoshi Coin",
+    "sol": 0.586567081,
+    "spaet": false,
+    "symbol": "SatoshiCo",
+    "t": 1796941818.927555
+   },
+   {
+    "dauer": 251.36710715293884,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "EmQeWd17RxycQLJkpMfkkUDcNNyEVRS1StfpYudEpump",
+    "name": "$CHIMPSHOT",
+    "sol": 0.18460725999999997,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1796941886.2988431
+   },
+   {
+    "dauer": 724.0201122760773,
+    "ersteller_verkauft": false,
+    "kaeufer": 557,
+    "mint": "CYnsBxn3dCL7VhmnjtibvkQsha4uQ3T1Mt2QKHNkpump",
+    "name": "minecat",
+    "sol": 79.43587907500014,
+    "spaet": false,
+    "symbol": "minecat",
+    "t": 1796941988.8767514
+   },
+   {
+    "mint": "EN6sMRzpAPTnQXu3qEqRtini3GCnbuBi5xkXbzytpump",
+    "spaet": true,
+    "t": 1796942092.6745608
    }
   ],
   "uebersicht": 1796941800.950513
