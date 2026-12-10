@@ -830,79 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4552,
+ "laeufe": 4553,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796926775.1396058,
    1796927674.9788094,
-   1796928628.0390375
+   1796928628.0390375,
+   1796929527.920567
   ],
   "stunde": [
-   {
-    "mint": "8ki1fsyKaYMJ3Jw7XeRQEpqJjssdGJ6u1Ce3WhiLi8ar",
-    "spaet": true,
-    "t": 1796925638.5596533
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump",
-    "name": "Post-Quantum Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796925752.1270034
-   },
-   {
-    "mint": "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump",
-    "spaet": true,
-    "t": 1796925767.025144
-   },
-   {
-    "dauer": 260.7341802120209,
-    "ersteller_verkauft": true,
-    "kaeufer": 170,
-    "mint": "5LwD6KXyU1bwE2iejoBexYN1YLRmQscJK5vEZq4Bpump",
-    "name": "You only have to get rich once",
-    "sol": 85.06278992100007,
-    "spaet": false,
-    "symbol": "1",
-    "t": 1796925824.1888525
-   },
-   {
-    "dauer": 9.06997537612915,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "EPUcfyc69aiYvSjnr5saEebPNpSBnHHPHZUDRCt6pump",
-    "name": "Critical Nigga Theory",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CRITICAL",
-    "t": 1796925832.7583997
-   },
-   {
-    "dauer": 9.138783931732178,
-    "ersteller_verkauft": false,
-    "kaeufer": 42,
-    "mint": "A24Mr3TMNm8Dsv86rRauGwvLTWSnfoanxPK6eneHpump",
-    "name": "Critical Nigga Theory",
-    "sol": 42.732257204999996,
-    "spaet": false,
-    "symbol": "CNT",
-    "t": 1796925841.7207847
-   },
-   {
-    "mint": "D6Zyw9nbZTxkEMb6Poi5Qe6ZKcc51sjHaLHmjycmpump",
-    "spaet": true,
-    "t": 1796925842.5859597
-   },
-   {
-    "mint": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
-    "spaet": true,
-    "t": 1796925865.6490037
-   },
    {
     "dauer": 21.509749174118042,
     "ersteller_verkauft": false,
@@ -1004,6 +941,72 @@
     "mint": "24C2WQU9xHpS4b1ryCEUZ2fRQgCRzA7pVyi2nxQ5pump",
     "spaet": true,
     "t": 1796928909.2053983
+   },
+   {
+    "dauer": 95.35877799987793,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HYF6cey2sd9S4SQS3owr3pY91VWs5j8qaEhZjN4mpump",
+    "name": "falling guy",
+    "sol": 0.612969831,
+    "spaet": false,
+    "symbol": "fg",
+    "t": 1796929332.289466
+   },
+   {
+    "dauer": 36.23601007461548,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7PintJsxRX3awfnqeqhEhFkuJi72DTwpzFpXX78kpump",
+    "name": "Bandit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1796929338.148477
+   },
+   {
+    "dauer": 599.4771068096161,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "HBEd1URbukUqNE7s4vfHKvxDm4CRikHLRU6FBE4Hpump",
+    "name": "fomo",
+    "sol": 85.00535915499995,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796929383.7336164
+   },
+   {
+    "dauer": 147.0999526977539,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "AELFonUqqAB5RMZwwa3xmnh6A7XgDMMge3rNWVP1pump",
+    "name": "cherry",
+    "sol": 0.4940672210000004,
+    "spaet": false,
+    "symbol": "$cherry",
+    "t": 1796929409.89475
+   },
+   {
+    "dauer": 49.34555244445801,
+    "ersteller_verkauft": false,
+    "kaeufer": 78,
+    "mint": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+    "name": "Basko Finance",
+    "sol": 85.00535915299993,
+    "spaet": false,
+    "symbol": "BASKO",
+    "t": 1796929419.8163176
+   },
+   {
+    "dauer": 992.2178678512573,
+    "ersteller_verkauft": true,
+    "kaeufer": 320,
+    "mint": "HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump",
+    "name": "Open Free Map",
+    "sol": 80.09714141299995,
+    "spaet": false,
+    "symbol": "FREEMAP",
+    "t": 1796929455.6806352
    }
   ],
   "uebersicht": 1796926775.1396058
