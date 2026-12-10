@@ -830,23 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4418,
+ "laeufe": 4419,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796891321.5687556
+   1796891321.5687556,
+   1796892272.9122176
   ],
   "stunde": [
-   {
-    "mint": "2tST7rr4Hx2DXokwZtEga8ZoPEorVQQsEkRKUAtrpump",
-    "spaet": true,
-    "t": 1796888566.050085
-   },
-   {
-    "mint": "HXnhnzM7S9CBt4xunLACWFdVJ2FtpgWvhLxgXtYfpump",
-    "spaet": true,
-    "t": 1796888651.9113755
-   },
    {
     "mint": "3Z8nhLY4QEChvVf2oqv6ahPaFhVJVMPj6WyPtJpDpump",
     "spaet": true,
@@ -1050,9 +1041,42 @@
     "mint": "Gu3G5pMEXrzjzyUQ24fZcWky8JoGg9efNJPjzpJ2pump",
     "spaet": true,
     "t": 1796891733.4891086
+   },
+   {
+    "dauer": 170.90405702590942,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7ocdJSU5zd6b61BhoNSqrgmh8H7DYiNRCznmkpoWpump",
+    "name": "Pump to million daddy",
+    "sol": 0.3247461629999991,
+    "spaet": false,
+    "symbol": "HeLn",
+    "t": 1796892037.0416121
+   },
+   {
+    "dauer": 42.401955366134644,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump",
+    "name": "Israeli Civil War",
+    "sol": 85.00535908200003,
+    "spaet": false,
+    "symbol": "מלחמה",
+    "t": 1796892155.5002341
+   },
+   {
+    "dauer": 491.3225111961365,
+    "ersteller_verkauft": false,
+    "kaeufer": 523,
+    "mint": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump",
+    "name": "Debtdog",
+    "sol": 86.9738963859997,
+    "spaet": false,
+    "symbol": "DEBTDOG",
+    "t": 1796892216.7908897
    }
   ],
-  "uebersicht": 1796888276.4737024
+  "uebersicht": 1796892272.9122176
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
