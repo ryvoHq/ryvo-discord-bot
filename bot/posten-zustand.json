@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4538,
+ "laeufe": 4539,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,33 +838,6 @@
    1796924027.7320082
   ],
   "stunde": [
-   {
-    "dauer": 226.13594126701355,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "BN7XmeQwFVoe9yqgeJRSoAQLiv7va5Ni3kxCcF52pump",
-    "name": "Solana Queen",
-    "sol": 0.6758391159999994,
-    "spaet": false,
-    "symbol": "SOLQUEEN",
-    "t": 1796921709.047311
-   },
-   {
-    "dauer": 359.1700336933136,
-    "ersteller_verkauft": false,
-    "kaeufer": 170,
-    "mint": "8g2vMEqArV1FCjurJkcG6jMSKHAQm8QsuonxEN9kpump",
-    "name": "Quantum Pepe",
-    "sol": 84.04263503000008,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796921738.4198313
-   },
-   {
-    "mint": "ATW3yh9si383scZCxP2vhCHqAsP4QHej5VktcNXisSbf",
-    "spaet": true,
-    "t": 1796921974.6668868
-   },
    {
     "mint": "CP2R5oQSf2YLPCUHbTJGGkv18dkQWY7N2Bt9uXVu1AQn",
     "spaet": true,
@@ -1128,6 +1101,17 @@
     "spaet": false,
     "symbol": "CHAROC",
     "t": 1796925255.8133814
+   },
+   {
+    "dauer": 119.39958477020264,
+    "ersteller_verkauft": true,
+    "kaeufer": 399,
+    "mint": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+    "name": "ChatGPT",
+    "sol": 77.94271665299995,
+    "spaet": false,
+    "symbol": "CHATGPT",
+    "t": 1796925546.154646
    }
   ],
   "uebersicht": 1796923127.8140745
