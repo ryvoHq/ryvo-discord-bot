@@ -830,27 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4456,
+ "laeufe": 4457,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796899293.7643886,
    1796900493.577689,
    1796902050.0878077,
    1796902350.2152674
   ],
   "stunde": [
-   {
-    "dauer": 237.4251847267151,
-    "ersteller_verkauft": true,
-    "kaeufer": 530,
-    "mint": "CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump",
-    "name": "moots chat",
-    "sol": 83.6408687769998,
-    "spaet": false,
-    "symbol": "moots",
-    "t": 1796899204.2219908
-   },
    {
     "dauer": 130.23506212234497,
     "ersteller_verkauft": false,
@@ -1041,6 +1029,28 @@
     "spaet": false,
     "symbol": "Kumar",
     "t": 1796902419.8354821
+   },
+   {
+    "dauer": 265.29399514198303,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "yD5xQkvWtYitHKVFZS8gjmBoQNCTjQDsVST6dkmpump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.005359151,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796902738.4906292
+   },
+   {
+    "dauer": 182.1296010017395,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "Ab1PgW1ArqCPu2eg4jSdsFsgwH5EJrEoAJhsnAtvpump",
+    "name": "Suits",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796902761.2449894
    }
   ],
   "uebersicht": 1796899593.680191
