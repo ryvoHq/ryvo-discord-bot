@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4535,
+ "laeufe": 4536,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,11 +839,6 @@
    1796924027.7320082
   ],
   "stunde": [
-   {
-    "mint": "34TcFCc1u5k82ArkSToUTypWUe4DvqHKM1EsCXdypump",
-    "spaet": true,
-    "t": 1796921161.331789
-   },
    {
     "dauer": 624.30917096138,
     "ersteller_verkauft": true,
@@ -1112,6 +1107,22 @@
     "spaet": false,
     "symbol": "PUMPCHAN",
     "t": 1796924603.032349
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4wNZSTgccC7hgMMZAqgFYELZC2DQv8TkVMCqhy11pump",
+    "name": "Post-Quantum Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1796924628.7051873
+   },
+   {
+    "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
+    "spaet": true,
+    "t": 1796924812.502268
    }
   ],
   "uebersicht": 1796923127.8140745
