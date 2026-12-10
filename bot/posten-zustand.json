@@ -803,45 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4392,
+ "laeufe": 4393,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796883425.3919406
+   1796883425.3919406,
+   1796885225.7293036
   ],
   "stunde": [
-   {
-    "dauer": 92.32109522819519,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "9vLACrUMNzcQ3REcbsL6Wb3YJ9JCAWr4EfGjs8kfpump",
-    "name": "speedrun",
-    "sol": 0.18683562800000003,
-    "spaet": false,
-    "symbol": "speedrun",
-    "t": 1796881407.3962317
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2BrESBScrGgefRfCbSJMRTgmYELerkpC2Mmi988Vpump",
-    "name": "UBF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796881409.6490774
-   },
-   {
-    "mint": "2dfomSVqEQD1prvbJ4AZqmKVtzVtamUuSFQWjsyWpump",
-    "spaet": true,
-    "t": 1796881506.5811625
-   },
-   {
-    "mint": "CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump",
-    "spaet": true,
-    "t": 1796881606.5357232
-   },
    {
     "dauer": 195.1653504371643,
     "ersteller_verkauft": false,
@@ -1048,6 +1017,28 @@
     "spaet": false,
     "symbol": "P=NIS+QTM",
     "t": 1796884765.6829321
+   },
+   {
+    "dauer": 2769.5113179683685,
+    "ersteller_verkauft": true,
+    "kaeufer": 1048,
+    "mint": "7LKN7igaqf31sUyTvY7W4FanNpeJ5uwkpXomKv1xpump",
+    "name": "Tweet.app",
+    "sol": 88.74893009099961,
+    "spaet": false,
+    "symbol": "TWEET",
+    "t": 1796885109.1699514
+   },
+   {
+    "dauer": 2246.236492395401,
+    "ersteller_verkauft": true,
+    "kaeufer": 123,
+    "mint": "8E1vsvXvDUk9wXR3ZhtUood5YcujqgEiVtmJxay5pump",
+    "name": "QUBITRIFT",
+    "sol": 85.00535993300008,
+    "spaet": false,
+    "symbol": "QUBITRIFT",
+    "t": 1796885152.5485957
    }
   ],
   "uebersicht": 1796884625.5841844
