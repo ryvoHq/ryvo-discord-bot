@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4313,
+ "laeufe": 4314,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,39 +812,6 @@
    1796862053.316854
   ],
   "stunde": [
-   {
-    "dauer": 1092.2241311073303,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "DJbfP3f2K91Jg7ZWBZQUZvT3GPwYsxkMnYDLd8aPpump",
-    "name": "CAPITOL",
-    "sol": 2.0925542209999994,
-    "spaet": false,
-    "symbol": "CAPITOL",
-    "t": 1796859397.8549228
-   },
-   {
-    "dauer": 674.2753183841705,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "8VYzcNw8CbhhTDhDyYr6pBaedM8zYUwhkY71EgZhpump",
-    "name": "1ero",
-    "sol": 0.25610314700000003,
-    "spaet": false,
-    "symbol": "1ero",
-    "t": 1796859490.5378096
-   },
-   {
-    "dauer": 64.35830092430115,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "ByAK1q851duwFs83vSE3gx3bNvMrXSsU2YTieirUpump",
-    "name": "SATINU",
-    "sol": 6.802865712,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1796859508.7790751
-   },
    {
     "dauer": 349.40062284469604,
     "ersteller_verkauft": false,
@@ -1038,6 +1005,11 @@
     "spaet": false,
     "symbol": "m,n,lnl,n'lkn",
     "t": 1796862537.1569185
+   },
+   {
+    "mint": "2PZBP6K4jDEzeHNHx9iqqMwMdTh4Mj7Xc4yJef7fpump",
+    "spaet": true,
+    "t": 1796863035.3901672
    }
   ],
   "uebersicht": 1796862053.316854
