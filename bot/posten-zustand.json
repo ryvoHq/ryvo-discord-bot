@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4578,
+ "laeufe": 4579,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,28 +838,6 @@
    1796934753.6844852
   ],
   "stunde": [
-   {
-    "dauer": 200.7626440525055,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "J4g4SM2J8TH4JmdqkZqTWJVxHuEaoh18PuVJaaC7pump",
-    "name": "Christmas Competition Runner",
-    "sol": 0.0758864330000001,
-    "spaet": false,
-    "symbol": "CCR",
-    "t": 1796932994.2990067
-   },
-   {
-    "dauer": 275.5221543312073,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "4dNps8tRedmvUpmvTd9JtPszcSTKyDwAzB5G3wrppump",
-    "name": "67%",
-    "sol": 0.13960678199999996,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1796933240.474088
-   },
    {
     "dauer": 357.0430612564087,
     "ersteller_verkauft": false,
@@ -1139,6 +1117,49 @@
     "spaet": false,
     "symbol": "PRDX",
     "t": 1796936407.1473324
+   },
+   {
+    "mint": "BVjLVmejZCyYyZLMy6tjTq9vy2C8wWQfDjkPMVEmpump",
+    "spaet": true,
+    "t": 1796936614.7706823
+   },
+   {
+    "dauer": 1585.645755290985,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump",
+    "name": "TYSON",
+    "sol": 0.09462803900000022,
+    "spaet": false,
+    "symbol": "TYSON",
+    "t": 1796936699.341928
+   },
+   {
+    "dauer": 200.74563837051392,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "AS446xuTir94ZwnjGSKhXdomTisJzaMiTRrja6GVpump",
+    "name": "La Misery",
+    "sol": -0.011512004000000013,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1796936724.591456
+   },
+   {
+    "dauer": 133.490816116333,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8LdMzUZirdiGsWBckLLzGivgeqrqbHU7YS6xgDnLpump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.0483009859999999,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1796936772.2767284
+   },
+   {
+    "mint": "CXGtyC3rvKJCxC6wmXp76kHuKsseMg3TAEcHjQcNpump",
+    "spaet": true,
+    "t": 1796936846.7852058
    }
   ],
   "uebersicht": 1796934094.6780765
