@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4473,
+ "laeufe": 4474,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,22 +838,6 @@
    1796906954.6817217
   ],
   "stunde": [
-   {
-    "mint": "71VtLP2ZaMAGyaG68YtuxVv8NRXsoiME4S65Xv9hpump",
-    "spaet": true,
-    "t": 1796903827.390386
-   },
-   {
-    "dauer": 220.75557684898376,
-    "ersteller_verkauft": false,
-    "kaeufer": 195,
-    "mint": "3G19fDopF2bhZHH17yhgfbRfTsnvxf7eZfY2agnLpump",
-    "name": "Asian Lives Matter",
-    "sol": 85.00535943299991,
-    "spaet": false,
-    "symbol": "ALM",
-    "t": 1796903865.5034018
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -994,9 +978,31 @@
     "spaet": false,
     "symbol": "💸",
     "t": 1796907220.7223394
+   },
+   {
+    "dauer": 31.02218532562256,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "6zJisriMncdxTBwfci6Gy53SkhiiNRsMTSjFfG3jpump",
+    "name": "OTTERPRENEUR",
+    "sol": 20.240153072000002,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1796907507.424968
+   },
+   {
+    "dauer": 358.1292402744293,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "AKk2b9fNi2vA6KsK6eQbjeXa66yzTPkiG4KtStJDpump",
+    "name": "Democrats",
+    "sol": 0.3434373150000005,
+    "spaet": false,
+    "symbol": "Dem",
+    "t": 1796907511.964928
    }
   ],
-  "uebersicht": 1796903250.3039365
+  "uebersicht": 1796907554.8627589
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
