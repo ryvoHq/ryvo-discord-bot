@@ -803,40 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4331,
+ "laeufe": 4332,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796867540.485231
   ],
   "stunde": [
-   {
-    "dauer": 130.89057874679565,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "DRRusjB2mi4xQQfMPzAZRHFtTwqGCaQ7nw3FgQXgpump",
-    "name": "CollegeDebtCoin",
-    "sol": 0.8409309439999986,
-    "spaet": false,
-    "symbol": "DBT",
-    "t": 1796864329.1786811
-   },
-   {
-    "dauer": 91.16264653205872,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "FqtcH3oPCPj5rB12hzcQ6a7PnaurJ9Lm7fGJV6o4pump",
-    "name": "Feral Specter",
-    "sol": 1.6292332589999938,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1796864480.9008608
-   },
-   {
-    "mint": "HNt7z7BPZyCfMd8SV55ZgJfm56zexZLsCGJxZWBpump",
-    "spaet": true,
-    "t": 1796864482.9288461
-   },
    {
     "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
     "spaet": true,
@@ -1175,6 +1148,33 @@
     "spaet": false,
     "symbol": "BetOnBlak",
     "t": 1796867597.087008
+   },
+   {
+    "mint": "G6j5EMoRGwP5nXZn6N8mEQiQtAaaCooJJaih8gFgxEtH",
+    "spaet": true,
+    "t": 1796867953.0634432
+   },
+   {
+    "dauer": 84.78170776367188,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HPzQbgLCZH665TMyQmgBXdYiXchyrFazqM2hANeSpump",
+    "name": "OTTERPRENEUR",
+    "sol": 1.166119606,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1796868039.4713564
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kxKQqJSY3vi1iQ7ZeKb69MDBQ5fWRRpTpmQPuCUpump",
+    "name": "OP_CAT",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OPCAT",
+    "t": 1796868044.6264374
    }
   ],
   "uebersicht": 1796865694.786241
@@ -1234,8 +1234,8 @@
    "zeit": 1796835838.0345433
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796842800000,
-   "zeit": 1796846511.0056732
+   "t": 1796864400000,
+   "zeit": 1796868139.549822
   }
  },
  "status_nachricht": "1575110333385801839",
