@@ -830,35 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4587,
+ "laeufe": 4588,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796938728.9362824
+   1796938728.9362824,
+   1796939328.7786052
   ],
   "stunde": [
-   {
-    "dauer": 253.1347541809082,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "HeYUPPkFqFPbjZVpSdaATdDHk2Q9zfRbF9of7Zcapump",
-    "name": "PIT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PIT",
-    "t": 1796935537.9325268
-   },
-   {
-    "dauer": 384.15749740600586,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "3arYz7NRewnEM8aQXyoy5dxfaekcD9nCCG2oPnPZpump",
-    "name": "TYSON",
-    "sol": 0.11014209000000033,
-    "spaet": false,
-    "symbol": "TYSON",
-    "t": 1796935667.6528904
-   },
    {
     "dauer": 88.27739024162292,
     "ersteller_verkauft": false,
@@ -1173,6 +1152,27 @@
     "spaet": false,
     "symbol": "PANIK",
     "t": 1796938949.2099226
+   },
+   {
+    "dauer": 970.8349161148071,
+    "ersteller_verkauft": true,
+    "kaeufer": 690,
+    "mint": "AkRPVSyxxduU3tJogs8TmGL4duLgntojcc4EriLKpump",
+    "name": "Owed",
+    "sol": 72.89322171299956,
+    "spaet": false,
+    "symbol": "Owed",
+    "t": 1796939202.1942031
+   },
+   {
+    "mint": "2is2SMALEV2qn9MC7U3P3SyuJ3L5aFDjr3Dj35mkpump",
+    "spaet": true,
+    "t": 1796939228.128335
+   },
+   {
+    "mint": "CkGTkEftHauco3S4RYUi7BienMBz1pg81yqy1zFDpump",
+    "spaet": true,
+    "t": 1796939281.6242876
    }
   ],
   "uebersicht": 1796938128.9266272
