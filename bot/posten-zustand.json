@@ -830,42 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4537,
+ "laeufe": 4538,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796921581.1702306,
    1796923127.8140745,
    1796924027.7320082
   ],
   "stunde": [
-   {
-    "dauer": 624.30917096138,
-    "ersteller_verkauft": true,
-    "kaeufer": 255,
-    "mint": "4mkyGb7kdmUG2oxZW7XXUhGZNeEwJKw73XTMWJzepump",
-    "name": "NBC100: The Live Celebration",
-    "sol": 86.95867140099999,
-    "spaet": false,
-    "symbol": "NBC100",
-    "t": 1796921517.7776437
-   },
-   {
-    "dauer": 50.24907898902893,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump",
-    "name": "apeandcall",
-    "sol": 85.005359067,
-    "spaet": false,
-    "symbol": "call",
-    "t": 1796921613.7301748
-   },
-   {
-    "mint": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
-    "spaet": true,
-    "t": 1796921637.9119346
-   },
    {
     "dauer": 226.13594126701355,
     "ersteller_verkauft": true,
@@ -1123,6 +1095,39 @@
     "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
     "spaet": true,
     "t": 1796924812.502268
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1796925021.274407
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+    "name": "Quantum-Resistant Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "qrBTC",
+    "t": 1796925181.42778
+   },
+   {
+    "dauer": 243.2764298915863,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "7HqgKc4duDgazotZ2nvT4T847oryAgFkzoGPjEznpump",
+    "name": "Chaotic Rocket",
+    "sol": 1.446981611999999,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796925255.8133814
    }
   ],
   "uebersicht": 1796923127.8140745
