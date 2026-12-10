@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4590,
+ "laeufe": 4591,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,38 +838,6 @@
    1796939328.7786052
   ],
   "stunde": [
-   {
-    "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
-    "spaet": true,
-    "t": 1796936331.5685894
-   },
-   {
-    "dauer": 23.152623891830444,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HQHyYN6rDCFtDTrSk1cnyZdX8NQEp2KAg8MKpMXSpump",
-    "name": "Eisenkot",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Eisenkot",
-    "t": 1796936360.6065974
-   },
-   {
-    "dauer": 300.90810775756836,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "7tLwxZfsVHCLBaeivfaShDRttgH7JjUEGULojwj7pump",
-    "name": "Paradox",
-    "sol": 4.534605423,
-    "spaet": false,
-    "symbol": "PRDX",
-    "t": 1796936407.1473324
-   },
-   {
-    "mint": "BVjLVmejZCyYyZLMy6tjTq9vy2C8wWQfDjkPMVEmpump",
-    "spaet": true,
-    "t": 1796936614.7706823
-   },
    {
     "dauer": 1585.645755290985,
     "ersteller_verkauft": true,
@@ -1200,6 +1168,28 @@
     "spaet": false,
     "symbol": "buzz",
     "t": 1796939927.0253882
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "39P9XX8P78hFxDqpKnAH7xhu4kemFo3baKHCqwFgpump",
+    "name": "Groktora",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKTORA",
+    "t": 1796939951.3195336
+   },
+   {
+    "dauer": 164.14571261405945,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "D888cMppJ31wkRTUECVpyEMRB9bASHDJW5oVSFDzUx2Z",
+    "name": "Crabcoin",
+    "sol": -0.2950929180000045,
+    "spaet": false,
+    "symbol": "Crabcoin",
+    "t": 1796940122.2468908
    }
   ],
   "uebersicht": 1796938128.9266272
@@ -1264,7 +1254,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-09",
+ "swing_tag": "2026-12-10",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-10"
