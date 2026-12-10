@@ -830,22 +830,11 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4435,
+ "laeufe": 4436,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 379.859662771225,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "J56QpgzNBhKmQnbgCx5qqdnmy7eZMYSvacoTMm9Rpump",
-    "name": "Hugs Not Rugs",
-    "sol": 0.25109548699999995,
-    "spaet": false,
-    "symbol": "HNR",
-    "t": 1796893386.6474643
-   },
    {
     "dauer": 229.61376667022705,
     "ersteller_verkauft": false,
@@ -975,6 +964,22 @@
     "spaet": false,
     "symbol": "BPEPE",
     "t": 1796896068.4929712
+   },
+   {
+    "mint": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+    "spaet": true,
+    "t": 1796896860.737207
+   },
+   {
+    "dauer": 243.15823698043823,
+    "ersteller_verkauft": true,
+    "kaeufer": 175,
+    "mint": "5crVigZ94YyMuAiJK1Ca5F6oDQS7UQrpJ7aEyqyLpump",
+    "name": "Pumpball",
+    "sol": 85.00535936799997,
+    "spaet": false,
+    "symbol": "Pumpball",
+    "t": 1796896864.1497052
    }
   ],
   "uebersicht": 1796895918.3109117
