@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4369,
+ "laeufe": 4370,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,44 +812,6 @@
    1796876729.425897
   ],
   "stunde": [
-   {
-    "dauer": 663.2148604393005,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "HZrVQH4pgn7wBXJ5iVu7n9VKzYmMXUmZbyL2wqUtBi1G",
-    "name": "BUY THIS CAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1796875024.5941894
-   },
-   {
-    "mint": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
-    "spaet": true,
-    "t": 1796875054.2886612
-   },
-   {
-    "dauer": 191.20395469665527,
-    "ersteller_verkauft": true,
-    "kaeufer": 181,
-    "mint": "GPhyAwKJfkDgsquQzdjd9bS5M8gbCMoETkVnaX6ipump",
-    "name": "FIGHT",
-    "sol": 84.87361085400018,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796875121.5670054
-   },
-   {
-    "dauer": 604.91015625,
-    "ersteller_verkauft": false,
-    "kaeufer": 147,
-    "mint": "HA4gQMcxspsyRavTtpq8uXgi4DdYta9LXzJCde7Hpump",
-    "name": "FIGHT",
-    "sol": 84.610297407,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796875173.215289
-   },
    {
     "dauer": 1082.0572271347046,
     "ersteller_verkauft": false,
@@ -1132,6 +1094,33 @@
     "spaet": false,
     "symbol": "SCRVAN",
     "t": 1796878196.9710717
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3hynB9UCvNEgTv6sba83Jrk27Hhp8yo2YD57HFM1pump",
+    "name": "United Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UBF",
+    "t": 1796878589.4917676
+   },
+   {
+    "dauer": 138.15607380867004,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "CFQf4TNLBkNNcUwkLTK1LcT4im4rFrTiaGvoT32Lpump",
+    "name": "TWURTLE",
+    "sol": -0.056034647999999604,
+    "spaet": false,
+    "symbol": "TWURT",
+    "t": 1796878729.7336135
+   },
+   {
+    "mint": "6kTo9rj7SG7Z2U3Q8EwfPsU2jSE9UCdE9WoAhnunpump",
+    "spaet": true,
+    "t": 1796878825.6444821
    }
   ],
   "uebersicht": 1796877329.653881
@@ -1199,5 +1188,5 @@
  "swing_tag": "2026-12-09",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-09"
+ "thread_tag": "2026-12-10"
 }
