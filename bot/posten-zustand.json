@@ -830,21 +830,11 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4432,
+ "laeufe": 4433,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "BQJTwGZkjE6PiEE7J8wZko7hTmu7yBdfG9yEMbpTpump",
-    "spaet": true,
-    "t": 1796892533.1174023
-   },
-   {
-    "mint": "7E2fAKNanFcN4L1P2dKT5ZevGMeJbkjwwv1rXk7Wpump",
-    "spaet": true,
-    "t": 1796892616.9072154
-   },
    {
     "dauer": 193.4595582485199,
     "ersteller_verkauft": false,
@@ -974,6 +964,28 @@
     "spaet": false,
     "symbol": "MOGGED",
     "t": 1796895853.8852704
+   },
+   {
+    "dauer": 99.24351906776428,
+    "ersteller_verkauft": false,
+    "kaeufer": 272,
+    "mint": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+    "name": "могнул",
+    "sol": 85.00535987199996,
+    "spaet": false,
+    "symbol": "MOGGED",
+    "t": 1796895933.9023159
+   },
+   {
+    "dauer": 143.66215085983276,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "C51gzJv89aYTffoKNxZussaTtNZ4MSXPHgKhkbThpump",
+    "name": "bandanna pepe",
+    "sol": 0.2007672040000002,
+    "spaet": false,
+    "symbol": "BPEPE",
+    "t": 1796896068.4929712
    }
   ],
   "uebersicht": 1796895918.3109117
