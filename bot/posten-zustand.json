@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4364,
+ "laeufe": 4365,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,33 +812,6 @@
    1796876729.425897
   ],
   "stunde": [
-   {
-    "dauer": 183.72401309013367,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7ZihxwexkexCu1XMxcviMppk9U3mfc8bwS8jtrzupump",
-    "name": "BRAINROT COIN",
-    "sol": 0.24131101900000024,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1796873530.4360726
-   },
-   {
-    "dauer": 0.0005342960357666016,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "3jYRhLUjbTFhfEosdgWNrVR6n7Yr5cA4kvqTwLBwpump",
-    "name": "Post-Quantum Pepe",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "PEQE",
-    "t": 1796873557.273343
-   },
-   {
-    "mint": "5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump",
-    "spaet": true,
-    "t": 1796873634.6368365
-   },
    {
     "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
     "spaet": true,
@@ -1119,9 +1092,20 @@
     "spaet": false,
     "symbol": "trenchific",
     "t": 1796876866.5750532
+   },
+   {
+    "dauer": 38.62092137336731,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "7E98ym7jQSa1DjBQ7ZYdSyqLikcUUF7ZvHCyxF1Tpump",
+    "name": "DumpMas",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Dump",
+    "t": 1796877224.6732519
    }
   ],
-  "uebersicht": 1796873039.3788588
+  "uebersicht": 1796877329.653881
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
