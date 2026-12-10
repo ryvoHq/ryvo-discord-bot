@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4528,
+ "laeufe": 4529,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,11 +839,6 @@
    1796921581.1702306
   ],
   "stunde": [
-   {
-    "mint": "95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw",
-    "spaet": true,
-    "t": 1796919145.4250095
-   },
    {
     "dauer": 59.13630485534668,
     "ersteller_verkauft": true,
@@ -1064,6 +1059,49 @@
     "spaet": false,
     "symbol": "QOGE",
     "t": 1796922467.9075553
+   },
+   {
+    "dauer": 0.04790377616882324,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+    "name": "Quantum Claudia",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "QLAUDIA",
+    "t": 1796922547.9917097
+   },
+   {
+    "dauer": 158.51713156700134,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "EHgCLGHyeA7nsni56KHj5eoS3sAtCtEspqGJNPmepump",
+    "name": "BetOnBlack",
+    "sol": 0.4255958719999999,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1796922621.9794478
+   },
+   {
+    "mint": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+    "spaet": true,
+    "t": 1796922697.814551
+   },
+   {
+    "dauer": 52.84185457229614,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "2hpgV4CMbAHQ4G34qjFLTgEf2Pjhr7sdb3zbbCZvpump",
+    "name": "The Real Prince",
+    "sol": 2.3717401489999994,
+    "spaet": false,
+    "symbol": "Neymar",
+    "t": 1796922723.8552227
+   },
+   {
+    "mint": "CB3vzEK4Sp7QC9MXqiksAQYpdzhGgrCP8fidSWJSRD8c",
+    "spaet": true,
+    "t": 1796922810.03302
    }
   ],
   "uebersicht": 1796918516.0695245
