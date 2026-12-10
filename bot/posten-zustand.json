@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4464,
+ "laeufe": 4465,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,50 +840,6 @@
    1796904212.4269283
   ],
   "stunde": [
-   {
-    "dauer": 89.01283812522888,
-    "ersteller_verkauft": true,
-    "kaeufer": 146,
-    "mint": "xinGzS7Z1k3rD1iGdNtKY9jkYAZ4NXY51hHUtiQpump",
-    "name": "Point of System",
-    "sol": 82.95103763699994,
-    "spaet": false,
-    "symbol": "POS",
-    "t": 1796901295.1446116
-   },
-   {
-    "dauer": 459.2885744571686,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "HKG62svw3czX8Sa7vU4BeF8QbUVJ1bi8uLt2JVf7pump",
-    "name": "Suits",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796901329.2426705
-   },
-   {
-    "dauer": 119.48966836929321,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "7w49XTNoDFTbbn7r3iNLTjzR3j7Ui55EvpMjrWAcpump",
-    "name": "UP",
-    "sol": 2.165573841,
-    "spaet": false,
-    "symbol": "UPONLY",
-    "t": 1796901377.6995413
-   },
-   {
-    "dauer": 230.67824983596802,
-    "ersteller_verkauft": false,
-    "kaeufer": 168,
-    "mint": "Bfz9SdjmXBRT3MFzyBu7dU6MVbUx4ccYicDgtk9bpump",
-    "name": "Quantum Pepe",
-    "sol": 84.7474762460001,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796901434.5650003
-   },
    {
     "dauer": 344.8959743976593,
     "ersteller_verkauft": true,
@@ -1031,6 +987,22 @@
     "spaet": false,
     "symbol": "Snowball",
     "t": 1796904202.0783687
+   },
+   {
+    "dauer": 39.39991641044617,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "GhzSjeV3bGMk5pJspBsVXoSPEgcsmZoYEiMrRxhqpump",
+    "name": "Nupu",
+    "sol": 85.00535908599998,
+    "spaet": false,
+    "symbol": "NUPU",
+    "t": 1796904904.8830407
+   },
+   {
+    "mint": "3bbH3hr8oj5wN3ynX2SSa9aHdcfu1wNHF58yXmZCpump",
+    "spaet": true,
+    "t": 1796904963.003936
    }
   ],
   "uebersicht": 1796903250.3039365
