@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4526,
+ "laeufe": 4527,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,38 +840,6 @@
    1796921581.1702306
   ],
   "stunde": [
-   {
-    "mint": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
-    "spaet": true,
-    "t": 1796918345.0879753
-   },
-   {
-    "dauer": 168.26971411705017,
-    "ersteller_verkauft": false,
-    "kaeufer": 528,
-    "mint": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
-    "name": "Bibicоin",
-    "sol": 84.86479838699974,
-    "spaet": false,
-    "symbol": "bbCоin",
-    "t": 1796918428.710821
-   },
-   {
-    "mint": "43GLTZfUJ4nJzi2JR7zX7JmKL6rMb1hDpgcsdH9Lpump",
-    "spaet": true,
-    "t": 1796918455.5549598
-   },
-   {
-    "dauer": 19.359663009643555,
-    "ersteller_verkauft": true,
-    "kaeufer": 147,
-    "mint": "6L7GGCH8JKF3GnjNVfMqaMM8HgsJQqMTwmU6kF8spump",
-    "name": "BIBI",
-    "sol": 84.34968055599997,
-    "spaet": false,
-    "symbol": "BIBI",
-    "t": 1796918581.6050231
-   },
    {
     "dauer": 1350.6070601940155,
     "ersteller_verkauft": false,
@@ -1098,6 +1066,26 @@
     "spaet": false,
     "symbol": "QEPE",
     "t": 1796921738.4198313
+   },
+   {
+    "mint": "ATW3yh9si383scZCxP2vhCHqAsP4QHej5VktcNXisSbf",
+    "spaet": true,
+    "t": 1796921974.6668868
+   },
+   {
+    "mint": "CP2R5oQSf2YLPCUHbTJGGkv18dkQWY7N2Bt9uXVu1AQn",
+    "spaet": true,
+    "t": 1796921999.642746
+   },
+   {
+    "mint": "y9JTJYofh7gCVnpo6jsQs27JfMed5EDb2uZMhzzpump",
+    "spaet": true,
+    "t": 1796922204.3380115
+   },
+   {
+    "mint": "6L7VfE42D5w229LLhcCdK7Scw2yQZA2NVszgqP1Mpump",
+    "spaet": true,
+    "t": 1796922223.170938
    }
   ],
   "uebersicht": 1796918516.0695245
@@ -1145,16 +1133,16 @@
    "zeit": 1796871837.8301356
   },
   "fvg:xyz:SP500": {
-   "t": 1796868000000,
-   "zeit": 1796871837.8301356
+   "t": 1796918400000,
+   "zeit": 1796922226.950589
   },
   "fvg:xyz:XYZ100": {
    "t": 1796868000000,
    "zeit": 1796871837.8301356
   },
   "smt:BTC:ETH": {
-   "t": 1796889600000,
-   "zeit": 1796893472.1249862
+   "t": 1796918400000,
+   "zeit": 1796922226.950589
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796914800000,
