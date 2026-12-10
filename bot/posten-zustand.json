@@ -803,30 +803,15 @@
  "lab_scan": "2026-12-09",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4304,
+ "laeufe": 4305,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796859299.99152,
-   1796860500.3218098
+   1796860500.3218098,
+   1796860800.4044807
   ],
   "stunde": [
-   {
-    "dauer": 68.00928735733032,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "GnZ2AYHcX6WzrDgjkQMf4tRRcSzLj2hagaeeE5Mupump",
-    "name": "FUCKUMAYHEM",
-    "sol": 1.0585633760000006,
-    "spaet": false,
-    "symbol": "#FYM",
-    "t": 1796856922.8078423
-   },
-   {
-    "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
-    "spaet": true,
-    "t": 1796857155.6094437
-   },
    {
     "dauer": 478.52953577041626,
     "ersteller_verkauft": false,
@@ -1055,6 +1040,39 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1796860344.0136232
+   },
+   {
+    "dauer": 36.052311182022095,
+    "ersteller_verkauft": false,
+    "kaeufer": 125,
+    "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+    "name": "Spartan",
+    "sol": 84.76879732800003,
+    "spaet": false,
+    "symbol": "SPRTN",
+    "t": 1796860689.190069
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "92mAPP4UCEWsmn18Eicm6Qbic7byY3sxYMHnbZsFpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1796860707.1330965
+   },
+   {
+    "dauer": 1934.7027459144592,
+    "ersteller_verkauft": false,
+    "kaeufer": 759,
+    "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG",
+    "name": "Decentralized Onchain Gains",
+    "sol": 85.71436332699994,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1796860712.3875675
    }
   ],
   "uebersicht": 1796857437.062658
