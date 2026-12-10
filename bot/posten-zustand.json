@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4419,
+ "laeufe": 4420,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,16 +838,6 @@
    1796892272.9122176
   ],
   "stunde": [
-   {
-    "mint": "3Z8nhLY4QEChvVf2oqv6ahPaFhVJVMPj6WyPtJpDpump",
-    "spaet": true,
-    "t": 1796888797.7646413
-   },
-   {
-    "mint": "DyNydUH8MNCNomNUxqPi2dpdT4eY1Ww3NqLgFbU1pump",
-    "spaet": true,
-    "t": 1796888897.4730768
-   },
    {
     "mint": "9au3FYxkMF3mM4gSEBMGEe9XEBB1YgvJ1TaBDqn4pump",
     "spaet": true,
@@ -1074,6 +1064,22 @@
     "spaet": false,
     "symbol": "DEBTDOG",
     "t": 1796892216.7908897
+   },
+   {
+    "dauer": 0.19517827033996582,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "6oTb1bhSQ3FEu5vQAr94wHWCohYH6M75uMT5SM2xpump",
+    "name": "Carved",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CARVED",
+    "t": 1796892288.1523633
+   },
+   {
+    "mint": "BQJTwGZkjE6PiEE7J8wZko7hTmu7yBdfG9yEMbpTpump",
+    "spaet": true,
+    "t": 1796892533.1174023
    }
   ],
   "uebersicht": 1796892272.9122176
