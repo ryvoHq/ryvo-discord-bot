@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-09",
+ "aktien_tag": "2026-12-10",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-10",
  "ebenen_krypto": "2026-12-10",
@@ -830,52 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4577,
+ "laeufe": 4578,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796932894.9008312,
    1796933794.408705,
    1796934753.6844852
   ],
   "stunde": [
-   {
-    "dauer": 621.7780215740204,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "2ce5PQTiTdzpNeyM1QmgPaGhciWYaewmipb3vU6apump",
-    "name": "DYC\ng",
-    "sol": 0.16107818199999868,
-    "spaet": false,
-    "symbol": "DYC\n",
-    "t": 1796932663.5601864
-   },
-   {
-    "mint": "GdgACarjSiwUc3GpFXd79Aju9npBBwzHngsV4UdJpump",
-    "spaet": true,
-    "t": 1796932805.0810475
-   },
-   {
-    "mint": "FiWxPKx2NYp8MNhfjB1iMwtZ3vDV2YPWF7Txb9depump",
-    "spaet": true,
-    "t": 1796932805.41082
-   },
-   {
-    "dauer": 603.6226689815521,
-    "ersteller_verkauft": true,
-    "kaeufer": 534,
-    "mint": "CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump",
-    "name": "nova popstar",
-    "sol": 85.57143518799977,
-    "spaet": false,
-    "symbol": "NOVA",
-    "t": 1796932836.6113434
-   },
-   {
-    "mint": "2hZkXyfudNkDMwH45cEczaA7LA4VLyAotVZdBTP4pump",
-    "spaet": true,
-    "t": 1796932853.6843429
-   },
    {
     "dauer": 200.7626440525055,
     "ersteller_verkauft": true,
@@ -1139,6 +1101,44 @@
     "spaet": false,
     "symbol": "$cherry",
     "t": 1796936136.9531267
+   },
+   {
+    "dauer": 71.48583722114563,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "3N7keLS8xgStDmy7KkUQJN1Ptg9iq8nVv8QGcbFfpump",
+    "name": "beefcoin",
+    "sol": 6.782418981999999,
+    "spaet": false,
+    "symbol": "beefy",
+    "t": 1796936286.8895068
+   },
+   {
+    "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
+    "spaet": true,
+    "t": 1796936331.5685894
+   },
+   {
+    "dauer": 23.152623891830444,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HQHyYN6rDCFtDTrSk1cnyZdX8NQEp2KAg8MKpMXSpump",
+    "name": "Eisenkot",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Eisenkot",
+    "t": 1796936360.6065974
+   },
+   {
+    "dauer": 300.90810775756836,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "7tLwxZfsVHCLBaeivfaShDRttgH7JjUEGULojwj7pump",
+    "name": "Paradox",
+    "sol": 4.534605423,
+    "spaet": false,
+    "symbol": "PRDX",
+    "t": 1796936407.1473324
    }
   ],
   "uebersicht": 1796934094.6780765
