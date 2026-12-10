@@ -830,24 +830,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4478,
+ "laeufe": 4479,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796906954.6817217
+   1796906954.6817217,
+   1796909054.464915
   ],
   "stunde": [
-   {
-    "dauer": 74.98973178863525,
-    "ersteller_verkauft": true,
-    "kaeufer": 333,
-    "mint": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
-    "name": "twodrawers",
-    "sol": 89.81514485400001,
-    "spaet": false,
-    "symbol": "TWODRAWERS",
-    "t": 1796905155.1254241
-   },
    {
     "dauer": 245.33005619049072,
     "ersteller_verkauft": true,
@@ -1021,6 +1011,17 @@
     "mint": "5DiCQSVHdXPLUW2DpPKc9pVrX93mxzC4Jxo8Hq7tpump",
     "spaet": true,
     "t": 1796908666.7091541
+   },
+   {
+    "dauer": 1841.4903848171234,
+    "ersteller_verkauft": false,
+    "kaeufer": 857,
+    "mint": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+    "name": "0xTraction",
+    "sol": 82.76141991899979,
+    "spaet": false,
+    "symbol": "0xTraction",
+    "t": 1796908953.561714
    }
   ],
   "uebersicht": 1796907554.8627589
