@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4460,
+ "laeufe": 4461,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,22 +840,6 @@
    1796903549.8679411
   ],
   "stunde": [
-   {
-    "dauer": 1045.0423729419708,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "HJAi2DCvy8VyZWrwmFbPV9YooNR1EpaHnPPa9LbUpump",
-    "name": "Suits",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796900087.9895637
-   },
-   {
-    "mint": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump",
-    "spaet": true,
-    "t": 1796900163.1483328
-   },
    {
     "dauer": 556.4398379325867,
     "ersteller_verkauft": true,
@@ -1063,6 +1047,22 @@
     "spaet": false,
     "symbol": "HYPNOTOAD",
     "t": 1796903506.335044
+   },
+   {
+    "mint": "71VtLP2ZaMAGyaG68YtuxVv8NRXsoiME4S65Xv9hpump",
+    "spaet": true,
+    "t": 1796903827.390386
+   },
+   {
+    "dauer": 220.75557684898376,
+    "ersteller_verkauft": false,
+    "kaeufer": 195,
+    "mint": "3G19fDopF2bhZHH17yhgfbRfTsnvxf7eZfY2agnLpump",
+    "name": "Asian Lives Matter",
+    "sol": 85.00535943299991,
+    "spaet": false,
+    "symbol": "ALM",
+    "t": 1796903865.5034018
    }
   ],
   "uebersicht": 1796903250.3039365
