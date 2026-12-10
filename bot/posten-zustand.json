@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4366,
+ "laeufe": 4367,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,44 +812,6 @@
    1796876729.425897
   ],
   "stunde": [
-   {
-    "dauer": 939.8408355712891,
-    "ersteller_verkauft": true,
-    "kaeufer": 102,
-    "mint": "Ee4Hy6c9DD59Xmr4fHerCg5Z9xNk1Wy9U1vVcMGCpump",
-    "name": "FROWNIX",
-    "sol": 87.96425658900006,
-    "spaet": false,
-    "symbol": "FROWNIX",
-    "t": 1796874050.2315736
-   },
-   {
-    "dauer": 481.81860971450806,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "5miRoRvfqWyVyzLnpSE8RvienoukNysRowWLdLStpump",
-    "name": "The Toad Cat",
-    "sol": 0.170159136,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1796874059.209781
-   },
-   {
-    "mint": "4vo6eBFAdBiKzN8DDURzVDcphyuTs8cf7KbJv5mtpump",
-    "spaet": true,
-    "t": 1796874129.886999
-   },
-   {
-    "dauer": 1040.6093158721924,
-    "ersteller_verkauft": true,
-    "kaeufer": 176,
-    "mint": "6pSoT3PYaMGxSWG9zM7wRsLXC58pYto8uxwPaoXFpump",
-    "name": "Bitcoin Cat",
-    "sol": 85.00535935999987,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1796874297.0478349
-   },
    {
     "mint": "H32GSqXu6qJkEQhE29qqeYa72G8DKykZBuXFXTsWHtGz",
     "spaet": true,
@@ -1142,6 +1104,39 @@
     "spaet": false,
     "symbol": "Dress",
     "t": 1796877615.1857207
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9nD7XR5oMTmgYTNhoRDDtpEyzvA3TtedwFd5EUi7pump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1796877691.7780507
+   },
+   {
+    "dauer": 231.87762689590454,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "2KetFboTxS4VLYqMqVU991Crpx2zuBGuyArt9pr8pump",
+    "name": "LARP",
+    "sol": 0.07283343600000006,
+    "spaet": false,
+    "symbol": "larp",
+    "t": 1796877738.5925448
+   },
+   {
+    "dauer": 30.574402570724487,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "3q4mCLKKY9tYuGc4gcH2XvVqwWpfVabPn5pkhAMbpump",
+    "name": "KEEP ON MAKING APES",
+    "sol": 13.392703135000005,
+    "spaet": false,
+    "symbol": "$ApeApe",
+    "t": 1796877767.5769434
    }
   ],
   "uebersicht": 1796877329.653881
