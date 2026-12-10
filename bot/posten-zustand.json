@@ -803,48 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4399,
+ "laeufe": 4400,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796883425.3919406,
    1796885225.7293036,
    1796886175.8913612
   ],
   "stunde": [
-   {
-    "dauer": 267.3711681365967,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "DX3QqVABKPbDNesa9CEZFdY1CQyRaNLkUAm7B81qpump",
-    "name": "FIGHT",
-    "sol": 85.0053591270001,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1796883283.3191078
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "bGSGYdk8AXktjLzSqAHCcvhSosaCc38XCz1CJ3epump",
-    "name": "SPCX48K",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SPCX48K",
-    "t": 1796883283.5258274
-   },
-   {
-    "dauer": 672.1035349369049,
-    "ersteller_verkauft": true,
-    "kaeufer": 630,
-    "mint": "A37wZx8zLsdgioZcAyuoxRfXNmVVa3QD7jgChpYpmemo",
-    "name": "MEMOJI",
-    "sol": 79.6119637680004,
-    "spaet": false,
-    "symbol": "MEMOJI",
-    "t": 1796883316.5310092
-   },
    {
     "dauer": 223.93494248390198,
     "ersteller_verkauft": false,
@@ -1017,6 +983,11 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1796886676.108816
+   },
+   {
+    "mint": "FDw3jPj33S68zgzmk2cxy8NCSda9uaM2Z4TCVQyPpump",
+    "spaet": true,
+    "t": 1796887040.5552478
    }
   ],
   "uebersicht": 1796884625.5841844
