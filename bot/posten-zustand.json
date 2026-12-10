@@ -803,45 +803,11 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4322,
+ "laeufe": 4323,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796862053.316854
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 363.94520330429077,
-    "ersteller_verkauft": true,
-    "kaeufer": 335,
-    "mint": "GVu3zFS23qgmedyQjUkotdTZnwiTwVVsMA7FymCYFjVR",
-    "name": "Apple",
-    "sol": 62.978958060999936,
-    "spaet": false,
-    "symbol": "Apple",
-    "t": 1796861881.23326
-   },
-   {
-    "dauer": 150.80613541603088,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "5wEQSqsHxwnk24nRW3eYCZ7kF5ksibDnMV2tNdNApump",
-    "name": "i trade perps",
-    "sol": 0.08599479799999987,
-    "spaet": false,
-    "symbol": "perps",
-    "t": 1796861969.4178648
-   },
-   {
-    "mint": "7JX7dZ42uHvrdsbpv7iWyGuHbRLik1uqSXjWzWiNpump",
-    "spaet": true,
-    "t": 1796862063.585447
-   },
-   {
-    "mint": "2KALWc1YyoKsjRA5qtkgUJQA8BRgPuqpmqB5FCfsxQDd",
-    "spaet": true,
-    "t": 1796862069.3241227
-   },
    {
     "dauer": 1011.0350525379181,
     "ersteller_verkauft": false,
@@ -1073,9 +1039,52 @@
     "spaet": false,
     "symbol": "MINT",
     "t": 1796865366.5575392
+   },
+   {
+    "mint": "DTCx6nvJGwgvTtw1qMj4R4EPEp8wM713LwkTFxZJpump",
+    "spaet": true,
+    "t": 1796865402.811396
+   },
+   {
+    "dauer": 8.63940691947937,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "6oPRAmJunFfBUK2Vt6NSTeAdsjG5XkmkbWpNRdcCpump",
+    "name": "Quantum Pepe",
+    "sol": 85.00535908900001,
+    "spaet": false,
+    "symbol": "QEPE",
+    "t": 1796865410.4176493
+   },
+   {
+    "dauer": 495.741446018219,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "8vWSa7ujhULRTuJwBwugjNWTHftRGcUWb7tTNsvrpump",
+    "name": "QUANTICULAR",
+    "sol": 0.7850396529999987,
+    "spaet": false,
+    "symbol": "QUANT",
+    "t": 1796865439.8804905
+   },
+   {
+    "mint": "GbhK9nSpc7zbhXVcGHsgG22SjjM1vF5TaXa2EbfLpump",
+    "spaet": true,
+    "t": 1796865465.133681
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "oNpqBDzwbMhKpgCXcA7hHMZYK5GsQXK6CYFZG8Rpump",
+    "name": "XDC NETWORK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XDC NET",
+    "t": 1796865627.8364022
    }
   ],
-  "uebersicht": 1796862053.316854
+  "uebersicht": 1796865694.786241
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
