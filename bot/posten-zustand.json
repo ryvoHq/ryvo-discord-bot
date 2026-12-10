@@ -830,31 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4529,
+ "laeufe": 4530,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796919781.0638082,
    1796920681.2365677,
-   1796921581.1702306
+   1796921581.1702306,
+   1796923127.8140745
   ],
   "stunde": [
-   {
-    "dauer": 59.13630485534668,
-    "ersteller_verkauft": true,
-    "kaeufer": 230,
-    "mint": "BrmTWjnU3XGL1hPUdF7euDTArFmzyxB3RPRLJnHgpump",
-    "name": "SOLQBIT",
-    "sol": 82.90864041700009,
-    "spaet": false,
-    "symbol": "SOLQBIT",
-    "t": 1796919282.6130137
-   },
-   {
-    "mint": "8AaC4JN1RPifxykkvLcMARBcxEqSfBGZL3gWkfHWpump",
-    "spaet": true,
-    "t": 1796919431.594273
-   },
    {
     "dauer": 377.63852071762085,
     "ersteller_verkauft": false,
@@ -1102,9 +1087,41 @@
     "mint": "CB3vzEK4Sp7QC9MXqiksAQYpdzhGgrCP8fidSWJSRD8c",
     "spaet": true,
     "t": 1796922810.03302
+   },
+   {
+    "dauer": 621.9556367397308,
+    "ersteller_verkauft": false,
+    "kaeufer": 679,
+    "mint": "9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump",
+    "name": "maxing",
+    "sol": 67.95948251299947,
+    "spaet": false,
+    "symbol": "maxing",
+    "t": 1796922944.6076808
+   },
+   {
+    "dauer": 282.28337597846985,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "CZm7fB44WtY3iu5EPv2ziEvjJbHUBcTank6aQeEGpump",
+    "name": "economic dysfunction",
+    "sol": -0.48343627299999964,
+    "spaet": false,
+    "symbol": "$ED",
+    "t": 1796922993.8113987
+   },
+   {
+    "mint": "4yNUMgVTynWHa2RTMEA2KjzhNJr37AP3yRqNtSPb9cdv",
+    "spaet": true,
+    "t": 1796923015.6185288
+   },
+   {
+    "mint": "9gQSAG4y44LB7XBRmstFg1ZrW9omqr4nVmrSwTjRV5L2",
+    "spaet": true,
+    "t": 1796923097.050918
    }
   ],
-  "uebersicht": 1796918516.0695245
+  "uebersicht": 1796923127.8140745
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
