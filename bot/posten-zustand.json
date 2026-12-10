@@ -830,30 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4604,
+ "laeufe": 4605,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796941500.939004,
-   1796942101.958752
+   1796942101.958752,
+   1796943949.0931997
   ],
   "stunde": [
-   {
-    "dauer": 164.14571261405945,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "D888cMppJ31wkRTUECVpyEMRB9bASHDJW5oVSFDzUx2Z",
-    "name": "Crabcoin",
-    "sol": -0.2950929180000045,
-    "spaet": false,
-    "symbol": "Crabcoin",
-    "t": 1796940122.2468908
-   },
-   {
-    "mint": "3A5x5c5AQuJ6wSCvQEXjHCy1WQ5vWKqhazmBdU7Hpump",
-    "spaet": true,
-    "t": 1796940307.9146457
-   },
    {
     "mint": "Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump",
     "spaet": true,
@@ -1173,6 +1158,49 @@
     "mint": "Du9fmwo9Uh9cBYpZvooB6YFvizJCzfZawNAiFbMr9c6C",
     "spaet": true,
     "t": 1796943606.3706179
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump",
+    "name": "Quantum Wojak",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QWOJAK",
+    "t": 1796943737.1988952
+   },
+   {
+    "mint": "9WUxsuAugrqqzwb7nLW1kGy4FQvtSsNCDytxdwskpump",
+    "spaet": true,
+    "t": 1796943791.8446133
+   },
+   {
+    "mint": "7wRKwaBxbKtcym3knwt78wagzShPBMEATjmNTn49pump",
+    "spaet": true,
+    "t": 1796943821.7988524
+   },
+   {
+    "dauer": 206.95128560066223,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "2qpq7J6XDDVor4xGqYPZjsbswQQzz4t3zYFzFrtfCK32",
+    "name": "AU79",
+    "sol": 0.23799669699999965,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796943837.6391797
+   },
+   {
+    "dauer": 202.74029278755188,
+    "ersteller_verkauft": false,
+    "kaeufer": 270,
+    "mint": "GKT2aYE5wjzvVTn2uSPa36XqgP2LQ3vqoXUsT3cApump",
+    "name": "Thirdcoin",
+    "sol": 38.30199169799996,
+    "spaet": false,
+    "symbol": "3RD",
+    "t": 1796943867.7503986
    }
   ],
   "uebersicht": 1796941800.950513
@@ -1228,8 +1256,8 @@
    "zeit": 1796871837.8301356
   },
   "smt:BTC:ETH": {
-   "t": 1796918400000,
-   "zeit": 1796922226.950589
+   "t": 1796940000000,
+   "zeit": 1796943946.561109
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1796940000000,
