@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4353,
+ "laeufe": 4354,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,42 +811,6 @@
    1796873039.3788588
   ],
   "stunde": [
-   {
-    "mint": "9ZLxzks3JFhjasbhLwCPcKfXDVvCkMGRZ5pqCEcjpump",
-    "spaet": true,
-    "t": 1796870407.891801
-   },
-   {
-    "mint": "FFWjxYjHemo2UsXRZZ6Z4qwbGNPBTixs7cDADGqGpump",
-    "spaet": true,
-    "t": 1796870480.3739245
-   },
-   {
-    "dauer": 9.40932583808899,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "GFPUBdp2a23uyWH45E4FpJZMFAqZeo315hNAFVrupump",
-    "name": "Dead Fresh Carlton",
-    "sol": 85.00535908000003,
-    "spaet": false,
-    "symbol": "DEADFRESH",
-    "t": 1796870508.9275022
-   },
-   {
-    "mint": "B1FhQA7451TxwXqmCz3r9NzaycAKBQjFJAjoVemGpump",
-    "spaet": true,
-    "t": 1796870585.8670957
-   },
-   {
-    "mint": "E4TgJCSMTDa9ez89cVMWNjmje2dbqgaKhgafKBdCpump",
-    "spaet": true,
-    "t": 1796870590.4891224
-   },
-   {
-    "mint": "8DsHBkVdu2rzjkiX576pbHZNTZ4w2hJpvTT1qr4ppump",
-    "spaet": true,
-    "t": 1796870645.0985892
-   },
    {
     "mint": "C3BtJi6BqLkqRsVZb4oPjzr3LXdhYbW1URFNHwK4pump",
     "spaet": true,
@@ -1125,6 +1089,33 @@
     "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
     "spaet": true,
     "t": 1796873750.99784
+   },
+   {
+    "dauer": 939.8408355712891,
+    "ersteller_verkauft": true,
+    "kaeufer": 102,
+    "mint": "Ee4Hy6c9DD59Xmr4fHerCg5Z9xNk1Wy9U1vVcMGCpump",
+    "name": "FROWNIX",
+    "sol": 87.96425658900006,
+    "spaet": false,
+    "symbol": "FROWNIX",
+    "t": 1796874050.2315736
+   },
+   {
+    "dauer": 481.81860971450806,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "5miRoRvfqWyVyzLnpSE8RvienoukNysRowWLdLStpump",
+    "name": "The Toad Cat",
+    "sol": 0.170159136,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1796874059.209781
+   },
+   {
+    "mint": "4vo6eBFAdBiKzN8DDURzVDcphyuTs8cf7KbJv5mtpump",
+    "spaet": true,
+    "t": 1796874129.886999
    }
   ],
   "uebersicht": 1796873039.3788588
