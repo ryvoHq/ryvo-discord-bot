@@ -830,10 +830,12 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4443,
+ "laeufe": 4444,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796899293.7643886
+  ],
   "stunde": [
    {
     "dauer": 74.6815938949585,
@@ -937,6 +939,17 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796898965.1179843
+   },
+   {
+    "dauer": 237.4251847267151,
+    "ersteller_verkauft": true,
+    "kaeufer": 530,
+    "mint": "CqfNS5w83qw6HvmbKUWKGtsgRQFZfkezjkMEHbhYpump",
+    "name": "moots chat",
+    "sol": 83.6408687769998,
+    "spaet": false,
+    "symbol": "moots",
+    "t": 1796899204.2219908
    }
   ],
   "uebersicht": 1796895918.3109117
