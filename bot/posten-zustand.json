@@ -830,25 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4595,
+ "laeufe": 4596,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796938728.9362824,
-   1796939328.7786052
+   1796939328.7786052,
+   1796941500.939004
   ],
   "stunde": [
-   {
-    "dauer": 106.150869846344,
-    "ersteller_verkauft": false,
-    "kaeufer": 378,
-    "mint": "HwEaRmmaC7VayjCUbphpNW2eCXTNK9ZBD7SUvpnWpump",
-    "name": "Nova Popstar",
-    "sol": 78.77916606599995,
-    "spaet": false,
-    "symbol": "NOVA",
-    "t": 1796937840.2111506
-   },
    {
     "dauer": 149.64624500274658,
     "ersteller_verkauft": true,
@@ -1219,6 +1209,33 @@
     "spaet": false,
     "symbol": "MIRA",
     "t": 1796941112.3606994
+   },
+   {
+    "dauer": 618.4233860969543,
+    "ersteller_verkauft": false,
+    "kaeufer": 470,
+    "mint": "D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump",
+    "name": "hour.bid",
+    "sol": 88.03704704600001,
+    "spaet": false,
+    "symbol": "HOURBID",
+    "t": 1796941259.9079735
+   },
+   {
+    "mint": "6TC1UXjKzwmhzvdgBJdL87u87Wvsq5Qeg2rA6o7Hpump",
+    "spaet": true,
+    "t": 1796941340.3594394
+   },
+   {
+    "dauer": 99.65537643432617,
+    "ersteller_verkauft": true,
+    "kaeufer": 408,
+    "mint": "GFpXf5zsmttPZMZV7rAwdGSFZy8RaJ8C5qSaVcipump",
+    "name": "billy",
+    "sol": 71.46621077200001,
+    "spaet": false,
+    "symbol": "billy",
+    "t": 1796941481.9480603
    }
   ],
   "uebersicht": 1796938128.9266272
