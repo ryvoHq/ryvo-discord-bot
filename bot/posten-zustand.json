@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4469,
+ "laeufe": 4470,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,28 +838,6 @@
    1796904212.4269283
   ],
   "stunde": [
-   {
-    "dauer": 265.29399514198303,
-    "ersteller_verkauft": true,
-    "kaeufer": 140,
-    "mint": "yD5xQkvWtYitHKVFZS8gjmBoQNCTjQDsVST6dkmpump",
-    "name": "Post-Quantum Cat",
-    "sol": 85.005359151,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1796902738.4906292
-   },
-   {
-    "dauer": 182.1296010017395,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "Ab1PgW1ArqCPu2eg4jSdsFsgwH5EJrEoAJhsnAtvpump",
-    "name": "Suits",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796902761.2449894
-   },
    {
     "dauer": 1553.275265455246,
     "ersteller_verkauft": false,
@@ -979,6 +957,27 @@
     "spaet": false,
     "symbol": "Rep",
     "t": 1796906213.7716677
+   },
+   {
+    "dauer": 25.044050455093384,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "ASKwmCSqFSW7yLqTWanQ7TpjRZhebyieCtd31iWfpump",
+    "name": "STENKS",
+    "sol": 17.326119941,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796906318.9412613
+   },
+   {
+    "mint": "8t2mKPobvR5vxQpTVvBtG3ug1euwwE7zMQxH4FKWpump",
+    "spaet": true,
+    "t": 1796906324.0597749
+   },
+   {
+    "mint": "AaDgm6NjN8fgbFnc7kPEHhYzEtRz6i3qY6qH3TQdsqUj",
+    "spaet": true,
+    "t": 1796906605.8634458
    }
   ],
   "uebersicht": 1796903250.3039365
