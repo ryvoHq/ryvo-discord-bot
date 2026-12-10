@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4550,
+ "laeufe": 4551,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -839,28 +839,6 @@
    1796928628.0390375
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
-    "name": "Quantum-Resistant Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "qrBTC",
-    "t": 1796925181.42778
-   },
-   {
-    "dauer": 243.2764298915863,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "7HqgKc4duDgazotZ2nvT4T847oryAgFkzoGPjEznpump",
-    "name": "Chaotic Rocket",
-    "sol": 1.446981611999999,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796925255.8133814
-   },
    {
     "dauer": 119.39958477020264,
     "ersteller_verkauft": true,
@@ -1032,6 +1010,11 @@
     "spaet": false,
     "symbol": "trust",
     "t": 1796928497.7713108
+   },
+   {
+    "mint": "24C2WQU9xHpS4b1ryCEUZ2fRQgCRzA7pVyi2nxQ5pump",
+    "spaet": true,
+    "t": 1796928909.2053983
    }
   ],
   "uebersicht": 1796926775.1396058
