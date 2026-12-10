@@ -803,47 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4388,
+ "laeufe": 4389,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796880384.1213434,
    1796883425.3919406
   ],
   "stunde": [
-   {
-    "dauer": 106.17403650283813,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "BcxPEUhVDNrw4PPYjumLquAFRfytBecreWEcfg7rpump",
-    "name": "Zcoin",
-    "sol": 0.3787516380000001,
-    "spaet": false,
-    "symbol": "Zcoin",
-    "t": 1796880244.2432487
-   },
-   {
-    "dauer": 234.72308135032654,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "EXCrMnLhzzjKLbH8EADQRQ8FwZeA9vGVsRjkfdoepump",
-    "name": "QPILLY",
-    "sol": 0.1842039710000002,
-    "spaet": false,
-    "symbol": "QPILLY",
-    "t": 1796880315.8977928
-   },
-   {
-    "dauer": 404.13978266716003,
-    "ersteller_verkauft": true,
-    "kaeufer": 567,
-    "mint": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
-    "name": "Quantum Whale",
-    "sol": 84.657796696,
-    "spaet": false,
-    "symbol": "OMURA",
-    "t": 1796880380.7465308
-   },
    {
     "dauer": 82.62082815170288,
     "ersteller_verkauft": false,
@@ -1061,6 +1027,16 @@
     "spaet": false,
     "symbol": "$DogeMoon",
     "t": 1796883578.5405664
+   },
+   {
+    "mint": "CNNZZPCxHJaSx9NLGvf1FaMaT8Tx7VvqpmE2NGdcpump",
+    "spaet": true,
+    "t": 1796883857.6962209
+   },
+   {
+    "mint": "E8FEUmNVVNGwE3XpJJ8phUW8BEiciWSvjN8s4kZnpump",
+    "spaet": true,
+    "t": 1796884004.5864215
    }
   ],
   "uebersicht": 1796880983.8885236
