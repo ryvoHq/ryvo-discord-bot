@@ -830,49 +830,15 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4533,
+ "laeufe": 4534,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796920681.2365677,
    1796921581.1702306,
    1796923127.8140745,
    1796924027.7320082
   ],
   "stunde": [
-   {
-    "dauer": 756.5044741630554,
-    "ersteller_verkauft": false,
-    "kaeufer": 949,
-    "mint": "8H6ab2dcyzsVskP3LK6q5eQrX9q7N2eVW2bvivxapump",
-    "name": "apeandcall",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "call",
-    "t": 1796920574.943067
-   },
-   {
-    "dauer": 92.36497759819031,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "NKH2xY6x8qVqoA6xkWHZG1gMGJo3f92f4pY9u5opump",
-    "name": "grishinka",
-    "sol": 0.9708707589999999,
-    "spaet": false,
-    "symbol": "greg",
-    "t": 1796920684.0079396
-   },
-   {
-    "dauer": 94.52635550498962,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "42S4C7aytQRRRXLbQ76dNovsTtPgbMr7acxPB3hZpump",
-    "name": "Get Rich Once",
-    "sol": 0.16214194199999987,
-    "spaet": false,
-    "symbol": "GRO",
-    "t": 1796920695.481108
-   },
    {
     "mint": "5pV5S2njY3ycS1wxKHPAPJgs8JYEBAyGTcQ1c2ExmNmZ",
     "spaet": true,
@@ -1113,6 +1079,33 @@
     "spaet": false,
     "symbol": "PUMPCHAN",
     "t": 1796924020.5325625
+   },
+   {
+    "mint": "Di6cviJui3Kth4r723GeswVsA5W8t4qTwQBsP9Drpump",
+    "spaet": true,
+    "t": 1796924103.5812757
+   },
+   {
+    "dauer": 816.669070482254,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "2ke3mqWntxLqV4LXwHKt7JdU1DvHWPSuzr5uAahtpump",
+    "name": "The Amazon Monkey",
+    "sol": 0.11174180100000031,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1796924105.2676222
+   },
+   {
+    "dauer": 176.17957377433777,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "nKAVavuffoP3vfpjDBFQEQPFDN7WePQvmV82DqRpump",
+    "name": "Weird Cat",
+    "sol": 9.374425693999996,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1796924118.217757
    }
   ],
   "uebersicht": 1796923127.8140745
