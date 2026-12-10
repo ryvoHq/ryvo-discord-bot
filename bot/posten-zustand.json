@@ -830,42 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4523,
+ "laeufe": 4524,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796918816.109598,
    1796919781.0638082,
-   1796920681.2365677
+   1796920681.2365677,
+   1796921581.1702306
   ],
   "stunde": [
-   {
-    "mint": "244LKPaNZyAeKR6jgmW8puEgYDSRM2jyGi7Eo5njpump",
-    "spaet": true,
-    "t": 1796917771.6651123
-   },
-   {
-    "dauer": 144.93104434013367,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "5Sg2bPyE7A47oTdTa8nFCDTB3NFD3suuGmeR3rVppump",
-    "name": "JEPO",
-    "sol": 0.15047588299999975,
-    "spaet": false,
-    "symbol": "JEPO",
-    "t": 1796917818.8945186
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "iK24s1uRMRVstc2XiXUyqgDVSLocnWWZEQAZSdxpump",
-    "name": "CIES",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CIES",
-    "t": 1796917899.4612281
-   },
    {
     "mint": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH",
     "spaet": true,
@@ -1096,6 +1070,17 @@
     "mint": "34TcFCc1u5k82ArkSToUTypWUe4DvqHKM1EsCXdypump",
     "spaet": true,
     "t": 1796921161.331789
+   },
+   {
+    "dauer": 624.30917096138,
+    "ersteller_verkauft": true,
+    "kaeufer": 255,
+    "mint": "4mkyGb7kdmUG2oxZW7XXUhGZNeEwJKw73XTMWJzepump",
+    "name": "NBC100: The Live Celebration",
+    "sol": 86.95867140099999,
+    "spaet": false,
+    "symbol": "NBC100",
+    "t": 1796921517.7776437
    }
   ],
   "uebersicht": 1796918516.0695245
