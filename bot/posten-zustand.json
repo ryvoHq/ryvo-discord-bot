@@ -803,24 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4411,
+ "laeufe": 4412,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796887676.869787
   ],
   "stunde": [
-   {
-    "dauer": 256.24813294410706,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "4dGGRe9sgwHPtBWa8SDTvNEbvdNNUPBVRG1sp5Edpump",
-    "name": "67%",
-    "sol": 0.43037335699999996,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1796886676.108816
-   },
    {
     "mint": "FDw3jPj33S68zgzmk2cxy8NCSda9uaM2Z4TCVQyPpump",
     "spaet": true,
@@ -997,6 +986,22 @@
     "mint": "6XL94pLHLMUFuxqTgHoeSrSuFk4AFct71KBrnrBbpump",
     "spaet": true,
     "t": 1796889988.7888718
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dzs7u3RWCYPg9d5qM9CaJsKso5c4nkKaT95P6Hspump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AU79",
+    "t": 1796890288.1487277
+   },
+   {
+    "mint": "HtSgYxr7cyuQQLR8wUU3eQbZMb58Tc5tQqVtv86FCft1",
+    "spaet": true,
+    "t": 1796890391.993196
    }
   ],
   "uebersicht": 1796888276.4737024
