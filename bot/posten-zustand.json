@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4350,
+ "laeufe": 4351,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796873039.3788588
   ],
   "stunde": [
-   {
-    "dauer": 73.83131384849548,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "D2Nrg2hfFGqAnscTX5BMzkE4e6idhzPzKZfxDrfEpump",
-    "name": "Gladiators",
-    "sol": 2.0409262079999997,
-    "spaet": false,
-    "symbol": "TGLAD",
-    "t": 1796869546.3169622
-   },
-   {
-    "dauer": 373.72762727737427,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "3dnFu6jWaGynjy2K3wxk8yakh7tPQpf8qAjRRtbBpump",
-    "name": "GIGACAT",
-    "sol": -1.1663257279999883,
-    "spaet": false,
-    "symbol": "GIGACAT",
-    "t": 1796869676.408243
-   },
    {
     "dauer": 117.04581880569458,
     "ersteller_verkauft": true,
@@ -1110,6 +1088,16 @@
     "spaet": false,
     "symbol": "HWELLA",
     "t": 1796872954.0014403
+   },
+   {
+    "mint": "E3sUnv8Wsceu62EAFhSXkrNjcZnJtGeapuau11gmpump",
+    "spaet": true,
+    "t": 1796873140.9949043
+   },
+   {
+    "mint": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
+    "spaet": true,
+    "t": 1796873227.9643257
    }
   ],
   "uebersicht": 1796873039.3788588
