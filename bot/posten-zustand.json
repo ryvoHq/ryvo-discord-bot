@@ -830,33 +830,11 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4436,
+ "laeufe": 4437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 229.61376667022705,
-    "ersteller_verkauft": false,
-    "kaeufer": 140,
-    "mint": "3xFDxUGuZYPPNrRWyaQnFs43CexyT1x3hJbQqfuApump",
-    "name": "Treasures Finance",
-    "sol": 85.00535931100002,
-    "spaet": false,
-    "symbol": "Treasures",
-    "t": 1796893572.730421
-   },
-   {
-    "dauer": 269.95444345474243,
-    "ersteller_verkauft": false,
-    "kaeufer": 149,
-    "mint": "8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump",
-    "name": "TwoStrangers",
-    "sol": 85.00535934099995,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1796893688.2732482
-   },
    {
     "dauer": 381.26714611053467,
     "ersteller_verkauft": true,
@@ -980,6 +958,11 @@
     "spaet": false,
     "symbol": "Pumpball",
     "t": 1796896864.1497052
+   },
+   {
+    "mint": "2yah2CoRTnbEF9xzhBP6zPkWn8qNgy627AT8vKxspump",
+    "spaet": true,
+    "t": 1796897221.5892198
    }
   ],
   "uebersicht": 1796895918.3109117
