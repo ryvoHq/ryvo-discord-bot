@@ -830,36 +830,16 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4480,
+ "laeufe": 4481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796906954.6817217,
-   1796909054.464915
+   1796909054.464915,
+   1796909654.8938963,
+   1796909654.8938963
   ],
   "stunde": [
-   {
-    "dauer": 245.33005619049072,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "4iYmNm3YdQtRnwcAHHgoB91fZH6x33bTgV8hpysEpump",
-    "name": "QUAIT",
-    "sol": 0.060980112000000024,
-    "spaet": false,
-    "symbol": "QT",
-    "t": 1796905806.8238301
-   },
-   {
-    "dauer": 150.9925365447998,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "6RFQgae2a1FwJK33rNwsJtjsNxetttzERaU3AwtEpump",
-    "name": "NPC9000",
-    "sol": 0.248615983,
-    "spaet": false,
-    "symbol": "Solana",
-    "t": 1796906039.9340692
-   },
    {
     "dauer": 155.76537418365479,
     "ersteller_verkauft": true,
@@ -1027,6 +1007,50 @@
     "mint": "CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump",
     "spaet": true,
     "t": 1796909079.4877791
+   },
+   {
+    "dauer": 55.33817219734192,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+    "name": "Calypso",
+    "sol": 85.00535909300002,
+    "spaet": false,
+    "symbol": "Calypso",
+    "t": 1796909417.4676416
+   },
+   {
+    "dauer": 438.619003534317,
+    "ersteller_verkauft": true,
+    "kaeufer": 478,
+    "mint": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+    "name": "Garlic Coin",
+    "sol": 83.73356518699994,
+    "spaet": false,
+    "symbol": "GARLIC",
+    "t": 1796909535.2089458
+   },
+   {
+    "dauer": 146.7172930240631,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Ae2ExoQChZ643HATriri7ypr7AFLihEAwT3Zsnu4pump",
+    "name": "speedrun",
+    "sol": 0.07536075599999995,
+    "spaet": false,
+    "symbol": "speedrun",
+    "t": 1796909554.8902671
+   },
+   {
+    "dauer": 1283.6494014263153,
+    "ersteller_verkauft": true,
+    "kaeufer": 734,
+    "mint": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump",
+    "name": "meep",
+    "sol": 85.30640421799963,
+    "spaet": false,
+    "symbol": "meep",
+    "t": 1796909648.8651323
    }
   ],
   "uebersicht": 1796907554.8627589
