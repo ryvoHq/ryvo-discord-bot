@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4554,
+ "laeufe": 4555,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,22 +840,6 @@
    1796929527.920567
   ],
   "stunde": [
-   {
-    "mint": "BgfsMhEyJVJSwiQDYDyFN5uRjMkDbDXPtHTW2mUCFqqj",
-    "spaet": true,
-    "t": 1796926335.3033628
-   },
-   {
-    "dauer": 1406.426528930664,
-    "ersteller_verkauft": false,
-    "kaeufer": 343,
-    "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
-    "name": "Anime Bitcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ABTC",
-    "t": 1796926496.5675075
-   },
    {
     "dauer": 14.464754819869995,
     "ersteller_verkauft": false,
@@ -1034,6 +1018,33 @@
     "spaet": false,
     "symbol": "$cherry",
     "t": 1796929768.2528512
+   },
+   {
+    "dauer": 572.2935786247253,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "Ca6nFjdJ5daYAAJcHpAhL2WVCSvC4rHSfs4SE9oUpump",
+    "name": "CHARLOT",
+    "sol": 0.3874459109999997,
+    "spaet": false,
+    "symbol": "CHARLOT",
+    "t": 1796929953.5942388
+   },
+   {
+    "mint": "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump",
+    "spaet": true,
+    "t": 1796929986.7817986
+   },
+   {
+    "dauer": 42.69269776344299,
+    "ersteller_verkauft": false,
+    "kaeufer": 338,
+    "mint": "2527fVL4hvH1Qk6PzcYpE899X2Z4Dudw6D5iU9j8pump",
+    "name": "subagent",
+    "sol": 85.0053599239997,
+    "spaet": false,
+    "symbol": "subagent",
+    "t": 1796929989.0634167
    }
   ],
   "uebersicht": 1796926775.1396058
