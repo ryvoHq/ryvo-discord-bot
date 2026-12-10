@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4402,
+ "laeufe": 4403,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -812,17 +812,6 @@
    1796887676.869787
   ],
   "stunde": [
-   {
-    "dauer": 78.5433497428894,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "7TQ4mGWd5LBcAFCE38iDdyXSubPxZt5Kcjb1U66Apump",
-    "name": "grumpy cat",
-    "sol": 4.430838851000001,
-    "spaet": false,
-    "symbol": "grumpy",
-    "t": 1796884271.969839
-   },
    {
     "dauer": 89.82608723640442,
     "ersteller_verkauft": true,
@@ -979,6 +968,11 @@
     "spaet": false,
     "symbol": "satoshipad",
     "t": 1796887629.790929
+   },
+   {
+    "mint": "Bttq5PptwcRL9bZeyTHo9B8CnwSAx5qkwo6vXB6vpump",
+    "spaet": true,
+    "t": 1796887879.4634962
    }
   ],
   "uebersicht": 1796884625.5841844
