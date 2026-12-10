@@ -803,35 +803,13 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4389,
+ "laeufe": 4390,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796883425.3919406
   ],
   "stunde": [
-   {
-    "dauer": 82.62082815170288,
-    "ersteller_verkauft": false,
-    "kaeufer": 358,
-    "mint": "2E1PumS7vzHQdNANnxjryXXFkWp13QUmWo9nfvropump",
-    "name": "Quantum Doge",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QOGE",
-    "t": 1796880628.5727575
-   },
-   {
-    "dauer": 667.0663375854492,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "9KkbHm63pkrnqhUxequfDztq2YCVMWDn7YgZn5Aopump",
-    "name": "$SAT",
-    "sol": 0.1809345060000006,
-    "spaet": false,
-    "symbol": "$Sat",
-    "t": 1796880683.7612777
-   },
    {
     "dauer": 1155.5522482395172,
     "ersteller_verkauft": false,
@@ -1037,6 +1015,17 @@
     "mint": "E8FEUmNVVNGwE3XpJJ8phUW8BEiciWSvjN8s4kZnpump",
     "spaet": true,
     "t": 1796884004.5864215
+   },
+   {
+    "dauer": 78.5433497428894,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "7TQ4mGWd5LBcAFCE38iDdyXSubPxZt5Kcjb1U66Apump",
+    "name": "grumpy cat",
+    "sol": 4.430838851000001,
+    "spaet": false,
+    "symbol": "grumpy",
+    "t": 1796884271.969839
    }
   ],
   "uebersicht": 1796880983.8885236
