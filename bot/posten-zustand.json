@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4603,
+ "laeufe": 4604,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,55 +838,6 @@
    1796942101.958752
   ],
   "stunde": [
-   {
-    "dauer": 481.88067626953125,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "ByvZ2CaMcdFDi1SttHP6zoeRsEVhebDzu32m7MSUpump",
-    "name": "Rabbit",
-    "sol": 0.10464641200000023,
-    "spaet": false,
-    "symbol": "rabbit",
-    "t": 1796939774.8491216
-   },
-   {
-    "mint": "AW9tx9b8rMWtuwCAnJmkXvqQXNd8e4scYzMLKmx14DWy",
-    "spaet": true,
-    "t": 1796939887.676651
-   },
-   {
-    "dauer": 136.58176231384277,
-    "ersteller_verkauft": false,
-    "kaeufer": 516,
-    "mint": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
-    "name": "cryptoshekel",
-    "sol": 83.64125900799998,
-    "spaet": false,
-    "symbol": "cryptoshekel",
-    "t": 1796939890.6032934
-   },
-   {
-    "dauer": 253.91089725494385,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "6ppFqseTcw7496oC1myX9JAKDPVbxrThJLMEhATipump",
-    "name": "buzz cut",
-    "sol": 0.8775947500000004,
-    "spaet": false,
-    "symbol": "buzz",
-    "t": 1796939927.0253882
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "39P9XX8P78hFxDqpKnAH7xhu4kemFo3baKHCqwFgpump",
-    "name": "Groktora",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKTORA",
-    "t": 1796939951.3195336
-   },
    {
     "dauer": 164.14571261405945,
     "ersteller_verkauft": true,
@@ -1197,6 +1148,31 @@
     "spaet": false,
     "symbol": "QWOJAK",
     "t": 1796943235.0057974
+   },
+   {
+    "mint": "68HNG1FiDTKeWjFVBv4Y9Vb31Yb2Q7H17z51FJ4Zpump",
+    "spaet": true,
+    "t": 1796943405.117368
+   },
+   {
+    "mint": "4RMUSAhHjMpTpZw4EFz8RcYw3T8H7bZayX58x1B2pump",
+    "spaet": true,
+    "t": 1796943485.5716925
+   },
+   {
+    "mint": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+    "spaet": true,
+    "t": 1796943531.1849375
+   },
+   {
+    "mint": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+    "spaet": true,
+    "t": 1796943546.4029424
+   },
+   {
+    "mint": "Du9fmwo9Uh9cBYpZvooB6YFvizJCzfZawNAiFbMr9c6C",
+    "spaet": true,
+    "t": 1796943606.3706179
    }
   ],
   "uebersicht": 1796941800.950513
@@ -1256,8 +1232,8 @@
    "zeit": 1796922226.950589
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796914800000,
-   "zeit": 1796918514.4254272
+   "t": 1796940000000,
+   "zeit": 1796943647.320169
   }
  },
  "status_nachricht": "1575110333385801839",
