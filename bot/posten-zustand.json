@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4506,
+ "laeufe": 4507,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,17 +838,6 @@
    1796915150.066954
   ],
   "stunde": [
-   {
-    "dauer": 297.7047402858734,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "5NgyqHBWjTV6NtAj3BFmGYwRsqWUPzCSgEWevFvjpump",
-    "name": "BRAAAAAAAP",
-    "sol": 0.061499201000000975,
-    "spaet": false,
-    "symbol": "BRAAAAAAAP",
-    "t": 1796913045.473762
-   },
    {
     "mint": "J6AqjLJ3Bv9ehY9XfRHzqTB3pdaeuev4xZJpVdwy3RJB",
     "spaet": true,
@@ -1165,6 +1154,22 @@
     "mint": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
     "spaet": true,
     "t": 1796915940.8387
+   },
+   {
+    "mint": "2GsbATPSnwCABP2wxRxacrTSar891sXVYV2wqxXEpump",
+    "spaet": true,
+    "t": 1796916456.4898698
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HhPb5Keg37nuShAo1L6pkNfUSZoyswD4hwrZsEkpump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1796916520.989374
    }
   ],
   "uebersicht": 1796914846.3306043
@@ -1190,7 +1195,7 @@
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1796915447.5760984,
-  "xyz:SILVER": 1796865397.4132535,
+  "xyz:SILVER": 1796916717.4568331,
   "xyz:TSLA": 1796913647.9270172,
   "xyz:XYZ100": 1796913647.9270172
  },
