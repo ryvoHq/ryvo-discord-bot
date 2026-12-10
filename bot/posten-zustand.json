@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4345,
+ "laeufe": 4346,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,28 +811,6 @@
    1796871845.6826012
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JKXz91SoouUmkZAke1TaYzsd4xjyvxpYeL1ELmEpump",
-    "name": "United Bitcoin Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UBF",
-    "t": 1796868282.1244698
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "gFeRwNLcjHJ3wwiXcitnzeWjFp4dg1GPrZNkr3rpump",
-    "name": "UK FINANCIAL MOONSHOT TOKEN",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UKFLMS",
-    "t": 1796868471.9630406
-   },
    {
     "dauer": 402.71250653266907,
     "ersteller_verkauft": false,
@@ -1041,6 +1019,64 @@
     "spaet": false,
     "symbol": "CRN",
     "t": 1796871662.0314384
+   },
+   {
+    "mint": "E2pXvdfGEAVuqv3GUnhhqY8wUrt6pCUVZhdbtRpEpump",
+    "spaet": true,
+    "t": 1796871874.3617873
+   },
+   {
+    "dauer": 10.285903930664062,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+    "name": "Quanticular",
+    "sol": 85.00535907100002,
+    "spaet": false,
+    "symbol": "QUANTICULAR",
+    "t": 1796872012.6304166
+   },
+   {
+    "mint": "B3iPd6ByajPhXHQLRjRfcKeA8PM7prXbDiJhxhWXpump",
+    "spaet": true,
+    "t": 1796872030.0940824
+   },
+   {
+    "mint": "H54g9NmRyuvkpFdQdtYC5kKSKwDQmJZprybHXdTSpump",
+    "spaet": true,
+    "t": 1796872066.2806904
+   },
+   {
+    "mint": "3ANLLhDtHULNoN6iiAfKc9PocdTdXuGTDU4y1Gh1pump",
+    "spaet": true,
+    "t": 1796872084.356208
+   },
+   {
+    "mint": "3KakhzyF2Mekw9Xo8sDv9oZXpqJwLWCkVYcQokAxpump",
+    "spaet": true,
+    "t": 1796872116.0058866
+   },
+   {
+    "dauer": 73.74918389320374,
+    "ersteller_verkauft": false,
+    "kaeufer": 342,
+    "mint": "VZZ4BZq7WLTAQE3tx9XykcPzY1QyHVEWyY2tZ5Rpump",
+    "name": "pet",
+    "sol": 85.00535995699981,
+    "spaet": false,
+    "symbol": "pet",
+    "t": 1796872121.193497
+   },
+   {
+    "dauer": 166.85096073150635,
+    "ersteller_verkauft": true,
+    "kaeufer": 170,
+    "mint": "HwrrMegegZFgWoHNKLQgLDHm5LqK9oZRBgHmpfLJpump",
+    "name": "Starknet",
+    "sol": 84.71732418399992,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796872130.6903737
    }
   ],
   "uebersicht": 1796869341.1678665
