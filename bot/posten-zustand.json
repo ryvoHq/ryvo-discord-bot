@@ -803,51 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4334,
+ "laeufe": 4335,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796867540.485231
+   1796867540.485231,
+   1796869041.29751
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MyvmyMijnEZMaUF4K8dbu34LWuHBPPQhv67W11Apump",
-    "name": "MoveMint",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MINT",
-    "t": 1796865366.5575392
-   },
-   {
-    "mint": "DTCx6nvJGwgvTtw1qMj4R4EPEp8wM713LwkTFxZJpump",
-    "spaet": true,
-    "t": 1796865402.811396
-   },
-   {
-    "dauer": 8.63940691947937,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "6oPRAmJunFfBUK2Vt6NSTeAdsjG5XkmkbWpNRdcCpump",
-    "name": "Quantum Pepe",
-    "sol": 85.00535908900001,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796865410.4176493
-   },
-   {
-    "dauer": 495.741446018219,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "8vWSa7ujhULRTuJwBwugjNWTHftRGcUWb7tTNsvrpump",
-    "name": "QUANTICULAR",
-    "sol": 0.7850396529999987,
-    "spaet": false,
-    "symbol": "QUANT",
-    "t": 1796865439.8804905
-   },
    {
     "mint": "GbhK9nSpc7zbhXVcGHsgG22SjjM1vF5TaXa2EbfLpump",
     "spaet": true,
@@ -1160,6 +1123,39 @@
     "spaet": false,
     "symbol": "$CHODE ",
     "t": 1796868714.3058743
+   },
+   {
+    "dauer": 1082.0797114372253,
+    "ersteller_verkauft": false,
+    "kaeufer": 388,
+    "mint": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+    "name": "Schrödinger's Fart",
+    "sol": 88.69942362899997,
+    "spaet": false,
+    "symbol": "qFART",
+    "t": 1796868768.9528453
+   },
+   {
+    "dauer": 370.43681478500366,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "641gQ2MbBFwQejKYAwWMy8rXTLWUaJLi1V6ciZampump",
+    "name": "Schrödinger's Fart",
+    "sol": 85.00535909900005,
+    "spaet": false,
+    "symbol": "qFART",
+    "t": 1796868970.408553
+   },
+   {
+    "dauer": 82.51891660690308,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "5PFnVvqc5RbA8qknu2M6gbiNg4q2AFQYWP7yx6cCpump",
+    "name": "Chaotic Rocket",
+    "sol": 28.349828459999994,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796868982.117543
    }
   ],
   "uebersicht": 1796865694.786241
