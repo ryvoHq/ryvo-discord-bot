@@ -803,7 +803,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4335,
+ "laeufe": 4336,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -811,22 +811,6 @@
    1796869041.29751
   ],
   "stunde": [
-   {
-    "mint": "GbhK9nSpc7zbhXVcGHsgG22SjjM1vF5TaXa2EbfLpump",
-    "spaet": true,
-    "t": 1796865465.133681
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "oNpqBDzwbMhKpgCXcA7hHMZYK5GsQXK6CYFZG8Rpump",
-    "name": "XDC NETWORK",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "XDC NET",
-    "t": 1796865627.8364022
-   },
    {
     "dauer": 968.2114889621735,
     "ersteller_verkauft": true,
@@ -1156,9 +1140,19 @@
     "spaet": false,
     "symbol": "CHAROC",
     "t": 1796868982.117543
+   },
+   {
+    "mint": "7Gnbof5Hw4iv6CkiSY6y8mtcPvUKcEPkgrQ5ds4ipump",
+    "spaet": true,
+    "t": 1796869151.6537454
+   },
+   {
+    "mint": "B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump",
+    "spaet": true,
+    "t": 1796869166.5153182
    }
   ],
-  "uebersicht": 1796865694.786241
+  "uebersicht": 1796869341.1678665
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
