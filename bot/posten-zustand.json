@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4579,
+ "laeufe": 4580,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,22 +838,6 @@
    1796934753.6844852
   ],
   "stunde": [
-   {
-    "dauer": 357.0430612564087,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "2Z5ADWiwudJgACrSMU2tWwKDnp12n9WEKwp3TN1wpump",
-    "name": "PALANTIR AI",
-    "sol": -0.020249202000000126,
-    "spaet": false,
-    "symbol": "PLTR",
-    "t": 1796933264.115393
-   },
-   {
-    "mint": "HxWCTS8w3tChaAUkGqmMaQj31SED4pWR6L7EMW5Rpump",
-    "spaet": true,
-    "t": 1796933293.1034536
-   },
    {
     "dauer": 185.32237648963928,
     "ersteller_verkauft": false,
@@ -1160,6 +1144,28 @@
     "mint": "CXGtyC3rvKJCxC6wmXp76kHuKsseMg3TAEcHjQcNpump",
     "spaet": true,
     "t": 1796936846.7852058
+   },
+   {
+    "dauer": 161.19883823394775,
+    "ersteller_verkauft": false,
+    "kaeufer": 769,
+    "mint": "FDmRzd3MfLHEvCndVNEujXnwwAFUNkp742AmzSqDpump",
+    "name": "Dogcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1796936893.8640673
+   },
+   {
+    "dauer": 1231.7709519863129,
+    "ersteller_verkauft": true,
+    "kaeufer": 131,
+    "mint": "7Ezx5iLbHJVZVRb9U1zRvw5DS1Y8JAD1PZpp8wVppump",
+    "name": "fomo",
+    "sol": 84.65856102299995,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796937112.4716752
    }
   ],
   "uebersicht": 1796934094.6780765
