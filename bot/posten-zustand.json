@@ -803,40 +803,14 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4344,
+ "laeufe": 4345,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796869041.29751
+   1796869041.29751,
+   1796871845.6826012
   ],
   "stunde": [
-   {
-    "mint": "G6j5EMoRGwP5nXZn6N8mEQiQtAaaCooJJaih8gFgxEtH",
-    "spaet": true,
-    "t": 1796867953.0634432
-   },
-   {
-    "dauer": 84.78170776367188,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "HPzQbgLCZH665TMyQmgBXdYiXchyrFazqM2hANeSpump",
-    "name": "OTTERPRENEUR",
-    "sol": 1.166119606,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796868039.4713564
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "kxKQqJSY3vi1iQ7ZeKb69MDBQ5fWRRpTpmQPuCUpump",
-    "name": "OP_CAT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "OPCAT",
-    "t": 1796868044.6264374
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1045,6 +1019,28 @@
     "spaet": false,
     "symbol": "Trader",
     "t": 1796871278.509711
+   },
+   {
+    "dauer": 592.9352242946625,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "HtpHvYe3kZxpZUote2Hq6vs2uTibRRg6LrC8UHe6pump",
+    "name": "MAGNUS ",
+    "sol": 0.15552995600000008,
+    "spaet": false,
+    "symbol": "MAG",
+    "t": 1796871642.9923115
+   },
+   {
+    "dauer": 563.4520027637482,
+    "ersteller_verkauft": true,
+    "kaeufer": 294,
+    "mint": "4QTD49geg3djrJCtPkCmF8RwSw4i1NkFCXwTzo41pump",
+    "name": "CHRONOS AI",
+    "sol": 91.21609480299989,
+    "spaet": false,
+    "symbol": "CRN",
+    "t": 1796871662.0314384
    }
   ],
   "uebersicht": 1796869341.1678665
@@ -1076,8 +1072,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1796821200000,
-   "zeit": 1796825067.1556623
+   "t": 1796868000000,
+   "zeit": 1796871837.8301356
   },
   "fvg:ETH": {
    "t": 1796821200000,
@@ -1088,16 +1084,16 @@
    "zeit": 1796825067.1556623
   },
   "fvg:xyz:GOLD": {
-   "t": 1796850000000,
-   "zeit": 1796853796.9701648
+   "t": 1796868000000,
+   "zeit": 1796871837.8301356
   },
   "fvg:xyz:SP500": {
-   "t": 1796648400000,
-   "zeit": 1796652279.52311
+   "t": 1796868000000,
+   "zeit": 1796871837.8301356
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796828400000,
-   "zeit": 1796832065.2025208
+   "t": 1796868000000,
+   "zeit": 1796871837.8301356
   },
   "smt:BTC:ETH": {
    "t": 1796832000000,
