@@ -864,43 +864,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4911,
+ "laeufe": 4912,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797025403.5678413,
-   1797025403.5678413,
    1797027547.3665414,
    1797028746.9723237
   ],
   "stunde": [
-   {
-    "mint": "2fSbhFkqNcbodX5gBcQnoFf9BPLcyXkw9jHDErP1pump",
-    "spaet": true,
-    "t": 1797025217.6471984
-   },
-   {
-    "dauer": 2530.3660526275635,
-    "ersteller_verkauft": false,
-    "kaeufer": 788,
-    "mint": "nLN1ajRRJbxK2bViJENkaVeAuLigPEWycc1fXHLpump",
-    "name": "Stare of Doom",
-    "sol": 76.66372124399963,
-    "spaet": false,
-    "symbol": "Doom",
-    "t": 1797025271.1861515
-   },
-   {
-    "dauer": 287.1947762966156,
-    "ersteller_verkauft": true,
-    "kaeufer": 611,
-    "mint": "3AyQ6RT1ypUBpYABdUkS9u7mv5ixibDDc5yAEcorpotc",
-    "name": "OTChy",
-    "sol": 84.87943517299976,
-    "spaet": false,
-    "symbol": "OTChy",
-    "t": 1797025370.8781855
-   },
    {
     "dauer": 81.8965470790863,
     "ersteller_verkauft": true,
@@ -1210,6 +1181,33 @@
     "spaet": false,
     "symbol": "QWERTY",
     "t": 1797028629.6091576
+   },
+   {
+    "mint": "61j8F5QN9wzJBTTeajZQmNr6vKuYeSikkTD8MJ8Zpump",
+    "spaet": true,
+    "t": 1797028834.6870792
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JAfS27RxcPKZhG1CHH8F7DgZEGXfw7kefoBGL3KFpump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797028836.343778
+   },
+   {
+    "dauer": 185.75777387619019,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "5VK7GiQUgL2VCqUERyWJLB82j6trPKNJuXzvkXSyNtMa",
+    "name": "Quantum Panic",
+    "sol": 85.00535936099996,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797029068.6251423
    }
   ],
   "uebersicht": 1797025703.4831343
