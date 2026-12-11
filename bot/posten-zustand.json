@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4760,
+ "laeufe": 4761,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,17 +856,6 @@
    1796985815.2830868
   ],
   "stunde": [
-   {
-    "dauer": 402.57613587379456,
-    "ersteller_verkauft": true,
-    "kaeufer": 389,
-    "mint": "tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump",
-    "name": "Punch",
-    "sol": 85.25001518700022,
-    "spaet": false,
-    "symbol": "PUNCH",
-    "t": 1796983737.9055278
-   },
    {
     "dauer": 398.16808438301086,
     "ersteller_verkauft": true,
@@ -1007,6 +996,22 @@
     "spaet": false,
     "symbol": "Dune",
     "t": 1796987000.556047
+   },
+   {
+    "dauer": 363.8846459388733,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
+    "name": "Punch",
+    "sol": 0.4882328289999998,
+    "spaet": false,
+    "symbol": "Punch",
+    "t": 1796987077.9741244
+   },
+   {
+    "mint": "6XaRuN13XbBLYD8QmALK724mtqQ64WHsrMc7t6RBpump",
+    "spaet": true,
+    "t": 1796987297.708663
    }
   ],
   "uebersicht": 1796984015.4243236
