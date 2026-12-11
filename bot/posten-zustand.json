@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4787,
+ "laeufe": 4788,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "dauer": 114.14677405357361,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "DtCPucyWKkMqtQzRFcZsq42K83gEQR3pj1XwdCDspump",
-    "name": "OTTERPRENEUR",
-    "sol": 1.2814661349999998,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1796991301.3326452
-   },
    {
     "dauer": 44.02059030532837,
     "ersteller_verkauft": false,
@@ -1099,9 +1088,42 @@
     "spaet": false,
     "symbol": "HEART",
     "t": 1796994639.5709481
+   },
+   {
+    "dauer": 123.74504160881042,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "34hj4XrfGLLxqFSpTG2QyZemabMpRH2PqyD6RS2Vpump",
+    "name": "apeinpain",
+    "sol": 85.00535908500005,
+    "spaet": false,
+    "symbol": "pain",
+    "t": 1796994662.7313735
+   },
+   {
+    "dauer": 358.3578984737396,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "4jMWMu11FYpDPjHUuL3CP3LeHHe6VuFiyqnDbzpG1qUd",
+    "name": "Little Banana",
+    "sol": -0.16761906900000145,
+    "spaet": false,
+    "symbol": "LITTLEBA",
+    "t": 1796994686.0456398
+   },
+   {
+    "dauer": 938.4761452674866,
+    "ersteller_verkauft": true,
+    "kaeufer": 149,
+    "mint": "4Mk9P2yLm6mzuA2Puvj6767qKykQBJvVjdrkyfsqAtQK",
+    "name": "Bitcoin Panic",
+    "sol": 85.00535933500005,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1796994811.7310584
    }
   ],
-  "uebersicht": 1796991293.4240103
+  "uebersicht": 1796994947.966309
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
