@@ -847,38 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4678,
+ "laeufe": 4679,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796961136.275113,
    1796963583.118517,
    1796963883.0189548,
    1796964182.746266
   ],
   "stunde": [
-   {
-    "dauer": 74.2463538646698,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "GoiL8RNWADtp9q35yKeWbbV6AVDg5DnNEahqjt97pump",
-    "name": "🍌 BANANA WIZARD",
-    "sol": 0.34525188399999995,
-    "spaet": false,
-    "symbol": "$BWIZ",
-    "t": 1796961072.1816475
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "gtHsoUB53Ws6UrJSDR8QnhZFUDBvs1hqxTALxwWpump",
-    "name": "SPCX8F",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SPCX8F",
-    "t": 1796961111.2402878
-   },
    {
     "mint": "wys6UJyzdE7u199ghYHqMrhbvaP2HxqCgNYkZSUapix",
     "spaet": true,
@@ -1182,9 +1159,25 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1796964401.831915
+   },
+   {
+    "mint": "jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump",
+    "spaet": true,
+    "t": 1796964629.2958558
+   },
+   {
+    "dauer": 174.36063241958618,
+    "ersteller_verkauft": false,
+    "kaeufer": 190,
+    "mint": "F1Qif9DmBiQtHTkaBcpkWQGhqKwYCcbqgccni79Mpump",
+    "name": "TwoStrangers",
+    "sol": 85.00535947500006,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1796964757.3197453
    }
   ],
-  "uebersicht": 1796961136.275113
+  "uebersicht": 1796964783.1732643
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
