@@ -847,26 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4688,
+ "laeufe": 4689,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796963883.0189548,
    1796964182.746266,
    1796966935.950897
   ],
   "stunde": [
-   {
-    "dauer": 817.1056888103485,
-    "ersteller_verkauft": false,
-    "kaeufer": 692,
-    "mint": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
-    "name": "Status",
-    "sol": 84.15952462899972,
-    "spaet": false,
-    "symbol": "STATUS",
-    "t": 1796963712.9295967
-   },
    {
     "dauer": 351.24088644981384,
     "ersteller_verkauft": true,
@@ -1199,6 +1187,44 @@
     "spaet": false,
     "symbol": "RUNNER",
     "t": 1796967202.131054
+   },
+   {
+    "dauer": 207.22616314888,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "CXYrnUZ1wHw4xf7akAUqAruJjbCptZ7nVnfcdKXnpump",
+    "name": "payday",
+    "sol": 1.2043257309999986,
+    "spaet": false,
+    "symbol": "$payday",
+    "t": 1796967337.407943
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "rqgDwbp1yoipKSekUqxYupe7XFLTZkRwRUXwJoSpump",
+    "name": "National Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1796967391.1130002
+   },
+   {
+    "mint": "EKheS6c8VGF9zToTEPTNnQGiMg91iTvznMVv1dobpsH8",
+    "spaet": true,
+    "t": 1796967412.043457
+   },
+   {
+    "dauer": 586.5184631347656,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "GZVYA4uAX4XjddhjqLetkp8u4UtQ4inUXsMaeUGhpump",
+    "name": "HANS",
+    "sol": 0.24998253999999986,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1796967495.9831185
    }
   ],
   "uebersicht": 1796964783.1732643
