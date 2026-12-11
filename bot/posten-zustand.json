@@ -864,13 +864,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4917,
+ "laeufe": 4918,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797027547.3665414,
    1797028746.9723237,
-   1797029990.977779
+   1797029990.977779,
+   1797030890.0758512
   ],
   "stunde": [
    {
@@ -1318,6 +1319,33 @@
     "mint": "ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump",
     "spaet": true,
     "t": 1797030505.2372053
+   },
+   {
+    "dauer": 1620.61794090271,
+    "ersteller_verkauft": true,
+    "kaeufer": 458,
+    "mint": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+    "name": "Hashcover",
+    "sol": 86.2513342169998,
+    "spaet": false,
+    "symbol": "HASHCOVER",
+    "t": 1797030701.0479748
+   },
+   {
+    "dauer": 1326.8671774864197,
+    "ersteller_verkauft": true,
+    "kaeufer": 253,
+    "mint": "BuytanVG7vh2ibzx1wMhgTnBUV3dkYFfXhgMJ2wcpump",
+    "name": "GPT-6.3 Astra",
+    "sol": 86.23804161300002,
+    "spaet": false,
+    "symbol": "GPT6.3",
+    "t": 1797030734.7729154
+   },
+   {
+    "mint": "EsYbmNyBYcrSFCvDkmHzodmgTWXqG3NxAU7DBPwTpump",
+    "spaet": true,
+    "t": 1797030879.1613727
    }
   ],
   "uebersicht": 1797029990.977779
