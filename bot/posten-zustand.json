@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4902,
+ "laeufe": 4903,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,17 +873,6 @@
    1797025403.5678413
   ],
   "stunde": [
-   {
-    "dauer": 144.90176010131836,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "3tCU87onZ9XvsTfzMUH4Hf2aRdFhP3mxPrSLGCycpump",
-    "name": "fuck",
-    "sol": 0.19631332599999965,
-    "spaet": false,
-    "symbol": "fuck",
-    "t": 1797022943.770416
-   },
    {
     "mint": "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump",
     "spaet": true,
@@ -1253,6 +1242,55 @@
     "spaet": false,
     "symbol": "Gates",
     "t": 1797026267.7088616
+   },
+   {
+    "dauer": 5.028345346450806,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9WFQNiz54aPav5rCHhZh1a4gsukKeYdsch6pKyEjpump",
+    "name": "Gates",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Bill Gates",
+    "t": 1797026359.4294696
+   },
+   {
+    "dauer": 240.652361869812,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "E7FGy17n96MKvaxVezrYMwFeTH7YsMNouwEgk2TJpump",
+    "name": "LMAO",
+    "sol": 0.8221519399999989,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797026460.7495053
+   },
+   {
+    "dauer": 52.61641788482666,
+    "ersteller_verkauft": false,
+    "kaeufer": 390,
+    "mint": "4TgThe2zzBYQbNb9qCiMh14HC111nAXbXzZaky9Bpump",
+    "name": "ALIEN INU",
+    "sol": 97.52809036399992,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1797026525.4938097
+   },
+   {
+    "dauer": 431.3104350566864,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "31hngKJPbsGXsmPQJQjPswVTmJkWcCz3vnya3GfJpump",
+    "name": "Looksmax CATE",
+    "sol": 0.004147597000000024,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797026527.2887068
+   },
+   {
+    "mint": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim",
+    "spaet": true,
+    "t": 1797026534.3371623
    }
   ],
   "uebersicht": 1797025703.4831343
@@ -1317,7 +1355,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-10",
+ "swing_tag": "2026-12-11",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-11"
