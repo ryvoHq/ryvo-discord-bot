@@ -864,42 +864,16 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4897,
+ "laeufe": 4898,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797021762.6445408,
    1797022362.3710394,
-   1797024803.1839652
+   1797024803.1839652,
+   1797025403.5678413,
+   1797025403.5678413
   ],
   "stunde": [
-   {
-    "dauer": 352.2953824996948,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "F8A83PZvEvoLkKxeyrr8vtELx2yaXgnj59tHXWYEPsac",
-    "name": "Turbo Frog",
-    "sol": 0.2746275729999989,
-    "spaet": false,
-    "symbol": "TURBOFRO",
-    "t": 1797021518.9483316
-   },
-   {
-    "dauer": 402.2196228504181,
-    "ersteller_verkauft": true,
-    "kaeufer": 687,
-    "mint": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump",
-    "name": "honse",
-    "sol": 85.51246848199978,
-    "spaet": false,
-    "symbol": "honse",
-    "t": 1797021711.883043
-   },
-   {
-    "mint": "YxJ7sGxT8QJLgwjvCfmGRz6szaohKhiixp8qzfqpump",
-    "spaet": true,
-    "t": 1797021758.089268
-   },
    {
     "dauer": 960.7596280574799,
     "ersteller_verkauft": false,
@@ -1265,6 +1239,44 @@
     "spaet": false,
     "symbol": "STENKS",
     "t": 1797025093.7278566
+   },
+   {
+    "dauer": 237.01988315582275,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7ZMrBLLMn4Nc92TA8LQiQ6CfptfQ8hzNjzmY6NVfL7Me",
+    "name": "Stare",
+    "sol": -0.06681512899999784,
+    "spaet": false,
+    "symbol": "STARE",
+    "t": 1797025164.6021314
+   },
+   {
+    "mint": "2fSbhFkqNcbodX5gBcQnoFf9BPLcyXkw9jHDErP1pump",
+    "spaet": true,
+    "t": 1797025217.6471984
+   },
+   {
+    "dauer": 2530.3660526275635,
+    "ersteller_verkauft": false,
+    "kaeufer": 788,
+    "mint": "nLN1ajRRJbxK2bViJENkaVeAuLigPEWycc1fXHLpump",
+    "name": "Stare of Doom",
+    "sol": 76.66372124399963,
+    "spaet": false,
+    "symbol": "Doom",
+    "t": 1797025271.1861515
+   },
+   {
+    "dauer": 287.1947762966156,
+    "ersteller_verkauft": true,
+    "kaeufer": 611,
+    "mint": "3AyQ6RT1ypUBpYABdUkS9u7mv5ixibDDc5yAEcorpotc",
+    "name": "OTChy",
+    "sol": 84.87943517299976,
+    "spaet": false,
+    "symbol": "OTChy",
+    "t": 1797025370.8781855
    }
   ],
   "uebersicht": 1797022062.0608819
