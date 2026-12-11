@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4667,
+ "laeufe": 4668,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,39 +855,6 @@
    1796961136.275113
   ],
   "stunde": [
-   {
-    "dauer": 118.69790697097778,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "FzCVNRH4bhZxAxNZxc6QnjTbBLNxKmJgKogE1DYVpump",
-    "name": "Catecoin",
-    "sol": 1.0852084990000004,
-    "spaet": false,
-    "symbol": "CATE",
-    "t": 1796957852.236812
-   },
-   {
-    "dauer": 585.4520218372345,
-    "ersteller_verkauft": false,
-    "kaeufer": 103,
-    "mint": "JAnLfGQNV5N92L9PJAeYdDSsadAmFz13dnQS2tZtpump",
-    "name": "Bubblana",
-    "sol": 81.31785165900003,
-    "spaet": false,
-    "symbol": "Bubblana",
-    "t": 1796957909.059228
-   },
-   {
-    "dauer": 2089.359442949295,
-    "ersteller_verkauft": false,
-    "kaeufer": 914,
-    "mint": "ANzTabWmLe3CvrE92uWo3vv4RPneCvgg1CMhZQTKpump",
-    "name": "Open Source",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "OS",
-    "t": 1796958066.3257606
-   },
    {
     "dauer": 165.21165943145752,
     "ersteller_verkauft": false,
@@ -1151,6 +1118,17 @@
     "mint": "C7YjHvkPMMbWLV1pjBUBr1QFDSQfk4JY1XLdT75vpump",
     "spaet": true,
     "t": 1796961377.7116935
+   },
+   {
+    "dauer": 88.38431310653687,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "CDY4x8JEh3YDNsfpKr3BePFLXddQbCS8yVbXbeGfpump",
+    "name": "dog wif cap",
+    "sol": 0.5665005599999997,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1796961444.6824303
    }
   ],
   "uebersicht": 1796961136.275113
