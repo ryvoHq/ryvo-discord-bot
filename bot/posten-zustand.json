@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4628,
+ "laeufe": 4629,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,27 +838,6 @@
    1796948784.9285092
   ],
   "stunde": [
-   {
-    "mint": "FLzRwxHTYg4h2o7dCVTyeA4GQC6pAEjqhkRwiyWMpump",
-    "spaet": true,
-    "t": 1796946825.7634842
-   },
-   {
-    "dauer": 456.67530965805054,
-    "ersteller_verkauft": false,
-    "kaeufer": 384,
-    "mint": "6QAL3o6n7eK29bvnT1dvsh8sow7ChiukNz66VhBMpump",
-    "name": "Gifcoin",
-    "sol": 84.43558215199997,
-    "spaet": false,
-    "symbol": "GIF",
-    "t": 1796946951.0985262
-   },
-   {
-    "mint": "5zDrpSG1eWxXuiXV8kod1YD7MPyhRy1XS8QrGRv1pump",
-    "spaet": true,
-    "t": 1796946982.6296334
-   },
    {
     "dauer": 87.05025577545166,
     "ersteller_verkauft": false,
@@ -1311,6 +1290,17 @@
     "spaet": false,
     "symbol": "SOB",
     "t": 1796950338.3933072
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "u7qboXgKrSiZZtFLRfz6xqZqi9cyZMa3cY2RS2mpump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1796950590.4591246
    }
   ],
   "uebersicht": 1796949085.2520418
