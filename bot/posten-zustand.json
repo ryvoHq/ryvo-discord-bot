@@ -864,48 +864,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4859,
+ "laeufe": 4860,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
-    "spaet": true,
-    "t": 1797010891.9413123
-   },
-   {
-    "dauer": 161.6169948577881,
-    "ersteller_verkauft": false,
-    "kaeufer": 65,
-    "mint": "A3dxu3SKnjtBhAoPmGoohQCk48Kbdpkx8umepBFjpump",
-    "name": "Starknet",
-    "sol": 54.29032381100003,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1797011015.9219978
-   },
-   {
-    "mint": "EJVFLemRG7AueqH4URkRawNvw3kx6xBXHczkugKmpump",
-    "spaet": true,
-    "t": 1797011091.3047316
-   },
-   {
-    "mint": "7sZwZRh9shixnfnH3q5HuE2tfYfmrEtzE7hT5axUpump",
-    "spaet": true,
-    "t": 1797011111.0561829
-   },
-   {
-    "dauer": 3.524822473526001,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "6seG2dvpNJnBJBjA5vkC6zj7q7DF8K9S8k63goy5pump",
-    "name": "TRUMP",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1797011161.514212
-   },
    {
     "dauer": 248.89346265792847,
     "ersteller_verkauft": false,
@@ -1134,9 +1097,25 @@
     "spaet": false,
     "symbol": "NATTY",
     "t": 1797014317.1058633
+   },
+   {
+    "mint": "DjM1qSQ2mhY9VqN9J5vTuxYsPHrWdGFq6ay7PvyApump",
+    "spaet": true,
+    "t": 1797014600.4360561
+   },
+   {
+    "dauer": 127.94511198997498,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "25EyvdAL53NuQo4mj9ciTRu1zUkQMUiMYKELDJKHpump",
+    "name": "LMAO",
+    "sol": 2.397856176,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797014762.051217
    }
   ],
-  "uebersicht": 1797010486.969712
+  "uebersicht": 1797014773.262036
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
