@@ -847,51 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4825,
+ "laeufe": 4826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797004091.236044
   ],
   "stunde": [
-   {
-    "mint": "258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump",
-    "spaet": true,
-    "t": 1797001603.8029163
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "oMVUn2YpeW6ARbaKPo38m8Pec13D9ZgXWefWk7Upump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1797001610.6323352
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "auwWsDLN1w5NYPxKDH4FjLsBL4iKzsXVej44a5Wpump",
-    "name": "American Bitcoin Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABR",
-    "t": 1797001728.4554634
-   },
-   {
-    "dauer": 52.45347619056702,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "Fh944NxcR1rFxWf3WjEPAWCJZGf3KVFqyuHMDrfppump",
-    "name": "Quantum Panic",
-    "sol": 84.956470253,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1797001738.0529368
-   },
    {
     "mint": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
     "spaet": true,
@@ -1227,6 +1189,54 @@
     "spaet": false,
     "symbol": "LILPUMP",
     "t": 1797004995.9297056
+   },
+   {
+    "dauer": 138.75237703323364,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "2yosNfw4aRGmf63GzTkoafVoW4EtzUiZipCZqM4cpump",
+    "name": "V-BAT",
+    "sol": 0.31481251799999993,
+    "spaet": false,
+    "symbol": "V-BAT",
+    "t": 1797005068.3565648
+   },
+   {
+    "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
+    "spaet": true,
+    "t": 1797005162.3133876
+   },
+   {
+    "dauer": 141.87295246124268,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump",
+    "name": "Silly Cat",
+    "sol": 0.3697412660000004,
+    "spaet": false,
+    "symbol": "Silly Cat",
+    "t": 1797005209.140343
+   },
+   {
+    "mint": "DuBqTbgCcpT1PSmc4bvYNbLzVPnVeWCSTTotDwPnpump",
+    "spaet": true,
+    "t": 1797005278.9251764
+   },
+   {
+    "dauer": 30.455188512802124,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
+    "name": "This is fine",
+    "sol": 85.00858911299997,
+    "spaet": false,
+    "symbol": "Hedgemas",
+    "t": 1797005292.964141
+   },
+   {
+    "mint": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
+    "spaet": true,
+    "t": 1797005308.9928837
    }
   ],
   "uebersicht": 1797003191.1141827
