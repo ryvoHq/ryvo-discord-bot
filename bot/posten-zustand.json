@@ -830,19 +830,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4634,
+ "laeufe": 4635,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796948784.9285092,
    1796951842.0382707
   ],
   "stunde": [
-   {
-    "mint": "HD38eZsBGojw4e9BcFzvyRwdArU3Yss4GqaM4GypQQd6",
-    "spaet": true,
-    "t": 1796948823.3359776
-   },
    {
     "dauer": 8.482573747634888,
     "ersteller_verkauft": false,
@@ -1273,6 +1267,17 @@
     "spaet": false,
     "symbol": "GIGLPRESS",
     "t": 1796951830.4067645
+   },
+   {
+    "dauer": 125.84279036521912,
+    "ersteller_verkauft": true,
+    "kaeufer": 282,
+    "mint": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump",
+    "name": "OpenFace",
+    "sol": 84.09148024999985,
+    "spaet": false,
+    "symbol": "OPENFACE",
+    "t": 1796952300.6560123
    }
   ],
   "uebersicht": 1796949085.2520418
