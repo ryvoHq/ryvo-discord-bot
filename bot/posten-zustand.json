@@ -847,41 +847,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4816,
+ "laeufe": 4817,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1796999239.676893,
-   1796999239.676893
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
-    "spaet": true,
-    "t": 1796999088.4341855
-   },
-   {
-    "dauer": 616.4628312587738,
-    "ersteller_verkauft": true,
-    "kaeufer": 489,
-    "mint": "N4TMyqHvphEVhnC8Jh1nRHLDsWUfFoM9LVZUzs1pump",
-    "name": "Born to Chill",
-    "sol": 82.20180401600007,
-    "spaet": false,
-    "symbol": "CHILLBORN",
-    "t": 1796999109.2239475
-   },
-   {
-    "dauer": 488.5673596858978,
-    "ersteller_verkauft": true,
-    "kaeufer": 515,
-    "mint": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
-    "name": "Beyhive",
-    "sol": 78.15486367099992,
-    "spaet": false,
-    "symbol": "BEYHIVE",
-    "t": 1796999190.2566164
-   },
    {
     "mint": "7tTvTsUZrhZF7re1rns5CRGypmpBwqr1n1Q8F9pxpump",
     "spaet": true,
@@ -1076,6 +1046,38 @@
     "mint": "5g3oAfZKPRG45XBypwdQpPie2o832kaRwuFD9ZHvfdyo",
     "spaet": true,
     "t": 1797002547.0321162
+   },
+   {
+    "dauer": 286.27263951301575,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "4J64H2L8ahAcJqNa6vCrVwiKyXfQtQ2UbMSZLebqpump",
+    "name": "Screaming Vandal",
+    "sol": 0.15315285900000006,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797002607.130441
+   },
+   {
+    "mint": "ENsz5a6TXmsB8A69hcVhJ1hYfXtg48yhfhigTJKXpump",
+    "spaet": true,
+    "t": 1797002652.5541472
+   },
+   {
+    "dauer": 171.97696542739868,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+    "name": "Punch Cuddle",
+    "sol": 91.80584173199975,
+    "spaet": false,
+    "symbol": "CUDDLE",
+    "t": 1797002660.8637624
+   },
+   {
+    "mint": "3C7oSw2dmstQiSaGM8JF1HTUgfBmAxJ75GBBvDBZpump",
+    "spaet": true,
+    "t": 1797002725.169849
    }
   ],
   "uebersicht": 1796999540.2228892
