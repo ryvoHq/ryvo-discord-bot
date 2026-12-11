@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4759,
+ "laeufe": 4760,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,22 +856,6 @@
    1796985815.2830868
   ],
   "stunde": [
-   {
-    "dauer": 99.19570922851562,
-    "ersteller_verkauft": true,
-    "kaeufer": 415,
-    "mint": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
-    "name": "Yūji",
-    "sol": 82.43977306700016,
-    "spaet": false,
-    "symbol": "Yuji",
-    "t": 1796983359.9113708
-   },
-   {
-    "mint": "HNHYqMNV4LdzQYfvaoonbwFEGARM6kSVqJt7i72cpump",
-    "spaet": true,
-    "t": 1796983373.33735
-   },
    {
     "dauer": 402.57613587379456,
     "ersteller_verkauft": true,
@@ -1007,6 +991,22 @@
     "spaet": false,
     "symbol": "BITPE",
     "t": 1796986707.5090756
+   },
+   {
+    "mint": "J75wbXqVX4nSXUZQXQ7Jeb3WTtasX8zsbPxmNeTQpump",
+    "spaet": true,
+    "t": 1796986964.1403604
+   },
+   {
+    "dauer": 89.28408718109131,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+    "name": "Dune Markets",
+    "sol": 85.0053593629999,
+    "spaet": false,
+    "symbol": "Dune",
+    "t": 1796987000.556047
    }
   ],
   "uebersicht": 1796984015.4243236
