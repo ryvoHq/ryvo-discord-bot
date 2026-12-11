@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4710,
+ "laeufe": 4711,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,39 +856,6 @@
    1796973334.1603818
   ],
   "stunde": [
-   {
-    "dauer": 224.23084783554077,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "5nBdpS46sphzEY1VXau7goLeN9HU3vtReVJZZVEApump",
-    "name": "Alfred",
-    "sol": 1.3952621599999968,
-    "spaet": false,
-    "symbol": "Alfred",
-    "t": 1796969801.9115849
-   },
-   {
-    "dauer": 139.67876529693604,
-    "ersteller_verkauft": true,
-    "kaeufer": 42,
-    "mint": "H9JYEnKPa1KBsg27ZKBrgpFb9LETdfJXdAxejFaApump",
-    "name": "payday",
-    "sol": 0.10087229700000994,
-    "spaet": false,
-    "symbol": "$payday",
-    "t": 1796969944.2421904
-   },
-   {
-    "dauer": 49.13039684295654,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "3cBFaqU6NYudjCbY94AdXGEWssMTJgwKbE6iKxc4pump",
-    "name": "Suits",
-    "sol": 20.294980701999997,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1796969991.665453
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1253,6 +1220,11 @@
     "spaet": false,
     "symbol": "$LOAF",
     "t": 1796973320.746468
+   },
+   {
+    "mint": "3qXLCSxQFCx8QuzGtKmABmTSdzG4EZLGP6asfdt5o5bw",
+    "spaet": true,
+    "t": 1796973407.074052
    }
   ],
   "uebersicht": 1796972732.9532313
