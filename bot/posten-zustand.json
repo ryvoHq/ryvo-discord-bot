@@ -847,31 +847,16 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4728,
+ "laeufe": 4729,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796976072.7105272,
    1796976972.2250547,
-   1796978214.0808272
+   1796978214.0808272,
+   1796978513.8384564
   ],
   "stunde": [
-   {
-    "dauer": 97.35591006278992,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "H2VwahwuXyAuFZW8w7Zrjx1wmFxga8wLzZy4fwF4pump",
-    "name": "jelly-my-jelly",
-    "sol": 1.686538310999998,
-    "spaet": false,
-    "symbol": "jellyjelly",
-    "t": 1796974735.8714185
-   },
-   {
-    "mint": "E3jFGZ9fyfUNxicxSg86aDEEuD7fEo2HFVcruLarpump",
-    "spaet": true,
-    "t": 1796974784.4894552
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1106,6 +1091,33 @@
     "spaet": false,
     "symbol": "パンチ",
     "t": 1796977964.86999
+   },
+   {
+    "dauer": 468.41947174072266,
+    "ersteller_verkauft": false,
+    "kaeufer": 473,
+    "mint": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+    "name": "Poopcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "POOPCOIN",
+    "t": 1796978356.1540606
+   },
+   {
+    "dauer": 349.08484840393066,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "DNcqwPus7pfPSR1wirois1z9586Y59ZZWXjdLAcbpump",
+    "name": "trench life",
+    "sol": 0.1726764610000008,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796978370.1540792
+   },
+   {
+    "mint": "77sKzTA38ebjvjguJ7RAAbh1DVZh2EU9dXVLz8h7pump",
+    "spaet": true,
+    "t": 1796978446.3292067
    }
   ],
   "uebersicht": 1796976372.0851686
