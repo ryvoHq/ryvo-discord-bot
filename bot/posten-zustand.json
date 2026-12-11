@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4681,
+ "laeufe": 4682,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,6 +1132,33 @@
     "spaet": false,
     "symbol": "TWO",
     "t": 1796964757.3197453
+   },
+   {
+    "mint": "CoRJP5PpACTjXe3rFae8bBf5ZHz8m3fxJQpgVVtjpump",
+    "spaet": true,
+    "t": 1796965138.2175994
+   },
+   {
+    "dauer": 6.936871290206909,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump",
+    "name": "i hope memecoins come back",
+    "sol": 85.00535907200002,
+    "spaet": false,
+    "symbol": "memecoins",
+    "t": 1796965327.9594948
+   },
+   {
+    "dauer": 386.39296197891235,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "2FjTS5WJovwoWAXFs8Y27rqryRGmC2137MYAB1x7pump",
+    "name": "LMAO",
+    "sol": 4.38209478700001,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1796965394.383861
    }
   ],
   "uebersicht": 1796964783.1732643
@@ -1199,5 +1226,5 @@
  "swing_tag": "2026-12-10",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-10"
+ "thread_tag": "2026-12-11"
 }
