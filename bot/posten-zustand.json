@@ -847,18 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4785,
+ "laeufe": 4786,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796993147.3794084
+   1796993147.3794084,
+   1796994347.8757432
   ],
   "stunde": [
-   {
-    "mint": "Ffhw2DDxLCpDUkzQTQ8H4AKndQMgrov6gnYqf6RMpump",
-    "spaet": true,
-    "t": 1796990611.911179
-   },
    {
     "dauer": 31.296363353729248,
     "ersteller_verkauft": false,
@@ -1081,6 +1077,33 @@
     "mint": "6BJigMurA5iYmd6A9sV1qByLoiE3wSZQkgmc8Gabpump",
     "spaet": true,
     "t": 1796993956.9222825
+   },
+   {
+    "mint": "44wiptjXrcDmKYE7MJerKwwL8C8ZCgWAKvYuNh57pump",
+    "spaet": true,
+    "t": 1796994143.2594671
+   },
+   {
+    "dauer": 1046.328966140747,
+    "ersteller_verkauft": true,
+    "kaeufer": 666,
+    "mint": "5v2w3UFaLtbGqo2okcRUMwU3pUp82EeTQ32L45NBpump",
+    "name": "SATGLYPH",
+    "sol": 85.1550028249998,
+    "spaet": false,
+    "symbol": "SATGLYPH",
+    "t": 1796994153.9129677
+   },
+   {
+    "dauer": 643.8720960617065,
+    "ersteller_verkauft": true,
+    "kaeufer": 152,
+    "mint": "C3ZyeSCX3Zj3KWXu36ChHDtaqxfbAKUDRhXvnhSJpump",
+    "name": "GTA6 Coin",
+    "sol": 85.00535916600012,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1796994346.4817953
    }
   ],
   "uebersicht": 1796991293.4240103
