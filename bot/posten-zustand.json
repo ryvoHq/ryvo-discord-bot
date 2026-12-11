@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4746,
+ "laeufe": 4747,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,28 +855,6 @@
    1796982772.7610748
   ],
   "stunde": [
-   {
-    "dauer": 92.62183213233948,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "Fnxa5TvaxyZ8cYwutU5YxaG6NijSv7XHi5frYvGFS8SQ",
-    "name": "Anthropic | Official Team",
-    "sol": 84.63380290200003,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1796979623.7656035
-   },
-   {
-    "dauer": 255.0612292289734,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "Fhkqe8zGRfEDreJx4FCpAu3DfsEhtCorFFGoPVd6pump",
-    "name": "FirePit",
-    "sol": 0.07394784700000012,
-    "spaet": false,
-    "symbol": "FirePit",
-    "t": 1796979686.7105947
-   },
    {
     "dauer": 163.10889744758606,
     "ersteller_verkauft": false,
@@ -1011,6 +989,22 @@
     "spaet": false,
     "symbol": "USMS",
     "t": 1796983043.5086446
+   },
+   {
+    "dauer": 99.19570922851562,
+    "ersteller_verkauft": true,
+    "kaeufer": 415,
+    "mint": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+    "name": "Yūji",
+    "sol": 82.43977306700016,
+    "spaet": false,
+    "symbol": "Yuji",
+    "t": 1796983359.9113708
+   },
+   {
+    "mint": "HNHYqMNV4LdzQYfvaoonbwFEGARM6kSVqJt7i72cpump",
+    "spaet": true,
+    "t": 1796983373.33735
    }
   ],
   "uebersicht": 1796980013.8227956
