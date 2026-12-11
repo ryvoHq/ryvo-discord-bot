@@ -847,31 +847,16 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4750,
+ "laeufe": 4751,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796982172.858039,
    1796982772.7610748,
-   1796984015.4243236
+   1796984015.4243236,
+   1796984615.3717377
   ],
   "stunde": [
-   {
-    "dauer": 434.69533920288086,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "AHtdQuBtf9KnxAz63WP8phpFv1UqsGC7HPvegCAvpump",
-    "name": "Solana Queen",
-    "sol": 0.21783773999999897,
-    "spaet": false,
-    "symbol": "SOLQUEEN",
-    "t": 1796980905.7783816
-   },
-   {
-    "mint": "B5VoAeKtjU7XYPjPKAiQR9AYf5FLGPk2okjuDQmgpump",
-    "spaet": true,
-    "t": 1796980953.395326
-   },
    {
     "dauer": 120.5528666973114,
     "ersteller_verkauft": true,
@@ -984,6 +969,33 @@
     "spaet": false,
     "symbol": "fomo",
     "t": 1796983860.200327
+   },
+   {
+    "dauer": 1173.86426115036,
+    "ersteller_verkauft": false,
+    "kaeufer": 333,
+    "mint": "7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump",
+    "name": "DJUNGELSKOG",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DJUNG",
+    "t": 1796984546.5888252
+   },
+   {
+    "dauer": 253.17816257476807,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "3gSKtatiRC7VMxh26nTdR3YkpW2eTTMoZiCMnvbqpump",
+    "name": "Dog Think",
+    "sol": 0.08047000699999998,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1796984567.281934
+   },
+   {
+    "mint": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump",
+    "spaet": true,
+    "t": 1796984589.1464925
    }
   ],
   "uebersicht": 1796984015.4243236
