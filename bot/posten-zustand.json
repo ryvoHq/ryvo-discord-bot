@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4865,
+ "laeufe": 4866,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -872,33 +872,6 @@
    1797015972.777487
   ],
   "stunde": [
-   {
-    "dauer": 64.47384548187256,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "34pa9sQ8CjWozcLEuwNtwGuqzHSsMb6MRXHD8TUBpump",
-    "name": "LMAO",
-    "sol": 1.003436055,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797012768.1277533
-   },
-   {
-    "mint": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump",
-    "spaet": true,
-    "t": 1797012772.4013147
-   },
-   {
-    "dauer": 1125.6715438365936,
-    "ersteller_verkauft": true,
-    "kaeufer": 227,
-    "mint": "3GZZxeJLWsuiei8p1662ZJKEDumridhjW8TcCfuXpump",
-    "name": "Xbox Boycott",
-    "sol": 87.54154087100001,
-    "spaet": false,
-    "symbol": "XBOBOYCOTT",
-    "t": 1797012853.4908075
-   },
    {
     "mint": "Hm3hhYcpr6X5RdEzBaLyS2mihkYS2Gptw8ZCLfAVpump",
     "spaet": true,
@@ -1212,6 +1185,17 @@
     "mint": "2BQByRkuZfs1ag7BKqy7aLG3F6jUaRAJZqpBe7kWpump",
     "spaet": true,
     "t": 1797016241.543677
+   },
+   {
+    "dauer": 2.1819193363189697,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8qCuN7d7XqG37GuvnFLRUeS3VuBuQPEgJtt7rsUtpump",
+    "name": "test",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "test",
+    "t": 1797016509.5617857
    }
   ],
   "uebersicht": 1797014773.262036
