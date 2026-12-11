@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-10",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-10",
- "ebenen_krypto": "2026-12-10",
+ "ebenen_krypto": "2026-12-11",
  "ebenen_trad": "2026-12-10",
  "ezb_tag": "2026-12-10",
  "gesehen": [
@@ -847,35 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4694,
+ "laeufe": 4695,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796966935.950897
   ],
   "stunde": [
-   {
-    "dauer": 6.936871290206909,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump",
-    "name": "i hope memecoins come back",
-    "sol": 85.00535907200002,
-    "spaet": false,
-    "symbol": "memecoins",
-    "t": 1796965327.9594948
-   },
-   {
-    "dauer": 386.39296197891235,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "2FjTS5WJovwoWAXFs8Y27rqryRGmC2137MYAB1x7pump",
-    "name": "LMAO",
-    "sol": 4.38209478700001,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1796965394.383861
-   },
    {
     "mint": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
     "spaet": true,
@@ -1212,9 +1190,20 @@
     "mint": "3FiJBdYss3RLNFryZ7xb1wboWSsK1vCcRWDP7oNtpump",
     "spaet": true,
     "t": 1796968677.5223424
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3ec7yetFxWQU8ZwK7L36VusD3qwsvweMF1S6Abezpump",
+    "name": "UOX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1796968895.437792
    }
   ],
-  "uebersicht": 1796964783.1732643
+  "uebersicht": 1796969084.9243474
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
