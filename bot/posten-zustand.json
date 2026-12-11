@@ -847,25 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4748,
+ "laeufe": 4749,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796982172.858039,
-   1796982772.7610748
+   1796982772.7610748,
+   1796984015.4243236
   ],
   "stunde": [
-   {
-    "dauer": 163.10889744758606,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "BL5nGq182KqwRE1u199Lpt5vBN7XkxaDNS8nksrnpump",
-    "name": "HAVOC",
-    "sol": 0.6085024139999996,
-    "spaet": false,
-    "symbol": "$HAVOC",
-    "t": 1796980371.084289
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1005,9 +995,31 @@
     "mint": "HNHYqMNV4LdzQYfvaoonbwFEGARM6kSVqJt7i72cpump",
     "spaet": true,
     "t": 1796983373.33735
+   },
+   {
+    "dauer": 402.57613587379456,
+    "ersteller_verkauft": true,
+    "kaeufer": 389,
+    "mint": "tpMdrZBpw8esGDprpA9dGsmPuhN9sNdQTSUvcTrpump",
+    "name": "Punch",
+    "sol": 85.25001518700022,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1796983737.9055278
+   },
+   {
+    "dauer": 398.16808438301086,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "7CYJK4GAhtcnwyhHgsMREhRNMv7HdN6XzySVuoN466p5",
+    "name": "FomoFamily | Offical Team",
+    "sol": 85.00535915000003,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1796983860.200327
    }
   ],
-  "uebersicht": 1796980013.8227956
+  "uebersicht": 1796984015.4243236
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
