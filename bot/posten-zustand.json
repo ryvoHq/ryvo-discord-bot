@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4766,
+ "laeufe": 4767,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796988256.8621752
   ],
   "stunde": [
-   {
-    "dauer": 121.73487901687622,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "HURDTNpm3seziHAJAaYhZoP7NzFCjRLSGmPhjLUUpump",
-    "name": "FROSTPILL",
-    "sol": 0.10355205700000025,
-    "spaet": false,
-    "symbol": "FROST",
-    "t": 1796985258.8287635
-   },
    {
     "dauer": 250.16008496284485,
     "ersteller_verkauft": true,
@@ -1032,6 +1021,22 @@
     "mint": "Bbkd61KUJGTi6W8QHtz7rNew4T45YDkkb1PdE6oxpump",
     "spaet": true,
     "t": 1796988796.9983435
+   },
+   {
+    "dauer": 654.6084203720093,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "7pg2Xcb8dmkigGWK9sUyMyjaJSczsh8nxdJZNVm1pump",
+    "name": "PUNCHI",
+    "sol": 0.1130714150000007,
+    "spaet": false,
+    "symbol": "PUNCHI",
+    "t": 1796988875.1655924
+   },
+   {
+    "mint": "qaGZjvLS8sV3LgBe52jr92KNyyX1wYRxSsZUKTHpump",
+    "spaet": true,
+    "t": 1796989117.8399749
    }
   ],
   "uebersicht": 1796987657.2738752
