@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4813,
+ "laeufe": 4814,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796999239.676893
   ],
   "stunde": [
-   {
-    "dauer": 294.33391189575195,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "MK6kCZdbpdEAsLUsXqn2G3yDHC4K2gFkE7HQoUgpump",
-    "name": "Feet",
-    "sol": 0.11807248300000002,
-    "spaet": false,
-    "symbol": "FEET",
-    "t": 1796998161.0269024
-   },
    {
     "mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
     "spaet": true,
@@ -1062,6 +1051,43 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1797001610.6323352
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "auwWsDLN1w5NYPxKDH4FjLsBL4iKzsXVej44a5Wpump",
+    "name": "American Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1797001728.4554634
+   },
+   {
+    "dauer": 52.45347619056702,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "Fh944NxcR1rFxWf3WjEPAWCJZGf3KVFqyuHMDrfppump",
+    "name": "Quantum Panic",
+    "sol": 84.956470253,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797001738.0529368
+   },
+   {
+    "mint": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+    "spaet": true,
+    "t": 1797001769.7254002
+   },
+   {
+    "mint": "6En47n3GvaeJNKnDXtAhC6NQTHVh8usAs6k5GLCNpump",
+    "spaet": true,
+    "t": 1797001840.7817883
+   },
+   {
+    "mint": "FrR4fPnTYGaZqK9Cuh7uw1qeTDAafcGgqi2JbRtUW7SU",
+    "spaet": true,
+    "t": 1797001968.687297
    }
   ],
   "uebersicht": 1796999540.2228892
