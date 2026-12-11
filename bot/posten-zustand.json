@@ -847,48 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4820,
+ "laeufe": 4821,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797004091.236044
+  ],
   "stunde": [
-   {
-    "mint": "7LhBRTjhj9psJTAFYXgwnoBFWdAZjjaZgsnLQqV9pump",
-    "spaet": true,
-    "t": 1797000257.1029046
-   },
-   {
-    "dauer": 105.80357074737549,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump",
-    "name": "Mavuno the Rhino",
-    "sol": 84.927857682,
-    "spaet": false,
-    "symbol": "MAVUNO",
-    "t": 1797000328.7823055
-   },
-   {
-    "dauer": 532.6339731216431,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "AYQVHrpFqD7wW5QW7SqpS5U3DL3h131xnnAA7Kudpump",
-    "name": "Haaland Hair",
-    "sol": 0.21668283200000005,
-    "spaet": false,
-    "symbol": "HALH",
-    "t": 1797000342.7014923
-   },
-   {
-    "mint": "7UuP7VXNUHewtLomZeERFFq1UMF7u6tCEpyT8h64pump",
-    "spaet": true,
-    "t": 1797000344.9321063
-   },
-   {
-    "mint": "8EryhEXi936LQk1Ehooh3PvHVsvEhHEWcYAheqjYpump",
-    "spaet": true,
-    "t": 1797000446.2700944
-   },
    {
     "mint": "H1yvPEHxsEt2qVJK5n12KuvNX1PEYXoJUnTjq8HSpump",
     "spaet": true,
@@ -1101,6 +1066,60 @@
     "spaet": false,
     "symbol": "CUDDLE",
     "t": 1797003786.5650117
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump",
+    "name": "Lacy Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LACY",
+    "t": 1797003827.8702097
+   },
+   {
+    "dauer": 621.0250260829926,
+    "ersteller_verkauft": true,
+    "kaeufer": 617,
+    "mint": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+    "name": "Red of Nose",
+    "sol": 85.03036365899995,
+    "spaet": false,
+    "symbol": "REDOFNOSE",
+    "t": 1797003869.8837411
+   },
+   {
+    "mint": "CJFYXEXpow8KcBwbrWTAv2BRhbxemGF2HyVC3rB2pump",
+    "spaet": true,
+    "t": 1797003940.9007597
+   },
+   {
+    "mint": "DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump",
+    "spaet": true,
+    "t": 1797003978.692007
+   },
+   {
+    "dauer": 144.57086777687073,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "ETwVuzGHk78M2qXkqsrUwAvTv5QCeqNhjLc6FMtPpump",
+    "name": "quantum punch",
+    "sol": 0.4129175260000008,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1797004024.5913289
+   },
+   {
+    "dauer": 134.58788752555847,
+    "ersteller_verkauft": false,
+    "kaeufer": 161,
+    "mint": "2FxsQzLqEmvTeu9GfP6Zm1QdZV2ZjMvDpA1WzgnUpump",
+    "name": "MOONCAT",
+    "sol": 85.00535930999997,
+    "spaet": false,
+    "symbol": "MOONCAT",
+    "t": 1797004047.1488028
    }
   ],
   "uebersicht": 1797003191.1141827
