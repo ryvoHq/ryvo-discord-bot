@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4737,
+ "laeufe": 4738,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,26 +855,6 @@
    1796978513.8384564
   ],
   "stunde": [
-   {
-    "mint": "A5Ytrj2Xhv2JHa4hKKimjc2BtKjmJRox1sMWauwppump",
-    "spaet": true,
-    "t": 1796977098.8258085
-   },
-   {
-    "mint": "4Ug29tAWoupTcKj85AerB2BoyS57QvFnC2UsQdympump",
-    "spaet": true,
-    "t": 1796977170.6662126
-   },
-   {
-    "mint": "5Vwzd62w9EE4HvnWy9uoVKabzs3z3EozsLPjX7aCpump",
-    "spaet": true,
-    "t": 1796977237.762787
-   },
-   {
-    "mint": "7zvwLUPGoCmHPF9CFYJrqjJ596XZenip1S6xF8ULpump",
-    "spaet": true,
-    "t": 1796977359.7661166
-   },
    {
     "mint": "JKkLmFpmzpiLJv1k6wbk6ujcJTnjrT43DiseUREpump",
     "spaet": true,
@@ -1129,6 +1109,22 @@
     "spaet": false,
     "symbol": "$ABU",
     "t": 1796980629.6649597
+   },
+   {
+    "dauer": 434.69533920288086,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "AHtdQuBtf9KnxAz63WP8phpFv1UqsGC7HPvegCAvpump",
+    "name": "Solana Queen",
+    "sol": 0.21783773999999897,
+    "spaet": false,
+    "symbol": "SOLQUEEN",
+    "t": 1796980905.7783816
+   },
+   {
+    "mint": "B5VoAeKtjU7XYPjPKAiQR9AYf5FLGPk2okjuDQmgpump",
+    "spaet": true,
+    "t": 1796980953.395326
    }
   ],
   "uebersicht": 1796980013.8227956
