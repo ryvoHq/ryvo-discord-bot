@@ -847,47 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4719,
+ "laeufe": 4720,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796972433.3920906,
-   1796973334.1603818
+   1796973334.1603818,
+   1796976072.7105272
   ],
   "stunde": [
-   {
-    "dauer": 272.64268493652344,
-    "ersteller_verkauft": true,
-    "kaeufer": 174,
-    "mint": "AAhF6UZRUkyUwu2bTQJsqWQDCWB4VgSfdHAP7Nvgpump",
-    "name": "Bitcoin Pepe",
-    "sol": 85.06731885099988,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1796972267.654573
-   },
-   {
-    "dauer": 62.7755172252655,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "ESC3BDhftr42Hn7U3PVZYogfWZVuBh3wzT8tur2tpump",
-    "name": "Goop",
-    "sol": 2.748647604,
-    "spaet": false,
-    "symbol": "GOOP",
-    "t": 1796972299.8474586
-   },
-   {
-    "dauer": 704.2283515930176,
-    "ersteller_verkauft": true,
-    "kaeufer": 764,
-    "mint": "23S38aZFAhVazrFmKmd1mZMyoDG4h6oAKm8HMcaZpump",
-    "name": "NextStranger",
-    "sol": 87.96716551099956,
-    "spaet": false,
-    "symbol": "NextStranger",
-    "t": 1796972427.4210596
-   },
    {
     "dauer": 272.3949327468872,
     "ersteller_verkauft": false,
@@ -1109,6 +1076,28 @@
     "spaet": false,
     "symbol": "maggie",
     "t": 1796975648.6898737
+   },
+   {
+    "dauer": 126.75639724731445,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "F3u2QBBoR6pwU8aqzAnQbySMhFgbvv1qhXzuxPBGpump",
+    "name": "cupsey final boss",
+    "sol": 0.03788390100000003,
+    "spaet": false,
+    "symbol": "cupsey",
+    "t": 1796975986.0906992
+   },
+   {
+    "dauer": 1302.1171946525574,
+    "ersteller_verkauft": true,
+    "kaeufer": 717,
+    "mint": "88Za6KNkiWK6Cke2Fsc3oRtmXgEeXXW1ETKc7SgKmine",
+    "name": "Bitcoin Mining Company",
+    "sol": 82.30668055699986,
+    "spaet": false,
+    "symbol": "BMC",
+    "t": 1796976036.0365458
    }
   ],
   "uebersicht": 1796972732.9532313
@@ -1168,8 +1157,8 @@
    "zeit": 1796943946.561109
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796940000000,
-   "zeit": 1796943647.320169
+   "t": 1796972400000,
+   "zeit": 1796976070.7852783
   }
  },
  "status_nachricht": "1575110333385801839",
