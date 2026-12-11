@@ -864,29 +864,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4883,
+ "laeufe": 4884,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797017821.9096801
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
-    "spaet": true,
-    "t": 1797017585.9407678
-   },
-   {
-    "dauer": 337.0520050525665,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "Da4W81F829RywUW89PuAL6fjwqxnBtkQZUXsQFbpump",
-    "name": "Up",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Up",
-    "t": 1797017657.368544
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1179,6 +1161,28 @@
     "spaet": false,
     "symbol": "CALYPSO",
     "t": 1797021151.7661293
+   },
+   {
+    "dauer": 369.00946140289307,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "9qNHg5jZzRWYYNh8LNTa5iYcfHbwG3adFd6quCT1tR6d",
+    "name": "FIGHT",
+    "sol": 80.82142361800005,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1797021268.3746874
+   },
+   {
+    "dauer": 80.17254376411438,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "AVvkgQ1myoxsrihNMRUiSwVshnqSwFsQXgaLjnKApump",
+    "name": "Claudeligula",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797021428.314336
    }
   ],
   "uebersicht": 1797018421.3810718
