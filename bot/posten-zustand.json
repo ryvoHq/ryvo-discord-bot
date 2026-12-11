@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4758,
+ "laeufe": 4759,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,17 +856,6 @@
    1796985815.2830868
   ],
   "stunde": [
-   {
-    "dauer": 181.16038990020752,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "83YK2t5HotNXwGN1hcTEYtgevwXvKPTZ1rHpCrnxpump",
-    "name": "USMS",
-    "sol": 0.1282100229999995,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1796983043.5086446
-   },
    {
     "dauer": 99.19570922851562,
     "ersteller_verkauft": true,
@@ -996,6 +985,28 @@
     "mint": "4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump",
     "spaet": true,
     "t": 1796986289.394251
+   },
+   {
+    "dauer": 181.6783947944641,
+    "ersteller_verkauft": false,
+    "kaeufer": 139,
+    "mint": "G1gpia5TPDYjVKEcXC5U47JSXGbkV1dKizYUcD2i4qJN",
+    "name": "Bitcoin Panic",
+    "sol": 85.00535932700004,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1796986525.18837
+   },
+   {
+    "dauer": 159.59043335914612,
+    "ersteller_verkauft": true,
+    "kaeufer": 143,
+    "mint": "CA9JBx1ngQ5EfdPJ6F6sreSNu3jtNgeg6wcgg8fCpump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.00535930899993,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1796986707.5090756
    }
   ],
   "uebersicht": 1796984015.4243236
