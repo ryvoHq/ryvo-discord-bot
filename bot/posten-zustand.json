@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4872,
+ "laeufe": 4873,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,22 +873,6 @@
    1797017821.9096801
   ],
   "stunde": [
-   {
-    "mint": "DjM1qSQ2mhY9VqN9J5vTuxYsPHrWdGFq6ay7PvyApump",
-    "spaet": true,
-    "t": 1797014600.4360561
-   },
-   {
-    "dauer": 127.94511198997498,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "25EyvdAL53NuQo4mj9ciTRu1zUkQMUiMYKELDJKHpump",
-    "name": "LMAO",
-    "sol": 2.397856176,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797014762.051217
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1193,9 +1177,52 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1797017983.5368764
+   },
+   {
+    "dauer": 253.16168665885925,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "2NdvnMoQQfYRyredpJ6f91dMN7acQgbgBAayjDJTpump",
+    "name": "CALI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CALI",
+    "t": 1797018141.282037
+   },
+   {
+    "mint": "E8SfMaTPRXCXxQkf3jidTtBBeGYo2W2uzdWXWhGcpump",
+    "spaet": true,
+    "t": 1797018158.608652
+   },
+   {
+    "dauer": 965.454972743988,
+    "ersteller_verkauft": true,
+    "kaeufer": 129,
+    "mint": "FAnTEJRJFXTfd6PErrsMJAgUKGC7HYteB2fnjJZ8pump",
+    "name": "Starknet",
+    "sol": 73.69547358199999,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1797018221.3930533
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "D5g59XfeyDRyYyfNEjLg1Ydz6dUwcuniQdS1cLqLpump",
+    "name": "United Oil Exchange",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1797018267.9487271
+   },
+   {
+    "mint": "EWGkmeZAYw9hnQ4KaXW5y8AN9dawDmDQhB5zwaspump",
+    "spaet": true,
+    "t": 1797018390.8529208
    }
   ],
-  "uebersicht": 1797014773.262036
+  "uebersicht": 1797018421.3810718
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
