@@ -847,38 +847,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4819,
+ "laeufe": 4820,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 189.61516785621643,
-    "ersteller_verkauft": false,
-    "kaeufer": 150,
-    "mint": "Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump",
-    "name": "TwoStrangers",
-    "sol": 73.04159596999997,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1796999972.4289882
-   },
-   {
-    "dauer": 134.63600516319275,
-    "ersteller_verkauft": false,
-    "kaeufer": 381,
-    "mint": "CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump",
-    "name": "PO",
-    "sol": 54.8769860099999,
-    "spaet": false,
-    "symbol": "PO",
-    "t": 1797000034.7626529
-   },
-   {
-    "mint": "2afNFW72JfhhjBZmYxfhpHoiDczYM3kmvTRXzkvjpump",
-    "spaet": true,
-    "t": 1797000083.159664
-   },
    {
     "mint": "7LhBRTjhj9psJTAFYXgwnoBFWdAZjjaZgsnLQqV9pump",
     "spaet": true,
@@ -1101,6 +1074,33 @@
     "spaet": false,
     "symbol": "WSOP",
     "t": 1797003455.2140608
+   },
+   {
+    "mint": "CJodDB3YThsw4q8EhkdcNwSvRC5s5m15PzEP5BVbpump",
+    "spaet": true,
+    "t": 1797003558.7542377
+   },
+   {
+    "dauer": 121.54249024391174,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "6DhYES4bbB6AYc3TSb5g5M5GUhfmemAfMiU3Hz7Upump",
+    "name": "Chaotic Rocket",
+    "sol": 0.1306916480000001,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1797003691.305695
+   },
+   {
+    "dauer": 78.83405995368958,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "Hh2y6E4gvfuNt6mc2mDuP21RSSQrgPykDJWUe7sQpump",
+    "name": "Punch Cuddle",
+    "sol": 85.00535908299999,
+    "spaet": false,
+    "symbol": "CUDDLE",
+    "t": 1797003786.5650117
    }
   ],
   "uebersicht": 1797003191.1141827
