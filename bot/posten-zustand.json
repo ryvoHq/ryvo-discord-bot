@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4898,
+ "laeufe": 4899,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,17 +874,6 @@
    1797025403.5678413
   ],
   "stunde": [
-   {
-    "dauer": 960.7596280574799,
-    "ersteller_verkauft": false,
-    "kaeufer": 201,
-    "mint": "AArgHYFLnKs7GMPXfSELm9Cg3HkE3vA2EaaZxBn2pump",
-    "name": "Claudeligula",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CALIGULA",
-    "t": 1797021938.2079432
-   },
    {
     "mint": "TXSxjTogFvCktftENKVkr9T97cGUEJ55xENnmi1pump",
     "spaet": true,
@@ -1277,9 +1266,31 @@
     "spaet": false,
     "symbol": "OTChy",
     "t": 1797025370.8781855
+   },
+   {
+    "dauer": 81.8965470790863,
+    "ersteller_verkauft": true,
+    "kaeufer": 272,
+    "mint": "3149mi55v9XhXEkiauH5wDKnw37ZNqavAfJhXEhmr1SL",
+    "name": "The Investor",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JACK",
+    "t": 1797025549.7580388
+   },
+   {
+    "dauer": 149.30775237083435,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7ukdT2T9P8i5rCsxxkaHm73NBFbVo7mFh5P5UBb7pump",
+    "name": "34percent",
+    "sol": 0.4536930169999999,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1797025630.7329433
    }
   ],
-  "uebersicht": 1797022062.0608819
+  "uebersicht": 1797025703.4831343
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
