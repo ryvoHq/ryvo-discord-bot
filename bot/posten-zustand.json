@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4793,
+ "laeufe": 4794,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,11 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "mint": "9zyZa3cnZCoX3aqqPvqMmmEzr1v8V71eN4bmtjESpump",
-    "spaet": true,
-    "t": 1796992710.517139
-   },
    {
     "dauer": 208.3227415084839,
     "ersteller_verkauft": false,
@@ -1174,6 +1169,28 @@
     "spaet": false,
     "symbol": "Starknet",
     "t": 1796996135.9302745
+   },
+   {
+    "dauer": 98.24197673797607,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "7gCePyo5nJKH1K3yUdzvHgqazQUTXAjYPMmtM8Evpump",
+    "name": "Porsche",
+    "sol": 2.942776692999999,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1796996220.0727785
+   },
+   {
+    "dauer": 151.07762050628662,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "8L6b3GPPp4mraccKjmY883tGjNFVMqGxA4SNyYSUpump",
+    "name": "Gucci Rick",
+    "sol": 0.29080439999999985,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1796996475.7814808
    }
   ],
   "uebersicht": 1796994947.966309
