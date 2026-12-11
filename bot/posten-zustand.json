@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4720,
+ "laeufe": 4721,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796976072.7105272
   ],
   "stunde": [
-   {
-    "dauer": 272.3949327468872,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "CTYW6hemrkjkfEN9xPkKMHmQJVokxdwbUmjHcKBgpump",
-    "name": "cyberbrain",
-    "sol": 0.12433084199999996,
-    "spaet": false,
-    "symbol": "cb ",
-    "t": 1796972591.9196854
-   },
    {
     "dauer": 77.63261890411377,
     "ersteller_verkauft": true,
@@ -1098,9 +1087,36 @@
     "spaet": false,
     "symbol": "BMC",
     "t": 1796976036.0365458
+   },
+   {
+    "mint": "XmUVdLupktnKWnQr6jfLuBjR3tPR3rBZy5muyRgpump",
+    "spaet": true,
+    "t": 1796976150.2267442
+   },
+   {
+    "dauer": 905.2889294624329,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "CU8t2JH2nJd1TRYEuSyGvJY1Bf26hmMyPkEYEChzpump",
+    "name": "chair",
+    "sol": 0.11210182199999998,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1796976239.107931
+   },
+   {
+    "dauer": 133.76386213302612,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "DUpo5uhjTopkZViLwnYn6kqMMu6q5qWkfnZtAtehpump",
+    "name": "$at",
+    "sol": 0.49222382199999987,
+    "spaet": false,
+    "symbol": "$at",
+    "t": 1796976281.179944
    }
   ],
-  "uebersicht": 1796972732.9532313
+  "uebersicht": 1796976372.0851686
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
