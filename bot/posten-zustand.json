@@ -847,26 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4761,
+ "laeufe": 4762,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796984015.4243236,
    1796984615.3717377,
    1796985815.2830868
   ],
   "stunde": [
-   {
-    "dauer": 398.16808438301086,
-    "ersteller_verkauft": true,
-    "kaeufer": 43,
-    "mint": "7CYJK4GAhtcnwyhHgsMREhRNMv7HdN6XzySVuoN466p5",
-    "name": "FomoFamily | Offical Team",
-    "sol": 85.00535915000003,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1796983860.200327
-   },
    {
     "dauer": 1173.86426115036,
     "ersteller_verkauft": false,
@@ -1012,9 +1000,20 @@
     "mint": "6XaRuN13XbBLYD8QmALK724mtqQ64WHsrMc7t6RBpump",
     "spaet": true,
     "t": 1796987297.708663
+   },
+   {
+    "dauer": 93.25188493728638,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "F39HYwLEUv5ZSyUU6pyJWtsft73jCp11zqz3VRZkpump",
+    "name": "Chrismas mkx",
+    "sol": 0.3715198950000008,
+    "spaet": false,
+    "symbol": "Mkx",
+    "t": 1796987377.247643
    }
   ],
-  "uebersicht": 1796984015.4243236
+  "uebersicht": 1796987657.2738752
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
