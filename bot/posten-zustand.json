@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4707,
+ "laeufe": 4708,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796972433.3920906
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3ec7yetFxWQU8ZwK7L36VusD3qwsvweMF1S6Abezpump",
-    "name": "UOX",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1796968895.437792
-   },
    {
     "mint": "3VgQjxRhsUdSh7dtutMkoBkbbSAUDWLeYrA5YBD7pump",
     "spaet": true,
@@ -1180,9 +1169,20 @@
     "spaet": false,
     "symbol": "NextStranger",
     "t": 1796972427.4210596
+   },
+   {
+    "dauer": 272.3949327468872,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "CTYW6hemrkjkfEN9xPkKMHmQJVokxdwbUmjHcKBgpump",
+    "name": "cyberbrain",
+    "sol": 0.12433084199999996,
+    "spaet": false,
+    "symbol": "cb ",
+    "t": 1796972591.9196854
    }
   ],
-  "uebersicht": 1796969084.9243474
+  "uebersicht": 1796972732.9532313
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
