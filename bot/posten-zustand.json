@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4649,
+ "laeufe": 4650,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,22 +855,6 @@
    1796955504.4538176
   ],
   "stunde": [
-   {
-    "mint": "228zG853Ev7x8rbYqz5V7jERs2rkggHA2Fj6Aghtpump",
-    "spaet": true,
-    "t": 1796952607.829974
-   },
-   {
-    "dauer": 7.1609718799591064,
-    "ersteller_verkauft": false,
-    "kaeufer": 105,
-    "mint": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
-    "name": "Official Asteroid",
-    "sol": 85.00535924599997,
-    "spaet": false,
-    "symbol": "Asteroid",
-    "t": 1796952647.8574383
-   },
    {
     "dauer": 248.13721370697021,
     "ersteller_verkauft": true,
@@ -1232,6 +1216,33 @@
     "spaet": false,
     "symbol": "TOMB",
     "t": 1796956146.9058642
+   },
+   {
+    "dauer": 245.68446850776672,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "6pGi2eFT69Svm51LAX2TFeD8XgrpViCEdSAGUjeVpump",
+    "name": "DERPCAT",
+    "sol": 0.06655734199999995,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1796956222.1702018
+   },
+   {
+    "mint": "DVpbK55mLVfgG3tGfm81S79RbFXbPokLFL2mLUsvpump",
+    "spaet": true,
+    "t": 1796956313.8116457
+   },
+   {
+    "dauer": 117.61769247055054,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "6dtc9L5UXBKUqn58G8pW6mwXKgzMVdNuXeUZH4Xnpump",
+    "name": "Magic Internet Money",
+    "sol": 0.7152520440000009,
+    "spaet": false,
+    "symbol": "MIM",
+    "t": 1796956372.1095254
    }
   ],
   "uebersicht": 1796953704.1621144
