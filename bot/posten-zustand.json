@@ -847,49 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4687,
+ "laeufe": 4688,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796963583.118517,
    1796963883.0189548,
    1796964182.746266,
    1796966935.950897
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "PwwFALHPJF5GP7DcPWcjuVGg19ea7XwKYxf2Chvpump",
-    "name": "United Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1796963391.042918
-   },
-   {
-    "dauer": 1019.6542251110077,
-    "ersteller_verkauft": false,
-    "kaeufer": 310,
-    "mint": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
-    "name": "DOTAXO",
-    "sol": 81.98110975300001,
-    "spaet": false,
-    "symbol": "DOTAXO",
-    "t": 1796963404.2527802
-   },
-   {
-    "dauer": 206.88553953170776,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "5gNQBmA9DHzVa2uMa9iFJuqvfAqsvA1eV27qccjcpump",
-    "name": "UP",
-    "sol": 0.29107808999999996,
-    "spaet": false,
-    "symbol": "$up",
-    "t": 1796963573.2736776
-   },
    {
     "dauer": 817.1056888103485,
     "ersteller_verkauft": false,
@@ -1200,6 +1166,39 @@
     "spaet": false,
     "symbol": "RSI",
     "t": 1796966932.31847
+   },
+   {
+    "dauer": 133.1742012500763,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "F1TpNna7wsnniRtQ69krNkyvDCsumuAeB6uvYcwBpump",
+    "name": "trench life",
+    "sol": 0.181778843,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1796966966.7260556
+   },
+   {
+    "dauer": 5.291789531707764,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump",
+    "name": "MARVEL ENTERTAINMENT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1796967054.2049358
+   },
+   {
+    "dauer": 125.38708257675171,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "EkwMTser57Hti3KgvVjuRRDvvdfuLs5sA3LrzuEvpump",
+    "name": "FAST 1TRILL MC RUNNER",
+    "sol": 1.917109177999999,
+    "spaet": false,
+    "symbol": "RUNNER",
+    "t": 1796967202.131054
    }
   ],
   "uebersicht": 1796964783.1732643
