@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4788,
+ "laeufe": 4789,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "dauer": 44.02059030532837,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DydQGNbvhGaGYcWBKCzZohpjwhJCgPtzipj4AMWgpump",
-    "name": "QUANTKID",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QUANTKID",
-    "t": 1796991354.320955
-   },
    {
     "dauer": 838.1953070163727,
     "ersteller_verkauft": true,
@@ -1121,6 +1110,28 @@
     "spaet": false,
     "symbol": "PANIC",
     "t": 1796994811.7310584
+   },
+   {
+    "dauer": 321.08089232444763,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "5WeHCkG4AQZjqGQPF6G7Q4rWHhQuQ6z7KaQD5aAbpump",
+    "name": "NovaXCoin",
+    "sol": 0.08781581300000002,
+    "spaet": false,
+    "symbol": "$NVX",
+    "t": 1796995106.3738916
+   },
+   {
+    "dauer": 293.070494890213,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "HQrANKtdRXjshnhdsWgnnUnms7X91PGEDeuvDgWFK8fb",
+    "name": "Turbo Bot",
+    "sol": -0.12754463200000019,
+    "spaet": false,
+    "symbol": "BOT",
+    "t": 1796995141.8375428
    }
   ],
   "uebersicht": 1796994947.966309
