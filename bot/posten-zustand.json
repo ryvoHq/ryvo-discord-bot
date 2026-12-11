@@ -864,60 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4843,
+ "laeufe": 4844,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797010187.0926118
   ],
   "stunde": [
-   {
-    "mint": "FB5dGAffd5pueekfiVNuyFRbNBDiFtx7t17kHedbpump",
-    "spaet": true,
-    "t": 1797006627.8798912
-   },
-   {
-    "mint": "3nVUKu6mvk4UDoKnES77Lr193dvn2UvYLosoAiMBpump",
-    "spaet": true,
-    "t": 1797006685.3059182
-   },
-   {
-    "mint": "83Ze4bW8ebRjRdxHXk5rJW9eLTbJQRpuDBuDSCtkpump",
-    "spaet": true,
-    "t": 1797006686.1604283
-   },
-   {
-    "dauer": 185.25605154037476,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FU9L1p8gd9xBCUcutTHcdP5KLwiuAUoppdcA8bYKpump",
-    "name": "SHROOMAGEDDON",
-    "sol": 0.07684144699999985,
-    "spaet": false,
-    "symbol": "SHROOM",
-    "t": 1797006768.1687663
-   },
-   {
-    "mint": "EKMpco3yo31awC5WVkZdcbKVbT2YuspSv2xd1RK4pump",
-    "spaet": true,
-    "t": 1797006790.7608898
-   },
-   {
-    "dauer": 1656.7149662971497,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "3eqc7gF6XRyVKkgzgk9QXK1AveHmS8MVeWGpnDvSpump",
-    "name": "Dog Think",
-    "sol": 0.13040371100000006,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1797006818.7183862
-   },
-   {
-    "mint": "2328hb7RkYL2wk93WiZPC7Haed37qwZMWaw6t5Gvpump",
-    "spaet": true,
-    "t": 1797006847.7525668
-   },
    {
     "dauer": 418.0051066875458,
     "ersteller_verkauft": true,
@@ -1227,9 +1180,20 @@
     "spaet": false,
     "symbol": "BAGWORKER",
     "t": 1797010124.271751
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "AJtuvjYV8oBzPyJnRXjDfC4n2F65by8XKEZ2CEAapump",
+    "name": "Punch's Best Friend",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "OranMama",
+    "t": 1797010398.2421262
    }
   ],
-  "uebersicht": 1797006838.5387561
+  "uebersicht": 1797010486.969712
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
