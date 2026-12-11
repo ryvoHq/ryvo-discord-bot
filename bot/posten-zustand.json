@@ -847,29 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4797,
+ "laeufe": 4798,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "dauer": 646.1419777870178,
-    "ersteller_verkauft": false,
-    "kaeufer": 149,
-    "mint": "BjADefb3XQ1F3uixFKcACvTQTrz9fzKSTdu1R7CFJxKE",
-    "name": "Quantum Panic",
-    "sol": 84.79094685100004,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1796993939.9877
-   },
-   {
-    "mint": "6BJigMurA5iYmd6A9sV1qByLoiE3wSZQkgmc8Gabpump",
-    "spaet": true,
-    "t": 1796993956.9222825
-   },
    {
     "mint": "44wiptjXrcDmKYE7MJerKwwL8C8ZCgWAKvYuNh57pump",
     "spaet": true,
@@ -1145,6 +1129,55 @@
     "spaet": false,
     "symbol": "Gemini",
     "t": 1796997263.9767616
+   },
+   {
+    "dauer": 914.5851294994354,
+    "ersteller_verkauft": true,
+    "kaeufer": 52,
+    "mint": "2Z5jtizJimErbVDBwCMge9LrbZZsmTfPco2LuctSpump",
+    "name": "Porsche",
+    "sol": 0.6034636550000008,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1796997524.688794
+   },
+   {
+    "mint": "HZ8BWqqnqLaSKYdvF6noguJtqjyz1Y8qPoHPcppvpump",
+    "spaet": true,
+    "t": 1796997600.370747
+   },
+   {
+    "dauer": 198.2482557296753,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "6hgfRvqUBsCdTFaSWYBK5qoVY692YwZ6XgEvjbEppump",
+    "name": "Porsche",
+    "sol": 1.2386890830000024,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1796997604.6594522
+   },
+   {
+    "dauer": 1139.5306689739227,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "A6uvM1BwCfj3mT9C5STgwNMkSputQc6GPcZyvYKkpump",
+    "name": "The Real Prince",
+    "sol": 0.41662964699999994,
+    "spaet": false,
+    "symbol": "Neymar",
+    "t": 1796997607.587154
+   },
+   {
+    "dauer": 143.9200656414032,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "D15N8RRmPzwBnVWN19noTYsEuHuzEcH2Sd4GPWvUpump",
+    "name": "STENKS",
+    "sol": 0.17440364800000005,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1796997698.675254
    }
   ],
   "uebersicht": 1796994947.966309
