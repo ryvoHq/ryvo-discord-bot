@@ -864,29 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4879,
+ "laeufe": 4880,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797017821.9096801
   ],
   "stunde": [
-   {
-    "dauer": 2.1819193363189697,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8qCuN7d7XqG37GuvnFLRUeS3VuBuQPEgJtt7rsUtpump",
-    "name": "test",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "test",
-    "t": 1797016509.5617857
-   },
-   {
-    "mint": "2Suf6f452Qp92RFDJJz2yLi3ZPPYNNtYZHNPPpGRpump",
-    "spaet": true,
-    "t": 1797016628.5831244
-   },
    {
     "dauer": 21.841302633285522,
     "ersteller_verkauft": true,
@@ -1144,6 +1128,44 @@
     "mint": "Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump",
     "spaet": true,
     "t": 1797019936.9847138
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump",
+    "name": "Quantum Satoshi",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QSATOSHI",
+    "t": 1797019979.7298553
+   },
+   {
+    "mint": "7cMsN9wTcWRzBxvVjALoQYpNuFo48XMx8pwfxvEApump",
+    "spaet": true,
+    "t": 1797020017.9398572
+   },
+   {
+    "dauer": 37.7685284614563,
+    "ersteller_verkauft": true,
+    "kaeufer": 111,
+    "mint": "39usC8QQbzCMrHTCEHfRghoaRAFT186qVDDs8UVDpump",
+    "name": "Claudeligula",
+    "sol": 92.497982832,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797020073.388887
+   },
+   {
+    "dauer": 10.668541193008423,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "729RwCfrWe7KBxLdNeh8dGKTWivV7FCvWdtb16tvpump",
+    "name": "Kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797020127.5512762
    }
   ],
   "uebersicht": 1797018421.3810718
