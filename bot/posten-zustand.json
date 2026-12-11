@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4915,
+ "laeufe": 4916,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,44 +873,6 @@
    1797029990.977779
   ],
   "stunde": [
-   {
-    "dauer": 240.652361869812,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "E7FGy17n96MKvaxVezrYMwFeTH7YsMNouwEgk2TJpump",
-    "name": "LMAO",
-    "sol": 0.8221519399999989,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797026460.7495053
-   },
-   {
-    "dauer": 52.61641788482666,
-    "ersteller_verkauft": false,
-    "kaeufer": 390,
-    "mint": "4TgThe2zzBYQbNb9qCiMh14HC111nAXbXzZaky9Bpump",
-    "name": "ALIEN INU",
-    "sol": 97.52809036399992,
-    "spaet": false,
-    "symbol": "AI",
-    "t": 1797026525.4938097
-   },
-   {
-    "dauer": 431.3104350566864,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "31hngKJPbsGXsmPQJQjPswVTmJkWcCz3vnya3GfJpump",
-    "name": "Looksmax CATE",
-    "sol": 0.004147597000000024,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1797026527.2887068
-   },
-   {
-    "mint": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim",
-    "spaet": true,
-    "t": 1797026534.3371623
-   },
    {
     "dauer": 25.250727653503418,
     "ersteller_verkauft": false,
@@ -1302,6 +1264,44 @@
     "spaet": false,
     "symbol": "SATINU",
     "t": 1797029986.7663422
+   },
+   {
+    "dauer": 93.71865582466125,
+    "ersteller_verkauft": true,
+    "kaeufer": 451,
+    "mint": "FDV48WkZhh8VcxprKYSvDGnGTibUakgEgvegYW4gpump",
+    "name": "HALBOT",
+    "sol": 83.95422685599976,
+    "spaet": false,
+    "symbol": "HAL",
+    "t": 1797030081.269315
+   },
+   {
+    "dauer": 204.68685245513916,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "34SANbMZrgGLjVoTAEHzhQcYCmLndxHzEBZFYhghpump",
+    "name": "LMAO",
+    "sol": 0.34565928800000006,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797030093.2912161
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "c4gJuEr44HDtmznq6wCmXcPgg42zXFQ3AAgfa9Npump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797030119.176015
+   },
+   {
+    "mint": "34uqGqLPKJG5DBVqCzzPguibRFdyHyj3fPw37x5f1xD2",
+    "spaet": true,
+    "t": 1797030239.8260722
    }
   ],
   "uebersicht": 1797029990.977779
@@ -1341,8 +1341,8 @@
    "zeit": 1796896817.378652
   },
   "fvg:SOL": {
-   "t": 1796943600000,
-   "zeit": 1796947283.7960932
+   "t": 1797026400000,
+   "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
    "t": 1796976000000,
