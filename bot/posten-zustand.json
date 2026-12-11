@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4664,
+ "laeufe": 4665,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,11 +855,6 @@
    1796958257.1732576
   ],
   "stunde": [
-   {
-    "mint": "J5wcHXSTQcvPziLmPVpPPTJpVo7ECSjn2tJEtkY57hvd",
-    "spaet": true,
-    "t": 1796957168.1283967
-   },
    {
     "dauer": 1627.3734991550446,
     "ersteller_verkauft": true,
@@ -1135,6 +1130,33 @@
     "mint": "228TL4rJ4nAGWmJ7rhmHnm83CDaDZUfPM5jneSb4pump",
     "spaet": true,
     "t": 1796960520.245974
+   },
+   {
+    "dauer": 261.12320351600647,
+    "ersteller_verkauft": false,
+    "kaeufer": 153,
+    "mint": "6EA2rgM4tLVQsKeNY76BHWy6zENkaF4yMUH53AJupump",
+    "name": "TwoStrangers",
+    "sol": 84.74706455499998,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1796960584.1382504
+   },
+   {
+    "mint": "AgQtknxFcdKG8SDiDyFDb7ArXUg87FtcZMMAW4kpump",
+    "spaet": true,
+    "t": 1796960650.6399987
+   },
+   {
+    "dauer": 447.2892563343048,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "2wj32QjARf4u3HQQ9xPQ3LS7Euh6msQFTo6pdvf2pump",
+    "name": "World Series of Poker",
+    "sol": 84.41263905100003,
+    "spaet": false,
+    "symbol": "WSOP",
+    "t": 1796960668.04539
    }
   ],
   "uebersicht": 1796957357.266179
