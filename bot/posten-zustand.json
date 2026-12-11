@@ -847,27 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4757,
+ "laeufe": 4758,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796982772.7610748,
    1796984015.4243236,
    1796984615.3717377,
    1796985815.2830868
   ],
   "stunde": [
-   {
-    "dauer": 677.4845721721649,
-    "ersteller_verkauft": false,
-    "kaeufer": 516,
-    "mint": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
-    "name": "Koji",
-    "sol": 83.41603219399974,
-    "spaet": false,
-    "symbol": "Koji",
-    "t": 1796982561.0556755
-   },
    {
     "dauer": 181.16038990020752,
     "ersteller_verkauft": false,
@@ -998,6 +986,16 @@
     "spaet": false,
     "symbol": "CMYKRGB",
     "t": 1796986067.4246306
+   },
+   {
+    "mint": "3yA27MrmfuUHv7cLm4kdDG9mQ3Nv8zxbcpxPbqetpump",
+    "spaet": true,
+    "t": 1796986244.1441813
+   },
+   {
+    "mint": "4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump",
+    "spaet": true,
+    "t": 1796986289.394251
    }
   ],
   "uebersicht": 1796984015.4243236
