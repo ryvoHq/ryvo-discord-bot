@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4792,
+ "laeufe": 4793,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,11 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "mint": "LKGAwWmegqWX8emjeNzQqCT9LWmgmB1o3he9kPvSZcf",
-    "spaet": true,
-    "t": 1796992397.1399076
-   },
    {
     "mint": "9zyZa3cnZCoX3aqqPvqMmmEzr1v8V71eN4bmtjESpump",
     "spaet": true,
@@ -1152,6 +1147,33 @@
     "mint": "A2rxrjmmGTuTGSEnzd6mhdDj8XaJ8bEhhc4uVj1XSEj1",
     "spaet": true,
     "t": 1796995853.2314188
+   },
+   {
+    "dauer": 358.84455943107605,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "4wkVWtFmtM2Y1PyFwEM6vupi2ut4Fi3eqQVu3rm2pump",
+    "name": "sclper",
+    "sol": 0.039670372000000065,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1796995991.8009734
+   },
+   {
+    "mint": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+    "spaet": true,
+    "t": 1796996104.9003725
+   },
+   {
+    "dauer": 274.56576347351074,
+    "ersteller_verkauft": false,
+    "kaeufer": 140,
+    "mint": "FV24PoFPUSR1VSb9AHC4g84JCHvxrTcrgipxBNS1pump",
+    "name": "Starknet",
+    "sol": 85.005359175,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1796996135.9302745
    }
   ],
   "uebersicht": 1796994947.966309
