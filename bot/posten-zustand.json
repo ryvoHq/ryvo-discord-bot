@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4684,
+ "laeufe": 4685,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,22 +856,6 @@
    1796964182.746266
   ],
   "stunde": [
-   {
-    "mint": "HXrA4GWLQXiasGG3AEuQ1FVhhrigZvfHgjWwbibnfY1W",
-    "spaet": true,
-    "t": 1796962601.9265125
-   },
-   {
-    "dauer": 614.4300110340118,
-    "ersteller_verkauft": false,
-    "kaeufer": 159,
-    "mint": "Fa9exWNMarFoQTFtJGNj7HsidZo4yK4zUphUovikpump",
-    "name": "Bitcoin Pepe",
-    "sol": 84.670222755,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1796962718.3506846
-   },
    {
     "dauer": 83.70975351333618,
     "ersteller_verkauft": true,
@@ -1137,6 +1121,44 @@
     "mint": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump",
     "spaet": true,
     "t": 1796965998.9006832
+   },
+   {
+    "mint": "3b39rac2djbHRCq1HRJ5gJ7cqg6Lj5212tq4ubD1XHdD",
+    "spaet": true,
+    "t": 1796966110.3801196
+   },
+   {
+    "dauer": 256.7241928577423,
+    "ersteller_verkauft": false,
+    "kaeufer": 42,
+    "mint": "46Kvimq2e76pKc5fsnrfR1WUrwzENPG7LRY4Bw4Wpump",
+    "name": "PUMP PEPE",
+    "sol": 0.14385274700000097,
+    "spaet": false,
+    "symbol": "PUMPPEPE",
+    "t": 1796966163.829594
+   },
+   {
+    "dauer": 172.84122490882874,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "5SrvxShPM2x7aU3Yfk7VLmgA7ZcnHmHwtpu14sWqpump",
+    "name": "AURACOIN",
+    "sol": 0.278238259,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1796966173.7977061
+   },
+   {
+    "dauer": 390.395751953125,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "EBJgKG467jr1zfmsqafSSq4Dvq67U7Hp1HxerGRJpump",
+    "name": "dogbaton",
+    "sol": 3.251733665,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1796966334.4914818
    }
   ],
   "uebersicht": 1796964783.1732643
