@@ -847,71 +847,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4837,
+ "laeufe": 4838,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 300.30187487602234,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "HCmkWT7QfBN5uxwrRTFxsTkH8fW7umHgUB8w9PLspump",
-    "name": "Speedrun to 1 Billion",
-    "sol": 1.7670365479999992,
-    "spaet": false,
-    "symbol": "1B",
-    "t": 1797004801.3060968
-   },
-   {
-    "dauer": 148.09014916419983,
-    "ersteller_verkauft": true,
-    "kaeufer": 624,
-    "mint": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
-    "name": "Bumpfun",
-    "sol": 84.73006230099965,
-    "spaet": false,
-    "symbol": "Bumpfun",
-    "t": 1797004840.380348
-   },
-   {
-    "mint": "DRfYmDwGoKhh8qCLLzvaqUiHWriRBK4xVzFfXaWtpump",
-    "spaet": true,
-    "t": 1797004931.4574277
-   },
-   {
-    "dauer": 152.17804217338562,
-    "ersteller_verkauft": true,
-    "kaeufer": 425,
-    "mint": "hB6kBqBNhYaauqqVbYKTX769EVBFC4CgRzRNP5bpump",
-    "name": "Bumpfun",
-    "sol": 78.13610154199979,
-    "spaet": false,
-    "symbol": "Bumpfun",
-    "t": 1797004963.7243862
-   },
-   {
-    "dauer": 14.315048933029175,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "5Mi1tjJmD6ECF2PBTDhv9Pby18DLFBKBruj3BeN5pump",
-    "name": "LILPUMP COIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LILPUMP",
-    "t": 1797004995.9297056
-   },
-   {
-    "dauer": 138.75237703323364,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "2yosNfw4aRGmf63GzTkoafVoW4EtzUiZipCZqM4cpump",
-    "name": "V-BAT",
-    "sol": 0.31481251799999993,
-    "spaet": false,
-    "symbol": "V-BAT",
-    "t": 1797005068.3565648
-   },
    {
     "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
     "spaet": true,
@@ -1149,6 +1089,61 @@
     "spaet": false,
     "symbol": "crayon",
     "t": 1797008124.4449108
+   },
+   {
+    "dauer": 9.863476753234863,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "4ykJiuw8fVAYn2Mr5bvAqcd35Sw4uEv9iGCAeHitpump",
+    "name": "test",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "test",
+    "t": 1797008498.8963528
+   },
+   {
+    "dauer": 0.8312883377075195,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7zCt948tHv5wRVy44TwkSYn6UXEGs9HjAney62RRpump",
+    "name": "LOST.EXE",
+    "sol": 85.00535907,
+    "spaet": false,
+    "symbol": "404",
+    "t": 1797008520.0369062
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump",
+    "name": "Justice for Punch",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1797008549.0336626
+   },
+   {
+    "dauer": 129.1433389186859,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "5KdVM3MzJth2SYBh9ghyoN1SAGCSy8hN9GtdyV4rpump",
+    "name": "donbuy this coin",
+    "sol": 0.2404293459999997,
+    "spaet": false,
+    "symbol": "donbuy",
+    "t": 1797008560.5362468
+   },
+   {
+    "dauer": 56.914130449295044,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "4JxF44mbsMCtDcw7XHzQoiEwsuvvAheXMSNNydYGpump",
+    "name": "PUNCH",
+    "sol": 1.4493651189999996,
+    "spaet": false,
+    "symbol": "pc",
+    "t": 1797008666.2472143
    }
   ],
   "uebersicht": 1797006838.5387561
@@ -1208,8 +1203,8 @@
    "zeit": 1796943946.561109
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1796972400000,
-   "zeit": 1796976070.7852783
+   "t": 1797004800000,
+   "zeit": 1797008686.322904
   }
  },
  "status_nachricht": "1575110333385801839",
