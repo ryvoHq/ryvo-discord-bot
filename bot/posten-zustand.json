@@ -864,16 +864,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4841,
+ "laeufe": 4842,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "EAFATQkRn3d15Uuva74p7tFU1fQM4isHhTGg74qepump",
-    "spaet": true,
-    "t": 1797006176.5958238
-   },
    {
     "dauer": 303.7562108039856,
     "ersteller_verkauft": true,
@@ -1169,6 +1164,55 @@
     "spaet": false,
     "symbol": "NOTHING",
     "t": 1797009462.1849582
+   },
+   {
+    "dauer": 298.9240026473999,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "FiDFWq52H5a8B1SsR74vtT7PP4TTEqzQgQFLAwrCpump",
+    "name": "Weird Cat",
+    "sol": 0.7425800339999999,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1797009668.29238
+   },
+   {
+    "dauer": 203.27329063415527,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "H5V3xwWQQXAeRNL5tugwTdRsgSCVnnH9pX9xjrJ3pump",
+    "name": "PillHead Token",
+    "sol": 0.370474481,
+    "spaet": false,
+    "symbol": "PILLED",
+    "t": 1797009676.2617483
+   },
+   {
+    "dauer": 66.12675333023071,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "JCEBmEiZPPV11yNL9bmYtbCPGrjXtLnSQR7HRa3hpump",
+    "name": "Megan Fox",
+    "sol": 1.0651939719999999,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1797009702.132778
+   },
+   {
+    "dauer": 277.92806339263916,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "5fnsUSFuiFJduQaZMggwSf8URAqBdLz29renPREcpump",
+    "name": "got fired?",
+    "sol": 0.1519069560000001,
+    "spaet": false,
+    "symbol": "FIRED",
+    "t": 1797009723.8121834
+   },
+   {
+    "mint": "HswtTJHCs1njf1JQczoLyvNSXL2v56YUnSLBsTjXpump",
+    "spaet": true,
+    "t": 1797009725.2314582
    }
   ],
   "uebersicht": 1797006838.5387561
