@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4651,
+ "laeufe": 4652,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -856,39 +856,6 @@
    1796956757.236093
   ],
   "stunde": [
-   {
-    "dauer": 179.69174313545227,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "3NZYzBh8SiVGVmq4D36QR4aHghsDiDJmX8PWzrhjpump",
-    "name": "V-BAT",
-    "sol": 0.33572362400000044,
-    "spaet": false,
-    "symbol": "V-BAT",
-    "t": 1796953266.5825953
-   },
-   {
-    "dauer": 31.205561637878418,
-    "ersteller_verkauft": false,
-    "kaeufer": 177,
-    "mint": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
-    "name": "hearsay",
-    "sol": 85.005359517,
-    "spaet": false,
-    "symbol": "hearsay",
-    "t": 1796953382.4886456
-   },
-   {
-    "dauer": 219.9074149131775,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "BseJmnqvVtPRMsZxsLpSjAsqVAuWUUC6wPDvCFg1pump",
-    "name": "Christmas Competition Runner",
-    "sol": 0.07913728499999986,
-    "spaet": false,
-    "symbol": "CCR",
-    "t": 1796953431.1974692
-   },
    {
     "dauer": 115.14261293411255,
     "ersteller_verkauft": true,
@@ -1264,6 +1231,28 @@
     "spaet": false,
     "symbol": "TEENY",
     "t": 1796956751.3135202
+   },
+   {
+    "dauer": 96.24719500541687,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "EumkBNWdU5qnYgaxiyd3mQrGBsZeqtyKsNPiuQRnpump",
+    "name": "Nala Coin",
+    "sol": 0.6506973940000051,
+    "spaet": false,
+    "symbol": "NALA",
+    "t": 1796956841.250478
+   },
+   {
+    "dauer": 18.472461223602295,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "DbYhstQ3J15t5WVcFzMYFTiJjmR75JNUAVBzWjv3pump",
+    "name": "Chaotic Rocket",
+    "sol": 62.422020777000014,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1796956859.7233346
    }
   ],
   "uebersicht": 1796953704.1621144
