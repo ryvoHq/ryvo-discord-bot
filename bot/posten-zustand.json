@@ -847,60 +847,16 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4655,
+ "laeufe": 4656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796954603.4824548,
    1796955504.4538176,
    1796956757.236093,
-   1796957357.266179
+   1796957357.266179,
+   1796958257.1732576
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "XnTDmHV1FydSKfLMsTHVRAghFVDToCJMR67PQuzpump",
-    "name": "United Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1796954600.6940627
-   },
-   {
-    "dauer": 8.053430557250977,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "isocDAoguatwdskYxziSJPCtMYciidkZstgYSQfpump",
-    "name": "MOONCAT",
-    "sol": 85.00535907100003,
-    "spaet": false,
-    "symbol": "MOONCAT",
-    "t": 1796954607.9573684
-   },
-   {
-    "dauer": 457.0664026737213,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "8thFTciEvYJ9XDAoDygW6cC8tbGnu5cmxuRekWvxpump",
-    "name": "Petrick",
-    "sol": 0.22134096300000045,
-    "spaet": false,
-    "symbol": "$Petrick",
-    "t": 1796954609.1803756
-   },
-   {
-    "dauer": 142.76375937461853,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "53DPtJBuHRSBuPwWLaPnaV8MUytPPzQSQkHrSNUFpump",
-    "name": "Doggo",
-    "sol": 0.7614473479999995,
-    "spaet": false,
-    "symbol": "Doggo",
-    "t": 1796954623.3716202
-   },
    {
     "dauer": 626.7348589897156,
     "ersteller_verkauft": true,
@@ -1247,6 +1203,17 @@
     "spaet": false,
     "symbol": "Bubblana",
     "t": 1796957909.059228
+   },
+   {
+    "dauer": 2089.359442949295,
+    "ersteller_verkauft": false,
+    "kaeufer": 914,
+    "mint": "ANzTabWmLe3CvrE92uWo3vv4RPneCvgg1CMhZQTKpump",
+    "name": "Open Source",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "OS",
+    "t": 1796958066.3257606
    }
   ],
   "uebersicht": 1796957357.266179
