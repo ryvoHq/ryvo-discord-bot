@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4869,
+ "laeufe": 4870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -872,32 +872,6 @@
    1797015972.777487
   ],
   "stunde": [
-   {
-    "mint": "8NFj1MsTVQatJf2ru2yRMnL6Fw5Qe71RavH6G35Gpump",
-    "spaet": true,
-    "t": 1797013659.0302837
-   },
-   {
-    "mint": "27TtdydkxacCPNn4QDUc3XzaudD4Q8XXQH2bV2LBpump",
-    "spaet": true,
-    "t": 1797013743.90767
-   },
-   {
-    "mint": "7my67zKhqrEcWdKuKASZY8fhfcuvAd1p7Ra25SUxpump",
-    "spaet": true,
-    "t": 1797013777.1082914
-   },
-   {
-    "dauer": 265.8687741756439,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "JAqsKppz1bNLqKwKqARhSfs7hBrSSPMPsTobdkSdpump",
-    "name": "RunePrint",
-    "sol": 1.5987760300000011,
-    "spaet": false,
-    "symbol": "ETCH",
-    "t": 1797013874.760338
-   },
    {
     "dauer": 2.0757296085357666,
     "ersteller_verkauft": true,
@@ -1213,6 +1187,22 @@
     "spaet": false,
     "symbol": "BIRON",
     "t": 1797016993.033747
+   },
+   {
+    "mint": "9atMV22ZULSLVh2gaG3TZzAJsK8BbrHSGdW56zempump",
+    "spaet": true,
+    "t": 1797017348.9536638
+   },
+   {
+    "dauer": 77.02656650543213,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+    "name": "Up",
+    "sol": 85.05827350299997,
+    "spaet": false,
+    "symbol": "Up",
+    "t": 1797017466.1389518
    }
   ],
   "uebersicht": 1797014773.262036
