@@ -864,41 +864,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4914,
+ "laeufe": 4915,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797027547.3665414,
-   1797028746.9723237
+   1797028746.9723237,
+   1797029990.977779
   ],
   "stunde": [
-   {
-    "mint": "451oZFFtntQ8UNtHEZfYtZoBKbk1J6YJwo7dp4k1pump",
-    "spaet": true,
-    "t": 1797026116.2857785
-   },
-   {
-    "dauer": 132.16361594200134,
-    "ersteller_verkauft": true,
-    "kaeufer": 622,
-    "mint": "DyMPJwQFiodCU841VmEeYN4Xj8hznfEXy6adCj15pump",
-    "name": "Bill Gates",
-    "sol": 64.68213674299982,
-    "spaet": false,
-    "symbol": "Gates",
-    "t": 1797026267.7088616
-   },
-   {
-    "dauer": 5.028345346450806,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "9WFQNiz54aPav5rCHhZh1a4gsukKeYdsch6pKyEjpump",
-    "name": "Gates",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Bill Gates",
-    "t": 1797026359.4294696
-   },
    {
     "dauer": 240.652361869812,
     "ersteller_verkauft": true,
@@ -1262,9 +1236,75 @@
     "mint": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b",
     "spaet": true,
     "t": 1797029683.0382195
+   },
+   {
+    "dauer": 493.53332686424255,
+    "ersteller_verkauft": false,
+    "kaeufer": 135,
+    "mint": "8tMCq4vGxpy75j833vWkksUhnrWYtNYfMhHhJK1Qpump",
+    "name": "MrBeast",
+    "sol": 85.14477026100008,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1797029729.8766737
+   },
+   {
+    "dauer": 294.78401803970337,
+    "ersteller_verkauft": false,
+    "kaeufer": 251,
+    "mint": "5gFPsX5FepeT1ySsHA2LzecsGxh1QNVTmDymmVFBpump",
+    "name": "MoonBoy",
+    "sol": 85.16232935799988,
+    "spaet": false,
+    "symbol": "MoonBoy",
+    "t": 1797029760.9199321
+   },
+   {
+    "dauer": 128.5014889240265,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "78NpsLYofMfjirowYwzHasufapynUQdmetoeySC4pump",
+    "name": "DICE",
+    "sol": 0.0026253200000000048,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797029761.6963713
+   },
+   {
+    "dauer": 915.4342741966248,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "H8hDSaH2Zme2p4Sha7K6qmjf9ZBkYznawXLLJye5pump",
+    "name": "MoonGoat",
+    "sol": 4.302689988000002,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1797029826.0328538
+   },
+   {
+    "dauer": 1.447617530822754,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "67623NFHCWAoRcDKU29Mzk4eHcZx9JU6Z5FJnybRpump",
+    "name": "Trump",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1797029964.6777766
+   },
+   {
+    "dauer": 156.0542607307434,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "CVLe1yUbFkkRv9tf5cEhHHCbCGP7gdSN8WdWymQMpump",
+    "name": "SATINU",
+    "sol": 0.18967664399999948,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1797029986.7663422
    }
   ],
-  "uebersicht": 1797025703.4831343
+  "uebersicht": 1797029990.977779
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
