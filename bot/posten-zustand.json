@@ -827,39 +827,19 @@
  "indizes_tag": "2026-12-10",
  "krypto_tag": "2026-12-10",
  "lab_log_tag": "2026-12-10",
- "lab_scan": "2026-12-10",
+ "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4618,
+ "laeufe": 4619,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796945148.0833218,
    1796945747.9535775,
-   1796946048.262986
+   1796946048.262986,
+   1796947885.2619843
   ],
   "stunde": [
-   {
-    "mint": "GkbdZvSGLv7yxrJhKCnSeE9EwwD1Fe6uXtA8pxAGpump",
-    "spaet": true,
-    "t": 1796944040.1087058
-   },
-   {
-    "mint": "6FRBWpttwUxvfqt96CdtUAi2C7m4ZQhU7nxx9L6Spump",
-    "spaet": true,
-    "t": 1796944049.7862403
-   },
-   {
-    "dauer": 430.67100739479065,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "7Jc8tN9WN4vdS5VVGzxwEJBtFmH4vASzWd5c8iyZpump",
-    "name": "Dog Think",
-    "sol": -0.4625169700000008,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1796944280.3200665
-   },
    {
     "mint": "4S99x14oBwc3u1zs1jheb5ov1osCzRzXMmzJLYBgpump",
     "spaet": true,
@@ -1287,6 +1267,66 @@
     "spaet": false,
     "symbol": "RTRD",
     "t": 1796947411.830319
+   },
+   {
+    "dauer": 378.74713039398193,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "5W9fPGwd9gLEYn9TBJuNshdGwJ4JVk29QoJCsdR3r2jC",
+    "name": "AMAGI",
+    "sol": -0.08981273000000013,
+    "spaet": false,
+    "symbol": "AMG",
+    "t": 1796947639.0730157
+   },
+   {
+    "dauer": 1.1823124885559082,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "CDKpoYXX2RJz75NSFAQv2wCNztNzVnLC43TCyPggpump",
+    "name": "PNUTMOODENGCHILLGUYFARTCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PMCF",
+    "t": 1796947694.9551165
+   },
+   {
+    "dauer": 194.619961977005,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "9CgRH6gRXUATU1aof2fCZFSKH99SMzUpCqYQGbi5pump",
+    "name": "CATECOIN",
+    "sol": -0.0018374579999999468,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1796947705.979774
+   },
+   {
+    "mint": "FqVztcHxtNCoQ3FSt1PYQQU2ymiw4WTak3sthfFzpump",
+    "spaet": true,
+    "t": 1796947710.3593729
+   },
+   {
+    "dauer": 27.884369373321533,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "7L3ezr4hDwrnrTrGz81YPYei7LbJz62qfHWhBp33pump",
+    "name": "PNUTMOODENGCHILLGUYFARTCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PMCF",
+    "t": 1796947845.22652
+   },
+   {
+    "dauer": 261.1589152812958,
+    "ersteller_verkauft": false,
+    "kaeufer": 866,
+    "mint": "2abYeTWsFQYihvKQQ5ZCea3wTCktKb3rbno2ydEhpump",
+    "name": "Harvest Now Decrypt Later",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HNDL",
+    "t": 1796947868.4132674
    }
   ],
   "uebersicht": 1796945447.9972715
