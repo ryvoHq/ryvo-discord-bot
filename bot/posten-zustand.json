@@ -847,56 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4639,
+ "laeufe": 4640,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796951842.0382707
   ],
   "stunde": [
-   {
-    "dauer": 37.7451434135437,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "28gsXbxujT9M7Sot4Q2UqZSKkxkDkuHUYVBJLBD8pump",
-    "name": "PROSPERITYDAO",
-    "sol": 11.551319953000005,
-    "spaet": false,
-    "symbol": "PROSP",
-    "t": 1796949816.8030715
-   },
-   {
-    "mint": "FaFRiRhuppLPgFg82g5ytTep2Nd52UaVqr1oYQdcpump",
-    "spaet": true,
-    "t": 1796949927.3660715
-   },
-   {
-    "dauer": 160.35068726539612,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "5feJgfmDKtoVYdnLjuVL8W2T3E18jMSsTeWP6wCBpump",
-    "name": "greenery",
-    "sol": 0.2630266230000006,
-    "spaet": false,
-    "symbol": "GreenEry",
-    "t": 1796949966.0792718
-   },
-   {
-    "mint": "6WTgMykLKoLqdjfqbE3GLSpB1nzCK9K7mjJvLDpFpump",
-    "spaet": true,
-    "t": 1796949976.8232503
-   },
-   {
-    "dauer": 62.54561376571655,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "HYkr9q6rwhAmtknGE3mzq1xFnMJc4jRFAm4fmEk2pump",
-    "name": "Quantum Pepe",
-    "sol": 1.221163078,
-    "spaet": false,
-    "symbol": "QEPE",
-    "t": 1796949987.8728778
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1152,9 +1109,20 @@
     "spaet": false,
     "symbol": "hearsay",
     "t": 1796953382.4886456
+   },
+   {
+    "dauer": 219.9074149131775,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "BseJmnqvVtPRMsZxsLpSjAsqVAuWUUC6wPDvCFg1pump",
+    "name": "Christmas Competition Runner",
+    "sol": 0.07913728499999986,
+    "spaet": false,
+    "symbol": "CCR",
+    "t": 1796953431.1974692
    }
   ],
-  "uebersicht": 1796949085.2520418
+  "uebersicht": 1796953704.1621144
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
