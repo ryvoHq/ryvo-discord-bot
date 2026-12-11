@@ -864,18 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4847,
+ "laeufe": 4848,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797010187.0926118
   ],
   "stunde": [
-   {
-    "mint": "HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump",
-    "spaet": true,
-    "t": 1797007765.14062
-   },
    {
     "mint": "8Ly2LfxBZMCjhk3coEnf5TjPAV1j8erRt7zadtr7pump",
     "spaet": true,
@@ -1216,6 +1211,17 @@
     "mint": "7sZwZRh9shixnfnH3q5HuE2tfYfmrEtzE7hT5axUpump",
     "spaet": true,
     "t": 1797011111.0561829
+   },
+   {
+    "dauer": 3.524822473526001,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "6seG2dvpNJnBJBjA5vkC6zj7q7DF8K9S8k63goy5pump",
+    "name": "TRUMP",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1797011161.514212
    }
   ],
   "uebersicht": 1797010486.969712
