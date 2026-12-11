@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4867,
+ "laeufe": 4868,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -872,37 +872,6 @@
    1797015972.777487
   ],
   "stunde": [
-   {
-    "mint": "9n4nhcDVRgQjFjHSZzgJsLC4jrStx5SHRfdkX4N7pump",
-    "spaet": true,
-    "t": 1797013057.3011703
-   },
-   {
-    "dauer": 68.4523663520813,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "pPrJ1NLZCXZvLXDo2ndbXv7Uts8bqV5T1WRxZhipump",
-    "name": "LMAO",
-    "sol": 0.8753355400000007,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797013063.4462922
-   },
-   {
-    "mint": "AYN8KM1syGYEZ2S8WuD18qhxukPGKToHbVbzvBBLpump",
-    "spaet": true,
-    "t": 1797013209.042004
-   },
-   {
-    "mint": "7BjNnnLXn2qU1qWgXoFGgGCfmJjQ9GzJyJnveieCpump",
-    "spaet": true,
-    "t": 1797013276.168011
-   },
-   {
-    "mint": "27P4JZ1uq4KXwxTDVRX925LwusoptEGjXuPhMyUXpump",
-    "spaet": true,
-    "t": 1797013307.8893278
-   },
    {
     "mint": "2vqZp6nDdG7Tf4K9vtwNBwBVcdLZ1AfpePaVmzYTpump",
     "spaet": true,
@@ -1191,6 +1160,43 @@
     "spaet": false,
     "symbol": "test",
     "t": 1797016509.5617857
+   },
+   {
+    "mint": "2Suf6f452Qp92RFDJJz2yLi3ZPPYNNtYZHNPPpGRpump",
+    "spaet": true,
+    "t": 1797016628.5831244
+   },
+   {
+    "dauer": 21.841302633285522,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "HmkL8pXSk6iy2JHZNgB3v5eNbpbeP23ZGnXdxxfMpump",
+    "name": "Kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797016670.3791292
+   },
+   {
+    "mint": "27cmmuQoPpUfUsqiMBB2aDXPxVkhpHhTpJfSjeispump",
+    "spaet": true,
+    "t": 1797016719.9235568
+   },
+   {
+    "mint": "4JtqyK7QtPkd6cRbJCLD83HKCyC5ngW6UYPxgKdwpump",
+    "spaet": true,
+    "t": 1797016730.277042
+   },
+   {
+    "dauer": 62.19310402870178,
+    "ersteller_verkauft": true,
+    "kaeufer": 205,
+    "mint": "3U6ubodURewpPm6suvX5sEZXucoA7W4h3w2b6oKqpump",
+    "name": "Up",
+    "sol": 83.67379991499993,
+    "spaet": false,
+    "symbol": "Up",
+    "t": 1797016792.8194878
    }
   ],
   "uebersicht": 1797014773.262036
