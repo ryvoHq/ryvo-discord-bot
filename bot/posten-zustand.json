@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-11",
  "ebenen_krypto": "2026-12-11",
- "ebenen_trad": "2026-12-10",
+ "ebenen_trad": "2026-12-11",
  "ezb_tag": "2026-12-10",
  "gesehen": [
   "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4772,
+ "laeufe": 4773,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,33 +855,6 @@
    1796989794.3318393
   ],
   "stunde": [
-   {
-    "mint": "J75wbXqVX4nSXUZQXQ7Jeb3WTtasX8zsbPxmNeTQpump",
-    "spaet": true,
-    "t": 1796986964.1403604
-   },
-   {
-    "dauer": 89.28408718109131,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
-    "name": "Dune Markets",
-    "sol": 85.0053593629999,
-    "spaet": false,
-    "symbol": "Dune",
-    "t": 1796987000.556047
-   },
-   {
-    "dauer": 363.8846459388733,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
-    "name": "Punch",
-    "sol": 0.4882328289999998,
-    "spaet": false,
-    "symbol": "Punch",
-    "t": 1796987077.9741244
-   },
    {
     "mint": "6XaRuN13XbBLYD8QmALK724mtqQ64WHsrMc7t6RBpump",
     "spaet": true,
@@ -1025,6 +998,11 @@
     "mint": "9sza62NsZmqh7gtPz7stKAe7iJVSRgujGZcyZKgopump",
     "spaet": true,
     "t": 1796990389.7323885
+   },
+   {
+    "mint": "Ffhw2DDxLCpDUkzQTQ8H4AKndQMgrov6gnYqf6RMpump",
+    "spaet": true,
+    "t": 1796990611.911179
    }
   ],
   "uebersicht": 1796987657.2738752
@@ -1072,12 +1050,12 @@
    "zeit": 1796979712.8167853
   },
   "fvg:xyz:SP500": {
-   "t": 1796918400000,
-   "zeit": 1796922226.950589
+   "t": 1796986800000,
+   "zeit": 1796990692.79819
   },
   "fvg:xyz:XYZ100": {
-   "t": 1796868000000,
-   "zeit": 1796871837.8301356
+   "t": 1796986800000,
+   "zeit": 1796990692.79819
   },
   "smt:BTC:ETH": {
    "t": 1796940000000,
