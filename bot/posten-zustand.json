@@ -864,38 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4861,
+ "laeufe": 4862,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797015373.0855823
+  ],
   "stunde": [
-   {
-    "dauer": 248.89346265792847,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "B2RFGK1tzixBxdVWXCoQ5eqYFTfJXA5iEWnn7WnCpump",
-    "name": "GainBro",
-    "sol": -0.8845644809999996,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1797011607.1161056
-   },
-   {
-    "dauer": 50.01148557662964,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "QCohwMLqjBMsxRG3TprmRXWijHzV9sHsQyhQw5Apump",
-    "name": "goku coin",
-    "sol": 2.7976170199999997,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797011712.2090843
-   },
-   {
-    "mint": "Bix5v61b9YcfyNzF29FAqzGv7PN4x2Xrx5veYVWXR23V",
-    "spaet": true,
-    "t": 1797011755.9052205
-   },
    {
     "dauer": 616.3896327018738,
     "ersteller_verkauft": false,
@@ -1134,6 +1109,49 @@
     "mint": "4Ncrho2oR7PpZWQbJrFzLWAN6zH5zPc5PEpT69APpump",
     "spaet": true,
     "t": 1797014985.6973288
+   },
+   {
+    "dauer": 518.7546827793121,
+    "ersteller_verkauft": false,
+    "kaeufer": 385,
+    "mint": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+    "name": "Punch Fund",
+    "sol": 83.19257989100005,
+    "spaet": false,
+    "symbol": "PunchFund",
+    "t": 1797015096.1861494
+   },
+   {
+    "dauer": 264.6316816806793,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "91WZFRSn6x2wRVNxP3g3P4qdqsUZEmRrF2dP2qU7pump",
+    "name": "DOGE PAID",
+    "sol": 0.3962006619999998,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1797015174.2746422
+   },
+   {
+    "dauer": 341.6798892021179,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "2qhaJo4jxPsNtUURh5Y7bgvSRspM2oCiox7uy6hwpump",
+    "name": "Sooner or later",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOON",
+    "t": 1797015181.4296558
+   },
+   {
+    "mint": "foKRVpwvrP7EjQ4RteoH1FYkehtKYesFAsh7XHxpump",
+    "spaet": true,
+    "t": 1797015202.821416
+   },
+   {
+    "mint": "C38wvT6yNHTXuc9W1NyETv2WA64VnhKyxoreSUcypump",
+    "spaet": true,
+    "t": 1797015230.4105206
    }
   ],
   "uebersicht": 1797014773.262036
