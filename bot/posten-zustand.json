@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-10",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-10",
+ "chart_tag": "2026-12-11",
  "ebenen_krypto": "2026-12-11",
  "ebenen_trad": "2026-12-10",
  "ezb_tag": "2026-12-10",
@@ -842,45 +842,19 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-10",
- "krypto_tag": "2026-12-10",
+ "krypto_tag": "2026-12-11",
  "lab_log_tag": "2026-12-10",
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4706,
+ "laeufe": 4707,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796970581.3640833
+   1796970581.3640833,
+   1796972433.3920906
   ],
   "stunde": [
-   {
-    "dauer": 156.07192087173462,
-    "ersteller_verkauft": true,
-    "kaeufer": 158,
-    "mint": "CVPgwBPjtqZre96t83BQ88LRFsbBsJo3VN6DZquZpump",
-    "name": "The Fold",
-    "sol": 85.30516126000002,
-    "spaet": false,
-    "symbol": "FOLD",
-    "t": 1796968626.7493176
-   },
-   {
-    "dauer": 152.58658051490784,
-    "ersteller_verkauft": false,
-    "kaeufer": 260,
-    "mint": "Ge6mnUXfZkUdZkphd61F1ziLDuGTsEBwi4MsDuD8pump",
-    "name": "Eloncoin",
-    "sol": 85.00535957100003,
-    "spaet": false,
-    "symbol": "ELON",
-    "t": 1796968645.0002606
-   },
-   {
-    "mint": "3FiJBdYss3RLNFryZ7xb1wboWSsK1vCcRWDP7oNtpump",
-    "spaet": true,
-    "t": 1796968677.5223424
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1173,6 +1147,39 @@
     "spaet": false,
     "symbol": "Punch",
     "t": 1796972042.86204
+   },
+   {
+    "dauer": 272.64268493652344,
+    "ersteller_verkauft": true,
+    "kaeufer": 174,
+    "mint": "AAhF6UZRUkyUwu2bTQJsqWQDCWB4VgSfdHAP7Nvgpump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.06731885099988,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1796972267.654573
+   },
+   {
+    "dauer": 62.7755172252655,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "ESC3BDhftr42Hn7U3PVZYogfWZVuBh3wzT8tur2tpump",
+    "name": "Goop",
+    "sol": 2.748647604,
+    "spaet": false,
+    "symbol": "GOOP",
+    "t": 1796972299.8474586
+   },
+   {
+    "dauer": 704.2283515930176,
+    "ersteller_verkauft": true,
+    "kaeufer": 764,
+    "mint": "23S38aZFAhVazrFmKmd1mZMyoDG4h6oAKm8HMcaZpump",
+    "name": "NextStranger",
+    "sol": 87.96716551099956,
+    "spaet": false,
+    "symbol": "NextStranger",
+    "t": 1796972427.4210596
    }
   ],
   "uebersicht": 1796969084.9243474
