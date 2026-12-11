@@ -864,29 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4881,
+ "laeufe": 4882,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797017821.9096801
   ],
   "stunde": [
-   {
-    "mint": "5ptb9p9bhEKTeAytYVHKhktyPYnUSidjX4zyQwJKpump",
-    "spaet": true,
-    "t": 1797016965.9929583
-   },
-   {
-    "dauer": 106.05437850952148,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6YeCBT4mJVWpUw2NwrMuwH6F14vKNqB2Emjb9PQhpump",
-    "name": "BY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BIRON",
-    "t": 1797016993.033747
-   },
    {
     "mint": "9atMV22ZULSLVh2gaG3TZzAJsK8BbrHSGdW56zempump",
     "spaet": true,
@@ -1156,6 +1140,50 @@
     "spaet": false,
     "symbol": "KIMCHI",
     "t": 1797020518.4624405
+   },
+   {
+    "dauer": 226.5429573059082,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "7n8S11AFawJw38CSFBGtMaSWCEe4JWyrLYQYQYfh5dW8",
+    "name": "SolAURA",
+    "sol": 0.7687252130000007,
+    "spaet": false,
+    "symbol": "SolAURA",
+    "t": 1797020619.8201246
+   },
+   {
+    "dauer": 348.8781361579895,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "7RUWpWFRV8M7otm8gvTMa46nZ83T7p8KforPEi6npump",
+    "name": "Rocket Bobby ",
+    "sol": 0.9320934629999995,
+    "spaet": false,
+    "symbol": "ROCBOBB",
+    "t": 1797020634.1246617
+   },
+   {
+    "dauer": 73.49788498878479,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "4pSWcNLyHxJ66odCWzUq2F1wkZnqsDF6aegBQcS6pump",
+    "name": "Enshrinc",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Enshrinc",
+    "t": 1797020764.532486
+   },
+   {
+    "dauer": 822.0017826557159,
+    "ersteller_verkauft": true,
+    "kaeufer": 215,
+    "mint": "C3s8fGZW9RW3qKfviH8JFuFgpcCQmxe9KNrXjz1Mpump",
+    "name": "Claudeligula",
+    "sol": 47.05265154600003,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797020764.650895
    }
   ],
   "uebersicht": 1797018421.3810718
