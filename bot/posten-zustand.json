@@ -864,24 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4845,
+ "laeufe": 4846,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797010187.0926118
   ],
   "stunde": [
-   {
-    "dauer": 418.0051066875458,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "FksmhmwtF76H63r6WN8XB1zzFckzHHhNm2P56FFpump",
-    "name": "Solana is dead",
-    "sol": 0.17559655699999996,
-    "spaet": false,
-    "symbol": "DS",
-    "t": 1797007118.7759404
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1191,6 +1180,32 @@
     "spaet": false,
     "symbol": "OranMama",
     "t": 1797010398.2421262
+   },
+   {
+    "mint": "BtcGMKhG7CkxkMN13YR65r5om2BTyxrd62DJRDSkpump",
+    "spaet": true,
+    "t": 1797010557.4068344
+   },
+   {
+    "mint": "4AKR7xfByeDn9DhJ7iPGixGqnXtD5amLQnm7h6qxpump",
+    "spaet": true,
+    "t": 1797010608.5575094
+   },
+   {
+    "dauer": 126.3763222694397,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "8NvXhJq3BHQe5RG3MBq2tY5tQF4MSk4xrN4c7GU6pump",
+    "name": "TwoStrangers",
+    "sol": 84.8913032480001,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1797010709.50688
+   },
+   {
+    "mint": "46eJix5RqYqH8ZFNKhTQLXVfgye9b8dRua8XDBn7pump",
+    "spaet": true,
+    "t": 1797010805.734884
    }
   ],
   "uebersicht": 1797010486.969712
