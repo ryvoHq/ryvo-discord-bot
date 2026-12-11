@@ -847,45 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4642,
+ "laeufe": 4643,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796951842.0382707
+   1796951842.0382707,
+   1796954603.4824548
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4vfZsszzBBMADVBzQMzWm1FmswKgqRAzT3DtVmUWpump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1796950716.0955367
-   },
-   {
-    "mint": "DDLfkTpoHxWjQkWLNNgErVaoPKGs9LJudMSDyes5PWFH",
-    "spaet": true,
-    "t": 1796950763.8783386
-   },
-   {
-    "dauer": 129.0148105621338,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "GAavoMkX2CreS3ZXw7x9csyF4zRL6RbQgfUiJd9Rpump",
-    "name": "silent hill",
-    "sol": 0.12147583000000009,
-    "spaet": false,
-    "symbol": "SHL",
-    "t": 1796950866.0698838
-   },
-   {
-    "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-    "spaet": true,
-    "t": 1796950929.8755136
-   },
    {
     "mint": "DPc9AcsVCkAK7NDVbAmAbKkWToGQumMwqe2kpXFZpump",
     "spaet": true,
@@ -1143,6 +1112,28 @@
     "spaet": false,
     "symbol": "KAI💥",
     "t": 1796954282.0150514
+   },
+   {
+    "dauer": 295.62093353271484,
+    "ersteller_verkauft": true,
+    "kaeufer": 458,
+    "mint": "D5qPK8vb1cmvF2Vq5Fy6MXmRKueWBmzMLVo4m6DMpump",
+    "name": "Doggo",
+    "sol": 86.63180176299988,
+    "spaet": false,
+    "symbol": "Doggo",
+    "t": 1796954342.2707705
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "XnTDmHV1FydSKfLMsTHVRAghFVDToCJMR67PQuzpump",
+    "name": "United Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1796954600.6940627
    }
   ],
   "uebersicht": 1796953704.1621144
