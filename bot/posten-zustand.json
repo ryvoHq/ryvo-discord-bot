@@ -864,41 +864,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4870,
+ "laeufe": 4871,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797015373.0855823,
-   1797015972.777487
+   1797015972.777487,
+   1797017821.9096801
   ],
   "stunde": [
-   {
-    "dauer": 2.0757296085357666,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "GdGG5qVQwaRCViba2pr9bGjU5djYuEUq9oA5ZbXrpump",
-    "name": "Chihuahua Not Happy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CNH",
-    "t": 1797014009.7470922
-   },
-   {
-    "mint": "Gr8Ljm35vNPYv3daSVLmTbBT4VTGQ6M8B8UZHWRapump",
-    "spaet": true,
-    "t": 1797014079.5569017
-   },
-   {
-    "dauer": 21.116244792938232,
-    "ersteller_verkauft": true,
-    "kaeufer": 144,
-    "mint": "3AxXGaATbVRm1eaT35ags56WeA8fN7e2fy5WTHEWpump",
-    "name": "The Real Pepe",
-    "sol": 76.65381947500002,
-    "spaet": false,
-    "symbol": "Pepe",
-    "t": 1797014114.9282146
-   },
    {
     "dauer": 116.71201395988464,
     "ersteller_verkauft": false,
@@ -1203,6 +1177,33 @@
     "spaet": false,
     "symbol": "Up",
     "t": 1797017466.1389518
+   },
+   {
+    "dauer": 519.9361891746521,
+    "ersteller_verkauft": true,
+    "kaeufer": 421,
+    "mint": "GmaoG7kfzQiq9XJFiqwuKGvsbKQrkNTbCm2xVdBpump",
+    "name": "The Challenge Cluster",
+    "sol": 97.1776464939999,
+    "spaet": false,
+    "symbol": "N878UP",
+    "t": 1797017554.22033
+   },
+   {
+    "mint": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+    "spaet": true,
+    "t": 1797017585.9407678
+   },
+   {
+    "dauer": 337.0520050525665,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "Da4W81F829RywUW89PuAL6fjwqxnBtkQZUXsQFbpump",
+    "name": "Up",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Up",
+    "t": 1797017657.368544
    }
   ],
   "uebersicht": 1797014773.262036
