@@ -847,45 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4829,
+ "laeufe": 4830,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797004091.236044
   ],
   "stunde": [
-   {
-    "mint": "ENsz5a6TXmsB8A69hcVhJ1hYfXtg48yhfhigTJKXpump",
-    "spaet": true,
-    "t": 1797002652.5541472
-   },
-   {
-    "dauer": 171.97696542739868,
-    "ersteller_verkauft": false,
-    "kaeufer": 525,
-    "mint": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
-    "name": "Punch Cuddle",
-    "sol": 91.80584173199975,
-    "spaet": false,
-    "symbol": "CUDDLE",
-    "t": 1797002660.8637624
-   },
-   {
-    "mint": "3C7oSw2dmstQiSaGM8JF1HTUgfBmAxJ75GBBvDBZpump",
-    "spaet": true,
-    "t": 1797002725.169849
-   },
-   {
-    "dauer": 285.6020607948303,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "4Bu7BdrLnrHtuFyFAM7sEutDuxCavro95CcDzQCwpump",
-    "name": "dog wif cap",
-    "sol": 0.3005878239999998,
-    "spaet": false,
-    "symbol": "cap",
-    "t": 1797002921.895428
-   },
    {
     "mint": "688cEkQbbSoNSBv8zg5aUkin2SN5iL6k2uWXNf1Upump",
     "spaet": true,
@@ -1249,6 +1217,33 @@
     "mint": "EAFATQkRn3d15Uuva74p7tFU1fQM4isHhTGg74qepump",
     "spaet": true,
     "t": 1797006176.5958238
+   },
+   {
+    "dauer": 303.7562108039856,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "4Ta5G1j7puGqu8QVu75DFiXQHYEjuW39589JfViFpump",
+    "name": "mETH",
+    "sol": 0.4706284390000001,
+    "spaet": false,
+    "symbol": "mETH",
+    "t": 1797006313.094021
+   },
+   {
+    "dauer": 41.67919373512268,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+    "name": "greater-fool asset",
+    "sol": 85.00535906399999,
+    "spaet": false,
+    "symbol": "FOOL",
+    "t": 1797006399.6679106
+   },
+   {
+    "mint": "AP5RxMa4adkB7NhrkwiPRn7MZ4HhGXe9WaquK7Jkpump",
+    "spaet": true,
+    "t": 1797006406.5201948
    }
   ],
   "uebersicht": 1797003191.1141827
