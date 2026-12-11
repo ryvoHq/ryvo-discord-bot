@@ -864,38 +864,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4900,
+ "laeufe": 4901,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797022362.3710394,
    1797024803.1839652,
    1797025403.5678413,
    1797025403.5678413
   ],
   "stunde": [
-   {
-    "dauer": 633.3663921356201,
-    "ersteller_verkauft": true,
-    "kaeufer": 544,
-    "mint": "EfTrdfCYteiDUhpvfx4AyN1rc4XAbRCU52oTg9Sbpump",
-    "name": "Justice for Milwaukee Dawah",
-    "sol": 79.06486751899976,
-    "spaet": false,
-    "symbol": "Milwaukee",
-    "t": 1797022239.9030876
-   },
-   {
-    "dauer": 28.633463859558105,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "GfNupeqxj98gaKNeNZZkUqyrpLBH8Jx8ytu84Pq7pump",
-    "name": "Milwaukee",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Milwaukee",
-    "t": 1797022420.0730953
-   },
    {
     "dauer": 1115.074119567871,
     "ersteller_verkauft": true,
@@ -1283,6 +1260,11 @@
     "spaet": false,
     "symbol": "34%",
     "t": 1797025630.7329433
+   },
+   {
+    "mint": "Cs4HSv8L2YmZAXJsTwWkWRcjWMJNZPwdog5pfEELpump",
+    "spaet": true,
+    "t": 1797025854.1098032
    }
   ],
   "uebersicht": 1797025703.4831343
