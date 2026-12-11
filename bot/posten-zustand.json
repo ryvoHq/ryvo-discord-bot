@@ -847,18 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4824,
+ "laeufe": 4825,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797004091.236044
   ],
   "stunde": [
-   {
-    "mint": "4Y2LYX5ydpiMLbRKHsRXKh1UMcy1Mkd7DxgUvUV2pump",
-    "spaet": true,
-    "t": 1797001408.9170434
-   },
    {
     "mint": "258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump",
     "spaet": true,
@@ -1183,6 +1178,55 @@
     "mint": "FxQPsVxAWVK19CRZJR1qgxEwswLvfYwnJPY9XGggpump",
     "spaet": true,
     "t": 1797004721.5317729
+   },
+   {
+    "dauer": 300.30187487602234,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HCmkWT7QfBN5uxwrRTFxsTkH8fW7umHgUB8w9PLspump",
+    "name": "Speedrun to 1 Billion",
+    "sol": 1.7670365479999992,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797004801.3060968
+   },
+   {
+    "dauer": 148.09014916419983,
+    "ersteller_verkauft": true,
+    "kaeufer": 624,
+    "mint": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+    "name": "Bumpfun",
+    "sol": 84.73006230099965,
+    "spaet": false,
+    "symbol": "Bumpfun",
+    "t": 1797004840.380348
+   },
+   {
+    "mint": "DRfYmDwGoKhh8qCLLzvaqUiHWriRBK4xVzFfXaWtpump",
+    "spaet": true,
+    "t": 1797004931.4574277
+   },
+   {
+    "dauer": 152.17804217338562,
+    "ersteller_verkauft": true,
+    "kaeufer": 425,
+    "mint": "hB6kBqBNhYaauqqVbYKTX769EVBFC4CgRzRNP5bpump",
+    "name": "Bumpfun",
+    "sol": 78.13610154199979,
+    "spaet": false,
+    "symbol": "Bumpfun",
+    "t": 1797004963.7243862
+   },
+   {
+    "dauer": 14.315048933029175,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "5Mi1tjJmD6ECF2PBTDhv9Pby18DLFBKBruj3BeN5pump",
+    "name": "LILPUMP COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LILPUMP",
+    "t": 1797004995.9297056
    }
   ],
   "uebersicht": 1797003191.1141827
