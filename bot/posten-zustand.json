@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4630,
+ "laeufe": 4631,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -838,28 +838,6 @@
    1796948784.9285092
   ],
   "stunde": [
-   {
-    "dauer": 93.22393751144409,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "DHv5DS1bR4AGRandHvu7dhDwkEfRvMthp6Z4tj9Lpump",
-    "name": "RETARD",
-    "sol": 0.9879733959999999,
-    "spaet": false,
-    "symbol": "RTRD",
-    "t": 1796947411.830319
-   },
-   {
-    "dauer": 378.74713039398193,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "5W9fPGwd9gLEYn9TBJuNshdGwJ4JVk29QoJCsdR3r2jC",
-    "name": "AMAGI",
-    "sol": -0.08981273000000013,
-    "spaet": false,
-    "symbol": "AMG",
-    "t": 1796947639.0730157
-   },
    {
     "dauer": 1.1823124885559082,
     "ersteller_verkauft": false,
@@ -1295,6 +1273,44 @@
     "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
     "spaet": true,
     "t": 1796950929.8755136
+   },
+   {
+    "mint": "DPc9AcsVCkAK7NDVbAmAbKkWToGQumMwqe2kpXFZpump",
+    "spaet": true,
+    "t": 1796951004.423614
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cXQW6HQssbe2JeRQC5WDryNbJCeNea4wuj3ZTA4pump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1796951071.6645207
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G5DB4TysFCe2c3UVQrQfrtY5kP7DywZmbqE4FAwGpump",
+    "name": "United Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1796951139.131218
+   },
+   {
+    "dauer": 181.9362349510193,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "8HGXGDkhx5PJxq8gyyJGQj6by6xiqXBBngFUVyeMpump",
+    "name": "mayhem to billion",
+    "sol": 1.0503500110000006,
+    "spaet": false,
+    "symbol": "MAYBIL",
+    "t": 1796951229.9310005
    }
   ],
   "uebersicht": 1796949085.2520418
