@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4871,
+ "laeufe": 4872,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,28 +873,6 @@
    1797017821.9096801
   ],
   "stunde": [
-   {
-    "dauer": 116.71201395988464,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "GSparpJPVutqcC7aq6K67aSSKCEnUBS2TjyAbGV9pump",
-    "name": "BetOnBlack",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BetOnBlak",
-    "t": 1797014291.461492
-   },
-   {
-    "dauer": 120.99458289146423,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "72h6wf325L3nvHnmd6UmyPWwnpTsrTTeQBcMP5Kfpump",
-    "name": "New Nasdaq",
-    "sol": 0.2871509799999999,
-    "spaet": false,
-    "symbol": "NATTY",
-    "t": 1797014317.1058633
-   },
    {
     "mint": "DjM1qSQ2mhY9VqN9J5vTuxYsPHrWdGFq6ay7PvyApump",
     "spaet": true,
@@ -1204,6 +1182,17 @@
     "spaet": false,
     "symbol": "Up",
     "t": 1797017657.368544
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EWQDckCnc6iD7TnfowdM1vDiBJzY6DN7YeM8nau6pump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1797017983.5368764
    }
   ],
   "uebersicht": 1797014773.262036
