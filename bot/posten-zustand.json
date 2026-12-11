@@ -847,25 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4675,
+ "laeufe": 4676,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796961136.275113,
-   1796963583.118517
+   1796963583.118517,
+   1796963883.0189548
   ],
   "stunde": [
-   {
-    "dauer": 1052.933876991272,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "HrgMMa4QLH947jfacohnotrhN7nrzQX759TVbKqbpump",
-    "name": "MOONCAT",
-    "sol": 1.0700254179999997,
-    "spaet": false,
-    "symbol": "MOONCAT",
-    "t": 1796960247.7613888
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1147,6 +1137,17 @@
     "spaet": false,
     "symbol": "$up",
     "t": 1796963573.2736776
+   },
+   {
+    "dauer": 817.1056888103485,
+    "ersteller_verkauft": false,
+    "kaeufer": 692,
+    "mint": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+    "name": "Status",
+    "sol": 84.15952462899972,
+    "spaet": false,
+    "symbol": "STATUS",
+    "t": 1796963712.9295967
    }
   ],
   "uebersicht": 1796961136.275113
