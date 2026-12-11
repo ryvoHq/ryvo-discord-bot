@@ -864,29 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4846,
+ "laeufe": 4847,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797010187.0926118
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8XoZWsV4PPGs1wJZyXR2QcMWnTAJfYbhss3P4rUPpump",
-    "name": "United Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797007273.0897539
-   },
-   {
-    "mint": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
-    "spaet": true,
-    "t": 1797007408.3130627
-   },
    {
     "mint": "HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump",
     "spaet": true,
@@ -1206,6 +1190,32 @@
     "mint": "46eJix5RqYqH8ZFNKhTQLXVfgye9b8dRua8XDBn7pump",
     "spaet": true,
     "t": 1797010805.734884
+   },
+   {
+    "mint": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+    "spaet": true,
+    "t": 1797010891.9413123
+   },
+   {
+    "dauer": 161.6169948577881,
+    "ersteller_verkauft": false,
+    "kaeufer": 65,
+    "mint": "A3dxu3SKnjtBhAoPmGoohQCk48Kbdpkx8umepBFjpump",
+    "name": "Starknet",
+    "sol": 54.29032381100003,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1797011015.9219978
+   },
+   {
+    "mint": "EJVFLemRG7AueqH4URkRawNvw3kx6xBXHczkugKmpump",
+    "spaet": true,
+    "t": 1797011091.3047316
+   },
+   {
+    "mint": "7sZwZRh9shixnfnH3q5HuE2tfYfmrEtzE7hT5axUpump",
+    "spaet": true,
+    "t": 1797011111.0561829
    }
   ],
   "uebersicht": 1797010486.969712
