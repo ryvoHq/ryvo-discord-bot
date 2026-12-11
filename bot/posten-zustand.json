@@ -847,37 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4803,
+ "laeufe": 4804,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1796999239.676893,
+   1796999239.676893
+  ],
   "stunde": [
-   {
-    "dauer": 3.513126850128174,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Be69aTzjD545Q86X3xHhG7kF77MF7PwpHxvWnzgrpump",
-    "name": "quantkid",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QUANTKID",
-    "t": 1796995423.7399852
-   },
-   {
-    "mint": "6ihNYHr3dpfWZovs6TjGYRW46kqAgwttaL869nEXpump",
-    "spaet": true,
-    "t": 1796995468.1755397
-   },
-   {
-    "mint": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
-    "spaet": true,
-    "t": 1796995568.9978433
-   },
-   {
-    "mint": "FhEQuCeXM4oXTwgt6yQg3aWr2vSagwj9Gwa5xDfGpump",
-    "spaet": true,
-    "t": 1796995613.919808
-   },
    {
     "dauer": 290.1030812263489,
     "ersteller_verkauft": true,
@@ -1159,6 +1136,33 @@
     "mint": "5uzZuWytsK5eMfJKHBhQ5DJ4RXt2QQ3qSiexE2gWpump",
     "spaet": true,
     "t": 1796998883.2407541
+   },
+   {
+    "mint": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+    "spaet": true,
+    "t": 1796999088.4341855
+   },
+   {
+    "dauer": 616.4628312587738,
+    "ersteller_verkauft": true,
+    "kaeufer": 489,
+    "mint": "N4TMyqHvphEVhnC8Jh1nRHLDsWUfFoM9LVZUzs1pump",
+    "name": "Born to Chill",
+    "sol": 82.20180401600007,
+    "spaet": false,
+    "symbol": "CHILLBORN",
+    "t": 1796999109.2239475
+   },
+   {
+    "dauer": 488.5673596858978,
+    "ersteller_verkauft": true,
+    "kaeufer": 515,
+    "mint": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+    "name": "Beyhive",
+    "sol": 78.15486367099992,
+    "spaet": false,
+    "symbol": "BEYHIVE",
+    "t": 1796999190.2566164
    }
   ],
   "uebersicht": 1796994947.966309
