@@ -847,18 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4693,
+ "laeufe": 4694,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796966935.950897
   ],
   "stunde": [
-   {
-    "mint": "CoRJP5PpACTjXe3rFae8bBf5ZHz8m3fxJQpgVVtjpump",
-    "spaet": true,
-    "t": 1796965138.2175994
-   },
    {
     "dauer": 6.936871290206909,
     "ersteller_verkauft": false,
@@ -1179,6 +1174,44 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1796968390.3918889
+   },
+   {
+    "dauer": 167.17747831344604,
+    "ersteller_verkauft": true,
+    "kaeufer": 438,
+    "mint": "4jDFbtrsxabp9abbapS9qnEsBHS3oyhWSjJhG55kpump",
+    "name": "Up Only",
+    "sol": 85.15817392999982,
+    "spaet": false,
+    "symbol": "UP",
+    "t": 1796968491.2732482
+   },
+   {
+    "dauer": 156.07192087173462,
+    "ersteller_verkauft": true,
+    "kaeufer": 158,
+    "mint": "CVPgwBPjtqZre96t83BQ88LRFsbBsJo3VN6DZquZpump",
+    "name": "The Fold",
+    "sol": 85.30516126000002,
+    "spaet": false,
+    "symbol": "FOLD",
+    "t": 1796968626.7493176
+   },
+   {
+    "dauer": 152.58658051490784,
+    "ersteller_verkauft": false,
+    "kaeufer": 260,
+    "mint": "Ge6mnUXfZkUdZkphd61F1ziLDuGTsEBwi4MsDuD8pump",
+    "name": "Eloncoin",
+    "sol": 85.00535957100003,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1796968645.0002606
+   },
+   {
+    "mint": "3FiJBdYss3RLNFryZ7xb1wboWSsK1vCcRWDP7oNtpump",
+    "spaet": true,
+    "t": 1796968677.5223424
    }
   ],
   "uebersicht": 1796964783.1732643
