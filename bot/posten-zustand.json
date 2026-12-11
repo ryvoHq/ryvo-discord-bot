@@ -847,18 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4827,
+ "laeufe": 4828,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797004091.236044
   ],
   "stunde": [
-   {
-    "mint": "9Gd5K6ny62AsCX3iyrpHWvDHiwnUKskueaH6KnRVREAL",
-    "spaet": true,
-    "t": 1797002217.8781297
-   },
    {
     "mint": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump",
     "spaet": true,
@@ -1243,6 +1238,33 @@
     "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
     "spaet": true,
     "t": 1797005482.0660374
+   },
+   {
+    "dauer": 146.32328581809998,
+    "ersteller_verkauft": true,
+    "kaeufer": 317,
+    "mint": "G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH",
+    "name": "greater-fool asset",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FOOL",
+    "t": 1797005688.2162964
+   },
+   {
+    "mint": "HkAVPzUvaJGSWKQhdoUZsjWyezaMZZiWuaax6v9Xpump",
+    "spaet": true,
+    "t": 1797005869.3825455
+   },
+   {
+    "dauer": 78.6508629322052,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Cox2aCv5e8REsnmEqUQ2xNeRfnvUYYEjsX4cNEcdpump",
+    "name": "greater-fool asset",
+    "sol": 85.00535907599999,
+    "spaet": false,
+    "symbol": "FOOL",
+    "t": 1797005873.6924453
    }
   ],
   "uebersicht": 1797003191.1141827
