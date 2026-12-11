@@ -847,34 +847,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4672,
+ "laeufe": 4673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796961136.275113
   ],
   "stunde": [
-   {
-    "mint": "CCbqNpLVPMWHBgTEm2F8YPKZ8GUyaDesA68E7nKsspFq",
-    "spaet": true,
-    "t": 1796959147.220639
-   },
-   {
-    "dauer": 285.1630918979645,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "88nmdw1H6HiWLnvR45U15343dTmSyMhQbnQq4Ltbpump",
-    "name": "cat cow",
-    "sol": 0.13291074300000016,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1796959223.143366
-   },
-   {
-    "mint": "GD4QCRoC8htfntwJm7fppcRcezDrn2BV21y2nysXpump",
-    "spaet": true,
-    "t": 1796959241.1015263
-   },
    {
     "mint": "7LSCCNWPk89HKv2qqLz7AKZPNBswMvyToo1Eyjo7pump",
     "spaet": true,
@@ -1122,6 +1101,28 @@
     "mint": "HXrA4GWLQXiasGG3AEuQ1FVhhrigZvfHgjWwbibnfY1W",
     "spaet": true,
     "t": 1796962601.9265125
+   },
+   {
+    "dauer": 614.4300110340118,
+    "ersteller_verkauft": false,
+    "kaeufer": 159,
+    "mint": "Fa9exWNMarFoQTFtJGNj7HsidZo4yK4zUphUovikpump",
+    "name": "Bitcoin Pepe",
+    "sol": 84.670222755,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1796962718.3506846
+   },
+   {
+    "dauer": 83.70975351333618,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "WPQfevNA2YsugDUGwMMniji3uBfAHPcq1SexoaQpump",
+    "name": "BRAINROT COIN",
+    "sol": 6.225492884000001,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1796962780.7090828
    }
   ],
   "uebersicht": 1796961136.275113
