@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4790,
+ "laeufe": 4791,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "dauer": 838.1953070163727,
-    "ersteller_verkauft": true,
-    "kaeufer": 66,
-    "mint": "27UZTVbUdAgZXVs4yWGkbVCwmoYQYmzd5YiaxiTLLmyX",
-    "name": "Quantum Panic",
-    "sol": 82.67048538599992,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1796991730.1705847
-   },
    {
     "dauer": 181.27440190315247,
     "ersteller_verkauft": false,
@@ -1132,6 +1121,32 @@
     "spaet": false,
     "symbol": "BOT",
     "t": 1796995141.8375428
+   },
+   {
+    "mint": "6Ynm3LuU5tPCmodFWWP951uuKRECqnbPMa3jykKZPGgE",
+    "spaet": true,
+    "t": 1796995310.8945088
+   },
+   {
+    "dauer": 3.513126850128174,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Be69aTzjD545Q86X3xHhG7kF77MF7PwpHxvWnzgrpump",
+    "name": "quantkid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QUANTKID",
+    "t": 1796995423.7399852
+   },
+   {
+    "mint": "6ihNYHr3dpfWZovs6TjGYRW46kqAgwttaL869nEXpump",
+    "spaet": true,
+    "t": 1796995468.1755397
+   },
+   {
+    "mint": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
+    "spaet": true,
+    "t": 1796995568.9978433
    }
   ],
   "uebersicht": 1796994947.966309
