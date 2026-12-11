@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-10",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4616,
+ "laeufe": 4617,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,31 +840,6 @@
    1796946048.262986
   ],
   "stunde": [
-   {
-    "mint": "68HNG1FiDTKeWjFVBv4Y9Vb31Yb2Q7H17z51FJ4Zpump",
-    "spaet": true,
-    "t": 1796943405.117368
-   },
-   {
-    "mint": "4RMUSAhHjMpTpZw4EFz8RcYw3T8H7bZayX58x1B2pump",
-    "spaet": true,
-    "t": 1796943485.5716925
-   },
-   {
-    "mint": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
-    "spaet": true,
-    "t": 1796943531.1849375
-   },
-   {
-    "mint": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
-    "spaet": true,
-    "t": 1796943546.4029424
-   },
-   {
-    "mint": "Du9fmwo9Uh9cBYpZvooB6YFvizJCzfZawNAiFbMr9c6C",
-    "spaet": true,
-    "t": 1796943606.3706179
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1307,6 +1282,44 @@
     "mint": "5zDrpSG1eWxXuiXV8kod1YD7MPyhRy1XS8QrGRv1pump",
     "spaet": true,
     "t": 1796946982.6296334
+   },
+   {
+    "dauer": 87.05025577545166,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "FTwSVG5rKaW6BDafwyurj3vMRCuTxbGqudzaVoZXpump",
+    "name": "GIFTR",
+    "sol": 0.5355523829999999,
+    "spaet": false,
+    "symbol": "gift",
+    "t": 1796947139.6050663
+   },
+   {
+    "dauer": 116.59184074401855,
+    "ersteller_verkauft": false,
+    "kaeufer": 371,
+    "mint": "CfWNXPuvVRyh4SjGZTd56omZqopp2GBnVcjbcWZEpump",
+    "name": "COME AND TRACE IT",
+    "sol": 77.27040866199994,
+    "spaet": false,
+    "symbol": "CATI",
+    "t": 1796947141.6092465
+   },
+   {
+    "dauer": 72.66309404373169,
+    "ersteller_verkauft": false,
+    "kaeufer": 191,
+    "mint": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
+    "name": "bitchat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "bitchat",
+    "t": 1796947183.8804677
+   },
+   {
+    "mint": "6o51YeHtwfvWNiEwLCU7yTV4bKs8uK2oSjWHEniLVdpk",
+    "spaet": true,
+    "t": 1796947214.7969813
    }
   ],
   "uebersicht": 1796945447.9972715
@@ -1346,8 +1359,8 @@
    "zeit": 1796896817.378652
   },
   "fvg:SOL": {
-   "t": 1796893200000,
-   "zeit": 1796896817.378652
+   "t": 1796943600000,
+   "zeit": 1796947283.7960932
   },
   "fvg:xyz:GOLD": {
    "t": 1796868000000,
