@@ -847,19 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4709,
+ "laeufe": 4710,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796970581.3640833,
-   1796972433.3920906
+   1796972433.3920906,
+   1796973334.1603818
   ],
   "stunde": [
-   {
-    "mint": "3VgQjxRhsUdSh7dtutMkoBkbbSAUDWLeYrA5YBD7pump",
-    "spaet": true,
-    "t": 1796969645.7013392
-   },
    {
     "dauer": 224.23084783554077,
     "ersteller_verkauft": false,
@@ -1213,6 +1209,50 @@
     "spaet": false,
     "symbol": "$LOAF",
     "t": 1796972894.3714924
+   },
+   {
+    "dauer": 110.58555221557617,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "HbCNX6G41H7WqSt5EyxUXN4xik5eJUAajnBceuXxpump",
+    "name": "loaf pusheen",
+    "sol": 2.280093182999999,
+    "spaet": false,
+    "symbol": "$LOAF",
+    "t": 1796973123.7227952
+   },
+   {
+    "dauer": 319.72892808914185,
+    "ersteller_verkauft": false,
+    "kaeufer": 565,
+    "mint": "7NPH1sR3ATHjTiwHhdrHVipGLG4Afz7Pqaaqz7rppump",
+    "name": "potetocoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "poteto",
+    "t": 1796973222.4299114
+   },
+   {
+    "dauer": 166.98255944252014,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "76KrnR4WpakG2hpA8eq9KQryAhumhnrJ9jiBc9rspump",
+    "name": "Royal",
+    "sol": 0.22314982199999953,
+    "spaet": false,
+    "symbol": "RCK",
+    "t": 1796973235.0791693
+   },
+   {
+    "dauer": 104.64778709411621,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "8UQLonG6UVoLkpmqJXV8CRcpZQQtxLZExkKf3Yh2pump",
+    "name": "loaf pusheen",
+    "sol": 0.804180358999999,
+    "spaet": false,
+    "symbol": "$LOAF",
+    "t": 1796973320.746468
    }
   ],
   "uebersicht": 1796972732.9532313
