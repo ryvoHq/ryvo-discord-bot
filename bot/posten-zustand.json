@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4677,
+ "laeufe": 4678,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -857,44 +857,6 @@
    1796964182.746266
   ],
   "stunde": [
-   {
-    "dauer": 261.12320351600647,
-    "ersteller_verkauft": false,
-    "kaeufer": 153,
-    "mint": "6EA2rgM4tLVQsKeNY76BHWy6zENkaF4yMUH53AJupump",
-    "name": "TwoStrangers",
-    "sol": 84.74706455499998,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1796960584.1382504
-   },
-   {
-    "mint": "AgQtknxFcdKG8SDiDyFDb7ArXUg87FtcZMMAW4kpump",
-    "spaet": true,
-    "t": 1796960650.6399987
-   },
-   {
-    "dauer": 447.2892563343048,
-    "ersteller_verkauft": false,
-    "kaeufer": 143,
-    "mint": "2wj32QjARf4u3HQQ9xPQ3LS7Euh6msQFTo6pdvf2pump",
-    "name": "World Series of Poker",
-    "sol": 84.41263905100003,
-    "spaet": false,
-    "symbol": "WSOP",
-    "t": 1796960668.04539
-   },
-   {
-    "dauer": 821.579799413681,
-    "ersteller_verkauft": true,
-    "kaeufer": 402,
-    "mint": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
-    "name": "Neurafarm",
-    "sol": 85.681206149,
-    "spaet": false,
-    "symbol": "Neurafarm",
-    "t": 1796960867.086665
-   },
    {
     "dauer": 74.2463538646698,
     "ersteller_verkauft": true,
@@ -1182,6 +1144,44 @@
     "mint": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
     "spaet": true,
     "t": 1796964068.434711
+   },
+   {
+    "dauer": 482.10796189308167,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "A5qv4QeMR38TBG948Nm2Rxaffep4HEgKRoXVNpBMpump",
+    "name": "test 4",
+    "sol": 0.14434304200000023,
+    "spaet": false,
+    "symbol": "d",
+    "t": 1796964189.0431345
+   },
+   {
+    "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
+    "spaet": true,
+    "t": 1796964261.6393564
+   },
+   {
+    "dauer": 297.8537440299988,
+    "ersteller_verkauft": true,
+    "kaeufer": 519,
+    "mint": "EkAGdSdnMPLbzYzMyntcDZ4RUejn6FXC91vjVxkWruni",
+    "name": "Bitcoin Runiverse",
+    "sol": 81.03532765799957,
+    "spaet": false,
+    "symbol": "Runiverse",
+    "t": 1796964362.433573
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6fggyifWkCQhTxWDorG4mVSb2WdgBM6hca3EtSVJpump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1796964401.831915
    }
   ],
   "uebersicht": 1796961136.275113
