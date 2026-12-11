@@ -847,48 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4663,
+ "laeufe": 4664,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796956757.236093,
    1796957357.266179,
    1796958257.1732576
   ],
   "stunde": [
-   {
-    "dauer": 259.2579891681671,
-    "ersteller_verkauft": false,
-    "kaeufer": 451,
-    "mint": "2oLZwEuhLUdNA1u6QK4vemo2vgcpWmizZ9LVbVHxpump",
-    "name": "Teeny Apes",
-    "sol": 63.03763884099998,
-    "spaet": false,
-    "symbol": "TEENY",
-    "t": 1796956751.3135202
-   },
-   {
-    "dauer": 96.24719500541687,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "EumkBNWdU5qnYgaxiyd3mQrGBsZeqtyKsNPiuQRnpump",
-    "name": "Nala Coin",
-    "sol": 0.6506973940000051,
-    "spaet": false,
-    "symbol": "NALA",
-    "t": 1796956841.250478
-   },
-   {
-    "dauer": 18.472461223602295,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "DbYhstQ3J15t5WVcFzMYFTiJjmR75JNUAVBzWjv3pump",
-    "name": "Chaotic Rocket",
-    "sol": 62.422020777000014,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1796956859.7233346
-   },
    {
     "mint": "J5wcHXSTQcvPziLmPVpPPTJpVo7ECSjn2tJEtkY57hvd",
     "spaet": true,
@@ -1142,6 +1108,33 @@
     "spaet": false,
     "symbol": "GROKTORA",
     "t": 1796959914.7853627
+   },
+   {
+    "dauer": 1052.933876991272,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "HrgMMa4QLH947jfacohnotrhN7nrzQX759TVbKqbpump",
+    "name": "MOONCAT",
+    "sol": 1.0700254179999997,
+    "spaet": false,
+    "symbol": "MOONCAT",
+    "t": 1796960247.7613888
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EX8bzma9SKEL5EE1dmJhnfkx2vugJ1JxD8YtNbrBpump",
+    "name": "Core Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CORE",
+    "t": 1796960305.3244448
+   },
+   {
+    "mint": "228TL4rJ4nAGWmJ7rhmHnm83CDaDZUfPM5jneSb4pump",
+    "spaet": true,
+    "t": 1796960520.245974
    }
   ],
   "uebersicht": 1796957357.266179
