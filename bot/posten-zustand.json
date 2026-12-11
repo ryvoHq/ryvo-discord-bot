@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4806,
+ "laeufe": 4807,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796999239.676893
   ],
   "stunde": [
-   {
-    "dauer": 151.07762050628662,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "8L6b3GPPp4mraccKjmY883tGjNFVMqGxA4SNyYSUpump",
-    "name": "Gucci Rick",
-    "sol": 0.29080439999999985,
-    "spaet": false,
-    "symbol": "RICK",
-    "t": 1796996475.7814808
-   },
    {
     "dauer": 294.7370593547821,
     "ersteller_verkauft": true,
@@ -1146,6 +1135,33 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1796999809.7250662
+   },
+   {
+    "dauer": 189.61516785621643,
+    "ersteller_verkauft": false,
+    "kaeufer": 150,
+    "mint": "Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump",
+    "name": "TwoStrangers",
+    "sol": 73.04159596999997,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1796999972.4289882
+   },
+   {
+    "dauer": 134.63600516319275,
+    "ersteller_verkauft": false,
+    "kaeufer": 381,
+    "mint": "CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump",
+    "name": "PO",
+    "sol": 54.8769860099999,
+    "spaet": false,
+    "symbol": "PO",
+    "t": 1797000034.7626529
+   },
+   {
+    "mint": "2afNFW72JfhhjBZmYxfhpHoiDczYM3kmvTRXzkvjpump",
+    "spaet": true,
+    "t": 1797000083.159664
    }
   ],
   "uebersicht": 1796999540.2228892
