@@ -847,18 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4781,
+ "laeufe": 4782,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796989794.3318393
+   1796989794.3318393,
+   1796993147.3794084
   ],
   "stunde": [
-   {
-    "mint": "F5bRPVHRBppB6eBo5d8vviAddTu9QZ4maKo2XkAwpump",
-    "spaet": true,
-    "t": 1796989354.8951752
-   },
    {
     "dauer": 155.17204332351685,
     "ersteller_verkauft": false,
@@ -1008,6 +1004,39 @@
     "mint": "9zyZa3cnZCoX3aqqPvqMmmEzr1v8V71eN4bmtjESpump",
     "spaet": true,
     "t": 1796992710.517139
+   },
+   {
+    "dauer": 208.3227415084839,
+    "ersteller_verkauft": false,
+    "kaeufer": 523,
+    "mint": "Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump",
+    "name": "Fuck You Higher",
+    "sol": 84.26263436399995,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1796992956.2132041
+   },
+   {
+    "dauer": 94.92163681983948,
+    "ersteller_verkauft": true,
+    "kaeufer": 397,
+    "mint": "A2SYegqPBxo1BLGR136eGNXcbVSfzY7PVEx5t4RSpump",
+    "name": "The Fledgling",
+    "sol": 85.00536018999976,
+    "spaet": false,
+    "symbol": "FLEDGLING",
+    "t": 1796993049.7597225
+   },
+   {
+    "dauer": 49.33673357963562,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "8EkpKm1ycQFozZHcLFESvGLca9MywMG2KNqzhfPNpump",
+    "name": "Nyan Cat",
+    "sol": 85.00535908600001,
+    "spaet": false,
+    "symbol": "NYANCAT",
+    "t": 1796993052.440068
    }
   ],
   "uebersicht": 1796991293.4240103
