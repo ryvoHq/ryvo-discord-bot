@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4622,
+ "laeufe": 4623,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,105 +840,6 @@
    1796948784.9285092
   ],
   "stunde": [
-   {
-    "dauer": 2.4305808544158936,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FxSLpT9peFWydDzqdMp9rvgpDnUQuCQEhUX3tS7uYFPs",
-    "name": "VortexDeployer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "VORTEX",
-    "t": 1796945220.605281
-   },
-   {
-    "dauer": 2.309884786605835,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GjgnxGfWCEtCfEJog75qtLFYDf1Yhng5BGUWcS8GAcAc",
-    "name": "VortexDeployer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "VORTEX",
-    "t": 1796945230.4278536
-   },
-   {
-    "dauer": 164.3894543647766,
-    "ersteller_verkauft": false,
-    "kaeufer": 473,
-    "mint": "CwfSQbVjRTxz2kPyvX1DYDHzjYt8jo6r7xxUu37HvMQd",
-    "name": "TESLA COIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TESLA",
-    "t": 1796945235.643187
-   },
-   {
-    "dauer": 2.874145746231079,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9hMD8CifNmGD7z7xnLRwdbLRTu45etuFRukNXVR7Rw3Q",
-    "name": "VortexDeployer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "VORTEX",
-    "t": 1796945245.3793333
-   },
-   {
-    "dauer": 3.304941177368164,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9VK9vFzsyHALDWcpmbofjSbtuiK12PF5th96eqdgHApi",
-    "name": "VortexDeployer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "VORTEX",
-    "t": 1796945254.7753005
-   },
-   {
-    "dauer": 153.02003836631775,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "3TioDEEJF2Aw1AjWf6v6ThQu3KNXoKSPxAEZz69wpump",
-    "name": "CATGUN",
-    "sol": 0.8192601370000001,
-    "spaet": false,
-    "symbol": "CATGUN",
-    "t": 1796945335.096743
-   },
-   {
-    "dauer": 451.8258147239685,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "FrTZLcRNepNBSjsGSHSuFzjihCyRXXosbNAvxnAUpump",
-    "name": "Paradox",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PRDX",
-    "t": 1796945353.4119833
-   },
-   {
-    "dauer": 797.8690500259399,
-    "ersteller_verkauft": true,
-    "kaeufer": 408,
-    "mint": "2bVmDbnL7j4dSb8zZsT3aHn8i8TbkNYXteB3GUHbpump",
-    "name": "Proof Of Concept",
-    "sol": 75.80655950499992,
-    "spaet": false,
-    "symbol": "POC",
-    "t": 1796945453.6443188
-   },
-   {
-    "dauer": 4.267279148101807,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "9T8nkY9s1mPgf33gEV7J3qMVBuA9mZyQGCCpWjqipump",
-    "name": "PEEV INU.",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PPI",
-    "t": 1796945478.7707486
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1286,9 +1187,119 @@
     "spaet": false,
     "symbol": "FORK",
     "t": 1796948499.4724026
+   },
+   {
+    "mint": "HD38eZsBGojw4e9BcFzvyRwdArU3Yss4GqaM4GypQQd6",
+    "spaet": true,
+    "t": 1796948823.3359776
+   },
+   {
+    "dauer": 8.482573747634888,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7MrUfeJL2b2KKC2tJxNUKJVAoW54vqrg8utbwrk4pump",
+    "name": "TESLA COIN",
+    "sol": 85.005359076,
+    "spaet": false,
+    "symbol": "TESLA",
+    "t": 1796948843.683648
+   },
+   {
+    "mint": "9ZZrKr8BcPwzXd5J9L1ZC4agb7k5GYSDho9qJX9KzMxm",
+    "spaet": true,
+    "t": 1796948864.459313
+   },
+   {
+    "mint": "AXa1ue2KXhz8PjfKqkpXckDmCbztMt3V3q2qygQpaDdd",
+    "spaet": true,
+    "t": 1796948872.6236928
+   },
+   {
+    "mint": "369T1B6AkZoruq7DF3P2bkLGBr8nnzwiSnSVYCoKfNW1",
+    "spaet": true,
+    "t": 1796948877.3627443
+   },
+   {
+    "mint": "KzgYBVoQg9Qgwiu82ZB2jTbD6kWuKWzwdqFs1GizxFU",
+    "spaet": true,
+    "t": 1796948880.5932834
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump",
+    "name": "Quantum Wojak",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QWOJAK",
+    "t": 1796948900.6763604
+   },
+   {
+    "mint": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices",
+    "spaet": true,
+    "t": 1796948950.3336759
+   },
+   {
+    "dauer": 792.5949399471283,
+    "ersteller_verkauft": false,
+    "kaeufer": 214,
+    "mint": "4F2M7DnxNngWGSqxTwvvVHYZdfDKLGSnbkqZYn91pump",
+    "name": "PUMPMAXING",
+    "sol": 79.33899114999988,
+    "spaet": false,
+    "symbol": "PUMPMAXING",
+    "t": 1796948978.3990724
+   },
+   {
+    "mint": "EXuQdAN4HkVF1n3RViYg4u7A3Gb95echqWuV6LUBjK8N",
+    "spaet": true,
+    "t": 1796948989.2992365
+   },
+   {
+    "mint": "5pA7KvCJzTdFwk2ExDRpBsSJMtk3YFqJb2dHg3ttWkg3",
+    "spaet": true,
+    "t": 1796948998.8713992
+   },
+   {
+    "mint": "4yK6ukav75JicbD3MHBdu864ygTw1bLyGmAs2qWbo5o8",
+    "spaet": true,
+    "t": 1796949005.1863098
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "QnQrUtfgwc71aJN7pYhAL3ewnJmDe7we4r1FFPupump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1796949005.5840957
+   },
+   {
+    "mint": "Bv9V4Skc7JK19FiGbjM9GNiknZLtpYAJWcAKFj8ccr9X",
+    "spaet": true,
+    "t": 1796949010.9458532
+   },
+   {
+    "mint": "48oQ7F3Eege7yNSFsDzMn32jpvoGyHYRRrvdqcRmz3ww",
+    "spaet": true,
+    "t": 1796949018.6094046
+   },
+   {
+    "dauer": 0.15056109428405762,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5ryNgu7WjkcqWYozEDVPTZe4PCUQejbQ9RhHsbhUpump",
+    "name": "StableRonaldo Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "STABLERONALDO",
+    "t": 1796949033.7380133
    }
   ],
-  "uebersicht": 1796945447.9972715
+  "uebersicht": 1796949085.2520418
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
