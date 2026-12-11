@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4916,
+ "laeufe": 4917,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,33 +873,6 @@
    1797029990.977779
   ],
   "stunde": [
-   {
-    "dauer": 25.250727653503418,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "84ruC1PUnjQohvyCWRaLoBzxgaV3izuW6GCaHkGDpump",
-    "name": "Cashpad",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Cashpad",
-    "t": 1797026706.0446641
-   },
-   {
-    "dauer": 18.668907165527344,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "CX8H6nbrYM7jdEk129WiRnU4HiReq98P7AWQLkrqpump",
-    "name": "jack nigval",
-    "sol": 46.258300222000024,
-    "spaet": false,
-    "symbol": "nigval",
-    "t": 1797026952.6453693
-   },
-   {
-    "mint": "7FtXxhi2BW1y9SsEzL4VcA8EsSDLixyCFdfsVZhHpump",
-    "spaet": true,
-    "t": 1797026969.1455083
-   },
    {
     "dauer": 89.0321524143219,
     "ersteller_verkauft": true,
@@ -1302,6 +1275,49 @@
     "mint": "34uqGqLPKJG5DBVqCzzPguibRFdyHyj3fPw37x5f1xD2",
     "spaet": true,
     "t": 1797030239.8260722
+   },
+   {
+    "dauer": 27.32181739807129,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "D8KhbqQyRAZxZL9paUrHAztxReFbWPRyBw28WVsqpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1797030400.9601464
+   },
+   {
+    "dauer": 405.6424136161804,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "FTE2BmzEYHZXmiCwtKS9QU2ndY92AwG8nWwwGf2pump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.1817985689999997,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1797030414.2394025
+   },
+   {
+    "mint": "8JyCrQzGj8FqgjJBbE7ACSQCCsUSKGLHcei3QXVBpump",
+    "spaet": true,
+    "t": 1797030434.4590635
+   },
+   {
+    "dauer": 68.04302620887756,
+    "ersteller_verkauft": false,
+    "kaeufer": 585,
+    "mint": "BPQEGH85Dv9ZhPvUV6wZwhAKezt3YZdetTvdFjnFpump",
+    "name": "Rent Coin",
+    "sol": 85.59484683799987,
+    "spaet": false,
+    "symbol": "RENTCOIN",
+    "t": 1797030470.623775
+   },
+   {
+    "mint": "ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump",
+    "spaet": true,
+    "t": 1797030505.2372053
    }
   ],
   "uebersicht": 1797029990.977779
