@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4890,
+ "laeufe": 4891,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -872,17 +872,6 @@
    1797022362.3710394
   ],
   "stunde": [
-   {
-    "dauer": 0.09035611152648926,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
-    "name": "Pina",
-    "sol": 85.005359074,
-    "spaet": false,
-    "symbol": "PINA",
-    "t": 1797019542.4354472
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1198,6 +1187,11 @@
     "spaet": false,
     "symbol": "fuck",
     "t": 1797022943.770416
+   },
+   {
+    "mint": "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump",
+    "spaet": true,
+    "t": 1797023296.8283687
    }
   ],
   "uebersicht": 1797022062.0608819
