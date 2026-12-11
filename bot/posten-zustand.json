@@ -864,38 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4884,
+ "laeufe": 4885,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797021762.6445408
+  ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EWQDckCnc6iD7TnfowdM1vDiBJzY6DN7YeM8nau6pump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797017983.5368764
-   },
-   {
-    "dauer": 253.16168665885925,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "2NdvnMoQQfYRyredpJ6f91dMN7acQgbgBAayjDJTpump",
-    "name": "CALI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CALI",
-    "t": 1797018141.282037
-   },
-   {
-    "mint": "E8SfMaTPRXCXxQkf3jidTtBBeGYo2W2uzdWXWhGcpump",
-    "spaet": true,
-    "t": 1797018158.608652
-   },
    {
     "dauer": 965.454972743988,
     "ersteller_verkauft": true,
@@ -1183,6 +1158,33 @@
     "spaet": false,
     "symbol": "CALYPSO",
     "t": 1797021428.314336
+   },
+   {
+    "dauer": 352.2953824996948,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "F8A83PZvEvoLkKxeyrr8vtELx2yaXgnj59tHXWYEPsac",
+    "name": "Turbo Frog",
+    "sol": 0.2746275729999989,
+    "spaet": false,
+    "symbol": "TURBOFRO",
+    "t": 1797021518.9483316
+   },
+   {
+    "dauer": 402.2196228504181,
+    "ersteller_verkauft": true,
+    "kaeufer": 687,
+    "mint": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump",
+    "name": "honse",
+    "sol": 85.51246848199978,
+    "spaet": false,
+    "symbol": "honse",
+    "t": 1797021711.883043
+   },
+   {
+    "mint": "YxJ7sGxT8QJLgwjvCfmGRz6szaohKhiixp8qzfqpump",
+    "spaet": true,
+    "t": 1797021758.089268
    }
   ],
   "uebersicht": 1797018421.3810718
