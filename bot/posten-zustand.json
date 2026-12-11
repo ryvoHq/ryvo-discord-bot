@@ -864,40 +864,13 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4885,
+ "laeufe": 4886,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797021762.6445408
   ],
   "stunde": [
-   {
-    "dauer": 965.454972743988,
-    "ersteller_verkauft": true,
-    "kaeufer": 129,
-    "mint": "FAnTEJRJFXTfd6PErrsMJAgUKGC7HYteB2fnjJZ8pump",
-    "name": "Starknet",
-    "sol": 73.69547358199999,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1797018221.3930533
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "D5g59XfeyDRyYyfNEjLg1Ydz6dUwcuniQdS1cLqLpump",
-    "name": "United Oil Exchange",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1797018267.9487271
-   },
-   {
-    "mint": "EWGkmeZAYw9hnQ4KaXW5y8AN9dawDmDQhB5zwaspump",
-    "spaet": true,
-    "t": 1797018390.8529208
-   },
    {
     "mint": "6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump",
     "spaet": true,
@@ -1185,9 +1158,20 @@
     "mint": "YxJ7sGxT8QJLgwjvCfmGRz6szaohKhiixp8qzfqpump",
     "spaet": true,
     "t": 1797021758.089268
+   },
+   {
+    "dauer": 960.7596280574799,
+    "ersteller_verkauft": false,
+    "kaeufer": 201,
+    "mint": "AArgHYFLnKs7GMPXfSELm9Cg3HkE3vA2EaaZxBn2pump",
+    "name": "Claudeligula",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CALIGULA",
+    "t": 1797021938.2079432
    }
   ],
-  "uebersicht": 1797018421.3810718
+  "uebersicht": 1797022062.0608819
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
