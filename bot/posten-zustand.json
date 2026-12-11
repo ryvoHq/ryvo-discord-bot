@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4873,
+ "laeufe": 4874,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,38 +873,6 @@
    1797017821.9096801
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GAFR8TmL7gZcrkDBzgrRynwVV7zNm8FdYZiej68rpump",
-    "name": "Bitcoin Penguin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BITPENGU",
-    "t": 1797014875.909736
-   },
-   {
-    "mint": "rfbniy3YArxPbEpkvyMxkwTmTHpuXj1uh5vf6Xrpump",
-    "spaet": true,
-    "t": 1797014891.772276
-   },
-   {
-    "mint": "4Ncrho2oR7PpZWQbJrFzLWAN6zH5zPc5PEpT69APpump",
-    "spaet": true,
-    "t": 1797014985.6973288
-   },
-   {
-    "dauer": 518.7546827793121,
-    "ersteller_verkauft": false,
-    "kaeufer": 385,
-    "mint": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
-    "name": "Punch Fund",
-    "sol": 83.19257989100005,
-    "spaet": false,
-    "symbol": "PunchFund",
-    "t": 1797015096.1861494
-   },
    {
     "dauer": 264.6316816806793,
     "ersteller_verkauft": true,
@@ -1220,6 +1188,33 @@
     "mint": "EWGkmeZAYw9hnQ4KaXW5y8AN9dawDmDQhB5zwaspump",
     "spaet": true,
     "t": 1797018390.8529208
+   },
+   {
+    "mint": "6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump",
+    "spaet": true,
+    "t": 1797018482.5071397
+   },
+   {
+    "dauer": 5.132854461669922,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+    "name": "The Real Pepe",
+    "sol": 78.31857781599999,
+    "spaet": false,
+    "symbol": "Pepe",
+    "t": 1797018497.7679477
+   },
+   {
+    "dauer": 391.30523586273193,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "AReF1kterWwPs7TRnPz6vFy7hXsoberbYzqnD6wupump",
+    "name": "HAVOC",
+    "sol": 0.11556084400000026,
+    "spaet": false,
+    "symbol": "$HAVOC",
+    "t": 1797018602.3262556
    }
   ],
   "uebersicht": 1797018421.3810718
