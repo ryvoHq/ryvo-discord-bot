@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4805,
+ "laeufe": 4806,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,44 +855,6 @@
    1796999239.676893
   ],
   "stunde": [
-   {
-    "dauer": 358.84455943107605,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "4wkVWtFmtM2Y1PyFwEM6vupi2ut4Fi3eqQVu3rm2pump",
-    "name": "sclper",
-    "sol": 0.039670372000000065,
-    "spaet": false,
-    "symbol": "PUMP",
-    "t": 1796995991.8009734
-   },
-   {
-    "mint": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
-    "spaet": true,
-    "t": 1796996104.9003725
-   },
-   {
-    "dauer": 274.56576347351074,
-    "ersteller_verkauft": false,
-    "kaeufer": 140,
-    "mint": "FV24PoFPUSR1VSb9AHC4g84JCHvxrTcrgipxBNS1pump",
-    "name": "Starknet",
-    "sol": 85.005359175,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1796996135.9302745
-   },
-   {
-    "dauer": 98.24197673797607,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "7gCePyo5nJKH1K3yUdzvHgqazQUTXAjYPMmtM8Evpump",
-    "name": "Porsche",
-    "sol": 2.942776692999999,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1796996220.0727785
-   },
    {
     "dauer": 151.07762050628662,
     "ersteller_verkauft": true,
@@ -1146,6 +1108,44 @@
     "mint": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
     "spaet": true,
     "t": 1796999327.495154
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "hoJCC9eqvpcqB15q9hnBeAHwxhqA9Jh9goeuz6gpump",
+    "name": "G0TF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "G0TF",
+    "t": 1796999677.0446024
+   },
+   {
+    "mint": "9N4P4AuRvoKHxW75nZp2iv5mLZ4QFxFSg2vuTDaeLARP",
+    "spaet": true,
+    "t": 1796999685.3335984
+   },
+   {
+    "dauer": 288.70742630958557,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "DAZfRUZreuYd5vFqghFmYikfWEAv6MU7uRc94qxtpump",
+    "name": "Pumpchan",
+    "sol": 0.2825310460000005,
+    "spaet": false,
+    "symbol": "PUMPCHAN",
+    "t": 1796999754.2297437
+   },
+   {
+    "dauer": 472.4755697250366,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "DvwxgRTQ3fBDqaCUzwSf2uoPDpu6MmWjuBUTqcAHpump",
+    "name": "Suits",
+    "sol": 0.25984273199999985,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1796999809.7250662
    }
   ],
   "uebersicht": 1796999540.2228892
