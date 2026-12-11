@@ -830,7 +830,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4620,
+ "laeufe": 4621,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -840,16 +840,6 @@
    1796947885.2619843
   ],
   "stunde": [
-   {
-    "mint": "KsQRbt69tXBNTTrtHs9FXNVtePdMkfg6i7ijgvfpump",
-    "spaet": true,
-    "t": 1796944859.3028882
-   },
-   {
-    "mint": "5BxjZnrxnCg7LUV7Qb9v8m3Jexc97bYwdtRJVYUJpump",
-    "spaet": true,
-    "t": 1796944861.206346
-   },
    {
     "mint": "7VRdgARmhEbnTYz91m2Zb9vWRBgQwKKXWbKDWAXUsKQh",
     "spaet": true,
@@ -1322,6 +1312,28 @@
     "spaet": false,
     "symbol": "HNDL",
     "t": 1796947868.4132674
+   },
+   {
+    "dauer": 238.3044593334198,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "aEtYZvcREk5kZTnstcKNZYpKfFNSapgbyEf3Rwwpump",
+    "name": "Trending",
+    "sol": 0.24147115099999994,
+    "spaet": false,
+    "symbol": "TREND",
+    "t": 1796948375.2850623
+   },
+   {
+    "dauer": 739.766598701477,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5GQtCrR4M7AqMp3uy7cbEWHCXAVJoYhduqvuxkxmpump",
+    "name": "Humanoid Speed",
+    "sol": -0.018312983000000196,
+    "spaet": false,
+    "symbol": "HSpeed",
+    "t": 1796948440.9644966
    }
   ],
   "uebersicht": 1796945447.9972715
