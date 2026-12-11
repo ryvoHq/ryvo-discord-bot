@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4791,
+ "laeufe": 4792,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,33 +855,6 @@
    1796994347.8757432
   ],
   "stunde": [
-   {
-    "dauer": 181.27440190315247,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "C3Rm4k5ds7qm7uV4M79ga5VRyfPCRxVg5Kb21uE7pump",
-    "name": "The Prompter",
-    "sol": 85.00535909199999,
-    "spaet": false,
-    "symbol": "xQc",
-    "t": 1796992015.6943605
-   },
-   {
-    "dauer": 335.1564242839813,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "2RyF2DK1oEXYGS2k8abFyT2bWWuSNDHz8CAacaGRpump",
-    "name": "67%",
-    "sol": 0.21419836600000003,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1796992090.1744277
-   },
-   {
-    "mint": "CVd2HhAkEc4GDG29CE4f8cGQSxMtCSNDPmFugHaqpump",
-    "spaet": true,
-    "t": 1796992282.0838962
-   },
    {
     "mint": "LKGAwWmegqWX8emjeNzQqCT9LWmgmB1o3he9kPvSZcf",
     "spaet": true,
@@ -1147,6 +1120,38 @@
     "mint": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
     "spaet": true,
     "t": 1796995568.9978433
+   },
+   {
+    "mint": "FhEQuCeXM4oXTwgt6yQg3aWr2vSagwj9Gwa5xDfGpump",
+    "spaet": true,
+    "t": 1796995613.919808
+   },
+   {
+    "dauer": 290.1030812263489,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "Ha2nRix3EKfer67o3KjEXVKEzhB265VzkisPkNwUpump",
+    "name": "GoyCoin",
+    "sol": 0.07422367499999984,
+    "spaet": false,
+    "symbol": "GOY",
+    "t": 1796995770.8488057
+   },
+   {
+    "dauer": 84.63721036911011,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "BXqfLk39eoMf81s7krRqehHgCW7dUFyEcXNJsN7Hpump",
+    "name": "Porsche",
+    "sol": 2.4374080970000005,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1796995825.2487116
+   },
+   {
+    "mint": "A2rxrjmmGTuTGSEnzd6mhdDj8XaJ8bEhhc4uVj1XSEj1",
+    "spaet": true,
+    "t": 1796995853.2314188
    }
   ],
   "uebersicht": 1796994947.966309
