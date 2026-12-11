@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4644,
+ "laeufe": 4645,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,17 +855,6 @@
    1796954603.4824548
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "sDk8VPmM7dhpxJhBbBAAprRfsJ13ZfcMBxWYy7spump",
-    "name": "United Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1796951405.5713727
-   },
    {
     "dauer": 742.9087076187134,
     "ersteller_verkauft": true,
@@ -1151,6 +1140,39 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1796954869.8618805
+   },
+   {
+    "dauer": 174.24395489692688,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "Hcjek1yrXew8NgKS5ViVWVrxDBCPMU1aRf6gP5cwpump",
+    "name": "JUST ONE PLZ",
+    "sol": 0.0446465700000004,
+    "spaet": false,
+    "symbol": "1SOL",
+    "t": 1796954970.136399
+   },
+   {
+    "dauer": 75.3268780708313,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "8MnWJaR8xVxSPXC9FYXWKBYhU2FWDAVmsWhjTVTnpump",
+    "name": "DOOMSDAY",
+    "sol": 0.801743004,
+    "spaet": false,
+    "symbol": "DOOM",
+    "t": 1796955035.6422005
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sYRtYaDJJfSG6yZDqipdb3XYPrJZ3k942eXX2xdpump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1796955198.3397079
    }
   ],
   "uebersicht": 1796953704.1621144
