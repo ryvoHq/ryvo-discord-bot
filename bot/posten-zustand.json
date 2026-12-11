@@ -830,11 +830,12 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4632,
+ "laeufe": 4633,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796948784.9285092
+   1796948784.9285092,
+   1796951842.0382707
   ],
   "stunde": [
    {
@@ -1272,6 +1273,39 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1796951405.5713727
+   },
+   {
+    "dauer": 742.9087076187134,
+    "ersteller_verkauft": true,
+    "kaeufer": 557,
+    "mint": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+    "name": "MOONCAT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MOONCAT",
+    "t": 1796951761.7512338
+   },
+   {
+    "dauer": 613.450305223465,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "2284Gey8Sc6oUGizx79XggyG3r3njoB4NHMuFSA4pump",
+    "name": "billy",
+    "sol": 0.1258101099999999,
+    "spaet": false,
+    "symbol": "billy",
+    "t": 1796951820.6748257
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JAVVbSq9jZ3tVmafiKsPYf3srC9SdmvTvWokfywnpump",
+    "name": "Giggle Press",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GIGLPRESS",
+    "t": 1796951830.4067645
    }
   ],
   "uebersicht": 1796949085.2520418
