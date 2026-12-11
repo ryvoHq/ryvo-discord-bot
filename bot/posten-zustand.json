@@ -864,7 +864,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4903,
+ "laeufe": 4904,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -873,16 +873,6 @@
    1797025403.5678413
   ],
   "stunde": [
-   {
-    "mint": "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump",
-    "spaet": true,
-    "t": 1797023296.8283687
-   },
-   {
-    "mint": "7kXjSTjQH9JygCN3jFeiLRVs6PuFqjtJ9iCTtTP5pump",
-    "spaet": true,
-    "t": 1797023335.5640318
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1291,6 +1281,17 @@
     "mint": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim",
     "spaet": true,
     "t": 1797026534.3371623
+   },
+   {
+    "dauer": 25.250727653503418,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "84ruC1PUnjQohvyCWRaLoBzxgaV3izuW6GCaHkGDpump",
+    "name": "Cashpad",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Cashpad",
+    "t": 1797026706.0446641
    }
   ],
   "uebersicht": 1797025703.4831343
