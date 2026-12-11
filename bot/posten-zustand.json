@@ -847,38 +847,15 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4732,
+ "laeufe": 4733,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796976072.7105272,
    1796976972.2250547,
    1796978214.0808272,
    1796978513.8384564
   ],
   "stunde": [
-   {
-    "dauer": 126.75639724731445,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "F3u2QBBoR6pwU8aqzAnQbySMhFgbvv1qhXzuxPBGpump",
-    "name": "cupsey final boss",
-    "sol": 0.03788390100000003,
-    "spaet": false,
-    "symbol": "cupsey",
-    "t": 1796975986.0906992
-   },
-   {
-    "dauer": 1302.1171946525574,
-    "ersteller_verkauft": true,
-    "kaeufer": 717,
-    "mint": "88Za6KNkiWK6Cke2Fsc3oRtmXgEeXXW1ETKc7SgKmine",
-    "name": "Bitcoin Mining Company",
-    "sol": 82.30668055699986,
-    "spaet": false,
-    "symbol": "BMC",
-    "t": 1796976036.0365458
-   },
    {
     "mint": "XmUVdLupktnKWnQr6jfLuBjR3tPR3rBZy5muyRgpump",
     "spaet": true,
@@ -1162,6 +1139,33 @@
     "spaet": false,
     "symbol": "パンチ",
     "t": 1796979293.8012395
+   },
+   {
+    "mint": "5FwZKzL8DuKB34uFQiMgvPiZgrQRPrwVAcponANcpump",
+    "spaet": true,
+    "t": 1796979498.5550241
+   },
+   {
+    "dauer": 92.62183213233948,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "Fnxa5TvaxyZ8cYwutU5YxaG6NijSv7XHi5frYvGFS8SQ",
+    "name": "Anthropic | Official Team",
+    "sol": 84.63380290200003,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1796979623.7656035
+   },
+   {
+    "dauer": 255.0612292289734,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "Fhkqe8zGRfEDreJx4FCpAu3DfsEhtCorFFGoPVd6pump",
+    "name": "FirePit",
+    "sol": 0.07394784700000012,
+    "spaet": false,
+    "symbol": "FirePit",
+    "t": 1796979686.7105947
    }
   ],
   "uebersicht": 1796976372.0851686
@@ -1205,8 +1209,8 @@
    "zeit": 1796947283.7960932
   },
   "fvg:xyz:GOLD": {
-   "t": 1796868000000,
-   "zeit": 1796871837.8301356
+   "t": 1796976000000,
+   "zeit": 1796979712.8167853
   },
   "fvg:xyz:SP500": {
    "t": 1796918400000,
