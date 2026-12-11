@@ -847,22 +847,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4801,
+ "laeufe": 4802,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 938.4761452674866,
-    "ersteller_verkauft": true,
-    "kaeufer": 149,
-    "mint": "4Mk9P2yLm6mzuA2Puvj6767qKykQBJvVjdrkyfsqAtQK",
-    "name": "Bitcoin Panic",
-    "sol": 85.00535933500005,
-    "spaet": false,
-    "symbol": "PANIC",
-    "t": 1796994811.7310584
-   },
    {
     "dauer": 321.08089232444763,
     "ersteller_verkauft": false,
@@ -1165,6 +1154,11 @@
     "spaet": false,
     "symbol": "FEET",
     "t": 1796998161.0269024
+   },
+   {
+    "mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+    "spaet": true,
+    "t": 1796998442.3896797
    }
   ],
   "uebersicht": 1796994947.966309
