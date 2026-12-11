@@ -847,7 +847,7 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4804,
+ "laeufe": 4805,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -855,33 +855,6 @@
    1796999239.676893
   ],
   "stunde": [
-   {
-    "dauer": 290.1030812263489,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "Ha2nRix3EKfer67o3KjEXVKEzhB265VzkisPkNwUpump",
-    "name": "GoyCoin",
-    "sol": 0.07422367499999984,
-    "spaet": false,
-    "symbol": "GOY",
-    "t": 1796995770.8488057
-   },
-   {
-    "dauer": 84.63721036911011,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "BXqfLk39eoMf81s7krRqehHgCW7dUFyEcXNJsN7Hpump",
-    "name": "Porsche",
-    "sol": 2.4374080970000005,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1796995825.2487116
-   },
-   {
-    "mint": "A2rxrjmmGTuTGSEnzd6mhdDj8XaJ8bEhhc4uVj1XSEj1",
-    "spaet": true,
-    "t": 1796995853.2314188
-   },
    {
     "dauer": 358.84455943107605,
     "ersteller_verkauft": true,
@@ -1163,9 +1136,19 @@
     "spaet": false,
     "symbol": "BEYHIVE",
     "t": 1796999190.2566164
+   },
+   {
+    "mint": "7tTvTsUZrhZF7re1rns5CRGypmpBwqr1n1Q8F9pxpump",
+    "spaet": true,
+    "t": 1796999299.3922465
+   },
+   {
+    "mint": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+    "spaet": true,
+    "t": 1796999327.495154
    }
   ],
-  "uebersicht": 1796994947.966309
+  "uebersicht": 1796999540.2228892
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
