@@ -847,26 +847,16 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4652,
+ "laeufe": 4653,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1796954603.4824548,
    1796955504.4538176,
-   1796956757.236093
+   1796956757.236093,
+   1796957357.266179
   ],
   "stunde": [
-   {
-    "dauer": 115.14261293411255,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "2VF2bA9krDBS6h9zfRyTuu8MN7pJVPsweQwmPsUApump",
-    "name": "op cat",
-    "sol": 0.12454582200000007,
-    "spaet": false,
-    "symbol": "op cat",
-    "t": 1796953756.7109168
-   },
    {
     "mint": "DCbn8f4a8kji9qBTqSFMgfvB2BeFmH6JC4T1Eutk6NkF",
     "spaet": true,
@@ -1253,9 +1243,47 @@
     "spaet": false,
     "symbol": "CHAROC",
     "t": 1796956859.7233346
+   },
+   {
+    "mint": "J5wcHXSTQcvPziLmPVpPPTJpVo7ECSjn2tJEtkY57hvd",
+    "spaet": true,
+    "t": 1796957168.1283967
+   },
+   {
+    "dauer": 1627.3734991550446,
+    "ersteller_verkauft": true,
+    "kaeufer": 543,
+    "mint": "6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump",
+    "name": "JIZZMAS2",
+    "sol": 82.01218289299993,
+    "spaet": false,
+    "symbol": "JIZZMAS2",
+    "t": 1796957276.616989
+   },
+   {
+    "dauer": 144.87741947174072,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "BPAGWgpvwrUpLrUuLabKEwGbF8zMxo3yKEdE9NCLpump",
+    "name": "OpiumBird",
+    "sol": 0.30873423999999966,
+    "spaet": false,
+    "symbol": "OPMB",
+    "t": 1796957280.097114
+   },
+   {
+    "dauer": 40.87924671173096,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "6ZznsH8HEm4JLYi7nPkBzKRAibeikjdwxg6VB9YTpump",
+    "name": "goat coin",
+    "sol": 2.936982812000001,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1796957333.5267377
    }
   ],
-  "uebersicht": 1796953704.1621144
+  "uebersicht": 1796957357.266179
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
