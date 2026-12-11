@@ -847,29 +847,14 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4743,
+ "laeufe": 4744,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1796982172.858039
+   1796982172.858039,
+   1796982772.7610748
   ],
   "stunde": [
-   {
-    "mint": "36hasBapM1pVSokYPDnjfM7tkw5fo1KVkHwtkTjhpump",
-    "spaet": true,
-    "t": 1796979019.1708076
-   },
-   {
-    "dauer": 28.186267852783203,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "YfzEFzLcpGarWvMqvGQNw8SMuhHfemcAbJWBX2Vpump",
-    "name": "PUNCH ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PUNCH",
-    "t": 1796979140.0808072
-   },
    {
     "dauer": 418.08251309394836,
     "ersteller_verkauft": false,
@@ -1031,6 +1016,17 @@
     "spaet": false,
     "symbol": "HDG",
     "t": 1796982240.2491949
+   },
+   {
+    "dauer": 677.4845721721649,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+    "name": "Koji",
+    "sol": 83.41603219399974,
+    "spaet": false,
+    "symbol": "Koji",
+    "t": 1796982561.0556755
    }
   ],
   "uebersicht": 1796980013.8227956
@@ -1055,7 +1051,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1796136869.7508736,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1796915447.5760984,
+  "xyz:NVDA": 1796982774.686106,
   "xyz:SILVER": 1796916717.4568331,
   "xyz:TSLA": 1796913647.9270172,
   "xyz:XYZ100": 1796913647.9270172
