@@ -864,27 +864,11 @@
  "lab_scan": "2026-12-11",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 4857,
+ "laeufe": 4858,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AJtuvjYV8oBzPyJnRXjDfC4n2F65by8XKEZ2CEAapump",
-    "name": "Punch's Best Friend",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "OranMama",
-    "t": 1797010398.2421262
-   },
-   {
-    "mint": "BtcGMKhG7CkxkMN13YR65r5om2BTyxrd62DJRDSkpump",
-    "spaet": true,
-    "t": 1797010557.4068344
-   },
    {
     "mint": "4AKR7xfByeDn9DhJ7iPGixGqnXtD5amLQnm7h6qxpump",
     "spaet": true,
@@ -1111,6 +1095,44 @@
     "mint": "7my67zKhqrEcWdKuKASZY8fhfcuvAd1p7Ra25SUxpump",
     "spaet": true,
     "t": 1797013777.1082914
+   },
+   {
+    "dauer": 265.8687741756439,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "JAqsKppz1bNLqKwKqARhSfs7hBrSSPMPsTobdkSdpump",
+    "name": "RunePrint",
+    "sol": 1.5987760300000011,
+    "spaet": false,
+    "symbol": "ETCH",
+    "t": 1797013874.760338
+   },
+   {
+    "dauer": 2.0757296085357666,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "GdGG5qVQwaRCViba2pr9bGjU5djYuEUq9oA5ZbXrpump",
+    "name": "Chihuahua Not Happy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CNH",
+    "t": 1797014009.7470922
+   },
+   {
+    "mint": "Gr8Ljm35vNPYv3daSVLmTbBT4VTGQ6M8B8UZHWRapump",
+    "spaet": true,
+    "t": 1797014079.5569017
+   },
+   {
+    "dauer": 21.116244792938232,
+    "ersteller_verkauft": true,
+    "kaeufer": 144,
+    "mint": "3AxXGaATbVRm1eaT35ags56WeA8fN7e2fy5WTHEWpump",
+    "name": "The Real Pepe",
+    "sol": 76.65381947500002,
+    "spaet": false,
+    "symbol": "Pepe",
+    "t": 1797014114.9282146
    }
   ],
   "uebersicht": 1797010486.969712
