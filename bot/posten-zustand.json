@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4996,
+ "laeufe": 4997,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,44 +876,6 @@
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "dauer": 41.73637580871582,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "2WHtcNTBskhj3WRwcHdMiGD3jw4vnGoKDcqhrz61pump",
-    "name": "ASTRA",
-    "sol": 85.005359083,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797048974.9038415
-   },
-   {
-    "dauer": 140.61526608467102,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "2grYF9XhU3eUDDQqHofNFxd8cTx9XP52Vc77URhLpump",
-    "name": "Dip Beaver",
-    "sol": 1.9910962190000003,
-    "spaet": false,
-    "symbol": "$DIPBEAVER",
-    "t": 1797049044.3333955
-   },
-   {
-    "mint": "2SkDaiHxNQGRAkgZ4MWM552Zw73VjEFx5dXTHxDbpump",
-    "spaet": true,
-    "t": 1797049228.144723
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "76UK6Gsfy8XmHQPppKHb4CAkqNn5PnL9JpSoBfLpump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1797049236.4070833
-   },
    {
     "dauer": 254.53054904937744,
     "ersteller_verkauft": true,
@@ -1195,6 +1157,22 @@
     "spaet": false,
     "symbol": "BEAT",
     "t": 1797052517.863457
+   },
+   {
+    "dauer": 147.00331020355225,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "8euYyJYQqp3sPPuHUzgdXLpbsHGt3omvwpQvSixipump",
+    "name": "Porsche",
+    "sol": 0.40493015099999957,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797052740.7223392
+   },
+   {
+    "mint": "29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump",
+    "spaet": true,
+    "t": 1797052791.3531146
    }
   ],
   "uebersicht": 1797052252.1225038
