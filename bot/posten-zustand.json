@@ -872,27 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5131,
+ "laeufe": 5132,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797086309.3508122,
    1797087848.408437,
    1797088747.5472074,
    1797089347.4152575
   ],
   "stunde": [
-   {
-    "dauer": 412.3170566558838,
-    "ersteller_verkauft": false,
-    "kaeufer": 815,
-    "mint": "4dwydgHuVy7frvAiMJguyjmygbL18yw2Ra7TvS9Epump",
-    "name": "monke",
-    "sol": 86.73913461099966,
-    "spaet": false,
-    "symbol": "monke",
-    "t": 1797086278.103684
-   },
    {
     "mint": "MfwEC5v5FiYEs61e1wrnNFNF6nGQhgr2fUXUXCRpump",
     "spaet": true,
@@ -1149,6 +1137,43 @@
     "mint": "J7ZNnwHcjeMwZ1XWZfb8DJeSfXJy3q3EPhDz47qtpump",
     "spaet": true,
     "t": 1797089564.896394
+   },
+   {
+    "mint": "56ohHxy8pKsadpG7TfPfS2mucGu8qh4ThuWcSQSHpump",
+    "spaet": true,
+    "t": 1797089705.708465
+   },
+   {
+    "mint": "Fg6UzMhC9FQkPZijnBScDHLQMNgM4vPoDJkvpem32SNa",
+    "spaet": true,
+    "t": 1797089708.566091
+   },
+   {
+    "dauer": 38.41253662109375,
+    "ersteller_verkauft": false,
+    "kaeufer": 74,
+    "mint": "C5mDUho1Sb45Xyz6E4J4LvaCttc1iRTLWutu6MbKpump",
+    "name": "universal capital accounts",
+    "sol": 85.00535915300006,
+    "spaet": false,
+    "symbol": "UCA",
+    "t": 1797089851.2453122
+   },
+   {
+    "mint": "GQUvUjteLFQy1fcRMDLMT54N3FGtQ1cs84ZrtkUppump",
+    "spaet": true,
+    "t": 1797089853.116766
+   },
+   {
+    "dauer": 97.5843117237091,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "HvhMGgtni37vKDyyj9iMefEkpvcfxkem2qdG9JrYpump",
+    "name": "Anthony Joshua",
+    "sol": 0.17347173200000007,
+    "spaet": false,
+    "symbol": "AJ",
+    "t": 1797089896.4474542
    }
   ],
   "uebersicht": 1797086309.3508122
