@@ -866,59 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5000,
+ "laeufe": 5001,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797050110.5626516,
    1797051351.9333265,
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "dauer": 1164.6788659095764,
-    "ersteller_verkauft": true,
-    "kaeufer": 520,
-    "mint": "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump",
-    "name": "Tutu",
-    "sol": 84.59575540899966,
-    "spaet": false,
-    "symbol": "Tutu",
-    "t": 1797049975.412012
-   },
-   {
-    "dauer": 131.3541088104248,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FhffgSXqyu9t8Hj1ST1sx8NfF3PzTqxCe7RUBQ3Epump",
-    "name": "Buddy",
-    "sol": 0.9187308710000007,
-    "spaet": false,
-    "symbol": "BUDDY",
-    "t": 1797049994.5350392
-   },
-   {
-    "dauer": 109.56854295730591,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "4WWEYmKtmtmHNtEbPQRJPp5efsgWg9diju6xiJ8Npump",
-    "name": "MoonGoat",
-    "sol": 0.2325441990000003,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1797050061.878083
-   },
-   {
-    "dauer": 98.07668709754944,
-    "ersteller_verkauft": false,
-    "kaeufer": 254,
-    "mint": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump",
-    "name": "Fees",
-    "sol": 85.00535980999979,
-    "spaet": false,
-    "symbol": "FEES",
-    "t": 1797050100.0101824
-   },
    {
     "mint": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump",
     "spaet": true,
@@ -1186,6 +1141,16 @@
     "mint": "4frbJTzHBDg5ymRGcVnKRi9ecAW2ePkfmf63jdRTpump",
     "spaet": true,
     "t": 1797053435.3290038
+   },
+   {
+    "mint": "8TbYutErp31YUXaC4GSWQj8CVE9E489rUFGsiMrupump",
+    "spaet": true,
+    "t": 1797053566.5750644
+   },
+   {
+    "mint": "Gv1DxLU2wgAQb7sfQTxxdJ2s7KUuHj849anXK1vLpump",
+    "spaet": true,
+    "t": 1797053737.3639207
    }
   ],
   "uebersicht": 1797052252.1225038
