@@ -872,70 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5205,
+ "laeufe": 5206,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797107619.1422803,
    1797109462.417515,
-   1797109762.7867167
+   1797109762.7867167,
+   1797110662.8587022
   ],
   "stunde": [
-   {
-    "dauer": 182.37373971939087,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "GYKV3RgenqxuFHxs6jVFdgMW6y6nFRHLWWk7qbVrpump",
-    "name": "Doomed Yeti",
-    "sol": 1.4888209859999992,
-    "spaet": false,
-    "symbol": "DOOYET",
-    "t": 1797106836.4243803
-   },
-   {
-    "dauer": 160.81956934928894,
-    "ersteller_verkauft": true,
-    "kaeufer": 545,
-    "mint": "4uBAT3X9Mo8aAiWhgacCGL7LnsmhYPXB6rtDtEMZpump",
-    "name": "The Python",
-    "sol": 84.82279281799998,
-    "spaet": false,
-    "symbol": "MONTY",
-    "t": 1797106850.0276544
-   },
-   {
-    "dauer": 205.31898999214172,
-    "ersteller_verkauft": true,
-    "kaeufer": 711,
-    "mint": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
-    "name": "The Python",
-    "sol": 86.44073806799926,
-    "spaet": false,
-    "symbol": "MONTY",
-    "t": 1797106860.3977063
-   },
-   {
-    "dauer": 96.65258169174194,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "B3bAaUxWvzSdXNiv4wWvqzzEWABb48LfDnsFUfuERV82",
-    "name": "Cupsey",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CUPSEY",
-    "t": 1797106885.9821832
-   },
-   {
-    "dauer": 221.118554353714,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "Gvzw5oCe2VLEVtJ82xMRtVF1U1RHLCyc3XiCVAgQpump",
-    "name": "CHARLOT",
-    "sol": 0.0037881089999990923,
-    "spaet": false,
-    "symbol": "CHARLOT",
-    "t": 1797107048.970481
-   },
    {
     "dauer": 570.3427624702454,
     "ersteller_verkauft": false,
@@ -1183,6 +1129,17 @@
     "spaet": false,
     "symbol": "TIDE",
     "t": 1797110294.9793804
+   },
+   {
+    "dauer": 937.1558840274811,
+    "ersteller_verkauft": true,
+    "kaeufer": 535,
+    "mint": "9C7ab3Tfhzt9FeGDW7baEvAhsoBb416ABf7koDA1pump",
+    "name": "Fuck You Higher",
+    "sol": 86.50445980999994,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1797110465.347665
    }
   ],
   "uebersicht": 1797109762.7867167
