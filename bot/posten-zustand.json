@@ -866,26 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4972,
+ "laeufe": 4973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797043695.4232848,
    1797045240.482777,
-   1797045840.2058187
+   1797045840.2058187,
+   1797046140.8751137
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GKpZdB8eC3jugLdYESzmKrwYHFhWGnh9v5CGHRCWpump",
-    "name": "Doom Intermission",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOOMPAUSE",
-    "t": 1797042466.2260728
-   },
    {
     "dauer": 166.45261645317078,
     "ersteller_verkauft": true,
@@ -1168,6 +1158,22 @@
     "spaet": false,
     "symbol": "Pedo",
     "t": 1797045800.980661
+   },
+   {
+    "mint": "DaJ5Yhz3Zc9cfD58ftVjM62KP9xeZXenML2RBkJkpump",
+    "spaet": true,
+    "t": 1797045984.0630043
+   },
+   {
+    "dauer": 330.9882745742798,
+    "ersteller_verkauft": false,
+    "kaeufer": 477,
+    "mint": "7nCdFsDH4bNhRBXYujXy1xGKhzC4RqcFShPDzzT9pump",
+    "name": "Pedo",
+    "sol": 85.00536100499978,
+    "spaet": false,
+    "symbol": "Pedo",
+    "t": 1797046122.841439
    }
   ],
   "uebersicht": 1797044940.6316102
