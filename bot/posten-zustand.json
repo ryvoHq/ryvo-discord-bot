@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5225,
+ "laeufe": 5226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,60 +882,6 @@
    1797115540.8090913
   ],
   "stunde": [
-   {
-    "dauer": 4.893516302108765,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "DbSu2mAj6FDbESwfSnMd4PZ22hk7GUBSGjYbGmwgpump",
-    "name": "Burning Coin",
-    "sol": 84.588892014,
-    "spaet": false,
-    "symbol": "BURN",
-    "t": 1797112286.7414925
-   },
-   {
-    "dauer": 163.90228080749512,
-    "ersteller_verkauft": true,
-    "kaeufer": 533,
-    "mint": "kZYr6UXa3RaiaPyEZivWrm7J2kk2Qxr42LRX8R9pump",
-    "name": "Goldcoin",
-    "sol": 84.61239082100009,
-    "spaet": false,
-    "symbol": "GOLD",
-    "t": 1797112306.2487118
-   },
-   {
-    "dauer": 5.47327446937561,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "7t61c35hFTgaENdsDKevfMvHS1Jt42SQWTrijBswpump",
-    "name": "Burning Coin",
-    "sol": 81.32852531,
-    "spaet": false,
-    "symbol": "BURN",
-    "t": 1797112326.2936609
-   },
-   {
-    "mint": "SPRKGZbwuxwr6MLjQR98Uc8Y6fv3DQ7FtyvUxTsPE45",
-    "spaet": true,
-    "t": 1797112425.1440277
-   },
-   {
-    "mint": "82a8ekfpsTUFAqAmYPi6zbpJThbfC1vumMAWK1MSpump",
-    "spaet": true,
-    "t": 1797112481.3684635
-   },
-   {
-    "dauer": 2.1790754795074463,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "HaAcKvSnDUiUbYxLivQp6CATTcbRTpnVEjiR6D1upump",
-    "name": "Cuck Grehum",
-    "sol": 83.825630634,
-    "spaet": false,
-    "symbol": "Cuck",
-    "t": 1797112490.0894957
-   },
    {
     "dauer": 63.13810634613037,
     "ersteller_verkauft": true,
@@ -1261,6 +1207,33 @@
     "mint": "5oedoMtbPkaZAgPzoHPESVF8Y4GKz6iHPphjinrTpump",
     "spaet": true,
     "t": 1797115671.6811385
+   },
+   {
+    "dauer": 0.0006313323974609375,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump",
+    "name": "Pumpmas",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "PUMPMAS",
+    "t": 1797115977.4745102
+   },
+   {
+    "mint": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump",
+    "spaet": true,
+    "t": 1797115982.4439578
+   },
+   {
+    "dauer": 332.31861639022827,
+    "ersteller_verkauft": true,
+    "kaeufer": 317,
+    "mint": "6u1hMhV8jLwZpab2QgD7yfdP5dCMeiHTgafwvocFpump",
+    "name": "Chelsea Chaos",
+    "sol": 85.00535951400003,
+    "spaet": false,
+    "symbol": "CFC",
+    "t": 1797116034.6535425
    }
   ],
   "uebersicht": 1797113404.1400506
