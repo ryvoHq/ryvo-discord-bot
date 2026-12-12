@@ -872,33 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5084,
+ "laeufe": 5085,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 195.9514036178589,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "73J3nLD6sp95aLWSDhuwAUSPQpQXfoXU9L85fe2tpump",
-    "name": "DOOBIE",
-    "sol": 0.7655350360000011,
-    "spaet": false,
-    "symbol": "DOOB",
-    "t": 1797073416.0747063
-   },
-   {
-    "dauer": 267.5861232280731,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "AdkrBbkx2MKiyeE48ijNaWDn6dJoYu672QhLDaoWpump",
-    "name": "1Elons",
-    "sol": 0.1795813790000001,
-    "spaet": false,
-    "symbol": "1elon",
-    "t": 1797073574.4233208
-   },
    {
     "mint": "7pPXXjfi469xU1X5nRVijUBWVuk8ZbSNrJovM5dVETCH",
     "spaet": true,
@@ -1242,6 +1220,39 @@
     "mint": "Ba9MeBvPEGuakdnyQNAU8N9CYaPj1adSBGDviWp6pump",
     "spaet": true,
     "t": 1797076774.1094637
+   },
+   {
+    "dauer": 640.732705116272,
+    "ersteller_verkauft": false,
+    "kaeufer": 61,
+    "mint": "6bw7PJGS8NWy6u1h1GoW814j2QZZB8qoyreH2NV9KhbS",
+    "name": "IShowSpeed",
+    "sol": 85.00535918900006,
+    "spaet": false,
+    "symbol": "Speed",
+    "t": 1797077168.3954325
+   },
+   {
+    "dauer": 2.8433921337127686,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3ToWjbtcriQmd9aPV5K4RVKe2PresqaWGkijLSxSpump",
+    "name": "Book Of Meme",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BOME",
+    "t": 1797077175.6068468
+   },
+   {
+    "dauer": 1.5589873790740967,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2LbMwPZSoQahttTnYM5Mq1iMafHiRuRsnqCqytiXpump",
+    "name": "project kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797077187.1841645
    }
   ],
   "uebersicht": 1797075392.338145
