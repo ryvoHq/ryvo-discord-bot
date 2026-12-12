@@ -872,65 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5227,
+ "laeufe": 5228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797113104.251306,
    1797113704.3163986,
    1797115540.8090913,
-   1797115540.8090913
+   1797115540.8090913,
+   1797116741.2987518
   ],
   "stunde": [
-   {
-    "dauer": 154.0682144165039,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "GMxpvhvQqch9BCextyddMjEusERpqU14Tpvs6dznpump",
-    "name": "uinhim",
-    "sol": 0.2224116289999997,
-    "spaet": false,
-    "symbol": "uinhim",
-    "t": 1797112911.1258411
-   },
-   {
-    "dauer": 1.3619821071624756,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "42qpAzWy2hCdmVEahAwdrmx96Dc3nvve6jRiVboWpump",
-    "name": "Rule Them All",
-    "sol": 85.203318527,
-    "spaet": false,
-    "symbol": "COIN",
-    "t": 1797112918.8960745
-   },
-   {
-    "mint": "7NMHnZ9Yt7DBY5o9wH21zVmcDx5bnwbXfrdVg3XApump",
-    "spaet": true,
-    "t": 1797112984.119277
-   },
-   {
-    "dauer": 1336.3231480121613,
-    "ersteller_verkauft": true,
-    "kaeufer": 330,
-    "mint": "7wYKCx7Yi83X2KgYnkhDegQM2aXMFCXkbAX1uSV2vd62",
-    "name": "Concentric",
-    "sol": 85.98353218000013,
-    "spaet": false,
-    "symbol": "CONCENTRIC",
-    "t": 1797112991.3429947
-   },
-   {
-    "dauer": 134.12752270698547,
-    "ersteller_verkauft": true,
-    "kaeufer": 480,
-    "mint": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
-    "name": "Team Dog",
-    "sol": 84.79634169599994,
-    "spaet": false,
-    "symbol": "DOG",
-    "t": 1797113036.6951122
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1245,6 +1196,28 @@
     "spaet": false,
     "symbol": "Ł",
     "t": 1797116312.5413098
+   },
+   {
+    "dauer": 183.67271828651428,
+    "ersteller_verkauft": true,
+    "kaeufer": 555,
+    "mint": "GvP1u3uBXcbw6VoRVJTea9Km7J7KMfAsiewJDVhzpump",
+    "name": "DoomerBench",
+    "sol": 84.83553271099998,
+    "spaet": false,
+    "symbol": "DOOMERBENCH",
+    "t": 1797116699.631145
+   },
+   {
+    "dauer": 56.01039695739746,
+    "ersteller_verkauft": false,
+    "kaeufer": 262,
+    "mint": "DhqFrHqdbGHHXKsMM8CbWEKZxAF8d1kf1VsckdBjpump",
+    "name": "Cirgrgrgrgrgrg",
+    "sol": 85.00535974499998,
+    "spaet": false,
+    "symbol": "Cirg",
+    "t": 1797116705.368845
    }
   ],
   "uebersicht": 1797113404.1400506
