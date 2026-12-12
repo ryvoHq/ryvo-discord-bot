@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4973,
+ "laeufe": 4974,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,28 +876,6 @@
    1797046140.8751137
   ],
   "stunde": [
-   {
-    "dauer": 166.45261645317078,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "BQ39bRzewnHGderYPKFE9cwAHV7Gdw8Rb9HANEXYpump",
-    "name": "LONG LIVE PUNCH",
-    "sol": 0.3587677169999993,
-    "spaet": false,
-    "symbol": "LLPUNCH",
-    "t": 1797042780.1481652
-   },
-   {
-    "dauer": 6.685808420181274,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
-    "name": "America’s Warrior",
-    "sol": 85.00535906799999,
-    "spaet": false,
-    "symbol": "ELON",
-    "t": 1797042815.0819488
-   },
    {
     "dauer": 72.75447678565979,
     "ersteller_verkauft": false,
@@ -1174,6 +1152,44 @@
     "spaet": false,
     "symbol": "Pedo",
     "t": 1797046122.841439
+   },
+   {
+    "mint": "32KWLERVCJwVkN5hvMf8zJ3Rbt5VpJi5zygpRdjBpump",
+    "spaet": true,
+    "t": 1797046173.1911647
+   },
+   {
+    "dauer": 0.00036454200744628906,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump",
+    "name": "Yippee Ki‐Yay",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "BRUCE",
+    "t": 1797046178.9001167
+   },
+   {
+    "dauer": 72.87330317497253,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "Hz7d93vY6vHaR6JvdkkxmBpRF4cmoXuxHa2GUuwNpump",
+    "name": "dog wif cap",
+    "sol": 0.640835338,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1797046282.4194236
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+    "name": "MoonPepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MoonPepe",
+    "t": 1797046365.0030735
    }
   ],
   "uebersicht": 1797044940.6316102
