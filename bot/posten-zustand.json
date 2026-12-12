@@ -866,54 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5029,
+ "laeufe": 5030,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797058326.4697475,
-   1797058326.4697475,
    1797061070.5843642,
-   1797061671.1789846
+   1797061671.1789846,
+   1797061971.122118
   ],
   "stunde": [
-   {
-    "dauer": 310.61587142944336,
-    "ersteller_verkauft": true,
-    "kaeufer": 483,
-    "mint": "Avdi2yk9D4DxdsRQp3Bgz9jNmTtsM1GUmy4Uq8et5xFn",
-    "name": "Burn",
-    "sol": 85.21934432599993,
-    "spaet": false,
-    "symbol": "BURN",
-    "t": 1797058100.6595452
-   },
-   {
-    "dauer": 81.32703256607056,
-    "ersteller_verkauft": false,
-    "kaeufer": 60,
-    "mint": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
-    "name": "MOMMALIEN",
-    "sol": 85.00535922999994,
-    "spaet": false,
-    "symbol": "MOMMALIEN",
-    "t": 1797058108.362262
-   },
-   {
-    "mint": "8YY3LXn9S83ezLTfkZhzWowLen3SKfMWoYmzmQUVpump",
-    "spaet": true,
-    "t": 1797058185.058931
-   },
-   {
-    "dauer": 189.232182264328,
-    "ersteller_verkauft": true,
-    "kaeufer": 548,
-    "mint": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE",
-    "name": "SHLONG",
-    "sol": 88.07704623899997,
-    "spaet": false,
-    "symbol": "SHLONG",
-    "t": 1797058323.9119434
-   },
    {
     "mint": "Hhyyw6WLsDPzxfSVohAW7TL88p7DJCv75eU2Bb8hBVxg",
     "spaet": true,
@@ -1151,6 +1112,38 @@
     "spaet": false,
     "symbol": "2026",
     "t": 1797061485.8141809
+   },
+   {
+    "mint": "Heh9wWSJJF6sZfbTQy3Sdkijp6FXtu4V9Gv7212cpump",
+    "spaet": true,
+    "t": 1797061675.9812224
+   },
+   {
+    "dauer": 107.5425910949707,
+    "ersteller_verkauft": true,
+    "kaeufer": 395,
+    "mint": "DMTKgX4W4GJeMoig1McALavSBTLgQSE2EcbZyQ6Wpump",
+    "name": "Trump 2026 Coin",
+    "sol": 82.9006128569999,
+    "spaet": false,
+    "symbol": "2026",
+    "t": 1797061735.53899
+   },
+   {
+    "dauer": 1631.71604013443,
+    "ersteller_verkauft": true,
+    "kaeufer": 365,
+    "mint": "8YRYqqY94WPcSRex8CYqKHe156jNwnG1Ty2KQEytN4bh",
+    "name": "Blood Coin",
+    "sol": 84.90659632599993,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1797061816.3588104
+   },
+   {
+    "mint": "Fvq9JtuAmjp8ZZ6ggFMpebuJpWhPitmfqoiEkPNQpump",
+    "spaet": true,
+    "t": 1797061839.5481913
    }
   ],
   "uebersicht": 1797060171.1962402
