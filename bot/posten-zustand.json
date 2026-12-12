@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-11",
+ "aktien_tag": "2026-12-12",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-12",
  "ebenen_krypto": "2026-12-12",
@@ -872,29 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5201,
+ "laeufe": 5202,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797107619.1422803
+   1797107619.1422803,
+   1797109462.417515
   ],
   "stunde": [
-   {
-    "mint": "8PDAzbpoRSUL3kYwVaKJG3UzugNFxowkGXY6NBATpump",
-    "spaet": true,
-    "t": 1797105663.4782562
-   },
-   {
-    "dauer": 155.43326020240784,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "9pBTswYSGHBYzrZUZHkwMEzVhEyRu25mHRxGmgshpump",
-    "name": "OG-Racoon",
-    "sol": 0.20643666000000013,
-    "spaet": false,
-    "symbol": "OG",
-    "t": 1797105816.8310063
-   },
    {
     "dauer": 529.0338363647461,
     "ersteller_verkauft": true,
@@ -1199,6 +1184,38 @@
     "spaet": false,
     "symbol": "1B Coin",
     "t": 1797109125.5739226
+   },
+   {
+    "mint": "E9daKkKXPvWy7q2AcRhUJahNizc5jA1C3TuDESXSpump",
+    "spaet": true,
+    "t": 1797109200.351434
+   },
+   {
+    "mint": "6nqQEywpA3mpPN8KWLkh2DSfhLg2mR8FdJVFbXRUpump",
+    "spaet": true,
+    "t": 1797109216.8646135
+   },
+   {
+    "dauer": 197.35923218727112,
+    "ersteller_verkauft": true,
+    "kaeufer": 602,
+    "mint": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+    "name": "Justice For Poppy",
+    "sol": 83.1268858390001,
+    "spaet": false,
+    "symbol": "POPPY",
+    "t": 1797109282.9120233
+   },
+   {
+    "dauer": 2.1861412525177,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "9QVTGG2DDgSG8wz4pUxhZAiWEWKnymYg4WU4Dnrppump",
+    "name": "Santa Snoopy",
+    "sol": 85.00535906799998,
+    "spaet": false,
+    "symbol": "SANOPY",
+    "t": 1797109309.3055162
    }
   ],
   "uebersicht": 1797106119.595472
