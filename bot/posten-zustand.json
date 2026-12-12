@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4944,
+ "laeufe": 4945,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,39 +876,6 @@
    1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 87.89506793022156,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "22jaou1X9FbWV6XweLkUqvsX58PHMgJ4oZn978Cwpump",
-    "name": "EVERYONE SELL",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SELL",
-    "t": 1797034432.9036944
-   },
-   {
-    "dauer": 217.48242497444153,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "BdRJZbPvEEmAc35qzRZoNiNXzCzJ4fu9uMTC5s7jpump",
-    "name": "MOON BUCK$",
-    "sol": 0.7550350140000016,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1797034525.9277978
-   },
-   {
-    "dauer": 164.85726714134216,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "8iiCDeVuMoBB5xmk372wxF6jeWnDZ9SNNrfpjLkQj74z",
-    "name": "Golden Moose Society",
-    "sol": 1.4170583110000008,
-    "spaet": false,
-    "symbol": "GOLD",
-    "t": 1797034586.9659743
-   },
    {
     "dauer": 101.6119065284729,
     "ersteller_verkauft": true,
@@ -1345,6 +1312,22 @@
     "spaet": false,
     "symbol": "TINU",
     "t": 1797037695.16076
+   },
+   {
+    "mint": "9r2YovWkNJJcQDXb89TYnmdYSa6p6mybfePnq9yMpump",
+    "spaet": true,
+    "t": 1797037975.1137316
+   },
+   {
+    "dauer": 158.4218442440033,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "86pmy5GBKiFaxUJa3nhYGUzE5BSqd6zagFJN57WJpump",
+    "name": "Winter Arc",
+    "sol": 0.6442874199999971,
+    "spaet": false,
+    "symbol": "Arc",
+    "t": 1797038244.0706327
    }
   ],
   "uebersicht": 1797037282.6836116
