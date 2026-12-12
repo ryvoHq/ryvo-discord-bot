@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5045,
+ "laeufe": 5046,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,27 +881,6 @@
    1797065314.730366
   ],
   "stunde": [
-   {
-    "mint": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
-    "spaet": true,
-    "t": 1797062436.4495883
-   },
-   {
-    "mint": "FrMGeAzZBqmJgYCsuN9iS6wScjcyZhFB2KPVo2k2pump",
-    "spaet": true,
-    "t": 1797062456.0970728
-   },
-   {
-    "dauer": 14.317407846450806,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "DWSBahjNik4H34sUcA1rkJNwoXNh8RBhMk8y1QXMpump",
-    "name": "Trumpmas",
-    "sol": 85.00535906900001,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1797062625.484139
-   },
    {
     "dauer": 166.99693059921265,
     "ersteller_verkauft": true,
@@ -1148,6 +1127,33 @@
     "mint": "3bcLsMeE2AyNWGyc8B2JQPL3f744dfWaqXXuf9xrpump",
     "spaet": true,
     "t": 1797065829.5335987
+   },
+   {
+    "dauer": 205.93715238571167,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "Byhj5KHqoTGZva3YJZEKSoYJnyMYfPKA2dd2k3Kapump",
+    "name": "monklina",
+    "sol": 0.19048308500000039,
+    "spaet": false,
+    "symbol": ";)",
+    "t": 1797066027.8816779
+   },
+   {
+    "dauer": 146.00168991088867,
+    "ersteller_verkauft": false,
+    "kaeufer": 443,
+    "mint": "4vKgS6jQyaQuFnLUgGpsf8Nq1uW1beEda15D4Nqcpump",
+    "name": "Pulse",
+    "sol": 85.00536001899987,
+    "spaet": false,
+    "symbol": "PULSE",
+    "t": 1797066199.4848862
+   },
+   {
+    "mint": "FJVcJvtPPCJbLVeLTN9q475Tc36SVwPRvi42bj5hpump",
+    "spaet": true,
+    "t": 1797066200.067091
    }
   ],
   "uebersicht": 1797063814.5870838
