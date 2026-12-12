@@ -872,64 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5182,
+ "laeufe": 5183,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797100632.3521707,
    1797101831.747028,
-   1797103976.1646926
+   1797103976.1646926,
+   1797104276.279905
   ],
   "stunde": [
-   {
-    "dauer": 225.17776894569397,
-    "ersteller_verkauft": true,
-    "kaeufer": 439,
-    "mint": "Jfcv2Vhp2sPXnc4M8y5uUfU9Tev4sKmvQoJU2cwpump",
-    "name": "The Rich",
-    "sol": 82.248926197,
-    "spaet": false,
-    "symbol": "RICH",
-    "t": 1797100392.3690915
-   },
-   {
-    "mint": "AShuGx4XeDNja4hKx3emdQoXD2PfrzPiMbhFHnmWpump",
-    "spaet": true,
-    "t": 1797100432.059422
-   },
-   {
-    "dauer": 224.44806933403015,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "9Yx57VGXRte8No4MLWb4XLrs5ctda77TNHEC2sp3pump",
-    "name": "Tastebuds",
-    "sol": 59.86369089900002,
-    "spaet": false,
-    "symbol": "TASTEBUDS",
-    "t": 1797100559.59538
-   },
-   {
-    "dauer": 19.997187852859497,
-    "ersteller_verkauft": true,
-    "kaeufer": 404,
-    "mint": "2DS81a8p3BcLBCupGTuXA1SMKUJxDbJoFxcxxSWZpump",
-    "name": "Alfiecoin",
-    "sol": 96.29638710699993,
-    "spaet": false,
-    "symbol": "ALFIE",
-    "t": 1797100620.171425
-   },
-   {
-    "dauer": 59.866435050964355,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "EWFaC8Y1UeKj2ohgGxZMWenUuR4RhWxzifwx9TvApump",
-    "name": "purple",
-    "sol": 0.44019736900000006,
-    "spaet": false,
-    "symbol": "pruple",
-    "t": 1797100657.537023
-   },
    {
     "dauer": 239.68480706214905,
     "ersteller_verkauft": false,
@@ -1245,6 +1196,28 @@
     "spaet": false,
     "symbol": "MUDZ",
     "t": 1797103907.6503105
+   },
+   {
+    "dauer": 755.8176045417786,
+    "ersteller_verkauft": false,
+    "kaeufer": 664,
+    "mint": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+    "name": "Reservoir",
+    "sol": 87.90667221599968,
+    "spaet": false,
+    "symbol": "Reservoir",
+    "t": 1797104033.9818761
+   },
+   {
+    "dauer": 129.7517650127411,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "GpNZfTHFMV77uJqCcM7FVNWRTAwesUmxW4JZ8uPkpump",
+    "name": "editz.fun",
+    "sol": 0.04722009500000017,
+    "spaet": false,
+    "symbol": "editz.fun",
+    "t": 1797104083.8360121
    }
   ],
   "uebersicht": 1797101532.2151153
