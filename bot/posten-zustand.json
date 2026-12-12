@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4997,
+ "laeufe": 4998,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,39 +876,6 @@
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "dauer": 254.53054904937744,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "6svEzNFmMhQemjZr6iJUGDyqyD8gDMda26yugBxkpump",
-    "name": "DING",
-    "sol": 0.04834972699999973,
-    "spaet": false,
-    "symbol": "DING",
-    "t": 1797049373.6936421
-   },
-   {
-    "dauer": 596.2797830104828,
-    "ersteller_verkauft": false,
-    "kaeufer": 376,
-    "mint": "otxoogouW8tB3jG2U7xwPpjXNEWGiv35NKyYmotdUQJ",
-    "name": "0tx",
-    "sol": 85.0053608289999,
-    "spaet": false,
-    "symbol": "0tx",
-    "t": 1797049515.773407
-   },
-   {
-    "dauer": 163.85440731048584,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "9puiEx7Rc4nqUtMnAchDYexhWh2vNadSMSGKimoypump",
-    "name": "Ziggy",
-    "sol": 0.7569916400000016,
-    "spaet": false,
-    "symbol": "ZIGGY",
-    "t": 1797049531.4859023
-   },
    {
     "dauer": 311.4055972099304,
     "ersteller_verkauft": false,
@@ -1173,6 +1140,33 @@
     "mint": "29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump",
     "spaet": true,
     "t": 1797052791.3531146
+   },
+   {
+    "mint": "7d2aLMSN7GfbVmbgUNAFsZKwzV7UTFbrYhh2FsLcpump",
+    "spaet": true,
+    "t": 1797052901.536723
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "s5ZwJFFpYTr4Ao76zvqjgjAsLw3yqKSwiQrehQTpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797053052.463495
+   },
+   {
+    "dauer": 2790.8085565567017,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Bqkkg76VD2gU9XPkD252zhqgZWgDDzwHsRovfnempump",
+    "name": "Make Me A Rich Man",
+    "sol": 0.3969366429999999,
+    "spaet": false,
+    "symbol": "$MMARM",
+    "t": 1797053058.15359
    }
   ],
   "uebersicht": 1797052252.1225038
