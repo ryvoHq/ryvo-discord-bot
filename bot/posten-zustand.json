@@ -872,37 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5169,
+ "laeufe": 5170,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797096978.0340977,
    1797097577.5854783,
    1797099432.8167803,
-   1797099732.367013
+   1797099732.367013,
+   1797100632.3521707
   ],
   "stunde": [
-   {
-    "dauer": 762.8727278709412,
-    "ersteller_verkauft": true,
-    "kaeufer": 492,
-    "mint": "BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ",
-    "name": "Half & Half",
-    "sol": 85.50506841199986,
-    "spaet": false,
-    "symbol": "HALF",
-    "t": 1797096760.451165
-   },
-   {
-    "mint": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
-    "spaet": true,
-    "t": 1797096879.561274
-   },
-   {
-    "mint": "FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump",
-    "spaet": true,
-    "t": 1797096912.9315386
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1251,6 +1230,44 @@
     "spaet": false,
     "symbol": "Gulp",
     "t": 1797100130.9099324
+   },
+   {
+    "dauer": 225.17776894569397,
+    "ersteller_verkauft": true,
+    "kaeufer": 439,
+    "mint": "Jfcv2Vhp2sPXnc4M8y5uUfU9Tev4sKmvQoJU2cwpump",
+    "name": "The Rich",
+    "sol": 82.248926197,
+    "spaet": false,
+    "symbol": "RICH",
+    "t": 1797100392.3690915
+   },
+   {
+    "mint": "AShuGx4XeDNja4hKx3emdQoXD2PfrzPiMbhFHnmWpump",
+    "spaet": true,
+    "t": 1797100432.059422
+   },
+   {
+    "dauer": 224.44806933403015,
+    "ersteller_verkauft": true,
+    "kaeufer": 69,
+    "mint": "9Yx57VGXRte8No4MLWb4XLrs5ctda77TNHEC2sp3pump",
+    "name": "Tastebuds",
+    "sol": 59.86369089900002,
+    "spaet": false,
+    "symbol": "TASTEBUDS",
+    "t": 1797100559.59538
+   },
+   {
+    "dauer": 19.997187852859497,
+    "ersteller_verkauft": true,
+    "kaeufer": 404,
+    "mint": "2DS81a8p3BcLBCupGTuXA1SMKUJxDbJoFxcxxSWZpump",
+    "name": "Alfiecoin",
+    "sol": 96.29638710699993,
+    "spaet": false,
+    "symbol": "ALFIE",
+    "t": 1797100620.171425
    }
   ],
   "uebersicht": 1797097877.9267385
