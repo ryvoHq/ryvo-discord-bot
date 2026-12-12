@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5032,
+ "laeufe": 5033,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,44 +875,6 @@
    1797061971.122118
   ],
   "stunde": [
-   {
-    "dauer": 60.23013210296631,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "Fd2UyMoRrP4McB2f5SUHuhC1oHrMFrjoLi8iSE3Fpump",
-    "name": "Tuzki",
-    "sol": 85.00535916399998,
-    "spaet": false,
-    "symbol": "Tuzki",
-    "t": 1797058815.2755637
-   },
-   {
-    "dauer": 179.37049388885498,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "FD7ChRzyFhA1EtaK2Y4dxZk4hxCtpCfoZAamGwC1pump",
-    "name": "youkilledme",
-    "sol": 0.1123567389999992,
-    "spaet": false,
-    "symbol": "punch",
-    "t": 1797059045.7489846
-   },
-   {
-    "dauer": 151.64668440818787,
-    "ersteller_verkauft": false,
-    "kaeufer": 394,
-    "mint": "HJBswKmntPptMWQQdRGCmA16N8Z4GAXNw9BXWShQpump",
-    "name": "ANSEM",
-    "sol": 85.00536017399999,
-    "spaet": false,
-    "symbol": "ANSEM",
-    "t": 1797059084.2495608
-   },
-   {
-    "mint": "ECTPam2TNDDSvBBCCYnRXEmSPKGCGjkkaRRnWHjGpump",
-    "spaet": true,
-    "t": 1797059187.1838799
-   },
    {
     "mint": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump",
     "spaet": true,
@@ -1117,6 +1079,32 @@
     "mint": "G18qBmV3Z5agXiupxn4u5vsWcyYWg4dCjSj6kGeLpump",
     "spaet": true,
     "t": 1797062058.3853784
+   },
+   {
+    "mint": "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ",
+    "spaet": true,
+    "t": 1797062334.379263
+   },
+   {
+    "mint": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+    "spaet": true,
+    "t": 1797062436.4495883
+   },
+   {
+    "mint": "FrMGeAzZBqmJgYCsuN9iS6wScjcyZhFB2KPVo2k2pump",
+    "spaet": true,
+    "t": 1797062456.0970728
+   },
+   {
+    "dauer": 14.317407846450806,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "DWSBahjNik4H34sUcA1rkJNwoXNh8RBhMk8y1QXMpump",
+    "name": "Trumpmas",
+    "sol": 85.00535906900001,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1797062625.484139
    }
   ],
   "uebersicht": 1797060171.1962402
@@ -1172,8 +1160,8 @@
    "zeit": 1796990692.79819
   },
   "smt:BTC:ETH": {
-   "t": 1797037200000,
-   "zeit": 1797040949.294722
+   "t": 1797058800000,
+   "zeit": 1797062621.6149101
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797004800000,
