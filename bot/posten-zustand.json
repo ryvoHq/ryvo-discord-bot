@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5167,
+ "laeufe": 5168,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,17 +882,6 @@
    1797099732.367013
   ],
   "stunde": [
-   {
-    "dauer": 87.1849615573883,
-    "ersteller_verkauft": false,
-    "kaeufer": 590,
-    "mint": "6GPqQUCJ1gxEbkP9kG75pYkECTbBa29U5HVrcYaYEPAa",
-    "name": "pat",
-    "sol": 84.49337575999981,
-    "spaet": false,
-    "symbol": "pat",
-    "t": 1797096141.0590973
-   },
    {
     "mint": "FCcEsB6JuQKyb5QRQu7auZV7B96Du7APehLeBbjzpump",
     "spaet": true,
@@ -1262,6 +1251,22 @@
     "spaet": false,
     "symbol": "TA",
     "t": 1797099702.03485
+   },
+   {
+    "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
+    "spaet": true,
+    "t": 1797099748.5334375
+   },
+   {
+    "dauer": 110.6577250957489,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+    "name": "Gulp",
+    "sol": 85.76752488199982,
+    "spaet": false,
+    "symbol": "GULP",
+    "t": 1797099773.033582
    }
   ],
   "uebersicht": 1797097877.9267385
