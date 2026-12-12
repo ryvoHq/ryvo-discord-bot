@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5177,
+ "laeufe": 5178,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,44 +882,6 @@
    1797101831.747028
   ],
   "stunde": [
-   {
-    "mint": "3MvqxxmzQjLeRkq8HDcSc3LF6pP1r9ib1mky3jVEpump",
-    "spaet": true,
-    "t": 1797098973.281004
-   },
-   {
-    "dauer": 61.296468019485474,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "4ysWFFNM1X75i3JJuEtNBZ7u6sKfkTdx3Dg3ppVHpump",
-    "name": "goat coin",
-    "sol": 2.5974472420000003,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1797098976.0281405
-   },
-   {
-    "dauer": 278.60851192474365,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "BHkgEXMhCvad5RevuFPGzGLHxKMkwAF3YF2ZvEGfpump",
-    "name": "DECU",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DECU",
-    "t": 1797099120.1649249
-   },
-   {
-    "dauer": 244.7484269142151,
-    "ersteller_verkauft": false,
-    "kaeufer": 565,
-    "mint": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
-    "name": "One In A Krillion",
-    "sol": 83.49722337999988,
-    "spaet": false,
-    "symbol": "Krillion",
-    "t": 1797099137.1968367
-   },
    {
     "dauer": 270.5768585205078,
     "ersteller_verkauft": true,
@@ -1279,6 +1241,11 @@
     "spaet": false,
     "symbol": "Eagle",
     "t": 1797102467.53976
+   },
+   {
+    "mint": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+    "spaet": true,
+    "t": 1797102598.5656927
    }
   ],
   "uebersicht": 1797101532.2151153
