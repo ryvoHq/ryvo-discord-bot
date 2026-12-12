@@ -866,65 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4977,
+ "laeufe": 4978,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797043695.4232848,
    1797045240.482777,
    1797045840.2058187,
    1797046140.8751137
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DzzkPnsjgp83cEhWEU5K6nKisShtjpsvAiFVNxKCpump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1797043531.1728675
-   },
-   {
-    "dauer": 41.02792811393738,
-    "ersteller_verkauft": true,
-    "kaeufer": 329,
-    "mint": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump",
-    "name": "Trump Coin",
-    "sol": 85.00536001899991,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1797043631.4541461
-   },
-   {
-    "mint": "Fc3TfysfHMevWNF54Fchcq869D59dK7YkSy8xoEGpump",
-    "spaet": true,
-    "t": 1797043710.8853743
-   },
-   {
-    "dauer": 63.491288900375366,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "FzGJMUSNHQpdgTFGoYNfKzQmwKSyb13SYrxFF6vopump",
-    "name": "dogbaton",
-    "sol": 0.327023655,
-    "spaet": false,
-    "symbol": "dogbaton",
-    "t": 1797043716.437356
-   },
-   {
-    "dauer": 327.05142402648926,
-    "ersteller_verkauft": false,
-    "kaeufer": 149,
-    "mint": "BvZbD5pHzUXr5QXyrf8TnGAqxs8Uw8JeWTwYJYgo78zV",
-    "name": "Claudeligula",
-    "sol": 85.97357779600001,
-    "spaet": false,
-    "symbol": "CALYPSO",
-    "t": 1797043781.9637241
-   },
    {
     "dauer": 151.11564564704895,
     "ersteller_verkauft": true,
@@ -1172,6 +1122,37 @@
     "mint": "DudRFg7L37tNnJcpgKT1pJ1HJUk7LiKwdxdziJvKpump",
     "spaet": true,
     "t": 1797047000.047291
+   },
+   {
+    "mint": "7Lj32Mkr8NpQypAUYaUTN9vdytDCreqUwAkAeQc1pump",
+    "spaet": true,
+    "t": 1797047133.663618
+   },
+   {
+    "mint": "8yboTRt71npwAJ9RfFYfg2EV2dc8weEJqwWPkFD8pump",
+    "spaet": true,
+    "t": 1797047139.5675192
+   },
+   {
+    "mint": "VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump",
+    "spaet": true,
+    "t": 1797047205.9564466
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "gYBxZww5K5Sa3rGRoRTLeyKhsJPvHzoSv5bxdrPpump",
+    "name": "AOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AOF",
+    "t": 1797047292.178343
+   },
+   {
+    "mint": "EfxUHGWJWvVbVjtXMJZuEs1arz79VCfiSna4uQcFpump",
+    "spaet": true,
+    "t": 1797047388.9211254
    }
   ],
   "uebersicht": 1797044940.6316102
