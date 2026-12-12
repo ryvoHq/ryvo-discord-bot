@@ -872,32 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5078,
+ "laeufe": 5079,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "Bi8HpQRrnKMLwQbutsGApotELT3UUDgCvFL8WBCGpump",
-    "spaet": true,
-    "t": 1797071495.3061178
-   },
-   {
-    "mint": "8LeAcfQ7XqiUQSX3a53kyZMZYt2EQVyb3CCui7THpump",
-    "spaet": true,
-    "t": 1797071557.6542025
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "zZtpExZ1NjzsJuAYiLXsMr3jGgzuLsDY14BY2R1pump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1797071720.634922
-   },
    {
     "mint": "4u5756SHhFM4y8yhB1Ybq22QZ4UpjutLjVUbM55hpump",
     "spaet": true,
@@ -1102,9 +1081,47 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797074916.7400863
+   },
+   {
+    "dauer": 87.6642382144928,
+    "ersteller_verkauft": false,
+    "kaeufer": 73,
+    "mint": "5yqzCPQZ5uYSNxTN2FTGpxmBq6ZaZPqxQWQewQEJpump",
+    "name": "Heartbeat",
+    "sol": 85.00535918800003,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797075107.2281733
+   },
+   {
+    "dauer": 1.8498985767364502,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "FKLLR32SUEt1A2CiQizka35vd1c77n9rD481Z9SJpump",
+    "name": "quantkid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Quantkid",
+    "t": 1797075132.3836842
+   },
+   {
+    "mint": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+    "spaet": true,
+    "t": 1797075183.0797405
+   },
+   {
+    "dauer": 225.08835339546204,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "8QknRmVT3qdLfzcVg344Hxivmbz7tmSkXVY3Nscmpump",
+    "name": "La Misery",
+    "sol": 0.12788592300000007,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1797075203.000911
    }
   ],
-  "uebersicht": 1797071109.286697
+  "uebersicht": 1797075392.338145
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
