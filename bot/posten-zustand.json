@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5001,
+ "laeufe": 5002,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,54 +874,6 @@
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "mint": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump",
-    "spaet": true,
-    "t": 1797050197.5554862
-   },
-   {
-    "mint": "9vxjya1ahYEFyg7VwaMyRHKLrxeaqdC7u1n9KZBLpump",
-    "spaet": true,
-    "t": 1797050349.1335647
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4NkMPqFdaEZdXBcXUxrH8zSgVf15faneAjbYtwxSpump",
-    "name": "Quantum Doge",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QOGE",
-    "t": 1797050353.9524472
-   },
-   {
-    "dauer": 99.52827310562134,
-    "ersteller_verkauft": false,
-    "kaeufer": 288,
-    "mint": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
-    "name": "Claude's Coop",
-    "sol": 82.95949310299991,
-    "spaet": false,
-    "symbol": "COOP",
-    "t": 1797050405.2354937
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump",
-    "name": "Trumpmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1797050458.8453124
-   },
-   {
-    "mint": "2sGrZzpchwLda8VwcgN65cEz648KYyc5b6VyGMXJpump",
-    "spaet": true,
-    "t": 1797050475.0512087
-   },
    {
     "mint": "BbRjamow7UCL9ZqWYGsyEqgGD7NcQHvDwGFMNx9MupQ3",
     "spaet": true,
@@ -1151,6 +1103,38 @@
     "mint": "Gv1DxLU2wgAQb7sfQTxxdJ2s7KUuHj849anXK1vLpump",
     "spaet": true,
     "t": 1797053737.3639207
+   },
+   {
+    "dauer": 249.33456897735596,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "2DDmo14MByenYDH1BYDnWxsUyA2pNsxf82GB6gsbpump",
+    "name": "Porsche",
+    "sol": 0.1589213269999995,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797053795.4092681
+   },
+   {
+    "mint": "7fTSn8PEeaees4NXaeXueHo1StqqtDm7Dmz8PyACpump",
+    "spaet": true,
+    "t": 1797053883.705447
+   },
+   {
+    "dauer": 412.99829936027527,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "GNvsW6XVVj5KhMSqpB7UqEyfkHuhRUPfvKSp2FNTpump",
+    "name": "MEOWHEM",
+    "sol": 0.06215625599999994,
+    "spaet": false,
+    "symbol": "$MEOWHEM",
+    "t": 1797054049.1168149
+   },
+   {
+    "mint": "Fj1vtRkY3XQ2v6emxwcHUHS52uSEUxi3CZwpryqLhbwp",
+    "spaet": true,
+    "t": 1797054051.9049747
    }
   ],
   "uebersicht": 1797052252.1225038
