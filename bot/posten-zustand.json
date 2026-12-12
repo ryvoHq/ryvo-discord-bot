@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5175,
+ "laeufe": 5176,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,28 +882,6 @@
    1797101831.747028
   ],
   "stunde": [
-   {
-    "dauer": 117.92995357513428,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "7jgEm6wEydt5pvhJBCSXWrRfbsMYcSRZL7hKFbJrpump",
-    "name": "SYNAPSE NEURAL NETWORK",
-    "sol": 0.2856403319999999,
-    "spaet": false,
-    "symbol": "SNN",
-    "t": 1797098375.506635
-   },
-   {
-    "dauer": 423.57360792160034,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "8p4sP8sEwW8pNAriHG3breq55v46DUr1B6tCfyvgpump",
-    "name": "SATINU",
-    "sol": 0.05390932700000073,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1797098572.9375758
-   },
    {
     "mint": "VEbwWCSV4wYYWE1CAdpa3dLbSxrAoP1ukMXVSCQpump",
     "spaet": true,
@@ -1258,6 +1236,22 @@
     "spaet": false,
     "symbol": "MOUTH ",
     "t": 1797101828.917534
+   },
+   {
+    "mint": "CLGNZkt8j9wL2yzjQcHoUP6abMQSimTnDLyDzVsNpump",
+    "spaet": true,
+    "t": 1797101939.350641
+   },
+   {
+    "dauer": 216.16023635864258,
+    "ersteller_verkauft": false,
+    "kaeufer": 761,
+    "mint": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+    "name": "Volumeball",
+    "sol": 74.18270391699961,
+    "spaet": false,
+    "symbol": "BALL",
+    "t": 1797102106.2124221
    }
   ],
   "uebersicht": 1797101532.2151153
