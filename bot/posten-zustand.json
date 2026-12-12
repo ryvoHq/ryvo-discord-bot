@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5017,
+ "laeufe": 5018,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,33 +876,6 @@
    1797058326.4697475
   ],
   "stunde": [
-   {
-    "dauer": 196.75591325759888,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "5dzFoBT2Cq4iHemFjheFHGEjruFKNDQnCoYL13q7pump",
-    "name": "RICH RIC",
-    "sol": 0.25105109499999995,
-    "spaet": false,
-    "symbol": "RRIC",
-    "t": 1797054785.0460732
-   },
-   {
-    "dauer": 110.06566143035889,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "9e44vLfxV9jTN5wgoNEq8LqXXL7xw1hwttDKBLCHpump",
-    "name": "niggercow",
-    "sol": 1.738468453000003,
-    "spaet": false,
-    "symbol": " ",
-    "t": 1797054927.2320898
-   },
-   {
-    "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-    "spaet": true,
-    "t": 1797054964.9003143
-   },
    {
     "mint": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
     "spaet": true,
@@ -1172,6 +1145,33 @@
     "spaet": false,
     "symbol": "SHLONG",
     "t": 1797058323.9119434
+   },
+   {
+    "mint": "Hhyyw6WLsDPzxfSVohAW7TL88p7DJCv75eU2Bb8hBVxg",
+    "spaet": true,
+    "t": 1797058499.844441
+   },
+   {
+    "dauer": 703.64133644104,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "5BvwxNxQdySoSUy7SNvsavitZ4cxWCAV1GKP5bMapump",
+    "name": "X Strategy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XSTR",
+    "t": 1797058542.5445757
+   },
+   {
+    "dauer": 499.8758397102356,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "AEidVyiPxJUgf5nt43ysrvPrXwVs23MoqHSKMuLNpump",
+    "name": "Snowfall Inu",
+    "sol": 0.357935131,
+    "spaet": false,
+    "symbol": "SINU",
+    "t": 1797058619.062061
    }
   ],
   "uebersicht": 1797055888.812053
