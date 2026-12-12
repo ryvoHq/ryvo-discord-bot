@@ -872,37 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5215,
+ "laeufe": 5216,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797109762.7867167,
    1797110662.8587022,
    1797111904.9574335,
    1797113104.251306
   ],
   "stunde": [
-   {
-    "dauer": 450.45289373397827,
-    "ersteller_verkauft": true,
-    "kaeufer": 207,
-    "mint": "GAExqQLKapFjoSY5WEYePB1SxdfeA9BHEfDtyY5wpump",
-    "name": "The Gates Paradox",
-    "sol": 85.0053593550001,
-    "spaet": false,
-    "symbol": "DevilGates",
-    "t": 1797109569.027214
-   },
-   {
-    "mint": "995XeudrYi45mgA2P7RCip3k472PCWti9LkiF1EYpump",
-    "spaet": true,
-    "t": 1797109576.9873195
-   },
-   {
-    "mint": "v3YACPtDpvUW5jn523kV7pdmmiN7RAFECk34ji4pump",
-    "spaet": true,
-    "t": 1797109737.3380387
-   },
    {
     "dauer": 445.3406562805176,
     "ersteller_verkauft": false,
@@ -1271,9 +1249,31 @@
     "spaet": false,
     "symbol": "DOG",
     "t": 1797113036.6951122
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J8QjNPuTWk7JQvzauVg3eWEcUegLoakVLtb91SGCxRJX",
+    "name": "Heartbeat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797113235.3867712
+   },
+   {
+    "dauer": 158.0457146167755,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "31MsjChbdAqg5NbE6gnkzNH6EadLxJ63MLQNsg9Dpump",
+    "name": "snowraindeer",
+    "sol": 0.1867307180000003,
+    "spaet": false,
+    "symbol": "Raindeer",
+    "t": 1797113264.2080467
    }
   ],
-  "uebersicht": 1797109762.7867167
+  "uebersicht": 1797113404.1400506
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
