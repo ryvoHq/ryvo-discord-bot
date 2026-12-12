@@ -866,48 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4939,
+ "laeufe": 4940,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797033933.354338,
    1797034833.3857317,
-   1797036382.6860332
+   1797036382.6860332,
+   1797036982.6858556
   ],
   "stunde": [
-   {
-    "dauer": 318.84590888023376,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "7Za5YrwCYEC7g5Tbmca7JLC431x3DXGw67uWogz6pump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.2225765909999967,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797033115.4340353
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump",
-    "name": "Satoshi Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SATCAT",
-    "t": 1797033244.9006073
-   },
-   {
-    "dauer": 595.4531564712524,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "27c1E1yTvkRvALGy8ARwpkFRXr1MvX1Sik8Lq1Zbpump",
-    "name": "The Moon is Fake",
-    "sol": 0.21362702299999964,
-    "spaet": false,
-    "symbol": "$FAKEMOON",
-    "t": 1797033257.3931792
-   },
    {
     "dauer": 135.35308074951172,
     "ersteller_verkauft": false,
@@ -1284,6 +1252,39 @@
     "spaet": false,
     "symbol": "GPT6.3",
     "t": 1797036652.2741227
+   },
+   {
+    "dauer": 1186.3368968963623,
+    "ersteller_verkauft": false,
+    "kaeufer": 911,
+    "mint": "HFGT2vD8gCPGb8Xj6BPoUgTfdPwoXMFsDo2hjAUFpump",
+    "name": "Showhands",
+    "sol": 83.46768084699951,
+    "spaet": false,
+    "symbol": "HANDS",
+    "t": 1797036757.844739
+   },
+   {
+    "dauer": 107.21709513664246,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "99cuvp14qsc4XtzbgXRcKCzbyMEUL6Y9TEYGqgmNpump",
+    "name": "Feral Specter",
+    "sol": 0.3167843490000001,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1797036924.035459
+   },
+   {
+    "dauer": 84.23174834251404,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CnqocpfRGUn1HD3qHcCY7b34FHSpPaUvDFFYt9bqpump",
+    "name": "LMAO",
+    "sol": 2.5572360529999996,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797036966.3188682
    }
   ],
   "uebersicht": 1797033633.6580365
