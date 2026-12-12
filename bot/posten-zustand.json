@@ -866,48 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5007,
+ "laeufe": 5008,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797052252.1225038,
    1797054389.0400496,
    1797055588.696124
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "u1FT3Xb1za5LWBYErmoZebW8VZmGRADwMJDoLmQpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797052095.191196
-   },
-   {
-    "dauer": 270.7178144454956,
-    "ersteller_verkauft": true,
-    "kaeufer": 498,
-    "mint": "EDAgLKBAjwA7A3Kw1kxzFRfYNKohPc9tt5MtuPMZx9JD",
-    "name": "cyberpocalypse",
-    "sol": 88.38417807799985,
-    "spaet": false,
-    "symbol": "Cyber",
-    "t": 1797052159.8424911
-   },
-   {
-    "dauer": 173.8659632205963,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "8UyXxSVQPyjTNdsuuT1BTwMxocvutMod95SkJvvupump",
-    "name": "Zaaaaaaaa",
-    "sol": 0.1209342130000002,
-    "spaet": false,
-    "symbol": "Zaza",
-    "t": 1797052224.90918
-   },
    {
     "dauer": 53.615283250808716,
     "ersteller_verkauft": false,
@@ -1153,9 +1119,36 @@
     "spaet": false,
     "symbol": "stranger",
     "t": 1797055459.4152896
+   },
+   {
+    "dauer": 274.151264667511,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2Xex5zqFSEyonyxZCC8BUinqLDYRB23c7GvV3yQapump",
+    "name": "Mom Ma Mumma",
+    "sol": 0.07756581299999983,
+    "spaet": false,
+    "symbol": "MMM",
+    "t": 1797055607.759374
+   },
+   {
+    "dauer": 289.5178244113922,
+    "ersteller_verkauft": false,
+    "kaeufer": 92,
+    "mint": "6d4TE3AV63PSELdJS85AYn9RnAQXn4TY9vLBoAwrpump",
+    "name": "MOMMALIEN",
+    "sol": 85.00535931599995,
+    "spaet": false,
+    "symbol": "MOMMALIEN",
+    "t": 1797055630.6284158
+   },
+   {
+    "mint": "B517aUwheGbp5adYFgztZPnoexnf9MVE9DVFdsQ1pump",
+    "spaet": true,
+    "t": 1797055795.0164692
    }
   ],
-  "uebersicht": 1797052252.1225038
+  "uebersicht": 1797055888.812053
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
