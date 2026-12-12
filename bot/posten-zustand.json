@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4933,
+ "laeufe": 4934,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,28 +876,6 @@
    1797034833.3857317
   ],
   "stunde": [
-   {
-    "dauer": 197.12864995002747,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "4MQHQs5X9znYjnS6Bt9LNG3R2b53zpw5Ernq5ydGpump",
-    "name": "MoonGoat",
-    "sol": 0.22059694000000007,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1797031291.7615652
-   },
-   {
-    "dauer": 1035.9640605449677,
-    "ersteller_verkauft": true,
-    "kaeufer": 258,
-    "mint": "EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump",
-    "name": "The Gates Paradox",
-    "sol": 84.99898027199987,
-    "spaet": false,
-    "symbol": "DevilGates",
-    "t": 1797031541.5555198
-   },
    {
     "mint": "HhQgfMyYbE5NBSPyzbUqY9PTkRiPtamfJD5fe3vSpump",
     "spaet": true,
@@ -1192,6 +1170,44 @@
     "spaet": false,
     "symbol": "Qsafe",
     "t": 1797034793.341513
+   },
+   {
+    "dauer": 4.960357666015625,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8kH2U1ja3HQzw9F7mjii6N368gcxw6rQhaHYxfzPpump",
+    "name": "OFFICIAL SHAWTY ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SHAWTY ",
+    "t": 1797034903.4092932
+   },
+   {
+    "mint": "6aHtxb6s6Rbq8H7MDPNbKhQ1LXPpnz5ikGmjnpdcvMFG",
+    "spaet": true,
+    "t": 1797034934.3571346
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "QfKujhcKT78W2uBFnw9ZFpqngsBj8qPAXYyikAHpump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797034943.9645457
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "LWffePA1YAysAPc7Zo9QwHWhL99e3XvLZvDq3DSpump",
+    "name": "WBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WBR",
+    "t": 1797035127.7453487
    }
   ],
   "uebersicht": 1797033633.6580365
