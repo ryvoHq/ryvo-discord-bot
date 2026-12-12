@@ -872,20 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5210,
+ "laeufe": 5211,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797109462.417515,
    1797109762.7867167,
-   1797110662.8587022
+   1797110662.8587022,
+   1797111904.9574335
   ],
   "stunde": [
-   {
-    "mint": "412MBxKC8WacvJq4mdupWKPmSTD5MTXtGm1xvigipump",
-    "spaet": true,
-    "t": 1797108146.3522837
-   },
    {
     "mint": "GmocLQGWVKRhFQVo4NMQrr7tsF8zKgB2q4q9pNYCpump",
     "spaet": true,
@@ -1126,6 +1122,55 @@
     "spaet": false,
     "symbol": "Cheeks",
     "t": 1797111571.4309273
+   },
+   {
+    "dauer": 291.140141248703,
+    "ersteller_verkauft": true,
+    "kaeufer": 536,
+    "mint": "59VWnsMcHaYSzryMti4yWfCCVyRPZktRHGWCJWkjpump",
+    "name": "2027",
+    "sol": 66.22833114699996,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1797111672.172007
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GQFkBgkBVhyVCTnDmj68uPCa7kor1A14KCc4hqgqpump",
+    "name": "Anti Sni Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ANS",
+    "t": 1797111674.7613986
+   },
+   {
+    "dauer": 28.56430959701538,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "HkKQGZrLdPYdiBEBYuWve4xaZHMZpXEVfnQBShRxpump",
+    "name": "2027",
+    "sol": 58.167639324999975,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1797111757.0753644
+   },
+   {
+    "dauer": 601.1040780544281,
+    "ersteller_verkauft": true,
+    "kaeufer": 594,
+    "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+    "name": "Concentric",
+    "sol": 74.811478953,
+    "spaet": false,
+    "symbol": "CONCENTRIC",
+    "t": 1797111816.8628275
+   },
+   {
+    "mint": "45ZH7N92qh9jvGisS1Af2TbajYotQBJtgKaWyYz9pump",
+    "spaet": true,
+    "t": 1797111872.5911934
    }
   ],
   "uebersicht": 1797109762.7867167
