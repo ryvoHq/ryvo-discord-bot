@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4979,
+ "laeufe": 4980,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,11 +876,6 @@
    1797047710.5424647
   ],
   "stunde": [
-   {
-    "mint": "HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump",
-    "spaet": true,
-    "t": 1797044241.8170161
-   },
    {
     "dauer": 191.74236869812012,
     "ersteller_verkauft": false,
@@ -1148,6 +1143,43 @@
     "mint": "ArhhddCggGZ4a1WxxLSvxpuQ4eoiTzpxhej3rArZpump",
     "spaet": true,
     "t": 1797047641.0072267
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ZHS478TuWUPYsjYg3mdSW25pjkPYaxkj6wVio9zpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797047719.900348
+   },
+   {
+    "mint": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump",
+    "spaet": true,
+    "t": 1797047818.411926
+   },
+   {
+    "mint": "EESsiGjw7hgA6GNvjssLm7qncVu2r3EY1KZajBPvpump",
+    "spaet": true,
+    "t": 1797047842.6227458
+   },
+   {
+    "mint": "P9EaMtLxm3dG62tcFGuoyJ47qD593PTs2FUNgeXpump",
+    "spaet": true,
+    "t": 1797047843.6196272
+   },
+   {
+    "dauer": 151.21002316474915,
+    "ersteller_verkauft": false,
+    "kaeufer": 82,
+    "mint": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+    "name": "BALLBIRB",
+    "sol": 85.05474199300002,
+    "spaet": false,
+    "symbol": "BALLBIRB",
+    "t": 1797047970.646702
    }
   ],
   "uebersicht": 1797044940.6316102
