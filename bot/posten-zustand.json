@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5153,
+ "laeufe": 5154,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797095434.92711
   ],
   "stunde": [
-   {
-    "dauer": 202.80323886871338,
-    "ersteller_verkauft": false,
-    "kaeufer": 63,
-    "mint": "Box3zFEFEqaTD1e8aPxS54HWWVxNFL7N1LfYg3cnpump",
-    "name": "ASTRA",
-    "sol": 85.00535915399999,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797092317.510868
-   },
-   {
-    "dauer": 798.0257668495178,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "Dgn7TWKJyNHKEyUwPyFCp6URxwx8mo69VJTCN1J8xAep",
-    "name": "Universal",
-    "sol": 0.07872942800000002,
-    "spaet": false,
-    "symbol": "UNIVERSA",
-    "t": 1797092318.3762116
-   },
-   {
-    "mint": "Hd8dCw3PMhxgY5wK55MVuuwcVP7cU4oDYKB95fYepump",
-    "spaet": true,
-    "t": 1797092422.0998096
-   },
    {
     "dauer": 1164.5315170288086,
     "ersteller_verkauft": false,
@@ -1280,6 +1253,11 @@
     "spaet": false,
     "symbol": "KET",
     "t": 1797095688.172066
+   },
+   {
+    "mint": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump",
+    "spaet": true,
+    "t": 1797096033.9421449
    }
   ],
   "uebersicht": 1797094235.0810025
