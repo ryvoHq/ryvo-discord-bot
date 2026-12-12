@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5010,
+ "laeufe": 5011,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,27 +874,6 @@
    1797055588.696124
   ],
   "stunde": [
-   {
-    "dauer": 147.00331020355225,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "8euYyJYQqp3sPPuHUzgdXLpbsHGt3omvwpQvSixipump",
-    "name": "Porsche",
-    "sol": 0.40493015099999957,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797052740.7223392
-   },
-   {
-    "mint": "29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump",
-    "spaet": true,
-    "t": 1797052791.3531146
-   },
-   {
-    "mint": "7d2aLMSN7GfbVmbgUNAFsZKwzV7UTFbrYhh2FsLcpump",
-    "spaet": true,
-    "t": 1797052901.536723
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1146,6 +1125,44 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1797056182.7422595
+   },
+   {
+    "dauer": 142.83343648910522,
+    "ersteller_verkauft": false,
+    "kaeufer": 63,
+    "mint": "8jsAKvPZCmC9syF5FEVg7udyNBdh9yMrQvuT5MSDpump",
+    "name": "The Bitcoin Bull",
+    "sol": 85.00535914700006,
+    "spaet": false,
+    "symbol": "ADAM",
+    "t": 1797056388.8497186
+   },
+   {
+    "mint": "CCDqhC2cP347knBjf4Vg1n7JWGDJ6bUhd9ZDHWxUpump",
+    "spaet": true,
+    "t": 1797056394.1833239
+   },
+   {
+    "dauer": 23.79400944709778,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EccwA6fGbe5u2r1fCDd7KTzArKkHHxnmb2nDUBbpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1797056442.5260324
+   },
+   {
+    "dauer": 1.5763754844665527,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "ERakih7EzyCY8C2cMDYjACUqMppJnYZKG4nuMiNapump",
+    "name": "$ROACH",
+    "sol": 85.005359064,
+    "spaet": false,
+    "symbol": "RCH",
+    "t": 1797056462.3246539
    }
   ],
   "uebersicht": 1797055888.812053
