@@ -866,40 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5012,
+ "laeufe": 5013,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797054389.0400496,
-   1797055588.696124
+   1797055588.696124,
+   1797057126.9467614
   ],
   "stunde": [
-   {
-    "mint": "2dEotGXKGuzwV1UNNwGA3SbNoeoCYQDvKoCXdLsdpump",
-    "spaet": true,
-    "t": 1797053330.1611478
-   },
-   {
-    "dauer": 69.2472140789032,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CkriPxmcKhVH8TkiTnystKUn3x4TCmtjzWLcnfGPsN7h",
-    "name": "Pixel Frog",
-    "sol": 0.39422927200000024,
-    "spaet": false,
-    "symbol": "FROG",
-    "t": 1797053335.7177923
-   },
-   {
-    "mint": "CwHEtcYpVCUGhHUnZuo78DAJpUsmAJrAstEQAjkfpump",
-    "spaet": true,
-    "t": 1797053386.0254533
-   },
-   {
-    "mint": "4frbJTzHBDg5ymRGcVnKRi9ecAW2ePkfmf63jdRTpump",
-    "spaet": true,
-    "t": 1797053435.3290038
-   },
    {
     "mint": "8TbYutErp31YUXaC4GSWQj8CVE9E489rUFGsiMrupump",
     "spaet": true,
@@ -1146,6 +1121,44 @@
     "mint": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
     "spaet": true,
     "t": 1797056810.578561
+   },
+   {
+    "dauer": 153.01973485946655,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5vC2Q9j9SUEGQ3AfbQ3GrWnXGDtaJa4WMvWahxrcpump",
+    "name": "cockTail",
+    "sol": 0.1390809939999993,
+    "spaet": false,
+    "symbol": "$CT",
+    "t": 1797056931.6515474
+   },
+   {
+    "mint": "AfvLusHU8ZwmahmKfciWRwouynXazQBEfFWvwDPgpump",
+    "spaet": true,
+    "t": 1797056983.7507205
+   },
+   {
+    "dauer": 54.68108892440796,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "2PfEWqukvjHaafurknSQJWMzi2Nq52RVxwEnx5hqpump",
+    "name": "Thiccest token on mayhem",
+    "sol": 1.951035553,
+    "spaet": false,
+    "symbol": "THICC",
+    "t": 1797057036.865867
+   },
+   {
+    "dauer": 245.38624811172485,
+    "ersteller_verkauft": true,
+    "kaeufer": 547,
+    "mint": "4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV",
+    "name": "Gravity",
+    "sol": 85.00536061599986,
+    "spaet": false,
+    "symbol": "GRAVITY",
+    "t": 1797057063.8865526
    }
   ],
   "uebersicht": 1797055888.812053
