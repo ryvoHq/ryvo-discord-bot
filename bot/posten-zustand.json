@@ -872,93 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5055,
+ "laeufe": 5056,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797065314.730366,
    1797067160.8873718,
    1797067761.3999794
   ],
   "stunde": [
-   {
-    "dauer": 605.6402719020844,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "EfyjEJdUZNDi2aueTyhh6q9oii3QweZ4zr68wfoepump",
-    "name": "SKYHIGH",
-    "sol": 0.06873050500000007,
-    "spaet": false,
-    "symbol": "HIGH",
-    "t": 1797065123.5995991
-   },
-   {
-    "dauer": 1583.0758266448975,
-    "ersteller_verkauft": true,
-    "kaeufer": 505,
-    "mint": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
-    "name": "Talking Ezra",
-    "sol": 85.77939498399982,
-    "spaet": false,
-    "symbol": "ezra",
-    "t": 1797065153.8902965
-   },
-   {
-    "mint": "4dJMYvAe2CcMFm79fa2TyMbCJSvw2PmHUNR1Ecbppump",
-    "spaet": true,
-    "t": 1797065265.5212743
-   },
-   {
-    "mint": "9atK2qjEzT2HsmA5iPEuPUwFJiw3UAGbAYkF4VNRpump",
-    "spaet": true,
-    "t": 1797065274.6744268
-   },
-   {
-    "dauer": 552.8637149333954,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "7pRkUHbC75x4WRpMsB922oQKeJL99918ByK9Ubnopump",
-    "name": "sell fast",
-    "sol": 0.167296841,
-    "spaet": false,
-    "symbol": "The call",
-    "t": 1797065276.118402
-   },
-   {
-    "mint": "6U2baNB65wEpJzM7AAPfW1PzsbV4z3ED2BvvSf7qpump",
-    "spaet": true,
-    "t": 1797065279.7331214
-   },
-   {
-    "mint": "H6WvgVUbDEs6UuVJiB2bRu8hXd2TpWFaxKV7vuhapump",
-    "spaet": true,
-    "t": 1797065283.1987262
-   },
-   {
-    "mint": "EQ1eec1AzvwyLcoCwFfPi1odzw9bAZRYujvMWhX8pump",
-    "spaet": true,
-    "t": 1797065290.462612
-   },
-   {
-    "mint": "C4PzQpuhF29XUnQoy73KhAQzf2DT1R29ogF5WqZVpump",
-    "spaet": true,
-    "t": 1797065295.9882083
-   },
-   {
-    "mint": "4mWAsfqiN4NHET2wHcVAS1Jrw5RbXbzxqRioq9Tspump",
-    "spaet": true,
-    "t": 1797065301.7947166
-   },
-   {
-    "mint": "EPKT8n5DLdenbztyhkW2q9oAsrYmkH56do8VMA5zpump",
-    "spaet": true,
-    "t": 1797065306.549417
-   },
-   {
-    "mint": "5Fs2kXFrjSKy4t8ryQvBrquzBxKkQTYCiY1Bvtm1pump",
-    "spaet": true,
-    "t": 1797065313.6303127
-   },
    {
     "mint": "3bcLsMeE2AyNWGyc8B2JQPL3f744dfWaqXXuf9xrpump",
     "spaet": true,
@@ -1278,6 +1199,22 @@
     "mint": "E217ecQctyUF6ANVVCuCd93wmS1JjpBxSJfX3TEhpump",
     "spaet": true,
     "t": 1797068666.3395295
+   },
+   {
+    "dauer": 117.01998662948608,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2KUadqBpkaVuC5sn8BC37Ltj1RCF68N2Ev2d88Kbpump",
+    "name": "ULTRAPAID",
+    "sol": 0.366099002,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797068773.5287387
+   },
+   {
+    "mint": "5RveYEUmKTfTBx7pNh3KsUzGGUeGgfrdY25FAhFSpump",
+    "spaet": true,
+    "t": 1797068935.2309535
    }
   ],
   "uebersicht": 1797067461.0221334
