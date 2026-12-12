@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5118,
+ "laeufe": 5119,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,28 +882,6 @@
    1797086309.3508122
   ],
   "stunde": [
-   {
-    "dauer": 241.02600836753845,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "HiWRoSrwbJ9pmYkXZvhugmmbxgWMdQVz5aUyWZCmpump",
-    "name": "Mr.Fossil",
-    "sol": 0.16723782100000012,
-    "spaet": false,
-    "symbol": "🔥",
-    "t": 1797082875.4906747
-   },
-   {
-    "dauer": 2.1167221069335938,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2rUF8uCv7y6HsUjJVgRXdV6WQCe2Yiw1ZTVN1SXQpump",
-    "name": "official kimchi coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "kimchi",
-    "t": 1797082928.9346902
-   },
    {
     "dauer": 387.91662526130676,
     "ersteller_verkauft": true,
@@ -1125,6 +1103,11 @@
     "spaet": false,
     "symbol": "monke",
     "t": 1797086278.103684
+   },
+   {
+    "mint": "MfwEC5v5FiYEs61e1wrnNFNF6nGQhgr2fUXUXCRpump",
+    "spaet": true,
+    "t": 1797086570.3994827
    }
   ],
   "uebersicht": 1797086309.3508122
