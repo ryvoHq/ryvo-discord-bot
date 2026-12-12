@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5203,
+ "laeufe": 5204,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,33 +881,6 @@
    1797109762.7867167
   ],
   "stunde": [
-   {
-    "dauer": 172.81958436965942,
-    "ersteller_verkauft": false,
-    "kaeufer": 528,
-    "mint": "8c4MwHsHw9YG51osAVAUFRdDxHW2zrWoyWqjj7wWpump",
-    "name": "Jarvis, end that shit",
-    "sol": 84.90758278699967,
-    "spaet": false,
-    "symbol": "JARVIS",
-    "t": 1797106200.335728
-   },
-   {
-    "dauer": 43.37435746192932,
-    "ersteller_verkauft": true,
-    "kaeufer": 221,
-    "mint": "HmmBo9HMprtSFGE9ZuUuMPLDtRt9wuasd3Zy8khEpump",
-    "name": "All Inu",
-    "sol": 85.00535971099997,
-    "spaet": false,
-    "symbol": "AI",
-    "t": 1797106263.9471798
-   },
-   {
-    "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
-    "spaet": true,
-    "t": 1797106434.1948092
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1211,6 +1184,22 @@
     "mint": "v3YACPtDpvUW5jn523kV7pdmmiN7RAFECk34ji4pump",
     "spaet": true,
     "t": 1797109737.3380387
+   },
+   {
+    "dauer": 445.3406562805176,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Do2rQ2Hca6eSAD2RGakxALy66dNHTCYmyU1n8zr1pump",
+    "name": "Patryk",
+    "sol": 0.15725260300000005,
+    "spaet": false,
+    "symbol": "PRYK",
+    "t": 1797109969.3347065
+   },
+   {
+    "mint": "3YpC2otuEiz6HZPdomRmhWHqffo827aiqeikvCiwpump",
+    "spaet": true,
+    "t": 1797109975.4602299
    }
   ],
   "uebersicht": 1797109762.7867167
