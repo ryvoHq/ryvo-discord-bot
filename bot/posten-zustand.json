@@ -866,20 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4956,
+ "laeufe": 4957,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797037882.8015733,
    1797039749.3199604,
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "mint": "9r2YovWkNJJcQDXb89TYnmdYSa6p6mybfePnq9yMpump",
-    "spaet": true,
-    "t": 1797037975.1137316
-   },
    {
     "dauer": 158.4218442440033,
     "ersteller_verkauft": false,
@@ -1328,6 +1322,72 @@
     "spaet": false,
     "symbol": "uinhim",
     "t": 1797041278.8824697
+   },
+   {
+    "dauer": 1.8403551578521729,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3h1JPUwSQQVGFXnYGF42qvwgydtJb378VnomfZMKpump",
+    "name": "I STAND WITH ELON",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1797041311.4740775
+   },
+   {
+    "dauer": 157.012145280838,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "EVDyxVPmxK2of8miXLUQx2yzM7ChChxWsJ4JgkcDpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 0.09189515899999987,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1797041326.5391839
+   },
+   {
+    "dauer": 15.342018604278564,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+    "name": "America’s Warrior",
+    "sol": 85.00535938900003,
+    "spaet": false,
+    "symbol": "WARRIOR",
+    "t": 1797041490.8717794
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5pCZuVsktMPBMDpMao3hKbCJGhmBq6fkChgfnb1cpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797041530.6768322
+   },
+   {
+    "dauer": 191.46495652198792,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "4xZe4Dcv4vgAmNmZreah7VGdJpxU23cqkNmwnrrJpump",
+    "name": "claude the alligator",
+    "sol": 1.7282328769999988,
+    "spaet": false,
+    "symbol": "claude",
+    "t": 1797041532.298342
+   },
+   {
+    "dauer": 1.6354222297668457,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
+    "name": "America’s Warrior",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WARRIOR",
+    "t": 1797041534.4770114
    }
   ],
   "uebersicht": 1797040951.5606923
