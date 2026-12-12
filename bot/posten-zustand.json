@@ -872,27 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5074,
+ "laeufe": 5075,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "M7eYmXkdz9mMm5ehoH8xsZPbKdQnLySHU9hfsYppump",
-    "spaet": true,
-    "t": 1797070668.1445575
-   },
-   {
-    "dauer": 195.76669907569885,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "5SCUTTsANCTkAZCZhJwaqV9TAjnKv1UVYWtdjXB3pump",
-    "name": "Out Trending Coin",
-    "sol": 0.14795619900000018,
-    "spaet": false,
-    "symbol": "OTC",
-    "t": 1797070784.989781
-   },
    {
     "mint": "FeLzYyc2fV66XrGD8t6SUxF7XdsWefZZQWLF653Spump",
     "spaet": true,
@@ -1063,6 +1047,17 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1797073975.645672
+   },
+   {
+    "dauer": 129.8076856136322,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "9UVgTcLFqF5mLbc1uqZHAwjqrDLE38z45K9pPNPPpump",
+    "name": "home alone",
+    "sol": 0.08458711700000097,
+    "spaet": false,
+    "symbol": "hac",
+    "t": 1797074428.9057496
    }
   ],
   "uebersicht": 1797071109.286697
