@@ -872,33 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5088,
+ "laeufe": 5089,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 129.8076856136322,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "9UVgTcLFqF5mLbc1uqZHAwjqrDLE38z45K9pPNPPpump",
-    "name": "home alone",
-    "sol": 0.08458711700000097,
-    "spaet": false,
-    "symbol": "hac",
-    "t": 1797074428.9057496
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4ZUExteXuWSDQihoYmiiVQVHWcQhrHn8acLc2LGqpump",
-    "name": "How is that possible?",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WTF?",
-    "t": 1797074492.415012
-   },
    {
     "dauer": 2.3429598808288574,
     "ersteller_verkauft": false,
@@ -1280,6 +1258,39 @@
     "mint": "DBwoFN5GRNUxf3YDoA3GBCvrSH4cX4MCSVSVGY13pump",
     "spaet": true,
     "t": 1797077542.3270297
+   },
+   {
+    "dauer": 105.20266485214233,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "5Wuo1FoXzDR1sX352Yqjfo3zNvxEZZEuLL6K84Qkpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797077977.2146013
+   },
+   {
+    "dauer": 116.6204240322113,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "9DYyWZy4BZAv3nvCu7xK8LuquUdYpEwhy9pEFpdgpump",
+    "name": "Lilpump",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LILPUMP",
+    "t": 1797078062.9356568
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A3EcEiT791GHVedd37LNJA9iGzT5Mdx8MC9snuKUpump",
+    "name": "호수",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "READ",
+    "t": 1797078090.1710544
    }
   ],
   "uebersicht": 1797075392.338145
