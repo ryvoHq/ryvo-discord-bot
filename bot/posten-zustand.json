@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4960,
+ "laeufe": 4961,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,27 +874,6 @@
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 99.10682225227356,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "AxEEHQYJbhdeAzBVr3c19Xi6164VN4v5SECSypBbpump",
-    "name": "Porsche",
-    "sol": 0.6319548739999997,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797038897.6841972
-   },
-   {
-    "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump",
-    "spaet": true,
-    "t": 1797039100.0230289
-   },
-   {
-    "mint": "H2bcKrcFSeFFvD9zqQ34dNxYjbU7XwHKXezc2YU7pump",
-    "spaet": true,
-    "t": 1797039188.9857583
-   },
    {
     "dauer": 129.97430062294006,
     "ersteller_verkauft": false,
@@ -1421,6 +1400,17 @@
     "spaet": false,
     "symbol": "DOOMPAUSE",
     "t": 1797042466.2260728
+   },
+   {
+    "dauer": 166.45261645317078,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BQ39bRzewnHGderYPKFE9cwAHV7Gdw8Rb9HANEXYpump",
+    "name": "LONG LIVE PUNCH",
+    "sol": 0.3587677169999993,
+    "spaet": false,
+    "symbol": "LLPUNCH",
+    "t": 1797042780.1481652
    }
   ],
   "uebersicht": 1797040951.5606923
