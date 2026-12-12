@@ -866,46 +866,13 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4966,
+ "laeufe": 4967,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797043695.4232848
   ],
   "stunde": [
-   {
-    "dauer": 3.667290210723877,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GWvxUNGCgWhmjSY1bSDw3Pbt5njYYr6HzvxAN7Nypump",
-    "name": "kimchi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Kimchi",
-    "t": 1797040496.0474315
-   },
-   {
-    "dauer": 48.38258242607117,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "CxX4C3TD4QRwuhrURw4oNyjUT2zkpP2HfLzBU2fopump",
-    "name": "the savior of bitcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CLAVICULAR",
-    "t": 1797040503.701569
-   },
-   {
-    "dauer": 2.0272982120513916,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7Wj75af6d9M3EQNsWCmQ7MRKU56kLf7tKneVvzmKpump",
-    "name": "Complete Failure",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "EMZMEQ",
-    "t": 1797040623.490518
-   },
    {
     "dauer": 203.8383502960205,
     "ersteller_verkauft": false,
@@ -1398,6 +1365,11 @@
     "spaet": false,
     "symbol": "BetOnBlak",
     "t": 1797043976.8703566
+   },
+   {
+    "mint": "HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump",
+    "spaet": true,
+    "t": 1797044241.8170161
    }
   ],
   "uebersicht": 1797040951.5606923
