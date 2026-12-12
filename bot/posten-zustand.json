@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4959,
+ "laeufe": 4960,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,28 +874,6 @@
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 137.24694514274597,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "5ZXGrbokGRdCgQc41719pr6HBr1fCWxHjVkB82v6pump",
-    "name": "Porsche",
-    "sol": 1.1582334309999989,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797038730.9222145
-   },
-   {
-    "dauer": 7.787224054336548,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "5g5meqHyDFHBPgERQfBN7viaw1tBQap11oZMtMh6pump",
-    "name": "BLOCK 979555",
-    "sol": 85.00535906399999,
-    "spaet": false,
-    "symbol": "979555",
-    "t": 1797038889.640314
-   },
    {
     "dauer": 99.10682225227356,
     "ersteller_verkauft": false,
@@ -1432,6 +1410,17 @@
     "spaet": false,
     "symbol": "APE",
     "t": 1797042132.0420935
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GKpZdB8eC3jugLdYESzmKrwYHFhWGnh9v5CGHRCWpump",
+    "name": "Doom Intermission",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOOMPAUSE",
+    "t": 1797042466.2260728
    }
   ],
   "uebersicht": 1797040951.5606923
