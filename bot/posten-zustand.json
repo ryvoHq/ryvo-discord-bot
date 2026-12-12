@@ -866,45 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5002,
+ "laeufe": 5003,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797051351.9333265,
-   1797052252.1225038
+   1797052252.1225038,
+   1797054389.0400496
   ],
   "stunde": [
-   {
-    "mint": "BbRjamow7UCL9ZqWYGsyEqgGD7NcQHvDwGFMNx9MupQ3",
-    "spaet": true,
-    "t": 1797050510.3205538
-   },
-   {
-    "mint": "2iQUdwhgR2r4fWZgVNkSsZ3Wjb1JRwYZoGnyC8oqpump",
-    "spaet": true,
-    "t": 1797050554.6346724
-   },
-   {
-    "mint": "BBksVBbgCzTXPWLnHcnbWMzncnDmPML6EkJXAStTpump",
-    "spaet": true,
-    "t": 1797050601.218258
-   },
-   {
-    "mint": "ApKsknxPKQQ7ryKDZbYPXhkbnjV9xPvv2kCXsaVVpump",
-    "spaet": true,
-    "t": 1797050702.5625467
-   },
-   {
-    "dauer": 179.26961302757263,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "5sN2XkgsiLyEzkGeCtNpPcJLUiZsqmf2xBzeD2Jwpump",
-    "name": "CASPER",
-    "sol": 1.05080368,
-    "spaet": false,
-    "symbol": "CASPER",
-    "t": 1797050784.7046082
-   },
    {
     "mint": "254fKJfTpaQ59H529v6kdbnZnU6eGeFUf14AVcoFpump",
     "spaet": true,
@@ -1135,6 +1105,55 @@
     "mint": "Fj1vtRkY3XQ2v6emxwcHUHS52uSEUxi3CZwpryqLhbwp",
     "spaet": true,
     "t": 1797054051.9049747
+   },
+   {
+    "dauer": 866.5517361164093,
+    "ersteller_verkauft": false,
+    "kaeufer": 767,
+    "mint": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump",
+    "name": "Pablo",
+    "sol": 88.68512217399909,
+    "spaet": false,
+    "symbol": "Pablo",
+    "t": 1797054167.1575677
+   },
+   {
+    "mint": "6VLPy2D3EJPodsUVUYVJcYD7CK5LYo3Q82zRq5CksCxp",
+    "spaet": true,
+    "t": 1797054222.3704727
+   },
+   {
+    "dauer": 167.17796111106873,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Hr3QiYk8GhpCMBJHmMjqjygyn38px1Chrit7CXgrpump",
+    "name": "Heartbeat",
+    "sol": 85.10441288199999,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797054236.580426
+   },
+   {
+    "dauer": 62.003090143203735,
+    "ersteller_verkauft": false,
+    "kaeufer": 60,
+    "mint": "5T9xzpqmGuxrukjNoYnix98RNMoSr6bk1kaGkWBopump",
+    "name": "Heartbeat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HEART",
+    "t": 1797054251.672604
+   },
+   {
+    "dauer": 505.04192662239075,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "56zozbzRtLWhQ7HdLuSgZ8LHQCC6RSowayx6Fitapump",
+    "name": "AJ Took It",
+    "sol": 0.26847921500000055,
+    "spaet": false,
+    "symbol": "$TOOKIT",
+    "t": 1797054293.515557
    }
   ],
   "uebersicht": 1797052252.1225038
