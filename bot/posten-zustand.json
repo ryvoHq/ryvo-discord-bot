@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5220,
+ "laeufe": 5221,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,49 +881,6 @@
    1797113704.3163986
   ],
   "stunde": [
-   {
-    "mint": "GRs6DwNZEHGpUcxyz9DoyQBjBeh3i5Lw9yv9DJVMZbLW",
-    "spaet": true,
-    "t": 1797110800.604352
-   },
-   {
-    "dauer": 100.11333274841309,
-    "ersteller_verkauft": true,
-    "kaeufer": 143,
-    "mint": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
-    "name": "Cybercat",
-    "sol": 89.63254260000001,
-    "spaet": false,
-    "symbol": "CYBERCAT",
-    "t": 1797110801.9796524
-   },
-   {
-    "dauer": 51.904505014419556,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "4G6YyG6p7M4uUDzs7GDXkh1ax9LbpH5TFYDE55pRpump",
-    "name": "Cybercat",
-    "sol": 43.512345606,
-    "spaet": false,
-    "symbol": "CYBERCAT",
-    "t": 1797110812.877394
-   },
-   {
-    "dauer": 20.816132068634033,
-    "ersteller_verkauft": true,
-    "kaeufer": 46,
-    "mint": "A4GBMoRF3jVceFRHtXrCtRsDEj8zMKENB6cDuK1ipump",
-    "name": "Gascoin",
-    "sol": 65.94174419599999,
-    "spaet": false,
-    "symbol": "GAS",
-    "t": 1797110948.093982
-   },
-   {
-    "mint": "2PauPKwZ9f9hHA8gfei8iwaAeb5Uc4fuMExAuZbEa6W4",
-    "spaet": true,
-    "t": 1797111020.033236
-   },
    {
     "mint": "8HeifLPTACYzC1CRLsQxJnN3jmhf9P3yqC8Gf3AMpump",
     "spaet": true,
@@ -1315,6 +1272,17 @@
     "mint": "2Qn9Uj9bu9ozmYS3ochVtzZ9htfkT6QgVPDohBknpump",
     "spaet": true,
     "t": 1797114229.0031686
+   },
+   {
+    "dauer": 177.9336450099945,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "45kykXf9YTVNLWpN5zMcC6VgP4iHtvQD9TfWmY7Jpump",
+    "name": "WORLD PEACE ",
+    "sol": 0.11093167399999962,
+    "spaet": false,
+    "symbol": "$PEACE",
+    "t": 1797114613.743298
    }
   ],
   "uebersicht": 1797113404.1400506
