@@ -872,26 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5139,
+ "laeufe": 5140,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797088747.5472074,
    1797089347.4152575,
    1797090892.1430717,
    1797091492.8772202
   ],
   "stunde": [
-   {
-    "mint": "ALfXeahzAkwEH7JhcxHRyvnUxTF8sbfocm3LiYyRpump",
-    "spaet": true,
-    "t": 1797088533.5974727
-   },
-   {
-    "mint": "GNSZP8ZvkuPpY7gWnCC4femYPBn2JNDbWPRghgMmnUgT",
-    "spaet": true,
-    "t": 1797088646.9605563
-   },
    {
     "dauer": 296.10004019737244,
     "ersteller_verkauft": false,
@@ -1353,6 +1342,53 @@
     "spaet": false,
     "symbol": "🌙 BUCK",
     "t": 1797092033.2158706
+   },
+   {
+    "mint": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k",
+    "spaet": true,
+    "t": 1797092109.386413
+   },
+   {
+    "mint": "2fkM8vjqUUJUKXWGrfzXqxSZBs3aumAZQju8sTG9pump",
+    "spaet": true,
+    "t": 1797092123.913341
+   },
+   {
+    "mint": "9Wvwh6kq7nHGDjxaxNnWB6JVmGFvyFW9X3LPeTfqpump",
+    "spaet": true,
+    "t": 1797092125.013985
+   },
+   {
+    "mint": "dMsJJxExgpfT3PcbAiQ6VkFsrBskwSZn7wYE2ALpump",
+    "spaet": true,
+    "t": 1797092126.3787787
+   },
+   {
+    "mint": "7sY544mwwaPpL8vgdFbjZK3BFT2HhX6fLgwyHkqBpump",
+    "spaet": true,
+    "t": 1797092127.443793
+   },
+   {
+    "dauer": 202.80323886871338,
+    "ersteller_verkauft": false,
+    "kaeufer": 63,
+    "mint": "Box3zFEFEqaTD1e8aPxS54HWWVxNFL7N1LfYg3cnpump",
+    "name": "ASTRA",
+    "sol": 85.00535915399999,
+    "spaet": false,
+    "symbol": "ASTRA",
+    "t": 1797092317.510868
+   },
+   {
+    "dauer": 798.0257668495178,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "Dgn7TWKJyNHKEyUwPyFCp6URxwx8mo69VJTCN1J8xAep",
+    "name": "Universal",
+    "sol": 0.07872942800000002,
+    "spaet": false,
+    "symbol": "UNIVERSA",
+    "t": 1797092318.3762116
    }
   ],
   "uebersicht": 1797090592.3401244
