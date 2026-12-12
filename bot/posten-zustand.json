@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5124,
+ "laeufe": 5125,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797087848.408437
   ],
   "stunde": [
-   {
-    "mint": "A7nbRvVwpNcSBYLrPoqL2hbcW8U9Bnn3XSMCvWd4xVa3",
-    "spaet": true,
-    "t": 1797084440.870757
-   },
    {
     "dauer": 89.4651198387146,
     "ersteller_verkauft": false,
@@ -1084,6 +1079,28 @@
     "mint": "DTxGCYE5N89mcpmVcyYxaHt1tAXR5PN5P6zbvY5Epump",
     "spaet": true,
     "t": 1797087781.5478675
+   },
+   {
+    "dauer": 173.31622409820557,
+    "ersteller_verkauft": false,
+    "kaeufer": 805,
+    "mint": "Er2vWHprtVv1UCtueDFqqzk5FbiyahH4sY9jwxnLpump",
+    "name": "Bloxiom",
+    "sol": 79.99081203799987,
+    "spaet": false,
+    "symbol": "BLOXIOM",
+    "t": 1797087853.9770138
+   },
+   {
+    "dauer": 196.4200315475464,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "ByezW3A8XKXcPNdCfAWM7CGxsAXcqFGZFGGw7Bcipump",
+    "name": "MoonGoat",
+    "sol": 1.2094570979999992,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1797088109.7826834
    }
   ],
   "uebersicht": 1797086309.3508122
