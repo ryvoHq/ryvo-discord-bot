@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5024,
+ "laeufe": 5025,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,16 +875,6 @@
    1797058326.4697475
   ],
   "stunde": [
-   {
-    "mint": "2qCXWHHAe5PtH8QNhxmyg21nXnv7utwMjtF1jusrkrzD",
-    "spaet": true,
-    "t": 1797056580.028932
-   },
-   {
-    "mint": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
-    "spaet": true,
-    "t": 1797056810.578561
-   },
    {
     "dauer": 153.01973485946655,
     "ersteller_verkauft": true,
@@ -1121,6 +1111,33 @@
     "spaet": false,
     "symbol": "AMC",
     "t": 1797060149.5163186
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JD4pjRxB8nLQCLswu67tqWM7w2wZsLAQ5UKPTTHopump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1797060229.1648731
+   },
+   {
+    "dauer": 155.36157989501953,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "LjdD1WqW7i6wSqT93W8sRhTwZZLmqe8SrYE6HjsRoaV",
+    "name": "Mega Betonblak",
+    "sol": 0.8929358800000007,
+    "spaet": false,
+    "symbol": "MEGABETO",
+    "t": 1797060286.6518114
+   },
+   {
+    "mint": "8wXeJFvEYA68DS22gHX5x64eE2QR37C3dLYdezRcpump",
+    "spaet": true,
+    "t": 1797060436.6318607
    }
   ],
   "uebersicht": 1797060171.1962402
