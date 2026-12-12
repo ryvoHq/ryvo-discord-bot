@@ -872,40 +872,13 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5067,
+ "laeufe": 5068,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797070509.3824406
   ],
   "stunde": [
-   {
-    "dauer": 78.74191737174988,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "C7TE97K4nzQWR9PFmEswoEnUPWiAejGoNPMZ4C94pump",
-    "name": "cat cow",
-    "sol": 5.346755249000001,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1797068510.9349303
-   },
-   {
-    "dauer": 87.42909002304077,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "9AQANU86ybnQtFppyfLtUYzJ1MRpK7CqCWposX4Upump",
-    "name": "hopium",
-    "sol": 0.17727252999999998,
-    "spaet": false,
-    "symbol": "hopium",
-    "t": 1797068563.824248
-   },
-   {
-    "mint": "E217ecQctyUF6ANVVCuCd93wmS1JjpBxSJfX3TEhpump",
-    "spaet": true,
-    "t": 1797068666.3395295
-   },
    {
     "dauer": 117.01998662948608,
     "ersteller_verkauft": true,
@@ -1156,6 +1129,11 @@
     "spaet": false,
     "symbol": "Haaland",
     "t": 1797072033.375205
+   },
+   {
+    "mint": "4dpF2jHrKZ9a8FmD4BzrU5C8xdvADzuwrFUGwhbfpump",
+    "spaet": true,
+    "t": 1797072295.6309428
    }
   ],
   "uebersicht": 1797071109.286697
