@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5057,
+ "laeufe": 5058,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,11 +880,6 @@
    1797067761.3999794
   ],
   "stunde": [
-   {
-    "mint": "3bcLsMeE2AyNWGyc8B2JQPL3f744dfWaqXXuf9xrpump",
-    "spaet": true,
-    "t": 1797065829.5335987
-   },
    {
     "dauer": 205.93715238571167,
     "ersteller_verkauft": true,
@@ -1242,6 +1237,33 @@
     "mint": "C4TcQngN7HgWM19uZMJ8svdiax2dzuov6NDT8SJZpump",
     "spaet": true,
     "t": 1797069257.1281898
+   },
+   {
+    "dauer": 542.8417799472809,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "BBDCDbeXyMAqBtkTQhXe2HvLnruubxWorXs1nq536HyM",
+    "name": "Haaland The Meme King",
+    "sol": 85.00535913600002,
+    "spaet": false,
+    "symbol": "Haaland",
+    "t": 1797069435.3257053
+   },
+   {
+    "mint": "2KM1ErhXyAXMZRwABEMrBkixHgJPhbrvv4eNapTxpump",
+    "spaet": true,
+    "t": 1797069557.0486825
+   },
+   {
+    "dauer": 529.611067533493,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5wx46T3R9TvarSLVHC3bV1jcLLNYLhSfuqrHmSpMpump",
+    "name": "pump lover",
+    "sol": 0.061352037000000026,
+    "spaet": false,
+    "symbol": "$doge",
+    "t": 1797069566.1289873
    }
   ],
   "uebersicht": 1797067461.0221334
@@ -1285,8 +1307,8 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1796976000000,
-   "zeit": 1796979712.8167853
+   "t": 1797066000000,
+   "zeit": 1797069607.9573894
   },
   "fvg:xyz:SP500": {
    "t": 1796986800000,
