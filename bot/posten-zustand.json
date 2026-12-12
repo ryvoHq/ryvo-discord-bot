@@ -866,53 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4991,
+ "laeufe": 4992,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797047710.5424647,
    1797049810.512696,
-   1797050110.5626516
+   1797050110.5626516,
+   1797051351.9333265
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
-    "name": "Horsecoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "HORSE",
-    "t": 1797047544.9743416
-   },
-   {
-    "dauer": 391.9920814037323,
-    "ersteller_verkauft": false,
-    "kaeufer": 452,
-    "mint": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW",
-    "name": "The fog is coming",
-    "sol": 39.87356580100001,
-    "spaet": false,
-    "symbol": "Fog",
-    "t": 1797047572.7041452
-   },
-   {
-    "mint": "ArhhddCggGZ4a1WxxLSvxpuQ4eoiTzpxhej3rArZpump",
-    "spaet": true,
-    "t": 1797047641.0072267
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ZHS478TuWUPYsjYg3mdSW25pjkPYaxkj6wVio9zpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797047719.900348
-   },
    {
     "mint": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump",
     "spaet": true,
@@ -1336,6 +1298,28 @@
     "spaet": false,
     "symbol": "uinhim",
     "t": 1797050909.0737555
+   },
+   {
+    "dauer": 51.52823615074158,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3FrCQVZqYKgEVyphfYPL1SXZmR2yAbH59v9Vh1yipump",
+    "name": "NIGGA ITS NOT OVER",
+    "sol": 85.00535911899999,
+    "spaet": false,
+    "symbol": "NINO",
+    "t": 1797051213.6438549
+   },
+   {
+    "dauer": 415.0581603050232,
+    "ersteller_verkauft": false,
+    "kaeufer": 598,
+    "mint": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+    "name": "SAM Coin",
+    "sol": 67.75178567399968,
+    "spaet": false,
+    "symbol": "SAM",
+    "t": 1797051220.272923
    }
   ],
   "uebersicht": 1797048610.5947216
