@@ -866,26 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4936,
+ "laeufe": 4937,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797032433.72306,
    1797033933.354338,
    1797034833.3857317
   ],
   "stunde": [
-   {
-    "dauer": 210.7280731201172,
-    "ersteller_verkauft": true,
-    "kaeufer": 616,
-    "mint": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
-    "name": "The white bull",
-    "sol": 85.00536080499971,
-    "spaet": false,
-    "symbol": "Bulltardio",
-    "t": 1797032332.2291832
-   },
    {
     "dauer": 55.691675424575806,
     "ersteller_verkauft": false,
@@ -1191,6 +1179,39 @@
     "spaet": false,
     "symbol": "LITTLEHA",
     "t": 1797035743.7021973
+   },
+   {
+    "dauer": 229.13278913497925,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "GAqx3Ms3iCpvBbEHygFrmdRH7ue1bxzLU6RrvaF5NAD2",
+    "name": "Quantum Panic",
+    "sol": 85.005359356,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797035874.330592
+   },
+   {
+    "dauer": 1.8534491062164307,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "7SsfL8HVi8ti2d7QcoSujpwyuayYE3kN12Jmn8iXpump",
+    "name": "Speedrun to 1B",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797035968.7199278
+   },
+   {
+    "dauer": 126.31722331047058,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CHkj7RLiBHp8pvchhQyYQLXMUXt2JeowvQ75NQRypump",
+    "name": "makemerich",
+    "sol": 0.08431158699999992,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1797036075.8141263
    }
   ],
   "uebersicht": 1797033633.6580365
