@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5110,
+ "laeufe": 5111,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,39 +881,6 @@
    1797083569.3595293
   ],
   "stunde": [
-   {
-    "dauer": 3.727308750152588,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "F97ieNWxbTbK5oEtq5f2U6MnqDNY8HXZs5Ai8Y4Spump",
-    "name": "kimchi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "kimchi",
-    "t": 1797080344.634049
-   },
-   {
-    "dauer": 104.14190578460693,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "9KMYBYeP2NFZDqhK3a3bQhbqBJqXJVs8wUvVXjk6pump",
-    "name": "DERPCAT",
-    "sol": 0.36614320600000005,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1797080371.2241633
-   },
-   {
-    "dauer": 145.9706995487213,
-    "ersteller_verkauft": false,
-    "kaeufer": 64,
-    "mint": "CdPC5dMKR7Bfr4Pz4aWvQ5psAktxpfLMyiFPykNXpump",
-    "name": "FIGHT",
-    "sol": 85.00535917300004,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1797080390.0587454
-   },
    {
     "mint": "6Yujgfu2X3VnjctrKUnmCiayCn62QHCxxFGzmDg9pump",
     "spaet": true,
@@ -1305,6 +1272,39 @@
     "spaet": false,
     "symbol": "モエ",
     "t": 1797083865.5101833
+   },
+   {
+    "dauer": 33.30139446258545,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "EQHsfZyWptEGh8QBepZro8a3TjcoKmXvNLpX6SmwyYuK",
+    "name": "Tiny Dog",
+    "sol": 0.5240436519999999,
+    "spaet": false,
+    "symbol": "TINYDOG",
+    "t": 1797084014.358579
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump",
+    "name": "RaidBorn",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "RAIDB",
+    "t": 1797084146.4137933
+   },
+   {
+    "dauer": 56.36490058898926,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "DN1NoQgCmMd6LihM74jMCD7RSnHRf9n4CLSTenXjpump",
+    "name": "USMS",
+    "sol": 0.473846946,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1797084156.051057
    }
   ],
   "uebersicht": 1797082669.4830725
