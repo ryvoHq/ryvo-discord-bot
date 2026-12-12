@@ -872,38 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5089,
+ "laeufe": 5090,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797078430.3950863,
+   1797078430.3950863
+  ],
   "stunde": [
-   {
-    "dauer": 2.3429598808288574,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "5Ep1MxWPGVXaVbdEnQMEugqeCMSDexDEGbskPrAVpump",
-    "name": "How is that possible?",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WTF?",
-    "t": 1797074751.7132902
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "WXFkJkgomN8bWWwpk3K8BbG65VEzPynmRjLLCevpump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797074780.9907415
-   },
-   {
-    "mint": "9A56PYbdTuiiHXQ3JFwDpKGncNpapCHaxHFQvuYQpump",
-    "spaet": true,
-    "t": 1797074827.5379684
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1291,6 +1267,61 @@
     "spaet": false,
     "symbol": "READ",
     "t": 1797078090.1710544
+   },
+   {
+    "dauer": 203.28132796287537,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "EtjSGqt1GZZFnkt55gd4KPLR8vHPojooSo7oF9Sepump",
+    "name": "Suits",
+    "sol": 0.1597342930000002,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1797078244.2171109
+   },
+   {
+    "dauer": 464.4785861968994,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "1mdcKCeSEzqcCkW4fryAvjtqBiqTS5S8d43JAApW3P3",
+    "name": "IShowSpeed",
+    "sol": 85.00535918400006,
+    "spaet": false,
+    "symbol": "Speed",
+    "t": 1797078304.8906116
+   },
+   {
+    "dauer": 597.9103503227234,
+    "ersteller_verkauft": true,
+    "kaeufer": 739,
+    "mint": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+    "name": "DOOMSDAY",
+    "sol": 84.67219705899959,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797078330.1922965
+   },
+   {
+    "dauer": 384.87662053108215,
+    "ersteller_verkauft": true,
+    "kaeufer": 530,
+    "mint": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+    "name": "Pause Bird",
+    "sol": 85.10678778800006,
+    "spaet": false,
+    "symbol": "PAUSEBIRD",
+    "t": 1797078376.456094
+   },
+   {
+    "dauer": 13.346941232681274,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A2nspSmejMubCiDBs9XgX7EtVrRfXWSakpJpBZGTpump",
+    "name": "TEST",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TEST",
+    "t": 1797078388.1191907
    }
   ],
   "uebersicht": 1797075392.338145
