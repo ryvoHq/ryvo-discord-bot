@@ -866,27 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4999,
+ "laeufe": 5000,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797049810.512696,
    1797050110.5626516,
    1797051351.9333265,
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "dauer": 311.4055972099304,
-    "ersteller_verkauft": false,
-    "kaeufer": 216,
-    "mint": "53PBkuYJYUuB68dmRgmUsvMgAHgnUriP2ZNeb3Lypump",
-    "name": "bob",
-    "sol": 85.00535950100006,
-    "spaet": false,
-    "symbol": "bob",
-    "t": 1797049800.990825
-   },
    {
     "dauer": 1164.6788659095764,
     "ersteller_verkauft": true,
@@ -1167,6 +1155,37 @@
     "spaet": false,
     "symbol": "$MMARM",
     "t": 1797053058.15359
+   },
+   {
+    "mint": "GLuZqa5gCh9GX1hH1qaSj5PRz19Ab1kAVGgJLGtipump",
+    "spaet": true,
+    "t": 1797053192.0006242
+   },
+   {
+    "mint": "2dEotGXKGuzwV1UNNwGA3SbNoeoCYQDvKoCXdLsdpump",
+    "spaet": true,
+    "t": 1797053330.1611478
+   },
+   {
+    "dauer": 69.2472140789032,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CkriPxmcKhVH8TkiTnystKUn3x4TCmtjzWLcnfGPsN7h",
+    "name": "Pixel Frog",
+    "sol": 0.39422927200000024,
+    "spaet": false,
+    "symbol": "FROG",
+    "t": 1797053335.7177923
+   },
+   {
+    "mint": "CwHEtcYpVCUGhHUnZuo78DAJpUsmAJrAstEQAjkfpump",
+    "spaet": true,
+    "t": 1797053386.0254533
+   },
+   {
+    "mint": "4frbJTzHBDg5ymRGcVnKRi9ecAW2ePkfmf63jdRTpump",
+    "spaet": true,
+    "t": 1797053435.3290038
    }
   ],
   "uebersicht": 1797052252.1225038
