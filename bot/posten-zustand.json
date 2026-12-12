@@ -872,48 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5123,
+ "laeufe": 5124,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797085109.2352715,
    1797085709.978608,
-   1797086309.3508122
+   1797086309.3508122,
+   1797087848.408437
   ],
   "stunde": [
-   {
-    "dauer": 33.30139446258545,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "EQHsfZyWptEGh8QBepZro8a3TjcoKmXvNLpX6SmwyYuK",
-    "name": "Tiny Dog",
-    "sol": 0.5240436519999999,
-    "spaet": false,
-    "symbol": "TINYDOG",
-    "t": 1797084014.358579
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump",
-    "name": "RaidBorn",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "RAIDB",
-    "t": 1797084146.4137933
-   },
-   {
-    "dauer": 56.36490058898926,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "DN1NoQgCmMd6LihM74jMCD7RSnHRf9n4CLSTenXjpump",
-    "name": "USMS",
-    "sol": 0.473846946,
-    "spaet": false,
-    "symbol": "USMS",
-    "t": 1797084156.051057
-   },
    {
     "mint": "A7nbRvVwpNcSBYLrPoqL2hbcW8U9Bnn3XSMCvWd4xVa3",
     "spaet": true,
@@ -1090,6 +1058,32 @@
     "spaet": false,
     "symbol": "CALYPSO",
     "t": 1797087381.4240406
+   },
+   {
+    "mint": "5UApPVr4jVbor6quNoHoGHNajeCePu3q4NAxYXECpump",
+    "spaet": true,
+    "t": 1797087549.7511425
+   },
+   {
+    "dauer": 573.0115294456482,
+    "ersteller_verkauft": true,
+    "kaeufer": 739,
+    "mint": "Y7kHJcoi8k35The1Wg67KPUzNy4atgJHdHSfPtcpump",
+    "name": "Baywatch Draft",
+    "sol": 82.64565658900004,
+    "spaet": false,
+    "symbol": "NOSWAPS",
+    "t": 1797087641.5597904
+   },
+   {
+    "mint": "9jNi6wKNyQ2p8CfREe3LvRvT3oR3PpKAgL1cB5LJpump",
+    "spaet": true,
+    "t": 1797087653.9733958
+   },
+   {
+    "mint": "DTxGCYE5N89mcpmVcyYxaHt1tAXR5PN5P6zbvY5Epump",
+    "spaet": true,
+    "t": 1797087781.5478675
    }
   ],
   "uebersicht": 1797086309.3508122
