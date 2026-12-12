@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5135,
+ "laeufe": 5136,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,22 +882,6 @@
    1797090892.1430717
   ],
   "stunde": [
-   {
-    "dauer": 248.97816514968872,
-    "ersteller_verkauft": true,
-    "kaeufer": 166,
-    "mint": "EDWe4Vs7FETYu2GQaZNyYdZQ14nT2EoWjsugAG1Gpump",
-    "name": "Claudeligula",
-    "sol": 81.96787047300016,
-    "spaet": false,
-    "symbol": "CALYPSO",
-    "t": 1797087381.4240406
-   },
-   {
-    "mint": "5UApPVr4jVbor6quNoHoGHNajeCePu3q4NAxYXECpump",
-    "spaet": true,
-    "t": 1797087549.7511425
-   },
    {
     "dauer": 573.0115294456482,
     "ersteller_verkauft": true,
@@ -1264,6 +1248,65 @@
     "spaet": false,
     "symbol": "ZachXBT",
     "t": 1797090880.2669594
+   },
+   {
+    "mint": "B5JToCEKt9GrzqYSrxt3hLf7JXCuugXXU2CdfRt9pump",
+    "spaet": true,
+    "t": 1797090924.1346862
+   },
+   {
+    "dauer": 0.0004010200500488281,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "7XvSYWVyz2vgdpVmT5YEfAZop8RbPc94bgRwg1Q1pump",
+    "name": "ZachXBT",
+    "sol": 85.005359059,
+    "spaet": false,
+    "symbol": "ZachXBT",
+    "t": 1797090926.9092207
+   },
+   {
+    "mint": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+    "spaet": true,
+    "t": 1797090980.1859536
+   },
+   {
+    "dauer": 261.64630222320557,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "C5cWZ6iHWiQ1uQrBSvvhBTcBjLDpLQLnTdvYqseDpump",
+    "name": "ULTRAPAID",
+    "sol": 0.3166439050000001,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797091083.84774
+   },
+   {
+    "mint": "FQF62wCvfPLLPTihiMm3xDuPq94YXvp8kKphp5KXpump",
+    "spaet": true,
+    "t": 1797091086.4045079
+   },
+   {
+    "dauer": 24.01100754737854,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "6yvC5QHB1Fa2pJTBgHTJZEd41JSs3pLXLm6yYFb1pump",
+    "name": "Pop dog",
+    "sol": 0.696064997,
+    "spaet": false,
+    "symbol": "Pop Dog",
+    "t": 1797091100.3263786
+   },
+   {
+    "dauer": 63.03645348548889,
+    "ersteller_verkauft": false,
+    "kaeufer": 335,
+    "mint": "DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4",
+    "name": "Pumpmas",
+    "sol": 86.72683711899997,
+    "spaet": false,
+    "symbol": "PUMPMAS",
+    "t": 1797091157.8427038
    }
   ],
   "uebersicht": 1797090592.3401244
