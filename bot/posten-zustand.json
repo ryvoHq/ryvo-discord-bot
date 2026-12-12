@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5231,
+ "laeufe": 5232,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,55 +881,6 @@
    1797116741.2987518
   ],
   "stunde": [
-   {
-    "dauer": 155.86454010009766,
-    "ersteller_verkauft": true,
-    "kaeufer": 389,
-    "mint": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
-    "name": "The Drone Killer",
-    "sol": 46.40962882599993,
-    "spaet": false,
-    "symbol": "FALCON",
-    "t": 1797113791.898392
-   },
-   {
-    "dauer": 332.7173578739166,
-    "ersteller_verkauft": true,
-    "kaeufer": 194,
-    "mint": "7zfW9iDFnnh47mMA9Mon1JGbfqhg35sK9dMNRyvTpump",
-    "name": "Boeing 737 Skylink",
-    "sol": 84.46149738999995,
-    "spaet": false,
-    "symbol": "SKYLINK737",
-    "t": 1797113794.3351817
-   },
-   {
-    "dauer": 15.211857080459595,
-    "ersteller_verkauft": false,
-    "kaeufer": 105,
-    "mint": "5UiES77XpBnnx1P6EAqTNzR7j9mpTyugivjbzpLFpump",
-    "name": "Attention",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ATTENTION",
-    "t": 1797113890.279953
-   },
-   {
-    "dauer": 1804.1861817836761,
-    "ersteller_verkauft": true,
-    "kaeufer": 371,
-    "mint": "ETe5mF5ZngqRgZLjqsSffYcxTQFqvqL85WGXrwHk92Y9",
-    "name": "All Uncensored AI",
-    "sol": 70.08715117299988,
-    "spaet": false,
-    "symbol": "AUAI",
-    "t": 1797113975.2408864
-   },
-   {
-    "mint": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
-    "spaet": true,
-    "t": 1797114068.821748
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1190,6 +1141,55 @@
     "spaet": false,
     "symbol": "MONY",
     "t": 1797117306.9924693
+   },
+   {
+    "dauer": 156.48049545288086,
+    "ersteller_verkauft": true,
+    "kaeufer": 252,
+    "mint": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+    "name": "Nikecoin",
+    "sol": 85.00535959600006,
+    "spaet": false,
+    "symbol": "NIKE",
+    "t": 1797117444.7258534
+   },
+   {
+    "dauer": 167.30957412719727,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "7yoJM6BW85E4EtCjcxqpy9Vc1wLTbsKykMM5GGXmpump",
+    "name": "Winter Pepe",
+    "sol": 0.042748155999999905,
+    "spaet": false,
+    "symbol": "$WINTERPEP",
+    "t": 1797117445.4518147
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "NeEc4nAUxWf3KD8f4PeNW6hXN6debNPwTPBUYcWpump",
+    "name": "Heart BOOM",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BOOM",
+    "t": 1797117514.7925253
+   },
+   {
+    "dauer": 113.4823706150055,
+    "ersteller_verkauft": false,
+    "kaeufer": 599,
+    "mint": "CxZgXrHgTgTCmef34w2vo1NDbGv4y6DreGHS3fNGpump",
+    "name": "buddy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "buddy",
+    "t": 1797117549.2293115
+   },
+   {
+    "mint": "Dm6dFBy7zzfYYnNiHjaxgR1DbdUFW4Y5jmvZ8jsAuirv",
+    "spaet": true,
+    "t": 1797117628.103912
    }
   ],
   "uebersicht": 1797117041.01857
