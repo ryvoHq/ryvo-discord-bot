@@ -872,70 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5156,
+ "laeufe": 5157,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797093334.9163775,
    1797093634.991268,
    1797095434.92711,
-   1797095434.92711
+   1797095434.92711,
+   1797096978.0340977
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3jsLD5BsnHg3tSFQqwsWkJSwb8DXpAUUsGzGGYW1pump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797093145.8348558
-   },
-   {
-    "mint": "HhrwMXwXgGaaCDRmfry6EQNpubLqY1t52pyhjFpmZX84",
-    "spaet": true,
-    "t": 1797093149.3255281
-   },
-   {
-    "dauer": 374.5249021053314,
-    "ersteller_verkauft": true,
-    "kaeufer": 537,
-    "mint": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
-    "name": "HOLD BTC ACT",
-    "sol": 84.16104018300011,
-    "spaet": false,
-    "symbol": "HOLD",
-    "t": 1797093198.2869673
-   },
-   {
-    "dauer": 349.65905594825745,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "daPbkY6dybaSz1DgKceLfHGBRixEy4XHzUFgY9Npump",
-    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
-    "sol": 0.13239444700000003,
-    "spaet": false,
-    "symbol": "FOMOCAT",
-    "t": 1797093291.2745311
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CLk7P9BrRGCv4AjJBui4JgQCbPvobgASN84eKuXJpump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797093298.0934293
-   },
-   {
-    "mint": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
-    "spaet": true,
-    "t": 1797093344.5191827
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1242,6 +1188,27 @@
     "spaet": false,
     "symbol": "CLCRN🦄",
     "t": 1797096642.3931115
+   },
+   {
+    "dauer": 762.8727278709412,
+    "ersteller_verkauft": true,
+    "kaeufer": 492,
+    "mint": "BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ",
+    "name": "Half & Half",
+    "sol": 85.50506841199986,
+    "spaet": false,
+    "symbol": "HALF",
+    "t": 1797096760.451165
+   },
+   {
+    "mint": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+    "spaet": true,
+    "t": 1797096879.561274
+   },
+   {
+    "mint": "FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump",
+    "spaet": true,
+    "t": 1797096912.9315386
    }
   ],
   "uebersicht": 1797094235.0810025
