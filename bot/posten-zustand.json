@@ -872,36 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5165,
+ "laeufe": 5166,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797096978.0340977,
-   1797097577.5854783
+   1797097577.5854783,
+   1797099432.8167803
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797095620.1726296
-   },
-   {
-    "dauer": 59.700414180755615,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2B5UmZVgm6BcYQ9uDiXWSLPJBxpPvKGADeYVSoJopump",
-    "name": "KET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KET",
-    "t": 1797095688.172066
-   },
    {
     "mint": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump",
     "spaet": true,
@@ -1183,6 +1162,55 @@
     "spaet": false,
     "symbol": "DECU",
     "t": 1797099120.1649249
+   },
+   {
+    "dauer": 244.7484269142151,
+    "ersteller_verkauft": false,
+    "kaeufer": 565,
+    "mint": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
+    "name": "One In A Krillion",
+    "sol": 83.49722337999988,
+    "spaet": false,
+    "symbol": "Krillion",
+    "t": 1797099137.1968367
+   },
+   {
+    "dauer": 270.5768585205078,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "9ZY8ZEuDTP3C1B4iCDppUBreeFGMtkCVsSyFq5hFcQm5",
+    "name": "Neon Horse",
+    "sol": 2.615875713000001,
+    "spaet": false,
+    "symbol": "HORSE",
+    "t": 1797099192.5285268
+   },
+   {
+    "dauer": 51.930365562438965,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "EpBAp8U3UMFg9tkt6vLKtbAG65J42nkQApWSKkJkpump",
+    "name": "CENTED",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CENTED",
+    "t": 1797099259.1664243
+   },
+   {
+    "dauer": 132.8079388141632,
+    "ersteller_verkauft": true,
+    "kaeufer": 380,
+    "mint": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+    "name": "Poseidon Inu",
+    "sol": 81.42165373600007,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1797099294.6315398
+   },
+   {
+    "mint": "7NVfabzLrMn2aPoduZzfpv6Ptwx9D3fNxMFZd2Vwpump",
+    "spaet": true,
+    "t": 1797099322.5707083
    }
   ],
   "uebersicht": 1797097877.9267385
