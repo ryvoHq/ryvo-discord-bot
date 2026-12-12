@@ -872,38 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5187,
+ "laeufe": 5188,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797101831.747028,
    1797103976.1646926,
    1797104276.279905,
-   1797104576.6923006
+   1797104576.6923006,
+   1797105519.0747569
   ],
   "stunde": [
-   {
-    "dauer": 2.7731475830078125,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ELfoK85PSaq8jTaHsGEFoeqE56tyjX5Fyw4skmkppump",
-    "name": "kimchi coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "kimchi",
-    "t": 1797101675.9489026
-   },
-   {
-    "dauer": 388.7328236103058,
-    "ersteller_verkauft": false,
-    "kaeufer": 565,
-    "mint": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
-    "name": "Mouth ",
-    "sol": 87.63755335899994,
-    "spaet": false,
-    "symbol": "MOUTH ",
-    "t": 1797101828.917534
-   },
    {
     "mint": "CLGNZkt8j9wL2yzjQcHoUP6abMQSimTnDLyDzVsNpump",
     "spaet": true,
@@ -1216,6 +1194,38 @@
     "mint": "AsASdVZ98mNAm5cJ6UwxtfekZJjR5stGQvLcesB9pump",
     "spaet": true,
     "t": 1797105217.5680466
+   },
+   {
+    "dauer": 193.4879424571991,
+    "ersteller_verkauft": false,
+    "kaeufer": 636,
+    "mint": "X5EzduY3rvcYqZfyu1bMiG3fnvSa3yM6vXxrmURpump",
+    "name": "Wallet Capital Markets",
+    "sol": 85.0053614529996,
+    "spaet": false,
+    "symbol": "WCM",
+    "t": 1797105221.4907696
+   },
+   {
+    "mint": "HJw3qcW3sKQMDCyBG8ZDQfqEmrCeDnm94Y7XGsSCpump",
+    "spaet": true,
+    "t": 1797105352.1146233
+   },
+   {
+    "dauer": 89.2784218788147,
+    "ersteller_verkauft": true,
+    "kaeufer": 142,
+    "mint": "DmCrBnsvrS4NTzRLFkxd1UiwfzUD7DzkvEXgJNP5pump",
+    "name": "Cyberhamster",
+    "sol": 85.01029753800006,
+    "spaet": false,
+    "symbol": "CYBERHAMSTER",
+    "t": 1797105501.9147499
+   },
+   {
+    "mint": "4b7PD4mtJnj4uCRismEsV15TUsxoMEdooWKLRtrnpump",
+    "spaet": true,
+    "t": 1797105505.7928185
    }
   ],
   "uebersicht": 1797101532.2151153
