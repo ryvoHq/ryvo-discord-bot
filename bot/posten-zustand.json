@@ -866,36 +866,20 @@
  ],
  "indizes_tag": "2026-12-12",
  "krypto_tag": "2026-12-12",
- "lab_log_tag": "2026-12-11",
+ "lab_log_tag": "2026-12-12",
  "lab_scan": "2026-12-12",
- "lab_tageslog": [
-  "Short WTI crude 00:10 UTC, open at 76.43"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5237,
+ "laeufe": 5238,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797116741.2987518,
-   1797119180.5649507
+   1797119180.5649507,
+   1797119480.3238983,
+   1797119480.3238983
   ],
   "stunde": [
-   {
-    "dauer": 570.5232920646667,
-    "ersteller_verkauft": false,
-    "kaeufer": 530,
-    "mint": "SWARMRhkM91DN9dKEdd7VFxvzvMJnaZuj1f4qziznpw",
-    "name": "SWARM",
-    "sol": 85.0053605719999,
-    "spaet": false,
-    "symbol": "Swarm",
-    "t": 1797115634.883758
-   },
-   {
-    "mint": "5oedoMtbPkaZAgPzoHPESVF8Y4GKz6iHPphjinrTpump",
-    "spaet": true,
-    "t": 1797115671.6811385
-   },
    {
     "dauer": 0.0006313323974609375,
     "ersteller_verkauft": false,
@@ -1227,6 +1211,33 @@
     "spaet": false,
     "symbol": "BURNBALL",
     "t": 1797119170.0066946
+   },
+   {
+    "dauer": 1742.840835571289,
+    "ersteller_verkauft": false,
+    "kaeufer": 365,
+    "mint": "7ZtH2pmPhD6dPP3VuAevVYqSTiBpapP1Jhucf19pump",
+    "name": "Blaster",
+    "sol": 87.56251105199982,
+    "spaet": false,
+    "symbol": "BLASTER",
+    "t": 1797119273.6370137
+   },
+   {
+    "mint": "H3Rh66Dfnu3w2TfsjMcRrH1yLpo8797H7dwqVtQ5pump",
+    "spaet": true,
+    "t": 1797119360.2834914
+   },
+   {
+    "dauer": 230.83316588401794,
+    "ersteller_verkauft": true,
+    "kaeufer": 560,
+    "mint": "BYz5oHhLFEWK4UJBtPCxKYeQvgdvA3Xmg4D7jpJ2pump",
+    "name": "ket",
+    "sol": 83.65217033300007,
+    "spaet": false,
+    "symbol": "ket",
+    "t": 1797119443.004637
    }
   ],
   "uebersicht": 1797117041.01857
