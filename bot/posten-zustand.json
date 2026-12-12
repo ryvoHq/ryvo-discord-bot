@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5161,
+ "laeufe": 5162,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,38 +882,6 @@
    1797097577.5854783
   ],
   "stunde": [
-   {
-    "dauer": 648.2400987148285,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "5uXQ1xvzNWnJxSp8NQEB3P9xeBewgj18dX2Z5pCKpump",
-    "name": "$TEMPURA",
-    "sol": 1.2660119949999995,
-    "spaet": false,
-    "symbol": "$TEMPURA",
-    "t": 1797094628.2557182
-   },
-   {
-    "mint": "Fy9NUBWuiZY1JSGQseX6Monr7gRJzsjcd17HCpCXpump",
-    "spaet": true,
-    "t": 1797094724.1690302
-   },
-   {
-    "mint": "GjQrcgh3ygj4zoTxpZpEEYtFyn38dDW1UC9qN2LCpump",
-    "spaet": true,
-    "t": 1797094791.8975832
-   },
-   {
-    "dauer": 491.29870343208313,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "5SYHjj4Lba2RRXZx5MZqCXRxoHBi2avrx8QWfzodpump",
-    "name": "Chicken",
-    "sol": 0.348968775,
-    "spaet": false,
-    "symbol": "CHN",
-    "t": 1797094796.5793946
-   },
    {
     "dauer": 87.1081690788269,
     "ersteller_verkauft": true,
@@ -1200,6 +1168,17 @@
     "spaet": false,
     "symbol": "CRM",
     "t": 1797098129.9688034
+   },
+   {
+    "dauer": 117.92995357513428,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "7jgEm6wEydt5pvhJBCSXWrRfbsMYcSRZL7hKFbJrpump",
+    "name": "SYNAPSE NEURAL NETWORK",
+    "sol": 0.2856403319999999,
+    "spaet": false,
+    "symbol": "SNN",
+    "t": 1797098375.506635
    }
   ],
   "uebersicht": 1797097877.9267385
