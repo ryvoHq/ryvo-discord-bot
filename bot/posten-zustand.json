@@ -872,71 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5102,
+ "laeufe": 5103,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797078430.3950863,
-   1797078430.3950863,
    1797079030.6872427,
-   1797081769.4249003
+   1797081769.4249003,
+   1797082069.8427448
   ],
   "stunde": [
-   {
-    "dauer": 203.28132796287537,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "EtjSGqt1GZZFnkt55gd4KPLR8vHPojooSo7oF9Sepump",
-    "name": "Suits",
-    "sol": 0.1597342930000002,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797078244.2171109
-   },
-   {
-    "dauer": 464.4785861968994,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "1mdcKCeSEzqcCkW4fryAvjtqBiqTS5S8d43JAApW3P3",
-    "name": "IShowSpeed",
-    "sol": 85.00535918400006,
-    "spaet": false,
-    "symbol": "Speed",
-    "t": 1797078304.8906116
-   },
-   {
-    "dauer": 597.9103503227234,
-    "ersteller_verkauft": true,
-    "kaeufer": 739,
-    "mint": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
-    "name": "DOOMSDAY",
-    "sol": 84.67219705899959,
-    "spaet": false,
-    "symbol": "DOOMSDAY",
-    "t": 1797078330.1922965
-   },
-   {
-    "dauer": 384.87662053108215,
-    "ersteller_verkauft": true,
-    "kaeufer": 530,
-    "mint": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
-    "name": "Pause Bird",
-    "sol": 85.10678778800006,
-    "spaet": false,
-    "symbol": "PAUSEBIRD",
-    "t": 1797078376.456094
-   },
-   {
-    "dauer": 13.346941232681274,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A2nspSmejMubCiDBs9XgX7EtVrRfXWSakpJpBZGTpump",
-    "name": "TEST",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TEST",
-    "t": 1797078388.1191907
-   },
    {
     "dauer": 228.4562544822693,
     "ersteller_verkauft": true,
@@ -1225,6 +1169,61 @@
     "spaet": false,
     "symbol": "QUANTKID",
     "t": 1797081732.063938
+   },
+   {
+    "dauer": 1.4456207752227783,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CQz87ki6fv9d5Sr5C6iZCfmzu1VeTPTKxSCfBXuzeCgu",
+    "name": "QuantKid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QUANTKID",
+    "t": 1797081789.3461788
+   },
+   {
+    "dauer": 182.49004459381104,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5Cewe7q44cCV3uiMAaK3wGw1pCNrKiAJsGmiuDuhfZnz",
+    "name": "Padoru",
+    "sol": 0.16720117800000012,
+    "spaet": false,
+    "symbol": "パドル",
+    "t": 1797081848.0785503
+   },
+   {
+    "dauer": 551.0960953235626,
+    "ersteller_verkauft": false,
+    "kaeufer": 655,
+    "mint": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+    "name": "Hepe the Horse",
+    "sol": 85.00536150499984,
+    "spaet": false,
+    "symbol": "HEPE",
+    "t": 1797081928.2832544
+   },
+   {
+    "dauer": 333.7943675518036,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+    "name": "Brok",
+    "sol": 85.00535908400003,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797082033.654447
+   },
+   {
+    "dauer": 154.96233701705933,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "GyPsrLF4o9phbLEY3RhqVk2YgctAsn3gLHV15KR1pump",
+    "name": "The Amazon Monkey",
+    "sol": 0.0930751150000004,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1797082040.0926943
    }
   ],
   "uebersicht": 1797079030.6872427
