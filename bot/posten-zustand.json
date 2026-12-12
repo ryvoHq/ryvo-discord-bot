@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5213,
+ "laeufe": 5214,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,27 +882,6 @@
    1797111904.9574335
   ],
   "stunde": [
-   {
-    "mint": "GQpQEm4rTMmcX4x8H3pnMWtyD8nyHs6CqRVX5zF9pump",
-    "spaet": true,
-    "t": 1797109085.3491359
-   },
-   {
-    "dauer": 24.90811014175415,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "Eie2p1fffQkCKmtxPggL4fxY6d9Byjvb8VCNEd9EaQFX",
-    "name": "1B coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "1B Coin",
-    "t": 1797109125.5739226
-   },
-   {
-    "mint": "E9daKkKXPvWy7q2AcRhUJahNizc5jA1C3TuDESXSpump",
-    "spaet": true,
-    "t": 1797109200.351434
-   },
    {
     "mint": "6nqQEywpA3mpPN8KWLkh2DSfhLg2mR8FdJVFbXRUpump",
     "spaet": true,
@@ -1248,6 +1227,17 @@
     "spaet": false,
     "symbol": "Cuck",
     "t": 1797112490.0894957
+   },
+   {
+    "dauer": 63.13810634613037,
+    "ersteller_verkauft": true,
+    "kaeufer": 195,
+    "mint": "9Pa4927FfaYkTnYAYgq2zbfyhAqSkyjgDN5isEqApump",
+    "name": "Peul Grehum",
+    "sol": 85.0053594109999,
+    "spaet": false,
+    "symbol": "Cuck",
+    "t": 1797112552.9097044
    }
   ],
   "uebersicht": 1797109762.7867167
@@ -1312,7 +1302,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-11",
+ "swing_tag": "2026-12-12",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-12"
