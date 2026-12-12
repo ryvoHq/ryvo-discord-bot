@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4975,
+ "laeufe": 4976,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,33 +876,6 @@
    1797046140.8751137
   ],
   "stunde": [
-   {
-    "mint": "21AsnUe7vHq7MmpiG71Pe6ECv7Ro9zErQKSFWh2Xpump",
-    "spaet": true,
-    "t": 1797043179.2219648
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "jY8DH3P138xCXCEiYLC359TJRwUo2GviQbu6R47pump",
-    "name": "National Oil Asset Fund",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NOAF",
-    "t": 1797043234.2462351
-   },
-   {
-    "dauer": 888.4504997730255,
-    "ersteller_verkauft": false,
-    "kaeufer": 483,
-    "mint": "CD9ZcqPDcBVFCKVqdAcrkGnFYRqM1obMmTDgEE8Rpump",
-    "name": "Baby Mansnail",
-    "sol": 83.19881569000005,
-    "spaet": false,
-    "symbol": "Mansnail",
-    "t": 1797043422.5904655
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1184,6 +1157,32 @@
     "spaet": false,
     "symbol": "COK",
     "t": 1797046695.9215906
+   },
+   {
+    "mint": "6gTmCeKuCPtf2G69NPMw2TKxaf5EcPVNpDM25qSgz77G",
+    "spaet": true,
+    "t": 1797046748.7725303
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump",
+    "name": "Trumpmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1797046781.2473562
+   },
+   {
+    "mint": "3fpgmdnfqCTLPLMXCG1gwDpxpS5GEjzZZEtQmz2Ypump",
+    "spaet": true,
+    "t": 1797046970.3619452
+   },
+   {
+    "mint": "DudRFg7L37tNnJcpgKT1pJ1HJUk7LiKwdxdziJvKpump",
+    "spaet": true,
+    "t": 1797047000.047291
    }
   ],
   "uebersicht": 1797044940.6316102
