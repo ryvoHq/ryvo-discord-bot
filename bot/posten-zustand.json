@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5030,
+ "laeufe": 5031,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,33 +875,6 @@
    1797061971.122118
   ],
   "stunde": [
-   {
-    "mint": "Hhyyw6WLsDPzxfSVohAW7TL88p7DJCv75eU2Bb8hBVxg",
-    "spaet": true,
-    "t": 1797058499.844441
-   },
-   {
-    "dauer": 703.64133644104,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "5BvwxNxQdySoSUy7SNvsavitZ4cxWCAV1GKP5bMapump",
-    "name": "X Strategy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "XSTR",
-    "t": 1797058542.5445757
-   },
-   {
-    "dauer": 499.8758397102356,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "AEidVyiPxJUgf5nt43ysrvPrXwVs23MoqHSKMuLNpump",
-    "name": "Snowfall Inu",
-    "sol": 0.357935131,
-    "spaet": false,
-    "symbol": "SINU",
-    "t": 1797058619.062061
-   },
    {
     "mint": "Dmd1W4HvWjEhgghE4HyCr5YCwgPHd94YHeuJ8hnGsmMk",
     "spaet": true,
@@ -1144,6 +1117,11 @@
     "mint": "Fvq9JtuAmjp8ZZ6ggFMpebuJpWhPitmfqoiEkPNQpump",
     "spaet": true,
     "t": 1797061839.5481913
+   },
+   {
+    "mint": "G18qBmV3Z5agXiupxn4u5vsWcyYWg4dCjSj6kGeLpump",
+    "spaet": true,
+    "t": 1797062058.3853784
    }
   ],
   "uebersicht": 1797060171.1962402
