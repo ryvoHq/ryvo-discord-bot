@@ -866,53 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4942,
+ "laeufe": 4943,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797034833.3857317,
    1797036382.6860332,
-   1797036982.6858556
+   1797036982.6858556,
+   1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 128.82177114486694,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "ZsooD3d5brJLVub5fp7BxHS5oMnSLZT5ijwuhEcpump",
-    "name": "EVERYONE SELL",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SELL",
-    "t": 1797034137.9409268
-   },
-   {
-    "dauer": 210.08034443855286,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "HEDav9BhVp8hwjbDetZjyiYqEWk65LjJecYJBYefpump",
-    "name": "Trump Accounts",
-    "sol": 0.14891707100000018,
-    "spaet": false,
-    "symbol": "TA",
-    "t": 1797034152.8982127
-   },
-   {
-    "mint": "8h2Sicek1fu5eKajMEp2dtWRvxLYV2Le6sucqLyEpump",
-    "spaet": true,
-    "t": 1797034208.3347945
-   },
-   {
-    "dauer": 450.6080367565155,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "93e3JWQ4FuCG64H8DrqD3DS8hdHCav2pNFEpdtDBpump",
-    "name": "NIHAO",
-    "sol": 4.645349558000005,
-    "spaet": false,
-    "symbol": "NHO",
-    "t": 1797034264.207672
-   },
    {
     "dauer": 87.89506793022156,
     "ersteller_verkauft": true,
@@ -1333,6 +1296,55 @@
     "spaet": false,
     "symbol": "Calypsius",
     "t": 1797037523.9180005
+   },
+   {
+    "mint": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD",
+    "spaet": true,
+    "t": 1797037626.5512836
+   },
+   {
+    "dauer": 542.5379848480225,
+    "ersteller_verkauft": true,
+    "kaeufer": 662,
+    "mint": "Dev11tH8vCkgvCL7yqs2T8fRSipFDLNtHF1KnQkMpump",
+    "name": "got",
+    "sol": 85.00334107099978,
+    "spaet": false,
+    "symbol": "got",
+    "t": 1797037645.3080816
+   },
+   {
+    "dauer": 87.42685222625732,
+    "ersteller_verkauft": false,
+    "kaeufer": 75,
+    "mint": "HSxS5rgKxxyCqqs2fSvTczX1a9SwB9hkyZN6cvjWpump",
+    "name": "Starknet",
+    "sol": 85.00535917700005,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1797037659.6272361
+   },
+   {
+    "dauer": 1477.6087827682495,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "6kyiJbwQ9DKVb6sJXX6xV4CAYoUY5BK3LedfCjh8pump",
+    "name": "$GTA6 Coin Solana",
+    "sol": 85.00535920099998,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1797037692.777956
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump",
+    "name": "Two Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TINU",
+    "t": 1797037695.16076
    }
   ],
   "uebersicht": 1797037282.6836116
