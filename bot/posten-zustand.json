@@ -866,38 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4941,
+ "laeufe": 4942,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797033933.354338,
    1797034833.3857317,
    1797036382.6860332,
    1797036982.6858556
   ],
   "stunde": [
-   {
-    "dauer": 529.7520043849945,
-    "ersteller_verkauft": true,
-    "kaeufer": 546,
-    "mint": "Gxb2Zpgf4bdtrupcptmoTer1JZNR6BezEkbJcrdfpump",
-    "name": "Nvidia Chip Lock",
-    "sol": 84.85034636799989,
-    "spaet": false,
-    "symbol": "CHIP LOCK",
-    "t": 1797033861.7347252
-   },
-   {
-    "dauer": 148.01353406906128,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "ADLqxcLWfiEDK3UdD8pQbH5ccao6We4scsxAYJovpump",
-    "name": "BetOnBlack",
-    "sol": 0.21071446500000016,
-    "spaet": false,
-    "symbol": "BetOnBlak",
-    "t": 1797033888.4510417
-   },
    {
     "dauer": 128.82177114486694,
     "ersteller_verkauft": false,
@@ -1318,6 +1295,44 @@
     "spaet": false,
     "symbol": "小神仙",
     "t": 1797037149.3204072
+   },
+   {
+    "dauer": 426.0338988304138,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9jvcHMkbzXGXbvTzK7t3k8S83qZD3VZDPcEDzQ4vpump",
+    "name": "PIRATETOKEN",
+    "sol": 0.042956283000000275,
+    "spaet": false,
+    "symbol": "PIRATETOK",
+    "t": 1797037352.0726864
+   },
+   {
+    "mint": "HmWhjuhBQhjDwFbAoksdgQ9k3Fu4MPb4fphxUcNoDHnx",
+    "spaet": true,
+    "t": 1797037441.5655785
+   },
+   {
+    "dauer": 1474.8164336681366,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "9eqZkSN6JdHKwqAwHPy6FkcbzgbAYCn7gGq7Uscapump",
+    "name": "Dog Think",
+    "sol": 0.1205858759999997,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1797037478.7767076
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump",
+    "name": "Calypsius Maximus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Calypsius",
+    "t": 1797037523.9180005
    }
   ],
   "uebersicht": 1797037282.6836116
