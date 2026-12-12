@@ -872,27 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5121,
+ "laeufe": 5122,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797083569.3595293,
    1797085109.2352715,
    1797085709.978608,
    1797086309.3508122
   ],
   "stunde": [
-   {
-    "dauer": 378.5636303424835,
-    "ersteller_verkauft": false,
-    "kaeufer": 170,
-    "mint": "DvSR8fhfj3Ud1Tp2Ky3w2Ny2QGsZ4hWBFqab3qrpump",
-    "name": "Heartbeat",
-    "sol": 85.00535936900019,
-    "spaet": false,
-    "symbol": "BEAT",
-    "t": 1797083454.749424
-   },
    {
     "mint": "7gXyAphkArC5rKfpBf8fY5wV4y3q8ydB2egY3tCfpump",
     "spaet": true,
@@ -1096,6 +1084,22 @@
     "mint": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
     "spaet": true,
     "t": 1797086887.841806
+   },
+   {
+    "mint": "2AKnMbMnkzav3sXUBN4V9QgMhxzXwg1387s9gbTnikhd",
+    "spaet": true,
+    "t": 1797086948.4256918
+   },
+   {
+    "dauer": 30.550185680389404,
+    "ersteller_verkauft": false,
+    "kaeufer": 184,
+    "mint": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+    "name": "SCATCOIN",
+    "sol": 67.81614036699992,
+    "spaet": false,
+    "symbol": "SCAT",
+    "t": 1797086997.5726383
    }
   ],
   "uebersicht": 1797086309.3508122
