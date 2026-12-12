@@ -872,26 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5183,
+ "laeufe": 5184,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797101831.747028,
    1797103976.1646926,
-   1797104276.279905
+   1797104276.279905,
+   1797104576.6923006
   ],
   "stunde": [
-   {
-    "dauer": 239.68480706214905,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "FuYNpvqZZxXWGqXs8KctJSBALLDxVqZqXArgJHg2pump",
-    "name": "Weird Cat",
-    "sol": 0.07395674199999992,
-    "spaet": false,
-    "symbol": "WEIRDCAT",
-    "t": 1797100802.7778606
-   },
    {
     "dauer": 1883.9080657958984,
     "ersteller_verkauft": false,
@@ -1218,6 +1208,49 @@
     "spaet": false,
     "symbol": "editz.fun",
     "t": 1797104083.8360121
+   },
+   {
+    "mint": "8vRWWWwq7QBKAjgx4krzYW9YQ6j21pKThoEYyFV1pump",
+    "spaet": true,
+    "t": 1797104338.689157
+   },
+   {
+    "dauer": 142.24906659126282,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "2iYa6ojGUB5eqpCwrdaYgonMi8Tp8SXuN1jyndSHpump",
+    "name": "SPOON",
+    "sol": 0.32808949199999987,
+    "spaet": false,
+    "symbol": "SPONON",
+    "t": 1797104363.8216045
+   },
+   {
+    "dauer": 417.15573930740356,
+    "ersteller_verkauft": false,
+    "kaeufer": 579,
+    "mint": "9cjr5Lzr8eiATHh6YqnmGTgQ6Q6tMcNFZMsZYkDZnbPE",
+    "name": "King Of The Hill",
+    "sol": 85.28666386899972,
+    "spaet": false,
+    "symbol": "KOTH",
+    "t": 1797104384.2715998
+   },
+   {
+    "mint": "5BvJcdeeVF7AjSLsGq3RNQoF9UHrxdQ5T4QWNRuypump",
+    "spaet": true,
+    "t": 1797104422.4614782
+   },
+   {
+    "dauer": 72.50619149208069,
+    "ersteller_verkauft": true,
+    "kaeufer": 350,
+    "mint": "2ynQ8GEudG3dDo28jpcXvTkDdGkFqiN3bEyRiSpnvbyg",
+    "name": "Claudeligula",
+    "sol": 83.30618229299978,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797104500.5993073
    }
   ],
   "uebersicht": 1797101532.2151153
