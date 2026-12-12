@@ -866,36 +866,13 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4962,
+ "laeufe": 4963,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797039749.3199604,
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 192.36302828788757,
-    "ersteller_verkauft": false,
-    "kaeufer": 787,
-    "mint": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
-    "name": "Greatest Of All Tokens",
-    "sol": 85.00536053799996,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1797039548.8928704
-   },
-   {
-    "dauer": 128.32092905044556,
-    "ersteller_verkauft": true,
-    "kaeufer": 587,
-    "mint": "BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump",
-    "name": "Keegan's Wish Frog",
-    "sol": 85.00536142999967,
-    "spaet": false,
-    "symbol": "KEEGAN",
-    "t": 1797039724.8455045
-   },
    {
     "dauer": 550.2096774578094,
     "ersteller_verkauft": true,
@@ -1378,6 +1355,22 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797043053.2391276
+   },
+   {
+    "mint": "21AsnUe7vHq7MmpiG71Pe6ECv7Ro9zErQKSFWh2Xpump",
+    "spaet": true,
+    "t": 1797043179.2219648
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "jY8DH3P138xCXCEiYLC359TJRwUo2GviQbu6R47pump",
+    "name": "National Oil Asset Fund",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1797043234.2462351
    }
   ],
   "uebersicht": 1797040951.5606923
