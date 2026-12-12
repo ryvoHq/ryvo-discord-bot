@@ -866,19 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5016,
+ "laeufe": 5017,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797055588.696124,
-   1797057126.9467614
+   1797057126.9467614,
+   1797058326.4697475,
+   1797058326.4697475
   ],
   "stunde": [
-   {
-    "mint": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
-    "spaet": true,
-    "t": 1797054646.4005718
-   },
    {
     "dauer": 196.75591325759888,
     "ersteller_verkauft": false,
@@ -1137,6 +1134,44 @@
     "mint": "9Xr9poPb7MKVyEceTFtGkNGUJH1Mqicg5zcdbxbKMe5U",
     "spaet": true,
     "t": 1797057792.5009882
+   },
+   {
+    "dauer": 310.61587142944336,
+    "ersteller_verkauft": true,
+    "kaeufer": 483,
+    "mint": "Avdi2yk9D4DxdsRQp3Bgz9jNmTtsM1GUmy4Uq8et5xFn",
+    "name": "Burn",
+    "sol": 85.21934432599993,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797058100.6595452
+   },
+   {
+    "dauer": 81.32703256607056,
+    "ersteller_verkauft": false,
+    "kaeufer": 60,
+    "mint": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+    "name": "MOMMALIEN",
+    "sol": 85.00535922999994,
+    "spaet": false,
+    "symbol": "MOMMALIEN",
+    "t": 1797058108.362262
+   },
+   {
+    "mint": "8YY3LXn9S83ezLTfkZhzWowLen3SKfMWoYmzmQUVpump",
+    "spaet": true,
+    "t": 1797058185.058931
+   },
+   {
+    "dauer": 189.232182264328,
+    "ersteller_verkauft": true,
+    "kaeufer": 548,
+    "mint": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE",
+    "name": "SHLONG",
+    "sol": 88.07704623899997,
+    "spaet": false,
+    "symbol": "SHLONG",
+    "t": 1797058323.9119434
    }
   ],
   "uebersicht": 1797055888.812053
