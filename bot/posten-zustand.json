@@ -861,10 +861,12 @@
  "indizes_tag": "2026-12-11",
  "krypto_tag": "2026-12-11",
  "lab_log_tag": "2026-12-11",
- "lab_scan": "2026-12-11",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-12",
+ "lab_tageslog": [
+  "Short WTI crude 00:10 UTC, open at 76.43"
+ ],
  "lab_woche": "2026-W49",
- "laeufe": 4929,
+ "laeufe": 4930,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,49 +876,6 @@
    1797033933.354338
   ],
   "stunde": [
-   {
-    "dauer": 27.32181739807129,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "D8KhbqQyRAZxZL9paUrHAztxReFbWPRyBw28WVsqpump",
-    "name": "ROBOT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROBOT",
-    "t": 1797030400.9601464
-   },
-   {
-    "dauer": 405.6424136161804,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "FTE2BmzEYHZXmiCwtKS9QU2ndY92AwG8nWwwGf2pump",
-    "name": "🐸 Moon Frog",
-    "sol": 0.1817985689999997,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1797030414.2394025
-   },
-   {
-    "mint": "8JyCrQzGj8FqgjJBbE7ACSQCCsUSKGLHcei3QXVBpump",
-    "spaet": true,
-    "t": 1797030434.4590635
-   },
-   {
-    "dauer": 68.04302620887756,
-    "ersteller_verkauft": false,
-    "kaeufer": 585,
-    "mint": "BPQEGH85Dv9ZhPvUV6wZwhAKezt3YZdetTvdFjnFpump",
-    "name": "Rent Coin",
-    "sol": 85.59484683799987,
-    "spaet": false,
-    "symbol": "RENTCOIN",
-    "t": 1797030470.623775
-   },
-   {
-    "mint": "ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump",
-    "spaet": true,
-    "t": 1797030505.2372053
-   },
    {
     "dauer": 1620.61794090271,
     "ersteller_verkauft": true,
@@ -1205,6 +1164,33 @@
     "spaet": false,
     "symbol": "BetOnBlak",
     "t": 1797033888.4510417
+   },
+   {
+    "dauer": 128.82177114486694,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "ZsooD3d5brJLVub5fp7BxHS5oMnSLZT5ijwuhEcpump",
+    "name": "EVERYONE SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1797034137.9409268
+   },
+   {
+    "dauer": 210.08034443855286,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "HEDav9BhVp8hwjbDetZjyiYqEWk65LjJecYJBYefpump",
+    "name": "Trump Accounts",
+    "sol": 0.14891707100000018,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1797034152.8982127
+   },
+   {
+    "mint": "8h2Sicek1fu5eKajMEp2dtWRvxLYV2Le6sucqLyEpump",
+    "spaet": true,
+    "t": 1797034208.3347945
    }
   ],
   "uebersicht": 1797033633.6580365

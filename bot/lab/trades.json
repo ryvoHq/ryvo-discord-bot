@@ -303,5 +303,20 @@
   "geschlossen": "2026-12-07T02:02:31.723381+00:00",
   "r": -1.04,
   "lehre": "Stopped after 2 days; best point was +0.3R."
+ },
+ {
+  "id": "2026-12-12-xyz:CL",
+  "coin": "xyz:CL",
+  "name": "WTI crude",
+  "seite": "short",
+  "eroeffnet": "2026-12-12T00:10:39.102728+00:00",
+  "einstieg": 76.43,
+  "stop": 80.03557142857144,
+  "ziel": 69.21885714285715,
+  "grund": "Daily close 76.41 below the prior 20-day low 79.08 and below the 50-day average 88.56.",
+  "status": "offen",
+  "hoch": 76.43,
+  "tief": 76.43,
+  "nachricht": "1581100942755893290"
  }
 ]
