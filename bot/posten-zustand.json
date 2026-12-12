@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5222,
+ "laeufe": 5223,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,17 +881,6 @@
    1797113704.3163986
   ],
   "stunde": [
-   {
-    "dauer": 16.0323326587677,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5UmhXCWHBCY2otzRXs6J2dRUx2kHre29gmLqNHGVpump",
-    "name": "Cheeks",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Cheeks",
-    "t": 1797111571.4309273
-   },
    {
     "dauer": 291.140141248703,
     "ersteller_verkauft": true,
@@ -1294,6 +1283,27 @@
     "spaet": false,
     "symbol": "GPT-5.6",
     "t": 1797114877.8336952
+   },
+   {
+    "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
+    "spaet": true,
+    "t": 1797114974.2318609
+   },
+   {
+    "dauer": 214.45833587646484,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "FK73gSVFNVB75KtPDn7ThLz7ZRiaLMYiK3eTqS9zbCff",
+    "name": "Tiny Pizza",
+    "sol": 0.09122913100000002,
+    "spaet": false,
+    "symbol": "TINYPIZZ",
+    "t": 1797115064.6708171
+   },
+   {
+    "mint": "AcX8VDvrvJaEA3kFvRxNrTgeLHnYpcsh2Kg2jUAZpump",
+    "spaet": true,
+    "t": 1797115084.1347165
    }
   ],
   "uebersicht": 1797113404.1400506
