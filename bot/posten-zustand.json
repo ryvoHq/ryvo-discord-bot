@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5190,
+ "laeufe": 5191,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797105519.0747569
   ],
   "stunde": [
-   {
-    "mint": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
-    "spaet": true,
-    "t": 1797102598.5656927
-   },
    {
     "dauer": 486.0217230319977,
     "ersteller_verkauft": false,
@@ -1221,6 +1216,28 @@
     "spaet": false,
     "symbol": "Private",
     "t": 1797106097.009238
+   },
+   {
+    "dauer": 172.81958436965942,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "8c4MwHsHw9YG51osAVAUFRdDxHW2zrWoyWqjj7wWpump",
+    "name": "Jarvis, end that shit",
+    "sol": 84.90758278699967,
+    "spaet": false,
+    "symbol": "JARVIS",
+    "t": 1797106200.335728
+   },
+   {
+    "dauer": 43.37435746192932,
+    "ersteller_verkauft": true,
+    "kaeufer": 221,
+    "mint": "HmmBo9HMprtSFGE9ZuUuMPLDtRt9wuasd3Zy8khEpump",
+    "name": "All Inu",
+    "sol": 85.00535971099997,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1797106263.9471798
    }
   ],
   "uebersicht": 1797106119.595472
