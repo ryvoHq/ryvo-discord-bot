@@ -872,36 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5216,
+ "laeufe": 5217,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797110662.8587022,
    1797111904.9574335,
-   1797113104.251306
+   1797113104.251306,
+   1797113704.3163986
   ],
   "stunde": [
-   {
-    "dauer": 445.3406562805176,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Do2rQ2Hca6eSAD2RGakxALy66dNHTCYmyU1n8zr1pump",
-    "name": "Patryk",
-    "sol": 0.15725260300000005,
-    "spaet": false,
-    "symbol": "PRYK",
-    "t": 1797109969.3347065
-   },
-   {
-    "mint": "3YpC2otuEiz6HZPdomRmhWHqffo827aiqeikvCiwpump",
-    "spaet": true,
-    "t": 1797109975.4602299
-   },
-   {
-    "mint": "6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump",
-    "spaet": true,
-    "t": 1797110085.3908734
-   },
    {
     "dauer": 896.376547574997,
     "ersteller_verkauft": true,
@@ -1271,6 +1251,50 @@
     "spaet": false,
     "symbol": "Raindeer",
     "t": 1797113264.2080467
+   },
+   {
+    "dauer": 85.00545883178711,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "8zsxRnrhynvn91k7FJYrubkuA5p49jAxEQGTsTuNpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797113443.3201506
+   },
+   {
+    "dauer": 172.12227821350098,
+    "ersteller_verkauft": false,
+    "kaeufer": 355,
+    "mint": "CJvdHcm3idUtXMPCyemGEWTaaEsorkDXx2Jj6Akzpump",
+    "name": "Just a cat",
+    "sol": 83.22964123699997,
+    "spaet": false,
+    "symbol": "cat",
+    "t": 1797113475.4047506
+   },
+   {
+    "dauer": 73.2327835559845,
+    "ersteller_verkauft": true,
+    "kaeufer": 206,
+    "mint": "5fkdobJaX4A8kVCiH39ogYrM749vwR7trY8dfDSepump",
+    "name": "Goon God",
+    "sol": 83.48115859899997,
+    "spaet": false,
+    "symbol": "GOON",
+    "t": 1797113565.538542
+   },
+   {
+    "dauer": 245.75696682929993,
+    "ersteller_verkauft": true,
+    "kaeufer": 628,
+    "mint": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+    "name": "TEAM CAT",
+    "sol": 85.7848747379999,
+    "spaet": false,
+    "symbol": "TCAT",
+    "t": 1797113609.970014
    }
   ],
   "uebersicht": 1797113404.1400506
