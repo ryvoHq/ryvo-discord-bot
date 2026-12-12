@@ -872,70 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5115,
+ "laeufe": 5116,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797082069.8427448,
    1797083569.3595293,
-   1797085109.2352715
+   1797085109.2352715,
+   1797085709.978608
   ],
   "stunde": [
-   {
-    "dauer": 182.49004459381104,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5Cewe7q44cCV3uiMAaK3wGw1pCNrKiAJsGmiuDuhfZnz",
-    "name": "Padoru",
-    "sol": 0.16720117800000012,
-    "spaet": false,
-    "symbol": "パドル",
-    "t": 1797081848.0785503
-   },
-   {
-    "dauer": 551.0960953235626,
-    "ersteller_verkauft": false,
-    "kaeufer": 655,
-    "mint": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
-    "name": "Hepe the Horse",
-    "sol": 85.00536150499984,
-    "spaet": false,
-    "symbol": "HEPE",
-    "t": 1797081928.2832544
-   },
-   {
-    "dauer": 333.7943675518036,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
-    "name": "Brok",
-    "sol": 85.00535908400003,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797082033.654447
-   },
-   {
-    "dauer": 154.96233701705933,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "GyPsrLF4o9phbLEY3RhqVk2YgctAsn3gLHV15KR1pump",
-    "name": "The Amazon Monkey",
-    "sol": 0.0930751150000004,
-    "spaet": false,
-    "symbol": "ELIZABETH",
-    "t": 1797082040.0926943
-   },
-   {
-    "dauer": 79.64603471755981,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "27MgDb5nDTaawgkeiF7w32m9y1EKT3CFGg8b7fCSpump",
-    "name": "No Fold",
-    "sol": 0.8801562919999999,
-    "spaet": false,
-    "symbol": "BLKSHEEP",
-    "t": 1797082107.3489208
-   },
    {
     "dauer": 48.92378377914429,
     "ersteller_verkauft": true,
@@ -1201,6 +1146,17 @@
     "mint": "C3PtLPiQ1FsDx3MYvvjBzR536rKsQEhfaVVD4RQ5pump",
     "spaet": true,
     "t": 1797085277.4150407
+   },
+   {
+    "dauer": 388.2800850868225,
+    "ersteller_verkauft": false,
+    "kaeufer": 723,
+    "mint": "8ct6AgjAzm5aqqXE1U36Ggmxj4CjDRUGfEJiPMcipump",
+    "name": "The Man",
+    "sol": 85.00536136099986,
+    "spaet": false,
+    "symbol": "man",
+    "t": 1797085560.674548
    }
   ],
   "uebersicht": 1797082669.4830725
