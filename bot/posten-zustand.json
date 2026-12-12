@@ -872,27 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5085,
+ "laeufe": 5086,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "7pPXXjfi469xU1X5nRVijUBWVuk8ZbSNrJovM5dVETCH",
-    "spaet": true,
-    "t": 1797073747.064819
-   },
-   {
-    "dauer": 148.11979150772095,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "GN2qJwVSzxo6DyLjxk58G33dRy74kdSzzdSQDEQbpump",
-    "name": "Feral Specter",
-    "sol": 0.3898058469999998,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1797073752.0472238
-   },
    {
     "dauer": 515.0788836479187,
     "ersteller_verkauft": true,
@@ -1253,6 +1237,55 @@
     "spaet": false,
     "symbol": "KIMCHI",
     "t": 1797077187.1841645
+   },
+   {
+    "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack",
+    "spaet": true,
+    "t": 1797077246.750174
+   },
+   {
+    "dauer": 1061.4246089458466,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump",
+    "name": "$POONtang POULTRY",
+    "sol": 0.10784741100000009,
+    "spaet": false,
+    "symbol": "$POONTANG",
+    "t": 1797077256.1514678
+   },
+   {
+    "dauer": 1.2140007019042969,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3NAbu5s16cLK9WEZqmQRVM2duPZAEbg1qftKRygqpump",
+    "name": "Darkfarms",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Darkfarms",
+    "t": 1797077391.7282226
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RXqCb2Fdhn5oMFiLQFjKuF3CEsJCPd5zmZCiFiepump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1797077399.5693266
+   },
+   {
+    "dauer": 37.99738264083862,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "BnKmwoUBLfDFsXQAXjgcF48JbbD6tuvyFvUgq2Sepump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797077431.8905194
    }
   ],
   "uebersicht": 1797075392.338145
