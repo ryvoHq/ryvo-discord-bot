@@ -872,43 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5219,
+ "laeufe": 5220,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797110662.8587022,
    1797111904.9574335,
    1797113104.251306,
    1797113704.3163986
   ],
   "stunde": [
-   {
-    "dauer": 937.1558840274811,
-    "ersteller_verkauft": true,
-    "kaeufer": 535,
-    "mint": "9C7ab3Tfhzt9FeGDW7baEvAhsoBb416ABf7koDA1pump",
-    "name": "Fuck You Higher",
-    "sol": 86.50445980999994,
-    "spaet": false,
-    "symbol": "HIGHER",
-    "t": 1797110465.347665
-   },
-   {
-    "mint": "Y7th4YZrLKmavGZDiwLSHW3DRjRwip7fPt3oJXWpump",
-    "spaet": true,
-    "t": 1797110685.8786094
-   },
-   {
-    "dauer": 298.7271625995636,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "zZPzm2TZhSYPXXVA7S15P7BxSrd5zK361Nvu32fpump",
-    "name": "Chicken",
-    "sol": 0.153054163999999,
-    "spaet": false,
-    "symbol": "CHKN",
-    "t": 1797110734.751386
-   },
    {
     "mint": "GRs6DwNZEHGpUcxyz9DoyQBjBeh3i5Lw9yv9DJVMZbLW",
     "spaet": true,
@@ -1322,6 +1294,27 @@
     "spaet": false,
     "symbol": "AUAI",
     "t": 1797113975.2408864
+   },
+   {
+    "mint": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+    "spaet": true,
+    "t": 1797114068.821748
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+    "name": "PumpBeat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPBEAT",
+    "t": 1797114151.9462547
+   },
+   {
+    "mint": "2Qn9Uj9bu9ozmYS3ochVtzZ9htfkT6QgVPDohBknpump",
+    "spaet": true,
+    "t": 1797114229.0031686
    }
   ],
   "uebersicht": 1797113404.1400506
