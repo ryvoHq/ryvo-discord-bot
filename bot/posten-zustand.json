@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4974,
+ "laeufe": 4975,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,44 +876,6 @@
    1797046140.8751137
   ],
   "stunde": [
-   {
-    "dauer": 72.75447678565979,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "3MXXXkrhzRqxLoBoa6bYuzZR2RhJ5aZHvv91qv1zpump",
-    "name": "Quantum Panic",
-    "sol": 85.00535917000003,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1797042923.6580322
-   },
-   {
-    "mint": "CHkeRLQdBBwwsGjBXTb9J34rq1smmUvBRaL339Rpump",
-    "spaet": true,
-    "t": 1797042927.8170104
-   },
-   {
-    "dauer": 93.53545689582825,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "3tYA53J2vKHMThvB6tLuVE2xkDLUaBBGDDnD1q3Apump",
-    "name": "HAVOC",
-    "sol": 0.14802173600000051,
-    "spaet": false,
-    "symbol": "$HAVOC",
-    "t": 1797042940.9153757
-   },
-   {
-    "dauer": 322.3050079345703,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "8RUy7K3yBv4baScL182pNPoaX844rjYD1SzMiPLxpump",
-    "name": "goku coin",
-    "sol": 0.09797408199999982,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797043053.2391276
-   },
    {
     "mint": "21AsnUe7vHq7MmpiG71Pe6ECv7Ro9zErQKSFWh2Xpump",
     "spaet": true,
@@ -1190,6 +1152,38 @@
     "spaet": false,
     "symbol": "MoonPepe",
     "t": 1797046365.0030735
+   },
+   {
+    "mint": "3mvgPTjm7MJGXqxxYnvFFSk6YLJ1ff6Pu1cFNyhJpump",
+    "spaet": true,
+    "t": 1797046457.784975
+   },
+   {
+    "mint": "FadU7fXiUU2aFRpEhpFgvwB4LDC8ePupUvi3E1qjpump",
+    "spaet": true,
+    "t": 1797046461.0300303
+   },
+   {
+    "dauer": 258.1770007610321,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "GS6vV3w8HS47R9pYrco5kBiVkED29L83XdAcuRsjpump",
+    "name": "BULL",
+    "sol": 0.23180992999999805,
+    "spaet": false,
+    "symbol": "BULL",
+    "t": 1797046580.0133843
+   },
+   {
+    "dauer": 412.8883218765259,
+    "ersteller_verkauft": false,
+    "kaeufer": 541,
+    "mint": "GBQWH2aTPEZc1AkZhSg31UaheG2TjNPjdR4kKQuspump",
+    "name": "COK",
+    "sol": 84.20784713999983,
+    "spaet": false,
+    "symbol": "COK",
+    "t": 1797046695.9215906
    }
   ],
   "uebersicht": 1797044940.6316102
