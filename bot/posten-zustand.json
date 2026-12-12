@@ -872,16 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5080,
+ "laeufe": 5081,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "4dpF2jHrKZ9a8FmD4BzrU5C8xdvADzuwrFUGwhbfpump",
-    "spaet": true,
-    "t": 1797072295.6309428
-   },
    {
     "mint": "AvdpRiTmWL95P52gng7Vgd8QrMmstpmiC4xK3PpKpump",
     "spaet": true,
@@ -1208,6 +1203,39 @@
     "mint": "DJMQDmKK4emPPAkmVJj6Nn9ouomqQEWyBoiQEvXLpump",
     "spaet": true,
     "t": 1797075558.8971062
+   },
+   {
+    "dauer": 6.695846080780029,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BiF4ZysJyvQ2Hp57eJsV8R6Tj4VJNooFWHU1MV2hpump",
+    "name": "shawty",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "shawty",
+    "t": 1797075871.9167514
+   },
+   {
+    "dauer": 102.12620830535889,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "ieugSXHpdExmTDFzK4e3jjkcLuQ2zqLnJzDPPGopump",
+    "name": "Vegeta Coin",
+    "sol": 0.24348704999999984,
+    "spaet": false,
+    "symbol": "VC",
+    "t": 1797075940.2546864
+   },
+   {
+    "dauer": 2.8465185165405273,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2ZsEThdMbKxNZyFZ7zk8TDJJ4hZbirRdfd9TEd4Mpump",
+    "name": "shawty",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "shawty",
+    "t": 1797075962.1790056
    }
   ],
   "uebersicht": 1797075392.338145
