@@ -866,71 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4952,
+ "laeufe": 4953,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797036982.6858556,
    1797037882.8015733,
    1797039749.3199604,
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 1186.3368968963623,
-    "ersteller_verkauft": false,
-    "kaeufer": 911,
-    "mint": "HFGT2vD8gCPGb8Xj6BPoUgTfdPwoXMFsDo2hjAUFpump",
-    "name": "Showhands",
-    "sol": 83.46768084699951,
-    "spaet": false,
-    "symbol": "HANDS",
-    "t": 1797036757.844739
-   },
-   {
-    "dauer": 107.21709513664246,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "99cuvp14qsc4XtzbgXRcKCzbyMEUL6Y9TEYGqgmNpump",
-    "name": "Feral Specter",
-    "sol": 0.3167843490000001,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1797036924.035459
-   },
-   {
-    "dauer": 84.23174834251404,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "CnqocpfRGUn1HD3qHcCY7b34FHSpPaUvDFFYt9bqpump",
-    "name": "LMAO",
-    "sol": 2.5572360529999996,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797036966.3188682
-   },
-   {
-    "dauer": 152.47858881950378,
-    "ersteller_verkauft": false,
-    "kaeufer": 382,
-    "mint": "GinTA2aXEET2DEL32X9MmA3rk1m8EbupZc2JTUsipump",
-    "name": "Snowball",
-    "sol": 85.00536021499973,
-    "spaet": false,
-    "symbol": "Snowball",
-    "t": 1797037008.8614745
-   },
-   {
-    "dauer": 1981.6317701339722,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "GUQXfVx8hYuN4rpS3Uy6fkLqkjvDGNUGuMTCGbmmpump",
-    "name": "QUANTBABY",
-    "sol": 0.44246662500000006,
-    "spaet": false,
-    "symbol": "QB",
-    "t": 1797037018.8601348
-   },
    {
     "dauer": 867.0052387714386,
     "ersteller_verkauft": true,
@@ -1306,6 +1250,50 @@
     "spaet": false,
     "symbol": "EMZMEQ",
     "t": 1797040310.461954
+   },
+   {
+    "dauer": 8.587177038192749,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump",
+    "name": "the savior of bitcoin",
+    "sol": 85.00535907199999,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1797040388.4149654
+   },
+   {
+    "dauer": 3.667290210723877,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GWvxUNGCgWhmjSY1bSDw3Pbt5njYYr6HzvxAN7Nypump",
+    "name": "kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Kimchi",
+    "t": 1797040496.0474315
+   },
+   {
+    "dauer": 48.38258242607117,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "CxX4C3TD4QRwuhrURw4oNyjUT2zkpP2HfLzBU2fopump",
+    "name": "the savior of bitcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1797040503.701569
+   },
+   {
+    "dauer": 2.0272982120513916,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7Wj75af6d9M3EQNsWCmQ7MRKU56kLf7tKneVvzmKpump",
+    "name": "Complete Failure",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "EMZMEQ",
+    "t": 1797040623.490518
    }
   ],
   "uebersicht": 1797037282.6836116
