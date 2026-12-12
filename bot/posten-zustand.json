@@ -866,64 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5015,
+ "laeufe": 5016,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797054389.0400496,
    1797055588.696124,
    1797057126.9467614
   ],
   "stunde": [
-   {
-    "dauer": 866.5517361164093,
-    "ersteller_verkauft": false,
-    "kaeufer": 767,
-    "mint": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump",
-    "name": "Pablo",
-    "sol": 88.68512217399909,
-    "spaet": false,
-    "symbol": "Pablo",
-    "t": 1797054167.1575677
-   },
-   {
-    "mint": "6VLPy2D3EJPodsUVUYVJcYD7CK5LYo3Q82zRq5CksCxp",
-    "spaet": true,
-    "t": 1797054222.3704727
-   },
-   {
-    "dauer": 167.17796111106873,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "Hr3QiYk8GhpCMBJHmMjqjygyn38px1Chrit7CXgrpump",
-    "name": "Heartbeat",
-    "sol": 85.10441288199999,
-    "spaet": false,
-    "symbol": "BEAT",
-    "t": 1797054236.580426
-   },
-   {
-    "dauer": 62.003090143203735,
-    "ersteller_verkauft": false,
-    "kaeufer": 60,
-    "mint": "5T9xzpqmGuxrukjNoYnix98RNMoSr6bk1kaGkWBopump",
-    "name": "Heartbeat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HEART",
-    "t": 1797054251.672604
-   },
-   {
-    "dauer": 505.04192662239075,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "56zozbzRtLWhQ7HdLuSgZ8LHQCC6RSowayx6Fitapump",
-    "name": "AJ Took It",
-    "sol": 0.26847921500000055,
-    "spaet": false,
-    "symbol": "$TOOKIT",
-    "t": 1797054293.515557
-   },
    {
     "mint": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
     "spaet": true,
@@ -1182,6 +1132,11 @@
     "spaet": false,
     "symbol": "$SHIFT",
     "t": 1797057677.671901
+   },
+   {
+    "mint": "9Xr9poPb7MKVyEceTFtGkNGUJH1Mqicg5zcdbxbKMe5U",
+    "spaet": true,
+    "t": 1797057792.5009882
    }
   ],
   "uebersicht": 1797055888.812053
