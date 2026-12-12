@@ -872,58 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5150,
+ "laeufe": 5151,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797093334.9163775,
-   1797093634.991268
+   1797093634.991268,
+   1797095434.92711,
+   1797095434.92711
   ],
   "stunde": [
-   {
-    "dauer": 367.611927986145,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "8yBbZfjV1um8fxmMnCeCmzBqRX1QFuEHJKyU9bWDpump",
-    "name": "BRAINROTABS.FUN™",
-    "sol": 0.22074563900000113,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1797091575.1647305
-   },
-   {
-    "dauer": 282.3721168041229,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "3hPajGsVuXE2ZEzWazoidUiHVgidUFRoW8tGZGnwpump",
-    "name": "DERPCAT",
-    "sol": 0.24147869799999974,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1797091579.6064432
-   },
-   {
-    "dauer": 417.9110224246979,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "GU3yjJy9ugMWkJAGaiPeN1PwnrH6W3XBdxXXw1LGg2fd",
-    "name": "The Swiftie Era",
-    "sol": 85.00535915100006,
-    "spaet": false,
-    "symbol": "Taylor",
-    "t": 1797091607.955625
-   },
-   {
-    "dauer": 116.3033595085144,
-    "ersteller_verkauft": true,
-    "kaeufer": 319,
-    "mint": "BdCWSrogzwYYbpAgnGuhXvHBnNXBXyd22FKKR1tQpump",
-    "name": "Sock & Pussy 500",
-    "sol": 85.00535941699998,
-    "spaet": false,
-    "symbol": "S&P500",
-    "t": 1797091781.4976377
-   },
    {
     "dauer": 76.68761658668518,
     "ersteller_verkauft": false,
@@ -1342,6 +1300,28 @@
     "mint": "BpRrebDxEL9w4HQv7behkz95TDGUZpq4QBxrTJbFpump",
     "spaet": true,
     "t": 1797095087.3699303
+   },
+   {
+    "dauer": 1137.603422164917,
+    "ersteller_verkauft": true,
+    "kaeufer": 672,
+    "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+    "name": "Ket",
+    "sol": 85.2658102809995,
+    "spaet": false,
+    "symbol": "KET",
+    "t": 1797095211.1499662
+   },
+   {
+    "dauer": 1852.0264203548431,
+    "ersteller_verkauft": false,
+    "kaeufer": 490,
+    "mint": "F7ytnLFohkQquR1WpmwMsurQu75RHBoNiH9jQPLWpump",
+    "name": "quantom",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "quantom",
+    "t": 1797095410.7482681
    }
   ],
   "uebersicht": 1797094235.0810025
