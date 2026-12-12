@@ -872,54 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5214,
+ "laeufe": 5215,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797109462.417515,
    1797109762.7867167,
    1797110662.8587022,
-   1797111904.9574335
+   1797111904.9574335,
+   1797113104.251306
   ],
   "stunde": [
-   {
-    "mint": "6nqQEywpA3mpPN8KWLkh2DSfhLg2mR8FdJVFbXRUpump",
-    "spaet": true,
-    "t": 1797109216.8646135
-   },
-   {
-    "dauer": 197.35923218727112,
-    "ersteller_verkauft": true,
-    "kaeufer": 602,
-    "mint": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
-    "name": "Justice For Poppy",
-    "sol": 83.1268858390001,
-    "spaet": false,
-    "symbol": "POPPY",
-    "t": 1797109282.9120233
-   },
-   {
-    "dauer": 2.1861412525177,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "9QVTGG2DDgSG8wz4pUxhZAiWEWKnymYg4WU4Dnrppump",
-    "name": "Santa Snoopy",
-    "sol": 85.00535906799998,
-    "spaet": false,
-    "symbol": "SANOPY",
-    "t": 1797109309.3055162
-   },
-   {
-    "dauer": 1396.6899137496948,
-    "ersteller_verkauft": false,
-    "kaeufer": 764,
-    "mint": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
-    "name": "Cephalon",
-    "sol": 65.22971246200008,
-    "spaet": false,
-    "symbol": "Cephalon",
-    "t": 1797109493.037577
-   },
    {
     "dauer": 450.45289373397827,
     "ersteller_verkauft": true,
@@ -1238,6 +1200,77 @@
     "spaet": false,
     "symbol": "Cuck",
     "t": 1797112552.9097044
+   },
+   {
+    "dauer": 2.9392037391662598,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6dNNhn9Hf2FT6RpDqMbeBhHFWq6Dewk1ZSMnLF4GwakV",
+    "name": "ball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ball",
+    "t": 1797112814.2358906
+   },
+   {
+    "dauer": 4.915843486785889,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3dt8URLFt981QLQZYr45fffWjg5PaaY3pu77rUvoS8AT",
+    "name": "pill",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "pill",
+    "t": 1797112829.791116
+   },
+   {
+    "dauer": 154.0682144165039,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "GMxpvhvQqch9BCextyddMjEusERpqU14Tpvs6dznpump",
+    "name": "uinhim",
+    "sol": 0.2224116289999997,
+    "spaet": false,
+    "symbol": "uinhim",
+    "t": 1797112911.1258411
+   },
+   {
+    "dauer": 1.3619821071624756,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "42qpAzWy2hCdmVEahAwdrmx96Dc3nvve6jRiVboWpump",
+    "name": "Rule Them All",
+    "sol": 85.203318527,
+    "spaet": false,
+    "symbol": "COIN",
+    "t": 1797112918.8960745
+   },
+   {
+    "mint": "7NMHnZ9Yt7DBY5o9wH21zVmcDx5bnwbXfrdVg3XApump",
+    "spaet": true,
+    "t": 1797112984.119277
+   },
+   {
+    "dauer": 1336.3231480121613,
+    "ersteller_verkauft": true,
+    "kaeufer": 330,
+    "mint": "7wYKCx7Yi83X2KgYnkhDegQM2aXMFCXkbAX1uSV2vd62",
+    "name": "Concentric",
+    "sol": 85.98353218000013,
+    "spaet": false,
+    "symbol": "CONCENTRIC",
+    "t": 1797112991.3429947
+   },
+   {
+    "dauer": 134.12752270698547,
+    "ersteller_verkauft": true,
+    "kaeufer": 480,
+    "mint": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+    "name": "Team Dog",
+    "sol": 84.79634169599994,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1797113036.6951122
    }
   ],
   "uebersicht": 1797109762.7867167
