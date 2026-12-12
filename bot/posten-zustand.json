@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5027,
+ "laeufe": 5028,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,44 +875,6 @@
    1797061070.5843642
   ],
   "stunde": [
-   {
-    "dauer": 145.89333868026733,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "AxHsoo9ypuSRjFYMRDwizRLXe6qJdisP3T7WjScTpump",
-    "name": "Soul For a Sol",
-    "sol": 0.0621618829999999,
-    "spaet": false,
-    "symbol": "SOUL",
-    "t": 1797057471.4951987
-   },
-   {
-    "mint": "4CKx9q9G9xZkTWSc2i1C52cgD24bKaWHKUHYydK6pump",
-    "spaet": true,
-    "t": 1797057558.953613
-   },
-   {
-    "dauer": 73.43746614456177,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "DDjjBpTEWJ7mS8q7C5sopaXDnBD1Nsr6bJN8d811pump",
-    "name": "100000",
-    "sol": 0.5245940969999998,
-    "spaet": false,
-    "symbol": "100001",
-    "t": 1797057645.3654583
-   },
-   {
-    "dauer": 6.895102262496948,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "D64ya4zBvnuZPKDnUZEyS5s53UgamTurG3XDGB6pump",
-    "name": "Fry Cook Wojak",
-    "sol": 85.00535906500001,
-    "spaet": false,
-    "symbol": "$SHIFT",
-    "t": 1797057677.671901
-   },
    {
     "mint": "9Xr9poPb7MKVyEceTFtGkNGUJH1Mqicg5zcdbxbKMe5U",
     "spaet": true,
@@ -1122,6 +1084,33 @@
     "spaet": false,
     "symbol": "MM",
     "t": 1797060937.8501918
+   },
+   {
+    "dauer": 17.015220165252686,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DxmSUEkPb13kuRJE8uqdJH1UqSEYh8VvQb9xgmANpump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1797061157.5116386
+   },
+   {
+    "mint": "GDR7cNHDRBvA5XM7RqcSY9YspuHLnjZN55GDBFNApump",
+    "spaet": true,
+    "t": 1797061168.5965984
+   },
+   {
+    "dauer": 239.01463794708252,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "3nmtHAJmHyecCcjuCX2SvdtLgomQA4EyMPMeFKGLpump",
+    "name": "Gang Gang",
+    "sol": 0.09190928999999992,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797061177.4606943
    }
   ],
   "uebersicht": 1797060171.1962402
