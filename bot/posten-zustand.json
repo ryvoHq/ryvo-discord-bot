@@ -872,48 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5101,
+ "laeufe": 5102,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797078430.3950863,
    1797078430.3950863,
-   1797079030.6872427
+   1797079030.6872427,
+   1797081769.4249003
   ],
   "stunde": [
-   {
-    "dauer": 105.20266485214233,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "5Wuo1FoXzDR1sX352Yqjfo3zNvxEZZEuLL6K84Qkpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797077977.2146013
-   },
-   {
-    "dauer": 116.6204240322113,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "9DYyWZy4BZAv3nvCu7xK8LuquUdYpEwhy9pEFpdgpump",
-    "name": "Lilpump",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LILPUMP",
-    "t": 1797078062.9356568
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A3EcEiT791GHVedd37LNJA9iGzT5Mdx8MC9snuKUpump",
-    "name": "호수",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "READ",
-    "t": 1797078090.1710544
-   },
    {
     "dauer": 203.28132796287537,
     "ersteller_verkauft": true,
@@ -1213,6 +1181,50 @@
     "mint": "J3LGbJKR3H17Vb9cNVZJ347j2pvGe1kWLkfxWdgBvaNx",
     "spaet": true,
     "t": 1797081384.8794184
+   },
+   {
+    "dauer": 343.0232696533203,
+    "ersteller_verkauft": true,
+    "kaeufer": 433,
+    "mint": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+    "name": "Saber Guy",
+    "sol": 87.03067587500001,
+    "spaet": false,
+    "symbol": "SABERGUY",
+    "t": 1797081537.1610944
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "o2QbNg87ekEUtRHudmmETuQjbXs9Z4gTbgUnrHWpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797081616.2517908
+   },
+   {
+    "dauer": 223.72571635246277,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "9Ad7YNHBtdYSdmVs4uxYHJdxrocWq2nJHgoa6Ynmpump",
+    "name": "Ruin Coin",
+    "sol": 0.06245005500000002,
+    "spaet": false,
+    "symbol": "RUIN",
+    "t": 1797081623.5364363
+   },
+   {
+    "dauer": 1.221036672592163,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "91KUWvbPb1P5U7XU2zNcaJqrUCcmceCMc9phDF83RDCF",
+    "name": "QuantKid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QUANTKID",
+    "t": 1797081732.063938
    }
   ],
   "uebersicht": 1797079030.6872427
