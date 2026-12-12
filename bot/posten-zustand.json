@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4993,
+ "laeufe": 4994,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,53 +875,6 @@
    1797051351.9333265
   ],
   "stunde": [
-   {
-    "mint": "29Cczj3iCr3wX8oxQJdwDNjJdfLpuYRAgqzjxLZypump",
-    "spaet": true,
-    "t": 1797048084.6128447
-   },
-   {
-    "mint": "D3CwBrfzDbMAyGkko6Kc8VufM5Par6VtpmqsApKdpump",
-    "spaet": true,
-    "t": 1797048141.8472435
-   },
-   {
-    "mint": "5EcRbK5y8vJec8ZJUGNXvPtEkbMVtziXWSf9Hnmypump",
-    "spaet": true,
-    "t": 1797048200.7374969
-   },
-   {
-    "mint": "GJGEY9cSMVu7TzcNyuCnbqs1KtMgWeYz5Se3JMR2pump",
-    "spaet": true,
-    "t": 1797048276.0816805
-   },
-   {
-    "dauer": 84.17551827430725,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "BFCp2uUHtgXs6qqEWXko3XFJRXD3w1oVrX8AuyhUpump",
-    "name": "ASTRA",
-    "sol": 85.00535909100002,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797048286.8511388
-   },
-   {
-    "dauer": 198.73933506011963,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "EdVue98w4KobvfJQJeKWcda6kyRhF3AN34N17J9Dpump",
-    "name": "LMAO",
-    "sol": 1.6231739149999997,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797048320.1917884
-   },
-   {
-    "mint": "HZd8qiZ8SZzFLEZwKVnZU9AFkpQd2oAELqpKMfnUpump",
-    "spaet": true,
-    "t": 1797048320.790109
-   },
    {
     "mint": "9SLqhJ2Yo96ah31azfC42WcDEgT8d9CTGRLqCpWipump",
     "spaet": true,
@@ -1283,6 +1236,39 @@
     "spaet": false,
     "symbol": "SAM",
     "t": 1797051220.272923
+   },
+   {
+    "dauer": 358.466064453125,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "AhBhEUPLjaoSMqDGe1mUqXaspTshrNg1Pv8zybx8pump",
+    "name": "cupsey final boss",
+    "sol": 0.5304651030000005,
+    "spaet": false,
+    "symbol": "cupsey",
+    "t": 1797051696.4697015
+   },
+   {
+    "dauer": 162.8889708518982,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "4nV1bK2TzWQmXQjiYi8tAtk9ydLXYxBWLjeU2sXZpump",
+    "name": "MEOWHEM",
+    "sol": 0.21215587299999988,
+    "spaet": false,
+    "symbol": "$MEOWHEM",
+    "t": 1797051870.5467577
+   },
+   {
+    "dauer": 214.9007625579834,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "4vMbDmq8sk1bEPaMV7vWrVHpLEuNjDNHPV41jbPKpump",
+    "name": "AURACOIN",
+    "sol": 0.1407847760000008,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1797051916.3949327
    }
   ],
   "uebersicht": 1797048610.5947216
