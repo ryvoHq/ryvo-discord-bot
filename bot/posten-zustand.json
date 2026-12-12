@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5023,
+ "laeufe": 5024,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,44 +875,6 @@
    1797058326.4697475
   ],
   "stunde": [
-   {
-    "dauer": 142.83343648910522,
-    "ersteller_verkauft": false,
-    "kaeufer": 63,
-    "mint": "8jsAKvPZCmC9syF5FEVg7udyNBdh9yMrQvuT5MSDpump",
-    "name": "The Bitcoin Bull",
-    "sol": 85.00535914700006,
-    "spaet": false,
-    "symbol": "ADAM",
-    "t": 1797056388.8497186
-   },
-   {
-    "mint": "CCDqhC2cP347knBjf4Vg1n7JWGDJ6bUhd9ZDHWxUpump",
-    "spaet": true,
-    "t": 1797056394.1833239
-   },
-   {
-    "dauer": 23.79400944709778,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EccwA6fGbe5u2r1fCDd7KTzArKkHHxnmb2nDUBbpump",
-    "name": "ROBOT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROBOT",
-    "t": 1797056442.5260324
-   },
-   {
-    "dauer": 1.5763754844665527,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "ERakih7EzyCY8C2cMDYjACUqMppJnYZKG4nuMiNapump",
-    "name": "$ROACH",
-    "sol": 85.005359064,
-    "spaet": false,
-    "symbol": "RCH",
-    "t": 1797056462.3246539
-   },
    {
     "mint": "2qCXWHHAe5PtH8QNhxmyg21nXnv7utwMjtF1jusrkrzD",
     "spaet": true,
@@ -1148,9 +1110,20 @@
     "mint": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
     "spaet": true,
     "t": 1797059839.4417238
+   },
+   {
+    "dauer": 659.8902058601379,
+    "ersteller_verkauft": true,
+    "kaeufer": 165,
+    "mint": "5nExZnfqJY8dFmgzLERH8pMhyVDjrxs4QcMTXUVHA2zC",
+    "name": "A Merry Christmas",
+    "sol": 85.0053595229999,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1797060149.5163186
    }
   ],
-  "uebersicht": 1797055888.812053
+  "uebersicht": 1797060171.1962402
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
