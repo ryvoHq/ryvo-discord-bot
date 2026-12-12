@@ -872,42 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5144,
+ "laeufe": 5145,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797090892.1430717,
    1797091492.8772202,
-   1797093334.9163775
+   1797093334.9163775,
+   1797093634.991268
   ],
   "stunde": [
-   {
-    "dauer": 38.41253662109375,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "C5mDUho1Sb45Xyz6E4J4LvaCttc1iRTLWutu6MbKpump",
-    "name": "universal capital accounts",
-    "sol": 85.00535915300006,
-    "spaet": false,
-    "symbol": "UCA",
-    "t": 1797089851.2453122
-   },
-   {
-    "mint": "GQUvUjteLFQy1fcRMDLMT54N3FGtQ1cs84ZrtkUppump",
-    "spaet": true,
-    "t": 1797089853.116766
-   },
-   {
-    "dauer": 97.5843117237091,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "HvhMGgtni37vKDyyj9iMefEkpvcfxkem2qdG9JrYpump",
-    "name": "Anthony Joshua",
-    "sol": 0.17347173200000007,
-    "spaet": false,
-    "symbol": "AJ",
-    "t": 1797089896.4474542
-   },
    {
     "dauer": 119.75379943847656,
     "ersteller_verkauft": true,
@@ -1422,6 +1396,44 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1797093298.0934293
+   },
+   {
+    "mint": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+    "spaet": true,
+    "t": 1797093344.5191827
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "vzzAzEoqVVYA7GdbXv4wuxfDJRQCccK3WmQeuZ4pump",
+    "name": "National Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797093491.5758626
+   },
+   {
+    "dauer": 146.76069259643555,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "AE6zi3n4778i7TEeSTL9gk18Pw1cZ3RdHvpv5pdJpump",
+    "name": "Gooncil",
+    "sol": 0.1389604989999999,
+    "spaet": false,
+    "symbol": "StaySharp",
+    "t": 1797093597.4405437
+   },
+   {
+    "dauer": 230.73163175582886,
+    "ersteller_verkauft": true,
+    "kaeufer": 458,
+    "mint": "5cjvPEbb2ks9EKd1nyEogK5yvjFdLcdRobxtttPtpump",
+    "name": "BankPump",
+    "sol": 85.00536065899989,
+    "spaet": false,
+    "symbol": "BankPump",
+    "t": 1797093599.0487115
    }
   ],
   "uebersicht": 1797090592.3401244
