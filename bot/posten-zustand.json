@@ -866,46 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4985,
+ "laeufe": 4986,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797046140.8751137,
-   1797047710.5424647
+   1797047710.5424647,
+   1797049810.512696
   ],
   "stunde": [
-   {
-    "mint": "DaJ5Yhz3Zc9cfD58ftVjM62KP9xeZXenML2RBkJkpump",
-    "spaet": true,
-    "t": 1797045984.0630043
-   },
-   {
-    "dauer": 330.9882745742798,
-    "ersteller_verkauft": false,
-    "kaeufer": 477,
-    "mint": "7nCdFsDH4bNhRBXYujXy1xGKhzC4RqcFShPDzzT9pump",
-    "name": "Pedo",
-    "sol": 85.00536100499978,
-    "spaet": false,
-    "symbol": "Pedo",
-    "t": 1797046122.841439
-   },
-   {
-    "mint": "32KWLERVCJwVkN5hvMf8zJ3Rbt5VpJi5zygpRdjBpump",
-    "spaet": true,
-    "t": 1797046173.1911647
-   },
-   {
-    "dauer": 0.00036454200744628906,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump",
-    "name": "Yippee Ki‐Yay",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "BRUCE",
-    "t": 1797046178.9001167
-   },
    {
     "dauer": 72.87330317497253,
     "ersteller_verkauft": false,
@@ -1306,6 +1274,39 @@
     "spaet": false,
     "symbol": "DING",
     "t": 1797049373.6936421
+   },
+   {
+    "dauer": 596.2797830104828,
+    "ersteller_verkauft": false,
+    "kaeufer": 376,
+    "mint": "otxoogouW8tB3jG2U7xwPpjXNEWGiv35NKyYmotdUQJ",
+    "name": "0tx",
+    "sol": 85.0053608289999,
+    "spaet": false,
+    "symbol": "0tx",
+    "t": 1797049515.773407
+   },
+   {
+    "dauer": 163.85440731048584,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "9puiEx7Rc4nqUtMnAchDYexhWh2vNadSMSGKimoypump",
+    "name": "Ziggy",
+    "sol": 0.7569916400000016,
+    "spaet": false,
+    "symbol": "ZIGGY",
+    "t": 1797049531.4859023
+   },
+   {
+    "dauer": 311.4055972099304,
+    "ersteller_verkauft": false,
+    "kaeufer": 216,
+    "mint": "53PBkuYJYUuB68dmRgmUsvMgAHgnUriP2ZNeb3Lypump",
+    "name": "bob",
+    "sol": 85.00535950100006,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1797049800.990825
    }
   ],
   "uebersicht": 1797048610.5947216
