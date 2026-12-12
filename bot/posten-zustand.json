@@ -872,38 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5195,
+ "laeufe": 5196,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797104276.279905,
    1797104576.6923006,
    1797105519.0747569,
    1797107619.1422803
   ],
   "stunde": [
-   {
-    "dauer": 755.8176045417786,
-    "ersteller_verkauft": false,
-    "kaeufer": 664,
-    "mint": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
-    "name": "Reservoir",
-    "sol": 87.90667221599968,
-    "spaet": false,
-    "symbol": "Reservoir",
-    "t": 1797104033.9818761
-   },
-   {
-    "dauer": 129.7517650127411,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "GpNZfTHFMV77uJqCcM7FVNWRTAwesUmxW4JZ8uPkpump",
-    "name": "editz.fun",
-    "sol": 0.04722009500000017,
-    "spaet": false,
-    "symbol": "editz.fun",
-    "t": 1797104083.8360121
-   },
    {
     "mint": "8vRWWWwq7QBKAjgx4krzYW9YQ6j21pKThoEYyFV1pump",
     "spaet": true,
@@ -1255,6 +1232,50 @@
     "spaet": false,
     "symbol": "BAGS",
     "t": 1797107495.668146
+   },
+   {
+    "dauer": 182.88324880599976,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3AGgF5kAvwyKMfPacdCvV4fiSdnmsYPKMmzzL8Jbpump",
+    "name": "AURACOIN",
+    "sol": 0.24997619899999932,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1797107770.8436995
+   },
+   {
+    "dauer": 16.513584852218628,
+    "ersteller_verkauft": false,
+    "kaeufer": 196,
+    "mint": "9ZYYEJPn9eZpUoU7VLe7DRoj9QBoUts5C5fuw851pump",
+    "name": "pill",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "pill",
+    "t": 1797107772.2926915
+   },
+   {
+    "dauer": 202.6963450908661,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "CmBXPFeoDFTqEcvb73411TYDhS58vtRDEfGGuvrgifr7",
+    "name": "Fluffy Cactus",
+    "sol": -0.044425064999999736,
+    "spaet": false,
+    "symbol": "CACTUS",
+    "t": 1797107852.8394408
+   },
+   {
+    "dauer": 222.00223803520203,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "BJd4dda9X1SCDpTYfVRWz6Pu8rP5ZFEM4GJF4SsBpump",
+    "name": "green cat",
+    "sol": 0.5529949909999999,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1797107854.8871539
    }
   ],
   "uebersicht": 1797106119.595472
