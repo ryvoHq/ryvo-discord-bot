@@ -866,68 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4969,
+ "laeufe": 4970,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797043695.4232848
+   1797043695.4232848,
+   1797045240.482777
   ],
   "stunde": [
-   {
-    "dauer": 15.342018604278564,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
-    "name": "America’s Warrior",
-    "sol": 85.00535938900003,
-    "spaet": false,
-    "symbol": "WARRIOR",
-    "t": 1797041490.8717794
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5pCZuVsktMPBMDpMao3hKbCJGhmBq6fkChgfnb1cpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797041530.6768322
-   },
-   {
-    "dauer": 191.46495652198792,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "4xZe4Dcv4vgAmNmZreah7VGdJpxU23cqkNmwnrrJpump",
-    "name": "claude the alligator",
-    "sol": 1.7282328769999988,
-    "spaet": false,
-    "symbol": "claude",
-    "t": 1797041532.298342
-   },
-   {
-    "dauer": 1.6354222297668457,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
-    "name": "America’s Warrior",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WARRIOR",
-    "t": 1797041534.4770114
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump",
-    "name": "Trumpmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1797041611.8107376
-   },
    {
     "dauer": 158.50439524650574,
     "ersteller_verkauft": true,
@@ -1227,6 +1173,49 @@
     "spaet": false,
     "symbol": "GRIPKEEP",
     "t": 1797044906.160113
+   },
+   {
+    "dauer": 267.41011142730713,
+    "ersteller_verkauft": false,
+    "kaeufer": 153,
+    "mint": "DpLFo9AfFaY4uCFSzCiT7VfyKrjdK8tPxYnrYymeFaJf",
+    "name": "Bitcoin Panic",
+    "sol": 85.00535956699996,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1797044972.2251875
+   },
+   {
+    "dauer": 31.399163961410522,
+    "ersteller_verkauft": true,
+    "kaeufer": 152,
+    "mint": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump",
+    "name": "ashvane",
+    "sol": 85.00535943900005,
+    "spaet": false,
+    "symbol": "ashvane",
+    "t": 1797045020.9243836
+   },
+   {
+    "dauer": 801.3919217586517,
+    "ersteller_verkauft": false,
+    "kaeufer": 985,
+    "mint": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump",
+    "name": "doge64",
+    "sol": 86.2378865379998,
+    "spaet": false,
+    "symbol": "doge64",
+    "t": 1797045092.5155008
+   },
+   {
+    "mint": "8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS",
+    "spaet": true,
+    "t": 1797045097.587744
+   },
+   {
+    "mint": "9ExMkWwRumZ4kXpk68E2RJYbdUVx1dKTxLA6AQb5pump",
+    "spaet": true,
+    "t": 1797045237.1707096
    }
   ],
   "uebersicht": 1797044940.6316102
