@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4957,
+ "laeufe": 4958,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,17 +874,6 @@
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 158.4218442440033,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "86pmy5GBKiFaxUJa3nhYGUzE5BSqd6zagFJN57WJpump",
-    "name": "Winter Arc",
-    "sol": 0.6442874199999971,
-    "spaet": false,
-    "symbol": "Arc",
-    "t": 1797038244.0706327
-   },
    {
     "mint": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
     "spaet": true,
@@ -1388,6 +1377,61 @@
     "spaet": false,
     "symbol": "WARRIOR",
     "t": 1797041534.4770114
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump",
+    "name": "Trumpmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1797041611.8107376
+   },
+   {
+    "dauer": 158.50439524650574,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "2GkFi8FHb9UKU5CJo3ZEM6t1eYSuAHvQQRmLnpKGpump",
+    "name": "SHAQTISM",
+    "sol": 0.054199278000000205,
+    "spaet": false,
+    "symbol": "SHAQTISM",
+    "t": 1797041711.669938
+   },
+   {
+    "dauer": 189.27789330482483,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "GELmb6oNXsBDaXFEx8XxGxajZbPJyKHpsTC9GUmUpump",
+    "name": "Dilldoe",
+    "sol": 0.33859160300000024,
+    "spaet": false,
+    "symbol": "DILDOE",
+    "t": 1797041826.8953648
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BUEwxbp2RTtmAbV8NpTec9qKP7jjjdJVkK89ZSBDpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1797041828.8594112
+   },
+   {
+    "dauer": 190.15240097045898,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "9bwzpSvWphy2LE2rPRAwWjUJwDgMhxnRm9KzS5cLKmDM",
+    "name": "Bitcoin Panic",
+    "sol": 85.39545757000005,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1797041862.7852852
    }
   ],
   "uebersicht": 1797040951.5606923
