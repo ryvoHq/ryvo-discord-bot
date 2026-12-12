@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4995,
+ "laeufe": 4996,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,71 +876,6 @@
    1797052252.1225038
   ],
   "stunde": [
-   {
-    "dauer": 89.43965864181519,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "ueuaKeYLe7o2i2TSd85cSR87d2zopWg4GR6PcQfpump",
-    "name": "eggSOL",
-    "sol": 1.5987942020000008,
-    "spaet": false,
-    "symbol": "eggSOL",
-    "t": 1797048720.1401653
-   },
-   {
-    "mint": "CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump",
-    "spaet": true,
-    "t": 1797048730.8622441
-   },
-   {
-    "dauer": 96.88475251197815,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "2GAPvmRmeM24HhVUeMa8NHp2neR8NCJeau7ZuNk6pump",
-    "name": "67%",
-    "sol": 1.0063108600000001,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1797048798.318648
-   },
-   {
-    "dauer": 50.90792202949524,
-    "ersteller_verkauft": true,
-    "kaeufer": 267,
-    "mint": "FqKwKdTUn613LxopWB286vfdz2XrhQCvEnDATNKPpump",
-    "name": "ASTRA",
-    "sol": 85.00536018199985,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797048811.1201406
-   },
-   {
-    "mint": "Gr5yRgeuhAszbgXFmoM8gpWzkJoaMahcfyaW354Jpump",
-    "spaet": true,
-    "t": 1797048897.5689623
-   },
-   {
-    "dauer": 42.24052715301514,
-    "ersteller_verkauft": false,
-    "kaeufer": 114,
-    "mint": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
-    "name": "Paxos",
-    "sol": 84.92458522799998,
-    "spaet": false,
-    "symbol": "PAXG",
-    "t": 1797048908.3722682
-   },
-   {
-    "dauer": 179.6838254928589,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "7pzmnRkpPjJMYJx7eKNUHsBBYaDabjg7ENEgCeLhpump",
-    "name": "Easte Egg BTC",
-    "sol": 0.2395830200000001,
-    "spaet": false,
-    "symbol": "EEBTC",
-    "t": 1797048944.1222768
-   },
    {
     "dauer": 41.73637580871582,
     "ersteller_verkauft": false,
@@ -1249,6 +1184,17 @@
     "spaet": false,
     "symbol": "Zaza",
     "t": 1797052224.90918
+   },
+   {
+    "dauer": 53.615283250808716,
+    "ersteller_verkauft": false,
+    "kaeufer": 291,
+    "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+    "name": "Heartbeat",
+    "sol": 88.87211132599974,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797052517.863457
    }
   ],
   "uebersicht": 1797052252.1225038
