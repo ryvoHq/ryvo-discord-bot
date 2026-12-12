@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5170,
+ "laeufe": 5171,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,17 +882,6 @@
    1797100632.3521707
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "C5mYA6bUutpL6s9FpFsm9eoR8Z5Q4PTQWhHdGJNppump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797097221.3286715
-   },
    {
     "mint": "HJ5ZncuqJHMDQ1XuRvFEr2hNY1GyA545QNyix1BApump",
     "spaet": true,
@@ -1268,6 +1257,28 @@
     "spaet": false,
     "symbol": "ALFIE",
     "t": 1797100620.171425
+   },
+   {
+    "dauer": 59.866435050964355,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "EWFaC8Y1UeKj2ohgGxZMWenUuR4RhWxzifwx9TvApump",
+    "name": "purple",
+    "sol": 0.44019736900000006,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1797100657.537023
+   },
+   {
+    "dauer": 239.68480706214905,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "FuYNpvqZZxXWGqXs8KctJSBALLDxVqZqXArgJHg2pump",
+    "name": "Weird Cat",
+    "sol": 0.07395674199999992,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1797100802.7778606
    }
   ],
   "uebersicht": 1797097877.9267385
