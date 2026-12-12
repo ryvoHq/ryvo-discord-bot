@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5037,
+ "laeufe": 5038,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,33 +876,6 @@
    1797063214.8046303
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JD4pjRxB8nLQCLswu67tqWM7w2wZsLAQ5UKPTTHopump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797060229.1648731
-   },
-   {
-    "dauer": 155.36157989501953,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "LjdD1WqW7i6wSqT93W8sRhTwZZLmqe8SrYE6HjsRoaV",
-    "name": "Mega Betonblak",
-    "sol": 0.8929358800000007,
-    "spaet": false,
-    "symbol": "MEGABETO",
-    "t": 1797060286.6518114
-   },
-   {
-    "mint": "8wXeJFvEYA68DS22gHX5x64eE2QR37C3dLYdezRcpump",
-    "spaet": true,
-    "t": 1797060436.6318607
-   },
    {
     "dauer": 210.72885465621948,
     "ersteller_verkauft": true,
@@ -1151,6 +1124,17 @@
     "spaet": false,
     "symbol": "PUNCH",
     "t": 1797063738.8358047
+   },
+   {
+    "dauer": 66.62416315078735,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AZBBT2jo5XCHUnFNZiVxvt1cyJw3w9GrPekYCVvupump",
+    "name": "With a killer",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Fell in LV",
+    "t": 1797064030.5679808
    }
   ],
   "uebersicht": 1797063814.5870838
