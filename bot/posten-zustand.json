@@ -866,30 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4971,
+ "laeufe": 4972,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797043695.4232848,
-   1797045240.482777
+   1797045240.482777,
+   1797045840.2058187
   ],
   "stunde": [
-   {
-    "mint": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM",
-    "spaet": true,
-    "t": 1797041949.3972754
-   },
-   {
-    "dauer": 142.10786604881287,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "FGRyEpozAeW2Ty2zUauADYXn3KaDa74NKAEq2Vkkpump",
-    "name": "Ape",
-    "sol": 1.7925942890000006,
-    "spaet": false,
-    "symbol": "APE",
-    "t": 1797042132.0420935
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1161,6 +1146,28 @@
     "mint": "9ExMkWwRumZ4kXpk68E2RJYbdUVx1dKTxLA6AQb5pump",
     "spaet": true,
     "t": 1797045237.1707096
+   },
+   {
+    "dauer": 479.78360414505005,
+    "ersteller_verkauft": false,
+    "kaeufer": 506,
+    "mint": "BDB85aR5ADSGwN1sjsKuQgP7m2Qo1bnN3Cdjrbz8pump",
+    "name": "Social",
+    "sol": 85.27439028799995,
+    "spaet": false,
+    "symbol": "SOCIAL",
+    "t": 1797045680.5765731
+   },
+   {
+    "dauer": 119.36117029190063,
+    "ersteller_verkauft": true,
+    "kaeufer": 267,
+    "mint": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+    "name": "Pedo",
+    "sol": 85.00536021499998,
+    "spaet": false,
+    "symbol": "Pedo",
+    "t": 1797045800.980661
    }
   ],
   "uebersicht": 1797044940.6316102
