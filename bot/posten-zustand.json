@@ -872,70 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5054,
+ "laeufe": 5055,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797065014.7736444,
    1797065314.730366,
    1797067160.8873718,
    1797067761.3999794
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5oM2k2KqZNknDkBYz2Pe46FWU5AGUM1NiKqvKaHjpump",
-    "name": "United Oil Exchange",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1797064872.2386007
-   },
-   {
-    "dauer": 271.86850929260254,
-    "ersteller_verkauft": true,
-    "kaeufer": 610,
-    "mint": "34z2ttEEvLrQKssdTWBJomrht7uQXdieHiGCucXHpump",
-    "name": "Greatest of all Tokens",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1797064977.0572782
-   },
-   {
-    "dauer": 458.37434673309326,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "ECy4K7er3VRSWAmRk88gdJNH5D68ySrBiY8CGwxcpump",
-    "name": "wrappedape",
-    "sol": -0.20628019700000008,
-    "spaet": false,
-    "symbol": "wApe",
-    "t": 1797065030.4519112
-   },
-   {
-    "dauer": 119.93938946723938,
-    "ersteller_verkauft": false,
-    "kaeufer": 144,
-    "mint": "CVcWjAh6FS7LWUzerBy8T7gHKottYdZBV1M4iY8Dpump",
-    "name": "Trumpmas",
-    "sol": 85.00535922500008,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1797065054.7897794
-   },
-   {
-    "mint": "GytjjGaGHWc3Q3UHN6HCaxqvfBg3NqVufwdTuGN5pump",
-    "spaet": true,
-    "t": 1797065068.808224
-   },
-   {
-    "mint": "AS2izkcURbi77bqxs4Wa7Vb5xsiya3AMyfVjRDaApump",
-    "spaet": true,
-    "t": 1797065073.4071648
-   },
    {
     "dauer": 605.6402719020844,
     "ersteller_verkauft": false,
@@ -1290,6 +1235,49 @@
     "mint": "2gFk22iTDrMhovmeqaf2txMGbCGBiPbSjfr6NmgWpump",
     "spaet": true,
     "t": 1797068319.8101568
+   },
+   {
+    "mint": "GNa6RCx9PVLRB28SdjaA79VFzvoFsaFn6mBfJKv2pump",
+    "spaet": true,
+    "t": 1797068410.3120666
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "egjrbjoY19Ko67kewSfYYQKzR9oNUCNyicDorGkpump",
+    "name": "United Oil Exchange",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1797068441.5305579
+   },
+   {
+    "dauer": 78.74191737174988,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "C7TE97K4nzQWR9PFmEswoEnUPWiAejGoNPMZ4C94pump",
+    "name": "cat cow",
+    "sol": 5.346755249000001,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1797068510.9349303
+   },
+   {
+    "dauer": 87.42909002304077,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "9AQANU86ybnQtFppyfLtUYzJ1MRpK7CqCWposX4Upump",
+    "name": "hopium",
+    "sol": 0.17727252999999998,
+    "spaet": false,
+    "symbol": "hopium",
+    "t": 1797068563.824248
+   },
+   {
+    "mint": "E217ecQctyUF6ANVVCuCd93wmS1JjpBxSJfX3TEhpump",
+    "spaet": true,
+    "t": 1797068666.3395295
    }
   ],
   "uebersicht": 1797067461.0221334
