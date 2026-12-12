@@ -872,25 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5060,
+ "laeufe": 5061,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797067160.8873718,
-   1797067761.3999794
+   1797067761.3999794,
+   1797070509.3824406
   ],
   "stunde": [
-   {
-    "dauer": 31.28042483329773,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "7ursuMtkPy4UhrnSXwfUNaf2uTwgkHFKsEKzzK2wpump",
-    "name": "doofy goofy",
-    "sol": 15.231750391999997,
-    "spaet": false,
-    "symbol": "doof",
-    "t": 1797066786.5975626
-   },
    {
     "dauer": 446.6330533027649,
     "ersteller_verkauft": true,
@@ -1285,6 +1275,38 @@
     "spaet": false,
     "symbol": "QEPTTC",
     "t": 1797070096.8147044
+   },
+   {
+    "mint": "wD8HjjUtDujaUMfZQdVFzwuX1MehcMmfW8DFrVXpump",
+    "spaet": true,
+    "t": 1797070216.4459016
+   },
+   {
+    "dauer": 910.702470779419,
+    "ersteller_verkauft": true,
+    "kaeufer": 639,
+    "mint": "4uyWRMqn9v4fX2QBsxVYBFUCsxVBFU8fk7iHs3Ewpump",
+    "name": "Sesame Street Coin",
+    "sol": 84.90758381499961,
+    "spaet": false,
+    "symbol": "SESAME",
+    "t": 1797070413.8654687
+   },
+   {
+    "dauer": 113.72112560272217,
+    "ersteller_verkauft": true,
+    "kaeufer": 357,
+    "mint": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+    "name": "親方",
+    "sol": 85.00536001899994,
+    "spaet": false,
+    "symbol": "Oyakata",
+    "t": 1797070415.6162572
+   },
+   {
+    "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump",
+    "spaet": true,
+    "t": 1797070457.0768545
    }
   ],
   "uebersicht": 1797067461.0221334
