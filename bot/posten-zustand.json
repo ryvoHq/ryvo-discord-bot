@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5233,
+ "laeufe": 5234,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,17 +881,6 @@
    1797116741.2987518
   ],
   "stunde": [
-   {
-    "dauer": 177.9336450099945,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "45kykXf9YTVNLWpN5zMcC6VgP4iHtvQD9TfWmY7Jpump",
-    "name": "WORLD PEACE ",
-    "sol": 0.11093167399999962,
-    "spaet": false,
-    "symbol": "$PEACE",
-    "t": 1797114613.743298
-   },
    {
     "mint": "4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES",
     "spaet": true,
@@ -1201,6 +1190,49 @@
     "spaet": false,
     "symbol": "RRR",
     "t": 1797117855.5124109
+   },
+   {
+    "mint": "576AeGFPQiSNMfbnHRJZ3GVf6MPFc7JJiWCxxcPzpump",
+    "spaet": true,
+    "t": 1797118095.099007
+   },
+   {
+    "dauer": 72.0142240524292,
+    "ersteller_verkauft": false,
+    "kaeufer": 386,
+    "mint": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+    "name": "ballpit",
+    "sol": 85.00536061199999,
+    "spaet": false,
+    "symbol": "ballpit",
+    "t": 1797118159.0447423
+   },
+   {
+    "mint": "9ydgW9SJ74KJgaLgQrAGgLgLuajMhbnjA4tuUMZQdPUn",
+    "spaet": true,
+    "t": 1797118165.6762676
+   },
+   {
+    "dauer": 156.80688905715942,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "7XXkFoLyjndFjqg6o4VqPBcZ2sMafiLbZTfDyMoMpump",
+    "name": "EVILcoin",
+    "sol": 1.0930487119999999,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1797118218.613879
+   },
+   {
+    "dauer": 115.06051754951477,
+    "ersteller_verkauft": true,
+    "kaeufer": 477,
+    "mint": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+    "name": "Post Quantum Solana",
+    "sol": 85.00535978700003,
+    "spaet": false,
+    "symbol": "PQS",
+    "t": 1797118267.400507
    }
   ],
   "uebersicht": 1797117041.01857
