@@ -866,20 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5028,
+ "laeufe": 5029,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797058326.4697475,
    1797058326.4697475,
-   1797061070.5843642
+   1797061070.5843642,
+   1797061671.1789846
   ],
   "stunde": [
-   {
-    "mint": "9Xr9poPb7MKVyEceTFtGkNGUJH1Mqicg5zcdbxbKMe5U",
-    "spaet": true,
-    "t": 1797057792.5009882
-   },
    {
     "dauer": 310.61587142944336,
     "ersteller_verkauft": true,
@@ -1111,6 +1107,50 @@
     "spaet": false,
     "symbol": "GANG",
     "t": 1797061177.4606943
+   },
+   {
+    "dauer": 138.22233939170837,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "FdzsooajHA3pnWYwUmYEgKY8np1JjZjAKo1R9UxYpump",
+    "name": "Gang Gang",
+    "sol": 0.45365784300000006,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797061416.4232483
+   },
+   {
+    "dauer": 11.779089212417603,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4rZQ6mBQEYKU62yP5HC3U8EzUAzsUStmFx9hS7vWpump",
+    "name": "moon coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "moon coin",
+    "t": 1797061423.6661346
+   },
+   {
+    "dauer": 409.3722114562988,
+    "ersteller_verkauft": true,
+    "kaeufer": 150,
+    "mint": "FVxXCmGXnS9jhcaXyTLD9mkUkTuHovmZxrQqyM758ABM",
+    "name": "A Merry Christmas",
+    "sol": 84.95647059800014,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1797061440.0741189
+   },
+   {
+    "dauer": 240.6214098930359,
+    "ersteller_verkauft": false,
+    "kaeufer": 512,
+    "mint": "2aNPWUpsNQNWzpgCnjjMkSbk6oUhPpLGgxosKjV9pump",
+    "name": "Trump 2026 Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "2026",
+    "t": 1797061485.8141809
    }
   ],
   "uebersicht": 1797060171.1962402
