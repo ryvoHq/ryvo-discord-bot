@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5062,
+ "laeufe": 5063,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,17 +880,6 @@
    1797070509.3824406
   ],
   "stunde": [
-   {
-    "dauer": 60.38772106170654,
-    "ersteller_verkauft": true,
-    "kaeufer": 295,
-    "mint": "6yocKEp8DxtbgSFnxzmHqrX5nfQTBJq688BTxmddpump",
-    "name": "shrinc inu",
-    "sol": 85.00535990600005,
-    "spaet": false,
-    "symbol": "si",
-    "t": 1797067447.2536414
-   },
    {
     "dauer": 110.896981716156,
     "ersteller_verkauft": false,
@@ -1333,9 +1322,14 @@
     "spaet": false,
     "symbol": "OTC",
     "t": 1797070784.989781
+   },
+   {
+    "mint": "FeLzYyc2fV66XrGD8t6SUxF7XdsWefZZQWLF653Spump",
+    "spaet": true,
+    "t": 1797070855.7003062
    }
   ],
-  "uebersicht": 1797067461.0221334
+  "uebersicht": 1797071109.286697
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
