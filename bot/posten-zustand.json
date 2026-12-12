@@ -872,53 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5197,
+ "laeufe": 5198,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797104576.6923006,
    1797105519.0747569,
    1797107619.1422803
   ],
   "stunde": [
-   {
-    "dauer": 142.24906659126282,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "2iYa6ojGUB5eqpCwrdaYgonMi8Tp8SXuN1jyndSHpump",
-    "name": "SPOON",
-    "sol": 0.32808949199999987,
-    "spaet": false,
-    "symbol": "SPONON",
-    "t": 1797104363.8216045
-   },
-   {
-    "dauer": 417.15573930740356,
-    "ersteller_verkauft": false,
-    "kaeufer": 579,
-    "mint": "9cjr5Lzr8eiATHh6YqnmGTgQ6Q6tMcNFZMsZYkDZnbPE",
-    "name": "King Of The Hill",
-    "sol": 85.28666386899972,
-    "spaet": false,
-    "symbol": "KOTH",
-    "t": 1797104384.2715998
-   },
-   {
-    "mint": "5BvJcdeeVF7AjSLsGq3RNQoF9UHrxdQ5T4QWNRuypump",
-    "spaet": true,
-    "t": 1797104422.4614782
-   },
-   {
-    "dauer": 72.50619149208069,
-    "ersteller_verkauft": true,
-    "kaeufer": 350,
-    "mint": "2ynQ8GEudG3dDo28jpcXvTkDdGkFqiN3bEyRiSpnvbyg",
-    "name": "Claudeligula",
-    "sol": 83.30618229299978,
-    "spaet": false,
-    "symbol": "CALYPSO",
-    "t": 1797104500.5993073
-   },
    {
     "dauer": 90.57819128036499,
     "ersteller_verkauft": true,
@@ -1271,6 +1232,11 @@
     "spaet": false,
     "symbol": "GrenCAT",
     "t": 1797107854.8871539
+   },
+   {
+    "mint": "412MBxKC8WacvJq4mdupWKPmSTD5MTXtGm1xvigipump",
+    "spaet": true,
+    "t": 1797108146.3522837
    }
   ],
   "uebersicht": 1797106119.595472
