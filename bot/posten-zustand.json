@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5127,
+ "laeufe": 5128,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797088747.5472074
   ],
   "stunde": [
-   {
-    "mint": "C3PtLPiQ1FsDx3MYvvjBzR536rKsQEhfaVVD4RQ5pump",
-    "spaet": true,
-    "t": 1797085277.4150407
-   },
    {
     "dauer": 388.2800850868225,
     "ersteller_verkauft": false,
@@ -1149,6 +1144,28 @@
     "mint": "GNSZP8ZvkuPpY7gWnCC4femYPBn2JNDbWPRghgMmnUgT",
     "spaet": true,
     "t": 1797088646.9605563
+   },
+   {
+    "dauer": 296.10004019737244,
+    "ersteller_verkauft": false,
+    "kaeufer": 150,
+    "mint": "8FBPpekYC1hY7sR7vNLjJdpvW9i4JwnrKVCZPVmpump",
+    "name": "ASTRA",
+    "sol": 82.71864624799998,
+    "spaet": false,
+    "symbol": "ASTRA",
+    "t": 1797088969.3410866
+   },
+   {
+    "dauer": 49.74342679977417,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "G4EKLjQxmy8AyycTVAUxiqBzEdF8H8g5J2235Fbqpump",
+    "name": "KIMCHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797088972.8652368
    }
   ],
   "uebersicht": 1797086309.3508122
