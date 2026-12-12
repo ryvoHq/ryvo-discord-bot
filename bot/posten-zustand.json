@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5154,
+ "laeufe": 5155,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797095434.92711
   ],
   "stunde": [
-   {
-    "dauer": 1164.5315170288086,
-    "ersteller_verkauft": false,
-    "kaeufer": 146,
-    "mint": "2kqWZ8Nzqaij8dgobsAdwUgb6gWBuoARhGRyA3wDpump",
-    "name": "fomo",
-    "sol": 85.00535917200013,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1797092593.7364333
-   },
-   {
-    "dauer": 336.2614872455597,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "BVTXf2EGMxczVQpD2p9mgeTb6Mo78SaDjF6jLYA2pump",
-    "name": "CHARLOT",
-    "sol": 0.20808931699999977,
-    "spaet": false,
-    "symbol": "CHARLOT",
-    "t": 1797092599.3269675
-   },
-   {
-    "mint": "9dGWt39C8p5ESeJ2AUjABWAr1UP49CRKiwBfH1zdpump",
-    "spaet": true,
-    "t": 1797092621.537993
-   },
    {
     "mint": "DycEKsyn5WWWRxan22zJxARap3HZxdZKMj4baGjSe3QD",
     "spaet": true,
@@ -1258,6 +1231,17 @@
     "mint": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump",
     "spaet": true,
     "t": 1797096033.9421449
+   },
+   {
+    "dauer": 87.1849615573883,
+    "ersteller_verkauft": false,
+    "kaeufer": 590,
+    "mint": "6GPqQUCJ1gxEbkP9kG75pYkECTbBa29U5HVrcYaYEPAa",
+    "name": "pat",
+    "sol": 84.49337575999981,
+    "spaet": false,
+    "symbol": "pat",
+    "t": 1797096141.0590973
    }
   ],
   "uebersicht": 1797094235.0810025
