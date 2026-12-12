@@ -872,18 +872,13 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5071,
+ "laeufe": 5072,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797070509.3824406
   ],
   "stunde": [
-   {
-    "mint": "Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump",
-    "spaet": true,
-    "t": 1797069699.754882
-   },
    {
     "dauer": 492.356098651886,
     "ersteller_verkauft": true,
@@ -1096,6 +1091,28 @@
     "spaet": false,
     "symbol": "LEVEL",
     "t": 1797073108.5195732
+   },
+   {
+    "dauer": 229.6306869983673,
+    "ersteller_verkauft": false,
+    "kaeufer": 158,
+    "mint": "27oEA3jxtkX2yUX8FQAUMQZNG7Z37wFHadiLpCHvpump",
+    "name": "Trump Accounts",
+    "sol": 85.00535934699998,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1797073256.8104827
+   },
+   {
+    "dauer": 195.9514036178589,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "73J3nLD6sp95aLWSDhuwAUSPQpQXfoXU9L85fe2tpump",
+    "name": "DOOBIE",
+    "sol": 0.7655350360000011,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1797073416.0747063
    }
   ],
   "uebersicht": 1797071109.286697
