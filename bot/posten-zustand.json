@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5132,
+ "laeufe": 5133,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,11 +881,6 @@
    1797089347.4152575
   ],
   "stunde": [
-   {
-    "mint": "MfwEC5v5FiYEs61e1wrnNFNF6nGQhgr2fUXUXCRpump",
-    "spaet": true,
-    "t": 1797086570.3994827
-   },
    {
     "mint": "6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump",
     "spaet": true,
@@ -1174,6 +1169,27 @@
     "spaet": false,
     "symbol": "AJ",
     "t": 1797089896.4474542
+   },
+   {
+    "dauer": 119.75379943847656,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9DVCUC3jbmWUo5gfdNeqP7ihuwY4Wp5DiB7kuUwYpump",
+    "name": "DERPCAT",
+    "sol": 0.16780489199999937,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1797090117.7414663
+   },
+   {
+    "mint": "59oDj8emQtKgxKfENriGC3Bj82qXa4vyUiJUh3H1pump",
+    "spaet": true,
+    "t": 1797090236.8664997
+   },
+   {
+    "mint": "3CjihSe1ibj33DHajoA2pHbnH2e49LVbcy5AzaKQEpDp",
+    "spaet": true,
+    "t": 1797090281.5526052
    }
   ],
   "uebersicht": 1797086309.3508122
