@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5172,
+ "laeufe": 5173,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,39 +881,6 @@
    1797100632.3521707
   ],
   "stunde": [
-   {
-    "dauer": 164.62336254119873,
-    "ersteller_verkauft": false,
-    "kaeufer": 584,
-    "mint": "CoxvmJ2G86EJTe5BBMmytSgFqkEe5tovhQXTLN2qpump",
-    "name": "MeiMei",
-    "sol": 85.00536082099987,
-    "spaet": false,
-    "symbol": "MEIMEI",
-    "t": 1797097646.8497121
-   },
-   {
-    "dauer": 1942.3477172851562,
-    "ersteller_verkauft": false,
-    "kaeufer": 381,
-    "mint": "8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump",
-    "name": "Snowball The Squirrel",
-    "sol": 84.50222308300002,
-    "spaet": false,
-    "symbol": "Snowball",
-    "t": 1797097774.5073028
-   },
-   {
-    "dauer": 143.32865238189697,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "68BWix6Qo3ogETee9LT8noLoVSUFCZDCTjzxeYCtpump",
-    "name": "Prabowo Subianto",
-    "sol": 0.20880610999999982,
-    "spaet": false,
-    "symbol": "PS",
-    "t": 1797097825.6013906
-   },
    {
     "dauer": 17.90428853034973,
     "ersteller_verkauft": false,
@@ -1257,9 +1224,53 @@
     "spaet": false,
     "symbol": "SANDWICH",
     "t": 1797101154.2193792
+   },
+   {
+    "dauer": 552.8227260112762,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "DvKkDp2YztLGoBwwK6nNEUZrDvUpehdDEBS9hCTVpump",
+    "name": "SURFSLAP",
+    "sol": 0.07827811500000012,
+    "spaet": false,
+    "symbol": "slap",
+    "t": 1797101334.4882727
+   },
+   {
+    "dauer": 295.1248359680176,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "FCNnupkzGMLk9C7sgX1HVsgD2HRzmvs9q8gdBrv2pump",
+    "name": "The Chosen",
+    "sol": -0.3786644289999998,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1797101354.2258954
+   },
+   {
+    "dauer": 503.57296085357666,
+    "ersteller_verkauft": true,
+    "kaeufer": 223,
+    "mint": "GGHB8h8fsdjD1f4tp1wEJTJh8wM3dCrBwszJjyxUpump",
+    "name": "Starlink Revolution",
+    "sol": 85.35518215999996,
+    "spaet": false,
+    "symbol": "STARLINK",
+    "t": 1797101434.4825485
+   },
+   {
+    "dauer": 397.3935272693634,
+    "ersteller_verkauft": true,
+    "kaeufer": 66,
+    "mint": "U7gVWCsPjTPGM2JB7HPQQay4B9dUu5bSJ4s4MwjpLqV",
+    "name": "The Swiftie Era",
+    "sol": 85.88631455499997,
+    "spaet": false,
+    "symbol": "Taylor",
+    "t": 1797101446.2287147
    }
   ],
-  "uebersicht": 1797097877.9267385
+  "uebersicht": 1797101532.2151153
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
