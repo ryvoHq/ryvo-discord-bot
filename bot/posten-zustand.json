@@ -872,48 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5136,
+ "laeufe": 5137,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797087848.408437,
    1797088747.5472074,
    1797089347.4152575,
-   1797090892.1430717
+   1797090892.1430717,
+   1797091492.8772202
   ],
   "stunde": [
-   {
-    "dauer": 573.0115294456482,
-    "ersteller_verkauft": true,
-    "kaeufer": 739,
-    "mint": "Y7kHJcoi8k35The1Wg67KPUzNy4atgJHdHSfPtcpump",
-    "name": "Baywatch Draft",
-    "sol": 82.64565658900004,
-    "spaet": false,
-    "symbol": "NOSWAPS",
-    "t": 1797087641.5597904
-   },
-   {
-    "mint": "9jNi6wKNyQ2p8CfREe3LvRvT3oR3PpKAgL1cB5LJpump",
-    "spaet": true,
-    "t": 1797087653.9733958
-   },
-   {
-    "mint": "DTxGCYE5N89mcpmVcyYxaHt1tAXR5PN5P6zbvY5Epump",
-    "spaet": true,
-    "t": 1797087781.5478675
-   },
-   {
-    "dauer": 173.31622409820557,
-    "ersteller_verkauft": false,
-    "kaeufer": 805,
-    "mint": "Er2vWHprtVv1UCtueDFqqzk5FbiyahH4sY9jwxnLpump",
-    "name": "Bloxiom",
-    "sol": 79.99081203799987,
-    "spaet": false,
-    "symbol": "BLOXIOM",
-    "t": 1797087853.9770138
-   },
    {
     "dauer": 196.4200315475464,
     "ersteller_verkauft": true,
@@ -1307,6 +1275,88 @@
     "spaet": false,
     "symbol": "PUMPMAS",
     "t": 1797091157.8427038
+   },
+   {
+    "dauer": 759.9135370254517,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "c7vNcVCsnRLF9ZWUSqimuzmnntXp7Dwvta6JKmXpump",
+    "name": "AUROROA",
+    "sol": 0.10945981699999993,
+    "spaet": false,
+    "symbol": "AUR",
+    "t": 1797091233.7619731
+   },
+   {
+    "dauer": 344.98280358314514,
+    "ersteller_verkauft": false,
+    "kaeufer": 90,
+    "mint": "G4XMYTZb2Wc7HwLmV2cLJnQWS31dTaqQVz18ESnupump",
+    "name": "Jaredfromsubway.eth",
+    "sol": 83.04980364300005,
+    "spaet": false,
+    "symbol": "JARED",
+    "t": 1797091277.5517986
+   },
+   {
+    "dauer": 161.1694746017456,
+    "ersteller_verkauft": false,
+    "kaeufer": 131,
+    "mint": "6hKo8yQ2vNDmxuzxBWjsQV6kHnJQGVyWsKwLc2JYpump",
+    "name": "Claudeligula",
+    "sol": 84.94798884900004,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797091297.2513576
+   },
+   {
+    "dauer": 229.26166486740112,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "HNdEugHfDKvzurB4hHbV8jhtyzrPyVoHmU5TwKttpump",
+    "name": "purple",
+    "sol": 0.2188332090000002,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1797091338.8171704
+   },
+   {
+    "dauer": 158.3916313648224,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "F27DfuxFiLXEJxdJ2c4SpJtAHPDCQbXCrmrwQqFbpump",
+    "name": "MOON BUCK$",
+    "sol": 1.6503304980000006,
+    "spaet": false,
+    "symbol": "🌙 BUCK",
+    "t": 1797091354.7900643
+   },
+   {
+    "dauer": 221.67622065544128,
+    "ersteller_verkauft": true,
+    "kaeufer": 297,
+    "mint": "JCo6oZ6m7baF13bvtrJY8RiQZ8RoUDxzZdQ8A15Lpump",
+    "name": "CHKS",
+    "sol": 78.24005260600003,
+    "spaet": false,
+    "symbol": "CHKS",
+    "t": 1797091379.852077
+   },
+   {
+    "dauer": 553.1863672733307,
+    "ersteller_verkauft": true,
+    "kaeufer": 422,
+    "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+    "name": "Faucat",
+    "sol": 84.57539477400019,
+    "spaet": false,
+    "symbol": "FAUCAT",
+    "t": 1797091395.098846
+   },
+   {
+    "mint": "7UZJ6L4YWZhRTJK5MRm6wbiUrs8hTZBdK4MdKaippump",
+    "spaet": true,
+    "t": 1797091440.4640622
    }
   ],
   "uebersicht": 1797090592.3401244
@@ -1350,8 +1400,8 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1797066000000,
-   "zeit": 1797069607.9573894
+   "t": 1797087600000,
+   "zeit": 1797091490.5514207
   },
   "fvg:xyz:SP500": {
    "t": 1796986800000,
