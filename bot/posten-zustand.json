@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5159,
+ "laeufe": 5160,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,44 +882,6 @@
    1797097577.5854783
   ],
   "stunde": [
-   {
-    "dauer": 85.70269513130188,
-    "ersteller_verkauft": false,
-    "kaeufer": 232,
-    "mint": "6RgLyuj2S3oMvkdHv5D8yxDpbWZXMjUXA7XMfagLpump",
-    "name": "ANSEM",
-    "sol": 85.0053595749999,
-    "spaet": false,
-    "symbol": "ANSEM",
-    "t": 1797093991.076946
-   },
-   {
-    "dauer": 331.53622245788574,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "6btbSBDbKsjqWQjCQ6LgToB97sBG8uwDbS7QW4aDB1tr",
-    "name": "Pixel You",
-    "sol": 0.22061605399999995,
-    "spaet": false,
-    "symbol": "PIXELYOU",
-    "t": 1797094013.1996424
-   },
-   {
-    "mint": "6D5CgZ9Q9u5rY3RM5qeyBvge3dZX12qKpAopnFXLpump",
-    "spaet": true,
-    "t": 1797094119.0338056
-   },
-   {
-    "dauer": 276.32829451560974,
-    "ersteller_verkauft": false,
-    "kaeufer": 576,
-    "mint": "AP8SUixUQSgoQHgMEdNa85WErPpzoxEiQKva4GLfpump",
-    "name": "FRAUDLON",
-    "sol": 85.00536006500005,
-    "spaet": false,
-    "symbol": "FRUADLON",
-    "t": 1797094193.0370328
-   },
    {
     "mint": "EDqAyjo13dPBSdc2FWufoRtjFzkyweZKkT14xi5Bpump",
     "spaet": true,
@@ -1187,9 +1149,53 @@
     "spaet": false,
     "symbol": "GOLLUM",
     "t": 1797097474.3231587
+   },
+   {
+    "dauer": 243.59927248954773,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "2jrha5MWVHjYGCvugkj8SJBfW4j4dSTYXQWyph9kpump",
+    "name": "Sunseed",
+    "sol": 0.9712575039999997,
+    "spaet": false,
+    "symbol": "SEED",
+    "t": 1797097607.5349534
+   },
+   {
+    "dauer": 164.62336254119873,
+    "ersteller_verkauft": false,
+    "kaeufer": 584,
+    "mint": "CoxvmJ2G86EJTe5BBMmytSgFqkEe5tovhQXTLN2qpump",
+    "name": "MeiMei",
+    "sol": 85.00536082099987,
+    "spaet": false,
+    "symbol": "MEIMEI",
+    "t": 1797097646.8497121
+   },
+   {
+    "dauer": 1942.3477172851562,
+    "ersteller_verkauft": false,
+    "kaeufer": 381,
+    "mint": "8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump",
+    "name": "Snowball The Squirrel",
+    "sol": 84.50222308300002,
+    "spaet": false,
+    "symbol": "Snowball",
+    "t": 1797097774.5073028
+   },
+   {
+    "dauer": 143.32865238189697,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "68BWix6Qo3ogETee9LT8noLoVSUFCZDCTjzxeYCtpump",
+    "name": "Prabowo Subianto",
+    "sol": 0.20880610999999982,
+    "spaet": false,
+    "symbol": "PS",
+    "t": 1797097825.6013906
    }
   ],
-  "uebersicht": 1797094235.0810025
+  "uebersicht": 1797097877.9267385
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
