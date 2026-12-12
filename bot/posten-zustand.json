@@ -872,22 +872,11 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5082,
+ "laeufe": 5083,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 126.53852868080139,
-    "ersteller_verkauft": false,
-    "kaeufer": 68,
-    "mint": "Fq13nuVy3kafiypvM9ErrFNBSkDmUj5R6EqAdq4wpump",
-    "name": "FIGHT",
-    "sol": 85.00535916400003,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1797072797.262425
-   },
    {
     "mint": "6p2uCNU9mAWUNVMnitLGQxwL3QEqqdY5ohkDekrogJQX",
     "spaet": true,
@@ -1253,6 +1242,17 @@
     "spaet": false,
     "symbol": "RUIN ",
     "t": 1797076182.9160166
+   },
+   {
+    "dauer": 1.741358995437622,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "75jXavQRyqfmF8Rh7tJcve78doHMkw45bHCabMaJpump",
+    "name": "project kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797076351.638445
    }
   ],
   "uebersicht": 1797075392.338145
