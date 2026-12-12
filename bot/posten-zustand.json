@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5052,
+ "laeufe": 5053,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,17 +882,6 @@
    1797067761.3999794
   ],
   "stunde": [
-   {
-    "dauer": 172.10771203041077,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "8eb3ssxCk93yTFbhVTULF4SAwSRo9aW44uHvqMJqpump",
-    "name": "Drink Watta",
-    "sol": 0.13427042699999941,
-    "spaet": false,
-    "symbol": "DWTA",
-    "t": 1797064750.9003618
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1265,6 +1254,53 @@
     "mint": "H6ZG4uDXYoNC6KXg7bH2N6kCd6gkiSAXB2AT6faSpump",
     "spaet": true,
     "t": 1797068055.1221251
+   },
+   {
+    "mint": "6VQA4eix8Grh8BHj7TLapMY2u8fju9To8kngk559pump",
+    "spaet": true,
+    "t": 1797068071.007671
+   },
+   {
+    "mint": "4Q6Gu2K5J6TNcjzj6iapayMN6TVjTps27gaM12FMpump",
+    "spaet": true,
+    "t": 1797068083.3735275
+   },
+   {
+    "mint": "35xNGBGe6QPrBZTB74j6LHWRi8BUaDgfPxHHTrnrpump",
+    "spaet": true,
+    "t": 1797068090.6313026
+   },
+   {
+    "dauer": 1013.0528662204742,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "8SeqqNugKVjhz3sSjWtkW8fkMis6qdnCBZa8bif2pump",
+    "name": "HDG",
+    "sol": 0.08187731999999996,
+    "spaet": false,
+    "symbol": "HDG",
+    "t": 1797068162.716333
+   },
+   {
+    "mint": "8nLhwRiVwRavVhqw2NyuNiAXFXG3YuT2Xxm3jWT4pump",
+    "spaet": true,
+    "t": 1797068224.6677809
+   },
+   {
+    "dauer": 61.44194746017456,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "H9JXGyx8sS7Ym4xAToZmBNMxJxwrhRuSDtYAbYmkpump",
+    "name": "QuantumPepe Tribute Mayhem Coin",
+    "sol": 0.1158670070000001,
+    "spaet": false,
+    "symbol": "QEPTTC",
+    "t": 1797068302.6311839
+   },
+   {
+    "mint": "2gFk22iTDrMhovmeqaf2txMGbCGBiPbSjfr6NmgWpump",
+    "spaet": true,
+    "t": 1797068319.8101568
    }
   ],
   "uebersicht": 1797067461.0221334
