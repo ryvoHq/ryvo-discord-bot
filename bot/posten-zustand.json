@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5232,
+ "laeufe": 5233,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,22 +881,6 @@
    1797116741.2987518
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
-    "name": "PumpBeat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPBEAT",
-    "t": 1797114151.9462547
-   },
-   {
-    "mint": "2Qn9Uj9bu9ozmYS3ochVtzZ9htfkT6QgVPDohBknpump",
-    "spaet": true,
-    "t": 1797114229.0031686
-   },
    {
     "dauer": 177.9336450099945,
     "ersteller_verkauft": false,
@@ -1190,6 +1174,33 @@
     "mint": "Dm6dFBy7zzfYYnNiHjaxgR1DbdUFW4Y5jmvZ8jsAuirv",
     "spaet": true,
     "t": 1797117628.103912
+   },
+   {
+    "dauer": 143.10229539871216,
+    "ersteller_verkauft": true,
+    "kaeufer": 527,
+    "mint": "GgYdGriFStSwwRSnkMFpHUKPKNAakKviBQ33Q2Dopump",
+    "name": "Claude Buddies",
+    "sol": 84.57383472700002,
+    "spaet": false,
+    "symbol": "Buddies",
+    "t": 1797117766.8759947
+   },
+   {
+    "mint": "Ge6Zmn8wu6Lx8eNLX5ovCtBxz6F6bLX42cSaeR11zETH",
+    "spaet": true,
+    "t": 1797117834.4008439
+   },
+   {
+    "dauer": 200.51936197280884,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "FMWdV9sCmyeiLN6Uot9tNkg8PFuB5QztjEYPmsKRpump",
+    "name": "rich rich rich sahur",
+    "sol": 0.07696822199999998,
+    "spaet": false,
+    "symbol": "RRR",
+    "t": 1797117855.5124109
    }
   ],
   "uebersicht": 1797117041.01857
