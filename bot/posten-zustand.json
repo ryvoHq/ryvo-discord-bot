@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5191,
+ "laeufe": 5192,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,50 +882,6 @@
    1797105519.0747569
   ],
   "stunde": [
-   {
-    "dauer": 486.0217230319977,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "BNiw3Dd6D5b6bcyimAwQXMMmw8cjy8z2FGZB1K6DdpA",
-    "name": "BREAKING",
-    "sol": 72.49790933499999,
-    "spaet": false,
-    "symbol": "CNN",
-    "t": 1797102823.030138
-   },
-   {
-    "dauer": 82.13209080696106,
-    "ersteller_verkauft": false,
-    "kaeufer": 309,
-    "mint": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
-    "name": "BloxPay",
-    "sol": 90.100284462,
-    "spaet": false,
-    "symbol": "BLOXPAY",
-    "t": 1797102952.6943421
-   },
-   {
-    "dauer": 244.24427437782288,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "5wiVDqBhjg8z8XqjhiqUC6xkZKHV3K9wHrB7ZVyMpump",
-    "name": "ULTRAPAID",
-    "sol": -0.15356768199999998,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797102962.0050802
-   },
-   {
-    "dauer": 263.5019676685333,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "3RH9hdXumFzrS3a6Abf8LFXda8DKgaX1akepzjXUpump",
-    "name": "Arnold Schwarzenigga",
-    "sol": 0.036915253999999974,
-    "spaet": false,
-    "symbol": "✔️",
-    "t": 1797103098.9232912
-   },
    {
     "mint": "73LgfjzK7GqyMyDVBNmX9UGADe8r4dog38rCohYQpump",
     "spaet": true,
@@ -1238,6 +1194,44 @@
     "spaet": false,
     "symbol": "AI",
     "t": 1797106263.9471798
+   },
+   {
+    "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
+    "spaet": true,
+    "t": 1797106434.1948092
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump",
+    "name": "Heartbeat Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BEATCAT",
+    "t": 1797106514.0274508
+   },
+   {
+    "dauer": 338.8329210281372,
+    "ersteller_verkauft": true,
+    "kaeufer": 516,
+    "mint": "DqPzXYvmDzR9C2APM9tiGSMkEXKPCJSV5rfxdHdynmhe",
+    "name": "Python",
+    "sol": 82.27587204799987,
+    "spaet": false,
+    "symbol": "Python",
+    "t": 1797106569.1091962
+   },
+   {
+    "dauer": 112.03341865539551,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3gpG9MGLrFHtizoh8GV4CQknivbaNouGjmpNMJ1dpump",
+    "name": "MoonChacha",
+    "sol": 0.21897046300000003,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1797106675.4597056
    }
   ],
   "uebersicht": 1797106119.595472
