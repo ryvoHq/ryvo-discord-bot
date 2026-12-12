@@ -872,52 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5202,
+ "laeufe": 5203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797107619.1422803,
-   1797109462.417515
+   1797109462.417515,
+   1797109762.7867167
   ],
   "stunde": [
-   {
-    "dauer": 529.0338363647461,
-    "ersteller_verkauft": true,
-    "kaeufer": 66,
-    "mint": "H4a58Ka9aGyaKVH9DUymUTHvBvWNfZik9tkFnXfFeVoh",
-    "name": "A Merry Christmas",
-    "sol": 84.99553699099992,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1797106026.0308104
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ooNYEZkEXRmp8jhdiHfjCyt6T16XXpyvc72Mk2Apump",
-    "name": "Strategic Oil American Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOAR",
-    "t": 1797106028.5712552
-   },
-   {
-    "mint": "AUiyH3c1r8fDGsjTQMNiP19LAqBTUwL1jJZqqeZNpump",
-    "spaet": true,
-    "t": 1797106042.4582386
-   },
-   {
-    "dauer": 88.35198664665222,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "ENeJe1Yoxsy91ytLFixXS2xji3TfAioU6wzL1cXYpump",
-    "name": "PrivateIntelGatheringEyeOnNation",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Private",
-    "t": 1797106097.009238
-   },
    {
     "dauer": 172.81958436965942,
     "ersteller_verkauft": false,
@@ -1216,9 +1179,41 @@
     "spaet": false,
     "symbol": "SANOPY",
     "t": 1797109309.3055162
+   },
+   {
+    "dauer": 1396.6899137496948,
+    "ersteller_verkauft": false,
+    "kaeufer": 764,
+    "mint": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+    "name": "Cephalon",
+    "sol": 65.22971246200008,
+    "spaet": false,
+    "symbol": "Cephalon",
+    "t": 1797109493.037577
+   },
+   {
+    "dauer": 450.45289373397827,
+    "ersteller_verkauft": true,
+    "kaeufer": 207,
+    "mint": "GAExqQLKapFjoSY5WEYePB1SxdfeA9BHEfDtyY5wpump",
+    "name": "The Gates Paradox",
+    "sol": 85.0053593550001,
+    "spaet": false,
+    "symbol": "DevilGates",
+    "t": 1797109569.027214
+   },
+   {
+    "mint": "995XeudrYi45mgA2P7RCip3k472PCWti9LkiF1EYpump",
+    "spaet": true,
+    "t": 1797109576.9873195
+   },
+   {
+    "mint": "v3YACPtDpvUW5jn523kV7pdmmiN7RAFECk34ji4pump",
+    "spaet": true,
+    "t": 1797109737.3380387
    }
   ],
-  "uebersicht": 1797106119.595472
+  "uebersicht": 1797109762.7867167
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
