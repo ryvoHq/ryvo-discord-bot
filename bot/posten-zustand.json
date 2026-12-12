@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5211,
+ "laeufe": 5212,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797111904.9574335
   ],
   "stunde": [
-   {
-    "mint": "GmocLQGWVKRhFQVo4NMQrr7tsF8zKgB2q4q9pNYCpump",
-    "spaet": true,
-    "t": 1797108507.2050135
-   },
    {
     "dauer": 33.82136392593384,
     "ersteller_verkauft": true,
@@ -1171,6 +1166,61 @@
     "mint": "45ZH7N92qh9jvGisS1Af2TbajYotQBJtgKaWyYz9pump",
     "spaet": true,
     "t": 1797111872.5911934
+   },
+   {
+    "dauer": 2.688908100128174,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "CcukwxmpuvJf3Z21XKvBLUSvuMPHM48sVrYFqnQUpump",
+    "name": "Burning Coin",
+    "sol": 84.86249641399999,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797111967.8667479
+   },
+   {
+    "dauer": 1.809840202331543,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "EU5vqf41JfeUgQqB2hxDufuFMNVfm3dZ1cYZVHWbpump",
+    "name": "Burning Coin",
+    "sol": 84.572081036,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112012.9464107
+   },
+   {
+    "dauer": 2.2830891609191895,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "8EimBourQrphqS5MwJbuPTiVrriUdTCGQcsH6WtNpump",
+    "name": "Burning Coin",
+    "sol": 85.1189038,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112044.4078712
+   },
+   {
+    "dauer": 3.474987268447876,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "E8gZQuMd1TTXB7qctcy6K5ZC4QZFxZpw9vpPXgfcpump",
+    "name": "Burning Coin",
+    "sol": 85.10654124400001,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112142.054751
+   },
+   {
+    "dauer": 1.160881519317627,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "BuZ4gqtiWdnc3Pgk7xkNQppQAjW5qAWKqiQ6Yk71pump",
+    "name": "Burning Coin",
+    "sol": 85.102456239,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112204.0280163
    }
   ],
   "uebersicht": 1797109762.7867167
