@@ -866,13 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5034,
+ "laeufe": 5035,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797061070.5843642,
    1797061671.1789846,
-   1797061971.122118
+   1797061971.122118,
+   1797063214.8046303
   ],
   "stunde": [
    {
@@ -1100,6 +1101,50 @@
     "spaet": false,
     "symbol": "TRUMPMAS",
     "t": 1797062625.484139
+   },
+   {
+    "dauer": 166.99693059921265,
+    "ersteller_verkauft": true,
+    "kaeufer": 245,
+    "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+    "name": "Brok",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797063071.1946886
+   },
+   {
+    "dauer": 291.83470940589905,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "D6uqUKjtJHJu8aGC3FptZCsafkAkBWkZ9BQfsc9Npump",
+    "name": "You guys are getting paid?",
+    "sol": 0.04993947700000005,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1797063105.2321813
+   },
+   {
+    "dauer": 239.64750409126282,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "5wM7DPq9vcP4wTfoyDKaqouZAq7HWmCuKKAXgjEepump",
+    "name": "MM",
+    "sol": 83.91100544299995,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1797063129.7975352
+   },
+   {
+    "dauer": 547.9949548244476,
+    "ersteller_verkauft": true,
+    "kaeufer": 458,
+    "mint": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+    "name": "One-Horsepower Boardroom",
+    "sol": 85.00535952499982,
+    "spaet": false,
+    "symbol": "HORSEPOWER",
+    "t": 1797063194.862539
    }
   ],
   "uebersicht": 1797060171.1962402
