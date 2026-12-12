@@ -864,7 +864,7 @@
   "https://www.theglobeandmail.com/business/technology/article-operation-niagara-cryptocurrency-fraud-scams-law-enforcement/",
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
- "indizes_tag": "2026-12-11",
+ "indizes_tag": "2026-12-12",
  "krypto_tag": "2026-12-12",
  "lab_log_tag": "2026-12-11",
  "lab_scan": "2026-12-12",
@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5096,
+ "laeufe": 5097,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,22 +881,6 @@
    1797079030.6872427
   ],
   "stunde": [
-   {
-    "dauer": 1.5420262813568115,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "659i6Z6VoKfRKArgy52k9vWBraUgNoXtDqNdFqy5pump",
-    "name": "project kimchi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIMCHI",
-    "t": 1797076725.9091213
-   },
-   {
-    "mint": "Ba9MeBvPEGuakdnyQNAU8N9CYaPj1adSBGDviWp6pump",
-    "spaet": true,
-    "t": 1797076774.1094637
-   },
    {
     "dauer": 640.732705116272,
     "ersteller_verkauft": false,
@@ -1181,6 +1165,39 @@
     "spaet": false,
     "symbol": "QUANTKID",
     "t": 1797080196.120984
+   },
+   {
+    "dauer": 3.727308750152588,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "F97ieNWxbTbK5oEtq5f2U6MnqDNY8HXZs5Ai8Y4Spump",
+    "name": "kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "kimchi",
+    "t": 1797080344.634049
+   },
+   {
+    "dauer": 104.14190578460693,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "9KMYBYeP2NFZDqhK3a3bQhbqBJqXJVs8wUvVXjk6pump",
+    "name": "DERPCAT",
+    "sol": 0.36614320600000005,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1797080371.2241633
+   },
+   {
+    "dauer": 145.9706995487213,
+    "ersteller_verkauft": false,
+    "kaeufer": 64,
+    "mint": "CdPC5dMKR7Bfr4Pz4aWvQ5psAktxpfLMyiFPykNXpump",
+    "name": "FIGHT",
+    "sol": 85.00535917300004,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1797080390.0587454
    }
   ],
   "uebersicht": 1797079030.6872427
