@@ -866,37 +866,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4984,
+ "laeufe": 4985,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797045840.2058187,
    1797046140.8751137,
    1797047710.5424647
   ],
   "stunde": [
-   {
-    "dauer": 479.78360414505005,
-    "ersteller_verkauft": false,
-    "kaeufer": 506,
-    "mint": "BDB85aR5ADSGwN1sjsKuQgP7m2Qo1bnN3Cdjrbz8pump",
-    "name": "Social",
-    "sol": 85.27439028799995,
-    "spaet": false,
-    "symbol": "SOCIAL",
-    "t": 1797045680.5765731
-   },
-   {
-    "dauer": 119.36117029190063,
-    "ersteller_verkauft": true,
-    "kaeufer": 267,
-    "mint": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
-    "name": "Pedo",
-    "sol": 85.00536021499998,
-    "spaet": false,
-    "symbol": "Pedo",
-    "t": 1797045800.980661
-   },
    {
     "mint": "DaJ5Yhz3Zc9cfD58ftVjM62KP9xeZXenML2RBkJkpump",
     "spaet": true,
@@ -1302,6 +1279,33 @@
     "spaet": false,
     "symbol": "$DIPBEAVER",
     "t": 1797049044.3333955
+   },
+   {
+    "mint": "2SkDaiHxNQGRAkgZ4MWM552Zw73VjEFx5dXTHxDbpump",
+    "spaet": true,
+    "t": 1797049228.144723
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "76UK6Gsfy8XmHQPppKHb4CAkqNn5PnL9JpSoBfLpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797049236.4070833
+   },
+   {
+    "dauer": 254.53054904937744,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "6svEzNFmMhQemjZr6iJUGDyqyD8gDMda26yugBxkpump",
+    "name": "DING",
+    "sol": 0.04834972699999973,
+    "spaet": false,
+    "symbol": "DING",
+    "t": 1797049373.6936421
    }
   ],
   "uebersicht": 1797048610.5947216
