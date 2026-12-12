@@ -866,65 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4945,
+ "laeufe": 4946,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797034833.3857317,
    1797036382.6860332,
    1797036982.6858556,
    1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 101.6119065284729,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "rUwgqCrbHijYRBSAQheRxSKjgVR8rQ8GvY5Fuy7pump",
-    "name": "Real Niga",
-    "sol": 0.2680385649999996,
-    "spaet": false,
-    "symbol": "Real Niga",
-    "t": 1797034729.2637796
-   },
-   {
-    "dauer": 249.8453938961029,
-    "ersteller_verkauft": true,
-    "kaeufer": 511,
-    "mint": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
-    "name": "Quantum safe",
-    "sol": 85.00536048799958,
-    "spaet": false,
-    "symbol": "Qsafe",
-    "t": 1797034793.341513
-   },
-   {
-    "dauer": 4.960357666015625,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8kH2U1ja3HQzw9F7mjii6N368gcxw6rQhaHYxfzPpump",
-    "name": "OFFICIAL SHAWTY ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SHAWTY ",
-    "t": 1797034903.4092932
-   },
-   {
-    "mint": "6aHtxb6s6Rbq8H7MDPNbKhQ1LXPpnz5ikGmjnpdcvMFG",
-    "spaet": true,
-    "t": 1797034934.3571346
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "QfKujhcKT78W2uBFnw9ZFpqngsBj8qPAXYyikAHpump",
-    "name": "National Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797034943.9645457
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1328,6 +1278,22 @@
     "spaet": false,
     "symbol": "Arc",
     "t": 1797038244.0706327
+   },
+   {
+    "mint": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+    "spaet": true,
+    "t": 1797038381.7585473
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "sYNywm478rcj2taD1rAuPpcRFk76Crs76p2T3Yupump",
+    "name": "National Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOAF",
+    "t": 1797038443.6899679
    }
   ],
   "uebersicht": 1797037282.6836116
