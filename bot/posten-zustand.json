@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5133,
+ "laeufe": 5134,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,21 +881,6 @@
    1797089347.4152575
   ],
   "stunde": [
-   {
-    "mint": "6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump",
-    "spaet": true,
-    "t": 1797086810.7358375
-   },
-   {
-    "mint": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
-    "spaet": true,
-    "t": 1797086887.841806
-   },
-   {
-    "mint": "2AKnMbMnkzav3sXUBN4V9QgMhxzXwg1387s9gbTnikhd",
-    "spaet": true,
-    "t": 1797086948.4256918
-   },
    {
     "dauer": 30.550185680389404,
     "ersteller_verkauft": false,
@@ -1190,9 +1175,42 @@
     "mint": "3CjihSe1ibj33DHajoA2pHbnH2e49LVbcy5AzaKQEpDp",
     "spaet": true,
     "t": 1797090281.5526052
+   },
+   {
+    "dauer": 3.3212904930114746,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "9nHfQxi2tqm5RRdtPK4bVw2nWixLxmCp4sSWneC5pump",
+    "name": "DilBitcoin",
+    "sol": 85.00535906999998,
+    "spaet": false,
+    "symbol": "DilBitcoin",
+    "t": 1797090369.690312
+   },
+   {
+    "dauer": 43.51222801208496,
+    "ersteller_verkauft": false,
+    "kaeufer": 368,
+    "mint": "23t9sHC6jSgniZcKALVRAkDronmGSu24AYCwn2SNRBLX",
+    "name": "ROBUX",
+    "sol": 74.46113770099976,
+    "spaet": false,
+    "symbol": "ROBUX",
+    "t": 1797090424.6306696
+   },
+   {
+    "dauer": 423.97051334381104,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "9spivS5T6nsZYXwBcgyZxLwnFL9uA2HuRbcTRMJFpump",
+    "name": "Super Doge",
+    "sol": 0.09762275299999994,
+    "spaet": false,
+    "symbol": "SDOGE",
+    "t": 1797090494.5349898
    }
   ],
-  "uebersicht": 1797086309.3508122
+  "uebersicht": 1797090592.3401244
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
