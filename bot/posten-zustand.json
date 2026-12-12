@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5146,
+ "laeufe": 5147,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,39 +882,6 @@
    1797093634.991268
   ],
   "stunde": [
-   {
-    "dauer": 3.3212904930114746,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "9nHfQxi2tqm5RRdtPK4bVw2nWixLxmCp4sSWneC5pump",
-    "name": "DilBitcoin",
-    "sol": 85.00535906999998,
-    "spaet": false,
-    "symbol": "DilBitcoin",
-    "t": 1797090369.690312
-   },
-   {
-    "dauer": 43.51222801208496,
-    "ersteller_verkauft": false,
-    "kaeufer": 368,
-    "mint": "23t9sHC6jSgniZcKALVRAkDronmGSu24AYCwn2SNRBLX",
-    "name": "ROBUX",
-    "sol": 74.46113770099976,
-    "spaet": false,
-    "symbol": "ROBUX",
-    "t": 1797090424.6306696
-   },
-   {
-    "dauer": 423.97051334381104,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "9spivS5T6nsZYXwBcgyZxLwnFL9uA2HuRbcTRMJFpump",
-    "name": "Super Doge",
-    "sol": 0.09762275299999994,
-    "spaet": false,
-    "symbol": "SDOGE",
-    "t": 1797090494.5349898
-   },
    {
     "dauer": 467.7147262096405,
     "ersteller_verkauft": false,
@@ -1440,9 +1407,52 @@
     "mint": "GWMtCTSPcsuhUyYGB4rLj3arbB8xzG4sQND8G8gRpump",
     "spaet": true,
     "t": 1797093842.650448
+   },
+   {
+    "mint": "EWJbcvgFbHt1Fhksv311AaKjjpunfVAHgCTD6xdDpump",
+    "spaet": true,
+    "t": 1797093973.1637866
+   },
+   {
+    "dauer": 85.70269513130188,
+    "ersteller_verkauft": false,
+    "kaeufer": 232,
+    "mint": "6RgLyuj2S3oMvkdHv5D8yxDpbWZXMjUXA7XMfagLpump",
+    "name": "ANSEM",
+    "sol": 85.0053595749999,
+    "spaet": false,
+    "symbol": "ANSEM",
+    "t": 1797093991.076946
+   },
+   {
+    "dauer": 331.53622245788574,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "6btbSBDbKsjqWQjCQ6LgToB97sBG8uwDbS7QW4aDB1tr",
+    "name": "Pixel You",
+    "sol": 0.22061605399999995,
+    "spaet": false,
+    "symbol": "PIXELYOU",
+    "t": 1797094013.1996424
+   },
+   {
+    "mint": "6D5CgZ9Q9u5rY3RM5qeyBvge3dZX12qKpAopnFXLpump",
+    "spaet": true,
+    "t": 1797094119.0338056
+   },
+   {
+    "dauer": 276.32829451560974,
+    "ersteller_verkauft": false,
+    "kaeufer": 576,
+    "mint": "AP8SUixUQSgoQHgMEdNa85WErPpzoxEiQKva4GLfpump",
+    "name": "FRAUDLON",
+    "sol": 85.00536006500005,
+    "spaet": false,
+    "symbol": "FRUADLON",
+    "t": 1797094193.0370328
    }
   ],
-  "uebersicht": 1797090592.3401244
+  "uebersicht": 1797094235.0810025
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
