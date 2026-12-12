@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5193,
+ "laeufe": 5194,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,28 +882,6 @@
    1797105519.0747569
   ],
   "stunde": [
-   {
-    "dauer": 123.69780325889587,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "ChckD7sFcTqDFGac1JmMAR6DCscYmYTUaUeEY372pump",
-    "name": "dogbaton",
-    "sol": 0.048865924000000074,
-    "spaet": false,
-    "symbol": "dogbaton",
-    "t": 1797103496.259233
-   },
-   {
-    "dauer": 419.7894489765167,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "EZtAd5vTWQDJVAdc5LL4iDVFWPVdkzgPCgBxuHdCpump",
-    "name": "Poor Otter",
-    "sol": 0.04602297900000007,
-    "spaet": false,
-    "symbol": "poorotter",
-    "t": 1797103681.7732728
-   },
    {
     "dauer": 614.220207452774,
     "ersteller_verkauft": true,
@@ -1282,6 +1260,28 @@
     "spaet": false,
     "symbol": "CUPSEY",
     "t": 1797106885.9821832
+   },
+   {
+    "dauer": 221.118554353714,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "Gvzw5oCe2VLEVtJ82xMRtVF1U1RHLCyc3XiCVAgQpump",
+    "name": "CHARLOT",
+    "sol": 0.0037881089999990923,
+    "spaet": false,
+    "symbol": "CHARLOT",
+    "t": 1797107048.970481
+   },
+   {
+    "dauer": 570.3427624702454,
+    "ersteller_verkauft": false,
+    "kaeufer": 380,
+    "mint": "5sz5gGAPU32zttVUzwcJ98XXWjByGSZeqGHFAchzpump",
+    "name": "Pulse",
+    "sol": 83.523731246,
+    "spaet": false,
+    "symbol": "PULSE",
+    "t": 1797107200.944453
    }
   ],
   "uebersicht": 1797106119.595472
