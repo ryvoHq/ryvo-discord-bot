@@ -866,42 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5040,
+ "laeufe": 5041,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797061671.1789846,
    1797061971.122118,
-   1797063214.8046303
+   1797063214.8046303,
+   1797065014.7736444
   ],
   "stunde": [
-   {
-    "dauer": 17.015220165252686,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DxmSUEkPb13kuRJE8uqdJH1UqSEYh8VvQb9xgmANpump",
-    "name": "ROBOT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROBOT",
-    "t": 1797061157.5116386
-   },
-   {
-    "mint": "GDR7cNHDRBvA5XM7RqcSY9YspuHLnjZN55GDBFNApump",
-    "spaet": true,
-    "t": 1797061168.5965984
-   },
-   {
-    "dauer": 239.01463794708252,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "3nmtHAJmHyecCcjuCX2SvdtLgomQA4EyMPMeFKGLpump",
-    "name": "Gang Gang",
-    "sol": 0.09190928999999992,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1797061177.4606943
-   },
    {
     "dauer": 138.22233939170837,
     "ersteller_verkauft": true,
@@ -1096,6 +1070,50 @@
     "spaet": false,
     "symbol": "Boar",
     "t": 1797064316.0764382
+   },
+   {
+    "dauer": 172.10771203041077,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "8eb3ssxCk93yTFbhVTULF4SAwSRo9aW44uHvqMJqpump",
+    "name": "Drink Watta",
+    "sol": 0.13427042699999941,
+    "spaet": false,
+    "symbol": "DWTA",
+    "t": 1797064750.9003618
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dLpSsdJ55FNqWr5Q5kWekAsdSJsPjMq2unT83NGpump",
+    "name": "Christmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CHRISTMAS",
+    "t": 1797064788.4615464
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5oM2k2KqZNknDkBYz2Pe46FWU5AGUM1NiKqvKaHjpump",
+    "name": "United Oil Exchange",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1797064872.2386007
+   },
+   {
+    "dauer": 271.86850929260254,
+    "ersteller_verkauft": true,
+    "kaeufer": 610,
+    "mint": "34z2ttEEvLrQKssdTWBJomrht7uQXdieHiGCucXHpump",
+    "name": "Greatest of all Tokens",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1797064977.0572782
    }
   ],
   "uebersicht": 1797063814.5870838
