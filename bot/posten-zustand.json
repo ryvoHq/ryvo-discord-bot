@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5036,
+ "laeufe": 5037,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,17 +876,6 @@
    1797063214.8046303
   ],
   "stunde": [
-   {
-    "dauer": 659.8902058601379,
-    "ersteller_verkauft": true,
-    "kaeufer": 165,
-    "mint": "5nExZnfqJY8dFmgzLERH8pMhyVDjrxs4QcMTXUVHA2zC",
-    "name": "A Merry Christmas",
-    "sol": 85.0053595229999,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1797060149.5163186
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1151,9 +1140,20 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797063356.2948623
+   },
+   {
+    "dauer": 158.18615770339966,
+    "ersteller_verkauft": false,
+    "kaeufer": 134,
+    "mint": "4BCaqaRTJwhnQvAzkD7zWZf3t1FnXegKcvj6Dcuqpump",
+    "name": "Nietzschean Punch",
+    "sol": 85.00313540900015,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1797063738.8358047
    }
   ],
-  "uebersicht": 1797060171.1962402
+  "uebersicht": 1797063814.5870838
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
