@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5058,
+ "laeufe": 5059,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,33 +880,6 @@
    1797067761.3999794
   ],
   "stunde": [
-   {
-    "dauer": 205.93715238571167,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "Byhj5KHqoTGZva3YJZEKSoYJnyMYfPKA2dd2k3Kapump",
-    "name": "monklina",
-    "sol": 0.19048308500000039,
-    "spaet": false,
-    "symbol": ";)",
-    "t": 1797066027.8816779
-   },
-   {
-    "dauer": 146.00168991088867,
-    "ersteller_verkauft": false,
-    "kaeufer": 443,
-    "mint": "4vKgS6jQyaQuFnLUgGpsf8Nq1uW1beEda15D4Nqcpump",
-    "name": "Pulse",
-    "sol": 85.00536001899987,
-    "spaet": false,
-    "symbol": "PULSE",
-    "t": 1797066199.4848862
-   },
-   {
-    "mint": "FJVcJvtPPCJbLVeLTN9q475Tc36SVwPRvi42bj5hpump",
-    "spaet": true,
-    "t": 1797066200.067091
-   },
    {
     "dauer": 31.28042483329773,
     "ersteller_verkauft": false,
@@ -1264,6 +1237,22 @@
     "spaet": false,
     "symbol": "$doge",
     "t": 1797069566.1289873
+   },
+   {
+    "dauer": 631.0828003883362,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7Nc1oZTwps3MgF65x8nZqQp5aJdVyVz6gzS8swBBpump",
+    "name": "PIZA RE",
+    "sol": 0.031439205999999977,
+    "spaet": false,
+    "symbol": "ULTRA zz",
+    "t": 1797069616.17067
+   },
+   {
+    "mint": "Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump",
+    "spaet": true,
+    "t": 1797069699.754882
    }
   ],
   "uebersicht": 1797067461.0221334
