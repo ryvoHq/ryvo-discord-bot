@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5234,
+ "laeufe": 5235,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,27 +881,6 @@
    1797116741.2987518
   ],
   "stunde": [
-   {
-    "mint": "4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES",
-    "spaet": true,
-    "t": 1797114873.7673666
-   },
-   {
-    "dauer": 162.40021467208862,
-    "ersteller_verkauft": true,
-    "kaeufer": 274,
-    "mint": "GxrGKhc1mRifLA2ud5qor4R8RnrpySnVpuhTeaWopump",
-    "name": "GPT-5.6",
-    "sol": 85.00535954799993,
-    "spaet": false,
-    "symbol": "GPT-5.6",
-    "t": 1797114877.8336952
-   },
-   {
-    "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
-    "spaet": true,
-    "t": 1797114974.2318609
-   },
    {
     "dauer": 214.45833587646484,
     "ersteller_verkauft": true,
@@ -1233,6 +1212,50 @@
     "spaet": false,
     "symbol": "PQS",
     "t": 1797118267.400507
+   },
+   {
+    "dauer": 175.39614725112915,
+    "ersteller_verkauft": true,
+    "kaeufer": 277,
+    "mint": "6gHPSQqrPB8jaJCrHD6JWXENHak3hLk8AYtemtUEpump",
+    "name": "Havana Syndrome",
+    "sol": 85.00526077499998,
+    "spaet": false,
+    "symbol": "HAVANA",
+    "t": 1797118450.6781185
+   },
+   {
+    "dauer": 129.03744411468506,
+    "ersteller_verkauft": false,
+    "kaeufer": 538,
+    "mint": "DYGBkaoqik7AhtRQpM9Vr2etg7zFsBNGHCyM4rgmpump",
+    "name": "Jack Kahuna Laguna",
+    "sol": 85.00536005699986,
+    "spaet": false,
+    "symbol": "Jack",
+    "t": 1797118462.4370885
+   },
+   {
+    "dauer": 25.329020500183105,
+    "ersteller_verkauft": true,
+    "kaeufer": 238,
+    "mint": "w7ejvKjW4opcsq8uEfZ7PS6coijUNuYPVFVuCSWpump",
+    "name": "Autonomously Managed Memes",
+    "sol": 85.05474225700027,
+    "spaet": false,
+    "symbol": "AMM",
+    "t": 1797118469.3575668
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump",
+    "name": "Heart BOOM",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BOOM",
+    "t": 1797118557.0691671
    }
   ],
   "uebersicht": 1797117041.01857
