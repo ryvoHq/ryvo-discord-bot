@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4990,
+ "laeufe": 4991,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,27 +875,6 @@
    1797050110.5626516
   ],
   "stunde": [
-   {
-    "mint": "VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump",
-    "spaet": true,
-    "t": 1797047205.9564466
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "gYBxZww5K5Sa3rGRoRTLeyKhsJPvHzoSv5bxdrPpump",
-    "name": "AOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AOF",
-    "t": 1797047292.178343
-   },
-   {
-    "mint": "EfxUHGWJWvVbVjtXMJZuEs1arz79VCfiSna4uQcFpump",
-    "spaet": true,
-    "t": 1797047388.9211254
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1330,6 +1309,33 @@
     "mint": "ApKsknxPKQQ7ryKDZbYPXhkbnjV9xPvv2kCXsaVVpump",
     "spaet": true,
     "t": 1797050702.5625467
+   },
+   {
+    "dauer": 179.26961302757263,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "5sN2XkgsiLyEzkGeCtNpPcJLUiZsqmf2xBzeD2Jwpump",
+    "name": "CASPER",
+    "sol": 1.05080368,
+    "spaet": false,
+    "symbol": "CASPER",
+    "t": 1797050784.7046082
+   },
+   {
+    "mint": "254fKJfTpaQ59H529v6kdbnZnU6eGeFUf14AVcoFpump",
+    "spaet": true,
+    "t": 1797050889.4707632
+   },
+   {
+    "dauer": 74.18092942237854,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "8rbRSjLmRhKAMVgZ1MiKNG6FGV3r4rFkryBudaT1pump",
+    "name": "uinhim",
+    "sol": 0.8531824679999996,
+    "spaet": false,
+    "symbol": "uinhim",
+    "t": 1797050909.0737555
    }
   ],
   "uebersicht": 1797048610.5947216
