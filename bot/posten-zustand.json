@@ -872,25 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5048,
+ "laeufe": 5049,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797065014.7736444,
-   1797065314.730366
+   1797065314.730366,
+   1797067160.8873718
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DvrgSSu3GgyaVUDwbCMpZX7ftR9fS1MiEwM6mncpump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797063356.2948623
-   },
    {
     "dauer": 158.18615770339966,
     "ersteller_verkauft": false,
@@ -1120,6 +1110,17 @@
     "spaet": false,
     "symbol": "doof",
     "t": 1797066786.5975626
+   },
+   {
+    "dauer": 446.6330533027649,
+    "ersteller_verkauft": true,
+    "kaeufer": 495,
+    "mint": "E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH",
+    "name": "BitcoinTalk",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BTK",
+    "t": 1797066915.052992
    }
   ],
   "uebersicht": 1797063814.5870838
