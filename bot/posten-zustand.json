@@ -866,69 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4994,
+ "laeufe": 4995,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797049810.512696,
    1797050110.5626516,
-   1797051351.9333265
+   1797051351.9333265,
+   1797052252.1225038
   ],
   "stunde": [
-   {
-    "mint": "9SLqhJ2Yo96ah31azfC42WcDEgT8d9CTGRLqCpWipump",
-    "spaet": true,
-    "t": 1797048370.399984
-   },
-   {
-    "dauer": 598.7251725196838,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "86criUaok2MCZov9h81idST7kaf9Gs1U88i6ZTZMpump",
-    "name": "Safe Place",
-    "sol": 0.26995986700000013,
-    "spaet": false,
-    "symbol": "$Safe",
-    "t": 1797048426.830632
-   },
-   {
-    "dauer": 1078.1851243972778,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "2mteYMANVkaNTLfReNNHJD7uCoLfmdpgNZXckoW9pump",
-    "name": "GainBro",
-    "sol": 0.28423036400000007,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1797048471.2694216
-   },
-   {
-    "dauer": 208.5248363018036,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "3kyZgVCr7GeLngYxn3N4GXNdWs57EKp6eG8DvehTKfgk",
-    "name": "Little Turtle",
-    "sol": 1.435421153,
-    "spaet": false,
-    "symbol": "TURTLE",
-    "t": 1797048477.779785
-   },
-   {
-    "mint": "CGcitddxXb5Xjqz1K9grXZbaFoqEDsGUdUedVEpnpump",
-    "spaet": true,
-    "t": 1797048615.160406
-   },
-   {
-    "dauer": 158.92876887321472,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "HyWzBzLUwQUcSczZRMPh4dNoCBBrzkphttQJjt5rpump",
-    "name": "Unpaid AI Intern",
-    "sol": 0.26640487700000026,
-    "spaet": false,
-    "symbol": "INTERN",
-    "t": 1797048626.1847847
-   },
    {
     "dauer": 89.43965864181519,
     "ersteller_verkauft": true,
@@ -1269,9 +1216,42 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1797051916.3949327
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "u1FT3Xb1za5LWBYErmoZebW8VZmGRADwMJDoLmQpump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797052095.191196
+   },
+   {
+    "dauer": 270.7178144454956,
+    "ersteller_verkauft": true,
+    "kaeufer": 498,
+    "mint": "EDAgLKBAjwA7A3Kw1kxzFRfYNKohPc9tt5MtuPMZx9JD",
+    "name": "cyberpocalypse",
+    "sol": 88.38417807799985,
+    "spaet": false,
+    "symbol": "Cyber",
+    "t": 1797052159.8424911
+   },
+   {
+    "dauer": 173.8659632205963,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "8UyXxSVQPyjTNdsuuT1BTwMxocvutMod95SkJvvupump",
+    "name": "Zaaaaaaaa",
+    "sol": 0.1209342130000002,
+    "spaet": false,
+    "symbol": "Zaza",
+    "t": 1797052224.90918
    }
   ],
-  "uebersicht": 1797048610.5947216
+  "uebersicht": 1797052252.1225038
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
