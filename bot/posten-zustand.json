@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5176,
+ "laeufe": 5177,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797101831.747028
   ],
   "stunde": [
-   {
-    "mint": "VEbwWCSV4wYYWE1CAdpa3dLbSxrAoP1ukMXVSCQpump",
-    "spaet": true,
-    "t": 1797098605.8455894
-   },
-   {
-    "dauer": 136.59645557403564,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "3jSi86Lcc5eeX4Qu9zwGMW1NxG8zGD6dN8AwYUU7SnSU",
-    "name": "Turbo Hamster",
-    "sol": 0.1263998829999988,
-    "spaet": false,
-    "symbol": "TURBOHAM",
-    "t": 1797098709.1235747
-   },
-   {
-    "dauer": 74.34984111785889,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "CViNquFvS2w4wtynQXZq7MwHYMyF4VrG5jStwJ6Bpump",
-    "name": "DECU",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DECU",
-    "t": 1797098768.3972282
-   },
    {
     "mint": "3MvqxxmzQjLeRkq8HDcSc3LF6pP1r9ib1mky3jVEpump",
     "spaet": true,
@@ -1252,6 +1225,60 @@
     "spaet": false,
     "symbol": "BALL",
     "t": 1797102106.2124221
+   },
+   {
+    "dauer": 264.5086319446564,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3vq2CBu14WUDXfAHY7URqqxV4unqsNaDN1WKdCaxpump",
+    "name": "Gang Gang",
+    "sol": 0.08252154600000004,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797102217.3072457
+   },
+   {
+    "dauer": 131.50654697418213,
+    "ersteller_verkauft": true,
+    "kaeufer": 354,
+    "mint": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+    "name": "Cloudflare Down",
+    "sol": 84.17815559899994,
+    "spaet": false,
+    "symbol": "CLOUDFLARE",
+    "t": 1797102357.7708786
+   },
+   {
+    "mint": "HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump",
+    "spaet": true,
+    "t": 1797102359.7081506
+   },
+   {
+    "dauer": 308.46126794815063,
+    "ersteller_verkauft": false,
+    "kaeufer": 345,
+    "mint": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+    "name": "VELOR",
+    "sol": 84.84666600900003,
+    "spaet": false,
+    "symbol": "VELOR",
+    "t": 1797102402.4666173
+   },
+   {
+    "mint": "3G8hi7WU2Xeixx94uHW26wYukLx8Tm1qkjzE188Ypump",
+    "spaet": true,
+    "t": 1797102447.409788
+   },
+   {
+    "dauer": 361.4882011413574,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "5SrzETDrX1PHiFtaUWM4fA8sGTTz6AjM2AQEM5SBpump",
+    "name": "Eagle",
+    "sol": 94.173346337,
+    "spaet": false,
+    "symbol": "Eagle",
+    "t": 1797102467.53976
    }
   ],
   "uebersicht": 1797101532.2151153
