@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4948,
+ "laeufe": 4949,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,39 +875,6 @@
    1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 603.1292448043823,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "H1CKmX4dJN57CfBU5GPFC7bT2mc1UAsKWkEoSJBdpump",
-    "name": "MOON BUCK$",
-    "sol": 0.3583273370000008,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1797035572.4849243
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "fXPApd1H8svECVdt6UAXySGRWmCr3xHMiB6WnbSpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1797035670.8445833
-   },
-   {
-    "dauer": 199.68530082702637,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "AG4myhDBSSpsTuWsmcJXUE1XV9wUmPnCBH5kGqUbpHUf",
-    "name": "Little Hamster",
-    "sol": 0.16198488800000005,
-    "spaet": false,
-    "symbol": "LITTLEHA",
-    "t": 1797035743.7021973
-   },
    {
     "dauer": 229.13278913497925,
     "ersteller_verkauft": false,
@@ -1305,6 +1272,49 @@
     "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump",
     "spaet": true,
     "t": 1797039100.0230289
+   },
+   {
+    "mint": "H2bcKrcFSeFFvD9zqQ34dNxYjbU7XwHKXezc2YU7pump",
+    "spaet": true,
+    "t": 1797039188.9857583
+   },
+   {
+    "dauer": 129.97430062294006,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "8cKLdBRDstAUfd8Tn8E6doLqfiX82jKRvmTBsWffpump",
+    "name": "LMAO",
+    "sol": 0.5063604819999996,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797039322.877912
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8VouC8VhiiuMnqgKQcRmm4tSTeLeS3cxyTuYJ5Vpump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797039334.9616177
+   },
+   {
+    "mint": "8c4TSMwkhxyGtoFH1J1eiAvFfoEa1Y6iPCbit3NGpump",
+    "spaet": true,
+    "t": 1797039338.1459525
+   },
+   {
+    "dauer": 8.21240782737732,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "825ENQTfvwBi9Jpeg9fUxqbqSgBNk4KVyXE2NCPtpump",
+    "name": "BLOCK 979555",
+    "sol": 85.00535906999997,
+    "spaet": false,
+    "symbol": "979555",
+    "t": 1797039394.3429053
    }
   ],
   "uebersicht": 1797037282.6836116
