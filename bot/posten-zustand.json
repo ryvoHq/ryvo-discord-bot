@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5212,
+ "laeufe": 5213,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797111904.9574335
   ],
   "stunde": [
-   {
-    "dauer": 33.82136392593384,
-    "ersteller_verkauft": true,
-    "kaeufer": 320,
-    "mint": "5kiFMBzDU7rcP1hQmgFTyLNCa6YHTnTCSrqhjuKvpump",
-    "name": "Makers",
-    "sol": 85.24046659500023,
-    "spaet": false,
-    "symbol": "MAKERS",
-    "t": 1797108658.278781
-   },
-   {
-    "dauer": 137.0897331237793,
-    "ersteller_verkauft": true,
-    "kaeufer": 201,
-    "mint": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
-    "name": "The Solana Hoodie",
-    "sol": 72.56733348499998,
-    "spaet": false,
-    "symbol": "Hoodie",
-    "t": 1797108783.4172974
-   },
-   {
-    "mint": "DiJFCKTipHBvohpGJmbvSS9YhHB2JpqhLUqrEJcypump",
-    "spaet": true,
-    "t": 1797108839.4362996
-   },
    {
     "mint": "GQpQEm4rTMmcX4x8H3pnMWtyD8nyHs6CqRVX5zF9pump",
     "spaet": true,
@@ -1221,6 +1194,60 @@
     "spaet": false,
     "symbol": "BURN",
     "t": 1797112204.0280163
+   },
+   {
+    "dauer": 4.893516302108765,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "DbSu2mAj6FDbESwfSnMd4PZ22hk7GUBSGjYbGmwgpump",
+    "name": "Burning Coin",
+    "sol": 84.588892014,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112286.7414925
+   },
+   {
+    "dauer": 163.90228080749512,
+    "ersteller_verkauft": true,
+    "kaeufer": 533,
+    "mint": "kZYr6UXa3RaiaPyEZivWrm7J2kk2Qxr42LRX8R9pump",
+    "name": "Goldcoin",
+    "sol": 84.61239082100009,
+    "spaet": false,
+    "symbol": "GOLD",
+    "t": 1797112306.2487118
+   },
+   {
+    "dauer": 5.47327446937561,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "7t61c35hFTgaENdsDKevfMvHS1Jt42SQWTrijBswpump",
+    "name": "Burning Coin",
+    "sol": 81.32852531,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1797112326.2936609
+   },
+   {
+    "mint": "SPRKGZbwuxwr6MLjQR98Uc8Y6fv3DQ7FtyvUxTsPE45",
+    "spaet": true,
+    "t": 1797112425.1440277
+   },
+   {
+    "mint": "82a8ekfpsTUFAqAmYPi6zbpJThbfC1vumMAWK1MSpump",
+    "spaet": true,
+    "t": 1797112481.3684635
+   },
+   {
+    "dauer": 2.1790754795074463,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "HaAcKvSnDUiUbYxLivQp6CATTcbRTpnVEjiR6D1upump",
+    "name": "Cuck Grehum",
+    "sol": 83.825630634,
+    "spaet": false,
+    "symbol": "Cuck",
+    "t": 1797112490.0894957
    }
   ],
   "uebersicht": 1797109762.7867167
