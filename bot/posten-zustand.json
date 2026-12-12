@@ -872,25 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5158,
+ "laeufe": 5159,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797095434.92711,
    1797095434.92711,
-   1797096978.0340977
+   1797096978.0340977,
+   1797097577.5854783
   ],
   "stunde": [
-   {
-    "mint": "GWMtCTSPcsuhUyYGB4rLj3arbB8xzG4sQND8G8gRpump",
-    "spaet": true,
-    "t": 1797093842.650448
-   },
-   {
-    "mint": "EWJbcvgFbHt1Fhksv311AaKjjpunfVAHgCTD6xdDpump",
-    "spaet": true,
-    "t": 1797093973.1637866
-   },
    {
     "dauer": 85.70269513130188,
     "ersteller_verkauft": false,
@@ -1164,6 +1155,38 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797097221.3286715
+   },
+   {
+    "mint": "HJ5ZncuqJHMDQ1XuRvFEr2hNY1GyA545QNyix1BApump",
+    "spaet": true,
+    "t": 1797097370.4671817
+   },
+   {
+    "mint": "2Yt3Qv29Wb3rr1u5XxzxxK7juyBRTHZp5PwriHECpump",
+    "spaet": true,
+    "t": 1797097377.1576905
+   },
+   {
+    "dauer": 135.524719953537,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "8t96sU8gVmvz4LnR6g9LeeuVLQniMZmVJuZ641GWpump",
+    "name": "DICE",
+    "sol": 0.2670292800000003,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797097454.5132406
+   },
+   {
+    "dauer": 269.37608671188354,
+    "ersteller_verkauft": true,
+    "kaeufer": 307,
+    "mint": "jRBsDRLPhem8sfgFvc9Jjx2i1jEBzvKBevWhUA6pump",
+    "name": "Gollum",
+    "sol": 85.55745180800002,
+    "spaet": false,
+    "symbol": "GOLLUM",
+    "t": 1797097474.3231587
    }
   ],
   "uebersicht": 1797094235.0810025
