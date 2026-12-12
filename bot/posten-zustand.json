@@ -872,36 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5181,
+ "laeufe": 5182,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797100632.3521707,
-   1797101831.747028
+   1797101831.747028,
+   1797103976.1646926
   ],
   "stunde": [
-   {
-    "dauer": 262.16827917099,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "ELygvck1HoZRsfhi2CBBTMeQ7MBLwpLfQ2B9vio2pump",
-    "name": "The Chosen",
-    "sol": -0.03262982399999989,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1797100108.6954017
-   },
-   {
-    "dauer": 20.28021478652954,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GUVT6LAkXogfyf44Wd7dBBxD23W85EUZpbyZnK94pump",
-    "name": "Gulp",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Gulp",
-    "t": 1797100130.9099324
-   },
    {
     "dauer": 225.17776894569397,
     "ersteller_verkauft": true,
@@ -1195,6 +1174,77 @@
     "spaet": false,
     "symbol": "dogbaton",
     "t": 1797103496.259233
+   },
+   {
+    "dauer": 419.7894489765167,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "EZtAd5vTWQDJVAdc5LL4iDVFWPVdkzgPCgBxuHdCpump",
+    "name": "Poor Otter",
+    "sol": 0.04602297900000007,
+    "spaet": false,
+    "symbol": "poorotter",
+    "t": 1797103681.7732728
+   },
+   {
+    "dauer": 614.220207452774,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "22SDKYNDcaMeANc7AR5mitrhrfQNjKRAjTUjSdCipump",
+    "name": "corky",
+    "sol": 0.5561130199999995,
+    "spaet": false,
+    "symbol": "corky",
+    "t": 1797103783.5133877
+   },
+   {
+    "dauer": 165.28287267684937,
+    "ersteller_verkauft": false,
+    "kaeufer": 451,
+    "mint": "2Mkuya9KH2R954dW17br1PvauhQC2uy2utMByteJpump",
+    "name": "Nitz",
+    "sol": 63.230393044999765,
+    "spaet": false,
+    "symbol": "NITZ",
+    "t": 1797103784.7700763
+   },
+   {
+    "mint": "ApEcE2qtBCF1u4LYkNnxEy8mVeGXfF7VokjKvN9Epump",
+    "spaet": true,
+    "t": 1797103802.1756017
+   },
+   {
+    "dauer": 46.666183948516846,
+    "ersteller_verkauft": false,
+    "kaeufer": 239,
+    "mint": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+    "name": "Apocrycoin",
+    "sol": 85.00535964800001,
+    "spaet": false,
+    "symbol": "APCY",
+    "t": 1797103821.8857028
+   },
+   {
+    "dauer": 190.79108381271362,
+    "ersteller_verkauft": true,
+    "kaeufer": 523,
+    "mint": "FbWZMABQjXLjsaUkHMVbTnhR26iFqR8yXWjQLkcApump",
+    "name": "Trump Stock Market Index 6900",
+    "sol": 80.27074388700008,
+    "spaet": false,
+    "symbol": "TSM6900",
+    "t": 1797103843.9040911
+   },
+   {
+    "dauer": 293.1437826156616,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "2kuGyXdv3pRTLEoBgUMgVy3GiBoZTJKtsCJe5ZC8pump",
+    "name": "MUDZILLA",
+    "sol": 0.09687208000000007,
+    "spaet": false,
+    "symbol": "MUDZ",
+    "t": 1797103907.6503105
    }
   ],
   "uebersicht": 1797101532.2151153
