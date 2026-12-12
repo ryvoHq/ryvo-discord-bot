@@ -872,48 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5236,
+ "laeufe": 5237,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797115540.8090913,
-   1797115540.8090913,
-   1797116741.2987518
+   1797116741.2987518,
+   1797119180.5649507
   ],
   "stunde": [
-   {
-    "dauer": 183.11550903320312,
-    "ersteller_verkauft": true,
-    "kaeufer": 530,
-    "mint": "CUc7kZncTU1vH7ZYrrWUsW8CoMa4wjR19NLeUfEFpump",
-    "name": "Unplug",
-    "sol": 85.00536102099989,
-    "spaet": false,
-    "symbol": "Unplug",
-    "t": 1797115381.2757807
-   },
-   {
-    "dauer": 282.5822367668152,
-    "ersteller_verkauft": false,
-    "kaeufer": 408,
-    "mint": "DJ2ZDywEwjxC6TjzpCtjpNnpd11Hq4MkkvHy4dUjpump",
-    "name": "Rift Royale",
-    "sol": 85.005359989,
-    "spaet": false,
-    "symbol": "RIFT",
-    "t": 1797115396.0192015
-   },
-   {
-    "dauer": 2.22580885887146,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ABLM5DVHSsexG1FKifEGmLW3SMegP6oBDHGBVR3JhxQ3",
-    "name": "pill",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "pill",
-    "t": 1797115495.065741
-   },
    {
     "dauer": 570.5232920646667,
     "ersteller_verkauft": false,
@@ -1229,6 +1195,38 @@
     "spaet": false,
     "symbol": "BOOM",
     "t": 1797118557.0691671
+   },
+   {
+    "mint": "9H3DjuQPaj6LSatqvueaXQbqPwthwiUyojV2jHv2pump",
+    "spaet": true,
+    "t": 1797118970.2309225
+   },
+   {
+    "dauer": 143.40553379058838,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "FoyUnMACzjpfXBYmjH4UcdeYdUYwVcEGcfYKXNmKpump",
+    "name": "OTTERPRENEUR",
+    "sol": 0.070541103,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797119069.632186
+   },
+   {
+    "mint": "FWsb65zmWjZqQ3iDu3iyr1GqRYXUNvPb2Dk98U7Ppump",
+    "spaet": true,
+    "t": 1797119103.953135
+   },
+   {
+    "dauer": 313.68173837661743,
+    "ersteller_verkauft": false,
+    "kaeufer": 474,
+    "mint": "7HmYGXKZrjpCU8FW8sxxWji6tguJCfD6mDmmaobgpump",
+    "name": "BURNBALL",
+    "sol": 85.00536040699963,
+    "spaet": false,
+    "symbol": "BURNBALL",
+    "t": 1797119170.0066946
    }
   ],
   "uebersicht": 1797117041.01857
