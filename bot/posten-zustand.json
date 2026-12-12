@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4988,
+ "laeufe": 4989,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,44 +875,6 @@
    1797050110.5626516
   ],
   "stunde": [
-   {
-    "dauer": 258.1770007610321,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "GS6vV3w8HS47R9pYrco5kBiVkED29L83XdAcuRsjpump",
-    "name": "BULL",
-    "sol": 0.23180992999999805,
-    "spaet": false,
-    "symbol": "BULL",
-    "t": 1797046580.0133843
-   },
-   {
-    "dauer": 412.8883218765259,
-    "ersteller_verkauft": false,
-    "kaeufer": 541,
-    "mint": "GBQWH2aTPEZc1AkZhSg31UaheG2TjNPjdR4kKQuspump",
-    "name": "COK",
-    "sol": 84.20784713999983,
-    "spaet": false,
-    "symbol": "COK",
-    "t": 1797046695.9215906
-   },
-   {
-    "mint": "6gTmCeKuCPtf2G69NPMw2TKxaf5EcPVNpDM25qSgz77G",
-    "spaet": true,
-    "t": 1797046748.7725303
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump",
-    "name": "Trumpmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1797046781.2473562
-   },
    {
     "mint": "3fpgmdnfqCTLPLMXCG1gwDpxpS5GEjzZZEtQmz2Ypump",
     "spaet": true,
@@ -1320,6 +1282,38 @@
     "spaet": false,
     "symbol": "FEES",
     "t": 1797050100.0101824
+   },
+   {
+    "mint": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump",
+    "spaet": true,
+    "t": 1797050197.5554862
+   },
+   {
+    "mint": "9vxjya1ahYEFyg7VwaMyRHKLrxeaqdC7u1n9KZBLpump",
+    "spaet": true,
+    "t": 1797050349.1335647
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4NkMPqFdaEZdXBcXUxrH8zSgVf15faneAjbYtwxSpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1797050353.9524472
+   },
+   {
+    "dauer": 99.52827310562134,
+    "ersteller_verkauft": false,
+    "kaeufer": 288,
+    "mint": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+    "name": "Claude's Coop",
+    "sol": 82.95949310299991,
+    "spaet": false,
+    "symbol": "COOP",
+    "t": 1797050405.2354937
    }
   ],
   "uebersicht": 1797048610.5947216
