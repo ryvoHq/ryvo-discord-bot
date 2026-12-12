@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4947,
+ "laeufe": 4948,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,33 +875,6 @@
    1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 224.74670457839966,
-    "ersteller_verkauft": false,
-    "kaeufer": 121,
-    "mint": "Diniu3VBDg6HyG3rxVrPAAgsh3LpY9mT5FJ8NrnayCCu",
-    "name": "Quantum Panic",
-    "sol": 85.00535932300009,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1797035283.0171373
-   },
-   {
-    "mint": "9qDFRjiT3vWToffj9b1iFTmXWoWhhvaJP3qpc7cEpump",
-    "spaet": true,
-    "t": 1797035411.66451
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "aemWAP6a27FR22EMJXJwz2NwDUzbWE8u1PsSqQFpump",
-    "name": "MARVEL ENTERTAINMENT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797035436.3418663
-   },
    {
     "dauer": 603.1292448043823,
     "ersteller_verkauft": true,
@@ -1305,6 +1278,33 @@
     "spaet": false,
     "symbol": "cayenne",
     "t": 1797038730.9222145
+   },
+   {
+    "dauer": 7.787224054336548,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "5g5meqHyDFHBPgERQfBN7viaw1tBQap11oZMtMh6pump",
+    "name": "BLOCK 979555",
+    "sol": 85.00535906399999,
+    "spaet": false,
+    "symbol": "979555",
+    "t": 1797038889.640314
+   },
+   {
+    "dauer": 99.10682225227356,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "AxEEHQYJbhdeAzBVr3c19Xi6164VN4v5SECSypBbpump",
+    "name": "Porsche",
+    "sol": 0.6319548739999997,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797038897.6841972
+   },
+   {
+    "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump",
+    "spaet": true,
+    "t": 1797039100.0230289
    }
   ],
   "uebersicht": 1797037282.6836116
