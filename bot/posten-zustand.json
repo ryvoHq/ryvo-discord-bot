@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5056,
+ "laeufe": 5057,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1215,6 +1215,33 @@
     "mint": "5RveYEUmKTfTBx7pNh3KsUzGGUeGgfrdY25FAhFSpump",
     "spaet": true,
     "t": 1797068935.2309535
+   },
+   {
+    "dauer": 13.64509105682373,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6hYvwMWV1Dpgw2UTGRLtEzSsRfBVd4q3XWSvEta6pump",
+    "name": "SCORCH",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SCORCH",
+    "t": 1797069048.2268364
+   },
+   {
+    "dauer": 422.52364230155945,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "CEmgSnMMimidcd4ZCfqc2C2bGBmyJy1ehCP5VN5bpump",
+    "name": "Real Niga",
+    "sol": 0.10952327000000024,
+    "spaet": false,
+    "symbol": "Real Niga",
+    "t": 1797069158.4426143
+   },
+   {
+    "mint": "C4TcQngN7HgWM19uZMJ8svdiax2dzuov6NDT8SJZpump",
+    "spaet": true,
+    "t": 1797069257.1281898
    }
   ],
   "uebersicht": 1797067461.0221334
