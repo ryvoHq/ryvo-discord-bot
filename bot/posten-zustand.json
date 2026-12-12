@@ -866,43 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4930,
+ "laeufe": 4931,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797030890.0758512,
    1797031789.8755593,
    1797032433.72306,
    1797033933.354338
   ],
   "stunde": [
-   {
-    "dauer": 1620.61794090271,
-    "ersteller_verkauft": true,
-    "kaeufer": 458,
-    "mint": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
-    "name": "Hashcover",
-    "sol": 86.2513342169998,
-    "spaet": false,
-    "symbol": "HASHCOVER",
-    "t": 1797030701.0479748
-   },
-   {
-    "dauer": 1326.8671774864197,
-    "ersteller_verkauft": true,
-    "kaeufer": 253,
-    "mint": "BuytanVG7vh2ibzx1wMhgTnBUV3dkYFfXhgMJ2wcpump",
-    "name": "GPT-6.3 Astra",
-    "sol": 86.23804161300002,
-    "spaet": false,
-    "symbol": "GPT6.3",
-    "t": 1797030734.7729154
-   },
-   {
-    "mint": "EsYbmNyBYcrSFCvDkmHzodmgTWXqG3NxAU7DBPwTpump",
-    "spaet": true,
-    "t": 1797030879.1613727
-   },
    {
     "dauer": 137.8556215763092,
     "ersteller_verkauft": false,
@@ -1191,6 +1163,39 @@
     "mint": "8h2Sicek1fu5eKajMEp2dtWRvxLYV2Le6sucqLyEpump",
     "spaet": true,
     "t": 1797034208.3347945
+   },
+   {
+    "dauer": 450.6080367565155,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "93e3JWQ4FuCG64H8DrqD3DS8hdHCav2pNFEpdtDBpump",
+    "name": "NIHAO",
+    "sol": 4.645349558000005,
+    "spaet": false,
+    "symbol": "NHO",
+    "t": 1797034264.207672
+   },
+   {
+    "dauer": 87.89506793022156,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "22jaou1X9FbWV6XweLkUqvsX58PHMgJ4oZn978Cwpump",
+    "name": "EVERYONE SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1797034432.9036944
+   },
+   {
+    "dauer": 217.48242497444153,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BdRJZbPvEEmAc35qzRZoNiNXzCzJ4fu9uMTC5s7jpump",
+    "name": "MOON BUCK$",
+    "sol": 0.7550350140000016,
+    "spaet": false,
+    "symbol": "🌙 BUCK",
+    "t": 1797034525.9277978
    }
   ],
   "uebersicht": 1797033633.6580365
