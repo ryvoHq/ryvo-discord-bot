@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4981,
+ "laeufe": 4982,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,39 +876,6 @@
    1797047710.5424647
   ],
   "stunde": [
-   {
-    "dauer": 7.200241088867188e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4Z1xw6iwyhim1qD5LcsH3yTBqVndk9eFuobUcr74pump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797044870.9170713
-   },
-   {
-    "dauer": 343.6339957714081,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "HSmPwv84P9tm5evAEeyq49j5fXaNBKLoA7ygvgY9pump",
-    "name": "GRIPKEEP",
-    "sol": 85.00535909799999,
-    "spaet": false,
-    "symbol": "GRIPKEEP",
-    "t": 1797044906.160113
-   },
-   {
-    "dauer": 267.41011142730713,
-    "ersteller_verkauft": false,
-    "kaeufer": 153,
-    "mint": "DpLFo9AfFaY4uCFSzCiT7VfyKrjdK8tPxYnrYymeFaJf",
-    "name": "Bitcoin Panic",
-    "sol": 85.00535956699996,
-    "spaet": false,
-    "symbol": "PANIC",
-    "t": 1797044972.2251875
-   },
    {
     "dauer": 31.399163961410522,
     "ersteller_verkauft": true,
@@ -1211,9 +1178,63 @@
     "spaet": false,
     "symbol": "ASTRA",
     "t": 1797048286.8511388
+   },
+   {
+    "dauer": 198.73933506011963,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "EdVue98w4KobvfJQJeKWcda6kyRhF3AN34N17J9Dpump",
+    "name": "LMAO",
+    "sol": 1.6231739149999997,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797048320.1917884
+   },
+   {
+    "mint": "HZd8qiZ8SZzFLEZwKVnZU9AFkpQd2oAELqpKMfnUpump",
+    "spaet": true,
+    "t": 1797048320.790109
+   },
+   {
+    "mint": "9SLqhJ2Yo96ah31azfC42WcDEgT8d9CTGRLqCpWipump",
+    "spaet": true,
+    "t": 1797048370.399984
+   },
+   {
+    "dauer": 598.7251725196838,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "86criUaok2MCZov9h81idST7kaf9Gs1U88i6ZTZMpump",
+    "name": "Safe Place",
+    "sol": 0.26995986700000013,
+    "spaet": false,
+    "symbol": "$Safe",
+    "t": 1797048426.830632
+   },
+   {
+    "dauer": 1078.1851243972778,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2mteYMANVkaNTLfReNNHJD7uCoLfmdpgNZXckoW9pump",
+    "name": "GainBro",
+    "sol": 0.28423036400000007,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1797048471.2694216
+   },
+   {
+    "dauer": 208.5248363018036,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3kyZgVCr7GeLngYxn3N4GXNdWs57EKp6eG8DvehTKfgk",
+    "name": "Little Turtle",
+    "sol": 1.435421153,
+    "spaet": false,
+    "symbol": "TURTLE",
+    "t": 1797048477.779785
    }
   ],
-  "uebersicht": 1797044940.6316102
+  "uebersicht": 1797048610.5947216
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
