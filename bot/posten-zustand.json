@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4946,
+ "laeufe": 4947,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,17 +875,6 @@
    1797037882.8015733
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "LWffePA1YAysAPc7Zo9QwHWhL99e3XvLZvDq3DSpump",
-    "name": "WBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WBR",
-    "t": 1797035127.7453487
-   },
    {
     "dauer": 224.74670457839966,
     "ersteller_verkauft": false,
@@ -1294,6 +1283,28 @@
     "spaet": false,
     "symbol": "NOAF",
     "t": 1797038443.6899679
+   },
+   {
+    "dauer": 193.99200105667114,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "FfeCiDeMHYrnho5ti9uJpMPuo3mppJy3xG3SHoiPpump",
+    "name": "LMAO",
+    "sol": 0.3515610660000002,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797038577.9499533
+   },
+   {
+    "dauer": 137.24694514274597,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "5ZXGrbokGRdCgQc41719pr6HBr1fCWxHjVkB82v6pump",
+    "name": "Porsche",
+    "sol": 1.1582334309999989,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797038730.9222145
    }
   ],
   "uebersicht": 1797037282.6836116
