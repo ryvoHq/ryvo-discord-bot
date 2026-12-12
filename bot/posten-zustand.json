@@ -872,40 +872,13 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5068,
+ "laeufe": 5069,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797070509.3824406
   ],
   "stunde": [
-   {
-    "dauer": 117.01998662948608,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "2KUadqBpkaVuC5sn8BC37Ltj1RCF68N2Ev2d88Kbpump",
-    "name": "ULTRAPAID",
-    "sol": 0.366099002,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797068773.5287387
-   },
-   {
-    "mint": "5RveYEUmKTfTBx7pNh3KsUzGGUeGgfrdY25FAhFSpump",
-    "spaet": true,
-    "t": 1797068935.2309535
-   },
-   {
-    "dauer": 13.64509105682373,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6hYvwMWV1Dpgw2UTGRLtEzSsRfBVd4q3XWSvEta6pump",
-    "name": "SCORCH",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SCORCH",
-    "t": 1797069048.2268364
-   },
    {
     "dauer": 422.52364230155945,
     "ersteller_verkauft": true,
@@ -1134,6 +1107,11 @@
     "mint": "4dpF2jHrKZ9a8FmD4BzrU5C8xdvADzuwrFUGwhbfpump",
     "spaet": true,
     "t": 1797072295.6309428
+   },
+   {
+    "mint": "AvdpRiTmWL95P52gng7Vgd8QrMmstpmiC4xK3PpKpump",
+    "spaet": true,
+    "t": 1797072554.0674412
    }
   ],
   "uebersicht": 1797071109.286697
