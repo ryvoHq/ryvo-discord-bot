@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4951,
+ "laeufe": 4952,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -876,44 +876,6 @@
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 120.09937524795532,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "4JDQpQaaikfNUAfAjkmy99b3wnyoYkVrHiiQM37dpump",
-    "name": "dogbaton",
-    "sol": 0.08471907599999999,
-    "spaet": false,
-    "symbol": "dogbaton",
-    "t": 1797036501.5579479
-   },
-   {
-    "dauer": 126.86090683937073,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "5to2e1sZPbMwx3KVNK8bENteBUowEGLHY8JiZCG1pump",
-    "name": "0tx",
-    "sol": 85.005359132,
-    "spaet": false,
-    "symbol": "0tx",
-    "t": 1797036541.986
-   },
-   {
-    "mint": "AuEwP2vKJQPkHAwMirvEkuKSYnGP4JEmXWt3x74Rpump",
-    "spaet": true,
-    "t": 1797036631.3203897
-   },
-   {
-    "dauer": 995.157906293869,
-    "ersteller_verkauft": true,
-    "kaeufer": 221,
-    "mint": "FcZusizUJGb41qB9HNFZmgE61qSfTYn4asBZQcFLpump",
-    "name": "GPT-6.3 Astra",
-    "sol": 85.00535939200002,
-    "spaet": false,
-    "symbol": "GPT6.3",
-    "t": 1797036652.2741227
-   },
    {
     "dauer": 1186.3368968963623,
     "ersteller_verkauft": false,
@@ -1289,6 +1251,61 @@
     "spaet": false,
     "symbol": "EMZMEQ",
     "t": 1797039811.9594352
+   },
+   {
+    "dauer": 102.45272970199585,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "9HeosjnEDSWbzFQoa9spQxd98DiF9ekuon7t8b5hpump",
+    "name": "KIMCHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797040086.4000218
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump",
+    "name": "The Savior of Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1797040105.5135286
+   },
+   {
+    "dauer": 26.985899925231934,
+    "ersteller_verkauft": false,
+    "kaeufer": 185,
+    "mint": "AKyKL49DgGBAc8kuCCMJ7VjEjzHa2zttrZvPjcSfpump",
+    "name": "quantom day",
+    "sol": 85.0053594929999,
+    "spaet": false,
+    "symbol": "QDAY",
+    "t": 1797040159.934459
+   },
+   {
+    "dauer": 1856.2508080005646,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "99Bom4joK2Es3okMXP1m7eqtvuvLq38DE3epcyKapump",
+    "name": "TARVEXA",
+    "sol": 0.2032901560000001,
+    "spaet": false,
+    "symbol": "Vexa",
+    "t": 1797040188.3334737
+   },
+   {
+    "dauer": 125.78393340110779,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "2nfdfDuRLchVqmqHQTXdFeZXKtM1Tm5e4hFCPFvmpump",
+    "name": "Complete Failure",
+    "sol": 3.687499199999995,
+    "spaet": false,
+    "symbol": "EMZMEQ",
+    "t": 1797040310.461954
    }
   ],
   "uebersicht": 1797037282.6836116
