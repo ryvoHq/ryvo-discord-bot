@@ -872,43 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5230,
+ "laeufe": 5231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797113704.3163986,
    1797115540.8090913,
    1797115540.8090913,
    1797116741.2987518
   ],
   "stunde": [
-   {
-    "dauer": 73.2327835559845,
-    "ersteller_verkauft": true,
-    "kaeufer": 206,
-    "mint": "5fkdobJaX4A8kVCiH39ogYrM749vwR7trY8dfDSepump",
-    "name": "Goon God",
-    "sol": 83.48115859899997,
-    "spaet": false,
-    "symbol": "GOON",
-    "t": 1797113565.538542
-   },
-   {
-    "dauer": 245.75696682929993,
-    "ersteller_verkauft": true,
-    "kaeufer": 628,
-    "mint": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
-    "name": "TEAM CAT",
-    "sol": 85.7848747379999,
-    "spaet": false,
-    "symbol": "TCAT",
-    "t": 1797113609.970014
-   },
-   {
-    "mint": "91rT6nBMC48ahgLj7jDyDNTMfppnHw26hg19Jjodpump",
-    "spaet": true,
-    "t": 1797113707.6464162
-   },
    {
     "dauer": 155.86454010009766,
     "ersteller_verkauft": true,
@@ -1196,6 +1168,28 @@
     "spaet": false,
     "symbol": "DECINTERN",
     "t": 1797117004.451725
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
+    "name": "Heartbeat Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BEATCAT",
+    "t": 1797117235.954705
+   },
+   {
+    "dauer": 211.38209509849548,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BnGfrFHD8HM3cFcKtAnP64dSFFRDYNC1kgTkmMs9pump",
+    "name": "MONEYY",
+    "sol": 0.015538958999999433,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1797117306.9924693
    }
   ],
   "uebersicht": 1797117041.01857
