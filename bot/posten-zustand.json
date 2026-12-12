@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5090,
+ "laeufe": 5091,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,28 +880,6 @@
    1797078430.3950863
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797074916.7400863
-   },
-   {
-    "dauer": 87.6642382144928,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "5yqzCPQZ5uYSNxTN2FTGpxmBq6ZaZPqxQWQewQEJpump",
-    "name": "Heartbeat",
-    "sol": 85.00535918800003,
-    "spaet": false,
-    "symbol": "BEAT",
-    "t": 1797075107.2281733
-   },
    {
     "dauer": 1.8498985767364502,
     "ersteller_verkauft": false,
@@ -1322,6 +1300,17 @@
     "spaet": false,
     "symbol": "TEST",
     "t": 1797078388.1191907
+   },
+   {
+    "dauer": 228.4562544822693,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "CEBT2UeAmcX97feKogxGKT3THjhPDEARqQY1Yzyipump",
+    "name": "Global",
+    "sol": 0.20539991299999988,
+    "spaet": false,
+    "symbol": "GLOBE",
+    "t": 1797078699.0437527
    }
   ],
   "uebersicht": 1797075392.338145
