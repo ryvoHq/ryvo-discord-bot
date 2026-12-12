@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5103,
+ "laeufe": 5104,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,17 +881,6 @@
    1797082069.8427448
   ],
   "stunde": [
-   {
-    "dauer": 228.4562544822693,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "CEBT2UeAmcX97feKogxGKT3THjhPDEARqQY1Yzyipump",
-    "name": "Global",
-    "sol": 0.20539991299999988,
-    "spaet": false,
-    "symbol": "GLOBE",
-    "t": 1797078699.0437527
-   },
    {
     "dauer": 242.1967396736145,
     "ersteller_verkauft": true,
@@ -1224,6 +1213,72 @@
     "spaet": false,
     "symbol": "ELIZABETH",
     "t": 1797082040.0926943
+   },
+   {
+    "dauer": 79.64603471755981,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "27MgDb5nDTaawgkeiF7w32m9y1EKT3CFGg8b7fCSpump",
+    "name": "No Fold",
+    "sol": 0.8801562919999999,
+    "spaet": false,
+    "symbol": "BLKSHEEP",
+    "t": 1797082107.3489208
+   },
+   {
+    "dauer": 48.92378377914429,
+    "ersteller_verkauft": true,
+    "kaeufer": 303,
+    "mint": "9h3RGJuV4reMdpWmohhR3A2voNhCJjcQc6Qi9sTUpump",
+    "name": "Briefed",
+    "sol": 85.00536002299992,
+    "spaet": false,
+    "symbol": "briefed",
+    "t": 1797082182.160724
+   },
+   {
+    "dauer": 8.997161388397217,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "D81He57LBPmnPdsuphkXFwQuhwuD41dBBfBKLWe8pump",
+    "name": "LUCIA",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LUCIA",
+    "t": 1797082263.5535252
+   },
+   {
+    "dauer": 161.36395287513733,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "jn7PbtetryqEPRBPcDpYg1WQQQfskvhgEAzgU5bb7d9",
+    "name": "QuantKid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QUANTKID",
+    "t": 1797082289.5937777
+   },
+   {
+    "dauer": 200.57226610183716,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "5pBYeeQJh8Hqp1Ex5BwVDELPSfR5BsWgok4uU46bpump",
+    "name": "Big Tom",
+    "sol": 0.2892007040000025,
+    "spaet": false,
+    "symbol": "BigTom",
+    "t": 1797082362.3266656
+   },
+   {
+    "dauer": 1.6667804718017578,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BTx3ubbF4zrtHk4fbYW4NsvSnbXUwZqrLBaT2rYmpump",
+    "name": "LUCIA",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LUCIA",
+    "t": 1797082365.2856514
    }
   ],
   "uebersicht": 1797079030.6872427
