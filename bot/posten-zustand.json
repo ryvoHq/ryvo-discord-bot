@@ -872,54 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5178,
+ "laeufe": 5179,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797099432.8167803,
    1797099732.367013,
    1797100632.3521707,
    1797101831.747028
   ],
   "stunde": [
-   {
-    "dauer": 270.5768585205078,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "9ZY8ZEuDTP3C1B4iCDppUBreeFGMtkCVsSyFq5hFcQm5",
-    "name": "Neon Horse",
-    "sol": 2.615875713000001,
-    "spaet": false,
-    "symbol": "HORSE",
-    "t": 1797099192.5285268
-   },
-   {
-    "dauer": 51.930365562438965,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "EpBAp8U3UMFg9tkt6vLKtbAG65J42nkQApWSKkJkpump",
-    "name": "CENTED",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CENTED",
-    "t": 1797099259.1664243
-   },
-   {
-    "dauer": 132.8079388141632,
-    "ersteller_verkauft": true,
-    "kaeufer": 380,
-    "mint": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
-    "name": "Poseidon Inu",
-    "sol": 81.42165373600007,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1797099294.6315398
-   },
-   {
-    "mint": "7NVfabzLrMn2aPoduZzfpv6Ptwx9D3fNxMFZd2Vwpump",
-    "spaet": true,
-    "t": 1797099322.5707083
-   },
    {
     "dauer": 386.9227201938629,
     "ersteller_verkauft": true,
@@ -1246,6 +1207,39 @@
     "mint": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
     "spaet": true,
     "t": 1797102598.5656927
+   },
+   {
+    "dauer": 486.0217230319977,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "BNiw3Dd6D5b6bcyimAwQXMMmw8cjy8z2FGZB1K6DdpA",
+    "name": "BREAKING",
+    "sol": 72.49790933499999,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1797102823.030138
+   },
+   {
+    "dauer": 82.13209080696106,
+    "ersteller_verkauft": false,
+    "kaeufer": 309,
+    "mint": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+    "name": "BloxPay",
+    "sol": 90.100284462,
+    "spaet": false,
+    "symbol": "BLOXPAY",
+    "t": 1797102952.6943421
+   },
+   {
+    "dauer": 244.24427437782288,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "5wiVDqBhjg8z8XqjhiqUC6xkZKHV3K9wHrB7ZVyMpump",
+    "name": "ULTRAPAID",
+    "sol": -0.15356768199999998,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797102962.0050802
    }
   ],
   "uebersicht": 1797101532.2151153
