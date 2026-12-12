@@ -866,81 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4949,
+ "laeufe": 4950,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797036382.6860332,
    1797036982.6858556,
-   1797037882.8015733
+   1797037882.8015733,
+   1797039749.3199604
   ],
   "stunde": [
-   {
-    "dauer": 229.13278913497925,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "GAqx3Ms3iCpvBbEHygFrmdRH7ue1bxzLU6RrvaF5NAD2",
-    "name": "Quantum Panic",
-    "sol": 85.005359356,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1797035874.330592
-   },
-   {
-    "dauer": 1.8534491062164307,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "7SsfL8HVi8ti2d7QcoSujpwyuayYE3kN12Jmn8iXpump",
-    "name": "Speedrun to 1B",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "1B",
-    "t": 1797035968.7199278
-   },
-   {
-    "dauer": 126.31722331047058,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "CHkj7RLiBHp8pvchhQyYQLXMUXt2JeowvQ75NQRypump",
-    "name": "makemerich",
-    "sol": 0.08431158699999992,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1797036075.8141263
-   },
-   {
-    "dauer": 161.8365330696106,
-    "ersteller_verkauft": false,
-    "kaeufer": 582,
-    "mint": "4XtBQvGzvHGdfMfjbPsZ1CiYhNrF5nACXieHWVCupump",
-    "name": "Tailcat",
-    "sol": 85.00536040800003,
-    "spaet": false,
-    "symbol": "TAILCAT",
-    "t": 1797036084.5543914
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
-    "name": "Two Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TINU",
-    "t": 1797036093.4473724
-   },
-   {
-    "dauer": 468.6043219566345,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "FycFQrrLbxF6yuLMenmxgfFJdcQpAynrutBRQsvspump",
-    "name": "Millions Agen",
-    "sol": 0.09922078699999985,
-    "spaet": false,
-    "symbol": "AGEN",
-    "t": 1797036137.2780008
-   },
    {
     "dauer": 334.38893938064575,
     "ersteller_verkauft": false,
@@ -1315,6 +1250,72 @@
     "spaet": false,
     "symbol": "979555",
     "t": 1797039394.3429053
+   },
+   {
+    "dauer": 86.04011940956116,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "7Yd8cc59bidtprU1mLnKnLb11i36ynULBv71c8P4pump",
+    "name": "Dr Doom Inu",
+    "sol": 2.0597994739999996,
+    "spaet": false,
+    "symbol": "Dr Dinu",
+    "t": 1797039476.745193
+   },
+   {
+    "dauer": 19.594913244247437,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "EPzwrVbAM2VsxLY7gRWpMa74wj7cv8x4rvjXGjU8pump",
+    "name": "KIMCHI COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797039478.9444542
+   },
+   {
+    "dauer": 402.79307794570923,
+    "ersteller_verkauft": false,
+    "kaeufer": 135,
+    "mint": "FPgse29wFj5gLZAHcPA6cGeeVyNGfn8AY5HJiqU5zLAm",
+    "name": "Anthropic | Official Team",
+    "sol": 84.67571389899999,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797039485.8736844
+   },
+   {
+    "dauer": 94.41018843650818,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "3NBdVyGeGgACeZuXntQYQSWjbU7WGtxkUYzxTyfXpump",
+    "name": "Buy and Tell a Friend",
+    "sol": 2.6332499150000004,
+    "spaet": false,
+    "symbol": "Friendship",
+    "t": 1797039493.475724
+   },
+   {
+    "dauer": 192.36302828788757,
+    "ersteller_verkauft": false,
+    "kaeufer": 787,
+    "mint": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+    "name": "Greatest Of All Tokens",
+    "sol": 85.00536053799996,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1797039548.8928704
+   },
+   {
+    "dauer": 128.32092905044556,
+    "ersteller_verkauft": true,
+    "kaeufer": 587,
+    "mint": "BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump",
+    "name": "Keegan's Wish Frog",
+    "sol": 85.00536142999967,
+    "spaet": false,
+    "symbol": "KEEGAN",
+    "t": 1797039724.8455045
    }
   ],
   "uebersicht": 1797037282.6836116
