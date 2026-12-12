@@ -872,26 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5134,
+ "laeufe": 5135,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797087848.408437,
    1797088747.5472074,
-   1797089347.4152575
+   1797089347.4152575,
+   1797090892.1430717
   ],
   "stunde": [
-   {
-    "dauer": 30.550185680389404,
-    "ersteller_verkauft": false,
-    "kaeufer": 184,
-    "mint": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
-    "name": "SCATCOIN",
-    "sol": 67.81614036699992,
-    "spaet": false,
-    "symbol": "SCAT",
-    "t": 1797086997.5726383
-   },
    {
     "dauer": 248.97816514968872,
     "ersteller_verkauft": true,
@@ -1208,6 +1198,72 @@
     "spaet": false,
     "symbol": "SDOGE",
     "t": 1797090494.5349898
+   },
+   {
+    "dauer": 467.7147262096405,
+    "ersteller_verkauft": false,
+    "kaeufer": 598,
+    "mint": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+    "name": "Blox",
+    "sol": 85.0053610259999,
+    "spaet": false,
+    "symbol": "BLOX",
+    "t": 1797090715.906617
+   },
+   {
+    "dauer": 335.7705602645874,
+    "ersteller_verkauft": false,
+    "kaeufer": 101,
+    "mint": "Ku9wyfEjEitxffA3PHx7GGHQLgqEF9TftSA6mXMpump",
+    "name": "ROBUX",
+    "sol": 85.00535920500006,
+    "spaet": false,
+    "symbol": "ROBUX",
+    "t": 1797090843.7585452
+   },
+   {
+    "dauer": 348.66285252571106,
+    "ersteller_verkauft": true,
+    "kaeufer": 637,
+    "mint": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+    "name": "Rog",
+    "sol": 84.96717731300004,
+    "spaet": false,
+    "symbol": "Rog",
+    "t": 1797090847.36618
+   },
+   {
+    "dauer": 19.968995809555054,
+    "ersteller_verkauft": true,
+    "kaeufer": 246,
+    "mint": "syhWxaArmGTcCjjgSdWETzuTf9BXqfWWRsRtjibw2gB",
+    "name": "ZachXBT",
+    "sol": 85.00535968400011,
+    "spaet": false,
+    "symbol": "ZachXBT",
+    "t": 1797090870.8260605
+   },
+   {
+    "dauer": 14.493710279464722,
+    "ersteller_verkauft": true,
+    "kaeufer": 73,
+    "mint": "AZAyKoLgzZVkDTMenWvuFipgiV6efPP3c9wXwzJfzU47",
+    "name": "The Detective",
+    "sol": 85.00535926799994,
+    "spaet": false,
+    "symbol": "ZachXBT",
+    "t": 1797090877.5570395
+   },
+   {
+    "dauer": 0.04308581352233887,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "En6CrzMczPvK2VN4FYCvmiJnyMbjXpiCujSpTzhmpump",
+    "name": "ZachXBT",
+    "sol": 85.005359059,
+    "spaet": false,
+    "symbol": "ZachXBT",
+    "t": 1797090880.2669594
    }
   ],
   "uebersicht": 1797090592.3401244
