@@ -872,27 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5128,
+ "laeufe": 5129,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797085709.978608,
    1797086309.3508122,
    1797087848.408437,
-   1797088747.5472074
+   1797088747.5472074,
+   1797089347.4152575
   ],
   "stunde": [
-   {
-    "dauer": 388.2800850868225,
-    "ersteller_verkauft": false,
-    "kaeufer": 723,
-    "mint": "8ct6AgjAzm5aqqXE1U36Ggmxj4CjDRUGfEJiPMcipump",
-    "name": "The Man",
-    "sol": 85.00536136099986,
-    "spaet": false,
-    "symbol": "man",
-    "t": 1797085560.674548
-   },
    {
     "dauer": 1.9516260623931885,
     "ersteller_verkauft": false,
@@ -1166,6 +1155,55 @@
     "spaet": false,
     "symbol": "KIMCHI",
     "t": 1797088972.8652368
+   },
+   {
+    "dauer": 0.0006968975067138672,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+    "name": "Milo in Uncle Mode",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "UNCLEMILO",
+    "t": 1797089159.0578578
+   },
+   {
+    "dauer": 246.74957966804504,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "6NnhZe8KFNsCE7LzepD6HQt2a1vb9H5jpzNCCf2Cpump",
+    "name": "Trump Accounts",
+    "sol": 85.00535918300001,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1797089189.8957443
+   },
+   {
+    "dauer": 394.1163740158081,
+    "ersteller_verkauft": true,
+    "kaeufer": 540,
+    "mint": "5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL",
+    "name": "Robloxrot",
+    "sol": 85.77972546499994,
+    "spaet": false,
+    "symbol": "Robloxrot",
+    "t": 1797089220.0770688
+   },
+   {
+    "dauer": 116.49198269844055,
+    "ersteller_verkauft": true,
+    "kaeufer": 367,
+    "mint": "4ekVwcZ3DHu6xri5UywNod4LcVJaAgdcyvzbSj4gpump",
+    "name": "SANDLÖPARE",
+    "sol": 82.49140932099986,
+    "spaet": false,
+    "symbol": "Sand Runner",
+    "t": 1797089285.735886
+   },
+   {
+    "mint": "2ZRAufcMdxM5dpqLEuJTeYtRmXMAMuwXdTmUHVoCpump",
+    "spaet": true,
+    "t": 1797089303.3357909
    }
   ],
   "uebersicht": 1797086309.3508122
