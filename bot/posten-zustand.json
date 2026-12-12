@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5122,
+ "laeufe": 5123,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,27 +881,6 @@
    1797086309.3508122
   ],
   "stunde": [
-   {
-    "mint": "7gXyAphkArC5rKfpBf8fY5wV4y3q8ydB2egY3tCfpump",
-    "spaet": true,
-    "t": 1797083707.5278413
-   },
-   {
-    "mint": "FsjThg3ZNfSK8Vih1ntYLaCC2Tmpi8xud38v2zpCpump",
-    "spaet": true,
-    "t": 1797083719.0876353
-   },
-   {
-    "dauer": 162.43624901771545,
-    "ersteller_verkauft": false,
-    "kaeufer": 520,
-    "mint": "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk",
-    "name": "Moe",
-    "sol": 85.00536060800006,
-    "spaet": false,
-    "symbol": "モエ",
-    "t": 1797083865.5101833
-   },
    {
     "dauer": 33.30139446258545,
     "ersteller_verkauft": true,
@@ -1100,6 +1079,17 @@
     "spaet": false,
     "symbol": "SCAT",
     "t": 1797086997.5726383
+   },
+   {
+    "dauer": 248.97816514968872,
+    "ersteller_verkauft": true,
+    "kaeufer": 166,
+    "mint": "EDWe4Vs7FETYu2GQaZNyYdZQ14nT2EoWjsugAG1Gpump",
+    "name": "Claudeligula",
+    "sol": 81.96787047300016,
+    "spaet": false,
+    "symbol": "CALYPSO",
+    "t": 1797087381.4240406
    }
   ],
   "uebersicht": 1797086309.3508122
