@@ -866,47 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5006,
+ "laeufe": 5007,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797052252.1225038,
-   1797054389.0400496
+   1797054389.0400496,
+   1797055588.696124
   ],
   "stunde": [
-   {
-    "dauer": 358.466064453125,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "AhBhEUPLjaoSMqDGe1mUqXaspTshrNg1Pv8zybx8pump",
-    "name": "cupsey final boss",
-    "sol": 0.5304651030000005,
-    "spaet": false,
-    "symbol": "cupsey",
-    "t": 1797051696.4697015
-   },
-   {
-    "dauer": 162.8889708518982,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "4nV1bK2TzWQmXQjiYi8tAtk9ydLXYxBWLjeU2sXZpump",
-    "name": "MEOWHEM",
-    "sol": 0.21215587299999988,
-    "spaet": false,
-    "symbol": "$MEOWHEM",
-    "t": 1797051870.5467577
-   },
-   {
-    "dauer": 214.9007625579834,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "4vMbDmq8sk1bEPaMV7vWrVHpLEuNjDNHPV41jbPKpump",
-    "name": "AURACOIN",
-    "sol": 0.1407847760000008,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1797051916.3949327
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1147,6 +1115,44 @@
     "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
     "spaet": true,
     "t": 1797054964.9003143
+   },
+   {
+    "mint": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+    "spaet": true,
+    "t": 1797055311.0081036
+   },
+   {
+    "dauer": 2127.1675209999084,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "cSs1uZEpvCEpW35B8D43pSyvGpNUTnF1sTkPimspump",
+    "name": "The Toad Cat",
+    "sol": 0.2535626370000001,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1797055322.2755826
+   },
+   {
+    "dauer": 1851.7247879505157,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "9qiHSCGYMX7grjwGF5tmQuVk7EswSmADTF3sM6zJpump",
+    "name": "pump lover",
+    "sol": 1.0525275830000005,
+    "spaet": false,
+    "symbol": "$doge",
+    "t": 1797055333.608469
+   },
+   {
+    "dauer": 847.7887763977051,
+    "ersteller_verkauft": true,
+    "kaeufer": 627,
+    "mint": "8oUVTJ6P9FmJwfGAXZT71hsbHSy76VYNT7zDFxLfpump",
+    "name": "hello stranger",
+    "sol": 83.41637836899979,
+    "spaet": false,
+    "symbol": "stranger",
+    "t": 1797055459.4152896
    }
   ],
   "uebersicht": 1797052252.1225038
