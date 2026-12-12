@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4938,
+ "laeufe": 4939,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,33 +875,6 @@
    1797036382.6860332
   ],
   "stunde": [
-   {
-    "dauer": 90.64427995681763,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "GdLEVUK4Q1agwyaDa8gX5e941sYXQHJsArnBLKVypump",
-    "name": "MoonChacha",
-    "sol": 0.2237264499999999,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1797032846.953732
-   },
-   {
-    "dauer": 974.2714545726776,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "2cmqhoiqFY2NHxLkZtL45S6buJAyzKvzqzKUfAiCpump",
-    "name": "NIHAO",
-    "sol": 3.3366462429999997,
-    "spaet": false,
-    "symbol": "NHO",
-    "t": 1797033012.3074143
-   },
-   {
-    "mint": "EYijowNpnNas1efw6iQq9mHFW23f1JyTXgrSCL9spump",
-    "spaet": true,
-    "t": 1797033066.4179559
-   },
    {
     "dauer": 318.84590888023376,
     "ersteller_verkauft": true,
@@ -1273,6 +1246,44 @@
     "spaet": false,
     "symbol": "SHAWTY ",
     "t": 1797036340.2909288
+   },
+   {
+    "dauer": 120.09937524795532,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "4JDQpQaaikfNUAfAjkmy99b3wnyoYkVrHiiQM37dpump",
+    "name": "dogbaton",
+    "sol": 0.08471907599999999,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1797036501.5579479
+   },
+   {
+    "dauer": 126.86090683937073,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "5to2e1sZPbMwx3KVNK8bENteBUowEGLHY8JiZCG1pump",
+    "name": "0tx",
+    "sol": 85.005359132,
+    "spaet": false,
+    "symbol": "0tx",
+    "t": 1797036541.986
+   },
+   {
+    "mint": "AuEwP2vKJQPkHAwMirvEkuKSYnGP4JEmXWt3x74Rpump",
+    "spaet": true,
+    "t": 1797036631.3203897
+   },
+   {
+    "dauer": 995.157906293869,
+    "ersteller_verkauft": true,
+    "kaeufer": 221,
+    "mint": "FcZusizUJGb41qB9HNFZmgE61qSfTYn4asBZQcFLpump",
+    "name": "GPT-6.3 Astra",
+    "sol": 85.00535939200002,
+    "spaet": false,
+    "symbol": "GPT6.3",
+    "t": 1797036652.2741227
    }
   ],
   "uebersicht": 1797033633.6580365
