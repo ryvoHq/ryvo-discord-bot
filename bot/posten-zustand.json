@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5160,
+ "laeufe": 5161,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,43 +882,6 @@
    1797097577.5854783
   ],
   "stunde": [
-   {
-    "mint": "EDqAyjo13dPBSdc2FWufoRtjFzkyweZKkT14xi5Bpump",
-    "spaet": true,
-    "t": 1797094283.5487142
-   },
-   {
-    "mint": "AbaVzFBs99eCARKoBRC49hgpnNVf5TfUnwSRmVRJpump",
-    "spaet": true,
-    "t": 1797094360.154835
-   },
-   {
-    "dauer": 40.30285859107971,
-    "ersteller_verkauft": false,
-    "kaeufer": 358,
-    "mint": "5Qdih8jXqZ7CMfMMnoPK31SaaR27rxd4NBCT1cF5Y5ni",
-    "name": "Fried Chicken",
-    "sol": 85.00535992899988,
-    "spaet": false,
-    "symbol": "Chicken",
-    "t": 1797094474.5104003
-   },
-   {
-    "dauer": 490.99265933036804,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "meTingxwS6dbrkUej1vwiGdFcxQbH8evR8aP6sQpump",
-    "name": "MULANA",
-    "sol": 16.017607905000002,
-    "spaet": false,
-    "symbol": "MLNA",
-    "t": 1797094515.7982922
-   },
-   {
-    "mint": "6CbEk3mmWcyXAqd7EELsu4xZK97B3kF5HWfBZbZPpump",
-    "spaet": true,
-    "t": 1797094522.0224082
-   },
    {
     "dauer": 648.2400987148285,
     "ersteller_verkauft": true,
@@ -1193,6 +1156,50 @@
     "spaet": false,
     "symbol": "PS",
     "t": 1797097825.6013906
+   },
+   {
+    "dauer": 17.90428853034973,
+    "ersteller_verkauft": false,
+    "kaeufer": 153,
+    "mint": "BoEsBwALPRL4e3T33B2G71iD4uWk8xL8wMGWNSrVpump",
+    "name": "Creamcoin",
+    "sol": 85.00535949899997,
+    "spaet": false,
+    "symbol": "CRM",
+    "t": 1797098068.324175
+   },
+   {
+    "dauer": 189.94613695144653,
+    "ersteller_verkauft": false,
+    "kaeufer": 172,
+    "mint": "APNhD1YsWCSuAS7kN8EkyDc3M1fFNywTs9S1c2k4pump",
+    "name": "Heartbeat",
+    "sol": 85.00535942100001,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797098093.0164356
+   },
+   {
+    "dauer": 36.403191566467285,
+    "ersteller_verkauft": false,
+    "kaeufer": 207,
+    "mint": "6F1i8carNtG2xADVPbcTWt7kbbVUzmk5ts6gVaVshvJT",
+    "name": "CreamCoin",
+    "sol": 85.00535993899994,
+    "spaet": false,
+    "symbol": "CRM",
+    "t": 1797098106.350675
+   },
+   {
+    "dauer": 11.074780702590942,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "8yJ3k9B2zP594zM57AEDSUiYkwg5RuoCEfMZy7E6kSzF",
+    "name": "CreamCoin",
+    "sol": 85.00535922899995,
+    "spaet": false,
+    "symbol": "CRM",
+    "t": 1797098129.9688034
    }
   ],
   "uebersicht": 1797097877.9267385
