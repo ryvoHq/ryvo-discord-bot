@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5109,
+ "laeufe": 5110,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,17 +881,6 @@
    1797083569.3595293
   ],
   "stunde": [
-   {
-    "dauer": 1.922882318496704,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "Gn4kbSNpeDtfxEz7Gv5M4xAnKUcRafwkDdkCH9r4Szhj",
-    "name": "QuantKid",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QUANTKID",
-    "t": 1797080196.120984
-   },
    {
     "dauer": 3.727308750152588,
     "ersteller_verkauft": false,
@@ -1295,6 +1284,27 @@
     "spaet": false,
     "symbol": "BEAT",
     "t": 1797083454.749424
+   },
+   {
+    "mint": "7gXyAphkArC5rKfpBf8fY5wV4y3q8ydB2egY3tCfpump",
+    "spaet": true,
+    "t": 1797083707.5278413
+   },
+   {
+    "mint": "FsjThg3ZNfSK8Vih1ntYLaCC2Tmpi8xud38v2zpCpump",
+    "spaet": true,
+    "t": 1797083719.0876353
+   },
+   {
+    "dauer": 162.43624901771545,
+    "ersteller_verkauft": false,
+    "kaeufer": 520,
+    "mint": "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk",
+    "name": "Moe",
+    "sol": 85.00536060800006,
+    "spaet": false,
+    "symbol": "モエ",
+    "t": 1797083865.5101833
    }
   ],
   "uebersicht": 1797082669.4830725
