@@ -866,54 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4950,
+ "laeufe": 4951,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797036382.6860332,
    1797036982.6858556,
    1797037882.8015733,
-   1797039749.3199604
+   1797039749.3199604,
+   1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 334.38893938064575,
-    "ersteller_verkauft": false,
-    "kaeufer": 432,
-    "mint": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
-    "name": "gat",
-    "sol": 85.00536062300016,
-    "spaet": false,
-    "symbol": "gat",
-    "t": 1797036152.6193745
-   },
-   {
-    "dauer": 28.237569332122803,
-    "ersteller_verkauft": false,
-    "kaeufer": 173,
-    "mint": "7CFY6pUkKsS2qDPaS3AAfrghhyt4upu2fve67UYupump",
-    "name": "got",
-    "sol": 85.00535948499997,
-    "spaet": false,
-    "symbol": "got",
-    "t": 1797036221.677058
-   },
-   {
-    "mint": "2wXrAS5nVi3kSXm6xaFvuMoLuCwTi9vshSRBR8ASpump",
-    "spaet": true,
-    "t": 1797036253.8140538
-   },
-   {
-    "dauer": 3.233232021331787,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "5vEzzKoi9P91aBBM23oNrh193JThsYHuyhgzwpDkpump",
-    "name": "OFFICIAL SHAWTY ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SHAWTY ",
-    "t": 1797036340.2909288
-   },
    {
     "dauer": 120.09937524795532,
     "ersteller_verkauft": true,
@@ -1316,6 +1278,17 @@
     "spaet": false,
     "symbol": "KEEGAN",
     "t": 1797039724.8455045
+   },
+   {
+    "dauer": 550.2096774578094,
+    "ersteller_verkauft": true,
+    "kaeufer": 340,
+    "mint": "62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump",
+    "name": "Complete Failure",
+    "sol": 85.00536056499995,
+    "spaet": false,
+    "symbol": "EMZMEQ",
+    "t": 1797039811.9594352
    }
   ],
   "uebersicht": 1797037282.6836116
