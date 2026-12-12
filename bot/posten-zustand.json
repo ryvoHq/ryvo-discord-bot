@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4953,
+ "laeufe": 4954,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,39 +875,6 @@
    1797040049.0602598
   ],
   "stunde": [
-   {
-    "dauer": 867.0052387714386,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "5WN4YDm2EuCzDUshCUaJPsup2VR6dsnsgnfD8W1ypump",
-    "name": "MOON BUCK$",
-    "sol": 0.527524166000009,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1797037051.29168
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GNok6NdG5eeUT6W5XZVTNAiAX6a98kytbGT8ahi1pump",
-    "name": "Two Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TINU",
-    "t": 1797037065.5821736
-   },
-   {
-    "dauer": 82.68415904045105,
-    "ersteller_verkauft": false,
-    "kaeufer": 408,
-    "mint": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
-    "name": "小神仙",
-    "sol": 86.39560511599987,
-    "spaet": false,
-    "symbol": "小神仙",
-    "t": 1797037149.3204072
-   },
    {
     "dauer": 426.0338988304138,
     "ersteller_verkauft": true,
@@ -1294,9 +1261,75 @@
     "spaet": false,
     "symbol": "EMZMEQ",
     "t": 1797040623.490518
+   },
+   {
+    "dauer": 203.8383502960205,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "48VpHEVgnqwk39dXxpnxRgcY281Tuv1KYurHWUrxpump",
+    "name": "SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1797040754.5066655
+   },
+   {
+    "dauer": 136.46252608299255,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5gbnA31fLbNKZppi6vo3eHnJJAiRrFeEpTwdPoNmpump",
+    "name": "SELL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELL",
+    "t": 1797040764.1078267
+   },
+   {
+    "dauer": 182.73189091682434,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "GJKYUUbvLmkLVHz33oeiPHBkRuUBjQza4RjVypgEpump",
+    "name": "STENKS",
+    "sol": 0.2870680739999995,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1797040772.3930538
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9xXKg5DzAaFrv8aiG7nTM6TrQSh7mQZRo9QWddpEpump",
+    "name": "United Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1797040815.7734354
+   },
+   {
+    "dauer": 179.24824976921082,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3cff6UVHXMwxuaKA3Qqg3S8Liaf8AVaARWmdvYjApump",
+    "name": "LMAO",
+    "sol": 0.054415554999999574,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797040837.1617925
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GRZFzoC9c8DuSiAAvp84qiaSxM4GkLtNs9KVq9mRpump",
+    "name": "Trumpmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1797040887.2734795
    }
   ],
-  "uebersicht": 1797037282.6836116
+  "uebersicht": 1797040951.5606923
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1349,8 +1382,8 @@
    "zeit": 1796990692.79819
   },
   "smt:BTC:ETH": {
-   "t": 1796940000000,
-   "zeit": 1796943946.561109
+   "t": 1797037200000,
+   "zeit": 1797040949.294722
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797004800000,
