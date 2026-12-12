@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5049,
+ "laeufe": 5050,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,17 +881,6 @@
    1797067160.8873718
   ],
   "stunde": [
-   {
-    "dauer": 158.18615770339966,
-    "ersteller_verkauft": false,
-    "kaeufer": 134,
-    "mint": "4BCaqaRTJwhnQvAzkD7zWZf3t1FnXegKcvj6Dcuqpump",
-    "name": "Nietzschean Punch",
-    "sol": 85.00313540900015,
-    "spaet": false,
-    "symbol": "PUNCH",
-    "t": 1797063738.8358047
-   },
    {
     "dauer": 66.62416315078735,
     "ersteller_verkauft": false,
@@ -1121,9 +1110,20 @@
     "spaet": false,
     "symbol": "BTK",
     "t": 1797066915.052992
+   },
+   {
+    "dauer": 60.38772106170654,
+    "ersteller_verkauft": true,
+    "kaeufer": 295,
+    "mint": "6yocKEp8DxtbgSFnxzmHqrX5nfQTBJq688BTxmddpump",
+    "name": "shrinc inu",
+    "sol": 85.00535990600005,
+    "spaet": false,
+    "symbol": "si",
+    "t": 1797067447.2536414
    }
   ],
-  "uebersicht": 1797063814.5870838
+  "uebersicht": 1797067461.0221334
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
