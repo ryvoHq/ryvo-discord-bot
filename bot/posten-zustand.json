@@ -872,59 +872,14 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5104,
+ "laeufe": 5105,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797079030.6872427,
    1797081769.4249003,
    1797082069.8427448
   ],
   "stunde": [
-   {
-    "dauer": 242.1967396736145,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "6YbiPZ2UkJves6SpovqGiJXxR4ppoST8cEY4Bp8hpump",
-    "name": "DERPCAT",
-    "sol": 1.0878690290000004,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1797078815.6953683
-   },
-   {
-    "dauer": 182.95780730247498,
-    "ersteller_verkauft": false,
-    "kaeufer": 145,
-    "mint": "BcoezN2PdeME1akEPQNwp3oBPqddgjrx2DGtRJVwpump",
-    "name": "Trump Accounts",
-    "sol": 85.00535925300012,
-    "spaet": false,
-    "symbol": "TA",
-    "t": 1797078922.5554035
-   },
-   {
-    "dauer": 132.4673411846161,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "33BfX2MaW87msPwYbFGvh9YgJEZ2MMEyaiJJ7qzSQNeq",
-    "name": "SpaceCat",
-    "sol": 0.396036231,
-    "spaet": false,
-    "symbol": "ABELLA",
-    "t": 1797078951.1419747
-   },
-   {
-    "dauer": 1265.8321723937988,
-    "ersteller_verkauft": false,
-    "kaeufer": 645,
-    "mint": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump",
-    "name": "Bart Simpson Pattern",
-    "sol": 88.71904579099987,
-    "spaet": false,
-    "symbol": "BSP",
-    "t": 1797078994.2589226
-   },
    {
     "dauer": 268.1033420562744,
     "ersteller_verkauft": false,
@@ -1279,9 +1234,47 @@
     "spaet": false,
     "symbol": "LUCIA",
     "t": 1797082365.2856514
+   },
+   {
+    "mint": "365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump",
+    "spaet": true,
+    "t": 1797082404.4787035
+   },
+   {
+    "dauer": 158.47956681251526,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "GzzQEG5scGmMSrFNNWzyc5r4N8423o7S5KDKrg66pump",
+    "name": "REY ENIGMA",
+    "sol": 0.19569898100000013,
+    "spaet": false,
+    "symbol": "REYENIGMA",
+    "t": 1797082500.869817
+   },
+   {
+    "dauer": 27.792212963104248,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "C9P2Ef8adcG8HDy8hCR9oNNVXZc2bA7vyZZcvdPopump",
+    "name": "Privacy Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Privacy",
+    "t": 1797082501.6632109
+   },
+   {
+    "dauer": 99.04488945007324,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "CkDqPG5jezFYATjvxw5S8EmoK7ehV3EFpuxpFmEspump",
+    "name": "RuIN",
+    "sol": 1.5759878979999988,
+    "spaet": false,
+    "symbol": "IMnU",
+    "t": 1797082653.4600542
    }
   ],
-  "uebersicht": 1797079030.6872427
+  "uebersicht": 1797082669.4830725
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
