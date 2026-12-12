@@ -872,71 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5157,
+ "laeufe": 5158,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797093634.991268,
    1797095434.92711,
    1797095434.92711,
    1797096978.0340977
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vzzAzEoqVVYA7GdbXv4wuxfDJRQCccK3WmQeuZ4pump",
-    "name": "National Bitcoin Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797093491.5758626
-   },
-   {
-    "dauer": 146.76069259643555,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "AE6zi3n4778i7TEeSTL9gk18Pw1cZ3RdHvpv5pdJpump",
-    "name": "Gooncil",
-    "sol": 0.1389604989999999,
-    "spaet": false,
-    "symbol": "StaySharp",
-    "t": 1797093597.4405437
-   },
-   {
-    "dauer": 230.73163175582886,
-    "ersteller_verkauft": true,
-    "kaeufer": 458,
-    "mint": "5cjvPEbb2ks9EKd1nyEogK5yvjFdLcdRobxtttPtpump",
-    "name": "BankPump",
-    "sol": 85.00536065899989,
-    "spaet": false,
-    "symbol": "BankPump",
-    "t": 1797093599.0487115
-   },
-   {
-    "dauer": 592.076012134552,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "2kq754SGWgAbBDNePsSHvXrzDMqtYgE56zXvLXKHpump",
-    "name": "STAKE CASINO 💸",
-    "sol": 0.06648835600000003,
-    "spaet": false,
-    "symbol": "STAKE",
-    "t": 1797093637.9160643
-   },
-   {
-    "dauer": 550.1916546821594,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "CPVR9dJWvtMayNztU9YHC9KoT2tL1a9j3phugmGFBpwt",
-    "name": "Brave Pizza",
-    "sol": 0.10108064000000029,
-    "spaet": false,
-    "symbol": "PIZZA",
-    "t": 1797093646.674025
-   },
    {
     "mint": "GWMtCTSPcsuhUyYGB4rLj3arbB8xzG4sQND8G8gRpump",
     "spaet": true,
@@ -1209,6 +1153,17 @@
     "mint": "FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump",
     "spaet": true,
     "t": 1797096912.9315386
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C5mYA6bUutpL6s9FpFsm9eoR8Z5Q4PTQWhHdGJNppump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797097221.3286715
    }
   ],
   "uebersicht": 1797094235.0810025
