@@ -872,64 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5113,
+ "laeufe": 5114,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797081769.4249003,
    1797082069.8427448,
-   1797083569.3595293
+   1797083569.3595293,
+   1797085109.2352715
   ],
   "stunde": [
-   {
-    "dauer": 93.123291015625,
-    "ersteller_verkauft": false,
-    "kaeufer": 357,
-    "mint": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
-    "name": "Fuck You Higher",
-    "sol": 85.005360061,
-    "spaet": false,
-    "symbol": "HIGHER",
-    "t": 1797081214.853641
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "nLLfkyayn5n1Qn6xjoknnSenHwPUN2cPB5ZJcr1pump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797081251.790532
-   },
-   {
-    "dauer": 30.66361141204834,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "9eqUPR7HofmPM8vaiG1E4jXQLnYJoSnChkgm6wHepump",
-    "name": "Brok",
-    "sol": 85.00535908000002,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797081264.048316
-   },
-   {
-    "dauer": 160.98241066932678,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "8piMuNyut1gZu2Hs4ZyLxRh9t74hNucGXqLpoSogpump",
-    "name": "tow shiba",
-    "sol": 0.3300894080000003,
-    "spaet": false,
-    "symbol": "TOSHIBA",
-    "t": 1797081269.5624835
-   },
-   {
-    "mint": "J3LGbJKR3H17Vb9cNVZJ347j2pvGe1kWLkfxWdgBvaNx",
-    "spaet": true,
-    "t": 1797081384.8794184
-   },
    {
     "dauer": 343.0232696533203,
     "ersteller_verkauft": true,
@@ -1279,6 +1231,27 @@
     "spaet": false,
     "symbol": "ONLINE",
     "t": 1797084808.7621632
+   },
+   {
+    "mint": "BYow1MmMU534we5fdBMunSJ4wpap6udDdw9d1vWJpump",
+    "spaet": true,
+    "t": 1797084857.8847651
+   },
+   {
+    "dauer": 235.81540322303772,
+    "ersteller_verkauft": false,
+    "kaeufer": 367,
+    "mint": "Dju7NWGLXyb5tJx5BEaribUMZo9RJvi1tHAwRZ7bBFAz",
+    "name": "モエ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Moe",
+    "t": 1797084932.73004
+   },
+   {
+    "mint": "EujqUgrRsr9tLkAGAeSWnS7mXQC9EpopDhnqfhB1pump",
+    "spaet": true,
+    "t": 1797085094.207058
    }
   ],
   "uebersicht": 1797082669.4830725
