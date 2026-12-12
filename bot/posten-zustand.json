@@ -866,48 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4931,
+ "laeufe": 4932,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797031789.8755593,
    1797032433.72306,
-   1797033933.354338
+   1797033933.354338,
+   1797034833.3857317
   ],
   "stunde": [
-   {
-    "dauer": 137.8556215763092,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "34i6od24waAB3viWq4SPGZPFTzthC9C7DxxXricspump",
-    "name": "OfficialWhiteHorse",
-    "sol": -0.22168290500000007,
-    "spaet": false,
-    "symbol": "Ansem",
-    "t": 1797031052.4347484
-   },
-   {
-    "dauer": 188.26376676559448,
-    "ersteller_verkauft": false,
-    "kaeufer": 139,
-    "mint": "6UaFgwguzVtwcYf45H8819StF3GrAKgvnAbgzBktLwVe",
-    "name": "Starknet",
-    "sol": 90.16840402399995,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1797031073.5271282
-   },
-   {
-    "dauer": 204.70109057426453,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "6puAdUMHL34rMxevfG95gtfNfBi2DSry4EpKsxNcpump",
-    "name": "Gang Gang",
-    "sol": 0.47762736900000025,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1797031106.2307444
-   },
    {
     "mint": "7p7W96Wf9D3aZSqTt3u6vGkqwT9NhBei5p7XbL4mpump",
     "spaet": true,
@@ -1196,6 +1164,39 @@
     "spaet": false,
     "symbol": "🌙 BUCK",
     "t": 1797034525.9277978
+   },
+   {
+    "dauer": 164.85726714134216,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "8iiCDeVuMoBB5xmk372wxF6jeWnDZ9SNNrfpjLkQj74z",
+    "name": "Golden Moose Society",
+    "sol": 1.4170583110000008,
+    "spaet": false,
+    "symbol": "GOLD",
+    "t": 1797034586.9659743
+   },
+   {
+    "dauer": 101.6119065284729,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "rUwgqCrbHijYRBSAQheRxSKjgVR8rQ8GvY5Fuy7pump",
+    "name": "Real Niga",
+    "sol": 0.2680385649999996,
+    "spaet": false,
+    "symbol": "Real Niga",
+    "t": 1797034729.2637796
+   },
+   {
+    "dauer": 249.8453938961029,
+    "ersteller_verkauft": true,
+    "kaeufer": 511,
+    "mint": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+    "name": "Quantum safe",
+    "sol": 85.00536048799958,
+    "spaet": false,
+    "symbol": "Qsafe",
+    "t": 1797034793.341513
    }
   ],
   "uebersicht": 1797033633.6580365
