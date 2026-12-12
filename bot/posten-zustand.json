@@ -866,48 +866,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4978,
+ "laeufe": 4979,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797045240.482777,
    1797045840.2058187,
-   1797046140.8751137
+   1797046140.8751137,
+   1797047710.5424647
   ],
   "stunde": [
-   {
-    "dauer": 151.11564564704895,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "4c8vZSCbnFkhSweMf7NqCoStEK2SVox1SHqw8weLpump",
-    "name": "DICE",
-    "sol": 0.22499564000000005,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1797043885.5886946
-   },
-   {
-    "dauer": 158.9217917919159,
-    "ersteller_verkauft": false,
-    "kaeufer": 171,
-    "mint": "4u4eBqudZBd3ACTqYcLAbDDtwbnTsb5k9T14AMoapump",
-    "name": "TwoStrangers",
-    "sol": 84.91424576500002,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797043933.8636782
-   },
-   {
-    "dauer": 185.67031574249268,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "FMrL5Fbn4x6Cbne7HeAVJTwnv7bK6P4U4ZM38edSpump",
-    "name": "BetOnBlack",
-    "sol": -0.6862217880000002,
-    "spaet": false,
-    "symbol": "BetOnBlak",
-    "t": 1797043976.8703566
-   },
    {
     "mint": "HCQBsR1zLtm68rFXRcvorCeqWfejuNTWVCUbL1gvpump",
     "spaet": true,
@@ -1153,6 +1121,33 @@
     "mint": "EfxUHGWJWvVbVjtXMJZuEs1arz79VCfiSna4uQcFpump",
     "spaet": true,
     "t": 1797047388.9211254
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+    "name": "Horsecoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HORSE",
+    "t": 1797047544.9743416
+   },
+   {
+    "dauer": 391.9920814037323,
+    "ersteller_verkauft": false,
+    "kaeufer": 452,
+    "mint": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW",
+    "name": "The fog is coming",
+    "sol": 39.87356580100001,
+    "spaet": false,
+    "symbol": "Fog",
+    "t": 1797047572.7041452
+   },
+   {
+    "mint": "ArhhddCggGZ4a1WxxLSvxpuQ4eoiTzpxhej3rArZpump",
+    "spaet": true,
+    "t": 1797047641.0072267
    }
   ],
   "uebersicht": 1797044940.6316102
