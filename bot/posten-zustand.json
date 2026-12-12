@@ -866,25 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4937,
+ "laeufe": 4938,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797033933.354338,
-   1797034833.3857317
+   1797034833.3857317,
+   1797036382.6860332
   ],
   "stunde": [
-   {
-    "dauer": 55.691675424575806,
-    "ersteller_verkauft": false,
-    "kaeufer": 272,
-    "mint": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
-    "name": "Jjalcoin",
-    "sol": 82.77865439199999,
-    "spaet": false,
-    "symbol": "짤코인",
-    "t": 1797032746.7275891
-   },
    {
     "dauer": 90.64427995681763,
     "ersteller_verkauft": false,
@@ -1212,6 +1202,77 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1797036075.8141263
+   },
+   {
+    "dauer": 161.8365330696106,
+    "ersteller_verkauft": false,
+    "kaeufer": 582,
+    "mint": "4XtBQvGzvHGdfMfjbPsZ1CiYhNrF5nACXieHWVCupump",
+    "name": "Tailcat",
+    "sol": 85.00536040800003,
+    "spaet": false,
+    "symbol": "TAILCAT",
+    "t": 1797036084.5543914
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+    "name": "Two Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TINU",
+    "t": 1797036093.4473724
+   },
+   {
+    "dauer": 468.6043219566345,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "FycFQrrLbxF6yuLMenmxgfFJdcQpAynrutBRQsvspump",
+    "name": "Millions Agen",
+    "sol": 0.09922078699999985,
+    "spaet": false,
+    "symbol": "AGEN",
+    "t": 1797036137.2780008
+   },
+   {
+    "dauer": 334.38893938064575,
+    "ersteller_verkauft": false,
+    "kaeufer": 432,
+    "mint": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+    "name": "gat",
+    "sol": 85.00536062300016,
+    "spaet": false,
+    "symbol": "gat",
+    "t": 1797036152.6193745
+   },
+   {
+    "dauer": 28.237569332122803,
+    "ersteller_verkauft": false,
+    "kaeufer": 173,
+    "mint": "7CFY6pUkKsS2qDPaS3AAfrghhyt4upu2fve67UYupump",
+    "name": "got",
+    "sol": 85.00535948499997,
+    "spaet": false,
+    "symbol": "got",
+    "t": 1797036221.677058
+   },
+   {
+    "mint": "2wXrAS5nVi3kSXm6xaFvuMoLuCwTi9vshSRBR8ASpump",
+    "spaet": true,
+    "t": 1797036253.8140538
+   },
+   {
+    "dauer": 3.233232021331787,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5vEzzKoi9P91aBBM23oNrh193JThsYHuyhgzwpDkpump",
+    "name": "OFFICIAL SHAWTY ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SHAWTY ",
+    "t": 1797036340.2909288
    }
   ],
   "uebersicht": 1797033633.6580365
