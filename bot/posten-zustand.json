@@ -866,32 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 4934,
+ "laeufe": 4935,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797031789.8755593,
    1797032433.72306,
    1797033933.354338,
    1797034833.3857317
   ],
   "stunde": [
-   {
-    "mint": "HhQgfMyYbE5NBSPyzbUqY9PTkRiPtamfJD5fe3vSpump",
-    "spaet": true,
-    "t": 1797031651.6188407
-   },
-   {
-    "dauer": 403.7136917114258,
-    "ersteller_verkauft": false,
-    "kaeufer": 144,
-    "mint": "63bqyNGX8vVCMNmT7miFeuMKypMX83ep1vwtq3MxzNwa",
-    "name": "Quantum Panic",
-    "sol": 85.00535938299987,
-    "spaet": false,
-    "symbol": "QPANIC",
-    "t": 1797031735.759432
-   },
    {
     "dauer": 2.610399007797241,
     "ersteller_verkauft": false,
@@ -1208,6 +1191,33 @@
     "spaet": false,
     "symbol": "WBR",
     "t": 1797035127.7453487
+   },
+   {
+    "dauer": 224.74670457839966,
+    "ersteller_verkauft": false,
+    "kaeufer": 121,
+    "mint": "Diniu3VBDg6HyG3rxVrPAAgsh3LpY9mT5FJ8NrnayCCu",
+    "name": "Quantum Panic",
+    "sol": 85.00535932300009,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797035283.0171373
+   },
+   {
+    "mint": "9qDFRjiT3vWToffj9b1iFTmXWoWhhvaJP3qpc7cEpump",
+    "spaet": true,
+    "t": 1797035411.66451
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "aemWAP6a27FR22EMJXJwz2NwDUzbWE8u1PsSqQFpump",
+    "name": "MARVEL ENTERTAINMENT",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797035436.3418663
    }
   ],
   "uebersicht": 1797033633.6580365
