@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5013,
+ "laeufe": 5014,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -875,27 +875,6 @@
    1797057126.9467614
   ],
   "stunde": [
-   {
-    "mint": "8TbYutErp31YUXaC4GSWQj8CVE9E489rUFGsiMrupump",
-    "spaet": true,
-    "t": 1797053566.5750644
-   },
-   {
-    "mint": "Gv1DxLU2wgAQb7sfQTxxdJ2s7KUuHj849anXK1vLpump",
-    "spaet": true,
-    "t": 1797053737.3639207
-   },
-   {
-    "dauer": 249.33456897735596,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "2DDmo14MByenYDH1BYDnWxsUyA2pNsxf82GB6gsbpump",
-    "name": "Porsche",
-    "sol": 0.1589213269999995,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797053795.4092681
-   },
    {
     "mint": "7fTSn8PEeaees4NXaeXueHo1StqqtDm7Dmz8PyACpump",
     "spaet": true,
@@ -1159,6 +1138,22 @@
     "spaet": false,
     "symbol": "GRAVITY",
     "t": 1797057063.8865526
+   },
+   {
+    "dauer": 137.20846462249756,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "CQXAdASQuJrKKQ29w53yiNYpheGqzP2viz26QJ6ykY2U",
+    "name": "Goku",
+    "sol": 0.32730414100000016,
+    "spaet": false,
+    "symbol": "GOKU",
+    "t": 1797057314.051123
+   },
+   {
+    "mint": "vuTBQExrHCetyQPs8iSFnJdKMHTHAY3VwVixbqEpump",
+    "spaet": true,
+    "t": 1797057371.3548138
    }
   ],
   "uebersicht": 1797055888.812053
