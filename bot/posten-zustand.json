@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5188,
+ "laeufe": 5189,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797105519.0747569
   ],
   "stunde": [
-   {
-    "mint": "CLGNZkt8j9wL2yzjQcHoUP6abMQSimTnDLyDzVsNpump",
-    "spaet": true,
-    "t": 1797101939.350641
-   },
-   {
-    "dauer": 216.16023635864258,
-    "ersteller_verkauft": false,
-    "kaeufer": 761,
-    "mint": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
-    "name": "Volumeball",
-    "sol": 74.18270391699961,
-    "spaet": false,
-    "symbol": "BALL",
-    "t": 1797102106.2124221
-   },
-   {
-    "dauer": 264.5086319446564,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "3vq2CBu14WUDXfAHY7URqqxV4unqsNaDN1WKdCaxpump",
-    "name": "Gang Gang",
-    "sol": 0.08252154600000004,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1797102217.3072457
-   },
    {
     "dauer": 131.50654697418213,
     "ersteller_verkauft": true,
@@ -1226,6 +1199,33 @@
     "mint": "4b7PD4mtJnj4uCRismEsV15TUsxoMEdooWKLRtrnpump",
     "spaet": true,
     "t": 1797105505.7928185
+   },
+   {
+    "dauer": 552.6431391239166,
+    "ersteller_verkauft": true,
+    "kaeufer": 209,
+    "mint": "2MmeCAbZcU6qfMfR6erKVrTsVnftwjZFuuVdRPoEpump",
+    "name": "GPT-6.3 Astra",
+    "sol": 84.61029766399997,
+    "spaet": false,
+    "symbol": "GPT6.3",
+    "t": 1797105532.817829
+   },
+   {
+    "mint": "8PDAzbpoRSUL3kYwVaKJG3UzugNFxowkGXY6NBATpump",
+    "spaet": true,
+    "t": 1797105663.4782562
+   },
+   {
+    "dauer": 155.43326020240784,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "9pBTswYSGHBYzrZUZHkwMEzVhEyRu25mHRxGmgshpump",
+    "name": "OG-Racoon",
+    "sol": 0.20643666000000013,
+    "spaet": false,
+    "symbol": "OG",
+    "t": 1797105816.8310063
    }
   ],
   "uebersicht": 1797101532.2151153
