@@ -872,37 +872,16 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5126,
+ "laeufe": 5127,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797085109.2352715,
    1797085709.978608,
    1797086309.3508122,
-   1797087848.408437
+   1797087848.408437,
+   1797088747.5472074
   ],
   "stunde": [
-   {
-    "mint": "BYow1MmMU534we5fdBMunSJ4wpap6udDdw9d1vWJpump",
-    "spaet": true,
-    "t": 1797084857.8847651
-   },
-   {
-    "dauer": 235.81540322303772,
-    "ersteller_verkauft": false,
-    "kaeufer": 367,
-    "mint": "Dju7NWGLXyb5tJx5BEaribUMZo9RJvi1tHAwRZ7bBFAz",
-    "name": "モエ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Moe",
-    "t": 1797084932.73004
-   },
-   {
-    "mint": "EujqUgrRsr9tLkAGAeSWnS7mXQC9EpopDhnqfhB1pump",
-    "spaet": true,
-    "t": 1797085094.207058
-   },
    {
     "mint": "C3PtLPiQ1FsDx3MYvvjBzR536rKsQEhfaVVD4RQ5pump",
     "spaet": true,
@@ -1149,6 +1128,27 @@
     "spaet": false,
     "symbol": "HALH",
     "t": 1797088395.0557098
+   },
+   {
+    "dauer": 188.1757791042328,
+    "ersteller_verkauft": true,
+    "kaeufer": 368,
+    "mint": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+    "name": "There's More Work To Do",
+    "sol": 75.45244015399997,
+    "spaet": false,
+    "symbol": "WORK",
+    "t": 1797088466.2029295
+   },
+   {
+    "mint": "ALfXeahzAkwEH7JhcxHRyvnUxTF8sbfocm3LiYyRpump",
+    "spaet": true,
+    "t": 1797088533.5974727
+   },
+   {
+    "mint": "GNSZP8ZvkuPpY7gWnCC4femYPBn2JNDbWPRghgMmnUgT",
+    "spaet": true,
+    "t": 1797088646.9605563
    }
   ],
   "uebersicht": 1797086309.3508122
