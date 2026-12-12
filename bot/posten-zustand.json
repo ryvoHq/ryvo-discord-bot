@@ -872,41 +872,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5091,
+ "laeufe": 5092,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797078430.3950863,
-   1797078430.3950863
+   1797078430.3950863,
+   1797079030.6872427
   ],
   "stunde": [
-   {
-    "dauer": 1.8498985767364502,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "FKLLR32SUEt1A2CiQizka35vd1c77n9rD481Z9SJpump",
-    "name": "quantkid",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Quantkid",
-    "t": 1797075132.3836842
-   },
-   {
-    "mint": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
-    "spaet": true,
-    "t": 1797075183.0797405
-   },
-   {
-    "dauer": 225.08835339546204,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "8QknRmVT3qdLfzcVg344Hxivmbz7tmSkXVY3Nscmpump",
-    "name": "La Misery",
-    "sol": 0.12788592300000007,
-    "spaet": false,
-    "symbol": "LaMisery",
-    "t": 1797075203.000911
-   },
    {
     "mint": "DywDq97EJjF8uekt6jLYKL2Vv5N3t6FcEY18foR4pump",
     "spaet": true,
@@ -1311,9 +1285,53 @@
     "spaet": false,
     "symbol": "GLOBE",
     "t": 1797078699.0437527
+   },
+   {
+    "dauer": 242.1967396736145,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "6YbiPZ2UkJves6SpovqGiJXxR4ppoST8cEY4Bp8hpump",
+    "name": "DERPCAT",
+    "sol": 1.0878690290000004,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1797078815.6953683
+   },
+   {
+    "dauer": 182.95780730247498,
+    "ersteller_verkauft": false,
+    "kaeufer": 145,
+    "mint": "BcoezN2PdeME1akEPQNwp3oBPqddgjrx2DGtRJVwpump",
+    "name": "Trump Accounts",
+    "sol": 85.00535925300012,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1797078922.5554035
+   },
+   {
+    "dauer": 132.4673411846161,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "33BfX2MaW87msPwYbFGvh9YgJEZ2MMEyaiJJ7qzSQNeq",
+    "name": "SpaceCat",
+    "sol": 0.396036231,
+    "spaet": false,
+    "symbol": "ABELLA",
+    "t": 1797078951.1419747
+   },
+   {
+    "dauer": 1265.8321723937988,
+    "ersteller_verkauft": false,
+    "kaeufer": 645,
+    "mint": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump",
+    "name": "Bart Simpson Pattern",
+    "sol": 88.71904579099987,
+    "spaet": false,
+    "symbol": "BSP",
+    "t": 1797078994.2589226
    }
   ],
-  "uebersicht": 1797075392.338145
+  "uebersicht": 1797079030.6872427
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
