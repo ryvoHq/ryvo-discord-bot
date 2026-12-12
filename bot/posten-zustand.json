@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5099,
+ "laeufe": 5100,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,44 +881,6 @@
    1797079030.6872427
   ],
   "stunde": [
-   {
-    "dauer": 1.2140007019042969,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3NAbu5s16cLK9WEZqmQRVM2duPZAEbg1qftKRygqpump",
-    "name": "Darkfarms",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Darkfarms",
-    "t": 1797077391.7282226
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "RXqCb2Fdhn5oMFiLQFjKuF3CEsJCPd5zmZCiFiepump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1797077399.5693266
-   },
-   {
-    "dauer": 37.99738264083862,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "BnKmwoUBLfDFsXQAXjgcF48JbbD6tuvyFvUgq2Sepump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797077431.8905194
-   },
-   {
-    "mint": "DBwoFN5GRNUxf3YDoA3GBCvrSH4cX4MCSVSVGY13pump",
-    "spaet": true,
-    "t": 1797077542.3270297
-   },
    {
     "dauer": 105.20266485214233,
     "ersteller_verkauft": true,
@@ -1164,6 +1126,33 @@
     "mint": "6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump",
     "spaet": true,
     "t": 1797080781.065989
+   },
+   {
+    "dauer": 271.3497745990753,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "5sF1i1s5tVxSfzZ6N9DLzVoqndZ9KKathaxTbmpPpump",
+    "name": "goku coin",
+    "sol": 0.18581316199999995,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797080989.0927353
+   },
+   {
+    "mint": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+    "spaet": true,
+    "t": 1797081026.0637276
+   },
+   {
+    "dauer": 2.1377623081207275,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2zRmCPZzQfN4LwBEw5AP9Ji9SEKCDbvANbqzy2LDpump",
+    "name": "kimchi coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "kimchi",
+    "t": 1797081137.1063554
    }
   ],
   "uebersicht": 1797079030.6872427
