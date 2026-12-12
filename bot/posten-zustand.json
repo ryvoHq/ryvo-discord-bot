@@ -866,49 +866,15 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5019,
+ "laeufe": 5020,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797055588.696124,
    1797057126.9467614,
    1797058326.4697475,
    1797058326.4697475
   ],
   "stunde": [
-   {
-    "dauer": 1851.7247879505157,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "9qiHSCGYMX7grjwGF5tmQuVk7EswSmADTF3sM6zJpump",
-    "name": "pump lover",
-    "sol": 1.0525275830000005,
-    "spaet": false,
-    "symbol": "$doge",
-    "t": 1797055333.608469
-   },
-   {
-    "dauer": 847.7887763977051,
-    "ersteller_verkauft": true,
-    "kaeufer": 627,
-    "mint": "8oUVTJ6P9FmJwfGAXZT71hsbHSy76VYNT7zDFxLfpump",
-    "name": "hello stranger",
-    "sol": 83.41637836899979,
-    "spaet": false,
-    "symbol": "stranger",
-    "t": 1797055459.4152896
-   },
-   {
-    "dauer": 274.151264667511,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "2Xex5zqFSEyonyxZCC8BUinqLDYRB23c7GvV3yQapump",
-    "name": "Mom Ma Mumma",
-    "sol": 0.07756581299999983,
-    "spaet": false,
-    "symbol": "MMM",
-    "t": 1797055607.759374
-   },
    {
     "dauer": 289.5178244113922,
     "ersteller_verkauft": false,
@@ -1172,6 +1138,33 @@
     "spaet": false,
     "symbol": "Tuzki",
     "t": 1797058815.2755637
+   },
+   {
+    "dauer": 179.37049388885498,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "FD7ChRzyFhA1EtaK2Y4dxZk4hxCtpCfoZAamGwC1pump",
+    "name": "youkilledme",
+    "sol": 0.1123567389999992,
+    "spaet": false,
+    "symbol": "punch",
+    "t": 1797059045.7489846
+   },
+   {
+    "dauer": 151.64668440818787,
+    "ersteller_verkauft": false,
+    "kaeufer": 394,
+    "mint": "HJBswKmntPptMWQQdRGCmA16N8Z4GAXNw9BXWShQpump",
+    "name": "ANSEM",
+    "sol": 85.00536017399999,
+    "spaet": false,
+    "symbol": "ANSEM",
+    "t": 1797059084.2495608
+   },
+   {
+    "mint": "ECTPam2TNDDSvBBCCYnRXEmSPKGCGjkkaRRnWHjGpump",
+    "spaet": true,
+    "t": 1797059187.1838799
    }
   ],
   "uebersicht": 1797055888.812053
