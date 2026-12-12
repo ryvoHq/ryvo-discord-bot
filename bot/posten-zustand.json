@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5151,
+ "laeufe": 5152,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,75 +882,6 @@
    1797095434.92711
   ],
   "stunde": [
-   {
-    "dauer": 76.68761658668518,
-    "ersteller_verkauft": false,
-    "kaeufer": 102,
-    "mint": "9ww7BFJj4DfTxnqXQZWARV5BxruztH2LpKZ7SERjpump",
-    "name": "Faucat",
-    "sol": 85.00535917399986,
-    "spaet": false,
-    "symbol": "FAUCAT",
-    "t": 1797091878.2712362
-   },
-   {
-    "dauer": 254.96333646774292,
-    "ersteller_verkauft": true,
-    "kaeufer": 240,
-    "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
-    "name": "One Sniff Cat",
-    "sol": 85.00535929899985,
-    "spaet": false,
-    "symbol": "SNIFFCAT",
-    "t": 1797091920.4043589
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VDgrByRNo2iJRodGD9XQerUVBHZ5uXUTM6JZuLtpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797091960.094003
-   },
-   {
-    "dauer": 634.4205791950226,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "2pCMw1FL6fdFYxvhVrMdPSKuXtXULmJ8b79vfrhVpump",
-    "name": "MOON BUCK$",
-    "sol": 1.1524975310000012,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1797092033.2158706
-   },
-   {
-    "mint": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k",
-    "spaet": true,
-    "t": 1797092109.386413
-   },
-   {
-    "mint": "2fkM8vjqUUJUKXWGrfzXqxSZBs3aumAZQju8sTG9pump",
-    "spaet": true,
-    "t": 1797092123.913341
-   },
-   {
-    "mint": "9Wvwh6kq7nHGDjxaxNnWB6JVmGFvyFW9X3LPeTfqpump",
-    "spaet": true,
-    "t": 1797092125.013985
-   },
-   {
-    "mint": "dMsJJxExgpfT3PcbAiQ6VkFsrBskwSZn7wYE2ALpump",
-    "spaet": true,
-    "t": 1797092126.3787787
-   },
-   {
-    "mint": "7sY544mwwaPpL8vgdFbjZK3BFT2HhX6fLgwyHkqBpump",
-    "spaet": true,
-    "t": 1797092127.443793
-   },
    {
     "dauer": 202.80323886871338,
     "ersteller_verkauft": false,
@@ -1322,6 +1253,33 @@
     "spaet": false,
     "symbol": "quantom",
     "t": 1797095410.7482681
+   },
+   {
+    "mint": "9DPYcuJ1SRR28uwmHTx7ZDhXeXYtfGTtHLLJ7sEbpump",
+    "spaet": true,
+    "t": 1797095442.0417938
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
+    "name": "UOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOF",
+    "t": 1797095620.1726296
+   },
+   {
+    "dauer": 59.700414180755615,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2B5UmZVgm6BcYQ9uDiXWSLPJBxpPvKGADeYVSoJopump",
+    "name": "KET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KET",
+    "t": 1797095688.172066
    }
   ],
   "uebersicht": 1797094235.0810025
