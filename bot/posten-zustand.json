@@ -872,7 +872,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5140,
+ "laeufe": 5141,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,28 +881,6 @@
    1797091492.8772202
   ],
   "stunde": [
-   {
-    "dauer": 296.10004019737244,
-    "ersteller_verkauft": false,
-    "kaeufer": 150,
-    "mint": "8FBPpekYC1hY7sR7vNLjJdpvW9i4JwnrKVCZPVmpump",
-    "name": "ASTRA",
-    "sol": 82.71864624799998,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797088969.3410866
-   },
-   {
-    "dauer": 49.74342679977417,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "G4EKLjQxmy8AyycTVAUxiqBzEdF8H8g5J2235Fbqpump",
-    "name": "KIMCHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIMCHI",
-    "t": 1797088972.8652368
-   },
    {
     "dauer": 0.0006968975067138672,
     "ersteller_verkauft": false,
@@ -1389,6 +1367,38 @@
     "spaet": false,
     "symbol": "UNIVERSA",
     "t": 1797092318.3762116
+   },
+   {
+    "mint": "Hd8dCw3PMhxgY5wK55MVuuwcVP7cU4oDYKB95fYepump",
+    "spaet": true,
+    "t": 1797092422.0998096
+   },
+   {
+    "dauer": 1164.5315170288086,
+    "ersteller_verkauft": false,
+    "kaeufer": 146,
+    "mint": "2kqWZ8Nzqaij8dgobsAdwUgb6gWBuoARhGRyA3wDpump",
+    "name": "fomo",
+    "sol": 85.00535917200013,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1797092593.7364333
+   },
+   {
+    "dauer": 336.2614872455597,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "BVTXf2EGMxczVQpD2p9mgeTb6Mo78SaDjF6jLYA2pump",
+    "name": "CHARLOT",
+    "sol": 0.20808931699999977,
+    "spaet": false,
+    "symbol": "CHARLOT",
+    "t": 1797092599.3269675
+   },
+   {
+    "mint": "9dGWt39C8p5ESeJ2AUjABWAr1UP49CRKiwBfH1zdpump",
+    "spaet": true,
+    "t": 1797092621.537993
    }
   ],
   "uebersicht": 1797090592.3401244
