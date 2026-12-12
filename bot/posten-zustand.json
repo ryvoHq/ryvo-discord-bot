@@ -866,7 +866,7 @@
   "Short WTI crude 00:10 UTC, open at 76.43"
  ],
  "lab_woche": "2026-W49",
- "laeufe": 5011,
+ "laeufe": 5012,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -874,33 +874,6 @@
    1797055588.696124
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "s5ZwJFFpYTr4Ao76zvqjgjAsLw3yqKSwiQrehQTpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797053052.463495
-   },
-   {
-    "dauer": 2790.8085565567017,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "Bqkkg76VD2gU9XPkD252zhqgZWgDDzwHsRovfnempump",
-    "name": "Make Me A Rich Man",
-    "sol": 0.3969366429999999,
-    "spaet": false,
-    "symbol": "$MMARM",
-    "t": 1797053058.15359
-   },
-   {
-    "mint": "GLuZqa5gCh9GX1hH1qaSj5PRz19Ab1kAVGgJLGtipump",
-    "spaet": true,
-    "t": 1797053192.0006242
-   },
    {
     "mint": "2dEotGXKGuzwV1UNNwGA3SbNoeoCYQDvKoCXdLsdpump",
     "spaet": true,
@@ -1163,6 +1136,16 @@
     "spaet": false,
     "symbol": "RCH",
     "t": 1797056462.3246539
+   },
+   {
+    "mint": "2qCXWHHAe5PtH8QNhxmyg21nXnv7utwMjtF1jusrkrzD",
+    "spaet": true,
+    "t": 1797056580.028932
+   },
+   {
+    "mint": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
+    "spaet": true,
+    "t": 1797056810.578561
    }
   ],
   "uebersicht": 1797055888.812053
