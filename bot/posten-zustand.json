@@ -872,24 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5415,
+ "laeufe": 5416,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797165517.5574641
   ],
   "stunde": [
-   {
-    "dauer": 392.2593414783478,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "2LRar8yCwEqsmKeWYxSdzpJ7Hw3m22RbLV8b7h1Upump",
-    "name": "DOOBIE",
-    "sol": 0.1716726,
-    "spaet": false,
-    "symbol": "DOOB",
-    "t": 1797165097.5119848
-   },
    {
     "dauer": 1761.1582176685333,
     "ersteller_verkauft": true,
@@ -1077,6 +1066,28 @@
     "mint": "83wWFMB3iR5b3ke8nSoMAJ72bxYYM87NrsXVtLFnpump",
     "spaet": true,
     "t": 1797168420.966306
+   },
+   {
+    "dauer": 88.06070184707642,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "3hQt1xfHzTvWXAp6udbrXWM6EeuNWEPVJob5puYHpump",
+    "name": "Bitcoin Panic",
+    "sol": 85.00535919500004,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1797168658.482783
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "58aue9sqcWr5Lzma9SRq1nwgHf55fmNQK8qRpbGGpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797168755.6048317
    }
   ],
   "uebersicht": 1797166758.2664773
