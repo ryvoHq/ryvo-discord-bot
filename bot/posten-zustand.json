@@ -872,24 +872,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5271,
+ "laeufe": 5272,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797126876.1248314
+   1797126876.1248314,
+   1797128976.0991285
   ],
   "stunde": [
-   {
-    "dauer": 8.314088821411133,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump",
-    "name": "rageprompt",
-    "sol": 85.005359069,
-    "spaet": false,
-    "symbol": "RAGEPROMPT",
-    "t": 1797125079.6532054
-   },
    {
     "dauer": 115.34896087646484,
     "ersteller_verkauft": true,
@@ -1174,6 +1164,63 @@
     "mint": "3qdeBa3v3LW8QBiqGoT12fQF4ddCT2nUJpB4L6tBpump",
     "spaet": true,
     "t": 1797128649.2470608
+   },
+   {
+    "mint": "GFgy3Qeow1DgTbCUWVsGNKWpJ5yEAvxpnQoe3nwBpump",
+    "spaet": true,
+    "t": 1797128755.1571143
+   },
+   {
+    "mint": "F1VHgu53WZgDnp266co23MKYSbaQGT5DzhtGjRXmpump",
+    "spaet": true,
+    "t": 1797128765.473557
+   },
+   {
+    "mint": "6UFDbQE8n8gRDQ79zj9NuJ1jxUjYDfoDoKgy3danpump",
+    "spaet": true,
+    "t": 1797128775.6742303
+   },
+   {
+    "mint": "4GDsFXkqohDmZQNekF6bcrbxEwVtto9xoqYtrMcPpump",
+    "spaet": true,
+    "t": 1797128784.5771573
+   },
+   {
+    "mint": "HfHGNmkLnkKD4TFoQfwnvLDv7vdHZhRA5Map2JHEpump",
+    "spaet": true,
+    "t": 1797128803.6985345
+   },
+   {
+    "dauer": 160.9546022415161,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "FxTBfpBuN3him1jd3v9kUHaPreXhvTmMkFVtDxDNpump",
+    "name": "DICE",
+    "sol": 0.15896892299999993,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797128814.444611
+   },
+   {
+    "mint": "3AvJxj4PptWtsyYxFzdpDp26FFXhWWkurADQaUxupump",
+    "spaet": true,
+    "t": 1797128871.2205486
+   },
+   {
+    "dauer": 1113.498259305954,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "DGUiU9tqawUYDXaPWTxMHorSXv6V8HtKs3Fbj1Kpump",
+    "name": "Cue",
+    "sol": 85.00526423799938,
+    "spaet": false,
+    "symbol": "Cue",
+    "t": 1797128953.6503527
+   },
+   {
+    "mint": "BEFSDrPZAqayQQq1TwxYJwquq5azi19cHboWCEKXpump",
+    "spaet": true,
+    "t": 1797128975.8075495
    }
   ],
   "uebersicht": 1797128376.2975678
