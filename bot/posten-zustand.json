@@ -872,27 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5337,
+ "laeufe": 5338,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "pqYq8vDH9UEb3WuQfweH6jfrPZ23aoDZnFbMxpbpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1797143462.5997138
-   },
-   {
-    "mint": "CEzJyptWAj6xWDncg65nHLxRnJqjCpkgdoq8mN6Rpump",
-    "spaet": true,
-    "t": 1797143475.6299684
-   },
    {
     "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
     "spaet": true,
@@ -1118,9 +1102,31 @@
     "mint": "FS5kAfr744Cyw8cS9GVe1SXzE7FqbbQaCMHHPYnJpump",
     "spaet": true,
     "t": 1797146766.5278163
+   },
+   {
+    "dauer": 102.67377829551697,
+    "ersteller_verkauft": false,
+    "kaeufer": 111,
+    "mint": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+    "name": "Heart Pulse",
+    "sol": 85.00535916799998,
+    "spaet": false,
+    "symbol": "PULSE",
+    "t": 1797147207.098477
+   },
+   {
+    "dauer": 368.7129158973694,
+    "ersteller_verkauft": false,
+    "kaeufer": 156,
+    "mint": "7sY4TnaLhEyArDJCNTyNTvuFcn3RJAqkdSYJsm2kpump",
+    "name": "Ondo Finance",
+    "sol": 85.00535952099999,
+    "spaet": false,
+    "symbol": "Ondo",
+    "t": 1797147227.7784777
    }
   ],
-  "uebersicht": 1797143604.4140158
+  "uebersicht": 1797147243.8162415
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
