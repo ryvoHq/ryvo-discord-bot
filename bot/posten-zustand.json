@@ -872,37 +872,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5356,
+ "laeufe": 5357,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797148786.0556865,
    1797149685.5876024,
    1797150285.4594138
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1797148684.780069
-   },
-   {
-    "dauer": 494.7967360019684,
-    "ersteller_verkauft": false,
-    "kaeufer": 647,
-    "mint": "EAXEgJa8xcmseLrQm5SPzixjngimLzLrekZM5LdSpump",
-    "name": "Bankcoin",
-    "sol": 72.55925401899934,
-    "spaet": false,
-    "symbol": "BANK",
-    "t": 1797148758.9647188
-   },
    {
     "dauer": 125.54072499275208,
     "ersteller_verkauft": true,
@@ -1146,6 +1123,17 @@
     "spaet": false,
     "symbol": "ONE",
     "t": 1797152027.575161
+   },
+   {
+    "dauer": 497.0438041687012,
+    "ersteller_verkauft": false,
+    "kaeufer": 56,
+    "mint": "5Vcf3U4R6rMVqdcAQNopATiTjfxyzar6P33CunuJDuCZ",
+    "name": "AI Agent Army",
+    "sol": 85.00535915300009,
+    "spaet": false,
+    "symbol": "AGENT",
+    "t": 1797152265.4070432
    }
   ],
   "uebersicht": 1797151837.8143427
