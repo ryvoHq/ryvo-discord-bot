@@ -872,29 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5313,
+ "laeufe": 5314,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 405.6391499042511,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "3Rv9t4bgrv1VE1MaYTGCKfCVSzgHKyEMKDb5vbZnpump",
-    "name": "GROUCH",
-    "sol": 0.34540628300000004,
-    "spaet": false,
-    "symbol": "GROUCH",
-    "t": 1797136714.4490771
-   },
-   {
-    "mint": "9ZcjirykPVtifTbcYohhAbcLPWqVgbyFCz43cuSWpump",
-    "spaet": true,
-    "t": 1797136889.4306805
-   },
    {
     "dauer": 255.09586596488953,
     "ersteller_verkauft": true,
@@ -1160,6 +1144,33 @@
     "spaet": false,
     "symbol": "FERSPE",
     "t": 1797140240.9313142
+   },
+   {
+    "dauer": 94.88036227226257,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8NaSyWogYtqUP2q378yEsGwW6MwAjx9CefKqYPucpump",
+    "name": "chair",
+    "sol": 0.36077940100000006,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1797140355.3890767
+   },
+   {
+    "dauer": 206.37677001953125,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "6Dy9xXDQuxYbCiUEmqQyWypoDtxFNWDZjHTT78N6pump",
+    "name": "trench life",
+    "sol": 0.3206390750000002,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1797140365.6944175
+   },
+   {
+    "mint": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+    "spaet": true,
+    "t": 1797140480.1356297
    }
   ],
   "uebersicht": 1797139963.0007637
