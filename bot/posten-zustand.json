@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5281,
+ "laeufe": 5282,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,28 +881,6 @@
    1797131429.0741062
   ],
   "stunde": [
-   {
-    "dauer": 49.40616750717163,
-    "ersteller_verkauft": false,
-    "kaeufer": 322,
-    "mint": "HKe3kKmoUe6UoNC8J2JMjMTodBT6zwbLhkpLMWfDpump",
-    "name": "Cryptillion",
-    "sol": 85.0053597470002,
-    "spaet": false,
-    "symbol": "Cryptillion",
-    "t": 1797127907.2561646
-   },
-   {
-    "dauer": 237.91889691352844,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "6TJHjfDsVAEk69fdbW4ehUNEAvTqdvUDHfncVLSdpump",
-    "name": "Bitcoin Pepe",
-    "sol": 85.00535918600006,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1797128115.1503122
-   },
    {
     "dauer": 119.85836243629456,
     "ersteller_verkauft": false,
@@ -1358,6 +1336,39 @@
     "spaet": false,
     "symbol": "bob",
     "t": 1797131359.4872434
+   },
+   {
+    "dauer": 124.20177435874939,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "9nJ4id7d3dKzZSY1Ecu8aadzDPmcBT1zDyBBY75Hpump",
+    "name": "Trumpmas",
+    "sol": 0.4598923470000002,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1797131430.3594577
+   },
+   {
+    "dauer": 57.602980613708496,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+    "name": "Gooning Santa",
+    "sol": 85.00535907399997,
+    "spaet": false,
+    "symbol": "João",
+    "t": 1797131563.5837483
+   },
+   {
+    "dauer": 76.12231492996216,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "CxbEELaVPH5A4FqgbrFzpRuzjXEoKLrze17DAaCNpump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.00535911700004,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1797131723.000864
    }
   ],
   "uebersicht": 1797128376.2975678
