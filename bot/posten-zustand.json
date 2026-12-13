@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5463,
+ "laeufe": 5464,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,16 +886,6 @@
    1797180715.9517436
   ],
   "stunde": [
-   {
-    "mint": "AX4h11DC1Vjc8hGPJ54erzvy6q5ZhTEc4wFMKwgwuL4n",
-    "spaet": true,
-    "t": 1797178144.578799
-   },
-   {
-    "mint": "DADmyBcByPMGgtY5C1hmftjFwq6po4fBcn1pyoB6pump",
-    "spaet": true,
-    "t": 1797178338.8097064
-   },
    {
     "mint": "3dhRJxyqdfPaAtv2tUJ5TsZiJbJNwyRU4aQ1WzStmpHZ",
     "spaet": true,
@@ -1173,9 +1163,36 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797181643.968787
+   },
+   {
+    "mint": "6HaMimoCPDwZgpd3uq9jiwP5BzfTBPD8oM8hh1Kzpump",
+    "spaet": true,
+    "t": 1797181695.1618629
+   },
+   {
+    "dauer": 179.60310316085815,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "94jGhVNJ7EzciGa2xy5fk8MJgNdpd9R9VgKxAVuBpump",
+    "name": "speedrun to 1 billion",
+    "sol": 0.04104950700000006,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797181865.7515757
+   },
+   {
+    "dauer": 461.82052850723267,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "96ftf6RaRx5qr8ToJiDq1Qh8Jm6JnxFSwqn5FN6Tpump",
+    "name": "fusee",
+    "sol": -0.10715406300000034,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797181897.2647092
    }
   ],
-  "uebersicht": 1797177679.6601956
+  "uebersicht": 1797181974.9145024
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
