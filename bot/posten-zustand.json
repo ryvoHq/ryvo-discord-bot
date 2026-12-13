@@ -877,26 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5469,
+ "laeufe": 5470,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797180115.6544836,
    1797180715.9517436,
    1797180715.9517436,
-   1797182874.9994683
+   1797182874.9994683,
+   1797183775.6071503
   ],
   "stunde": [
-   {
-    "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-    "spaet": true,
-    "t": 1797180044.3012505
-   },
-   {
-    "mint": "6aPGvZbZtCt5UbeiFG4LCQ2Hdu641njTro9TFpSppump",
-    "spaet": true,
-    "t": 1797180106.6059
-   },
    {
     "dauer": 252.2605640888214,
     "ersteller_verkauft": true,
@@ -1192,6 +1182,33 @@
     "spaet": false,
     "symbol": "SPD",
     "t": 1797183469.167732
+   },
+   {
+    "dauer": 288.3734836578369,
+    "ersteller_verkauft": false,
+    "kaeufer": 283,
+    "mint": "5QhrynhAcCnhVTjdsvcXvtULf3wUyWPTuS9SmiFQpump",
+    "name": "Bob",
+    "sol": 77.13064787199997,
+    "spaet": false,
+    "symbol": "Bob",
+    "t": 1797183551.4952354
+   },
+   {
+    "mint": "7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump",
+    "spaet": true,
+    "t": 1797183667.3896236
+   },
+   {
+    "dauer": 390.7874665260315,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "4DaHvijr44uNuKqCJtDtLxF2ou4V5zbodiZG92MKpump",
+    "name": "fusee",
+    "sol": -0.010762208000000491,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797183668.8960755
    }
   ],
   "uebersicht": 1797181974.9145024
