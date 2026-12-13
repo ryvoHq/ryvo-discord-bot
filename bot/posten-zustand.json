@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5291,
+ "laeufe": 5292,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,33 +882,6 @@
    1797134167.3928442
   ],
   "stunde": [
-   {
-    "mint": "7EEKfx1gQh1B48uJ35EyhqsetpuU8eTe6NY3fkExpump",
-    "spaet": true,
-    "t": 1797130636.3398125
-   },
-   {
-    "dauer": 0.0005247592926025391,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
-    "name": "Cat Take Over",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CTO",
-    "t": 1797130770.7607877
-   },
-   {
-    "dauer": 201.3008050918579,
-    "ersteller_verkauft": false,
-    "kaeufer": 49,
-    "mint": "7wN1mdpbaEc5xxpUVJ6k1x3jSGbp12JRXyRvuiWtpump",
-    "name": "Fatcoin",
-    "sol": 0.2932250409999997,
-    "spaet": false,
-    "symbol": "Fatcoin",
-    "t": 1797130861.6147134
-   },
    {
     "dauer": 274.28954434394836,
     "ersteller_verkauft": false,
@@ -1175,6 +1148,44 @@
     "spaet": false,
     "symbol": "dorse",
     "t": 1797134119.4850564
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ntqmV4Xrm9YyjKcyu3ZWbynuanaEcCmYh97r2rapump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797134235.405363
+   },
+   {
+    "dauer": 52.79251790046692,
+    "ersteller_verkauft": true,
+    "kaeufer": 214,
+    "mint": "7r1S3VmyWhN94NniiP4W8pKcyQtoB2jk5AhHevD4pump",
+    "name": "Gaia DR4 6840450861648293504",
+    "sol": 90.86570204800002,
+    "spaet": false,
+    "symbol": "GAIA",
+    "t": 1797134245.5037854
+   },
+   {
+    "mint": "3rkFjDhh3eGDKSpmtw651fNYzUcBtA1datYvSzFkpump",
+    "spaet": true,
+    "t": 1797134351.204079
+   },
+   {
+    "dauer": 92.63105893135071,
+    "ersteller_verkauft": true,
+    "kaeufer": 296,
+    "mint": "Fno4jEzRc8sLFVXdnJkvmHcnQWcP2fi74JqP1PVwXvHP",
+    "name": "Gaia DR4 6840450861648293504",
+    "sol": 82.93964668699998,
+    "spaet": false,
+    "symbol": "GAIA",
+    "t": 1797134410.8873754
    }
   ],
   "uebersicht": 1797132030.0423417
