@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-13",
  "ebenen_krypto": "2026-12-13",
- "ebenen_trad": "2026-12-12",
+ "ebenen_trad": "2026-12-13",
  "ezb_tag": "2026-12-11",
  "gesehen": [
   "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/",
@@ -872,22 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5396,
+ "laeufe": 5397,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 72.9707248210907,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "5seRE4bZyX9n9NQKvDYksBqWFUuACbm9kyijnekVpump",
-    "name": "NEURAL NETWORK",
-    "sol": 3.665174565,
-    "spaet": false,
-    "symbol": "NN",
-    "t": 1797159569.9731865
-   },
    {
     "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
     "spaet": true,
@@ -1199,6 +1188,22 @@
     "mint": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
     "spaet": true,
     "t": 1797163021.1259582
+   },
+   {
+    "mint": "EZojE62acxyB4pfZ2mHTHQF3XELivHW6rnGuy5oEpump",
+    "spaet": true,
+    "t": 1797163255.6708484
+   },
+   {
+    "dauer": 142.40538120269775,
+    "ersteller_verkauft": false,
+    "kaeufer": 121,
+    "mint": "C1c97CHLttYLNCSCHyLDCukPpEk1VWtADbYoMw7Spump",
+    "name": "Stranger Printer",
+    "sol": 85.15979346900004,
+    "spaet": false,
+    "symbol": "PRINTER",
+    "t": 1797163350.3448715
    }
   ],
   "uebersicht": 1797162776.9326684
@@ -1230,8 +1235,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797141600000,
-   "zeit": 1797145441.9082844
+   "t": 1797159600000,
+   "zeit": 1797163414.9184947
   },
   "fvg:ETH": {
    "t": 1797141600000,
@@ -1246,12 +1251,12 @@
    "zeit": 1797123834.1230981
   },
   "fvg:xyz:SP500": {
-   "t": 1797120000000,
-   "zeit": 1797123834.1230981
+   "t": 1797159600000,
+   "zeit": 1797163414.9184947
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797141600000,
-   "zeit": 1797145441.9082844
+   "t": 1797159600000,
+   "zeit": 1797163414.9184947
   },
   "smt:BTC:ETH": {
    "t": 1797058800000,
