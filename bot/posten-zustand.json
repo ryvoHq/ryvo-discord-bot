@@ -877,48 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5506,
+ "laeufe": 5507,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797190156.0814624,
    1797192051.1537716,
    1797192650.4654088,
    1797193250.6409502
   ],
   "stunde": [
-   {
-    "dauer": 23.356757164001465,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "4CGERpriwau4aq2zTkZbixJtnmRkpQqLUdAu21AVpump",
-    "name": "The Toad Cat",
-    "sol": 29.75006702699999,
-    "spaet": false,
-    "symbol": "TCAT",
-    "t": 1797190046.7521942
-   },
-   {
-    "dauer": 301.5493628978729,
-    "ersteller_verkauft": true,
-    "kaeufer": 663,
-    "mint": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
-    "name": "Zerocoin",
-    "sol": 85.00536070399991,
-    "spaet": false,
-    "symbol": "ZERO",
-    "t": 1797190151.5540912
-   },
-   {
-    "mint": "GANih2QEc8MCPjDd69XdKxrWsgZ8kNdcrvCENoEUpump",
-    "spaet": true,
-    "t": 1797190280.6356852
-   },
-   {
-    "mint": "gGrZwYqS6imQmKc6ecEz7KdpqLB5Eb6YX1NApD5pump",
-    "spaet": true,
-    "t": 1797190299.5608118
-   },
    {
     "mint": "ABca2YSq9r5FhVAYpvFtjSaAKzwVM4vTmcCeTT5Lpump",
     "spaet": true,
@@ -1280,6 +1247,38 @@
     "mint": "HLYVuSMsJCV9XQkKZC9qAcP5y89jfapXEYyvDVk3pump",
     "spaet": true,
     "t": 1797193609.1457546
+   },
+   {
+    "dauer": 26.506114721298218,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "C2en8BTwAjfffoqBTTWuwtcJ2qJUtYCxs5rdqxKMB28D",
+    "name": "Turbo Moon",
+    "sol": 1.678350297,
+    "spaet": false,
+    "symbol": "MOON",
+    "t": 1797193685.19367
+   },
+   {
+    "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+    "spaet": true,
+    "t": 1797193814.9575865
+   },
+   {
+    "dauer": 35.280662536621094,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "3W1EbkazQBsw9vNbXJC6ESWnGGsr5tso3VpevkpQpump",
+    "name": "Eruc Tremp",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Eruc Tremp",
+    "t": 1797193867.8561444
+   },
+   {
+    "mint": "41z8N6SSs7wXmkg8MxDF84C588UcJdZKeLYFtCDcpump",
+    "spaet": true,
+    "t": 1797193903.9049215
    }
   ],
   "uebersicht": 1797192950.5451663
