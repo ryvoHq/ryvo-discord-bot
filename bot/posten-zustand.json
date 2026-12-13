@@ -877,32 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5521,
+ "laeufe": 5522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797194512.614626,
    1797195712.6698318,
    1797196312.1485066,
-   1797196952.0429657
+   1797196952.0429657,
+   1797198152.2684708
   ],
   "stunde": [
-   {
-    "dauer": 66.19033646583557,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "7K6HYEpXf25CD8Lb6sqHUAKL1HyTMRcpLH8B6N1qpump",
-    "name": "ULTRAPAID",
-    "sol": 1.813224269,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797194293.061152
-   },
-   {
-    "mint": "6gZduDU5k5Q16X772cfxQASLiBj6hMXyAfadk1wkpump",
-    "spaet": true,
-    "t": 1797194367.3319144
-   },
    {
     "dauer": 183.16738033294678,
     "ersteller_verkauft": true,
@@ -1235,6 +1219,49 @@
     "mint": "BF5d5teuZbsnGUoXHtqeq1BndjPnA7nFZJDDhzMKpump",
     "spaet": true,
     "t": 1797197706.687224
+   },
+   {
+    "mint": "6gwSkKmekiWFXsUbK54EzGrcVNn5VmedaMj89rvWpump",
+    "spaet": true,
+    "t": 1797197911.7249954
+   },
+   {
+    "dauer": 201.31085515022278,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "HE8aL74pFsy8KaG6RKWkmRteANU7wXzLT2zMFnHUpump",
+    "name": "Ramming All Misstresses",
+    "sol": 0.8822016979999999,
+    "spaet": false,
+    "symbol": "RAM",
+    "t": 1797198009.2974896
+   },
+   {
+    "mint": "7V8iTb9SwbctSqWLDoSA7UiJvpnoQoYCyCZHkaQUpump",
+    "spaet": true,
+    "t": 1797198056.35784
+   },
+   {
+    "dauer": 382.85428619384766,
+    "ersteller_verkauft": false,
+    "kaeufer": 329,
+    "mint": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+    "name": "calldrop.fun",
+    "sol": 82.61999775199973,
+    "spaet": false,
+    "symbol": "CALLDROP",
+    "t": 1797198094.3718946
+   },
+   {
+    "dauer": 933.3500189781189,
+    "ersteller_verkauft": false,
+    "kaeufer": 62,
+    "mint": "6MecSwovJm8najJJSKmmPLQL81xr9AaWsYCxvUGJMPD5",
+    "name": "Claude | Official",
+    "sol": 85.01030424299995,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1797198111.4476788
    }
   ],
   "uebersicht": 1797197252.7288833
