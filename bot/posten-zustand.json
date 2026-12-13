@@ -872,58 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5348,
+ "laeufe": 5349,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797148786.0556865,
-   1797149685.5876024
+   1797149685.5876024,
+   1797150285.4594138
   ],
   "stunde": [
-   {
-    "dauer": 140.1491711139679,
-    "ersteller_verkauft": false,
-    "kaeufer": 174,
-    "mint": "CaiMzUGPfo6bQrXFC54qdAqRYAn3vdjurQmCdmcApump",
-    "name": "TwoStrangers",
-    "sol": 84.99548278999995,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797146462.1683724
-   },
-   {
-    "dauer": 214.85394287109375,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5T1kxQ7GF9zSyg6VGtMJEmP88sNKTJqwfaHck6Nmpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.10824339500000002,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797146519.4099586
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EcnNbT1DyCjB3mp8rVGGtqk2TjjJPr5jbdEAa8wppump",
-    "name": "Type Picnic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TYPEPIC",
-    "t": 1797146603.059245
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6N3z27wwJmUUXg2Lz5wdLnbgrW6qfVC3xZ3uwkBHpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797146628.5681274
-   },
    {
     "mint": "FS5kAfr744Cyw8cS9GVe1SXzE7FqbbQaCMHHPYnJpump",
     "spaet": true,
@@ -1201,6 +1158,44 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797149825.750006
+   },
+   {
+    "dauer": 93.2344012260437,
+    "ersteller_verkauft": true,
+    "kaeufer": 191,
+    "mint": "G9eg5o7QQuib5Poxp8gaVNnrod2Ed86Yx6mxhNP8pump",
+    "name": "Q-Day Panic",
+    "sol": 85.00535929399992,
+    "spaet": false,
+    "symbol": "QDAY",
+    "t": 1797150111.333325
+   },
+   {
+    "mint": "DRijWD3oTsZFpgFSJaa4SnT2n2T76RsNVrcAgDkdU9u",
+    "spaet": true,
+    "t": 1797150111.5576172
+   },
+   {
+    "dauer": 295.84813237190247,
+    "ersteller_verkauft": true,
+    "kaeufer": 558,
+    "mint": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump",
+    "name": "Heart Pulse",
+    "sol": 84.9713131870001,
+    "spaet": false,
+    "symbol": "PULSE",
+    "t": 1797150201.585245
+   },
+   {
+    "dauer": 437.1868619918823,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "28Ziv5Wzd37SekSJgN8CHQhEV4QsLdDNxm2toCbkpump",
+    "name": "Do Nothing ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "$MulaG",
+    "t": 1797150240.9346602
    }
   ],
   "uebersicht": 1797147243.8162415
