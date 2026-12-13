@@ -872,37 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5391,
+ "laeufe": 5392,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H",
-    "spaet": true,
-    "t": 1797158378.5858488
-   },
-   {
-    "mint": "C2bXBb1GMTBZM5fjtVzo6dQdvJ4mRC7nJthNZzqepump",
-    "spaet": true,
-    "t": 1797158420.9442315
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CashYNgCcCReWwXJuzUzTtsQBpdkV11ciCd2cm3hpump",
-    "name": "National Bitcoin Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797158475.9321148
-   },
-   {
-    "mint": "FjbuJhpmJhhr7FeYN2QZ2oQasBE3WEPoD4KtkMHopump",
-    "spaet": true,
-    "t": 1797158541.904626
-   },
    {
     "dauer": 133.69463849067688,
     "ersteller_verkauft": false,
@@ -1145,6 +1119,49 @@
     "mint": "CrWL4J8aqe9yYJHk9QWbKukJFAzKN5sLyMxLMyCopump",
     "spaet": true,
     "t": 1797161872.6624436
+   },
+   {
+    "dauer": 129.41375088691711,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "2VHis4iGnQaNdd78E5preih1Upn1ParoWwKTa2UVpump",
+    "name": "TJR",
+    "sol": 0.329749633,
+    "spaet": false,
+    "symbol": "TJR",
+    "t": 1797161935.2716708
+   },
+   {
+    "dauer": 698.3963689804077,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "9tJFhADRUUPrjEtkS1PhGtRehuYjTJpxbbXuA5Dgpump",
+    "name": "Chaotic Rocket",
+    "sol": 0.553351274,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1797161977.7964673
+   },
+   {
+    "mint": "2xu4hRXpb6DF6PTGeiNyjx1SGvoDdWN3wjivtKntpump",
+    "spaet": true,
+    "t": 1797162020.622272
+   },
+   {
+    "mint": "FPJt5L4H91BfTU5f7ytotdGCnr4YYPmZY4GSMwWdpump",
+    "spaet": true,
+    "t": 1797162095.7205918
+   },
+   {
+    "dauer": 457.34536623954773,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "5KTPa3tzzBEu57PSHTYeKww74WSaHPAx3ggSRA93pump",
+    "name": "A Merry Christmas",
+    "sol": 84.57886026800001,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1797162100.7955368
    }
   ],
   "uebersicht": 1797159129.7389386
