@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5287,
+ "laeufe": 5288,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,42 +880,6 @@
    1797132030.0423417
   ],
   "stunde": [
-   {
-    "mint": "6dBQaCSPVwPyx4Ypmznd78m4bs54c9rPy9oFCszDpump",
-    "spaet": true,
-    "t": 1797129411.1476665
-   },
-   {
-    "mint": "AX97aAYYdWK4vvQxi1tAen8oHxpJsEhTj6FB5BxFpump",
-    "spaet": true,
-    "t": 1797129575.3722267
-   },
-   {
-    "dauer": 180.49510741233826,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump",
-    "name": "Chewnald Trump",
-    "sol": 85.00535919899994,
-    "spaet": false,
-    "symbol": "CHEWNALD",
-    "t": 1797129589.6901722
-   },
-   {
-    "mint": "EUaGiC8tggdppaqcPK4qHBnLrC2ZW3p1g9WMvmpcpump",
-    "spaet": true,
-    "t": 1797129613.0308204
-   },
-   {
-    "mint": "GqBjqGbQEvZb8PpVSvJ4JdM7ejS7iQJSBk9T3QNkpump",
-    "spaet": true,
-    "t": 1797129639.5649958
-   },
-   {
-    "mint": "535WFr6a72ohApvjd51CRshzgRqMGjRdyRHWQ1QVpump",
-    "spaet": true,
-    "t": 1797129658.8940659
-   },
    {
     "dauer": 209.07181572914124,
     "ersteller_verkauft": true,
@@ -1181,6 +1145,17 @@
     "spaet": false,
     "symbol": "ComeSee",
     "t": 1797132896.972637
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J1QB13UF6ZFxFVsKD5AksyDtzCx5KuDJPpm6V1AWpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1797133176.6809525
    }
   ],
   "uebersicht": 1797132030.0423417
