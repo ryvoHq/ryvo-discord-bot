@@ -872,63 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5358,
+ "laeufe": 5359,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797149685.5876024,
-   1797150285.4594138
+   1797150285.4594138,
+   1797153037.641232
   ],
   "stunde": [
-   {
-    "mint": "4Zz3udMdLtg6jGSJ3RooggPo4r62ZxymTWyWRhS5pump",
-    "spaet": true,
-    "t": 1797149217.533716
-   },
-   {
-    "dauer": 327.0712516307831,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "6r3Q6uAVBdHpWyLNEtNyJDfrQHGHGdeCcdU9bZ78pump",
-    "name": "low battery",
-    "sol": 0.050700304000000154,
-    "spaet": false,
-    "symbol": "LOWBATT",
-    "t": 1797149287.5561934
-   },
-   {
-    "dauer": 223.49901056289673,
-    "ersteller_verkauft": false,
-    "kaeufer": 155,
-    "mint": "6e46wh6M7EmJHkr4gucWcusXQHmhmyyrYi5gRiFnpump",
-    "name": "Anticipate",
-    "sol": 85.005359331,
-    "spaet": false,
-    "symbol": "Anticipate",
-    "t": 1797149356.032445
-   },
-   {
-    "dauer": 179.64148092269897,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "3TH5tqkxfesHAvZzFXXxzwGsvmjqqD7AzjhbLgPQ6YG6",
-    "name": "Brave Owl",
-    "sol": 0.3305163600000001,
-    "spaet": false,
-    "symbol": "OWL",
-    "t": 1797149407.8882923
-   },
-   {
-    "dauer": 1199.8266899585724,
-    "ersteller_verkauft": true,
-    "kaeufer": 717,
-    "mint": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump",
-    "name": "Mr Void",
-    "sol": 84.6297711189998,
-    "spaet": false,
-    "symbol": "VOID",
-    "t": 1797149425.976515
-   },
    {
     "dauer": 320.64312839508057,
     "ersteller_verkauft": true,
@@ -1112,6 +1064,28 @@
     "spaet": false,
     "symbol": "MEGASNOW",
     "t": 1797152628.8840888
+   },
+   {
+    "dauer": 322.2124836444855,
+    "ersteller_verkauft": true,
+    "kaeufer": 527,
+    "mint": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump",
+    "name": "ウニちゃん",
+    "sol": 85.00536077299985,
+    "spaet": false,
+    "symbol": "Uni",
+    "t": 1797152768.3774242
+   },
+   {
+    "dauer": 471.0556812286377,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "3VsZRTEemrFGsapyNwj2HfqZpi5Hpd2K4reU8as5pump",
+    "name": "CHILLFROG",
+    "sol": 0.09194318899999997,
+    "spaet": false,
+    "symbol": "frogo ",
+    "t": 1797153002.0426383
    }
   ],
   "uebersicht": 1797151837.8143427
