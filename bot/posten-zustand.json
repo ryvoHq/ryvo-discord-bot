@@ -873,11 +873,11 @@
  ],
  "indizes_tag": "2026-12-13",
  "krypto_tag": "2026-12-13",
- "lab_log_tag": "2026-12-12",
+ "lab_log_tag": "2026-12-13",
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5549,
+ "laeufe": 5550,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,17 +886,6 @@
    1797205161.977439
   ],
   "stunde": [
-   {
-    "dauer": 56.12414765357971,
-    "ersteller_verkauft": false,
-    "kaeufer": 222,
-    "mint": "3wi8uNPdm3pBHSdXGXjvttFUe6DutuW1kpPxb5cRpump",
-    "name": "Haruto",
-    "sol": 78.05157608799988,
-    "spaet": false,
-    "symbol": "ハルト",
-    "t": 1797202028.2482326
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1152,6 +1141,33 @@
     "spaet": false,
     "symbol": "tentacion",
     "t": 1797205416.0301085
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+    "name": "AgenC SI-01",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI-01",
+    "t": 1797205599.219803
+   },
+   {
+    "dauer": 0.0005919933319091797,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump",
+    "name": "Xtra Massive Ass Season",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1797205621.830574
+   },
+   {
+    "mint": "wnLGkymBNPAM9WLfw1nqDL1nFrUoK5pNqo6ZGaBpump",
+    "spaet": true,
+    "t": 1797205778.3246586
    }
   ],
   "uebersicht": 1797204562.399528
