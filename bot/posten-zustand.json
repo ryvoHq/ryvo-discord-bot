@@ -872,59 +872,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5290,
+ "laeufe": 5291,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797131429.0741062,
    1797132030.0423417,
-   1797133867.829259
+   1797133867.829259,
+   1797134167.3928442
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
-    "name": "Bitcoin Penguin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BITPENGU",
-    "t": 1797130273.273671
-   },
-   {
-    "dauer": 130.93530464172363,
-    "ersteller_verkauft": false,
-    "kaeufer": 161,
-    "mint": "3aLWrjYbG6cpN2HCQEhvd9SYytDBXbS5caL63rcKpump",
-    "name": "Take the Ł",
-    "sol": 84.79784150600007,
-    "spaet": false,
-    "symbol": "Ł",
-    "t": 1797130445.6112175
-   },
-   {
-    "dauer": 43.893280267715454,
-    "ersteller_verkauft": true,
-    "kaeufer": 264,
-    "mint": "75vbgdcEoevu2Zd9CAAk5RLGMP5FxfD2qBxnJN15pump",
-    "name": "kestrin",
-    "sol": 84.26429964300004,
-    "spaet": false,
-    "symbol": "kestrin",
-    "t": 1797130486.4314473
-   },
-   {
-    "dauer": 156.61669206619263,
-    "ersteller_verkauft": false,
-    "kaeufer": 52,
-    "mint": "E6jCTKBdZjxEfAWXEKtXqauHVyciJDsNMT7kTjPepump",
-    "name": "Fatcoin",
-    "sol": 0.625592361,
-    "spaet": false,
-    "symbol": "Fatcoin",
-    "t": 1797130492.1884024
-   },
    {
     "mint": "7EEKfx1gQh1B48uJ35EyhqsetpuU8eTe6NY3fkExpump",
     "spaet": true,
@@ -1174,6 +1131,50 @@
     "spaet": false,
     "symbol": "SolaD",
     "t": 1797133720.3306468
+   },
+   {
+    "dauer": 64.79779934883118,
+    "ersteller_verkauft": true,
+    "kaeufer": 121,
+    "mint": "4iQ2sKz8gewb4rMwjb2rJxU15BxndjxkzV3HRowupump",
+    "name": "World Series of Poker",
+    "sol": 75.24533772200003,
+    "spaet": false,
+    "symbol": "WSOP",
+    "t": 1797133942.5179253
+   },
+   {
+    "dauer": 895.0440039634705,
+    "ersteller_verkauft": true,
+    "kaeufer": 184,
+    "mint": "3S7L4oHAdLSVUCzYhNozjSYtbjmdYCHuA9YEvLYQpump",
+    "name": "Falcon 9 Reusable",
+    "sol": 85.005230144,
+    "spaet": false,
+    "symbol": "FALCON9",
+    "t": 1797133987.6797705
+   },
+   {
+    "dauer": 50.90482211112976,
+    "ersteller_verkauft": false,
+    "kaeufer": 56,
+    "mint": "9Gp5q9ffbC9hRBaX2k6hW8a6fEVgEdCMV1QAYv9Xpump",
+    "name": "Anthropic | Official Team",
+    "sol": 84.93831333700001,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797134031.5210981
+   },
+   {
+    "dauer": 775.9220628738403,
+    "ersteller_verkauft": false,
+    "kaeufer": 722,
+    "mint": "FpoJhR89FFLCsN97cEhFiCjVm75syARbRAXPABEypump",
+    "name": "dorse",
+    "sol": 84.13065466999971,
+    "spaet": false,
+    "symbol": "dorse",
+    "t": 1797134119.4850564
    }
   ],
   "uebersicht": 1797132030.0423417
