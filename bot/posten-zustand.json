@@ -877,56 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5445,
+ "laeufe": 5446,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797173740.8438087,
    1797174640.6812086,
-   1797176480.4111826
+   1797176480.4111826,
+   1797177080.0867264
   ],
   "stunde": [
-   {
-    "mint": "71mLKxhZaM5cRPLrf2opuYgTYhAEbjfPwjcv3m3Epump",
-    "spaet": true,
-    "t": 1797173237.1688933
-   },
-   {
-    "mint": "8PAx2rciGnaTr6V3nk2N7GHsGbxaXSQaUrVmGPQmpump",
-    "spaet": true,
-    "t": 1797173305.960389
-   },
-   {
-    "mint": "NmfVxsTyqUtWYQxpG93cESf6fUtZgpM87d8baddpump",
-    "spaet": true,
-    "t": 1797173366.9106207
-   },
-   {
-    "dauer": 366.42882919311523,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "EzwUedHWYz2s6QgdrFfzN77sUNQLEteWGPomZTR6pump",
-    "name": "ULTRAPAID",
-    "sol": 0.06545325699999989,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797173390.8542495
-   },
-   {
-    "mint": "6Uep4JZ8Zdh3RaCMM9yoindA5i6yX1iQYRPPptzbpump",
-    "spaet": true,
-    "t": 1797173399.7280602
-   },
-   {
-    "mint": "9qAmiqHu1b3j1tyvrjgapaNUBdsADnGc1qsh1ss7pump",
-    "spaet": true,
-    "t": 1797173442.3859546
-   },
-   {
-    "mint": "ENX3AFb713L2rdQ1oySxWPmMbsB4wPNzFgHajG2Tpump",
-    "spaet": true,
-    "t": 1797173476.1139824
-   },
    {
     "dauer": 72.18972444534302,
     "ersteller_verkauft": false,
@@ -1261,6 +1221,44 @@
     "spaet": false,
     "symbol": "TWO",
     "t": 1797176718.0144706
+   },
+   {
+    "dauer": 175.97043633460999,
+    "ersteller_verkauft": true,
+    "kaeufer": 587,
+    "mint": "2yYaeR2wnR81LP3TuC5VVug1WDTqAZY1pK5YrNRmpump",
+    "name": "Bill Gates⁠",
+    "sol": 84.97803107599975,
+    "spaet": false,
+    "symbol": "GATES",
+    "t": 1797176869.360227
+   },
+   {
+    "dauer": 910.7171983718872,
+    "ersteller_verkauft": true,
+    "kaeufer": 697,
+    "mint": "eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump",
+    "name": "Norovirus",
+    "sol": 90.70411503900011,
+    "spaet": false,
+    "symbol": "NoV",
+    "t": 1797176903.8562348
+   },
+   {
+    "mint": "DcXV3P93qjyy3qMExtbnSWZncnf9VHBfP9bmNZfepump",
+    "spaet": true,
+    "t": 1797176999.9459496
+   },
+   {
+    "dauer": 362.82894587516785,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "CRTwU8S6kUpU1C623TP1Z23GWnzKJLb345eePJV2pump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 0.024942982999999946,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1797177040.2797315
    }
   ],
   "uebersicht": 1797174040.7291756
