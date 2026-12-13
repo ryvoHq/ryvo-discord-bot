@@ -870,7 +870,7 @@
  "lab_scan": "2026-12-12",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5239,
+ "laeufe": 5240,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,28 +880,6 @@
    1797119480.3238983
   ],
   "stunde": [
-   {
-    "dauer": 76.1514675617218,
-    "ersteller_verkauft": false,
-    "kaeufer": 335,
-    "mint": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
-    "name": "Nigga We're Back",
-    "sol": 83.29424523599984,
-    "spaet": false,
-    "symbol": "NWB",
-    "t": 1797116290.9847212
-   },
-   {
-    "dauer": 266.32984471321106,
-    "ersteller_verkauft": true,
-    "kaeufer": 598,
-    "mint": "9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump",
-    "name": "Take the Ł",
-    "sol": 84.80138212499995,
-    "spaet": false,
-    "symbol": "Ł",
-    "t": 1797116312.5413098
-   },
    {
     "dauer": 183.67271828651428,
     "ersteller_verkauft": true,
@@ -1244,6 +1222,33 @@
     "spaet": false,
     "symbol": "ads",
     "t": 1797119740.6861522
+   },
+   {
+    "dauer": 405.28013944625854,
+    "ersteller_verkauft": true,
+    "kaeufer": 140,
+    "mint": "8BCAE42Qs5YDaTbbbTdmMU3dDtfSvGZakw8RtzCgGfZ1",
+    "name": "Quantum Panic",
+    "sol": 85.00535944000006,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797119831.2925284
+   },
+   {
+    "dauer": 0.0004181861877441406,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+    "name": "HeartBeat Christmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BEATMAS",
+    "t": 1797119882.2908359
+   },
+   {
+    "mint": "6gHY8eHuJTr7rtSd4sTvNanM8eu1bS2yD2qZDpYwpump",
+    "spaet": true,
+    "t": 1797119883.4296653
    }
   ],
   "uebersicht": 1797117041.01857
