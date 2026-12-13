@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5432,
+ "laeufe": 5433,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,17 +886,6 @@
    1797173140.9599829
   ],
   "stunde": [
-   {
-    "dauer": 398.96753764152527,
-    "ersteller_verkauft": true,
-    "kaeufer": 49,
-    "mint": "3EDKpmt9e9cLioZ8cXec7ku3eYFK579iNmBoQvpGpump",
-    "name": "Doomed Rocket",
-    "sol": 0.20465836100003154,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1797169797.3333473
-   },
    {
     "mint": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump",
     "spaet": true,
@@ -1126,6 +1115,37 @@
     "spaet": false,
     "symbol": "Borders",
     "t": 1797173028.478836
+   },
+   {
+    "mint": "71mLKxhZaM5cRPLrf2opuYgTYhAEbjfPwjcv3m3Epump",
+    "spaet": true,
+    "t": 1797173237.1688933
+   },
+   {
+    "mint": "8PAx2rciGnaTr6V3nk2N7GHsGbxaXSQaUrVmGPQmpump",
+    "spaet": true,
+    "t": 1797173305.960389
+   },
+   {
+    "mint": "NmfVxsTyqUtWYQxpG93cESf6fUtZgpM87d8baddpump",
+    "spaet": true,
+    "t": 1797173366.9106207
+   },
+   {
+    "dauer": 366.42882919311523,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "EzwUedHWYz2s6QgdrFfzN77sUNQLEteWGPomZTR6pump",
+    "name": "ULTRAPAID",
+    "sol": 0.06545325699999989,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797173390.8542495
+   },
+   {
+    "mint": "6Uep4JZ8Zdh3RaCMM9yoindA5i6yX1iQYRPPptzbpump",
+    "spaet": true,
+    "t": 1797173399.7280602
    }
   ],
   "uebersicht": 1797170396.4679391
