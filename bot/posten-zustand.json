@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5304,
+ "laeufe": 5305,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,44 +881,6 @@
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ntqmV4Xrm9YyjKcyu3ZWbynuanaEcCmYh97r2rapump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797134235.405363
-   },
-   {
-    "dauer": 52.79251790046692,
-    "ersteller_verkauft": true,
-    "kaeufer": 214,
-    "mint": "7r1S3VmyWhN94NniiP4W8pKcyQtoB2jk5AhHevD4pump",
-    "name": "Gaia DR4 6840450861648293504",
-    "sol": 90.86570204800002,
-    "spaet": false,
-    "symbol": "GAIA",
-    "t": 1797134245.5037854
-   },
-   {
-    "mint": "3rkFjDhh3eGDKSpmtw651fNYzUcBtA1datYvSzFkpump",
-    "spaet": true,
-    "t": 1797134351.204079
-   },
-   {
-    "dauer": 92.63105893135071,
-    "ersteller_verkauft": true,
-    "kaeufer": 296,
-    "mint": "Fno4jEzRc8sLFVXdnJkvmHcnQWcP2fi74JqP1PVwXvHP",
-    "name": "Gaia DR4 6840450861648293504",
-    "sol": 82.93964668699998,
-    "spaet": false,
-    "symbol": "GAIA",
-    "t": 1797134410.8873754
-   },
    {
     "dauer": 236.26238489151,
     "ersteller_verkauft": true,
@@ -1152,6 +1114,50 @@
     "spaet": false,
     "symbol": "ZK256",
     "t": 1797137702.9335651
+   },
+   {
+    "dauer": 119.48432278633118,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8bd9HRhCf6aGQuULMzvx16DnYUX2ZmrgJwwQvqtebuU5",
+    "name": "Tiny Time",
+    "sol": 0.24838879199999989,
+    "spaet": false,
+    "symbol": "TIME",
+    "t": 1797137864.9930704
+   },
+   {
+    "dauer": 126.68340945243835,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "HBKs6rPdGaLXiyFcbkyUPn4wdderM33PPf8Kekq6Hadp",
+    "name": "Oldest",
+    "sol": 0.13226391000000026,
+    "spaet": false,
+    "symbol": "OLDEST",
+    "t": 1797137930.7823217
+   },
+   {
+    "dauer": 166.3786118030548,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "DfhyeXHLY6yvXLmFLLsBwb5SBw324cYdKvfv9SJUpump",
+    "name": "Starknet",
+    "sol": 85.00535926300006,
+    "spaet": false,
+    "symbol": "Starknet",
+    "t": 1797138004.4446156
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "tTWMakdAY8KmfhShnowM6wps4UQgJsPuvV5tXEXpump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797138082.6758554
    }
   ],
   "uebersicht": 1797136310.0086734
@@ -1211,13 +1217,13 @@
    "zeit": 1797062621.6149101
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797004800000,
-   "zeit": 1797008686.322904
+   "t": 1797134400000,
+   "zeit": 1797138108.4201303
   }
  },
  "status_nachricht": "1575110333385801839",
  "swing_tag": "2026-12-12",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-12"
+ "thread_tag": "2026-12-13"
 }
