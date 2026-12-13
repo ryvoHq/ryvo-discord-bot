@@ -877,35 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5431,
+ "laeufe": 5432,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797170996.9627905,
-   1797171896.5254545
+   1797171896.5254545,
+   1797173140.9599829
   ],
   "stunde": [
-   {
-    "mint": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump",
-    "spaet": true,
-    "t": 1797169338.2959096
-   },
-   {
-    "dauer": 165.924578666687,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "6ysTHmj95oe1uRYV3phgtZwKwDfqVcGRVXspKBnepump",
-    "name": "Zionistic PILL",
-    "sol": 0.08825458799999994,
-    "spaet": false,
-    "symbol": "PILL",
-    "t": 1797169399.3738868
-   },
-   {
-    "mint": "EX9WEJkuKetuwbVjQVmCRJKZU3pPsnLC8FQsef6mpump",
-    "spaet": true,
-    "t": 1797169436.434901
-   },
    {
     "dauer": 398.96753764152527,
     "ersteller_verkauft": true,
@@ -1119,6 +1099,33 @@
     "spaet": false,
     "symbol": "cap",
     "t": 1797172800.9412892
+   },
+   {
+    "mint": "9oTrpGqfjFjecEDnSUTZ1RdqZWMi1dmMiEUQFDnGpump",
+    "spaet": true,
+    "t": 1797172863.4044573
+   },
+   {
+    "dauer": 179.97972631454468,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "62H4eNRyb8GEcCAyt6qX4uMaap4N7rtXE1ru4Nd1pump",
+    "name": "speedrun",
+    "sol": 0.39202170999999997,
+    "spaet": false,
+    "symbol": "speedrun",
+    "t": 1797172907.5050402
+   },
+   {
+    "dauer": 745.8457605838776,
+    "ersteller_verkauft": false,
+    "kaeufer": 538,
+    "mint": "F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump",
+    "name": "Borders",
+    "sol": 84.35926649099969,
+    "spaet": false,
+    "symbol": "Borders",
+    "t": 1797173028.478836
    }
   ],
   "uebersicht": 1797170396.4679391
