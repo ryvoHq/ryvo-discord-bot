@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5309,
+ "laeufe": 5310,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,16 +880,6 @@
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "mint": "4SLq52vfzHzA4hg43VpwmHcEvwrXN9BHptzZGvkkpump",
-    "spaet": true,
-    "t": 1797135517.6067107
-   },
-   {
-    "mint": "2mSmZZ63WDaHNguxHXnEghT1TqbmMbiYjz6jvfrRpump",
-    "spaet": true,
-    "t": 1797135534.5867975
-   },
    {
     "dauer": 344.5654866695404,
     "ersteller_verkauft": true,
@@ -1107,6 +1097,22 @@
     "spaet": false,
     "symbol": "FAT",
     "t": 1797138975.6483886
+   },
+   {
+    "mint": "4zfehcQaV3DY31Sj8gRkvoyr56ZG61J1FyQQJcWfpump",
+    "spaet": true,
+    "t": 1797139076.5397258
+   },
+   {
+    "dauer": 103.0491693019867,
+    "ersteller_verkauft": true,
+    "kaeufer": 490,
+    "mint": "2GGnmKqPqMxqLfiaex9PGDQem6Nf4GddAti5nyC6pump",
+    "name": "SpaceCat",
+    "sol": 80.21617635199999,
+    "spaet": false,
+    "symbol": "SC",
+    "t": 1797139333.097151
    }
   ],
   "uebersicht": 1797136310.0086734
