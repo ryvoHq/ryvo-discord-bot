@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5351,
+ "laeufe": 5352,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,28 +881,6 @@
    1797150285.4594138
   ],
   "stunde": [
-   {
-    "dauer": 102.67377829551697,
-    "ersteller_verkauft": false,
-    "kaeufer": 111,
-    "mint": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
-    "name": "Heart Pulse",
-    "sol": 85.00535916799998,
-    "spaet": false,
-    "symbol": "PULSE",
-    "t": 1797147207.098477
-   },
-   {
-    "dauer": 368.7129158973694,
-    "ersteller_verkauft": false,
-    "kaeufer": 156,
-    "mint": "7sY4TnaLhEyArDJCNTyNTvuFcn3RJAqkdSYJsm2kpump",
-    "name": "Ondo Finance",
-    "sol": 85.00535952099999,
-    "spaet": false,
-    "symbol": "Ondo",
-    "t": 1797147227.7784777
-   },
    {
     "dauer": 204.28048038482666,
     "ersteller_verkauft": true,
@@ -1202,6 +1180,21 @@
     "spaet": false,
     "symbol": "groyper",
     "t": 1797150541.2896066
+   },
+   {
+    "mint": "AyhsSx5Smu9ELaXtzemWe7exAWBwXubX84CPf2dYpump",
+    "spaet": true,
+    "t": 1797150692.9354017
+   },
+   {
+    "mint": "seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump",
+    "spaet": true,
+    "t": 1797150745.7219315
+   },
+   {
+    "mint": "7MfGLGE911smh6bo1CYDpTgoi1FtkvUr3bVU8ywSpump",
+    "spaet": true,
+    "t": 1797150745.7234652
    }
   ],
   "uebersicht": 1797147243.8162415
