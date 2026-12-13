@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5455,
+ "laeufe": 5456,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,32 +886,6 @@
    1797177380.057497
   ],
   "stunde": [
-   {
-    "mint": "25m18Zvzk7yKpf7unWZUjTykSqLWLW2Hu6SLD7LktxYg",
-    "spaet": true,
-    "t": 1797175923.7476196
-   },
-   {
-    "mint": "J8BhMr5kWTMgiSKU7B95Hm9NPYHShHF7sMaq54i7hANx",
-    "spaet": true,
-    "t": 1797176006.8498497
-   },
-   {
-    "dauer": 148.1596179008484,
-    "ersteller_verkauft": false,
-    "kaeufer": 468,
-    "mint": "88EV2xQKT2KxeXrjancFCSvK9vS2JnMypdXNvvy2pump",
-    "name": "Roblox Corporation",
-    "sol": 82.06723372999988,
-    "spaet": false,
-    "symbol": "RBLX",
-    "t": 1797176019.0607274
-   },
-   {
-    "mint": "9X3DR7dsDtXPLNKbEe7w5iebYQsyYsGGJaFNUWnhpump",
-    "spaet": true,
-    "t": 1797176049.2228575
-   },
    {
     "mint": "4pVFoM7b23cbFp4yDFV4nu1JuDdzTQGa1E5jYgGgpump",
     "spaet": true,
@@ -1148,6 +1122,60 @@
     "spaet": false,
     "symbol": "$NVX",
     "t": 1797179290.0676956
+   },
+   {
+    "dauer": 170.7408049106598,
+    "ersteller_verkauft": false,
+    "kaeufer": 153,
+    "mint": "7UBCq2qEbLECsGkcnnhnTVumeQAZ4pwh8EyyBjuHpump",
+    "name": "Concentric",
+    "sol": 85.65170367599988,
+    "spaet": false,
+    "symbol": "CONCENTRIC",
+    "t": 1797179620.7489657
+   },
+   {
+    "dauer": 23.29770803451538,
+    "ersteller_verkauft": true,
+    "kaeufer": 106,
+    "mint": "6YbGJKHY7HcUdUvekEi28zkZFKKH1sgKmD6fv3EoxGX8",
+    "name": "Humans",
+    "sol": 61.045260417000044,
+    "spaet": false,
+    "symbol": "Humans",
+    "t": 1797179620.9294603
+   },
+   {
+    "dauer": 5.8164403438568115,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "AhMXZkpH1mS6SifL9ttv7q69kcopXPUBormUyyKveiHN",
+    "name": "Humans.Day",
+    "sol": 22.725067686,
+    "spaet": false,
+    "symbol": "HUMANS",
+    "t": 1797179646.8587596
+   },
+   {
+    "mint": "4tGPKCkAaoEf4oDbQrhrA4Sd3UgEQUBn6wSBjwZPEzWi",
+    "spaet": true,
+    "t": 1797179689.5783637
+   },
+   {
+    "mint": "FRfeLeNhGV8LGeax92h4rbjFTuFmXaQErfutyMSFpump",
+    "spaet": true,
+    "t": 1797179709.6269114
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5XDKS83QVbvTs5Mj5SXH6ZvDpXirLaxmBcfRsY3spump",
+    "name": "Humans.Day",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HUMANS",
+    "t": 1797179717.974541
    }
   ],
   "uebersicht": 1797177679.6601956
