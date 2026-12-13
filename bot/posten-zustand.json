@@ -872,48 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5256,
+ "laeufe": 5257,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797121090.5365517,
    1797123190.0267649,
-   1797123837.7094934
+   1797123837.7094934,
+   1797124735.5272424
   ],
   "stunde": [
-   {
-    "dauer": 87.74187445640564,
-    "ersteller_verkauft": true,
-    "kaeufer": 403,
-    "mint": "H23kPzKkvf3g6T44odPNQnrt43scakB9neWG97F6pump",
-    "name": "Joe Boden",
-    "sol": 85.00535975699998,
-    "spaet": false,
-    "symbol": "BODEN",
-    "t": 1797120858.0558882
-   },
-   {
-    "dauer": 249.6364667415619,
-    "ersteller_verkauft": true,
-    "kaeufer": 382,
-    "mint": "45bVTd862rtvNd3kg8Sa8B3a6qZh9kgqwKw71VhSpump",
-    "name": "The Rage Prompter",
-    "sol": 83.359581985,
-    "spaet": false,
-    "symbol": "xQc",
-    "t": 1797121060.2144737
-   },
-   {
-    "dauer": 114.03890872001648,
-    "ersteller_verkauft": true,
-    "kaeufer": 193,
-    "mint": "5bQVRYYXHUbeTyce8npTPkhjHmaGMm75VKH8mX7cpump",
-    "name": "Biden 2028",
-    "sol": 85.00535942299996,
-    "spaet": false,
-    "symbol": "BIDEN2028",
-    "t": 1797121066.5571413
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1372,9 +1339,86 @@
     "spaet": false,
     "symbol": "UNDER",
     "t": 1797124362.1897893
+   },
+   {
+    "dauer": 149.26580834388733,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "32epHeN8Vdqsj4ekaPstdiamNNgNdasZabN8S9p7pump",
+    "name": "PUMPCat",
+    "sol": 0.42223265499999985,
+    "spaet": false,
+    "symbol": "PumpCat",
+    "t": 1797124478.7250397
+   },
+   {
+    "dauer": 152.1242868900299,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "6tF6vaymBaYPGnzuWmU5eBkTtm61GBJh7gNgJrA2pump",
+    "name": "MoonGoat",
+    "sol": 0.16831567700000016,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1797124541.2885404
+   },
+   {
+    "dauer": 55.6149799823761,
+    "ersteller_verkauft": false,
+    "kaeufer": 70,
+    "mint": "5d1fHASd3k9Q5g6gmkf1sNNUaFABpyrtnCKj2xpspump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.00535917900005,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1797124555.5293367
+   },
+   {
+    "dauer": 84.40266013145447,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "2Dd6MHiWC6PtvDEh9TkyMwivBqspTSu1kE29EWD6pump",
+    "name": "rageprompt",
+    "sol": 84.936223276,
+    "spaet": false,
+    "symbol": "RAGEPROMPT",
+    "t": 1797124581.3637974
+   },
+   {
+    "dauer": 103.53422379493713,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8CMp1bgkrMq48E3yNhBhCXPc6bczGzYTjy2BjkNupump",
+    "name": "chair",
+    "sol": 0.17061099099999993,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1797124601.55396
+   },
+   {
+    "dauer": 371.0958185195923,
+    "ersteller_verkauft": true,
+    "kaeufer": 285,
+    "mint": "Fkw3Pt63Moc8cGAPJVNJnH78Xh7dpnzhhXvMcF3Ypump",
+    "name": "The Gates Paradox",
+    "sol": 85.0053594800001,
+    "spaet": false,
+    "symbol": "DevilGates",
+    "t": 1797124649.0541139
+   },
+   {
+    "dauer": 272.3103258609772,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "DHnMGDBMCok1JcYRtg4oYVN7K1t9K73C9nrYKN3hKMZR",
+    "name": "Client",
+    "sol": 0.12575624699999977,
+    "spaet": false,
+    "symbol": "CLIENT",
+    "t": 1797124713.8091059
    }
   ],
-  "uebersicht": 1797121090.5365517
+  "uebersicht": 1797124735.5272424
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
