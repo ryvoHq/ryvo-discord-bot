@@ -877,35 +877,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5480,
+ "laeufe": 5481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797183775.6071503
+   1797183775.6071503,
+   1797186815.8878477
   ],
   "stunde": [
-   {
-    "dauer": 157.1474540233612,
-    "ersteller_verkauft": false,
-    "kaeufer": 216,
-    "mint": "Cxzppa4fQtMcGacXq7Qz7PHxV8pB46jQgqdEHrK3pump",
-    "name": "Marcat Maker",
-    "sol": 85.64217855700004,
-    "spaet": false,
-    "symbol": "MM",
-    "t": 1797183043.5152853
-   },
-   {
-    "dauer": 307.8743019104004,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "9brQ3Fj5ywhp2yHDTCJHHdGpe1uxKXW1geeAykVopump",
-    "name": "GOLDEN SHOWER",
-    "sol": 0.025614208000000083,
-    "spaet": false,
-    "symbol": "$GOLD",
-    "t": 1797183183.2683852
-   },
    {
     "dauer": 123.51863288879395,
     "ersteller_verkauft": false,
@@ -1090,6 +1069,55 @@
     "mint": "5PrbTaJ3cD2FR7MyWmQxaCC1Lun6fqWn4c85JKG6pump",
     "spaet": true,
     "t": 1797186274.475597
+   },
+   {
+    "mint": "GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump",
+    "spaet": true,
+    "t": 1797186527.9099686
+   },
+   {
+    "dauer": 1820.3752920627594,
+    "ersteller_verkauft": true,
+    "kaeufer": 311,
+    "mint": "8RgEveTJWitXzFYGDgH2AcKWmXNyAM87mLF5Mg6ZXqfP",
+    "name": "Christopher Greene",
+    "sol": 76.5336400199999,
+    "spaet": false,
+    "symbol": "GREENE",
+    "t": 1797186532.348698
+   },
+   {
+    "dauer": 153.93038392066956,
+    "ersteller_verkauft": true,
+    "kaeufer": 97,
+    "mint": "EFa5YLwke8be6EirU8BiBbrGLBRNYnExZ1GazGzwpump",
+    "name": "We Are So Back",
+    "sol": 73.72014106199995,
+    "spaet": false,
+    "symbol": "WASB",
+    "t": 1797186576.9118288
+   },
+   {
+    "dauer": 12.040222406387329,
+    "ersteller_verkauft": true,
+    "kaeufer": 115,
+    "mint": "FjaaLM3GDkvJtLb5bKjst118QRwgmkLLiPC6YCHBBYkz",
+    "name": "TOKEN",
+    "sol": 85.00535932099993,
+    "spaet": false,
+    "symbol": "TOKEN",
+    "t": 1797186749.5834067
+   },
+   {
+    "dauer": 19.40100359916687,
+    "ersteller_verkauft": true,
+    "kaeufer": 101,
+    "mint": "H1JZgQpu8SGoFP8uwNH1M8zkmrxHi8UhTbyVnUtDAhQM",
+    "name": "AI TOKEN",
+    "sol": 87.40117953399998,
+    "spaet": false,
+    "symbol": "◈",
+    "t": 1797186785.9231074
    }
   ],
   "uebersicht": 1797185614.6855426
