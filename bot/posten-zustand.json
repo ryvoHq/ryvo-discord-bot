@@ -872,30 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5310,
+ "laeufe": 5311,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797136009.913849,
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 344.5654866695404,
-    "ersteller_verkauft": true,
-    "kaeufer": 613,
-    "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-    "name": "Oldest AI Agent",
-    "sol": 86.08684332799974,
-    "spaet": false,
-    "symbol": "ZK256",
-    "t": 1797135942.894977
-   },
-   {
-    "mint": "HdWNxs3KZ5WvqhrtxzmpHVF8wSUehcW3CuAaopV5pump",
-    "spaet": true,
-    "t": 1797136040.4757292
-   },
    {
     "dauer": 254.4234881401062,
     "ersteller_verkauft": true,
@@ -1113,6 +1096,22 @@
     "spaet": false,
     "symbol": "SC",
     "t": 1797139333.097151
+   },
+   {
+    "mint": "3LpEuoNWGHMgEXhHFowUv5Z89FKkeWhM4xDshcR2pump",
+    "spaet": true,
+    "t": 1797139396.9158938
+   },
+   {
+    "dauer": 175.83998370170593,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "8JsRQXPdrWuhN8fSw3TWu1mMgw2yp93Ez3MbWytxpump",
+    "name": "Speedrun to 100 Million",
+    "sol": 0.1374382649999999,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1797139580.0532675
    }
   ],
   "uebersicht": 1797136310.0086734
