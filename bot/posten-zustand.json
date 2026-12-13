@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5435,
+ "laeufe": 5436,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,43 +887,6 @@
    1797173740.8438087
   ],
   "stunde": [
-   {
-    "dauer": 57.70576190948486,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "DgPrJ7SiEtXfzhb8M5Y8EfJRGKCa8bMtfxNBkXSzpump",
-    "name": "DON’T LOSE",
-    "sol": 6.545325119999999,
-    "spaet": false,
-    "symbol": "$dntl!",
-    "t": 1797170450.7661235
-   },
-   {
-    "dauer": 286.90600085258484,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "47USsKpvva7L36i9tsHjUHttwT7LXCy2RFM8PgEvpump",
-    "name": "GROUCH",
-    "sol": 0.11482253800000002,
-    "spaet": false,
-    "symbol": "GROUCH",
-    "t": 1797170491.200943
-   },
-   {
-    "mint": "FFySWRjT5Xnp6461MaW6CzZGCVUpf3L1q2hpDyUUpump",
-    "spaet": true,
-    "t": 1797170528.8319173
-   },
-   {
-    "mint": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
-    "spaet": true,
-    "t": 1797170543.7162158
-   },
-   {
-    "mint": "8WbV9jHxdeYNGwiBNLJGUonRekdZe9hehJ14VzZspump",
-    "spaet": true,
-    "t": 1797170600.940705
-   },
    {
     "mint": "FAurcySSC2fPdfiXQWJ2jFS1ADEMuw88BHZoVYo5pump",
     "spaet": true,
@@ -1192,6 +1155,39 @@
     "spaet": false,
     "symbol": "RAICHO",
     "t": 1797174031.5117302
+   },
+   {
+    "dauer": 176.74477243423462,
+    "ersteller_verkauft": true,
+    "kaeufer": 519,
+    "mint": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+    "name": "Trump Tariffless",
+    "sol": 84.38824062799993,
+    "spaet": false,
+    "symbol": "Tariffless",
+    "t": 1797174042.4870903
+   },
+   {
+    "dauer": 986.7963726520538,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "93WYN9vcCxeWxL5uod4wccoggkSQCtmf5UgZLuGRpump",
+    "name": "COME ON",
+    "sol": 0.17392920899999975,
+    "spaet": false,
+    "symbol": "$cmon!",
+    "t": 1797174055.8354566
+   },
+   {
+    "dauer": 0.0009524822235107422,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "CDcJV7Af4SrgvAp1GyaJYtbfJS6wHfNt8r75UCNpump",
+    "name": "Have You Tried Unplugging?",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "UNPLUGGED",
+    "t": 1797174132.8881116
    }
   ],
   "uebersicht": 1797174040.7291756
