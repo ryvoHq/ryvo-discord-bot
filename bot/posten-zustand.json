@@ -877,37 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5503,
+ "laeufe": 5504,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797190156.0814624,
    1797192051.1537716,
-   1797192650.4654088
+   1797192650.4654088,
+   1797193250.6409502
   ],
   "stunde": [
-   {
-    "dauer": 3.0039587020874023,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8LcLZApqsZTRMNpDm4WSVEU9wchcJqo35s92p65doW3s",
-    "name": "This is a meme",
-    "sol": 85.11930241700001,
-    "spaet": false,
-    "symbol": "MEME",
-    "t": 1797189505.8554592
-   },
-   {
-    "dauer": 103.04494738578796,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "CkXo7A7JXRpovZ4dpcjzJFcR7sSxtUiyiiwqRaQ7pump",
-    "name": "DOOMED PENGUIN",
-    "sol": 0.1655410550000001,
-    "spaet": false,
-    "symbol": "DOOMGUIN",
-    "t": 1797189588.857316
-   },
    {
     "dauer": 177.93474864959717,
     "ersteller_verkauft": true,
@@ -1259,6 +1238,33 @@
     "spaet": false,
     "symbol": "DOOYET",
     "t": 1797192821.8044872
+   },
+   {
+    "dauer": 2346.013566493988,
+    "ersteller_verkauft": true,
+    "kaeufer": 812,
+    "mint": "HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump",
+    "name": "Network",
+    "sol": 72.43677369999955,
+    "spaet": false,
+    "symbol": "Network",
+    "t": 1797192961.3816233
+   },
+   {
+    "dauer": 364.4462206363678,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "9Pu3aVSQgYGkwbHzcmaq4H942sw3PfPqmyHMTUvipump",
+    "name": "Hakai No Kami",
+    "sol": 0.4822898989999994,
+    "spaet": false,
+    "symbol": "Hakai",
+    "t": 1797192983.4628856
+   },
+   {
+    "mint": "Au7TtgP4zdNNtgCpmryiXTvB52Qyo1XtnERqatNRpump",
+    "spaet": true,
+    "t": 1797193000.4335244
    }
   ],
   "uebersicht": 1797192950.5451663
