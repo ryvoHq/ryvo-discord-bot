@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5457,
+ "laeufe": 5458,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,44 +886,6 @@
    1797180115.6544836
   ],
   "stunde": [
-   {
-    "dauer": 223.42334580421448,
-    "ersteller_verkauft": true,
-    "kaeufer": 208,
-    "mint": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
-    "name": "Norovirus",
-    "sol": 85.00422404199998,
-    "spaet": false,
-    "symbol": "Norovirus",
-    "t": 1797176601.1528573
-   },
-   {
-    "mint": "6MduNzmBCkco3VV22wcEkbR1ecxaf1PceaYXTSLTpump",
-    "spaet": true,
-    "t": 1797176649.5645099
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vjHRVWW2EebqiQDV3RzL5R7QcWyxqzqAMFpBiespump",
-    "name": "MARVEL ENTERTAINMENT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797176702.7262692
-   },
-   {
-    "dauer": 57.406848430633545,
-    "ersteller_verkauft": false,
-    "kaeufer": 70,
-    "mint": "ASP97WxYZyhYGZue1YaZ3v2fcnGNu9h6G2pHPnsXpump",
-    "name": "TwoStrangers",
-    "sol": 85.02920662200005,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797176718.0144706
-   },
    {
     "dauer": 175.97043633460999,
     "ersteller_verkauft": true,
@@ -1170,6 +1132,22 @@
     "mint": "6aPGvZbZtCt5UbeiFG4LCQ2Hdu641njTro9TFpSppump",
     "spaet": true,
     "t": 1797180106.6059
+   },
+   {
+    "dauer": 252.2605640888214,
+    "ersteller_verkauft": true,
+    "kaeufer": 124,
+    "mint": "HcjSvAqqAuS9kNFMZdjKNrzUfi1B4P4ZWsi2WqSJpump",
+    "name": "The Humans",
+    "sol": 85.00535940400003,
+    "spaet": false,
+    "symbol": "HUMANS",
+    "t": 1797180180.9722636
+   },
+   {
+    "mint": "rSsEyEus7suTxwTkTdZr9EKrDj55GyR86QMyq81pump",
+    "spaet": true,
+    "t": 1797180381.0267034
    }
   ],
   "uebersicht": 1797177679.6601956
