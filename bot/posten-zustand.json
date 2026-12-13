@@ -877,35 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5492,
+ "laeufe": 5493,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797186815.8878477,
-   1797188655.847333
+   1797188655.847333,
+   1797190156.0814624
   ],
   "stunde": [
-   {
-    "mint": "5PrbTaJ3cD2FR7MyWmQxaCC1Lun6fqWn4c85JKG6pump",
-    "spaet": true,
-    "t": 1797186274.475597
-   },
-   {
-    "mint": "GKfQYJPCF4a51QzHsvtBsyjisYtMRYQAbVvR9bnYpump",
-    "spaet": true,
-    "t": 1797186527.9099686
-   },
-   {
-    "dauer": 1820.3752920627594,
-    "ersteller_verkauft": true,
-    "kaeufer": 311,
-    "mint": "8RgEveTJWitXzFYGDgH2AcKWmXNyAM87mLF5Mg6ZXqfP",
-    "name": "Christopher Greene",
-    "sol": 76.5336400199999,
-    "spaet": false,
-    "symbol": "GREENE",
-    "t": 1797186532.348698
-   },
    {
     "dauer": 153.93038392066956,
     "ersteller_verkauft": true,
@@ -1196,6 +1176,39 @@
     "spaet": false,
     "symbol": "ssrb",
     "t": 1797189739.9965298
+   },
+   {
+    "dauer": 94.15631580352783,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "5NKXov3DB4eMjXxhYZJ3tuS3J4mD2CpEF8yiLzgepump",
+    "name": "Forrest Pump",
+    "sol": 0.2896345670000001,
+    "spaet": false,
+    "symbol": "4est",
+    "t": 1797189984.8881445
+   },
+   {
+    "dauer": 23.356757164001465,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "4CGERpriwau4aq2zTkZbixJtnmRkpQqLUdAu21AVpump",
+    "name": "The Toad Cat",
+    "sol": 29.75006702699999,
+    "spaet": false,
+    "symbol": "TCAT",
+    "t": 1797190046.7521942
+   },
+   {
+    "dauer": 301.5493628978729,
+    "ersteller_verkauft": true,
+    "kaeufer": 663,
+    "mint": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+    "name": "Zerocoin",
+    "sol": 85.00536070399991,
+    "spaet": false,
+    "symbol": "ZERO",
+    "t": 1797190151.5540912
    }
   ],
   "uebersicht": 1797189255.7599025
