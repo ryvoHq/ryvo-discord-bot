@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5490,
+ "laeufe": 5491,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1169,6 +1169,33 @@
     "spaet": false,
     "symbol": "ORDILINK",
     "t": 1797189112.1096194
+   },
+   {
+    "mint": "5K9JwvAUv3XkE15czbfbmeCPnZ6uhXmpK7QETrDpump",
+    "spaet": true,
+    "t": 1797189278.807122
+   },
+   {
+    "dauer": 277.8586344718933,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "66vEuuJovC8CSYVWEDwJ9rU2u3uHrJj8dzkGd9sQpump",
+    "name": "X",
+    "sol": -0.10869181200000093,
+    "spaet": false,
+    "symbol": "X",
+    "t": 1797189282.0398436
+   },
+   {
+    "dauer": 3.0039587020874023,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8LcLZApqsZTRMNpDm4WSVEU9wchcJqo35s92p65doW3s",
+    "name": "This is a meme",
+    "sol": 85.11930241700001,
+    "spaet": false,
+    "symbol": "MEME",
+    "t": 1797189505.8554592
    }
   ],
   "uebersicht": 1797189255.7599025
