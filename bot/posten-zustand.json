@@ -872,16 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5393,
+ "laeufe": 5394,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "bYeYAC4kAtaM83gQ4WRThVTc4z2L62sHGA1GiBGpump",
-    "spaet": true,
-    "t": 1797158988.2224295
-   },
    {
     "dauer": 72.9707248210907,
     "ersteller_verkauft": true,
@@ -1167,9 +1162,36 @@
     "mint": "3EjkXRVdvrkJ8TXnD2dB4xKLnsGBigErncxmhGynpump",
     "spaet": true,
     "t": 1797162385.0074282
+   },
+   {
+    "dauer": 115.24827766418457,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "GvpAa3gQveq6TPXUy7Zb839KqR3dxeGq1GiqtvDfpump",
+    "name": "LUCKY99",
+    "sol": 0.34355266399999973,
+    "spaet": false,
+    "symbol": "LUCKY99",
+    "t": 1797162497.5490618
+   },
+   {
+    "mint": "2pNp9CGFCUY4sh9z2suW39tkTK3n6bjdcxR7aPZWpump",
+    "spaet": true,
+    "t": 1797162513.6472125
+   },
+   {
+    "dauer": 72.03274369239807,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "3sAaZf9BFQy8suxB3MaLPXs4UqCWHi7mW35BiRp5pump",
+    "name": "wind",
+    "sol": 1.6407235379999996,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797162707.2474666
    }
   ],
-  "uebersicht": 1797159129.7389386
+  "uebersicht": 1797162776.9326684
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
