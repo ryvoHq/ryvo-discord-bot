@@ -877,21 +877,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5536,
+ "laeufe": 5537,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "J2yreG96TcRhdSZ9kBxSh6otAo72HnBMgZPmU9aUpump",
-    "spaet": true,
-    "t": 1797198579.0805917
-   },
-   {
-    "mint": "4ekUfGF3VcZccoZwu8xdTkSsXd1t91v97xAHqw8Tpump",
-    "spaet": true,
-    "t": 1797198652.168834
-   },
    {
     "mint": "5KKHgpN6FMmDDXZn6aNrYm8qmda1Bot6XnSynKkhpump",
     "spaet": true,
@@ -1150,6 +1140,17 @@
     "spaet": false,
     "symbol": "ハルト",
     "t": 1797202028.2482326
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+    "name": "Quantum Satoshi",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QSATOSHI",
+    "t": 1797202345.853075
    }
   ],
   "uebersicht": 1797200898.8040686
