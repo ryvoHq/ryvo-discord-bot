@@ -872,25 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5280,
+ "laeufe": 5281,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797128976.0991285,
-   1797129276.6800997
+   1797129276.6800997,
+   1797131429.0741062
   ],
   "stunde": [
-   {
-    "dauer": 31.082345008850098,
-    "ersteller_verkauft": true,
-    "kaeufer": 320,
-    "mint": "2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump",
-    "name": "Imaginary Retirement Account",
-    "sol": 85.00535983499995,
-    "spaet": false,
-    "symbol": "IRA",
-    "t": 1797127704.9735348
-   },
    {
     "dauer": 49.40616750717163,
     "ersteller_verkauft": false,
@@ -1341,6 +1331,33 @@
     "spaet": false,
     "symbol": "GBEANCAT",
     "t": 1797130936.7798176
+   },
+   {
+    "dauer": 855.0015432834625,
+    "ersteller_verkauft": true,
+    "kaeufer": 575,
+    "mint": "2FsdA4634pKRv4b3NVwe6mmPYQGyPawmX4vBQB2upump",
+    "name": "HEARTBURN",
+    "sol": 92.22377845599982,
+    "spaet": false,
+    "symbol": "HEARTBURN",
+    "t": 1797131291.3599296
+   },
+   {
+    "mint": "BWWouTAUcwM352VVXtnuEGHvLVDWGitQhRiVDqFWpump",
+    "spaet": true,
+    "t": 1797131330.6078815
+   },
+   {
+    "dauer": 779.3242590427399,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7FzX2saEBJHTb9s1NcH1uaiGSooaXFjB2ctv1K5Apump",
+    "name": "creepybob",
+    "sol": 0.09710768099999972,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1797131359.4872434
    }
   ],
   "uebersicht": 1797128376.2975678
