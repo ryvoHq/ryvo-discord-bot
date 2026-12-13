@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5407,
+ "laeufe": 5408,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,17 +880,6 @@
    1797165517.5574641
   ],
   "stunde": [
-   {
-    "dauer": 72.03274369239807,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "3sAaZf9BFQy8suxB3MaLPXs4UqCWHi7mW35BiRp5pump",
-    "name": "wind",
-    "sol": 1.6407235379999996,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1797162707.2474666
-   },
    {
     "mint": "7iKNn54UBfrvuLMCg42wimGn1fVrNocjXb4WuMoWpump",
     "spaet": true,
@@ -1097,6 +1086,22 @@
     "spaet": false,
     "symbol": "ONLYUP",
     "t": 1797165603.5458121
+   },
+   {
+    "mint": "DaLuoWLStU1wF4fjpi1KDpu1bJyRwkC2R8XVgByJpump",
+    "spaet": true,
+    "t": 1797166163.5200007
+   },
+   {
+    "dauer": 223.2310631275177,
+    "ersteller_verkauft": true,
+    "kaeufer": 141,
+    "mint": "3LFuiQtCBaoPWcLm7kGogPzU6PDbQeZpunPQ154Zpump",
+    "name": "Trump Accounts",
+    "sol": 85.491649712,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1797166338.1884196
    }
   ],
   "uebersicht": 1797162776.9326684
