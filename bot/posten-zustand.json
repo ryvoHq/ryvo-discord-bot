@@ -877,53 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5458,
+ "laeufe": 5459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797177080.0867264,
    1797177380.057497,
-   1797180115.6544836
+   1797180115.6544836,
+   1797180715.9517436,
+   1797180715.9517436
   ],
   "stunde": [
-   {
-    "dauer": 175.97043633460999,
-    "ersteller_verkauft": true,
-    "kaeufer": 587,
-    "mint": "2yYaeR2wnR81LP3TuC5VVug1WDTqAZY1pK5YrNRmpump",
-    "name": "Bill Gates⁠",
-    "sol": 84.97803107599975,
-    "spaet": false,
-    "symbol": "GATES",
-    "t": 1797176869.360227
-   },
-   {
-    "dauer": 910.7171983718872,
-    "ersteller_verkauft": true,
-    "kaeufer": 697,
-    "mint": "eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump",
-    "name": "Norovirus",
-    "sol": 90.70411503900011,
-    "spaet": false,
-    "symbol": "NoV",
-    "t": 1797176903.8562348
-   },
-   {
-    "mint": "DcXV3P93qjyy3qMExtbnSWZncnf9VHBfP9bmNZfepump",
-    "spaet": true,
-    "t": 1797176999.9459496
-   },
-   {
-    "dauer": 362.82894587516785,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "CRTwU8S6kUpU1C623TP1Z23GWnzKJLb345eePJV2pump",
-    "name": "🍌 BANANA WIZARD",
-    "sol": 0.024942982999999946,
-    "spaet": false,
-    "symbol": "$BWIZ",
-    "t": 1797177040.2797315
-   },
    {
     "dauer": 2.6795814037323,
     "ersteller_verkauft": false,
@@ -1148,6 +1111,66 @@
     "mint": "rSsEyEus7suTxwTkTdZr9EKrDj55GyR86QMyq81pump",
     "spaet": true,
     "t": 1797180381.0267034
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AEXvRWTnkMBpKem4kxaH1nWdVbTrX69nBfrBtMw7pump",
+    "name": "BCX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BCX",
+    "t": 1797180415.8087726
+   },
+   {
+    "dauer": 352.6599130630493,
+    "ersteller_verkauft": true,
+    "kaeufer": 452,
+    "mint": "Cs7Bra981mqWnCJ791KpP4u7WjJx7gjs4ahMzfdSpump",
+    "name": "Metanoia",
+    "sol": 84.66239326699983,
+    "spaet": false,
+    "symbol": "METANOIA",
+    "t": 1797180546.7918756
+   },
+   {
+    "dauer": 1371.9335598945618,
+    "ersteller_verkauft": false,
+    "kaeufer": 670,
+    "mint": "28nmdUS2PxJc9EETycPTxLw8MJ2ZTLSx543kdmo5pump",
+    "name": "馬",
+    "sol": 80.47628268399995,
+    "spaet": false,
+    "symbol": "uma",
+    "t": 1797180587.3945427
+   },
+   {
+    "mint": "2rKP2VxcHchrY2GyyaweeFmWsFZKme8Dcc6SWfHhEMe7",
+    "spaet": true,
+    "t": 1797180657.6212246
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AMW6KuTKmqX8eT8uFRRCWSYbHSJhQ2ULJV6i4mf4pump",
+    "name": "馬",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "uma",
+    "t": 1797180663.9752176
+   },
+   {
+    "dauer": 120.45766568183899,
+    "ersteller_verkauft": true,
+    "kaeufer": 485,
+    "mint": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+    "name": "Big Bitcoin Curves",
+    "sol": 74.90159382100006,
+    "spaet": false,
+    "symbol": "BBC",
+    "t": 1797180677.2202039
    }
   ],
   "uebersicht": 1797177679.6601956
