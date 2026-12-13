@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5550,
+ "laeufe": 5551,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,22 +886,6 @@
    1797205161.977439
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
-    "name": "Quantum Satoshi",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QSATOSHI",
-    "t": 1797202345.853075
-   },
-   {
-    "mint": "CQrjt6mc1zB8N7MCaybk8C7Xvj32328RRYT3MhTvpump",
-    "spaet": true,
-    "t": 1797202471.5904796
-   },
    {
     "mint": "F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump",
     "spaet": true,
@@ -1168,6 +1152,44 @@
     "mint": "wnLGkymBNPAM9WLfw1nqDL1nFrUoK5pNqo6ZGaBpump",
     "spaet": true,
     "t": 1797205778.3246586
+   },
+   {
+    "mint": "9bvUx7YLLDteeZT3JdNtKSJpRBon552KLsVbUB3epump",
+    "spaet": true,
+    "t": 1797205825.4964507
+   },
+   {
+    "dauer": 350.6911656856537,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "824hsv3rDmzSknZBjTAvYwLdHBJWaEsL5DWm1onBpump",
+    "name": "ONLYUP",
+    "sol": -1.144932442000003,
+    "spaet": false,
+    "symbol": "ONLYUP",
+    "t": 1797205925.9566958
+   },
+   {
+    "dauer": 327.11557030677795,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "7Rdj4fzQJ8Ns557hq6VnqA7rUYGha2L98Ybb8mwGpump",
+    "name": "MICROSOFT AI",
+    "sol": 0.17405598699999994,
+    "spaet": false,
+    "symbol": "MS",
+    "t": 1797205938.83211
+   },
+   {
+    "dauer": 102.88142442703247,
+    "ersteller_verkauft": true,
+    "kaeufer": 460,
+    "mint": "F8eohzfipus2QU1XagSKq5NUA2YMTwm2ioK1m2Ucpump",
+    "name": "Zerging",
+    "sol": 78.70609378299989,
+    "spaet": false,
+    "symbol": "ZERGING",
+    "t": 1797206073.3483596
    }
   ],
   "uebersicht": 1797204562.399528
