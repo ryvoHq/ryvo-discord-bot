@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5441,
+ "laeufe": 5442,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,11 +886,6 @@
    1797174640.6812086
   ],
   "stunde": [
-   {
-    "mint": "HY8uq1F1sqpZ2uFwCkmPexVkB9ebA38CXLCW8ziopump",
-    "spaet": true,
-    "t": 1797172142.658042
-   },
    {
     "mint": "451nAHyXseYjFSSfrRmrgprP15dWZdUtPaPHsSADhNuw",
     "spaet": true,
@@ -1185,6 +1180,44 @@
     "mint": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
     "spaet": true,
     "t": 1797175488.5758336
+   },
+   {
+    "dauer": 59.37283778190613,
+    "ersteller_verkauft": false,
+    "kaeufer": 77,
+    "mint": "EzTEh3RfJDLeJ2vuhRvRx6Ks1m8y7TxRzN6u6Vcmpump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00338388799993,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797175597.4272025
+   },
+   {
+    "dauer": 138.95174264907837,
+    "ersteller_verkauft": true,
+    "kaeufer": 590,
+    "mint": "AxjES3Yv3CotH5BdK1HAQZCe7uGPPyUVnFZXM2Vepump",
+    "name": "oof",
+    "sol": 84.93747661699996,
+    "spaet": false,
+    "symbol": "oof",
+    "t": 1797175643.2161446
+   },
+   {
+    "dauer": 127.60870504379272,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "d9eiFjxKNXHqLc5DvygrtYacvNh1S1Jr1Mv7dJApump",
+    "name": "NovaXCoin",
+    "sol": 0.3718420549999997,
+    "spaet": false,
+    "symbol": "$NVX",
+    "t": 1797175698.95537
+   },
+   {
+    "mint": "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump",
+    "spaet": true,
+    "t": 1797175760.3470323
    }
   ],
   "uebersicht": 1797174040.7291756
