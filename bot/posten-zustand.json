@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5288,
+ "laeufe": 5289,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,22 +880,6 @@
    1797132030.0423417
   ],
   "stunde": [
-   {
-    "dauer": 209.07181572914124,
-    "ersteller_verkauft": true,
-    "kaeufer": 181,
-    "mint": "2LrLmNB1tQkT2qRmPLgi2D5U4HjtTKZ6cS6PNnwopump",
-    "name": "GPT-6.3 Astra",
-    "sol": 85.00535931500005,
-    "spaet": false,
-    "symbol": "GPT6.3",
-    "t": 1797129891.3708565
-   },
-   {
-    "mint": "3TEwSr9cWo2CMexZZtDteJEw8NJVY72t8fGxioGupump",
-    "spaet": true,
-    "t": 1797129921.698425
-   },
    {
     "mint": "HU1BqxCVTBFBXGRU1cpQEyQNKXvdvmDMQKpXL4bdpump",
     "spaet": true,
@@ -1156,6 +1140,17 @@
     "spaet": false,
     "symbol": "QOGE",
     "t": 1797133176.6809525
+   },
+   {
+    "dauer": 107.8512601852417,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+    "name": "Heartbeat",
+    "sol": 85.62523991200001,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797133327.023524
    }
   ],
   "uebersicht": 1797132030.0423417
