@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5470,
+ "laeufe": 5471,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,33 +887,6 @@
    1797183775.6071503
   ],
   "stunde": [
-   {
-    "dauer": 252.2605640888214,
-    "ersteller_verkauft": true,
-    "kaeufer": 124,
-    "mint": "HcjSvAqqAuS9kNFMZdjKNrzUfi1B4P4ZWsi2WqSJpump",
-    "name": "The Humans",
-    "sol": 85.00535940400003,
-    "spaet": false,
-    "symbol": "HUMANS",
-    "t": 1797180180.9722636
-   },
-   {
-    "mint": "rSsEyEus7suTxwTkTdZr9EKrDj55GyR86QMyq81pump",
-    "spaet": true,
-    "t": 1797180381.0267034
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AEXvRWTnkMBpKem4kxaH1nWdVbTrX69nBfrBtMw7pump",
-    "name": "BCX",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BCX",
-    "t": 1797180415.8087726
-   },
    {
     "dauer": 352.6599130630493,
     "ersteller_verkauft": true,
@@ -1209,6 +1182,50 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797183668.8960755
+   },
+   {
+    "dauer": 135.25428891181946,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "DG3aXYDmDCaWKAtoF6putPughaowLyubP3H9Sbuspump",
+    "name": "goku coin",
+    "sol": 0.7479746089999999,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797183824.3524282
+   },
+   {
+    "dauer": 155.65624165534973,
+    "ersteller_verkauft": true,
+    "kaeufer": 448,
+    "mint": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+    "name": "Solana",
+    "sol": 62.089180495000036,
+    "spaet": false,
+    "symbol": "SOL",
+    "t": 1797183895.7119286
+   },
+   {
+    "dauer": 147.65292763710022,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "uvXXcECfDKMwss2XfUmzUEEmD9Y7NM1A14aYVgTpump",
+    "name": "HEEHEE",
+    "sol": -0.12805881,
+    "spaet": false,
+    "symbol": "$HEEHEE",
+    "t": 1797183992.9851823
+   },
+   {
+    "dauer": 20.452218055725098,
+    "ersteller_verkauft": false,
+    "kaeufer": 87,
+    "mint": "3Dq8yGQVkZ5HaWZJV3nHmwDAbL73eX5iAhAmBusNf7zN",
+    "name": "Hum",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HUM",
+    "t": 1797184070.9716878
    }
   ],
   "uebersicht": 1797181974.9145024
