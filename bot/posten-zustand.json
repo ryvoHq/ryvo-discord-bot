@@ -872,46 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5413,
+ "laeufe": 5414,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797165517.5574641
   ],
   "stunde": [
-   {
-    "dauer": 91.30749797821045,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "AW6HENaMt2jTqoiaPNVc9ibVSsWSgfb3T6ZyjBDBpump",
-    "name": "BearInBear",
-    "sol": 4.8531171249999945,
-    "spaet": false,
-    "symbol": "BiB",
-    "t": 1797164437.3419874
-   },
-   {
-    "dauer": 103.01203608512878,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "CpALt7ffUCgRoqn2HDsMttNBRYQMtkHyxk3smjzhpump",
-    "name": "Oldest AI Agent",
-    "sol": 84.42200931800001,
-    "spaet": false,
-    "symbol": "ZK256",
-    "t": 1797164548.079854
-   },
-   {
-    "dauer": 579.3591380119324,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "31bKzmTuryzEVLvaQN84xaZEnGcC6Zwj7yF7ZpXwpump",
-    "name": "Laura Sats",
-    "sol": 0.05842164399999982,
-    "spaet": false,
-    "symbol": "LS",
-    "t": 1797164574.3200345
-   },
    {
     "dauer": 392.2593414783478,
     "ersteller_verkauft": false,
@@ -1067,6 +1034,33 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1797167841.9951062
+   },
+   {
+    "dauer": 774.7334735393524,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "2bB2UEKhf6zSHUXioRs8PQSte7rixoDfYkps1zdXpump",
+    "name": "Buy Now",
+    "sol": 0.09281986900000128,
+    "spaet": false,
+    "symbol": "$bynw!",
+    "t": 1797167993.0068145
+   },
+   {
+    "mint": "CrvaSarEGxXQKAfX8sqRPmX6xZeCPmSLzx1YkMtbpump",
+    "spaet": true,
+    "t": 1797168031.4080396
+   },
+   {
+    "dauer": 258.79804158210754,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "7pokLuSLy5KtQvS2BjtV42xXEYkkediQpcRxwrn8pump",
+    "name": "JUMP COIN",
+    "sol": 1.7141198809999996,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1797168189.873579
    }
   ],
   "uebersicht": 1797166758.2664773
