@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5299,
+ "laeufe": 5300,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,28 +882,6 @@
    1797136009.913849
   ],
   "stunde": [
-   {
-    "dauer": 48.178539991378784,
-    "ersteller_verkauft": false,
-    "kaeufer": 53,
-    "mint": "5ho6MC2JBNUE6yVLbwhB7xDmbz57LnTKMXQQYMgkpump",
-    "name": "Starknet",
-    "sol": 85.00535914000004,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1797132715.0645604
-   },
-   {
-    "dauer": 315.3195869922638,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "6FtDrYGjbsfLfPav8By4a9QaAWyFeuNZSBrhoJMfpump",
-    "name": "The Chosen",
-    "sol": 0.243412115000002,
-    "spaet": false,
-    "symbol": "ComeSee",
-    "t": 1797132896.972637
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1186,6 +1164,28 @@
     "spaet": false,
     "symbol": "WORLD",
     "t": 1797136284.1746764
+   },
+   {
+    "dauer": 537.3762893676758,
+    "ersteller_verkauft": false,
+    "kaeufer": 127,
+    "mint": "4yAUoSkHBdJzh7agCsHP9PpTcUeieSQ6yLhcbYRKXPLj",
+    "name": "Claude | Official",
+    "sol": 82.14907794199995,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1797136386.9998071
+   },
+   {
+    "dauer": 442.8619968891144,
+    "ersteller_verkauft": true,
+    "kaeufer": 412,
+    "mint": "5coqqMnbnHQ8uKo4cEH31EvoGYYzgYVkB7pVhwkzpump",
+    "name": "ZK256 Bot",
+    "sol": 82.97120883900003,
+    "spaet": false,
+    "symbol": "ZK256",
+    "t": 1797136454.2227232
    }
   ],
   "uebersicht": 1797136310.0086734
