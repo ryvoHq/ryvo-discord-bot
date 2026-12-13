@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5260,
+ "laeufe": 5261,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,39 +882,6 @@
    1797125035.6245506
   ],
   "stunde": [
-   {
-    "dauer": 442.2922704219818,
-    "ersteller_verkauft": false,
-    "kaeufer": 130,
-    "mint": "6EoP3tgjB9NguNodfcctAwKFPG48sCdqkYvkGy6Qpump",
-    "name": "Boden",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BODEN",
-    "t": 1797122065.0195549
-   },
-   {
-    "dauer": 62.845494508743286,
-    "ersteller_verkauft": false,
-    "kaeufer": 310,
-    "mint": "G6ZV1R8CmvhY3oz38KLxckAccFtnbFMcmjNwbgJNpump",
-    "name": "crackcoin",
-    "sol": 85.00535975299985,
-    "spaet": false,
-    "symbol": "crack",
-    "t": 1797122190.1476264
-   },
-   {
-    "dauer": 400.47297716140747,
-    "ersteller_verkauft": true,
-    "kaeufer": 116,
-    "mint": "9t77JAXRmxfwN9cgC9VRBLNbDJsVAu868ekKfXrTAbRH",
-    "name": "Claude | Official",
-    "sol": 85.00535940799998,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1797122329.681362
-   },
    {
     "dauer": 287.970237493515,
     "ersteller_verkauft": true,
@@ -1324,6 +1291,22 @@
     "spaet": false,
     "symbol": "payday",
     "t": 1797125514.2784784
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump",
+    "name": "Generational Prompter",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "xQc",
+    "t": 1797125763.364942
+   },
+   {
+    "mint": "9nnm7L9GaXN5LVibGn1SpNPURftNYYv3cLCTneQypump",
+    "spaet": true,
+    "t": 1797125913.7408714
    }
   ],
   "uebersicht": 1797124735.5272424
