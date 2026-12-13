@@ -872,12 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5253,
+ "laeufe": 5254,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797121090.5365517,
-   1797123190.0267649
+   1797123190.0267649,
+   1797123837.7094934
   ],
   "stunde": [
    {
@@ -1363,6 +1364,44 @@
     "spaet": false,
     "symbol": "AU79🔥",
     "t": 1797123389.987627
+   },
+   {
+    "dauer": 271.5119113922119,
+    "ersteller_verkauft": true,
+    "kaeufer": 622,
+    "mint": "7jrKiKkbQZbuE3EumtopRT8Lpr53Raxv4vzTTMghpump",
+    "name": "koinu",
+    "sol": 82.66254696199962,
+    "spaet": false,
+    "symbol": "koinu",
+    "t": 1797123672.4444456
+   },
+   {
+    "mint": "DRkTFQZFcbdVKT9ynbKhKymT2QAE75KUYf1YiPTzpump",
+    "spaet": true,
+    "t": 1797123683.7599401
+   },
+   {
+    "dauer": 14.128462314605713,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "9WnvnoFMwcnwFaZyPQY6XWrNqPk6zUBdEUDTTdfZpump",
+    "name": "elysium bull run",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "EBR",
+    "t": 1797123779.136277
+   },
+   {
+    "dauer": 238.7966513633728,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "9qAqna4TbCnBKPmCGSWY1RPK273Ss8nxDbUpkd7Qpump",
+    "name": "PUMPY",
+    "sol": 0.04047582000000003,
+    "spaet": false,
+    "symbol": "PUMPY",
+    "t": 1797123821.0433
    }
   ],
   "uebersicht": 1797121090.5365517
@@ -1406,12 +1445,12 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1797087600000,
-   "zeit": 1797091490.5514207
+   "t": 1797120000000,
+   "zeit": 1797123834.1230981
   },
   "fvg:xyz:SP500": {
-   "t": 1796986800000,
-   "zeit": 1796990692.79819
+   "t": 1797120000000,
+   "zeit": 1797123834.1230981
   },
   "fvg:xyz:XYZ100": {
    "t": 1796986800000,
