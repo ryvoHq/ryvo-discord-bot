@@ -872,29 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5386,
+ "laeufe": 5387,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797157329.7572474
   ],
   "stunde": [
-   {
-    "dauer": 118.49912667274475,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "EkmEwsLGCmSDWKccuttKpL6rV3dd6Q61CWUxBedRpump",
-    "name": "MAGA",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MAGA",
-    "t": 1797156908.453239
-   },
-   {
-    "mint": "6NvxJxM8bcEm3JYBV8rEWdD5LRounEPMyTrwKNfrpump",
-    "spaet": true,
-    "t": 1797156963.5657127
-   },
    {
     "dauer": 330.20369029045105,
     "ersteller_verkauft": false,
@@ -1039,6 +1023,39 @@
     "spaet": false,
     "symbol": "HDG",
     "t": 1797160278.801749
+   },
+   {
+    "dauer": 42.183159589767456,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "93j1DBY9jjwscxQGgor4j866B8Z8fpaDErkcZ8eDpump",
+    "name": "HDG",
+    "sol": 0.9700481409999997,
+    "spaet": false,
+    "symbol": "HDG",
+    "t": 1797160399.727326
+   },
+   {
+    "dauer": 199.58305191993713,
+    "ersteller_verkauft": false,
+    "kaeufer": 55,
+    "mint": "jGb2rVEhdkPNrGnAj9aytJpWFLE2cpyugDn5Yiwpump",
+    "name": "Gucci Rick",
+    "sol": 0.4078280809999981,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1797160555.044566
+   },
+   {
+    "dauer": 36.12683415412903,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "AWApBNNtVpUQ6SxxemEQhmsMsnL9z94jAbj2mDHSpump",
+    "name": "SVO",
+    "sol": 14.578859698000002,
+    "spaet": false,
+    "symbol": "Z",
+    "t": 1797160557.8355646
    }
   ],
   "uebersicht": 1797159129.7389386
