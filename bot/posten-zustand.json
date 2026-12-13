@@ -872,46 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5316,
+ "laeufe": 5317,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797137809.9206538
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 457.8367795944214,
-    "ersteller_verkauft": true,
-    "kaeufer": 136,
-    "mint": "36199rj3Uy72SYghnEaQizZhJJ3FMiPwqXoXRnYx13zT",
-    "name": "Google | Official Team",
-    "sol": 84.98853608500005,
-    "spaet": false,
-    "symbol": "Gemini",
-    "t": 1797137632.5543616
-   },
-   {
-    "dauer": 168.81746363639832,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4EFrJMBCRobuWEApDgFq2bAFUCeiAgau9RLCcJsLpump",
-    "name": "wind",
-    "sol": 0.18553501500000041,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1797137683.2286513
-   },
-   {
-    "dauer": 213.999125957489,
-    "ersteller_verkauft": true,
-    "kaeufer": 296,
-    "mint": "HJND6ac6zxnUy8FzMc4hrvnkbjdzWDFaTepXrZM1pump",
-    "name": "ZK256 Bot",
-    "sol": 85.00536013199995,
-    "spaet": false,
-    "symbol": "ZK256",
-    "t": 1797137702.9335651
-   },
    {
     "dauer": 119.48432278633118,
     "ersteller_verkauft": true,
@@ -1182,6 +1147,39 @@
     "spaet": false,
     "symbol": "MetaMask",
     "t": 1797141109.87852
+   },
+   {
+    "dauer": 477.97973918914795,
+    "ersteller_verkauft": false,
+    "kaeufer": 112,
+    "mint": "n5Uh8eRnux1dtAYapYJbQ26Zp9c7G9tywKUB3StxLnC",
+    "name": "Bitcoin Panic",
+    "sol": 85.00535930000004,
+    "spaet": false,
+    "symbol": "PANIC",
+    "t": 1797141215.7940226
+   },
+   {
+    "dauer": 180.83662843704224,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "ET9zZaZ4JvoYKy29x4xJtVFNrAnarwae3QGUSWKDpump",
+    "name": "Hensonite",
+    "sol": 0.11949337599999976,
+    "spaet": false,
+    "symbol": "Hensonite",
+    "t": 1797141320.282566
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cgh2kUZwD6LVo7JQZ5VTcjsgVwszpkZtxByDCbxDpump",
+    "name": "GTFS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1797141340.8521132
    }
   ],
   "uebersicht": 1797139963.0007637
