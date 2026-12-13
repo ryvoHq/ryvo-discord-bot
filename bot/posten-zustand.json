@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5481,
+ "laeufe": 5482,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -885,50 +885,6 @@
    1797186815.8878477
   ],
   "stunde": [
-   {
-    "dauer": 123.51863288879395,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "A3d8TeMMyVmNSygcC5quP38QbyBUM7DqDL4pVnNopump",
-    "name": "Marcat Maker",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MM",
-    "t": 1797183245.5977225
-   },
-   {
-    "dauer": 213.3041296005249,
-    "ersteller_verkauft": false,
-    "kaeufer": 666,
-    "mint": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
-    "name": "Crocothy",
-    "sol": 85.13358861599977,
-    "spaet": false,
-    "symbol": "Crocothy",
-    "t": 1797183377.6914392
-   },
-   {
-    "dauer": 22.591927766799927,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8jvpZF2NQQhaNhN21y2FuERs1hH7GGyXwUmVo3ZWpump",
-    "name": "Ancient Freaking Infinite",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ANCIENTINF",
-    "t": 1797183408.7386777
-   },
-   {
-    "dauer": 1042.423372745514,
-    "ersteller_verkauft": true,
-    "kaeufer": 293,
-    "mint": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
-    "name": "Sleep Paralysis Demon",
-    "sol": 82.88473611100002,
-    "spaet": false,
-    "symbol": "SPD",
-    "t": 1797183469.167732
-   },
    {
     "dauer": 288.3734836578369,
     "ersteller_verkauft": false,
@@ -1118,6 +1074,33 @@
     "spaet": false,
     "symbol": "◈",
     "t": 1797186785.9231074
+   },
+   {
+    "mint": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump",
+    "spaet": true,
+    "t": 1797186828.5500205
+   },
+   {
+    "dauer": 41.701974630355835,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump",
+    "name": "SPX6900",
+    "sol": 85.00535909299998,
+    "spaet": false,
+    "symbol": "SPX6900",
+    "t": 1797186912.5378542
+   },
+   {
+    "dauer": 139.4327666759491,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "UcgynhveyAUY1Xs8ckYuHina9PZPNK1EbFWaJYQpump",
+    "name": "GOOP HEAD",
+    "sol": 0.007145611000000107,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1797187029.5051062
    }
   ],
   "uebersicht": 1797185614.6855426
