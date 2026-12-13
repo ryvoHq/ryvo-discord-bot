@@ -877,10 +877,12 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5423,
+ "laeufe": 5424,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797170996.9627905
+  ],
   "stunde": [
    {
     "mint": "3ZnVnaJfmN2PTdrkjoXXKx2W9TKWW2UpAarBEoo2pump",
@@ -1104,6 +1106,22 @@
     "mint": "8WbV9jHxdeYNGwiBNLJGUonRekdZe9hehJ14VzZspump",
     "spaet": true,
     "t": 1797170600.940705
+   },
+   {
+    "mint": "FAurcySSC2fPdfiXQWJ2jFS1ADEMuw88BHZoVYo5pump",
+    "spaet": true,
+    "t": 1797170935.472209
+   },
+   {
+    "dauer": 1064.621742963791,
+    "ersteller_verkauft": false,
+    "kaeufer": 905,
+    "mint": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump",
+    "name": "Nietzschean Bird",
+    "sol": 90.33771955499967,
+    "spaet": false,
+    "symbol": "BIRD",
+    "t": 1797170969.397817
    }
   ],
   "uebersicht": 1797170396.4679391
