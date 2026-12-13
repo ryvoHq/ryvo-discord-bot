@@ -867,10 +867,10 @@
  "indizes_tag": "2026-12-12",
  "krypto_tag": "2026-12-12",
  "lab_log_tag": "2026-12-12",
- "lab_scan": "2026-12-12",
+ "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5242,
+ "laeufe": 5243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -879,28 +879,6 @@
    1797119480.3238983
   ],
   "stunde": [
-   {
-    "dauer": 64.56841325759888,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "HJ3Ehfi7tWuYkZmTv9aH4jecpKkJjWdh8L3QJLSPpump",
-    "name": "EVERYONE LONG",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LONG",
-    "t": 1797116928.963658
-   },
-   {
-    "dauer": 0.0004646778106689453,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
-    "name": "December Intern",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DECINTERN",
-    "t": 1797117004.451725
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1246,6 +1224,38 @@
     "mint": "57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump",
     "spaet": true,
     "t": 1797120380.861157
+   },
+   {
+    "mint": "4tALW2CiZQ8TbgSfc7ZcfbyHsyMXgimpGvXXwwEcpump",
+    "spaet": true,
+    "t": 1797120503.074167
+   },
+   {
+    "dauer": 127.22108960151672,
+    "ersteller_verkauft": false,
+    "kaeufer": 600,
+    "mint": "Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d",
+    "name": "Cat Takeover",
+    "sol": 85.0053610009995,
+    "spaet": false,
+    "symbol": "CTO",
+    "t": 1797120508.08288
+   },
+   {
+    "mint": "J8UdCrXg2pSMrMx5ekg1S3tL8UUhkGZxxhZ5neYzpump",
+    "spaet": true,
+    "t": 1797120690.9071555
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+    "name": "Beat Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BEPE",
+    "t": 1797120699.615634
    }
   ],
   "uebersicht": 1797117041.01857
