@@ -872,30 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5289,
+ "laeufe": 5290,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797131429.0741062,
-   1797132030.0423417
+   1797132030.0423417,
+   1797133867.829259
   ],
   "stunde": [
-   {
-    "mint": "HU1BqxCVTBFBXGRU1cpQEyQNKXvdvmDMQKpXL4bdpump",
-    "spaet": true,
-    "t": 1797130020.0600553
-   },
-   {
-    "dauer": 84.06019067764282,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "8DbnwGXbykDcN89nx8G3bRR3TxWmugctVKr1vweGpump",
-    "name": "Fatcoin",
-    "sol": 6.659174377999998,
-    "spaet": false,
-    "symbol": "Fatcoin",
-    "t": 1797130182.517887
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1151,6 +1136,44 @@
     "spaet": false,
     "symbol": "BEAT",
     "t": 1797133327.023524
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AU1RYyhJFC8hnvoVDZ8bkDMeRUyjq1RhExSZPuCDpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1797133608.0304222
+   },
+   {
+    "dauer": 939.8696622848511,
+    "ersteller_verkauft": true,
+    "kaeufer": 721,
+    "mint": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+    "name": " World Callout Record",
+    "sol": 81.53047185399964,
+    "spaet": false,
+    "symbol": "WCR",
+    "t": 1797133653.531435
+   },
+   {
+    "mint": "82vEma86HCREL434B1LbARfnHkCzE5Gm12L4gkbWpump",
+    "spaet": true,
+    "t": 1797133679.4109535
+   },
+   {
+    "dauer": 175.44616270065308,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "DkQHHtAT36kGoV3GxBqiizW11pMTLkszVWQz7d7Apump",
+    "name": "SolaD",
+    "sol": 0.6076314420000002,
+    "spaet": false,
+    "symbol": "SolaD",
+    "t": 1797133720.3306468
    }
   ],
   "uebersicht": 1797132030.0423417
