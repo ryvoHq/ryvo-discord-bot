@@ -872,35 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5312,
+ "laeufe": 5313,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 537.3762893676758,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "4yAUoSkHBdJzh7agCsHP9PpTcUeieSQ6yLhcbYRKXPLj",
-    "name": "Claude | Official",
-    "sol": 82.14907794199995,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1797136386.9998071
-   },
-   {
-    "dauer": 442.8619968891144,
-    "ersteller_verkauft": true,
-    "kaeufer": 412,
-    "mint": "5coqqMnbnHQ8uKo4cEH31EvoGYYzgYVkB7pVhwkzpump",
-    "name": "ZK256 Bot",
-    "sol": 82.97120883900003,
-    "spaet": false,
-    "symbol": "ZK256",
-    "t": 1797136454.2227232
-   },
    {
     "dauer": 405.6391499042511,
     "ersteller_verkauft": false,
@@ -1139,6 +1117,49 @@
     "spaet": false,
     "symbol": "$HAVOC",
     "t": 1797139858.3352609
+   },
+   {
+    "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+    "spaet": true,
+    "t": 1797139966.4495745
+   },
+   {
+    "mint": "CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse",
+    "spaet": true,
+    "t": 1797140022.8360767
+   },
+   {
+    "dauer": 194.93111276626587,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "CjE9DiT9r9oN26LPdJQBSjHdTymteKTYAGxPkFs2pump",
+    "name": "SATINU",
+    "sol": 0.278055335,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1797140050.346694
+   },
+   {
+    "dauer": 1127.019730091095,
+    "ersteller_verkauft": false,
+    "kaeufer": 149,
+    "mint": "GHbNxUo57q3Es22rhCdqzeZnW6hSNTP7Zcc7NvTSpump",
+    "name": "MrBeast",
+    "sol": 84.66175059900004,
+    "spaet": false,
+    "symbol": "MrBeast",
+    "t": 1797140146.7500703
+   },
+   {
+    "dauer": 100.33102107048035,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "4fPfvfiJ1gG6xAtP4QhtkRGAxkXsHuvW9mSZByzbpump",
+    "name": "Feral Specter",
+    "sol": 0.108771189,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1797140240.9313142
    }
   ],
   "uebersicht": 1797139963.0007637
