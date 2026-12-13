@@ -877,57 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5499,
+ "laeufe": 5500,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797188655.847333,
-   1797190156.0814624
+   1797190156.0814624,
+   1797192051.1537716
   ],
   "stunde": [
-   {
-    "mint": "BP7zZKYzztTTdHymfo6fpYeVSHhNNhr999e87xqMpump",
-    "spaet": true,
-    "t": 1797188202.0141046
-   },
-   {
-    "mint": "FejxFX29D7jFeYWFgsvWroKn5c5fFCSyLQbmRyZkfgCg",
-    "spaet": true,
-    "t": 1797188259.2400694
-   },
-   {
-    "dauer": 307.9663083553314,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "6DGTnzMVa8P3zsyCrx6xjH85uTGyJP7JPPrnBsNNTEBQ",
-    "name": "Cosmic Crab",
-    "sol": 0.0903082999999993,
-    "spaet": false,
-    "symbol": "CRAB",
-    "t": 1797188310.596264
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HjT2mWzgiN27pK41R6vbCo6WtBXcAPEG8z1zWpippump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797188360.8428085
-   },
-   {
-    "dauer": 378.9398624897003,
-    "ersteller_verkauft": false,
-    "kaeufer": 719,
-    "mint": "9fbqzLYyXwNRtX5CjUwd8WVTRfumNfoNhm3NxZDMGfQt",
-    "name": "Zerging",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ZERGING",
-    "t": 1797188403.40498
-   },
    {
     "dauer": 277.9760892391205,
     "ersteller_verkauft": false,
@@ -1163,6 +1121,65 @@
     "mint": "7SNV2WUt3n3WJpKyq2eCBVjPhh64ogXHTncEojK1pump",
     "spaet": true,
     "t": 1797191507.1323626
+   },
+   {
+    "dauer": 129.44309639930725,
+    "ersteller_verkauft": false,
+    "kaeufer": 119,
+    "mint": "HZBw2yZ54mtAKQSDHW3HeqS4sn5zwDqqRXd6vbppump",
+    "name": "OrdiLink",
+    "sol": 82.10170277699997,
+    "spaet": false,
+    "symbol": "ORDILINK",
+    "t": 1797191783.3375523
+   },
+   {
+    "mint": "7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump",
+    "spaet": true,
+    "t": 1797191816.785099
+   },
+   {
+    "dauer": 61.98811888694763,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "HbiAXigGNZNVcFJdUA2EUf513RrWv4FqFnzpWQgTpump",
+    "name": "mayhem",
+    "sol": 5.669854156000004,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1797191878.7741733
+   },
+   {
+    "dauer": 438.3376712799072,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "7sr5AMzyuVKBn8BZthTEGcwdP6es4TX8v5idELyepump",
+    "name": "Debt Metals",
+    "sol": 0.07481355299999959,
+    "spaet": false,
+    "symbol": "DEBT",
+    "t": 1797191920.1857038
+   },
+   {
+    "mint": "BUvnNHNisz6k5eTZyCE4mbiYsjEiEb1sfz9XAm3ipump",
+    "spaet": true,
+    "t": 1797191962.1370025
+   },
+   {
+    "mint": "4USrfch7pRXhyQs52x9eXu8cf9sRscrFa98sdizFpump",
+    "spaet": true,
+    "t": 1797192003.3968577
+   },
+   {
+    "dauer": 326.314457654953,
+    "ersteller_verkauft": true,
+    "kaeufer": 541,
+    "mint": "DaUfTZzQtcsQPmUHNkf5aLdgLMJNuykkJNgKsTCfpump",
+    "name": "NetHack",
+    "sol": 59.624755936999925,
+    "spaet": false,
+    "symbol": "NETHACK",
+    "t": 1797192012.100659
    }
   ],
   "uebersicht": 1797189255.7599025
@@ -1206,8 +1223,8 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1797120000000,
-   "zeit": 1797123834.1230981
+   "t": 1797188400000,
+   "zeit": 1797192048.9222567
   },
   "fvg:xyz:SP500": {
    "t": 1797159600000,
