@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5522,
+ "laeufe": 5523,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,50 +887,6 @@
    1797198152.2684708
   ],
   "stunde": [
-   {
-    "dauer": 183.16738033294678,
-    "ersteller_verkauft": true,
-    "kaeufer": 288,
-    "mint": "9Y5tGeLMhgoXBbeJN3xQf7XLjhZhRJQzrc4xJiCUpump",
-    "name": "HashSmashers",
-    "sol": 85.00535950999992,
-    "spaet": false,
-    "symbol": "HashSmashers",
-    "t": 1797194703.337341
-   },
-   {
-    "dauer": 313.59881234169006,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "6b6FF2dyAZa9E9hDSL8dkHkqCdxuDeUPn2t72k5tpump",
-    "name": "Brok",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Brok",
-    "t": 1797194717.5921786
-   },
-   {
-    "dauer": 227.3380150794983,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "GhuM8dMcZSR6n7gtpuHda1PJAnjris9v5NsNWtMvpump",
-    "name": "korestine",
-    "sol": 0.12464445499999985,
-    "spaet": false,
-    "symbol": "Korstien",
-    "t": 1797194731.957447
-   },
-   {
-    "dauer": 826.7586808204651,
-    "ersteller_verkauft": true,
-    "kaeufer": 794,
-    "mint": "FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump",
-    "name": "tokens",
-    "sol": 89.21530368699936,
-    "spaet": false,
-    "symbol": "tokens",
-    "t": 1797194739.2449584
-   },
    {
     "dauer": 120.7801468372345,
     "ersteller_verkauft": true,
@@ -1262,6 +1218,27 @@
     "spaet": false,
     "symbol": "Claude AI",
     "t": 1797198111.4476788
+   },
+   {
+    "dauer": 238.71165490150452,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "28pUAkUdmjJesVvG71SongrcLCDjy1zXYcQxfNUVpump",
+    "name": "Kaiden Fitterer",
+    "sol": 0.4768708709999997,
+    "spaet": false,
+    "symbol": "AUGHH",
+    "t": 1797198196.1677074
+   },
+   {
+    "mint": "HCxibsvSEMkhuYBHEMDSdskwUzAMHRHvV8rWuVJhpump",
+    "spaet": true,
+    "t": 1797198230.9537175
+   },
+   {
+    "mint": "5WhBC7vcPoKsWFsKDfLZ628GaBTGdRgsLiYYu4e6pump",
+    "spaet": true,
+    "t": 1797198408.2831876
    }
   ],
   "uebersicht": 1797197252.7288833
