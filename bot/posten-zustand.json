@@ -872,24 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5375,
+ "laeufe": 5376,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797157329.7572474
   ],
   "stunde": [
-   {
-    "dauer": 110.98685073852539,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "FniTNRbGVv5BpF3j4MbezW5UybQWVWaRZBwNSSr3pump",
-    "name": "PurrKitty",
-    "sol": 0.4305052020000001,
-    "spaet": false,
-    "symbol": "PURR",
-    "t": 1797153981.4449902
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1014,6 +1003,11 @@
     "spaet": false,
     "symbol": "dog",
     "t": 1797157149.989093
+   },
+   {
+    "mint": "BCsMnkszvLhD7qC8HiUbjH42B66NUmrX3jomfSLWpump",
+    "spaet": true,
+    "t": 1797157520.8512814
    }
   ],
   "uebersicht": 1797155484.1668644
