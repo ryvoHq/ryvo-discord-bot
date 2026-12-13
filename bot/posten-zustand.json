@@ -872,51 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5324,
+ "laeufe": 5325,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797142404.5589027
   ],
   "stunde": [
-   {
-    "dauer": 108.062828540802,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "6LYfc8A1zbLzV1f2BHRVa2VtxWaz7AMkVU2rYQTxpump",
-    "name": "HAVOC",
-    "sol": 0.2717223420000003,
-    "spaet": false,
-    "symbol": "$HAVOC",
-    "t": 1797139706.1469445
-   },
-   {
-    "dauer": 153.31489276885986,
-    "ersteller_verkauft": false,
-    "kaeufer": 492,
-    "mint": "AUJqFdmeGVDq83qouaV6hwy8DdfALnBogudNWcCspump",
-    "name": "KabosuCoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KABOSU",
-    "t": 1797139776.1040018
-   },
-   {
-    "dauer": 811.3594946861267,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "76ovXHDVf6cRfeLvL9mskRAWsJQr1xiPkVguQNcfpump",
-    "name": "HAVOC",
-    "sol": 0.8495601969999961,
-    "spaet": false,
-    "symbol": "$HAVOC",
-    "t": 1797139858.3352609
-   },
-   {
-    "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
-    "spaet": true,
-    "t": 1797139966.4495745
-   },
    {
     "mint": "CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse",
     "spaet": true,
@@ -1173,9 +1135,25 @@
     "spaet": false,
     "symbol": "Calypsius",
     "t": 1797143280.1854813
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "pqYq8vDH9UEb3WuQfweH6jfrPZ23aoDZnFbMxpbpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1797143462.5997138
+   },
+   {
+    "mint": "CEzJyptWAj6xWDncg65nHLxRnJqjCpkgdoq8mN6Rpump",
+    "spaet": true,
+    "t": 1797143475.6299684
    }
   ],
-  "uebersicht": 1797139963.0007637
+  "uebersicht": 1797143604.4140158
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
