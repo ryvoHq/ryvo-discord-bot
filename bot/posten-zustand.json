@@ -877,36 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5443,
+ "laeufe": 5444,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797173140.9599829,
    1797173740.8438087,
-   1797174640.6812086
+   1797174640.6812086,
+   1797176480.4111826
   ],
   "stunde": [
-   {
-    "mint": "BruU2TgbBUGZL1wL9qvpXxuNfYU7x7sMHxGUeVMPpump",
-    "spaet": true,
-    "t": 1797172693.2639098
-   },
-   {
-    "dauer": 214.30729627609253,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "DcQr7ycBT8SYLqh41Fec9t3fVUeYKCFKwQfAMsRHpump",
-    "name": "dog wif cap",
-    "sol": 0.11554024300000028,
-    "spaet": false,
-    "symbol": "cap",
-    "t": 1797172800.9412892
-   },
-   {
-    "mint": "9oTrpGqfjFjecEDnSUTZ1RdqZWMi1dmMiEUQFDnGpump",
-    "spaet": true,
-    "t": 1797172863.4044573
-   },
    {
     "dauer": 179.97972631454468,
     "ersteller_verkauft": true,
@@ -1239,6 +1219,33 @@
     "mint": "9X3DR7dsDtXPLNKbEe7w5iebYQsyYsGGJaFNUWnhpump",
     "spaet": true,
     "t": 1797176049.2228575
+   },
+   {
+    "mint": "4pVFoM7b23cbFp4yDFV4nu1JuDdzTQGa1E5jYgGgpump",
+    "spaet": true,
+    "t": 1797176240.7836344
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kC6KR7KzTYNhdjjXR5xpx3bxhrfC1jLUZ3ftbBnpump",
+    "name": "MOONCAT",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MOONCAT",
+    "t": 1797176288.7634602
+   },
+   {
+    "dauer": 585.2717242240906,
+    "ersteller_verkauft": false,
+    "kaeufer": 725,
+    "mint": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+    "name": "jemo",
+    "sol": 82.22522104399992,
+    "spaet": false,
+    "symbol": "JEMO",
+    "t": 1797176307.0093489
    }
   ],
   "uebersicht": 1797174040.7291756
