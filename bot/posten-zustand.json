@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5298,
+ "laeufe": 5299,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797136009.913849
   ],
   "stunde": [
-   {
-    "mint": "Cn49i3rCf4ZFtAXZkSqbXrQX2fmEkNKERX9PhMDKe6iQ",
-    "spaet": true,
-    "t": 1797132429.087493
-   },
    {
     "dauer": 48.178539991378784,
     "ersteller_verkauft": false,
@@ -1175,9 +1170,25 @@
     "spaet": false,
     "symbol": "ZK256",
     "t": 1797135942.894977
+   },
+   {
+    "mint": "HdWNxs3KZ5WvqhrtxzmpHVF8wSUehcW3CuAaopV5pump",
+    "spaet": true,
+    "t": 1797136040.4757292
+   },
+   {
+    "dauer": 254.4234881401062,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "DYBWVUtcPS1RSDWXSpVXWYRV6Ycv1XFG5iLr4sNs4mEZ",
+    "name": "Happy World",
+    "sol": 0.06636041300000019,
+    "spaet": false,
+    "symbol": "WORLD",
+    "t": 1797136284.1746764
    }
   ],
-  "uebersicht": 1797132030.0423417
+  "uebersicht": 1797136310.0086734
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
