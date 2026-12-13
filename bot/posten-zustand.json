@@ -877,43 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5436,
+ "laeufe": 5437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797170996.9627905,
    1797171896.5254545,
    1797173140.9599829,
-   1797173740.8438087
+   1797173740.8438087,
+   1797174640.6812086
   ],
   "stunde": [
-   {
-    "mint": "FAurcySSC2fPdfiXQWJ2jFS1ADEMuw88BHZoVYo5pump",
-    "spaet": true,
-    "t": 1797170935.472209
-   },
-   {
-    "dauer": 1064.621742963791,
-    "ersteller_verkauft": false,
-    "kaeufer": 905,
-    "mint": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump",
-    "name": "Nietzschean Bird",
-    "sol": 90.33771955499967,
-    "spaet": false,
-    "symbol": "BIRD",
-    "t": 1797170969.397817
-   },
-   {
-    "dauer": 137.1420385837555,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "HLfvLkyFZyTbvEDDuymadXQ9FcoHrE5WJDR2Sqkspump",
-    "name": "Bindia",
-    "sol": 0.8765849159999994,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1797171032.9275541
-   },
    {
     "dauer": 251.67809176445007,
     "ersteller_verkauft": false,
@@ -1188,6 +1161,50 @@
     "spaet": false,
     "symbol": "UNPLUGGED",
     "t": 1797174132.8881116
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E2Yb7nWgnoyrCyfUCKb5zMvxZow9QWckuNCURm6pump",
+    "name": "Official Saudi Oil Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OSOR",
+    "t": 1797174383.9729757
+   },
+   {
+    "dauer": 160.94777464866638,
+    "ersteller_verkauft": true,
+    "kaeufer": 612,
+    "mint": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+    "name": "Magnus",
+    "sol": 85.005360144,
+    "spaet": false,
+    "symbol": "Magnus",
+    "t": 1797174401.8536837
+   },
+   {
+    "dauer": 203.19523644447327,
+    "ersteller_verkauft": true,
+    "kaeufer": 227,
+    "mint": "HAb9UtG58iVUS3tvztaQwTyDWuTaSf5RSZ2nXeaMpump",
+    "name": "The Squat Frog",
+    "sol": 85.005359383,
+    "spaet": false,
+    "symbol": "BROOKS",
+    "t": 1797174410.4253697
+   },
+   {
+    "dauer": 235.42614221572876,
+    "ersteller_verkauft": false,
+    "kaeufer": 713,
+    "mint": "9rL3Z7vK9vvhDGZGPFsGoDBZcRCcd2eN39eKd2d8pump",
+    "name": "Motion Inu",
+    "sol": 79.49021783999981,
+    "spaet": false,
+    "symbol": "MI",
+    "t": 1797174628.0172338
    }
   ],
   "uebersicht": 1797174040.7291756
