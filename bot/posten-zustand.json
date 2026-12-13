@@ -872,69 +872,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5277,
+ "laeufe": 5278,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797126876.1248314,
    1797128976.0991285,
    1797129276.6800997
   ],
   "stunde": [
-   {
-    "dauer": 454.8881938457489,
-    "ersteller_verkauft": true,
-    "kaeufer": 257,
-    "mint": "8xBjekzMbinjWQsBzgk8FGEK23im7xL2pKSwMpGRpump",
-    "name": "GPT-6.3 Astra",
-    "sol": 84.99561453700002,
-    "spaet": false,
-    "symbol": "ASTRA",
-    "t": 1797126748.581453
-   },
-   {
-    "dauer": 367.4678637981415,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "AdAcEqoUC2BpX6UbrWWC2d4vy3JtWsA3Kcy89421pump",
-    "name": "SATINU",
-    "sol": -0.0038277459999998963,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1797126759.058337
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EmhHV5wFTwN6Wq54XrCCoXMkY91cXhAJUhBz5rwpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797126790.5908062
-   },
-   {
-    "mint": "GCbvFbX77n39F2KUTqkh8NDztu2NGyGMJmqiXHnupump",
-    "spaet": true,
-    "t": 1797126905.998701
-   },
-   {
-    "mint": "enzKKp2Wxj9pSqboaisGMYBS7tLizxH2wqA8kNipump",
-    "spaet": true,
-    "t": 1797126912.5108342
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8pUWpmDZthW8o6JoP5uMuX1LpWKFEPmkqvV8aUBpump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1797126917.5432625
-   },
    {
     "dauer": 696.9252145290375,
     "ersteller_verkauft": true,
@@ -1363,6 +1308,50 @@
     "spaet": false,
     "symbol": "Fatcoin",
     "t": 1797130182.517887
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+    "name": "Bitcoin Penguin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BITPENGU",
+    "t": 1797130273.273671
+   },
+   {
+    "dauer": 130.93530464172363,
+    "ersteller_verkauft": false,
+    "kaeufer": 161,
+    "mint": "3aLWrjYbG6cpN2HCQEhvd9SYytDBXbS5caL63rcKpump",
+    "name": "Take the Ł",
+    "sol": 84.79784150600007,
+    "spaet": false,
+    "symbol": "Ł",
+    "t": 1797130445.6112175
+   },
+   {
+    "dauer": 43.893280267715454,
+    "ersteller_verkauft": true,
+    "kaeufer": 264,
+    "mint": "75vbgdcEoevu2Zd9CAAk5RLGMP5FxfD2qBxnJN15pump",
+    "name": "kestrin",
+    "sol": 84.26429964300004,
+    "spaet": false,
+    "symbol": "kestrin",
+    "t": 1797130486.4314473
+   },
+   {
+    "dauer": 156.61669206619263,
+    "ersteller_verkauft": false,
+    "kaeufer": 52,
+    "mint": "E6jCTKBdZjxEfAWXEKtXqauHVyciJDsNMT7kTjPepump",
+    "name": "Fatcoin",
+    "sol": 0.625592361,
+    "spaet": false,
+    "symbol": "Fatcoin",
+    "t": 1797130492.1884024
    }
   ],
   "uebersicht": 1797128376.2975678
