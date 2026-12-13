@@ -872,18 +872,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5403,
+ "laeufe": 5404,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797163716.5634835
+   1797163716.5634835,
+   1797165517.5574641
   ],
   "stunde": [
-   {
-    "mint": "CrWL4J8aqe9yYJHk9QWbKukJFAzKN5sLyMxLMyCopump",
-    "spaet": true,
-    "t": 1797161872.6624436
-   },
    {
     "dauer": 129.41375088691711,
     "ersteller_verkauft": true,
@@ -1143,6 +1139,17 @@
     "spaet": false,
     "symbol": "DOOB",
     "t": 1797165097.5119848
+   },
+   {
+    "dauer": 1761.1582176685333,
+    "ersteller_verkauft": true,
+    "kaeufer": 491,
+    "mint": "7kNBzRw3NFHwHtTKPc1f7zFh7p6XfQdw67rPFAoJpump",
+    "name": "Stay or Leave",
+    "sol": 83.38279330699996,
+    "spaet": false,
+    "symbol": "STAY",
+    "t": 1797165343.5509796
    }
   ],
   "uebersicht": 1797162776.9326684
