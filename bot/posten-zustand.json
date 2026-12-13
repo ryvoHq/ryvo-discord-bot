@@ -877,31 +877,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5542,
+ "laeufe": 5543,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797203962.096548
+  ],
   "stunde": [
-   {
-    "mint": "AkRBf6h1XDgKnH3CHKzE2grS5deDpVaLyA2VTon6pump",
-    "spaet": true,
-    "t": 1797200093.4222336
-   },
-   {
-    "mint": "FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump",
-    "spaet": true,
-    "t": 1797200191.7970126
-   },
-   {
-    "mint": "DWfEhHZP9GmWnmCGsUuaLf8GFstG9CQjhttvbEwzpump",
-    "spaet": true,
-    "t": 1797200209.2940705
-   },
-   {
-    "mint": "CLTsQzJp5aQhhUcYF84jc6H9vixojmXa9UBnFtaRpump",
-    "spaet": true,
-    "t": 1797200314.0593827
-   },
    {
     "dauer": 65.10779190063477,
     "ersteller_verkauft": true,
@@ -1100,6 +1082,28 @@
     "mint": "AZZMycjBY2Ux9zPt3NBy5wjSdcQ5WxRsKGBGoW5ppump",
     "spaet": true,
     "t": 1797203633.3230755
+   },
+   {
+    "dauer": 194.20132541656494,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "3rtSdtwM8rkCoukidGhv5zDwTrR4v3yGpqBP14kGpump",
+    "name": "POKE",
+    "sol": 0.10582253199999994,
+    "spaet": false,
+    "symbol": "POKE",
+    "t": 1797203835.0880034
+   },
+   {
+    "dauer": 878.5613565444946,
+    "ersteller_verkauft": true,
+    "kaeufer": 305,
+    "mint": "3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump",
+    "name": "Gincoin",
+    "sol": 85.00536071200011,
+    "spaet": false,
+    "symbol": "GIN",
+    "t": 1797203893.333121
    }
   ],
   "uebersicht": 1797200898.8040686
