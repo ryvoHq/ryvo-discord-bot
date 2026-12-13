@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5276,
+ "laeufe": 5277,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,16 +881,6 @@
    1797129276.6800997
   ],
   "stunde": [
-   {
-    "mint": "2G5hwrfzz1He36zv71TPd4pnYEQnuPigd14L8wQcpump",
-    "spaet": true,
-    "t": 1797126565.1146674
-   },
-   {
-    "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump",
-    "spaet": true,
-    "t": 1797126607.736081
-   },
    {
     "dauer": 454.8881938457489,
     "ersteller_verkauft": true,
@@ -1357,6 +1347,22 @@
     "mint": "3TEwSr9cWo2CMexZZtDteJEw8NJVY72t8fGxioGupump",
     "spaet": true,
     "t": 1797129921.698425
+   },
+   {
+    "mint": "HU1BqxCVTBFBXGRU1cpQEyQNKXvdvmDMQKpXL4bdpump",
+    "spaet": true,
+    "t": 1797130020.0600553
+   },
+   {
+    "dauer": 84.06019067764282,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "8DbnwGXbykDcN89nx8G3bRR3TxWmugctVKr1vweGpump",
+    "name": "Fatcoin",
+    "sol": 6.659174377999998,
+    "spaet": false,
+    "symbol": "Fatcoin",
+    "t": 1797130182.517887
    }
   ],
   "uebersicht": 1797128376.2975678
