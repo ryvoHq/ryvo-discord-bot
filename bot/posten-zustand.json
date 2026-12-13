@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5454,
+ "laeufe": 5455,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,33 +886,6 @@
    1797177380.057497
   ],
   "stunde": [
-   {
-    "dauer": 138.95174264907837,
-    "ersteller_verkauft": true,
-    "kaeufer": 590,
-    "mint": "AxjES3Yv3CotH5BdK1HAQZCe7uGPPyUVnFZXM2Vepump",
-    "name": "oof",
-    "sol": 84.93747661699996,
-    "spaet": false,
-    "symbol": "oof",
-    "t": 1797175643.2161446
-   },
-   {
-    "dauer": 127.60870504379272,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "d9eiFjxKNXHqLc5DvygrtYacvNh1S1Jr1Mv7dJApump",
-    "name": "NovaXCoin",
-    "sol": 0.3718420549999997,
-    "spaet": false,
-    "symbol": "$NVX",
-    "t": 1797175698.95537
-   },
-   {
-    "mint": "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump",
-    "spaet": true,
-    "t": 1797175760.3470323
-   },
    {
     "mint": "25m18Zvzk7yKpf7unWZUjTykSqLWLW2Hu6SLD7LktxYg",
     "spaet": true,
@@ -1142,6 +1115,39 @@
     "mint": "4YUPwsUPdyWNjNVE3hyhyv68QmTf7ws3uwEJusempump",
     "spaet": true,
     "t": 1797178979.172283
+   },
+   {
+    "dauer": 462.7141695022583,
+    "ersteller_verkauft": true,
+    "kaeufer": 209,
+    "mint": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+    "name": "degenerate cat",
+    "sol": 72.14081261799996,
+    "spaet": false,
+    "symbol": "degen",
+    "t": 1797179255.3200152
+   },
+   {
+    "dauer": 101.9392158985138,
+    "ersteller_verkauft": true,
+    "kaeufer": 48,
+    "mint": "EQr7ykgfqKLLqHpwHKHRi416LQLT3k6zN35phvhDpump",
+    "name": "Satoshi Cat",
+    "sol": 85.00535915599988,
+    "spaet": false,
+    "symbol": "SATCAT",
+    "t": 1797179256.131919
+   },
+   {
+    "dauer": 522.6297278404236,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "5vZkyYEU1DcUg5CjqLd5XKYujDBUYbF1RPf56Jd6pump",
+    "name": "NovaXCoin",
+    "sol": 0.062160043000000074,
+    "spaet": false,
+    "symbol": "$NVX",
+    "t": 1797179290.0676956
    }
   ],
   "uebersicht": 1797177679.6601956
