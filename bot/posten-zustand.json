@@ -877,36 +877,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5540,
+ "laeufe": 5541,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "C4ZS7KifCYte2GwpcWdxyqpTzQbY67gxgqiV9yLKpump",
-    "spaet": true,
-    "t": 1797199488.6247032
-   },
-   {
-    "mint": "5VL3an9swnDgAopzwhspC1pkxsR9AF9ziXmgDyijpump",
-    "spaet": true,
-    "t": 1797199539.633535
-   },
-   {
-    "mint": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
-    "spaet": true,
-    "t": 1797199554.5727184
-   },
-   {
-    "mint": "6ikhMi6dGwv392bk7yJ6KQpXDEvBRfmfBWNQ5eaJpump",
-    "spaet": true,
-    "t": 1797199617.8906639
-   },
-   {
-    "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump",
-    "spaet": true,
-    "t": 1797199705.5986042
-   },
    {
     "mint": "9gvN5wb7rFTHY3edZ7ziXwQrsN86ambCDRMigMXmpump",
     "spaet": true,
@@ -1108,6 +1083,28 @@
     "spaet": false,
     "symbol": "CHAROC",
     "t": 1797203043.9558187
+   },
+   {
+    "dauer": 0.014250040054321289,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+    "name": "Financial ASSet",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "ASSet",
+    "t": 1797203072.4791267
+   },
+   {
+    "dauer": 162.31621670722961,
+    "ersteller_verkauft": true,
+    "kaeufer": 303,
+    "mint": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+    "name": "The 1%",
+    "sol": 85.00535962000001,
+    "spaet": false,
+    "symbol": "1%coin",
+    "t": 1797203087.4180913
    }
   ],
   "uebersicht": 1797200898.8040686
