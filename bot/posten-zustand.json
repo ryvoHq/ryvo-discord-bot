@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-12",
+ "aktien_tag": "2026-12-13",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-13",
  "ebenen_krypto": "2026-12-13",
@@ -877,64 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5512,
+ "laeufe": 5513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797192051.1537716,
    1797192650.4654088,
    1797193250.6409502,
-   1797194512.614626
+   1797194512.614626,
+   1797195712.6698318
   ],
   "stunde": [
-   {
-    "mint": "7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump",
-    "spaet": true,
-    "t": 1797191816.785099
-   },
-   {
-    "dauer": 61.98811888694763,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "HbiAXigGNZNVcFJdUA2EUf513RrWv4FqFnzpWQgTpump",
-    "name": "mayhem",
-    "sol": 5.669854156000004,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1797191878.7741733
-   },
-   {
-    "dauer": 438.3376712799072,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "7sr5AMzyuVKBn8BZthTEGcwdP6es4TX8v5idELyepump",
-    "name": "Debt Metals",
-    "sol": 0.07481355299999959,
-    "spaet": false,
-    "symbol": "DEBT",
-    "t": 1797191920.1857038
-   },
-   {
-    "mint": "BUvnNHNisz6k5eTZyCE4mbiYsjEiEb1sfz9XAm3ipump",
-    "spaet": true,
-    "t": 1797191962.1370025
-   },
-   {
-    "mint": "4USrfch7pRXhyQs52x9eXu8cf9sRscrFa98sdizFpump",
-    "spaet": true,
-    "t": 1797192003.3968577
-   },
-   {
-    "dauer": 326.314457654953,
-    "ersteller_verkauft": true,
-    "kaeufer": 541,
-    "mint": "DaUfTZzQtcsQPmUHNkf5aLdgLMJNuykkJNgKsTCfpump",
-    "name": "NetHack",
-    "sol": 59.624755936999925,
-    "spaet": false,
-    "symbol": "NETHACK",
-    "t": 1797192012.100659
-   },
    {
     "mint": "8KoKEASzRQ1uCQzkyptgttWqmLd7boVDj3H1De3ppump",
     "spaet": true,
@@ -1365,6 +1317,43 @@
     "spaet": false,
     "symbol": "rari",
     "t": 1797195344.0633159
+   },
+   {
+    "mint": "BCzuFrH6EKpCYZC9dQZnGN42GJqTHtapjrHTDNrypump",
+    "spaet": true,
+    "t": 1797195502.0467331
+   },
+   {
+    "mint": "GahHEFowiafwwz45xomHo5twYxEYpTVLVzyh9goPpump",
+    "spaet": true,
+    "t": 1797195517.2446578
+   },
+   {
+    "dauer": 1003.675895690918,
+    "ersteller_verkauft": true,
+    "kaeufer": 668,
+    "mint": "GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump",
+    "name": "Solchy",
+    "sol": 85.00536149899982,
+    "spaet": false,
+    "symbol": "SOLCHY",
+    "t": 1797195588.209932
+   },
+   {
+    "mint": "C9rimZpnw16CyuENy5KpyuKe3jxLQWqnbzhAgzCUpump",
+    "spaet": true,
+    "t": 1797195600.5660212
+   },
+   {
+    "dauer": 173.8637340068817,
+    "ersteller_verkauft": true,
+    "kaeufer": 497,
+    "mint": "6yxJ9HjTT2eLdLSaXUVvTdjhbL3qUezT6fXQ4xJSpump",
+    "name": "Fomocat",
+    "sol": 84.85806793899991,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1797195674.4680154
    }
   ],
   "uebersicht": 1797192950.5451663
