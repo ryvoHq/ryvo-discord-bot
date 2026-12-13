@@ -872,16 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5320,
+ "laeufe": 5321,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797142404.5589027
+  ],
   "stunde": [
-   {
-    "mint": "AFzF1DwnLMnzhubfo3JndLZGLm4AbgM9zcfoMiSqpump",
-    "spaet": true,
-    "t": 1797138639.1058712
-   },
    {
     "dauer": 310.15103244781494,
     "ersteller_verkauft": true,
@@ -1125,6 +1122,50 @@
     "mint": "8Hq8EWhtcKepDSfJySaVqq8oDK5hwb8iLn5SGmXRpump",
     "spaet": true,
     "t": 1797142031.662338
+   },
+   {
+    "dauer": 187.97911477088928,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "FugC88bkTjnTQN3kv8ZExmYQePMrNGGQRjnf6cybpump",
+    "name": "Retard Finder",
+    "sol": 0.07277867800000011,
+    "spaet": false,
+    "symbol": "RETARD",
+    "t": 1797142115.783627
+   },
+   {
+    "dauer": 665.3348164558411,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "2izDPjgicfLHWtSbi7RG2rTkRy9DxsM1BFJhESkNpump",
+    "name": "Gang Gang",
+    "sol": 0.06329462899999992,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797142242.4620864
+   },
+   {
+    "dauer": 286.8257808685303,
+    "ersteller_verkauft": false,
+    "kaeufer": 540,
+    "mint": "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump",
+    "name": "fablemakers",
+    "sol": 84.82290339499876,
+    "spaet": false,
+    "symbol": "fablemakers",
+    "t": 1797142288.7160797
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MtViuYbii3hGBy5iYSdoUzCyvXCsNYkHZhVc4aapump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1797142333.9340858
    }
   ],
   "uebersicht": 1797139963.0007637
