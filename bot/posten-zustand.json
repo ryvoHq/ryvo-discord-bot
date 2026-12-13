@@ -877,42 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5456,
+ "laeufe": 5457,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797176480.4111826,
    1797177080.0867264,
-   1797177380.057497
+   1797177380.057497,
+   1797180115.6544836
   ],
   "stunde": [
-   {
-    "mint": "4pVFoM7b23cbFp4yDFV4nu1JuDdzTQGa1E5jYgGgpump",
-    "spaet": true,
-    "t": 1797176240.7836344
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "kC6KR7KzTYNhdjjXR5xpx3bxhrfC1jLUZ3ftbBnpump",
-    "name": "MOONCAT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MOONCAT",
-    "t": 1797176288.7634602
-   },
-   {
-    "dauer": 585.2717242240906,
-    "ersteller_verkauft": false,
-    "kaeufer": 725,
-    "mint": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
-    "name": "jemo",
-    "sol": 82.22522104399992,
-    "spaet": false,
-    "symbol": "JEMO",
-    "t": 1797176307.0093489
-   },
    {
     "dauer": 223.42334580421448,
     "ersteller_verkauft": true,
@@ -1176,6 +1149,27 @@
     "spaet": false,
     "symbol": "HUMANS",
     "t": 1797179717.974541
+   },
+   {
+    "dauer": 1090.6588261127472,
+    "ersteller_verkauft": true,
+    "kaeufer": 844,
+    "mint": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+    "name": "SINGE",
+    "sol": 80.39367206099986,
+    "spaet": false,
+    "symbol": "SINGE",
+    "t": 1797179841.1157548
+   },
+   {
+    "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+    "spaet": true,
+    "t": 1797180044.3012505
+   },
+   {
+    "mint": "6aPGvZbZtCt5UbeiFG4LCQ2Hdu641njTro9TFpSppump",
+    "spaet": true,
+    "t": 1797180106.6059
    }
   ],
   "uebersicht": 1797177679.6601956
