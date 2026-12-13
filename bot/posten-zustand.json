@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5434,
+ "laeufe": 5435,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,32 +887,6 @@
    1797173740.8438087
   ],
   "stunde": [
-   {
-    "mint": "5aJXmMtttudpQyGN3pFdAZCg1N9VrkAbvdQyS2jWpump",
-    "spaet": true,
-    "t": 1797170153.9727738
-   },
-   {
-    "dauer": 290.8032512664795,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "76qu5pdC6Lkc4miaLAwoyA6w62s6RiBXudQFMwSkpump",
-    "name": "Feral Specter",
-    "sol": 0.12727226500000016,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1797170257.1143656
-   },
-   {
-    "mint": "AfSKExZ36iqupR2TcnHy4jVxeB7yCxgBgJJraaPWCR6Q",
-    "spaet": true,
-    "t": 1797170339.4227915
-   },
-   {
-    "mint": "7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump",
-    "spaet": true,
-    "t": 1797170408.3886538
-   },
    {
     "dauer": 57.70576190948486,
     "ersteller_verkauft": true,
@@ -1174,9 +1148,53 @@
     "spaet": false,
     "symbol": "SEED",
     "t": 1797173720.3822188
+   },
+   {
+    "dauer": 344.58863258361816,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "3nTqGcyPi7nfmw6acdKoyihFrG2o4qozPZGqPWYQpump",
+    "name": "monkey boss",
+    "sol": 0.22753845900000028,
+    "spaet": false,
+    "symbol": "Starboss",
+    "t": 1797173781.6646502
+   },
+   {
+    "dauer": 382.74712681770325,
+    "ersteller_verkauft": true,
+    "kaeufer": 737,
+    "mint": "C3TQToyV9biGxPYSRzcH6uFvaqrs9PVUD7AyoTezpump",
+    "name": "MemeCode",
+    "sol": 85.00536149599978,
+    "spaet": false,
+    "symbol": "MemeCode",
+    "t": 1797173819.8225698
+   },
+   {
+    "dauer": 952.4858863353729,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "3E6p1QgA5EmZRUMj58JtUC9godBFSav92cCqxtYTpump",
+    "name": "ONE TRADE IS ALL IT TAKES",
+    "sol": 0.19910655899999988,
+    "spaet": false,
+    "symbol": "ONE",
+    "t": 1797173997.6325316
+   },
+   {
+    "dauer": 619.6971023082733,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "9MaLL3Fi3iKF89gUPVNAgRFcohMBRpkL7KLXjTvDpump",
+    "name": "Raicho",
+    "sol": 0.12531760699999994,
+    "spaet": false,
+    "symbol": "RAICHO",
+    "t": 1797174031.5117302
    }
   ],
-  "uebersicht": 1797170396.4679391
+  "uebersicht": 1797174040.7291756
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
