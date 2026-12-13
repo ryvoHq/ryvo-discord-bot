@@ -872,35 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5417,
+ "laeufe": 5418,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797165517.5574641
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 1761.1582176685333,
-    "ersteller_verkauft": true,
-    "kaeufer": 491,
-    "mint": "7kNBzRw3NFHwHtTKPc1f7zFh7p6XfQdw67rPFAoJpump",
-    "name": "Stay or Leave",
-    "sol": 83.38279330699996,
-    "spaet": false,
-    "symbol": "STAY",
-    "t": 1797165343.5509796
-   },
-   {
-    "dauer": 194.97720289230347,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "6XyUHNSZdjCPajQzdmEucRAf5WFLwbJdQDM3tL4Wpump",
-    "name": "NIHAO",
-    "sol": 4.178166999,
-    "spaet": false,
-    "symbol": "nihao",
-    "t": 1797165586.5822957
-   },
    {
     "dauer": 379.3220376968384,
     "ersteller_verkauft": true,
@@ -1088,6 +1064,11 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1797168755.6048317
+   },
+   {
+    "mint": "GZuxFbehzzmhjkVSw8NGP2wRWhnxVeet3UpJz4Yqpump",
+    "spaet": true,
+    "t": 1797168991.1068063
    }
   ],
   "uebersicht": 1797166758.2664773
