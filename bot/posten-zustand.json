@@ -872,33 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5336,
+ "laeufe": 5337,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 112.94063568115234,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "AfsEMU8uARKhkaGvWXTQyQYnexx5jowKQCgYRb4Npump",
-    "name": "BALLSACK",
-    "sol": 0.17815442500000014,
-    "spaet": false,
-    "symbol": "SACK",
-    "t": 1797143221.0303848
-   },
-   {
-    "dauer": 175.37422561645508,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "Fqg7tPqdQiFD943thbUrkpGk7RHc2qY1K3vxrFi6pump",
-    "name": "Calypsius Maximus",
-    "sol": 85.00535907800005,
-    "spaet": false,
-    "symbol": "Calypsius",
-    "t": 1797143280.1854813
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1135,6 +1113,11 @@
     "spaet": false,
     "symbol": "USFF",
     "t": 1797146628.5681274
+   },
+   {
+    "mint": "FS5kAfr744Cyw8cS9GVe1SXzE7FqbbQaCMHHPYnJpump",
+    "spaet": true,
+    "t": 1797146766.5278163
    }
   ],
   "uebersicht": 1797143604.4140158
