@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5300,
+ "laeufe": 5301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,17 +882,6 @@
    1797136009.913849
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "J1QB13UF6ZFxFVsKD5AksyDtzCx5KuDJPpm6V1AWpump",
-    "name": "Quantum Doge",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QOGE",
-    "t": 1797133176.6809525
-   },
    {
     "dauer": 107.8512601852417,
     "ersteller_verkauft": false,
@@ -1186,6 +1175,22 @@
     "spaet": false,
     "symbol": "ZK256",
     "t": 1797136454.2227232
+   },
+   {
+    "dauer": 405.6391499042511,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "3Rv9t4bgrv1VE1MaYTGCKfCVSzgHKyEMKDb5vbZnpump",
+    "name": "GROUCH",
+    "sol": 0.34540628300000004,
+    "spaet": false,
+    "symbol": "GROUCH",
+    "t": 1797136714.4490771
+   },
+   {
+    "mint": "9ZcjirykPVtifTbcYohhAbcLPWqVgbyFCz43cuSWpump",
+    "spaet": true,
+    "t": 1797136889.4306805
    }
   ],
   "uebersicht": 1797136310.0086734
