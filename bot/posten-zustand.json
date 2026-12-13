@@ -872,57 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5333,
+ "laeufe": 5334,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797142404.5589027
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 665.3348164558411,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "2izDPjgicfLHWtSbi7RG2rTkRy9DxsM1BFJhESkNpump",
-    "name": "Gang Gang",
-    "sol": 0.06329462899999992,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1797142242.4620864
-   },
-   {
-    "dauer": 286.8257808685303,
-    "ersteller_verkauft": false,
-    "kaeufer": 540,
-    "mint": "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump",
-    "name": "fablemakers",
-    "sol": 84.82290339499876,
-    "spaet": false,
-    "symbol": "fablemakers",
-    "t": 1797142288.7160797
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MtViuYbii3hGBy5iYSdoUzCyvXCsNYkHZhVc4aapump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797142333.9340858
-   },
-   {
-    "dauer": 318.2355999946594,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "CgPRbMbXGno9Gzai5Xjnya93mE5i4kJ72QMaMZrHpump",
-    "name": "VRL",
-    "sol": 0.40075342899999866,
-    "spaet": false,
-    "symbol": "vrl",
-    "t": 1797142412.8439
-   },
    {
     "dauer": 44.45043659210205,
     "ersteller_verkauft": false,
@@ -1105,6 +1059,38 @@
     "spaet": false,
     "symbol": "RRR",
     "t": 1797145705.8120363
+   },
+   {
+    "dauer": 41.07877969741821,
+    "ersteller_verkauft": false,
+    "kaeufer": 61,
+    "mint": "6gEvgzDxj17hYevF2AvJzhmDCcb6cmGHHgRkavLkpump",
+    "name": "Adapt WSOP",
+    "sol": 85.005359147,
+    "spaet": false,
+    "symbol": "Adapt",
+    "t": 1797145750.4949458
+   },
+   {
+    "mint": "CZEYSRyHvzZCuUREGwsUx6vwBLXyDkWCGdufUQcdpump",
+    "spaet": true,
+    "t": 1797145873.2510595
+   },
+   {
+    "dauer": 1051.2053735256195,
+    "ersteller_verkauft": false,
+    "kaeufer": 144,
+    "mint": "FLwJLFnG1ep7LqL2BfBFXQ2WpFFxD43RXqmBeVLzpump",
+    "name": "FIGHT",
+    "sol": 85.306066582,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1797145983.7904248
+   },
+   {
+    "mint": "E1d9tduHctMmDRsimivxThjNRN8MJs4XEZXsKrYgpump",
+    "spaet": true,
+    "t": 1797145985.541622
    }
   ],
   "uebersicht": 1797143604.4140158
