@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5263,
+ "laeufe": 5264,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,50 +882,6 @@
    1797125035.6245506
   ],
   "stunde": [
-   {
-    "dauer": 387.87509870529175,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "5TVGZwgLXGPRua29wkKbn1ADuQyj79Kq4RiGAhaVpump",
-    "name": "crackcoin",
-    "sol": 0.13377016200000127,
-    "spaet": false,
-    "symbol": "crack",
-    "t": 1797122837.6745045
-   },
-   {
-    "dauer": 136.018785238266,
-    "ersteller_verkauft": true,
-    "kaeufer": 529,
-    "mint": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
-    "name": "Pickles",
-    "sol": 85.00536008700013,
-    "spaet": false,
-    "symbol": "Pickles",
-    "t": 1797122843.379149
-   },
-   {
-    "dauer": 821.3506104946136,
-    "ersteller_verkauft": false,
-    "kaeufer": 716,
-    "mint": "DiL8hAviq9Lozkvd3sGu9pkDqb77y1bdubux9RULpump",
-    "name": "crackcoin",
-    "sol": 85.00536224499965,
-    "spaet": false,
-    "symbol": "crack",
-    "t": 1797122907.9678707
-   },
-   {
-    "dauer": 1434.0122096538544,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "4gu8vYmT93xoymsUEKnLQJLcqv3QFBGAaiR3ZKqHpump",
-    "name": "Speedrun to 1 Billion",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "1B",
-    "t": 1797122914.9282615
-   },
    {
     "dauer": 204.93633389472961,
     "ersteller_verkauft": false,
@@ -1274,6 +1230,11 @@
     "spaet": false,
     "symbol": "Obby",
     "t": 1797125980.095874
+   },
+   {
+    "mint": "2G5hwrfzz1He36zv71TPd4pnYEQnuPigd14L8wQcpump",
+    "spaet": true,
+    "t": 1797126565.1146674
    }
   ],
   "uebersicht": 1797124735.5272424
