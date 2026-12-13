@@ -872,22 +872,11 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5340,
+ "laeufe": 5341,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 150.84371304512024,
-    "ersteller_verkauft": true,
-    "kaeufer": 453,
-    "mint": "88NMZpKabR6Ddf4LSqsjKwsGKuQMheCev785FBVYpump",
-    "name": "Claudeligula",
-    "sol": 85.00536122800004,
-    "spaet": false,
-    "symbol": "CALYPSO",
-    "t": 1797144096.98604
-   },
    {
     "dauer": 129.30604815483093,
     "ersteller_verkauft": true,
@@ -1114,6 +1103,11 @@
     "spaet": false,
     "symbol": "Calypsius",
     "t": 1797147397.558682
+   },
+   {
+    "mint": "4Jm5SuubwMc8c6me83x5Rd84g6JkbKDN1dP9ZLDPpump",
+    "spaet": true,
+    "t": 1797147731.7281065
    }
   ],
   "uebersicht": 1797147243.8162415
