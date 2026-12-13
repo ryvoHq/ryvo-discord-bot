@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5509,
+ "laeufe": 5510,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,32 +887,6 @@
    1797194512.614626
   ],
   "stunde": [
-   {
-    "dauer": 2.7218682765960693,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "72AHM9LrcwHYxYX4EJsnHRazJ97XzRcsavDcUSLEpump",
-    "name": "CUPSEY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CUPSEY",
-    "t": 1797190940.7055922
-   },
-   {
-    "mint": "4PpLGa46UJd7YgMPkfgWTdAy5MU6W6oPe73qZPWyMrAJ",
-    "spaet": true,
-    "t": 1797191049.4156353
-   },
-   {
-    "mint": "AjQpNf6VLUuppqgJpEJS1zZLEa45Kd9EFs9d6VDypump",
-    "spaet": true,
-    "t": 1797191083.5278826
-   },
-   {
-    "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
-    "spaet": true,
-    "t": 1797191168.6963646
-   },
    {
     "mint": "39gKWMAKGXrVYw1EUGzjPtWcdQWTDuKrBasKYL7Tpump",
     "spaet": true,
@@ -1302,6 +1276,50 @@
     "mint": "6gZduDU5k5Q16X772cfxQASLiBj6hMXyAfadk1wkpump",
     "spaet": true,
     "t": 1797194367.3319144
+   },
+   {
+    "dauer": 183.16738033294678,
+    "ersteller_verkauft": true,
+    "kaeufer": 288,
+    "mint": "9Y5tGeLMhgoXBbeJN3xQf7XLjhZhRJQzrc4xJiCUpump",
+    "name": "HashSmashers",
+    "sol": 85.00535950999992,
+    "spaet": false,
+    "symbol": "HashSmashers",
+    "t": 1797194703.337341
+   },
+   {
+    "dauer": 313.59881234169006,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "6b6FF2dyAZa9E9hDSL8dkHkqCdxuDeUPn2t72k5tpump",
+    "name": "Brok",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Brok",
+    "t": 1797194717.5921786
+   },
+   {
+    "dauer": 227.3380150794983,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "GhuM8dMcZSR6n7gtpuHda1PJAnjris9v5NsNWtMvpump",
+    "name": "korestine",
+    "sol": 0.12464445499999985,
+    "spaet": false,
+    "symbol": "Korstien",
+    "t": 1797194731.957447
+   },
+   {
+    "dauer": 826.7586808204651,
+    "ersteller_verkauft": true,
+    "kaeufer": 794,
+    "mint": "FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump",
+    "name": "tokens",
+    "sol": 89.21530368699936,
+    "spaet": false,
+    "symbol": "tokens",
+    "t": 1797194739.2449584
    }
   ],
   "uebersicht": 1797192950.5451663
