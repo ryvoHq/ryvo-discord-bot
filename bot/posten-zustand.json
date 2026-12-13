@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5278,
+ "laeufe": 5279,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,17 +880,6 @@
    1797129276.6800997
   ],
   "stunde": [
-   {
-    "dauer": 696.9252145290375,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "A2jKBPzs7kcNJi2nm94ZMK8GsbheErdvyKDpWncipump",
-    "name": "SØLΛRI",
-    "sol": 0.21313361100000008,
-    "spaet": false,
-    "symbol": "SØLΛRI",
-    "t": 1797127045.3314514
-   },
    {
     "dauer": 298.4886906147003,
     "ersteller_verkauft": true,
@@ -1352,6 +1341,22 @@
     "spaet": false,
     "symbol": "Fatcoin",
     "t": 1797130492.1884024
+   },
+   {
+    "mint": "7EEKfx1gQh1B48uJ35EyhqsetpuU8eTe6NY3fkExpump",
+    "spaet": true,
+    "t": 1797130636.3398125
+   },
+   {
+    "dauer": 0.0005247592926025391,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+    "name": "Cat Take Over",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CTO",
+    "t": 1797130770.7607877
    }
   ],
   "uebersicht": 1797128376.2975678
