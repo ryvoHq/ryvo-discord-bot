@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5301,
+ "laeufe": 5302,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,28 +882,6 @@
    1797136009.913849
   ],
   "stunde": [
-   {
-    "dauer": 107.8512601852417,
-    "ersteller_verkauft": false,
-    "kaeufer": 157,
-    "mint": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
-    "name": "Heartbeat",
-    "sol": 85.62523991200001,
-    "spaet": false,
-    "symbol": "BEAT",
-    "t": 1797133327.023524
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AU1RYyhJFC8hnvoVDZ8bkDMeRUyjq1RhExSZPuCDpump",
-    "name": "United States Oil Ventures",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1797133608.0304222
-   },
    {
     "dauer": 939.8696622848511,
     "ersteller_verkauft": true,
@@ -1191,6 +1169,28 @@
     "mint": "9ZcjirykPVtifTbcYohhAbcLPWqVgbyFCz43cuSWpump",
     "spaet": true,
     "t": 1797136889.4306805
+   },
+   {
+    "dauer": 255.09586596488953,
+    "ersteller_verkauft": true,
+    "kaeufer": 391,
+    "mint": "FxBFT1ZkhUBpimBhj7rxNyJkxA68wxKQin5Cr4zVpump",
+    "name": "Market Maker Machine",
+    "sol": 85.62819278500008,
+    "spaet": false,
+    "symbol": "MMM",
+    "t": 1797137097.793076
+   },
+   {
+    "dauer": 1.0607895851135254,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "Cn9ZCAg58pmYAMCW3HG1GqdWdscoG75J6ajA1GS3pump",
+    "name": "Snowfall",
+    "sol": 85.00535908099998,
+    "spaet": false,
+    "symbol": "SNOWFALL",
+    "t": 1797137160.3057787
    }
   ],
   "uebersicht": 1797136310.0086734
