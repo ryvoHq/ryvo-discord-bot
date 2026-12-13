@@ -877,23 +877,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5424,
+ "laeufe": 5425,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797170996.9627905
   ],
   "stunde": [
-   {
-    "mint": "3ZnVnaJfmN2PTdrkjoXXKx2W9TKWW2UpAarBEoo2pump",
-    "spaet": true,
-    "t": 1797167518.5274699
-   },
-   {
-    "mint": "9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump",
-    "spaet": true,
-    "t": 1797167661.2425613
-   },
    {
     "dauer": 144.14549708366394,
     "ersteller_verkauft": false,
@@ -1122,6 +1112,50 @@
     "spaet": false,
     "symbol": "BIRD",
     "t": 1797170969.397817
+   },
+   {
+    "dauer": 137.1420385837555,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "HLfvLkyFZyTbvEDDuymadXQ9FcoHrE5WJDR2Sqkspump",
+    "name": "Bindia",
+    "sol": 0.8765849159999994,
+    "spaet": false,
+    "symbol": "BTC",
+    "t": 1797171032.9275541
+   },
+   {
+    "dauer": 251.67809176445007,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "G4QroFVcJsVsTba3GH28yWzYMKLDryPLaXrCLWsepump",
+    "name": "DOGE PAID",
+    "sol": 0.1044571399999999,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1797171041.3640852
+   },
+   {
+    "dauer": 163.48278546333313,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "BoufBEyGzkqaRD5y3DLkXWZVLzEdXTZtrWz6Unxwpump",
+    "name": "fun",
+    "sol": 0.07452605599999945,
+    "spaet": false,
+    "symbol": "fun",
+    "t": 1797171049.4127219
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Z1853UdAYBgSPHZS5NUmsWLHbL6rzYNdpUCkmRKpump",
+    "name": "Christmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CHRISTMAS",
+    "t": 1797171134.0399206
    }
   ],
   "uebersicht": 1797170396.4679391
