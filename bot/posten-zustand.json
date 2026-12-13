@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5489,
+ "laeufe": 5490,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -885,17 +885,6 @@
    1797188655.847333
   ],
   "stunde": [
-   {
-    "dauer": 238.42674231529236,
-    "ersteller_verkauft": true,
-    "kaeufer": 44,
-    "mint": "JEK7WqpBPLyv7gTKPXi4XYB8JwQQQWmhYB2GnmHneJ5p",
-    "name": "Swarm Bitcoin",
-    "sol": 67.18361760200003,
-    "spaet": false,
-    "symbol": "SWARMBTC",
-    "t": 1797185642.4498587
-   },
    {
     "dauer": 104.61726212501526,
     "ersteller_verkauft": true,
@@ -1136,9 +1125,53 @@
     "spaet": false,
     "symbol": "dogbaton",
     "t": 1797188752.0229373
+   },
+   {
+    "dauer": 601.92134308815,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "GEBjX6PJnWkNWg5y75G2NDqPUnyq6cKVzU8bofwCpump",
+    "name": "Weird Cat",
+    "sol": 0.41109214300000047,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1797189015.8736327
+   },
+   {
+    "dauer": 247.6954698562622,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "ENTs2BESnCdRXWFPWSq9XLKv8LZ2AxfHfGK5ohbppump",
+    "name": "Gang Gang",
+    "sol": -0.07533512400000003,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797189054.2778115
+   },
+   {
+    "dauer": 642.9289379119873,
+    "ersteller_verkauft": false,
+    "kaeufer": 146,
+    "mint": "BApBgXQjZYnU6afDugk7rMwNDnPF7UwBqbEAUqATpump",
+    "name": "CYLO",
+    "sol": 85.00535932499999,
+    "spaet": false,
+    "symbol": "CYLO",
+    "t": 1797189095.8814921
+   },
+   {
+    "dauer": 106.11486029624939,
+    "ersteller_verkauft": false,
+    "kaeufer": 144,
+    "mint": "5WXNZ2VzocddkqQtJhyL4THCqt2jdL9vzoQ8f3PJpump",
+    "name": "OrdiLink",
+    "sol": 85.00535924199998,
+    "spaet": false,
+    "symbol": "ORDILINK",
+    "t": 1797189112.1096194
    }
   ],
-  "uebersicht": 1797185614.6855426
+  "uebersicht": 1797189255.7599025
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
