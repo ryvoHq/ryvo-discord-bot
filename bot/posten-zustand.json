@@ -872,48 +872,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5282,
+ "laeufe": 5283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797128976.0991285,
    1797129276.6800997,
-   1797131429.0741062
+   1797131429.0741062,
+   1797132030.0423417
   ],
   "stunde": [
-   {
-    "dauer": 119.85836243629456,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "5UfUvTL12SFMLkEvbhfba5MZFRLpB64DQDdaQT5tpump",
-    "name": "Adapt WSOP",
-    "sol": 85.005359233,
-    "spaet": false,
-    "symbol": "Adapt",
-    "t": 1797128153.298044
-   },
-   {
-    "dauer": 450.0367693901062,
-    "ersteller_verkauft": false,
-    "kaeufer": 64,
-    "mint": "E3cM7whTu8rW7P6n69Gvr6st2bvZuSo14FKSt4nLwem2",
-    "name": "Claude | Official",
-    "sol": 85.005359209,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1797128279.6184547
-   },
-   {
-    "dauer": 130.42644047737122,
-    "ersteller_verkauft": false,
-    "kaeufer": 161,
-    "mint": "Ccuk6uRUfjDgSPW6BsaVjjxMZ5upRQbTQcZZTDfypump",
-    "name": "Heartbeat",
-    "sol": 85.00535938399999,
-    "spaet": false,
-    "symbol": "BEAT",
-    "t": 1797128355.7945583
-   },
    {
     "mint": "26tMCsd4gHNMVo7PZqWwtxSf3ai44erV1PZkf6UGpump",
     "spaet": true,
@@ -1369,9 +1337,58 @@
     "spaet": false,
     "symbol": "BITPE",
     "t": 1797131723.000864
+   },
+   {
+    "dauer": 144.84322452545166,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "J8ykx2MJ1EKEcqADtt4qac5pbvYs7CbNwPo5x124kqLh",
+    "name": "Brave Monkey",
+    "sol": 0.19682949199999966,
+    "spaet": false,
+    "symbol": "BRAVEMON",
+    "t": 1797131738.6573513
+   },
+   {
+    "dauer": 223.94970178604126,
+    "ersteller_verkauft": true,
+    "kaeufer": 518,
+    "mint": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+    "name": "Autonomous Market Maker",
+    "sol": 86.17850480599964,
+    "spaet": false,
+    "symbol": "AMM",
+    "t": 1797131741.146866
+   },
+   {
+    "dauer": 219.6181662082672,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "58vo6kQbDpra7BaTWqDUGkKGvj7QEAMRjCCtPRESpump",
+    "name": "moonpunch",
+    "sol": 0.0008516169999997905,
+    "spaet": false,
+    "symbol": "punch",
+    "t": 1797131889.157378
+   },
+   {
+    "mint": "FK6Z9LZpC1X1SJJG77mDg84GmzGCdHDKM2tE4ZLP9JBM",
+    "spaet": true,
+    "t": 1797131909.5014088
+   },
+   {
+    "dauer": 73.92124509811401,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "5f3ELkinmgKTQCz5c8ngAYnkkLmDsowcmbLK3ntMpump",
+    "name": "The Chosen",
+    "sol": 0.2365600729999998,
+    "spaet": false,
+    "symbol": "ComeSee",
+    "t": 1797131991.2021987
    }
   ],
-  "uebersicht": 1797128376.2975678
+  "uebersicht": 1797132030.0423417
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
