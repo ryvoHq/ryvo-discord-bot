@@ -872,18 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5344,
+ "laeufe": 5345,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797148786.0556865
   ],
   "stunde": [
-   {
-    "mint": "FdHYCoW4ZKtjr26EyeyHJd4HiMJ7z1Bx94xVCzeYpump",
-    "spaet": true,
-    "t": 1797145447.9423742
-   },
    {
     "mint": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
     "spaet": true,
@@ -1149,6 +1144,39 @@
     "spaet": false,
     "symbol": "BANK",
     "t": 1797148758.9647188
+   },
+   {
+    "dauer": 125.54072499275208,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "2UyFxfhCkSbRep2LBVYyUZzKXRagWRPgud6MvhrZpump",
+    "name": "Loneliness",
+    "sol": 0.7555632270000006,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1797148981.9096022
+   },
+   {
+    "dauer": 238.86676692962646,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "BWR8v5vyaxbKXEE86FUUaYAjdt9wvWdhQQXNbp12pump",
+    "name": "ZK256",
+    "sol": 1.2937182420000002,
+    "spaet": false,
+    "symbol": "ZKOIN",
+    "t": 1797149007.4216695
+   },
+   {
+    "dauer": 163.2421317100525,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "JAXJejfADP2ZDcsQw2FPNyj5VXRvYzEserWSpt7iioax",
+    "name": "Super Wsop",
+    "sol": 0.15641744299999982,
+    "spaet": false,
+    "symbol": "SUPERWSO",
+    "t": 1797149061.4045432
    }
   ],
   "uebersicht": 1797147243.8162415
