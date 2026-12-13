@@ -872,35 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5400,
+ "laeufe": 5401,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797163716.5634835
   ],
   "stunde": [
-   {
-    "dauer": 141.36312055587769,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "DG6k2jSyPb1fPRaoPUeRHjWYHGJqLHwobBfyh2Jmpump",
-    "name": "ONLYUP",
-    "sol": 0.22509719099999995,
-    "spaet": false,
-    "symbol": "ONLYUP",
-    "t": 1797160726.905605
-   },
-   {
-    "dauer": 96.29240369796753,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "66iCpxYGD52vnkYsBjhBPW9Epcku8WGj1APbMn5TwEHp",
-    "name": "Low float",
-    "sol": 0.4101609790000001,
-    "spaet": false,
-    "symbol": "FLOAT",
-    "t": 1797160994.4095974
-   },
    {
     "mint": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
     "spaet": true,
@@ -1239,6 +1217,39 @@
     "spaet": false,
     "symbol": "BiB",
     "t": 1797164288.9626355
+   },
+   {
+    "dauer": 91.30749797821045,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "AW6HENaMt2jTqoiaPNVc9ibVSsWSgfb3T6ZyjBDBpump",
+    "name": "BearInBear",
+    "sol": 4.8531171249999945,
+    "spaet": false,
+    "symbol": "BiB",
+    "t": 1797164437.3419874
+   },
+   {
+    "dauer": 103.01203608512878,
+    "ersteller_verkauft": false,
+    "kaeufer": 74,
+    "mint": "CpALt7ffUCgRoqn2HDsMttNBRYQMtkHyxk3smjzhpump",
+    "name": "Oldest AI Agent",
+    "sol": 84.42200931800001,
+    "spaet": false,
+    "symbol": "ZK256",
+    "t": 1797164548.079854
+   },
+   {
+    "dauer": 579.3591380119324,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "31bKzmTuryzEVLvaQN84xaZEnGcC6Zwj7yF7ZpXwpump",
+    "name": "Laura Sats",
+    "sol": 0.05842164399999982,
+    "spaet": false,
+    "symbol": "LS",
+    "t": 1797164574.3200345
    }
   ],
   "uebersicht": 1797162776.9326684
