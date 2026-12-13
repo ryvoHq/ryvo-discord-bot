@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5305,
+ "laeufe": 5306,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,28 +881,6 @@
    1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 236.26238489151,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "9NfrxNKxSWxhvc3iAVd3oyRr9HtrZ4nmW99PY2KFpump",
-    "name": "wtf",
-    "sol": 0.099342924,
-    "spaet": false,
-    "symbol": "Wtf",
-    "t": 1797134589.0983386
-   },
-   {
-    "dauer": 36.677711963653564,
-    "ersteller_verkauft": true,
-    "kaeufer": 124,
-    "mint": "HJ1DMM5UBtSF2HBsQ3KZPxpDs6GYJWpkbfT7mg4Lpump",
-    "name": "Gaia DR4 6840450861648293504",
-    "sol": 85.00535948399997,
-    "spaet": false,
-    "symbol": "GAIA",
-    "t": 1797134640.715009
-   },
    {
     "dauer": 223.52452445030212,
     "ersteller_verkauft": true,
@@ -1158,6 +1136,28 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797138082.6758554
+   },
+   {
+    "dauer": 269.19589018821716,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "5gA9TdoypJJeCguSWaaKCUT2dCN97YuknU51rXpEpump",
+    "name": "Wormie",
+    "sol": 0.39462219899999995,
+    "spaet": false,
+    "symbol": "Worms",
+    "t": 1797138190.6407473
+   },
+   {
+    "dauer": 205.21964955329895,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "DcyGAKHGYvuN3CazxnZEX22Rw8Tww8KF3geXakoSaq8d",
+    "name": "Moon Fox",
+    "sol": 0.32767391399999934,
+    "spaet": false,
+    "symbol": "MOONFOX",
+    "t": 1797138207.646143
    }
   ],
   "uebersicht": 1797136310.0086734
