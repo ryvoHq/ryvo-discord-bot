@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5495,
+ "laeufe": 5496,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -885,32 +885,6 @@
    1797190156.0814624
   ],
   "stunde": [
-   {
-    "dauer": 139.4327666759491,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "UcgynhveyAUY1Xs8ckYuHina9PZPNK1EbFWaJYQpump",
-    "name": "GOOP HEAD",
-    "sol": 0.007145611000000107,
-    "spaet": false,
-    "symbol": "GOOPER",
-    "t": 1797187029.5051062
-   },
-   {
-    "mint": "645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump",
-    "spaet": true,
-    "t": 1797187160.8886697
-   },
-   {
-    "mint": "C7aR1oY5KgQBuTFW5TD7QAMpmqD3Vpv9fiPDQwWbpump",
-    "spaet": true,
-    "t": 1797187173.945126
-   },
-   {
-    "mint": "AiUArUWFzfdGMvm8Vp5UPY4W4D8iCajopXCkFptNpump",
-    "spaet": true,
-    "t": 1797187239.0974855
-   },
    {
     "mint": "7EVzJKK68soXw9Cn9KRm8fDsuVkcU2LmMSRvrwbNpump",
     "spaet": true,
@@ -1190,6 +1164,33 @@
     "spaet": false,
     "symbol": "Alone",
     "t": 1797190454.697553
+   },
+   {
+    "dauer": 443.042444229126,
+    "ersteller_verkauft": true,
+    "kaeufer": 169,
+    "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+    "name": "xQc the Prompter",
+    "sol": 83.65709591900003,
+    "spaet": false,
+    "symbol": "xQc",
+    "t": 1797190705.9862938
+   },
+   {
+    "dauer": 3.748209238052368,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8xD1mLHiJ1YPuwkv9Wva4Mkgj1JhZRdrNq4DdFFgpump",
+    "name": "BUNCOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUNCOIN",
+    "t": 1797190719.609938
+   },
+   {
+    "mint": "4webnckWkzhxt6U6CswHMSx2GWBwap4j3tZo7P4wpump",
+    "spaet": true,
+    "t": 1797190770.4252279
    }
   ],
   "uebersicht": 1797189255.7599025
