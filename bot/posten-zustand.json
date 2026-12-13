@@ -872,44 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5374,
+ "laeufe": 5375,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797157329.7572474
+  ],
   "stunde": [
-   {
-    "dauer": 102.28804564476013,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "c5DqZjGfqgb9rivoGxSQ8ZddJJE7vSfN5iwx3jZxVBH",
-    "name": "Shiny Quantum",
-    "sol": 5.8435554960000005,
-    "spaet": false,
-    "symbol": "SHINYQUA",
-    "t": 1797153432.6614814
-   },
-   {
-    "dauer": 1375.4870343208313,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "3VXLwVcx21w2RBHgRoCCTbtGEQgSwgrYrGySWGTapump",
-    "name": "🍌 BANANA WIZARD",
-    "sol": 0.8092951859999999,
-    "spaet": false,
-    "symbol": "$BWIZ",
-    "t": 1797153524.7814512
-   },
-   {
-    "dauer": 141.4043664932251,
-    "ersteller_verkauft": false,
-    "kaeufer": 61,
-    "mint": "A6mnuKZKSG9jfUM8jwixVrCupw8D4LY6zfTPzc2Cpump",
-    "name": "Bitcoin Pepe",
-    "sol": 85.00535916300005,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1797153530.1766834
-   },
    {
     "dauer": 110.98685073852539,
     "ersteller_verkauft": true,
@@ -1034,6 +1003,17 @@
     "mint": "6NvxJxM8bcEm3JYBV8rEWdD5LRounEPMyTrwKNfrpump",
     "spaet": true,
     "t": 1797156963.5657127
+   },
+   {
+    "dauer": 330.20369029045105,
+    "ersteller_verkauft": false,
+    "kaeufer": 436,
+    "mint": "2fcD3zuqoCc9AThF7afMyWqbU46SDPvn1no8yCNRpump",
+    "name": "dog",
+    "sol": 84.76018961199998,
+    "spaet": false,
+    "symbol": "dog",
+    "t": 1797157149.989093
    }
   ],
   "uebersicht": 1797155484.1668644
