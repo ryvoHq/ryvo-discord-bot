@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5349,
+ "laeufe": 5350,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,11 +881,6 @@
    1797150285.4594138
   ],
   "stunde": [
-   {
-    "mint": "FS5kAfr744Cyw8cS9GVe1SXzE7FqbbQaCMHHPYnJpump",
-    "spaet": true,
-    "t": 1797146766.5278163
-   },
    {
     "dauer": 102.67377829551697,
     "ersteller_verkauft": false,
@@ -1196,6 +1191,17 @@
     "spaet": false,
     "symbol": "$MulaG",
     "t": 1797150240.9346602
+   },
+   {
+    "dauer": 188.51872277259827,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "4qKLHS7Ft24BHpFymsDAPTuFpBbqy52sf3aysi97pump",
+    "name": "groypepe",
+    "sol": 0.06894007099999991,
+    "spaet": false,
+    "symbol": "groyper",
+    "t": 1797150541.2896066
    }
   ],
   "uebersicht": 1797147243.8162415
