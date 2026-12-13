@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5467,
+ "laeufe": 5468,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,17 +887,6 @@
    1797182874.9994683
   ],
   "stunde": [
-   {
-    "dauer": 522.6297278404236,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "5vZkyYEU1DcUg5CjqLd5XKYujDBUYbF1RPf56Jd6pump",
-    "name": "NovaXCoin",
-    "sol": 0.062160043000000074,
-    "spaet": false,
-    "symbol": "$NVX",
-    "t": 1797179290.0676956
-   },
    {
     "dauer": 170.7408049106598,
     "ersteller_verkauft": false,
@@ -1191,6 +1180,28 @@
     "spaet": false,
     "symbol": "CATE",
     "t": 1797182849.1404192
+   },
+   {
+    "dauer": 1.3353033065795898,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "9KoqEXPxvDCGnnGFosypiABhurXPrrxt1FzttGhqpump",
+    "name": "Housecoin",
+    "sol": 85.00535906,
+    "spaet": false,
+    "symbol": "Housecoin",
+    "t": 1797182912.588
+   },
+   {
+    "dauer": 157.1474540233612,
+    "ersteller_verkauft": false,
+    "kaeufer": 216,
+    "mint": "Cxzppa4fQtMcGacXq7Qz7PHxV8pB46jQgqdEHrK3pump",
+    "name": "Marcat Maker",
+    "sol": 85.64217855700004,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1797183043.5152853
    }
   ],
   "uebersicht": 1797181974.9145024
