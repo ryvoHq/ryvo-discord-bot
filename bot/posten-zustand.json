@@ -877,65 +877,14 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5472,
+ "laeufe": 5473,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797180715.9517436,
-   1797180715.9517436,
    1797182874.9994683,
    1797183775.6071503
   ],
   "stunde": [
-   {
-    "dauer": 352.6599130630493,
-    "ersteller_verkauft": true,
-    "kaeufer": 452,
-    "mint": "Cs7Bra981mqWnCJ791KpP4u7WjJx7gjs4ahMzfdSpump",
-    "name": "Metanoia",
-    "sol": 84.66239326699983,
-    "spaet": false,
-    "symbol": "METANOIA",
-    "t": 1797180546.7918756
-   },
-   {
-    "dauer": 1371.9335598945618,
-    "ersteller_verkauft": false,
-    "kaeufer": 670,
-    "mint": "28nmdUS2PxJc9EETycPTxLw8MJ2ZTLSx543kdmo5pump",
-    "name": "馬",
-    "sol": 80.47628268399995,
-    "spaet": false,
-    "symbol": "uma",
-    "t": 1797180587.3945427
-   },
-   {
-    "mint": "2rKP2VxcHchrY2GyyaweeFmWsFZKme8Dcc6SWfHhEMe7",
-    "spaet": true,
-    "t": 1797180657.6212246
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AMW6KuTKmqX8eT8uFRRCWSYbHSJhQ2ULJV6i4mf4pump",
-    "name": "馬",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "uma",
-    "t": 1797180663.9752176
-   },
-   {
-    "dauer": 120.45766568183899,
-    "ersteller_verkauft": true,
-    "kaeufer": 485,
-    "mint": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
-    "name": "Big Bitcoin Curves",
-    "sol": 74.90159382100006,
-    "spaet": false,
-    "symbol": "BBC",
-    "t": 1797180677.2202039
-   },
    {
     "dauer": 79.20996165275574,
     "ersteller_verkauft": true,
@@ -1226,6 +1175,11 @@
     "spaet": false,
     "symbol": "HUM",
     "t": 1797184070.9716878
+   },
+   {
+    "mint": "HzdvMBa4RPacVmQbSt92p2qhCwbsTJbHvGcPyzZEpump",
+    "spaet": true,
+    "t": 1797184268.4064121
    }
   ],
   "uebersicht": 1797181974.9145024
