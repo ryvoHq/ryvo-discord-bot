@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5353,
+ "laeufe": 5354,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,11 +881,6 @@
    1797150285.4594138
   ],
   "stunde": [
-   {
-    "mint": "4Jm5SuubwMc8c6me83x5Rd84g6JkbKDN1dP9ZLDPpump",
-    "spaet": true,
-    "t": 1797147731.7281065
-   },
    {
     "dauer": 265.46541833877563,
     "ersteller_verkauft": false,
@@ -1184,6 +1179,33 @@
     "mint": "7MfGLGE911smh6bo1CYDpTgoi1FtkvUr3bVU8ywSpump",
     "spaet": true,
     "t": 1797150745.7234652
+   },
+   {
+    "dauer": 187.8647563457489,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "7A1XQNhbVkfGdgv9cPKuC29VgrefzFgMhnrTdoYrpump",
+    "name": "pump coin",
+    "sol": 0.1053602509999999,
+    "spaet": false,
+    "symbol": "PC",
+    "t": 1797151398.0379972
+   },
+   {
+    "dauer": 260.2349212169647,
+    "ersteller_verkauft": false,
+    "kaeufer": 168,
+    "mint": "AAYiMFCf9jqJNbUVXDDDkqhfTkJAuMhf17zqet9apump",
+    "name": "Heartbeat",
+    "sol": 85.00535935300015,
+    "spaet": false,
+    "symbol": "BEAT",
+    "t": 1797151425.976794
+   },
+   {
+    "mint": "A2KEoyhN4zMtWqhLaTxJqRV1D4w7y2TrDFtuNk94pump",
+    "spaet": true,
+    "t": 1797151519.8449259
    }
   ],
   "uebersicht": 1797147243.8162415
