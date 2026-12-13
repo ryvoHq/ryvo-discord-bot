@@ -872,54 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5249,
+ "laeufe": 5250,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797119180.5649507,
    1797119480.3238983,
    1797119480.3238983,
    1797121090.5365517
   ],
   "stunde": [
-   {
-    "dauer": 143.40553379058838,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "FoyUnMACzjpfXBYmjH4UcdeYdUYwVcEGcfYKXNmKpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.070541103,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797119069.632186
-   },
-   {
-    "mint": "FWsb65zmWjZqQ3iDu3iyr1GqRYXUNvPb2Dk98U7Ppump",
-    "spaet": true,
-    "t": 1797119103.953135
-   },
-   {
-    "dauer": 313.68173837661743,
-    "ersteller_verkauft": false,
-    "kaeufer": 474,
-    "mint": "7HmYGXKZrjpCU8FW8sxxWji6tguJCfD6mDmmaobgpump",
-    "name": "BURNBALL",
-    "sol": 85.00536040699963,
-    "spaet": false,
-    "symbol": "BURNBALL",
-    "t": 1797119170.0066946
-   },
-   {
-    "dauer": 1742.840835571289,
-    "ersteller_verkauft": false,
-    "kaeufer": 365,
-    "mint": "7ZtH2pmPhD6dPP3VuAevVYqSTiBpapP1Jhucf19pump",
-    "name": "Blaster",
-    "sol": 87.56251105199982,
-    "spaet": false,
-    "symbol": "BLASTER",
-    "t": 1797119273.6370137
-   },
    {
     "mint": "H3Rh66Dfnu3w2TfsjMcRrH1yLpo8797H7dwqVtQ5pump",
     "spaet": true,
@@ -1365,6 +1326,39 @@
     "spaet": false,
     "symbol": "ConConAI",
     "t": 1797122469.2936735
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HrRrNQNRhsTdpX7dcSUw4SkkHuBfPocWxSrziwPpump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1797122628.8657334
+   },
+   {
+    "dauer": 387.87509870529175,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "5TVGZwgLXGPRua29wkKbn1ADuQyj79Kq4RiGAhaVpump",
+    "name": "crackcoin",
+    "sol": 0.13377016200000127,
+    "spaet": false,
+    "symbol": "crack",
+    "t": 1797122837.6745045
+   },
+   {
+    "dauer": 136.018785238266,
+    "ersteller_verkauft": true,
+    "kaeufer": 529,
+    "mint": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+    "name": "Pickles",
+    "sol": 85.00536008700013,
+    "spaet": false,
+    "symbol": "Pickles",
+    "t": 1797122843.379149
    }
   ],
   "uebersicht": 1797121090.5365517
