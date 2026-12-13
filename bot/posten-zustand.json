@@ -877,43 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5459,
+ "laeufe": 5460,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797177380.057497,
    1797180115.6544836,
    1797180715.9517436,
    1797180715.9517436
   ],
   "stunde": [
-   {
-    "dauer": 2.6795814037323,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2bFc7afeZ5tv26HG4Cf9WAiEAfiottq8MZo5s66Upump",
-    "name": "Pump",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PUMP",
-    "t": 1797177204.5696526
-   },
-   {
-    "mint": "ymgGfuh5VRURVamuBjQioGP1v1AGEBckMZuvPCppump",
-    "spaet": true,
-    "t": 1797177259.3088415
-   },
-   {
-    "dauer": 977.6222443580627,
-    "ersteller_verkauft": true,
-    "kaeufer": 566,
-    "mint": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
-    "name": "Norovirus",
-    "sol": 78.97755418999976,
-    "spaet": false,
-    "symbol": "NoV",
-    "t": 1797177363.1053228
-   },
    {
     "dauer": 111.5328118801117,
     "ersteller_verkauft": false,
@@ -1171,6 +1143,17 @@
     "spaet": false,
     "symbol": "BBC",
     "t": 1797180677.2202039
+   },
+   {
+    "dauer": 79.20996165275574,
+    "ersteller_verkauft": true,
+    "kaeufer": 97,
+    "mint": "DRqewC2jAz8eG3NdmD8uw5bkAxuowTKcEcujRhAEpump",
+    "name": "SpaceHouse",
+    "sol": 84.116246418,
+    "spaet": false,
+    "symbol": "SPACEHOUSE",
+    "t": 1797180857.1823847
    }
   ],
   "uebersicht": 1797177679.6601956
