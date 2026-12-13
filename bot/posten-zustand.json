@@ -872,59 +872,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5303,
+ "laeufe": 5304,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797134167.3928442,
    1797135067.6900032,
-   1797136009.913849
+   1797136009.913849,
+   1797137809.9206538
   ],
   "stunde": [
-   {
-    "dauer": 64.79779934883118,
-    "ersteller_verkauft": true,
-    "kaeufer": 121,
-    "mint": "4iQ2sKz8gewb4rMwjb2rJxU15BxndjxkzV3HRowupump",
-    "name": "World Series of Poker",
-    "sol": 75.24533772200003,
-    "spaet": false,
-    "symbol": "WSOP",
-    "t": 1797133942.5179253
-   },
-   {
-    "dauer": 895.0440039634705,
-    "ersteller_verkauft": true,
-    "kaeufer": 184,
-    "mint": "3S7L4oHAdLSVUCzYhNozjSYtbjmdYCHuA9YEvLYQpump",
-    "name": "Falcon 9 Reusable",
-    "sol": 85.005230144,
-    "spaet": false,
-    "symbol": "FALCON9",
-    "t": 1797133987.6797705
-   },
-   {
-    "dauer": 50.90482211112976,
-    "ersteller_verkauft": false,
-    "kaeufer": 56,
-    "mint": "9Gp5q9ffbC9hRBaX2k6hW8a6fEVgEdCMV1QAYv9Xpump",
-    "name": "Anthropic | Official Team",
-    "sol": 84.93831333700001,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797134031.5210981
-   },
-   {
-    "dauer": 775.9220628738403,
-    "ersteller_verkauft": false,
-    "kaeufer": 722,
-    "mint": "FpoJhR89FFLCsN97cEhFiCjVm75syARbRAXPABEypump",
-    "name": "dorse",
-    "sol": 84.13065466999971,
-    "spaet": false,
-    "symbol": "dorse",
-    "t": 1797134119.4850564
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1163,6 +1119,39 @@
     "spaet": false,
     "symbol": "SNOWFALL",
     "t": 1797137160.3057787
+   },
+   {
+    "dauer": 457.8367795944214,
+    "ersteller_verkauft": true,
+    "kaeufer": 136,
+    "mint": "36199rj3Uy72SYghnEaQizZhJJ3FMiPwqXoXRnYx13zT",
+    "name": "Google | Official Team",
+    "sol": 84.98853608500005,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1797137632.5543616
+   },
+   {
+    "dauer": 168.81746363639832,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4EFrJMBCRobuWEApDgFq2bAFUCeiAgau9RLCcJsLpump",
+    "name": "wind",
+    "sol": 0.18553501500000041,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797137683.2286513
+   },
+   {
+    "dauer": 213.999125957489,
+    "ersteller_verkauft": true,
+    "kaeufer": 296,
+    "mint": "HJND6ac6zxnUy8FzMc4hrvnkbjdzWDFaTepXrZM1pump",
+    "name": "ZK256 Bot",
+    "sol": 85.00536013199995,
+    "spaet": false,
+    "symbol": "ZK256",
+    "t": 1797137702.9335651
    }
   ],
   "uebersicht": 1797136310.0086734
