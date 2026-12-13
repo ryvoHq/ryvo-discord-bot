@@ -877,58 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5525,
+ "laeufe": 5526,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797195712.6698318,
    1797196312.1485066,
    1797196952.0429657,
    1797198152.2684708
   ],
   "stunde": [
-   {
-    "mint": "BCzuFrH6EKpCYZC9dQZnGN42GJqTHtapjrHTDNrypump",
-    "spaet": true,
-    "t": 1797195502.0467331
-   },
-   {
-    "mint": "GahHEFowiafwwz45xomHo5twYxEYpTVLVzyh9goPpump",
-    "spaet": true,
-    "t": 1797195517.2446578
-   },
-   {
-    "dauer": 1003.675895690918,
-    "ersteller_verkauft": true,
-    "kaeufer": 668,
-    "mint": "GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump",
-    "name": "Solchy",
-    "sol": 85.00536149899982,
-    "spaet": false,
-    "symbol": "SOLCHY",
-    "t": 1797195588.209932
-   },
-   {
-    "mint": "C9rimZpnw16CyuENy5KpyuKe3jxLQWqnbzhAgzCUpump",
-    "spaet": true,
-    "t": 1797195600.5660212
-   },
-   {
-    "dauer": 173.8637340068817,
-    "ersteller_verkauft": true,
-    "kaeufer": 497,
-    "mint": "6yxJ9HjTT2eLdLSaXUVvTdjhbL3qUezT6fXQ4xJSpump",
-    "name": "Fomocat",
-    "sol": 84.85806793899991,
-    "spaet": false,
-    "symbol": "FOMOCAT",
-    "t": 1797195674.4680154
-   },
-   {
-    "mint": "BLS5uo2wuDnmT4m6VBzBnEu2dwhTkQK54Fbqn6n9pump",
-    "spaet": true,
-    "t": 1797195741.2319942
-   },
    {
     "dauer": 105.90709590911865,
     "ersteller_verkauft": true,
@@ -1199,6 +1156,44 @@
     "mint": "62SfVeakNz7kvRNp3pFGba4rzEpJ99dNkMhXkSwepump",
     "spaet": true,
     "t": 1797199029.812231
+   },
+   {
+    "mint": "CDcstaPf9TuazgPVAid7zSR9obhmqmkxtS561fVJpump",
+    "spaet": true,
+    "t": 1797199064.654535
+   },
+   {
+    "dauer": 170.37601041793823,
+    "ersteller_verkauft": false,
+    "kaeufer": 585,
+    "mint": "EexEwF8hubFmZYr22bQD8NnY7gdbTvQhgUq5QUStpump",
+    "name": "The Musk-rat",
+    "sol": 102.24416159399983,
+    "spaet": false,
+    "symbol": "Musk-rat",
+    "t": 1797199095.3662279
+   },
+   {
+    "dauer": 81.67772936820984,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "HNYBRQbpvrzgoeuaWNUZtLuQZdiZbj1w4h9zi4RUpump",
+    "name": "REWARDS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "REWARDS",
+    "t": 1797199144.9467664
+   },
+   {
+    "dauer": 119.92034029960632,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "C9obboZHQq11JbptRjUjrpTi9tbh42VsSenRQwWXTQFn",
+    "name": "Frosty Santa",
+    "sol": 0.299579762,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797199296.9608386
    }
   ],
   "uebersicht": 1797197252.7288833
@@ -1263,7 +1258,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-12",
+ "swing_tag": "2026-12-13",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-13"
