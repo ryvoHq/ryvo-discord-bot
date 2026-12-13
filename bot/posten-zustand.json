@@ -877,63 +877,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5479,
+ "laeufe": 5480,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797182874.9994683,
    1797183775.6071503
   ],
   "stunde": [
-   {
-    "dauer": 109.3931736946106,
-    "ersteller_verkauft": true,
-    "kaeufer": 404,
-    "mint": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
-    "name": "Housecoin",
-    "sol": 67.70524475999986,
-    "spaet": false,
-    "symbol": "Housecoin",
-    "t": 1797182706.0184846
-   },
-   {
-    "dauer": 367.18361258506775,
-    "ersteller_verkauft": true,
-    "kaeufer": 165,
-    "mint": "EJv79H7nRct7ESpwLzvji1xZcsEKLsS8ZwkuSSwbpump",
-    "name": "Pepe In Pain",
-    "sol": 86.69774414899999,
-    "spaet": false,
-    "symbol": "PIP",
-    "t": 1797182780.16912
-   },
-   {
-    "mint": "HdjKadx8yGLxyoW6Nk7z5XZfdx9WYxDxzqQ3ViEApump",
-    "spaet": true,
-    "t": 1797182845.7379985
-   },
-   {
-    "dauer": 219.99928092956543,
-    "ersteller_verkauft": true,
-    "kaeufer": 710,
-    "mint": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
-    "name": "Catecoin",
-    "sol": 78.88214539999996,
-    "spaet": false,
-    "symbol": "CATE",
-    "t": 1797182849.1404192
-   },
-   {
-    "dauer": 1.3353033065795898,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "9KoqEXPxvDCGnnGFosypiABhurXPrrxt1FzttGhqpump",
-    "name": "Housecoin",
-    "sol": 85.00535906,
-    "spaet": false,
-    "symbol": "Housecoin",
-    "t": 1797182912.588
-   },
    {
     "dauer": 157.1474540233612,
     "ersteller_verkauft": false,
@@ -1135,6 +1085,11 @@
     "spaet": false,
     "symbol": "HODLFI",
     "t": 1797186211.1283638
+   },
+   {
+    "mint": "5PrbTaJ3cD2FR7MyWmQxaCC1Lun6fqWn4c85JKG6pump",
+    "spaet": true,
+    "t": 1797186274.475597
    }
   ],
   "uebersicht": 1797185614.6855426
