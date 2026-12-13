@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5255,
+ "laeufe": 5256,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -881,22 +881,6 @@
    1797123837.7094934
   ],
   "stunde": [
-   {
-    "mint": "J8UdCrXg2pSMrMx5ekg1S3tL8UUhkGZxxhZ5neYzpump",
-    "spaet": true,
-    "t": 1797120690.9071555
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
-    "name": "Beat Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BEPE",
-    "t": 1797120699.615634
-   },
    {
     "dauer": 87.74187445640564,
     "ersteller_verkauft": true,
@@ -1377,6 +1361,17 @@
     "spaet": false,
     "symbol": "10000x",
     "t": 1797124125.140148
+   },
+   {
+    "dauer": 224.53174567222595,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "Eub9jWHTWS3PfbxkbhtJEAQsPfbaGoVkQGomTrFMpump",
+    "name": "UNDERTAKER",
+    "sol": 0.10983815300000008,
+    "spaet": false,
+    "symbol": "UNDER",
+    "t": 1797124362.1897893
    }
   ],
   "uebersicht": 1797121090.5365517
