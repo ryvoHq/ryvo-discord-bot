@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5347,
+ "laeufe": 5348,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -880,39 +880,6 @@
    1797149685.5876024
   ],
   "stunde": [
-   {
-    "dauer": 299.44542121887207,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "5F8XrJQiq7HZF7st14kNkK4EAoWapgdaAKigK551pump",
-    "name": "Speedrun to 100 Million",
-    "sol": 0.14540405600000003,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1797146100.6029491
-   },
-   {
-    "dauer": 112.23695397377014,
-    "ersteller_verkauft": true,
-    "kaeufer": 276,
-    "mint": "3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump",
-    "name": "ZK256",
-    "sol": 79.844555974,
-    "spaet": false,
-    "symbol": "ZKOIN",
-    "t": 1797146186.6422708
-   },
-   {
-    "dauer": 72.60555219650269,
-    "ersteller_verkauft": false,
-    "kaeufer": 67,
-    "mint": "FPZAt2Niz1y1tKbYRTef61gZoGLop55Bh2YPZ4Edpump",
-    "name": "Adapt WSOP",
-    "sol": 85.00535916000003,
-    "spaet": false,
-    "symbol": "Adapt",
-    "t": 1797146329.5410402
-   },
    {
     "dauer": 140.1491711139679,
     "ersteller_verkauft": false,
@@ -1212,6 +1179,28 @@
     "spaet": false,
     "symbol": "KRONOS",
     "t": 1797149557.288051
+   },
+   {
+    "dauer": 155.64244318008423,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR",
+    "name": "Wild Cactus",
+    "sol": 0.13963006400000016,
+    "spaet": false,
+    "symbol": "CACTUS",
+    "t": 1797149777.932823
+   },
+   {
+    "dauer": 551.9343185424805,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "BzhrCnJ81tJGBbYRz2Do3ncbWUxDp8hZYxjibvY2pump",
+    "name": "Contagious",
+    "sol": 0.14549423999999997,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797149825.750006
    }
   ],
   "uebersicht": 1797147243.8162415
