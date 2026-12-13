@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5448,
+ "laeufe": 5449,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,17 +887,6 @@
    1797177380.057497
   ],
   "stunde": [
-   {
-    "dauer": 0.0009524822235107422,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "CDcJV7Af4SrgvAp1GyaJYtbfJS6wHfNt8r75UCNpump",
-    "name": "Have You Tried Unplugging?",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "UNPLUGGED",
-    "t": 1797174132.8881116
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1198,6 +1187,22 @@
     "spaet": false,
     "symbol": "FHC",
     "t": 1797177523.329883
+   },
+   {
+    "mint": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+    "spaet": true,
+    "t": 1797177756.4936926
+   },
+   {
+    "dauer": 1944.5864644050598,
+    "ersteller_verkauft": true,
+    "kaeufer": 388,
+    "mint": "6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump",
+    "name": "MiaoMiao Coin",
+    "sol": 62.08523732099979,
+    "spaet": false,
+    "symbol": "MiaoMiao",
+    "t": 1797177872.2830155
    }
   ],
   "uebersicht": 1797177679.6601956
