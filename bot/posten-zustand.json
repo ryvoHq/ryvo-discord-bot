@@ -872,20 +872,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5297,
+ "laeufe": 5298,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797133867.829259,
    1797134167.3928442,
-   1797135067.6900032
+   1797135067.6900032,
+   1797136009.913849
   ],
   "stunde": [
-   {
-    "mint": "G8HyD7QeNUdfbzcZWPG3jCJBF6MPLcfKZ3ULdJoTdead",
-    "spaet": true,
-    "t": 1797132370.250451
-   },
    {
     "mint": "Cn49i3rCf4ZFtAXZkSqbXrQX2fmEkNKERX9PhMDKe6iQ",
     "spaet": true,
@@ -1168,6 +1164,17 @@
     "mint": "2mSmZZ63WDaHNguxHXnEghT1TqbmMbiYjz6jvfrRpump",
     "spaet": true,
     "t": 1797135534.5867975
+   },
+   {
+    "dauer": 344.5654866695404,
+    "ersteller_verkauft": true,
+    "kaeufer": 613,
+    "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
+    "name": "Oldest AI Agent",
+    "sol": 86.08684332799974,
+    "spaet": false,
+    "symbol": "ZK256",
+    "t": 1797135942.894977
    }
   ],
   "uebersicht": 1797132030.0423417
