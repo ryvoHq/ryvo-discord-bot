@@ -877,49 +877,16 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5446,
+ "laeufe": 5447,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797173740.8438087,
    1797174640.6812086,
    1797176480.4111826,
-   1797177080.0867264
+   1797177080.0867264,
+   1797177380.057497
   ],
   "stunde": [
-   {
-    "dauer": 72.18972444534302,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "xBAX94mgMmM5SmBdT9295sKiywdQDQACMvRt33rpump",
-    "name": "laptop",
-    "sol": 0.515303126,
-    "spaet": false,
-    "symbol": "lptp",
-    "t": 1797173607.7052433
-   },
-   {
-    "dauer": 745.4852545261383,
-    "ersteller_verkauft": false,
-    "kaeufer": 302,
-    "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
-    "name": "Vibed",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Vibed",
-    "t": 1797173683.1532326
-   },
-   {
-    "dauer": 207.59885239601135,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "9noe3eBEtTyqpjbTDgwdkpjUt8hMyZeyMzkdyaNpump",
-    "name": "SEED",
-    "sol": 0.25905280499999983,
-    "spaet": false,
-    "symbol": "SEED",
-    "t": 1797173720.3822188
-   },
    {
     "dauer": 344.58863258361816,
     "ersteller_verkauft": false,
@@ -1259,6 +1226,33 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1797177040.2797315
+   },
+   {
+    "dauer": 2.6795814037323,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2bFc7afeZ5tv26HG4Cf9WAiEAfiottq8MZo5s66Upump",
+    "name": "Pump",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1797177204.5696526
+   },
+   {
+    "mint": "ymgGfuh5VRURVamuBjQioGP1v1AGEBckMZuvPCppump",
+    "spaet": true,
+    "t": 1797177259.3088415
+   },
+   {
+    "dauer": 977.6222443580627,
+    "ersteller_verkauft": true,
+    "kaeufer": 566,
+    "mint": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+    "name": "Norovirus",
+    "sol": 78.97755418999976,
+    "spaet": false,
+    "symbol": "NoV",
+    "t": 1797177363.1053228
    }
   ],
   "uebersicht": 1797174040.7291756
