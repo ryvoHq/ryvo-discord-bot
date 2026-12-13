@@ -877,38 +877,15 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5444,
+ "laeufe": 5445,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797173140.9599829,
    1797173740.8438087,
    1797174640.6812086,
    1797176480.4111826
   ],
   "stunde": [
-   {
-    "dauer": 179.97972631454468,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "62H4eNRyb8GEcCAyt6qX4uMaap4N7rtXE1ru4Nd1pump",
-    "name": "speedrun",
-    "sol": 0.39202170999999997,
-    "spaet": false,
-    "symbol": "speedrun",
-    "t": 1797172907.5050402
-   },
-   {
-    "dauer": 745.8457605838776,
-    "ersteller_verkauft": false,
-    "kaeufer": 538,
-    "mint": "F6nkM1R4hH5fBpmt8kMgdG9ANiApDsSvR6J1574Hpump",
-    "name": "Borders",
-    "sol": 84.35926649099969,
-    "spaet": false,
-    "symbol": "Borders",
-    "t": 1797173028.478836
-   },
    {
     "mint": "71mLKxhZaM5cRPLrf2opuYgTYhAEbjfPwjcv3m3Epump",
     "spaet": true,
@@ -1246,6 +1223,44 @@
     "spaet": false,
     "symbol": "JEMO",
     "t": 1797176307.0093489
+   },
+   {
+    "dauer": 223.42334580421448,
+    "ersteller_verkauft": true,
+    "kaeufer": 208,
+    "mint": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+    "name": "Norovirus",
+    "sol": 85.00422404199998,
+    "spaet": false,
+    "symbol": "Norovirus",
+    "t": 1797176601.1528573
+   },
+   {
+    "mint": "6MduNzmBCkco3VV22wcEkbR1ecxaf1PceaYXTSLTpump",
+    "spaet": true,
+    "t": 1797176649.5645099
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "vjHRVWW2EebqiQDV3RzL5R7QcWyxqzqAMFpBiespump",
+    "name": "MARVEL ENTERTAINMENT",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797176702.7262692
+   },
+   {
+    "dauer": 57.406848430633545,
+    "ersteller_verkauft": false,
+    "kaeufer": 70,
+    "mint": "ASP97WxYZyhYGZue1YaZ3v2fcnGNu9h6G2pHPnsXpump",
+    "name": "TwoStrangers",
+    "sol": 85.02920662200005,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1797176718.0144706
    }
   ],
   "uebersicht": 1797174040.7291756
