@@ -872,7 +872,7 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5248,
+ "laeufe": 5249,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -882,11 +882,6 @@
    1797121090.5365517
   ],
   "stunde": [
-   {
-    "mint": "9H3DjuQPaj6LSatqvueaXQbqPwthwiUyojV2jHv2pump",
-    "spaet": true,
-    "t": 1797118970.2309225
-   },
    {
     "dauer": 143.40553379058838,
     "ersteller_verkauft": true,
@@ -1326,6 +1321,50 @@
     "spaet": false,
     "symbol": "crack",
     "t": 1797122190.1476264
+   },
+   {
+    "dauer": 400.47297716140747,
+    "ersteller_verkauft": true,
+    "kaeufer": 116,
+    "mint": "9t77JAXRmxfwN9cgC9VRBLNbDJsVAu868ekKfXrTAbRH",
+    "name": "Claude | Official",
+    "sol": 85.00535940799998,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1797122329.681362
+   },
+   {
+    "dauer": 287.970237493515,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "5JUDTSd26V9zXn54MXQcBWXQLsM5YDC4tg4gcCqQpump",
+    "name": "CASPER 1B",
+    "sol": 1.1337065770000028,
+    "spaet": false,
+    "symbol": "CASPER",
+    "t": 1797122384.9136176
+   },
+   {
+    "dauer": 298.26806020736694,
+    "ersteller_verkauft": true,
+    "kaeufer": 377,
+    "mint": "7hSJ6FjCTcyUWM5nLSqrYagTpHhYN7dCSNV1vwAFpump",
+    "name": "hac",
+    "sol": 85.00536053799962,
+    "spaet": false,
+    "symbol": "hac",
+    "t": 1797122465.4005132
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "x8Ccr1WSjdaQ75fZDQw5pAECvTx6RDP6coVYpknpump",
+    "name": "ConConAI",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ConConAI",
+    "t": 1797122469.2936735
    }
   ],
   "uebersicht": 1797121090.5365517
