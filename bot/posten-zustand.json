@@ -872,46 +872,13 @@
  "lab_scan": "2026-12-13",
  "lab_tageslog": [],
  "lab_woche": "2026-W49",
- "laeufe": 5329,
+ "laeufe": 5330,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797142404.5589027
   ],
   "stunde": [
-   {
-    "dauer": 224.09272503852844,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "Cz3xS7Y4TvAhEABX44RFHAicuSXQ385CpzpbYm4npump",
-    "name": "DarkEmpireToken2",
-    "sol": 0.1783309509999993,
-    "spaet": false,
-    "symbol": "$DEMP2",
-    "t": 1797141070.1400285
-   },
-   {
-    "dauer": 63.440791606903076,
-    "ersteller_verkauft": false,
-    "kaeufer": 55,
-    "mint": "JArd6tTBz8YBLCcvem3Jsz86qRbaUmGVazywwDAypump",
-    "name": "MM Coin",
-    "sol": 86.55314000900003,
-    "spaet": false,
-    "symbol": "MetaMask",
-    "t": 1797141109.87852
-   },
-   {
-    "dauer": 477.97973918914795,
-    "ersteller_verkauft": false,
-    "kaeufer": 112,
-    "mint": "n5Uh8eRnux1dtAYapYJbQ26Zp9c7G9tywKUB3StxLnC",
-    "name": "Bitcoin Panic",
-    "sol": 85.00535930000004,
-    "spaet": false,
-    "symbol": "PANIC",
-    "t": 1797141215.7940226
-   },
    {
     "dauer": 180.83662843704224,
     "ersteller_verkauft": true,
@@ -1129,6 +1096,16 @@
     "spaet": false,
     "symbol": "MOOLAH",
     "t": 1797144492.2533252
+   },
+   {
+    "mint": "6xTLXdNuEQoqSyqY5BxjC8LTi8UmWRqMqQZ9WXsqpump",
+    "spaet": true,
+    "t": 1797144565.3369353
+   },
+   {
+    "mint": "FGUZs8UkE2LHJNz5pNfQ2k4DRwm8m8MZGiLEYp6Hpump",
+    "spaet": true,
+    "t": 1797144711.785578
    }
   ],
   "uebersicht": 1797143604.4140158
