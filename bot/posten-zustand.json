@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5571,
+ "laeufe": 5572,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,17 +887,6 @@
    1797211572.6516924
   ],
   "stunde": [
-   {
-    "dauer": 102.59889698028564,
-    "ersteller_verkauft": true,
-    "kaeufer": 479,
-    "mint": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
-    "name": "Self Replicating Inu",
-    "sol": 82.19508614499998,
-    "spaet": false,
-    "symbol": "SRI",
-    "t": 1797208053.4945695
-   },
    {
     "dauer": 169.97237348556519,
     "ersteller_verkauft": false,
@@ -1212,6 +1201,55 @@
     "mint": "GiBt4ESVxzBDLVWkXJde4BnHLRH61Sx87qgnVM5Tpump",
     "spaet": true,
     "t": 1797211546.7805092
+   },
+   {
+    "mint": "BMx4GkhZ1j7Md6in3KWjDp6gC1sA2FVEszb1t5DrETCH",
+    "spaet": true,
+    "t": 1797211664.18524
+   },
+   {
+    "dauer": 36.721635818481445,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "8e1pdxLrqCQvjzHVeJ1YLCNjFuo6cbstfecyEryVpump",
+    "name": "ocaleb",
+    "sol": 61.21111921299995,
+    "spaet": false,
+    "symbol": "ocaleb",
+    "t": 1797211752.8337514
+   },
+   {
+    "dauer": 103.59241986274719,
+    "ersteller_verkauft": true,
+    "kaeufer": 52,
+    "mint": "FUbVrGsM5YSkc7QmjTEcbeRXH214soggqZfU363ULEKU",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535914900006,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797211830.8271976
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "p1xHwVdaySNR5RD8E4WCp3X1ARCbmk8HwuWZXUtpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797211839.8068044
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YaodL8Q4WvioNyVQqQWk3tehoHYZrNLZsHqZZ9jpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797211853.1880515
    }
   ],
   "uebersicht": 1797208203.6589668
