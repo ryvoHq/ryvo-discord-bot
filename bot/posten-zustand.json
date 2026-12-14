@@ -888,54 +888,15 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5633,
+ "laeufe": 5634,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797225608.059157,
    1797225908.147964,
    1797226808.1568506,
    1797228374.5844624
   ],
   "stunde": [
-   {
-    "dauer": 133.86462688446045,
-    "ersteller_verkauft": false,
-    "kaeufer": 160,
-    "mint": "22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump",
-    "name": "パンチ",
-    "sol": 85.00535934700001,
-    "spaet": false,
-    "symbol": "Punch",
-    "t": 1797225472.6625524
-   },
-   {
-    "mint": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump",
-    "spaet": true,
-    "t": 1797225579.6770768
-   },
-   {
-    "dauer": 1311.5761532783508,
-    "ersteller_verkauft": false,
-    "kaeufer": 518,
-    "mint": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
-    "name": "Echo",
-    "sol": 79.380159376,
-    "spaet": false,
-    "symbol": "ECHO",
-    "t": 1797225592.9683528
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "85P4ScfCVST5GPtnVieD8ou43yDf3PETSyFK8Z1mpump",
-    "name": "Trump Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1797225609.361099
-   },
    {
     "dauer": 486.750146150589,
     "ersteller_verkauft": true,
@@ -1208,6 +1169,22 @@
     "spaet": false,
     "symbol": "FOMO",
     "t": 1797228813.0813944
+   },
+   {
+    "mint": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump",
+    "spaet": true,
+    "t": 1797229031.7654102
+   },
+   {
+    "dauer": 1401.8936021327972,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "8k2DVoA6PncKaCNc5R5yawSg3RjHyFoDYkuaVsJ2pump",
+    "name": "PIMP.fund",
+    "sol": 0.12241127200000039,
+    "spaet": false,
+    "symbol": "luts",
+    "t": 1797229174.229141
    }
   ],
   "uebersicht": 1797228079.166584
