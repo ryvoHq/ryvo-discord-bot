@@ -888,35 +888,14 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5620,
+ "laeufe": 5621,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797222558.0545013
+   1797222558.0545013,
+   1797225608.059157
   ],
   "stunde": [
-   {
-    "dauer": 42.68871712684631,
-    "ersteller_verkauft": false,
-    "kaeufer": 56,
-    "mint": "Dn784YEMjHw8jNbkQFRf6JVuD1xoGbNpbkWqMsDZpump",
-    "name": "Ondo Finance",
-    "sol": 85.00535915799995,
-    "spaet": false,
-    "symbol": "Ondo",
-    "t": 1797221764.4392757
-   },
-   {
-    "dauer": 328.7113444805145,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "B5HhvT9bcoujhfhyi5rvfxjzx6qJyHWPqwtefD6ypump",
-    "name": "lamumu",
-    "sol": 0.13887742000000006,
-    "spaet": false,
-    "symbol": "lamumu",
-    "t": 1797221959.4586718
-   },
    {
     "dauer": 102.39189267158508,
     "ersteller_verkauft": false,
@@ -1122,6 +1101,33 @@
     "spaet": false,
     "symbol": "SOOTS",
     "t": 1797224999.9679427
+   },
+   {
+    "dauer": 133.86462688446045,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump",
+    "name": "パンチ",
+    "sol": 85.00535934700001,
+    "spaet": false,
+    "symbol": "Punch",
+    "t": 1797225472.6625524
+   },
+   {
+    "mint": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump",
+    "spaet": true,
+    "t": 1797225579.6770768
+   },
+   {
+    "dauer": 1311.5761532783508,
+    "ersteller_verkauft": false,
+    "kaeufer": 518,
+    "mint": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+    "name": "Echo",
+    "sol": 79.380159376,
+    "spaet": false,
+    "symbol": "ECHO",
+    "t": 1797225592.9683528
    }
   ],
   "uebersicht": 1797223758.934957
