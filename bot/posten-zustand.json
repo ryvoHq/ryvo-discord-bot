@@ -888,29 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5682,
+ "laeufe": 5683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797241493.6826499
   ],
   "stunde": [
-   {
-    "dauer": 69.2014570236206,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Eg4t4UF3DS6uCMAa1T2QywQ6tuEWV2VjXMPtp725pump",
-    "name": "ROBOT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROBOT",
-    "t": 1797238902.765817
-   },
-   {
-    "mint": "FJiboCfpfbtWY9enaBPw9Eui9NRA15vX7g37Tuyipump",
-    "spaet": true,
-    "t": 1797239128.6326654
-   },
    {
     "dauer": 31.18130660057068,
     "ersteller_verkauft": false,
@@ -1179,6 +1163,27 @@
     "spaet": false,
     "symbol": "BROK",
     "t": 1797242412.8782732
+   },
+   {
+    "mint": "D1tg1t89mfjC4t8QJGibqdfKG1fwUyHxTztSXdYPpump",
+    "spaet": true,
+    "t": 1797242546.4684038
+   },
+   {
+    "mint": "9kDtFY6ymtFqzJdFCcJ6Td5NP7R3RSvuCrwNzBxvpump",
+    "spaet": true,
+    "t": 1797242593.8719273
+   },
+   {
+    "dauer": 75.11975884437561,
+    "ersteller_verkauft": true,
+    "kaeufer": 362,
+    "mint": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+    "name": "Santa Chrome",
+    "sol": 85.005359974,
+    "spaet": false,
+    "symbol": "CHROME",
+    "t": 1797242594.3883054
    }
   ],
   "uebersicht": 1797239024.8702984
