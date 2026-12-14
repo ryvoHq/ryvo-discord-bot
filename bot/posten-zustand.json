@@ -877,29 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5602,
+ "laeufe": 5603,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "dauer": 194.36902713775635,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "3PGQb9RoT7qhv2UkBK5hTTs6tGjenQ2acazWF3vvpump",
-    "name": "Marilyn Fanson ",
-    "sol": 0.17531286600000012,
-    "spaet": false,
-    "symbol": "ManFan",
-    "t": 1797216962.1496007
-   },
-   {
-    "mint": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
-    "spaet": true,
-    "t": 1797217081.615917
-   },
    {
     "dauer": 1152.135532617569,
     "ersteller_verkauft": false,
@@ -1197,6 +1181,39 @@
     "spaet": false,
     "symbol": "BCAT",
     "t": 1797220361.1080146
+   },
+   {
+    "dauer": 52.642380237579346,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "3KmcAUTxrUgCZ8c8ohwvBLRiT6UENFdMGn3CeHrkpump",
+    "name": "DICE",
+    "sol": 5.218765163,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797220569.9334962
+   },
+   {
+    "dauer": 33.28703737258911,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "6UFcHwznjCVLaHnsWXDy8uASBsuXPVVsWV1eV6wSpump",
+    "name": "MAGIC INTERNET MONEY",
+    "sol": 9.460055924999999,
+    "spaet": false,
+    "symbol": "MIM",
+    "t": 1797220677.1934426
+   },
+   {
+    "dauer": 555.1357822418213,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "7wb9BffFm1bpCzyGtN9HF3UANTageHLxb6Qw2PdYpump",
+    "name": "mayhem",
+    "sol": 2.1780599079999905,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1797220682.2005193
    }
   ],
   "uebersicht": 1797220111.6958272
