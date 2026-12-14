@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5678,
+ "laeufe": 5679,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -896,17 +896,6 @@
    1797241493.6826499
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CZC1QuLMo668gtWcvxBbG2EzLrDALp4tTVUtewKpump",
-    "name": "United Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797238036.7653356
-   },
    {
     "dauer": 115.66140365600586,
     "ersteller_verkauft": true,
@@ -1165,6 +1154,49 @@
     "mint": "8XNDPqWRaeop2R7CgvQCtUSfnkkEd5KppZzz7AnSpump",
     "spaet": true,
     "t": 1797241417.5865915
+   },
+   {
+    "mint": "8kF9ryz87EiYbLxRJgNJgbKTYPcAord44nd7JRJqpump",
+    "spaet": true,
+    "t": 1797241569.9741488
+   },
+   {
+    "mint": "CW8dsa9wB81ySRoFzsUWzaHy8RtigwiiP6TscGhopump",
+    "spaet": true,
+    "t": 1797241603.1446683
+   },
+   {
+    "dauer": 79.56642842292786,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "vTLz56tyCXh9kUCHSjGCqBzbWrd7D68F15x3wJvpump",
+    "name": "Doomed Yeti",
+    "sol": 0.9601510639999998,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1797241686.9626203
+   },
+   {
+    "dauer": 314.5677728652954,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "3kwHVg6XCCtDGoECtFf1MCj9dsbroHYX55629C7ypump",
+    "name": "e-shrincs",
+    "sol": 0.2600142080000002,
+    "spaet": false,
+    "symbol": "ess",
+    "t": 1797241725.9828172
+   },
+   {
+    "dauer": 262.58210492134094,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HVRkYNNnav9b4KWyreyGTMPefb9LVssux6KafRr1zrDa",
+    "name": "Elon's Hat",
+    "sol": 0.054404372000000194,
+    "spaet": false,
+    "symbol": "HAT",
+    "t": 1797241752.4515562
    }
   ],
   "uebersicht": 1797239024.8702984
