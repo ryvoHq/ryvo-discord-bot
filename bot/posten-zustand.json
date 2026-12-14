@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5568,
+ "laeufe": 5569,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,50 +887,6 @@
    1797210074.3418827
   ],
   "stunde": [
-   {
-    "dauer": 276.62739992141724,
-    "ersteller_verkauft": true,
-    "kaeufer": 58,
-    "mint": "F14wBMqLmnpmz9qAdqjRDhsUancsUqPmJPMhgbhy9YpZ",
-    "name": "Anthropic | Official Team",
-    "sol": 85.92951286800005,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797207385.3463228
-   },
-   {
-    "dauer": 326.3311924934387,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "3fv6FY1f37jNMRwCnopow11X7wETrQQES3t6v8yRpump",
-    "name": "Donut Inu",
-    "sol": 0.5514787520000004,
-    "spaet": false,
-    "symbol": "Donut Inu",
-    "t": 1797207436.971544
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dyn2XXhiWCeRKbuiVemCn1NzLYWd9JStQ1ovZfSbpump",
-    "name": "RIZZMAS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Rizzmas",
-    "t": 1797207555.1553845
-   },
-   {
-    "dauer": 762.7969825267792,
-    "ersteller_verkauft": true,
-    "kaeufer": 883,
-    "mint": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
-    "name": "Twitchcoin",
-    "sol": 117.67978195099984,
-    "spaet": false,
-    "symbol": "TWITCH",
-    "t": 1797207654.841384
-   },
    {
     "dauer": 107.18408560752869,
     "ersteller_verkauft": true,
@@ -1230,6 +1186,38 @@
     "spaet": false,
     "symbol": "ocalebsolo",
     "t": 1797210932.4161792
+   },
+   {
+    "mint": "J7cAnap57m966MXA5J5vbotCQEhjFTiTBm4eXCA7pump",
+    "spaet": true,
+    "t": 1797211030.0267134
+   },
+   {
+    "mint": "3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump",
+    "spaet": true,
+    "t": 1797211138.4672456
+   },
+   {
+    "dauer": 116.61065435409546,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "7TDCuZSbdvrLTMghNKWGD2AV4TPbmBNBkHeX2HBBCo1U",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535912800004,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797211150.708484
+   },
+   {
+    "dauer": 22.54687190055847,
+    "ersteller_verkauft": false,
+    "kaeufer": 52,
+    "mint": "FT5Jkm8A8yATAgBAhmDHBcqPnMRTcnKaFMMV5tqspump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535914000001,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797211268.1684546
    }
   ],
   "uebersicht": 1797208203.6589668
