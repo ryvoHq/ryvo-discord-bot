@@ -888,18 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5672,
+ "laeufe": 5673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797238723.8949082
   ],
   "stunde": [
-   {
-    "mint": "78UDg9SczLhLi4Fq8HxFhknM9WN2uxMSrQ6YHBwTvhKn",
-    "spaet": true,
-    "t": 1797236130.0007463
-   },
    {
     "dauer": 103.38167095184326,
     "ersteller_verkauft": false,
@@ -1019,6 +1014,39 @@
     "mint": "FJiboCfpfbtWY9enaBPw9Eui9NRA15vX7g37Tuyipump",
     "spaet": true,
     "t": 1797239128.6326654
+   },
+   {
+    "dauer": 31.18130660057068,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3yqE1TiZypfCv5uLizLBtC1XCBqZH8hG32e4A8KQpump",
+    "name": "Hermes",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Hermes",
+    "t": 1797239806.4715886
+   },
+   {
+    "dauer": 34.91399073600769,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "FrKz97f6LQm1RpbVKVawnwwrpQoTR1dcpsxeZCWHpump",
+    "name": "FIGHT",
+    "sol": 85.00535914599996,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1797239884.1633093
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DgDvFaBKgZktVnLGyD8LZjrCCKyxK5D615ZqDCwpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797239904.7384868
    }
   ],
   "uebersicht": 1797239024.8702984
