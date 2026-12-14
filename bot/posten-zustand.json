@@ -888,24 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5690,
+ "laeufe": 5691,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797241493.6826499,
    1797243346.062969
   ],
   "stunde": [
-   {
-    "mint": "6GqLBqPbdxZtK2mowERcAGMrYhz4CzQjWXjQRNSjpump",
-    "spaet": true,
-    "t": 1797241384.8737526
-   },
-   {
-    "mint": "8XNDPqWRaeop2R7CgvQCtUSfnkkEd5KppZzz7AnSpump",
-    "spaet": true,
-    "t": 1797241417.5865915
-   },
    {
     "mint": "8kF9ryz87EiYbLxRJgNJgbKTYPcAord44nd7JRJqpump",
     "spaet": true,
@@ -1099,6 +1088,28 @@
     "spaet": false,
     "symbol": "HANS",
     "t": 1797244691.4730823
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "eaHorsVet4QDeGrccPBf4ch6GxRtbhyK5h8aDUopump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797245054.0799494
+   },
+   {
+    "dauer": 2874.0594403743744,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "34wVqavm5pCd45XHhKDfgi2pUpJgzXvLkuFjJRpU1xfi",
+    "name": "Spicy Shark",
+    "sol": 0.09586121800000028,
+    "spaet": false,
+    "symbol": "SPSHA",
+    "t": 1797245056.9421105
    }
   ],
   "uebersicht": 1797243046.7529252
