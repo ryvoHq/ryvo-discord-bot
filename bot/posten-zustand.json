@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-13",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-13",
+ "chart_tag": "2026-12-14",
  "ebenen_krypto": "2026-12-14",
  "ebenen_trad": "2026-12-13",
  "ezb_tag": "2026-12-11",
@@ -883,29 +883,19 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-13",
- "krypto_tag": "2026-12-13",
+ "krypto_tag": "2026-12-14",
  "lab_log_tag": "2026-12-13",
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5642,
+ "laeufe": 5643,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797228374.5844624
+   1797228374.5844624,
+   1797231727.8391733
   ],
   "stunde": [
-   {
-    "dauer": 78.37314009666443,
-    "ersteller_verkauft": false,
-    "kaeufer": 319,
-    "mint": "2TuNrwRg1KBmAGoTS8ZgiGkXcGSReyL8syByZt7qpump",
-    "name": "GANG WARS",
-    "sol": 83.22889169699997,
-    "spaet": false,
-    "symbol": "GANGWARS",
-    "t": 1797228062.5490818
-   },
    {
     "dauer": 177.83937668800354,
     "ersteller_verkauft": true,
@@ -1084,9 +1074,47 @@
     "mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
     "spaet": true,
     "t": 1797231325.5052984
+   },
+   {
+    "dauer": 560.2738411426544,
+    "ersteller_verkauft": false,
+    "kaeufer": 439,
+    "mint": "FFENmguD1GcYTQgNokBKx2yWDukdAbBmdKyHgvPmpump",
+    "name": "himster",
+    "sol": 89.46123848299995,
+    "spaet": false,
+    "symbol": "himster",
+    "t": 1797231476.0882845
+   },
+   {
+    "dauer": 52.93845772743225,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "7LcfevRi5UF3iRLaPhmqGJHfLjzeGzAozADVfmqpump",
+    "name": "Bitcoin Pepe",
+    "sol": 84.76663990500003,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1797231514.0365667
+   },
+   {
+    "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+    "spaet": true,
+    "t": 1797231613.8431728
+   },
+   {
+    "dauer": 162.70014095306396,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "AxgPzfdNtkcZNrGPhPWSZ8r2SUvCL1ebmVG4UrZHpump",
+    "name": "MoonCat",
+    "sol": 1.0176002219999996,
+    "spaet": false,
+    "symbol": "cMOON",
+    "t": 1797231630.9122775
    }
   ],
-  "uebersicht": 1797228079.166584
+  "uebersicht": 1797231727.8391733
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
