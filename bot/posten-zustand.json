@@ -877,38 +877,15 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5555,
+ "laeufe": 5556,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797203962.096548,
    1797204262.397199,
    1797205161.977439,
    1797206403.57397
   ],
   "stunde": [
-   {
-    "dauer": 194.20132541656494,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "3rtSdtwM8rkCoukidGhv5zDwTrR4v3yGpqBP14kGpump",
-    "name": "POKE",
-    "sol": 0.10582253199999994,
-    "spaet": false,
-    "symbol": "POKE",
-    "t": 1797203835.0880034
-   },
-   {
-    "dauer": 878.5613565444946,
-    "ersteller_verkauft": true,
-    "kaeufer": 305,
-    "mint": "3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump",
-    "name": "Gincoin",
-    "sol": 85.00536071200011,
-    "spaet": false,
-    "symbol": "GIN",
-    "t": 1797203893.333121
-   },
    {
     "dauer": 229.4610071182251,
     "ersteller_verkauft": false,
@@ -1231,6 +1208,39 @@
     "spaet": false,
     "symbol": "TN",
     "t": 1797207275.816429
+   },
+   {
+    "dauer": 276.62739992141724,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "F14wBMqLmnpmz9qAdqjRDhsUancsUqPmJPMhgbhy9YpZ",
+    "name": "Anthropic | Official Team",
+    "sol": 85.92951286800005,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797207385.3463228
+   },
+   {
+    "dauer": 326.3311924934387,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "3fv6FY1f37jNMRwCnopow11X7wETrQQES3t6v8yRpump",
+    "name": "Donut Inu",
+    "sol": 0.5514787520000004,
+    "spaet": false,
+    "symbol": "Donut Inu",
+    "t": 1797207436.971544
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dyn2XXhiWCeRKbuiVemCn1NzLYWd9JStQ1ovZfSbpump",
+    "name": "RIZZMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Rizzmas",
+    "t": 1797207555.1553845
    }
   ],
   "uebersicht": 1797204562.399528
