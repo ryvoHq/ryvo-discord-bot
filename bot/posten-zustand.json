@@ -888,56 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5616,
+ "laeufe": 5617,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797222558.0545013
   ],
   "stunde": [
-   {
-    "dauer": 52.642380237579346,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "3KmcAUTxrUgCZ8c8ohwvBLRiT6UENFdMGn3CeHrkpump",
-    "name": "DICE",
-    "sol": 5.218765163,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1797220569.9334962
-   },
-   {
-    "dauer": 33.28703737258911,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "6UFcHwznjCVLaHnsWXDy8uASBsuXPVVsWV1eV6wSpump",
-    "name": "MAGIC INTERNET MONEY",
-    "sol": 9.460055924999999,
-    "spaet": false,
-    "symbol": "MIM",
-    "t": 1797220677.1934426
-   },
-   {
-    "dauer": 555.1357822418213,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "7wb9BffFm1bpCzyGtN9HF3UANTageHLxb6Qw2PdYpump",
-    "name": "mayhem",
-    "sol": 2.1780599079999905,
-    "spaet": false,
-    "symbol": "mayhem",
-    "t": 1797220682.2005193
-   },
-   {
-    "mint": "6UFcHwznjCVLaHnsWXDy8uASBsuXPVVsWV1eV6wSpump",
-    "spaet": true,
-    "t": 1797220783.4271686
-   },
-   {
-    "mint": "7wb9BffFm1bpCzyGtN9HF3UANTageHLxb6Qw2PdYpump",
-    "spaet": true,
-    "t": 1797220791.7021112
-   },
    {
     "mint": "FBQCjDLQDttTnGQ64u3yCppKNmVwXrMoj5SPASELpump",
     "spaet": true,
@@ -1163,6 +1120,27 @@
     "mint": "myFhCG7yp5yicwxxrGfU98ZxD6aXj8jWnKyWvaCpump",
     "spaet": true,
     "t": 1797223901.3664718
+   },
+   {
+    "mint": "5ugYSr8dGEvkx9TgrYj1HFwCtDkk48c4bbFZcQV6pump",
+    "spaet": true,
+    "t": 1797224204.84058
+   },
+   {
+    "dauer": 149.9697093963623,
+    "ersteller_verkauft": false,
+    "kaeufer": 132,
+    "mint": "48EoKdy4FU2uGY8e89EAq15EHkTirv7v9XQJ9RsJpump",
+    "name": "RIZZMAS 3",
+    "sol": 84.86052044299993,
+    "spaet": false,
+    "symbol": "RIZZMAS",
+    "t": 1797224267.325491
+   },
+   {
+    "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth",
+    "spaet": true,
+    "t": 1797224273.1944466
    }
   ],
   "uebersicht": 1797223758.934957
@@ -1230,5 +1208,5 @@
  "swing_tag": "2026-12-13",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-13"
+ "thread_tag": "2026-12-14"
 }
