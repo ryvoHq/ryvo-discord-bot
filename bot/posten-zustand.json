@@ -888,24 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5696,
+ "laeufe": 5697,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797243346.062969
   ],
   "stunde": [
-   {
-    "dauer": 505.8400888442993,
-    "ersteller_verkauft": true,
-    "kaeufer": 59,
-    "mint": "EN3WyZaQtLT8mhSLDksJYS7RyCBgb4vkhNZQYDrhHDwV",
-    "name": "TikTok | Official Team",
-    "sol": 88.88362751600002,
-    "spaet": false,
-    "symbol": "TikTok US",
-    "t": 1797243029.8225758
-   },
    {
     "dauer": 661.2892291545868,
     "ersteller_verkauft": true,
@@ -1106,9 +1095,14 @@
     "spaet": false,
     "symbol": "$blst!",
     "t": 1797246314.4481483
+   },
+   {
+    "mint": "7rgdBvj2VUP1N6zjiezEPUPvw6M2QDJ4A9DEAxKRpump",
+    "spaet": true,
+    "t": 1797246609.8691492
    }
   ],
-  "uebersicht": 1797243046.7529252
+  "uebersicht": 1797246689.8303576
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
