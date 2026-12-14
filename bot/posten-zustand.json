@@ -888,30 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5681,
+ "laeufe": 5682,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797238723.8949082,
    1797241493.6826499
   ],
   "stunde": [
-   {
-    "mint": "69WaeoAvsYFAEf4BV27JR8y8hzp26CZCcYrLoxREpump",
-    "spaet": true,
-    "t": 1797238663.4867547
-   },
-   {
-    "dauer": 43.46522665023804,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump",
-    "name": "Santa Claude",
-    "sol": 85.00535908600001,
-    "spaet": false,
-    "symbol": "SANTA",
-    "t": 1797238743.0697954
-   },
    {
     "dauer": 69.2014570236206,
     "ersteller_verkauft": false,
@@ -1175,6 +1158,27 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797241990.7970243
+   },
+   {
+    "mint": "7GzTHzxko7ow44yLd7KSiuc4QXUsFtd6QTVgQEgJpump",
+    "spaet": true,
+    "t": 1797242270.3003533
+   },
+   {
+    "mint": "6oD3H6eZuKyr82jtWGX9ZDz1sJALHHrhnJtEu9hepump",
+    "spaet": true,
+    "t": 1797242311.6746483
+   },
+   {
+    "dauer": 253.21598172187805,
+    "ersteller_verkauft": true,
+    "kaeufer": 148,
+    "mint": "A6p3miCXqo5msnqzLUQ3X55AGdnJy3rwhpMXZvFgpump",
+    "name": "Brok",
+    "sol": 85.00535929600002,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797242412.8782732
    }
   ],
   "uebersicht": 1797239024.8702984
