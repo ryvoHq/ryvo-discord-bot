@@ -888,24 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5676,
+ "laeufe": 5677,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797238723.8949082
   ],
   "stunde": [
-   {
-    "dauer": 301.150532245636,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "ALMj1H1D2Dfo3DkjkM4DaUpqaZirAK5umoHSaztVpump",
-    "name": "Agency",
-    "sol": 0.09984894699999985,
-    "spaet": false,
-    "symbol": "Agency",
-    "t": 1797237471.6442487
-   },
    {
     "dauer": 0.0001285076141357422,
     "ersteller_verkauft": false,
@@ -1149,6 +1138,33 @@
     "mint": "6fLMqn9o3MfoAaLwZd1To8ZxkJaurs7pFfMRAFMLpump",
     "spaet": true,
     "t": 1797240888.2783341
+   },
+   {
+    "dauer": 190.9092309474945,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "3ETLEY5s9sdVebX2gbUcekjmJNjP71iVasjgvU1nchT8",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535915100005,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797240928.9093482
+   },
+   {
+    "dauer": 219.98603796958923,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "6BgULn142zXVYQHKQb9xkr93tG3WTmjARJdE3qVjpump",
+    "name": "JEPA",
+    "sol": 0.11666698300000014,
+    "spaet": false,
+    "symbol": "JEP",
+    "t": 1797241103.517502
+   },
+   {
+    "mint": "3HHfjEHCnU3bQCab88EXjKNyH8zq6f42xTEP3fPKpump",
+    "spaet": true,
+    "t": 1797241177.4090946
    }
   ],
   "uebersicht": 1797239024.8702984
