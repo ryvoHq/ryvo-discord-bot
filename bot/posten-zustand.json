@@ -888,52 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5668,
+ "laeufe": 5669,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797235388.556138,
    1797238723.8949082
   ],
   "stunde": [
-   {
-    "mint": "Cv8zL4w2p2UgLXcJSitiQabEY5Rdkox77vKzEBSwpump",
-    "spaet": true,
-    "t": 1797235234.2697668
-   },
-   {
-    "dauer": 1222.2922685146332,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "6fZACfhAAyDKKu4Rh99mPXXJrviwAbXQcfb3RhCQpump",
-    "name": "SurvivorCat",
-    "sol": 0.208873435,
-    "spaet": false,
-    "symbol": "SCAT",
-    "t": 1797235248.8842022
-   },
-   {
-    "dauer": 229.51246237754822,
-    "ersteller_verkauft": true,
-    "kaeufer": 421,
-    "mint": "4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump",
-    "name": "Google Cat",
-    "sol": 84.20035097099984,
-    "spaet": false,
-    "symbol": "GCAT",
-    "t": 1797235358.605189
-   },
-   {
-    "dauer": 153.40695142745972,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "GDqW8Zt92B3Cbp5cadv9ctuY5aGJ18xap6Lp8y6Gpump",
-    "name": "BRAINROT",
-    "sol": 3.9924756489999997,
-    "spaet": false,
-    "symbol": "$ROT",
-    "t": 1797235368.696066
-   },
    {
     "dauer": 174.57836437225342,
     "ersteller_verkauft": true,
@@ -1042,9 +1003,31 @@
     "mint": "69WaeoAvsYFAEf4BV27JR8y8hzp26CZCcYrLoxREpump",
     "spaet": true,
     "t": 1797238663.4867547
+   },
+   {
+    "dauer": 43.46522665023804,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump",
+    "name": "Santa Claude",
+    "sol": 85.00535908600001,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797238743.0697954
+   },
+   {
+    "dauer": 69.2014570236206,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Eg4t4UF3DS6uCMAa1T2QywQ6tuEWV2VjXMPtp725pump",
+    "name": "ROBOT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1797238902.765817
    }
   ],
-  "uebersicht": 1797235388.556138
+  "uebersicht": 1797239024.8702984
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1097,8 +1080,8 @@
    "zeit": 1797163414.9184947
   },
   "smt:BTC:ETH": {
-   "t": 1797058800000,
-   "zeit": 1797062621.6149101
+   "t": 1797235200000,
+   "zeit": 1797239022.5145714
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797231600000,
