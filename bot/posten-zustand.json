@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-13",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-13",
- "ebenen_krypto": "2026-12-13",
+ "ebenen_krypto": "2026-12-14",
  "ebenen_trad": "2026-12-13",
  "ezb_tag": "2026-12-11",
  "gesehen": [
@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5629,
+ "laeufe": 5630,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -897,38 +897,6 @@
    1797226808.1568506
   ],
   "stunde": [
-   {
-    "mint": "5ugYSr8dGEvkx9TgrYj1HFwCtDkk48c4bbFZcQV6pump",
-    "spaet": true,
-    "t": 1797224204.84058
-   },
-   {
-    "dauer": 149.9697093963623,
-    "ersteller_verkauft": false,
-    "kaeufer": 132,
-    "mint": "48EoKdy4FU2uGY8e89EAq15EHkTirv7v9XQJ9RsJpump",
-    "name": "RIZZMAS 3",
-    "sol": 84.86052044299993,
-    "spaet": false,
-    "symbol": "RIZZMAS",
-    "t": 1797224267.325491
-   },
-   {
-    "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth",
-    "spaet": true,
-    "t": 1797224273.1944466
-   },
-   {
-    "dauer": 106.9468765258789,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "wYoqA8jLTdSEym1eNSds4QBvvLfVtSoRXMuouDtpump",
-    "name": "Hang Cat",
-    "sol": 85.00535918000004,
-    "spaet": false,
-    "symbol": "HANGCAT",
-    "t": 1797224438.2270026
-   },
    {
     "dauer": 105.85202980041504,
     "ersteller_verkauft": true,
@@ -1135,9 +1103,36 @@
     "spaet": false,
     "symbol": "wind",
     "t": 1797227723.8602436
+   },
+   {
+    "mint": "AgiZehR44v3GaHrVANGQtQ2om4TF2r6KC3BfCPc7pump",
+    "spaet": true,
+    "t": 1797227783.7507932
+   },
+   {
+    "dauer": 47.819313526153564,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "BM7hiorPqp9mYtxsTEwMAp7tDSzTxDaoXmhxDLQZpump",
+    "name": "Ondo Finance",
+    "sol": 85.00535914099999,
+    "spaet": false,
+    "symbol": "Ondo",
+    "t": 1797227810.2199752
+   },
+   {
+    "dauer": 78.37314009666443,
+    "ersteller_verkauft": false,
+    "kaeufer": 319,
+    "mint": "2TuNrwRg1KBmAGoTS8ZgiGkXcGSReyL8syByZt7qpump",
+    "name": "GANG WARS",
+    "sol": 83.22889169699997,
+    "spaet": false,
+    "symbol": "GANGWARS",
+    "t": 1797228062.5490818
    }
   ],
-  "uebersicht": 1797223758.934957
+  "uebersicht": 1797228079.166584
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
