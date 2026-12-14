@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5576,
+ "laeufe": 5577,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1255,6 +1255,50 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797213111.8718646
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "W2baSbaiTia8SQ5qDAxTmEuQWKfEhXgdwn1wp6Dpump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1797213199.1543646
+   },
+   {
+    "dauer": 97.14940690994263,
+    "ersteller_verkauft": true,
+    "kaeufer": 206,
+    "mint": "7r74rqkMxo6u6v79n7EGZrj9uTYABac7nPt673Appump",
+    "name": "Vector Vault",
+    "sol": 84.672915505,
+    "spaet": false,
+    "symbol": "vVAULT",
+    "t": 1797213216.5014505
+   },
+   {
+    "dauer": 124.07572269439697,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "HvxmJRYZnhgJ6rfkDc78UsjVr6L1WBi3PpT46TwQpump",
+    "name": "EVILcoin",
+    "sol": 0.6636826340000002,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1797213410.445423
+   },
+   {
+    "dauer": 983.9097225666046,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "BaDQXMhY5TWzUv8sagXvvmkeYnMuRr7Rig9EZUrQpump",
+    "name": "Frieza",
+    "sol": 0.11573205999999936,
+    "spaet": false,
+    "symbol": "Frieza",
+    "t": 1797213419.4808311
    }
   ],
   "uebersicht": 1797212819.500656
