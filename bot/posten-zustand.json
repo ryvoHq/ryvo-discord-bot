@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5628,
+ "laeufe": 5629,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -897,11 +897,6 @@
    1797226808.1568506
   ],
   "stunde": [
-   {
-    "mint": "myFhCG7yp5yicwxxrGfU98ZxD6aXj8jWnKyWvaCpump",
-    "spaet": true,
-    "t": 1797223901.3664718
-   },
    {
     "mint": "5ugYSr8dGEvkx9TgrYj1HFwCtDkk48c4bbFZcQV6pump",
     "spaet": true,
@@ -1118,6 +1113,28 @@
     "mint": "7g9HmsDkJxZdGALQ7xESYwWZWNNFnXKauyVwbNmpHZSu",
     "spaet": true,
     "t": 1797227320.245401
+   },
+   {
+    "dauer": 110.56423568725586,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "HkMwXgRyv2WFLHAYHtikUhf3RAsNdf5cKhwqjAtvpump",
+    "name": "SATINU",
+    "sol": 0.531716202,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1797227481.772461
+   },
+   {
+    "dauer": 506.59034299850464,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "HNSXkuden3Ej5QBJFvmcpxS1mSNUwcbon3Ct5eFrpump",
+    "name": "wind",
+    "sol": 15.544448623000001,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797227723.8602436
    }
   ],
   "uebersicht": 1797223758.934957
