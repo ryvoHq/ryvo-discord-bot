@@ -888,24 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5674,
+ "laeufe": 5675,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797238723.8949082
   ],
   "stunde": [
-   {
-    "dauer": 103.38167095184326,
-    "ersteller_verkauft": false,
-    "kaeufer": 146,
-    "mint": "9mr2fKKKHzX2pHX1ueeYjKYLpqMW5G1uyHo4RyVBpump",
-    "name": "OrdiLink",
-    "sol": 85.005359245,
-    "spaet": false,
-    "symbol": "ORDILINK",
-    "t": 1797236897.7271564
-   },
    {
     "dauer": 301.150532245636,
     "ersteller_verkauft": false,
@@ -1063,6 +1052,33 @@
     "spaet": false,
     "symbol": "Hermes",
     "t": 1797240172.6578424
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VcFyUczN9TRGoohwHG7agKexvRyZHubo7Dza2PDpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1797240309.5960069
+   },
+   {
+    "mint": "BGWYYGLaC8vq4BmLRXKLXc6qyfVqxQoMYKtf1qD4pump",
+    "spaet": true,
+    "t": 1797240392.602995
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "T5P5rnG4bTkRcAASiMQSKQNM42LnDPjssfFtuNCpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1797240511.8890038
    }
   ],
   "uebersicht": 1797239024.8702984
