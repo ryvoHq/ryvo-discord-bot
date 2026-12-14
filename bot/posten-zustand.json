@@ -877,51 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5613,
+ "laeufe": 5614,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797222558.0545013
   ],
   "stunde": [
-   {
-    "dauer": 63.05614876747131,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
-    "name": "weights.sol",
-    "sol": 85.00535907099997,
-    "spaet": false,
-    "symbol": "WEIGHTS",
-    "t": 1797219859.4101627
-   },
-   {
-    "dauer": 29.297696590423584,
-    "ersteller_verkauft": false,
-    "kaeufer": 52,
-    "mint": "HvtJrw9zwwpwz1iEhwM1GomfuNpM587dmA91hMmKpump",
-    "name": "weights.sol",
-    "sol": 85.005359155,
-    "spaet": false,
-    "symbol": "WEIGHTS",
-    "t": 1797219901.707621
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "99zdPc6Erpcmynt5PWryZiZ5zhkkSULYfKRY2ewTpump",
-    "name": "Quantum Doge",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QOGE",
-    "t": 1797219984.216626
-   },
-   {
-    "mint": "GUckM2kMsnYcqcXtrDtFFufAK754wq6atf5bQ4EJpump",
-    "spaet": true,
-    "t": 1797220089.1898003
-   },
    {
     "dauer": 140.64701867103577,
     "ersteller_verkauft": true,
@@ -1169,9 +1131,47 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1797223361.5821335
+   },
+   {
+    "dauer": 41.07775592803955,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "3AZhdgjtkwvodBkqqHPYF6zfuPCFf5WXjKMHBjt3pump",
+    "name": "$CHIMPSHOT",
+    "sol": 0.916193942,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1797223522.754531
+   },
+   {
+    "dauer": 153.4046025276184,
+    "ersteller_verkauft": true,
+    "kaeufer": 350,
+    "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+    "name": "Eloncoin",
+    "sol": 83.04980433500002,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1797223624.448746
+   },
+   {
+    "mint": "3qUeKQfsWcfMiRseCYcd2R4EnnuETafzzRpL2T8Kpump",
+    "spaet": true,
+    "t": 1797223627.981436
+   },
+   {
+    "dauer": 219.79927229881287,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "Eshmdst97hqsjyN38DawNqtw59571GYLZjgcpksRLfpA",
+    "name": "Quantum Panic",
+    "sol": 85.05773928700002,
+    "spaet": false,
+    "symbol": "QPANIC",
+    "t": 1797223719.3330953
    }
   ],
-  "uebersicht": 1797220111.6958272
+  "uebersicht": 1797223758.934957
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
