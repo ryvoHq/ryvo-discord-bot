@@ -877,18 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5591,
+ "laeufe": 5592,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "mint": "CeX9B1cxTCyjpuNsBEofFsNcnHNYe2tY162doTwmpump",
-    "spaet": true,
-    "t": 1797213802.3279898
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1158,6 +1153,33 @@
     "spaet": false,
     "symbol": "GARLIC",
     "t": 1797217349.8992045
+   },
+   {
+    "dauer": 265.5861382484436,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "GtxUo8pqCiuLdcnpUP2xvRwGdYUg69z8PBPZRGixpump",
+    "name": "ELF",
+    "sol": 0.04626477100000077,
+    "spaet": false,
+    "symbol": "$ELD",
+    "t": 1797217434.4835439
+   },
+   {
+    "dauer": 133.8356635570526,
+    "ersteller_verkauft": true,
+    "kaeufer": 500,
+    "mint": "1vGCut1EUYW69jT56VD6HNx2jnucFYu5cRft3XNpump",
+    "name": "weights.sol",
+    "sol": 86.14405725000017,
+    "spaet": false,
+    "symbol": "WEIGHTS",
+    "t": 1797217586.905679
+   },
+   {
+    "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
+    "spaet": true,
+    "t": 1797217596.0591598
    }
   ],
   "uebersicht": 1797216465.7535756
