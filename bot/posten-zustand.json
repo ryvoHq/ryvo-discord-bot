@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5644,
+ "laeufe": 5645,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -896,17 +896,6 @@
    1797232027.8427997
   ],
   "stunde": [
-   {
-    "dauer": 906.3324949741364,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "EfCJYfAwsdhHsg2dxSCX5VttAki7gFMnEqBzKxLpump",
-    "name": "CASPER ",
-    "sol": 0.09440967700000008,
-    "spaet": false,
-    "symbol": "CASPER",
-    "t": 1797228447.5413074
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1090,6 +1079,33 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797231980.7163773
+   },
+   {
+    "dauer": 56.714675426483154,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "7QXMoToLHwTThmrJ8WoHWezNKk76owvda4rk2iUvpump",
+    "name": "testicle",
+    "sol": 84.96585300699999,
+    "spaet": false,
+    "symbol": "testicle",
+    "t": 1797232132.6474955
+   },
+   {
+    "mint": "ErQ8M6yh3mTiGaHWHkNbFB9w28y5q3b2EcWwV4r9DPhs",
+    "spaet": true,
+    "t": 1797232164.5272093
+   },
+   {
+    "dauer": 385.2536563873291,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "J3S2Jgc1uNiQzwBcAM8aTMGCf2STTb4rd3a7v3iJpump",
+    "name": "MOONDOGE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "$MOONDOGE",
+    "t": 1797232324.8716745
    }
   ],
   "uebersicht": 1797231727.8391733
