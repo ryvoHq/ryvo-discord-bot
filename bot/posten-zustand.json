@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5659,
+ "laeufe": 5660,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -896,28 +896,6 @@
    1797235388.556138
   ],
   "stunde": [
-   {
-    "dauer": 135.76405477523804,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "Ggfj8KHrR6fupop918Y9PiS1j6yWdCQZkByiQFVYpump",
-    "name": "Brok",
-    "sol": 83.87468068999999,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797232441.8008165
-   },
-   {
-    "dauer": 114.77408003807068,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "9AqaASi2goSf1bWmNJ4afsitRdiq6YajMBuDHN2ypump",
-    "name": "Suits",
-    "sol": 4.954226605999999,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797232567.3846672
-   },
    {
     "dauer": 1245.7611179351807,
     "ersteller_verkauft": true,
@@ -1064,6 +1042,11 @@
     "spaet": false,
     "symbol": "BLOCKADE",
     "t": 1797235685.4712055
+   },
+   {
+    "mint": "78UDg9SczLhLi4Fq8HxFhknM9WN2uxMSrQ6YHBwTvhKn",
+    "spaet": true,
+    "t": 1797236130.0007463
    }
   ],
   "uebersicht": 1797235388.556138
