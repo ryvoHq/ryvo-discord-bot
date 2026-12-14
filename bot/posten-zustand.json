@@ -888,42 +888,15 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5655,
+ "laeufe": 5656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797231727.8391733,
    1797232027.8427997,
-   1797234786.044507
+   1797234786.044507,
+   1797235388.556138
   ],
   "stunde": [
-   {
-    "dauer": 52.93845772743225,
-    "ersteller_verkauft": false,
-    "kaeufer": 54,
-    "mint": "7LcfevRi5UF3iRLaPhmqGJHfLjzeGzAozADVfmqpump",
-    "name": "Bitcoin Pepe",
-    "sol": 84.76663990500003,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1797231514.0365667
-   },
-   {
-    "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-    "spaet": true,
-    "t": 1797231613.8431728
-   },
-   {
-    "dauer": 162.70014095306396,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "AxgPzfdNtkcZNrGPhPWSZ8r2SUvCL1ebmVG4UrZHpump",
-    "name": "MoonCat",
-    "sol": 1.0176002219999996,
-    "spaet": false,
-    "symbol": "cMOON",
-    "t": 1797231630.9122775
-   },
    {
     "dauer": 1365.6610350608826,
     "ersteller_verkauft": true,
@@ -1103,9 +1076,47 @@
     "spaet": false,
     "symbol": "Dumbell",
     "t": 1797235001.8122618
+   },
+   {
+    "mint": "Cv8zL4w2p2UgLXcJSitiQabEY5Rdkox77vKzEBSwpump",
+    "spaet": true,
+    "t": 1797235234.2697668
+   },
+   {
+    "dauer": 1222.2922685146332,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "6fZACfhAAyDKKu4Rh99mPXXJrviwAbXQcfb3RhCQpump",
+    "name": "SurvivorCat",
+    "sol": 0.208873435,
+    "spaet": false,
+    "symbol": "SCAT",
+    "t": 1797235248.8842022
+   },
+   {
+    "dauer": 229.51246237754822,
+    "ersteller_verkauft": true,
+    "kaeufer": 421,
+    "mint": "4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump",
+    "name": "Google Cat",
+    "sol": 84.20035097099984,
+    "spaet": false,
+    "symbol": "GCAT",
+    "t": 1797235358.605189
+   },
+   {
+    "dauer": 153.40695142745972,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "GDqW8Zt92B3Cbp5cadv9ctuY5aGJ18xap6Lp8y6Gpump",
+    "name": "BRAINROT",
+    "sol": 3.9924756489999997,
+    "spaet": false,
+    "symbol": "$ROT",
+    "t": 1797235368.696066
    }
   ],
-  "uebersicht": 1797231727.8391733
+  "uebersicht": 1797235388.556138
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1162,8 +1173,8 @@
    "zeit": 1797062621.6149101
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797206400000,
-   "zeit": 1797210071.3273044
+   "t": 1797231600000,
+   "zeit": 1797235385.4031496
   }
  },
  "status_nachricht": "1575110333385801839",
