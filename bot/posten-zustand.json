@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5572,
+ "laeufe": 5573,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -887,22 +887,6 @@
    1797211572.6516924
   ],
   "stunde": [
-   {
-    "dauer": 169.97237348556519,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "6AM5ENNUiLEp6nP7HwUf5DrxS34U7hJsb5o1LipEpump",
-    "name": "Future funds ",
-    "sol": 0.022157459000035396,
-    "spaet": false,
-    "symbol": "Funds",
-    "t": 1797208454.5789948
-   },
-   {
-    "mint": "2REcVMHywKoucN6vo7TD5FQCM7Mqi5yBqgR5gdi2pump",
-    "spaet": true,
-    "t": 1797208602.7299435
-   },
    {
     "mint": "68Vr1Huez2TjWceH78hrfB36UFoAShFuy1JhVNDSpump",
     "spaet": true,
@@ -1250,6 +1234,17 @@
     "spaet": false,
     "symbol": "DOF",
     "t": 1797211853.1880515
+   },
+   {
+    "dauer": 20.309892654418945,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "GWjdk7Je477B2tjiM9VtqnA3Nt6htvd4zkw1DDGDpump",
+    "name": "ocaleb",
+    "sol": 83.21314191,
+    "spaet": false,
+    "symbol": "ocaleb",
+    "t": 1797212151.7661517
    }
   ],
   "uebersicht": 1797208203.6589668
