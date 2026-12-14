@@ -877,27 +877,16 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5569,
+ "laeufe": 5570,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797207903.3668103,
    1797208872.3610082,
    1797209472.6107852,
-   1797210074.3418827
+   1797210074.3418827,
+   1797211572.6516924
   ],
   "stunde": [
-   {
-    "dauer": 107.18408560752869,
-    "ersteller_verkauft": true,
-    "kaeufer": 207,
-    "mint": "A48PQDyoBK1r8vjyfLkt1h8XCPpYHr1E3AgeeTxpump",
-    "name": "The Stochastic Parrot",
-    "sol": 85.00535938800004,
-    "spaet": false,
-    "symbol": "STOCHASTIC",
-    "t": 1797207802.0157435
-   },
    {
     "dauer": 343.33817768096924,
     "ersteller_verkauft": false,
@@ -1218,6 +1207,22 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797211268.1684546
+   },
+   {
+    "dauer": 935.5498476028442,
+    "ersteller_verkauft": true,
+    "kaeufer": 578,
+    "mint": "52ArHnmeDemeMe1W2Kfy379xAGvMAZ2EHaLbCG9XJPGN",
+    "name": "Q-Proof",
+    "sol": 85.00536129900013,
+    "spaet": false,
+    "symbol": "Q-Proof",
+    "t": 1797211309.427454
+   },
+   {
+    "mint": "GiBt4ESVxzBDLVWkXJde4BnHLRH61Sx87qgnVM5Tpump",
+    "spaet": true,
+    "t": 1797211546.7805092
    }
   ],
   "uebersicht": 1797208203.6589668
