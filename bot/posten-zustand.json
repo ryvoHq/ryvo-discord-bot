@@ -888,34 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5694,
+ "laeufe": 5695,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797243346.062969
   ],
   "stunde": [
-   {
-    "mint": "7GzTHzxko7ow44yLd7KSiuc4QXUsFtd6QTVgQEgJpump",
-    "spaet": true,
-    "t": 1797242270.3003533
-   },
-   {
-    "mint": "6oD3H6eZuKyr82jtWGX9ZDz1sJALHHrhnJtEu9hepump",
-    "spaet": true,
-    "t": 1797242311.6746483
-   },
-   {
-    "dauer": 253.21598172187805,
-    "ersteller_verkauft": true,
-    "kaeufer": 148,
-    "mint": "A6p3miCXqo5msnqzLUQ3X55AGdnJy3rwhpMXZvFgpump",
-    "name": "Brok",
-    "sol": 85.00535929600002,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797242412.8782732
-   },
    {
     "mint": "D1tg1t89mfjC4t8QJGibqdfKG1fwUyHxTztSXdYPpump",
     "spaet": true,
@@ -1093,6 +1072,28 @@
     "spaet": false,
     "symbol": "NBR",
     "t": 1797245648.1502633
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "KnttVUHxCRdoWZUByCTXgawmqcQEauj9NjmTorhpump",
+    "name": "American Bitcoin Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1797245818.6212459
+   },
+   {
+    "dauer": 102.85159969329834,
+    "ersteller_verkauft": true,
+    "kaeufer": 358,
+    "mint": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+    "name": "this is a runner",
+    "sol": 85.00536010799995,
+    "spaet": false,
+    "symbol": "RUNNER",
+    "t": 1797246062.231119
    }
   ],
   "uebersicht": 1797243046.7529252
