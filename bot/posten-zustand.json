@@ -888,29 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5640,
+ "laeufe": 5641,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797228374.5844624
   ],
   "stunde": [
-   {
-    "mint": "7g9HmsDkJxZdGALQ7xESYwWZWNNFnXKauyVwbNmpHZSu",
-    "spaet": true,
-    "t": 1797227320.245401
-   },
-   {
-    "dauer": 110.56423568725586,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "HkMwXgRyv2WFLHAYHtikUhf3RAsNdf5cKhwqjAtvpump",
-    "name": "SATINU",
-    "sol": 0.531716202,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1797227481.772461
-   },
    {
     "dauer": 506.59034299850464,
     "ersteller_verkauft": true,
@@ -1100,6 +1084,17 @@
     "spaet": false,
     "symbol": "wApe",
     "t": 1797230629.486159
+   },
+   {
+    "dauer": 71.27985501289368,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "35tpBqtFBt5KihQrw2UjXJGsP2kAhjTyFv3eouUopump",
+    "name": "Screaming Vandal",
+    "sol": 2.3671301189999996,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797230901.6684558
    }
   ],
   "uebersicht": 1797228079.166584
