@@ -888,35 +888,14 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5677,
+ "laeufe": 5678,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797238723.8949082
+   1797238723.8949082,
+   1797241493.6826499
   ],
   "stunde": [
-   {
-    "dauer": 0.0001285076141357422,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4gFz4z6askpCnbqB8A3iFCMtSjrDS68NeMq2bWfCpump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797237732.5479712
-   },
-   {
-    "dauer": 138.6609709262848,
-    "ersteller_verkauft": false,
-    "kaeufer": 152,
-    "mint": "42oBezPPxYGpzyMUSwyQXw5tTzCwnSdbvV9Wm5N2pump",
-    "name": "TwoStrangers",
-    "sol": 85.00535928900001,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797237845.4308393
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1165,6 +1144,27 @@
     "mint": "3HHfjEHCnU3bQCab88EXjKNyH8zq6f42xTEP3fPKpump",
     "spaet": true,
     "t": 1797241177.4090946
+   },
+   {
+    "dauer": 390.99936056137085,
+    "ersteller_verkauft": false,
+    "kaeufer": 479,
+    "mint": "5gEekZ8udNLxmSR6KyQN8iqHuFNQZqPq1vWLJRpbpump",
+    "name": "51 Divisible by 17",
+    "sol": 85.00533825899977,
+    "spaet": false,
+    "symbol": "51",
+    "t": 1797241242.4839392
+   },
+   {
+    "mint": "6GqLBqPbdxZtK2mowERcAGMrYhz4CzQjWXjQRNSjpump",
+    "spaet": true,
+    "t": 1797241384.8737526
+   },
+   {
+    "mint": "8XNDPqWRaeop2R7CgvQCtUSfnkkEd5KppZzz7AnSpump",
+    "spaet": true,
+    "t": 1797241417.5865915
    }
   ],
   "uebersicht": 1797239024.8702984
