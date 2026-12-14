@@ -888,47 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5666,
+ "laeufe": 5667,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797234786.044507,
    1797235388.556138
   ],
   "stunde": [
-   {
-    "dauer": 281.14211082458496,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "7hixKA1owYFSDyKTRLvrPKwooL7qWmMWwkDJB4Expump",
-    "name": "100000",
-    "sol": 0.048590233000000066,
-    "spaet": false,
-    "symbol": "100001",
-    "t": 1797234536.1847599
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HWEN1NoA7gevrhuFv5iJT7Fn8btLxo9ZrcfJkCHhpump",
-    "name": "GTFS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797234697.0300906
-   },
-   {
-    "dauer": 681.36443567276,
-    "ersteller_verkauft": false,
-    "kaeufer": 624,
-    "mint": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
-    "name": "Normal Fit",
-    "sol": 76.01327580899984,
-    "spaet": false,
-    "symbol": "NORMALFIT",
-    "t": 1797234769.9139209
-   },
    {
     "mint": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
     "spaet": true,
@@ -1053,6 +1019,17 @@
     "spaet": false,
     "symbol": "UOF",
     "t": 1797238036.7653356
+   },
+   {
+    "dauer": 115.66140365600586,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "9RnudsMwFYA8odaxDT1rrKPXozi8c59W589A6DJmpump",
+    "name": "GLOVA",
+    "sol": 0.19669801700000003,
+    "spaet": false,
+    "symbol": "GLV",
+    "t": 1797238309.2013733
    }
   ],
   "uebersicht": 1797235388.556138
