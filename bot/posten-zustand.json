@@ -877,57 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5584,
+ "laeufe": 5585,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797213719.355922
   ],
   "stunde": [
-   {
-    "dauer": 36.721635818481445,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "8e1pdxLrqCQvjzHVeJ1YLCNjFuo6cbstfecyEryVpump",
-    "name": "ocaleb",
-    "sol": 61.21111921299995,
-    "spaet": false,
-    "symbol": "ocaleb",
-    "t": 1797211752.8337514
-   },
-   {
-    "dauer": 103.59241986274719,
-    "ersteller_verkauft": true,
-    "kaeufer": 52,
-    "mint": "FUbVrGsM5YSkc7QmjTEcbeRXH214soggqZfU363ULEKU",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535914900006,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797211830.8271976
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "p1xHwVdaySNR5RD8E4WCp3X1ARCbmk8HwuWZXUtpump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1797211839.8068044
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "YaodL8Q4WvioNyVQqQWk3tehoHYZrNLZsHqZZ9jpump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1797211853.1880515
-   },
    {
     "dauer": 20.309892654418945,
     "ersteller_verkauft": false,
@@ -1384,6 +1340,27 @@
     "mint": "6zzAyPr2oyRpgfSGn8W1Hq6nqMfcTmm3LSz83bEDpump",
     "spaet": true,
     "t": 1797215188.877804
+   },
+   {
+    "mint": "Co41WibPETE6WkB5N94ciji7RRhEw5eYSv7TzmFzpump",
+    "spaet": true,
+    "t": 1797215410.6713889
+   },
+   {
+    "mint": "7rHJz7hcKZCTxcv2RdtHuQweRbwMWwtXsk15Jbqnpump",
+    "spaet": true,
+    "t": 1797215481.9035313
+   },
+   {
+    "dauer": 185.82836174964905,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "GFouDLQnjN84PJmQZvQm4oKdn6qsaEeidrBDRGGwpump",
+    "name": "34percent",
+    "sol": 3.617252584,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1797215493.0178657
    }
   ],
   "uebersicht": 1797212819.500656
