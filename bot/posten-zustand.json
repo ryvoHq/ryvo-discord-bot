@@ -877,21 +877,11 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5607,
+ "laeufe": 5608,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "B3febSFthX5ZUazqLLhGt9Zv2xEHfi9huV2fYyHCpump",
-    "spaet": true,
-    "t": 1797218073.9621446
-   },
-   {
-    "mint": "APpsp6k8V1mqq1RJJ4eQZEmtuxZWprfdXswtFAPEpump",
-    "spaet": true,
-    "t": 1797218184.7134864
-   },
    {
     "dauer": 273.7506437301636,
     "ersteller_verkauft": true,
@@ -1172,6 +1162,17 @@
     "mint": "AZKYaB67kVG4DvA4PS5PGZ5WqVkvFHSEUfBTpGRbpump",
     "spaet": true,
     "t": 1797221599.0085013
+   },
+   {
+    "dauer": 42.68871712684631,
+    "ersteller_verkauft": false,
+    "kaeufer": 56,
+    "mint": "Dn784YEMjHw8jNbkQFRf6JVuD1xoGbNpbkWqMsDZpump",
+    "name": "Ondo Finance",
+    "sol": 85.00535915799995,
+    "spaet": false,
+    "symbol": "Ondo",
+    "t": 1797221764.4392757
    }
   ],
   "uebersicht": 1797220111.6958272
