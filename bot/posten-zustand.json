@@ -888,44 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5708,
+ "laeufe": 5709,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797250039.4791746
+  ],
   "stunde": [
-   {
-    "dauer": 143.51721501350403,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "Hhors53KLEPpNBFnRFCP62BPQHu963M3afpY5wsKpump",
-    "name": "Hotdog",
-    "sol": 3.195286280999993,
-    "spaet": false,
-    "symbol": "Hotdog",
-    "t": 1797246165.3620634
-   },
-   {
-    "dauer": 449.60422372817993,
-    "ersteller_verkauft": true,
-    "kaeufer": 50,
-    "mint": "9ov2PioMcjkXNGq4FFR9JwPJrZRpfwRQ8prkUfa37PxX",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535917700006,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797246271.499055
-   },
-   {
-    "dauer": 833.2474594116211,
-    "ersteller_verkauft": true,
-    "kaeufer": 41,
-    "mint": "5yZ8Z5PqGMsi3KSYHvw33iZjzDWEkS8nZMtWKSXApump",
-    "name": "BLACK SANTA",
-    "sol": 0.17953786099999985,
-    "spaet": false,
-    "symbol": "$blst!",
-    "t": 1797246314.4481483
-   },
    {
     "mint": "7rgdBvj2VUP1N6zjiezEPUPvw6M2QDJ4A9DEAxKRpump",
     "spaet": true,
@@ -1064,6 +1033,33 @@
     "mint": "Au9sZpM7czYRZxCqQudk3BDnJs845ya6a3hQ1YdCpump",
     "spaet": true,
     "t": 1797249725.10804
+   },
+   {
+    "dauer": 630.805300951004,
+    "ersteller_verkauft": true,
+    "kaeufer": 585,
+    "mint": "A1vvZvTCnTwoWxfCHERJCQwszg9PtLJZbzfe9YfJpump",
+    "name": "NEXT STRANGER",
+    "sol": 85.00536119600004,
+    "spaet": false,
+    "symbol": "NEXT",
+    "t": 1797249909.6998782
+   },
+   {
+    "dauer": 230.0828709602356,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "GWm5M2rkiFSerRWxh326hD6tMMjomgaDxhXnm2hipump",
+    "name": "monday baby",
+    "sol": 0.16266947399999954,
+    "spaet": false,
+    "symbol": "&monday!",
+    "t": 1797249956.0846117
+   },
+   {
+    "mint": "3HBTGaXm11WxjpbKuM8RPoM9mYKKNg1eA2o6Ewn7vMG6",
+    "spaet": true,
+    "t": 1797249985.824057
    }
   ],
   "uebersicht": 1797246689.8303576
