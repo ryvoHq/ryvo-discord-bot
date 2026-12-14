@@ -888,43 +888,16 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5721,
+ "laeufe": 5722,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797250039.4791746,
    1797250639.9938273,
    1797252182.3372881,
-   1797253081.4581501
+   1797253081.4581501,
+   1797253681.492351
   ],
   "stunde": [
-   {
-    "dauer": 630.805300951004,
-    "ersteller_verkauft": true,
-    "kaeufer": 585,
-    "mint": "A1vvZvTCnTwoWxfCHERJCQwszg9PtLJZbzfe9YfJpump",
-    "name": "NEXT STRANGER",
-    "sol": 85.00536119600004,
-    "spaet": false,
-    "symbol": "NEXT",
-    "t": 1797249909.6998782
-   },
-   {
-    "dauer": 230.0828709602356,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "GWm5M2rkiFSerRWxh326hD6tMMjomgaDxhXnm2hipump",
-    "name": "monday baby",
-    "sol": 0.16266947399999954,
-    "spaet": false,
-    "symbol": "&monday!",
-    "t": 1797249956.0846117
-   },
-   {
-    "mint": "3HBTGaXm11WxjpbKuM8RPoM9mYKKNg1eA2o6Ewn7vMG6",
-    "spaet": true,
-    "t": 1797249985.824057
-   },
    {
     "mint": "4heuKeoRBymWHYP9j8Tz91s3v6cz35JBq5zEPx7Vpump",
     "spaet": true,
@@ -1155,6 +1128,28 @@
     "spaet": false,
     "symbol": "USOV",
     "t": 1797253277.3236926
+   },
+   {
+    "dauer": 42.501487016677856,
+    "ersteller_verkauft": true,
+    "kaeufer": 93,
+    "mint": "BQeT9isdaWwFMk8C7HoWfQbMmDv9jUqLpE5y4LsYpump",
+    "name": "Medically Necessary Porsche",
+    "sol": 85.00535940400002,
+    "spaet": false,
+    "symbol": "PORSCHE",
+    "t": 1797253436.0872376
+   },
+   {
+    "dauer": 851.8402934074402,
+    "ersteller_verkauft": true,
+    "kaeufer": 878,
+    "mint": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+    "name": "XTC",
+    "sol": 71.30003612199972,
+    "spaet": false,
+    "symbol": "XTC",
+    "t": 1797253662.8943017
    }
   ],
   "uebersicht": 1797250339.599912
