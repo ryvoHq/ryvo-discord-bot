@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-14",
  "ebenen_krypto": "2026-12-14",
- "ebenen_trad": "2026-12-13",
+ "ebenen_trad": "2026-12-14",
  "ezb_tag": "2026-12-11",
  "gesehen": [
   "https://www.koreaherald.com/article/10968802",
@@ -888,22 +888,11 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5707,
+ "laeufe": 5708,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 102.85159969329834,
-    "ersteller_verkauft": true,
-    "kaeufer": 358,
-    "mint": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
-    "name": "this is a runner",
-    "sol": 85.00536010799995,
-    "spaet": false,
-    "symbol": "RUNNER",
-    "t": 1797246062.231119
-   },
    {
     "dauer": 143.51721501350403,
     "ersteller_verkauft": true,
@@ -1043,6 +1032,38 @@
     "mint": "HdvDcnd118eKKCJ2mftYXTc7NQM4hZK8K4PSL2Nepump",
     "spaet": true,
     "t": 1797249411.422817
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2VszZnHehofryGci2hWoB8D2Bsc4o2bTkoB6vwjjpump",
+    "name": "Bitcoin Butterball",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BUTTERBALL",
+    "t": 1797249520.0346513
+   },
+   {
+    "mint": "Fwwp8RyqSkdsa69otqzxD1QhUncrQdcXgLJWTtaKpump",
+    "spaet": true,
+    "t": 1797249562.4823775
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8nTRKnERmPHEbtbPzBmGepppKwUefyA371vePeKVpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797249677.1594036
+   },
+   {
+    "mint": "Au9sZpM7czYRZxCqQudk3BDnJs845ya6a3hQ1YdCpump",
+    "spaet": true,
+    "t": 1797249725.10804
    }
   ],
   "uebersicht": 1797246689.8303576
