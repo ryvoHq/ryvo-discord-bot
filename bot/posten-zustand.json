@@ -888,29 +888,14 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5667,
+ "laeufe": 5668,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797235388.556138
+   1797235388.556138,
+   1797238723.8949082
   ],
   "stunde": [
-   {
-    "mint": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
-    "spaet": true,
-    "t": 1797234838.8898926
-   },
-   {
-    "dauer": 697.5801346302032,
-    "ersteller_verkauft": false,
-    "kaeufer": 212,
-    "mint": "AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump",
-    "name": "Dumbell",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Dumbell",
-    "t": 1797235001.8122618
-   },
    {
     "mint": "Cv8zL4w2p2UgLXcJSitiQabEY5Rdkox77vKzEBSwpump",
     "spaet": true,
@@ -1030,6 +1015,33 @@
     "spaet": false,
     "symbol": "GLV",
     "t": 1797238309.2013733
+   },
+   {
+    "dauer": 1054.7808997631073,
+    "ersteller_verkauft": false,
+    "kaeufer": 299,
+    "mint": "6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump",
+    "name": "snowball",
+    "sol": 85.00536007299993,
+    "spaet": false,
+    "symbol": "snowball",
+    "t": 1797238464.9206383
+   },
+   {
+    "dauer": 235.5783655643463,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "BVboYrKYJsp1KfXJk8DdACbw3tudiLRRmVMioDEYpump",
+    "name": "LMAO",
+    "sol": 0.14983435399999995,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797238546.2001984
+   },
+   {
+    "mint": "69WaeoAvsYFAEf4BV27JR8y8hzp26CZCcYrLoxREpump",
+    "spaet": true,
+    "t": 1797238663.4867547
    }
   ],
   "uebersicht": 1797235388.556138
