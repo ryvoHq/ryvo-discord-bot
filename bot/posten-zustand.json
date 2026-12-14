@@ -877,18 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5612,
+ "laeufe": 5613,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797222558.0545013
   ],
   "stunde": [
-   {
-    "mint": "6eBaDQpbw64mw9iLpcZ4THtvXmfPSMxGaZ7nTtd2pump",
-    "spaet": true,
-    "t": 1797219697.6768892
-   },
    {
     "dauer": 63.05614876747131,
     "ersteller_verkauft": false,
@@ -1147,6 +1142,33 @@
     "spaet": false,
     "symbol": "ComeSee",
     "t": 1797223061.7784572
+   },
+   {
+    "dauer": 2136.8768820762634,
+    "ersteller_verkauft": false,
+    "kaeufer": 237,
+    "mint": "B7FNt1a4VRZL2kCsL9F8K4qeRKkBBtjJVru4XCcbETCH",
+    "name": "Bitcoin Bob",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BOB",
+    "t": 1797223222.1453242
+   },
+   {
+    "mint": "384KwKuSLY89d9QeFcK5d2eAzwaBgLDmeqKxWMYupump",
+    "spaet": true,
+    "t": 1797223243.4411535
+   },
+   {
+    "dauer": 254.24433541297913,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "3rcNQ9mzBwXKfQHBPsKWRfABLrWqLMLCjn4D84dQpump",
+    "name": "GOOP HEAD",
+    "sol": 6.74648502,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1797223361.5821335
    }
   ],
   "uebersicht": 1797220111.6958272
