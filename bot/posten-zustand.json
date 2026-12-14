@@ -888,35 +888,14 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5710,
+ "laeufe": 5711,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797250039.4791746
+   1797250039.4791746,
+   1797250639.9938273
   ],
   "stunde": [
-   {
-    "dauer": 360.57599353790283,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "2YXu1fyrVQHhd82hGAERhFjxu1pDr4oHSgXWVvJvpump",
-    "name": "BetOnBlack",
-    "sol": 0.1248038740000001,
-    "spaet": false,
-    "symbol": "BetOnBlak",
-    "t": 1797246852.1882472
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3ECaU4u6fgY3rjZFVCyovgyD2YwToAQ4Wi7fHpUCpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797246931.0212395
-   },
    {
     "mint": "9ioeZDCpJM4rM9Z1L3UrJu9PACEipoEYNSMyd46Zpump",
     "spaet": true,
@@ -1076,6 +1055,22 @@
     "mint": "D5FLkfTQHnDHepkNWuiEqQicQJkE6j5eCobKVB71d6YZ",
     "spaet": true,
     "t": 1797250286.570279
+   },
+   {
+    "dauer": 338.9203588962555,
+    "ersteller_verkauft": true,
+    "kaeufer": 387,
+    "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+    "name": "Inscribe",
+    "sol": 84.99558282000002,
+    "spaet": false,
+    "symbol": "Inscribe",
+    "t": 1797250374.8884425
+   },
+   {
+    "mint": "GsxvBQz3gyV1dZy6crrD64faooWtYgp3XuQUWqZPpump",
+    "spaet": true,
+    "t": 1797250638.1293764
    }
   ],
   "uebersicht": 1797250339.599912
