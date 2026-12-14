@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5557,
+ "laeufe": 5558,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,28 +886,6 @@
    1797207903.3668103
   ],
   "stunde": [
-   {
-    "dauer": 104.62627840042114,
-    "ersteller_verkauft": true,
-    "kaeufer": 506,
-    "mint": "2K73bXAqbZpYTPnb3x5VRZ9XXb1QLeMA8ZFTYMPLpump",
-    "name": "Bitdog",
-    "sol": 83.32915031999994,
-    "spaet": false,
-    "symbol": "BTD",
-    "t": 1797204345.3661845
-   },
-   {
-    "dauer": 124.70497822761536,
-    "ersteller_verkauft": true,
-    "kaeufer": 207,
-    "mint": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
-    "name": "Bitdogecoin",
-    "sol": 85.00535947300001,
-    "spaet": false,
-    "symbol": "Bitdogecoin",
-    "t": 1797204386.7334623
-   },
    {
     "dauer": 690.5806591510773,
     "ersteller_verkauft": false,
@@ -1219,9 +1197,31 @@
     "spaet": false,
     "symbol": "STOCHASTIC",
     "t": 1797207802.0157435
+   },
+   {
+    "dauer": 343.33817768096924,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "5HqbFNCp4ZkJ9iSte7qgPervJdusrZNuFwXeoqkkpump",
+    "name": "Speedrun to 1 Billion",
+    "sol": 0.038651338999999674,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797208017.155285
+   },
+   {
+    "dauer": 102.59889698028564,
+    "ersteller_verkauft": true,
+    "kaeufer": 479,
+    "mint": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+    "name": "Self Replicating Inu",
+    "sol": 82.19508614499998,
+    "spaet": false,
+    "symbol": "SRI",
+    "t": 1797208053.4945695
    }
   ],
-  "uebersicht": 1797204562.399528
+  "uebersicht": 1797208203.6589668
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
