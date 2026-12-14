@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5635,
+ "laeufe": 5636,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -896,22 +896,6 @@
    1797228374.5844624
   ],
   "stunde": [
-   {
-    "dauer": 180.7017912864685,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "GLD4QBTe6mop7ouoHDFnVufZUNMb32wcT7FswZe5pump",
-    "name": "white buffalo",
-    "sol": 0.1881559210000001,
-    "spaet": false,
-    "symbol": "WHUFF",
-    "t": 1797226184.6636329
-   },
-   {
-    "mint": "4vLATMF9YxCrrcGqhV3s43NHjC25zCEt9cyCXEeMpump",
-    "spaet": true,
-    "t": 1797226194.3087926
-   },
    {
     "dauer": 153.70084023475647,
     "ersteller_verkauft": false,
@@ -1156,6 +1140,22 @@
     "mint": "4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump",
     "spaet": true,
     "t": 1797229413.2459803
+   },
+   {
+    "mint": "F8GrgAXMaBbdAk8BfgorstopJEYvXxjprkYwaMsjpump",
+    "spaet": true,
+    "t": 1797229689.3123121
+   },
+   {
+    "dauer": 524.0397038459778,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "3Ed52V4FQUKjag7D3SpMxT7HQgFNcJN6JvyFASZupump",
+    "name": "attention",
+    "sol": 0.14461975299999988,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1797229721.1949675
    }
   ],
   "uebersicht": 1797228079.166584
