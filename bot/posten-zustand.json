@@ -888,24 +888,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5693,
+ "laeufe": 5694,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797243346.062969
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VZvuid9WPqrFitxdu31wVtUFRrVHvdycHfHfATSpump",
-    "name": "NBR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBR",
-    "t": 1797241990.7970243
-   },
    {
     "mint": "7GzTHzxko7ow44yLd7KSiuc4QXUsFtd6QTVgQEgJpump",
     "spaet": true,
@@ -1088,6 +1077,22 @@
     "mint": "HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf",
     "spaet": true,
     "t": 1797245291.7554793
+   },
+   {
+    "mint": "DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf",
+    "spaet": true,
+    "t": 1797245624.1803558
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qNzCooRfUkBdYw5tQM1TuziVCpF3febz58t9X6kpump",
+    "name": "NBR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBR",
+    "t": 1797245648.1502633
    }
   ],
   "uebersicht": 1797243046.7529252
