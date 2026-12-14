@@ -877,57 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5593,
+ "laeufe": 5594,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dKT2CcqXNGQaNLtKq5WSAQYkAhrbN3NH6XBSV2fpump",
-    "name": "United Gold Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1797214186.7042906
-   },
-   {
-    "dauer": 47.6913480758667,
-    "ersteller_verkauft": false,
-    "kaeufer": 130,
-    "mint": "BKTgCpZSBr3UJfCRimFPhc4rNQriJJsmafQV3vW1UwgA",
-    "name": "Sol Runes",
-    "sol": 85.00535936499992,
-    "spaet": false,
-    "symbol": "SOLRUNES",
-    "t": 1797214344.1270852
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "YUTC2HgqWgFfdQG489sG1o3Ap16iQgucnovXKhepump",
-    "name": "SpaceAce",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XACE",
-    "t": 1797214376.1741276
-   },
-   {
-    "dauer": 2469.7364859580994,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "GrYnKMut3i7UdEf7pVH7z7qRuBgcMhBdVnJJa6Dppump",
-    "name": "Vegeta",
-    "sol": 0.06921257300000001,
-    "spaet": false,
-    "symbol": "Vegeta",
-    "t": 1797214379.2106233
-   },
    {
     "dauer": 412.7521724700928,
     "ersteller_verkauft": false,
@@ -1180,6 +1136,38 @@
     "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
     "spaet": true,
     "t": 1797217596.0591598
+   },
+   {
+    "mint": "Fz1kxB3mU2CqyRZV9z97e4YER35K2J8tM1cq63BZpump",
+    "spaet": true,
+    "t": 1797217807.5099437
+   },
+   {
+    "dauer": 49.04431676864624,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "CCFXtj4BvrCxgphmiU6AnrBdtkVzhFMZqosdkVbWpump",
+    "name": "$DOOMED",
+    "sol": 2.201673189,
+    "spaet": false,
+    "symbol": "$DOOMED",
+    "t": 1797217808.5241585
+   },
+   {
+    "dauer": 106.93947339057922,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "3ojq5bjeNaov1VZR953u8FSWK5JbgF9KSQrzxmUapump",
+    "name": "RAYLIUM",
+    "sol": 85.00535919599997,
+    "spaet": false,
+    "symbol": "RAYLIUM",
+    "t": 1797217840.4025483
+   },
+   {
+    "mint": "BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4",
+    "spaet": true,
+    "t": 1797217940.0364678
    }
   ],
   "uebersicht": 1797216465.7535756
