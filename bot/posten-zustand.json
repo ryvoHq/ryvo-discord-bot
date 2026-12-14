@@ -877,35 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5600,
+ "laeufe": 5601,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "dauer": 117.65576767921448,
-    "ersteller_verkauft": false,
-    "kaeufer": 477,
-    "mint": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
-    "name": "I Will Win",
-    "sol": 82.661152838,
-    "spaet": false,
-    "symbol": "Win",
-    "t": 1797216251.5197854
-   },
-   {
-    "dauer": 754.3939900398254,
-    "ersteller_verkauft": true,
-    "kaeufer": 59,
-    "mint": "CHcdxodn3uEKNBmdNKcJqW2CmwbWgrpv8N1jTu4zSMTA",
-    "name": "SAMSUNG",
-    "sol": 85.00535918700011,
-    "spaet": false,
-    "symbol": "Samsung",
-    "t": 1797216314.642206
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1181,9 +1159,47 @@
     "mint": "6eBaDQpbw64mw9iLpcZ4THtvXmfPSMxGaZ7nTtd2pump",
     "spaet": true,
     "t": 1797219697.6768892
+   },
+   {
+    "dauer": 63.05614876747131,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+    "name": "weights.sol",
+    "sol": 85.00535907099997,
+    "spaet": false,
+    "symbol": "WEIGHTS",
+    "t": 1797219859.4101627
+   },
+   {
+    "dauer": 29.297696590423584,
+    "ersteller_verkauft": false,
+    "kaeufer": 52,
+    "mint": "HvtJrw9zwwpwz1iEhwM1GomfuNpM587dmA91hMmKpump",
+    "name": "weights.sol",
+    "sol": 85.005359155,
+    "spaet": false,
+    "symbol": "WEIGHTS",
+    "t": 1797219901.707621
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "99zdPc6Erpcmynt5PWryZiZ5zhkkSULYfKRY2ewTpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1797219984.216626
+   },
+   {
+    "mint": "GUckM2kMsnYcqcXtrDtFFufAK754wq6atf5bQ4EJpump",
+    "spaet": true,
+    "t": 1797220089.1898003
    }
   ],
-  "uebersicht": 1797216465.7535756
+  "uebersicht": 1797220111.6958272
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
