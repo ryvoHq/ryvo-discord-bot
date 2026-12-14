@@ -877,7 +877,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5574,
+ "laeufe": 5575,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -886,28 +886,6 @@
    1797211572.6516924
   ],
   "stunde": [
-   {
-    "dauer": 16.27827215194702,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "E6BV7vfKwdF98vwVssWTMLP7hRTaJ27tEiEyQX2Rpump",
-    "name": "SHOCK THE SYSTEM",
-    "sol": 8.600723154999999,
-    "spaet": false,
-    "symbol": "STS",
-    "t": 1797209059.7676213
-   },
-   {
-    "dauer": 74.50595784187317,
-    "ersteller_verkauft": true,
-    "kaeufer": 475,
-    "mint": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
-    "name": "MAGNIFICENT INU",
-    "sol": 81.41503675899989,
-    "spaet": false,
-    "symbol": "MI",
-    "t": 1797209118.7994454
-   },
    {
     "dauer": 189.93111157417297,
     "ersteller_verkauft": false,
@@ -1251,9 +1229,31 @@
     "spaet": false,
     "symbol": "ocaleb",
     "t": 1797212515.3411727
+   },
+   {
+    "dauer": 178.77522468566895,
+    "ersteller_verkauft": false,
+    "kaeufer": 51,
+    "mint": "9AvknLVDhQ2sZ8K57cZqEgUVWRTQHPpmVd2JiQKKpump",
+    "name": "Speedrun to 1 Billion",
+    "sol": 0.055778484999999545,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797212623.830913
+   },
+   {
+    "dauer": 96.9250876903534,
+    "ersteller_verkauft": true,
+    "kaeufer": 53,
+    "mint": "H8CnA6E1i2xcSnZ84pYMLTe6jzLBFHdQEb1uxW5hpump",
+    "name": "Speedrun To 1B",
+    "sol": 7.963254610000009,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1797212706.3855674
    }
   ],
-  "uebersicht": 1797208203.6589668
+  "uebersicht": 1797212819.500656
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
