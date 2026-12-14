@@ -877,49 +877,16 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5564,
+ "laeufe": 5565,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797206403.57397,
    1797207903.3668103,
    1797208872.3610082,
-   1797209472.6107852
+   1797209472.6107852,
+   1797210074.3418827
   ],
   "stunde": [
-   {
-    "dauer": 288.0734703540802,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "4zQETRFsws93YYbp7UnyP7DLF9BizjCnEan4kSk7TDQJ",
-    "name": "Prosthetic",
-    "sol": -0.053213725,
-    "spaet": false,
-    "symbol": "PROSTHET",
-    "t": 1797206193.503377
-   },
-   {
-    "dauer": 311.4700810909271,
-    "ersteller_verkauft": true,
-    "kaeufer": 609,
-    "mint": "4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump",
-    "name": "softbank",
-    "sol": 90.60558513099991,
-    "spaet": false,
-    "symbol": "softbank",
-    "t": 1797206290.2052042
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
-    "name": "BitDog",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BitDog",
-    "t": 1797206366.782762
-   },
    {
     "dauer": 844.3013048171997,
     "ersteller_verkauft": false,
@@ -1252,6 +1219,28 @@
     "spaet": false,
     "symbol": "v2",
     "t": 1797209449.6049223
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+    "name": "Snowloop",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Snowloop",
+    "t": 1797209826.8489048
+   },
+   {
+    "dauer": 234.01408767700195,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "Cmar3JFNheGwRDnpVAtRihQAjpQtLycAyxZAxu11pump",
+    "name": "Astra Backrooms",
+    "sol": 85.00536049599998,
+    "spaet": false,
+    "symbol": "ASTRA",
+    "t": 1797209946.1812313
    }
   ],
   "uebersicht": 1797208203.6589668
@@ -1295,8 +1284,8 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1797188400000,
-   "zeit": 1797192048.9222567
+   "t": 1797206400000,
+   "zeit": 1797210071.3273044
   },
   "fvg:xyz:SP500": {
    "t": 1797159600000,
@@ -1311,8 +1300,8 @@
    "zeit": 1797062621.6149101
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797134400000,
-   "zeit": 1797138108.4201303
+   "t": 1797206400000,
+   "zeit": 1797210071.3273044
   }
  },
  "status_nachricht": "1575110333385801839",
