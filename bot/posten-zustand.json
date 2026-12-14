@@ -888,7 +888,7 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5728,
+ "laeufe": 5729,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -897,11 +897,6 @@
    1797253681.492351
   ],
   "stunde": [
-   {
-    "mint": "BEgp7745fb3TQzXsydmjYmPjDWx8EfYrV5KDoREdTbKo",
-    "spaet": true,
-    "t": 1797251654.1067834
-   },
    {
     "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
     "spaet": true,
@@ -1119,6 +1114,44 @@
     "spaet": false,
     "symbol": "DC",
     "t": 1797255144.1314335
+   },
+   {
+    "dauer": 221.04854655265808,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "9a75Mjxdq6gBuyGb1UxqPKPbMbvKhX3T24VaUJ5dpump",
+    "name": "100x mayhem mode",
+    "sol": 0.13897179300000007,
+    "spaet": false,
+    "symbol": "100x",
+    "t": 1797255319.4884543
+   },
+   {
+    "dauer": 76.8166708946228,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "GT1LcyrasuGgkGBdZf4BxEj8KAcJSAgBxV6n6mGQpump",
+    "name": "mayhem killer",
+    "sol": 0.36658214399999994,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1797255452.381544
+   },
+   {
+    "mint": "AYRp8hTCf2XTayncoBVvDRzcGr17HPRYfqwpm98upump",
+    "spaet": true,
+    "t": 1797255501.9464147
+   },
+   {
+    "dauer": 70.63686752319336,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "6eSnR3znk7oj7GmzoZNRSmjHmq9Kq5uHFiVSSurYPsBP",
+    "name": "Frosty Otter",
+    "sol": 0.8587892350000004,
+    "spaet": false,
+    "symbol": "FROTT96",
+    "t": 1797255521.207261
    }
   ],
   "uebersicht": 1797253981.5861678
