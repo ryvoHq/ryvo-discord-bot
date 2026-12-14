@@ -877,24 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5599,
+ "laeufe": 5600,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "dauer": 25.10755181312561,
-    "ersteller_verkauft": false,
-    "kaeufer": 54,
-    "mint": "2soFDng5FRFaywyJkhE4A2QgJsnD1HhzeqfiKK2Xpump",
-    "name": "FLOAT",
-    "sol": 85.00535913000003,
-    "spaet": false,
-    "symbol": "FLOAT",
-    "t": 1797215970.2781365
-   },
    {
     "dauer": 117.65576767921448,
     "ersteller_verkauft": false,
@@ -1165,6 +1154,33 @@
     "spaet": false,
     "symbol": "WEIGHTS",
     "t": 1797219335.6742768
+   },
+   {
+    "dauer": 173.60040378570557,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "BPsH8mVBY1CHayNzgEcDFs9mULWdDx2aSCts5t6qpump",
+    "name": "One Of A Kind",
+    "sol": 0.555017027,
+    "spaet": false,
+    "symbol": "OOAK",
+    "t": 1797219512.47017
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DGjo1989XJmaDQ3UGjcGyoZCBV17fDPoDaoBCFFJpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797219531.8499959
+   },
+   {
+    "mint": "6eBaDQpbw64mw9iLpcZ4THtvXmfPSMxGaZ7nTtd2pump",
+    "spaet": true,
+    "t": 1797219697.6768892
    }
   ],
   "uebersicht": 1797216465.7535756
