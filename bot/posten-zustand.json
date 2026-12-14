@@ -877,45 +877,13 @@
  "lab_scan": "2026-12-14",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5595,
+ "laeufe": 5596,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797217365.8374195
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "b1Z72mYwMS4ngxn34hbFaGFtLPGb7qERMKDBE2Dpump",
-    "name": "UOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOF",
-    "t": 1797214722.0270085
-   },
-   {
-    "mint": "7HGT2qvSRYVqPuvwkrnZuZZYPaexZPGo1kNDRpGEpump",
-    "spaet": true,
-    "t": 1797214732.6448748
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wz7JHJpFPbWLipimUoLtzvCHihLkvRk1RAjZrrupump",
-    "name": "Avengers Doomsday",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOOMSDAY",
-    "t": 1797214910.9162872
-   },
-   {
-    "mint": "DvHfDtf6k252gY7PZHkxQwNAinaCUsND4FxEyXrMpump",
-    "spaet": true,
-    "t": 1797214972.4550335
-   },
    {
     "mint": "CX8mjdNpmZNRpEQLnaGCpejWmdEn3y94eoN22FZxpump",
     "spaet": true,
@@ -1134,6 +1102,39 @@
     "mint": "APpsp6k8V1mqq1RJJ4eQZEmtuxZWprfdXswtFAPEpump",
     "spaet": true,
     "t": 1797218184.7134864
+   },
+   {
+    "dauer": 273.7506437301636,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "9r2qNMpYMjYT41yfZBU7LRT4w8WMb3Spo8Znf9NFpump",
+    "name": "DICE",
+    "sol": 0.03282741199999995,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797218373.2805471
+   },
+   {
+    "dauer": 609.0648715496063,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "EUXYSbisYkU7x8RT7jz7g5v95EPSMQrBrjeVcVXKafpR",
+    "name": "SAMSUNG",
+    "sol": 85.00535918500002,
+    "spaet": false,
+    "symbol": "Samsung",
+    "t": 1797218484.0190992
+   },
+   {
+    "dauer": 653.832620382309,
+    "ersteller_verkauft": true,
+    "kaeufer": 238,
+    "mint": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+    "name": "weights.sol",
+    "sol": 85.00535986700002,
+    "spaet": false,
+    "symbol": "WEIGHTS",
+    "t": 1797218524.6713667
    }
   ],
   "uebersicht": 1797216465.7535756
