@@ -910,13 +910,11 @@
  ],
  "indizes_tag": "2026-12-15",
  "krypto_tag": "2026-12-15",
- "lab_log_tag": "2026-12-13",
+ "lab_log_tag": "2026-12-15",
  "lab_scan": "2026-12-15",
- "lab_tageslog": [
-  "Short EUR/USD closed, win +1.87R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5928,
+ "laeufe": 5929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,39 +924,6 @@
    1797378014.579851
   ],
   "stunde": [
-   {
-    "dauer": 77.54794502258301,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "qJjb2rjmKGR9QWogNAeL5De58oin9W9EhZnuTPopump",
-    "name": "LMAO",
-    "sol": 0.897258035,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797374912.9383707
-   },
-   {
-    "dauer": 184.62967038154602,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "DwJw1qNx9PQJDHsWJToq5TemB1j7DTR5cx6SooLopump",
-    "name": "Dave Portnoy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Portnoy",
-    "t": 1797374918.3598602
-   },
-   {
-    "dauer": 406.1793329715729,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "3xJjRqi2K9Ne2FA2bChmmFV8A2jz47S6yzW9uAftpump",
-    "name": "doggy",
-    "sol": 0.9169712320000002,
-    "spaet": false,
-    "symbol": "doggy",
-    "t": 1797375028.3480394
-   },
    {
     "dauer": 259.7272369861603,
     "ersteller_verkauft": true,
@@ -1415,6 +1380,11 @@
     "mint": "9VcCww9wMPNtDC1xxPk8byhrDwFRHBEvbZLujBSapump",
     "spaet": true,
     "t": 1797378294.399033
+   },
+   {
+    "mint": "Bmp6tV56oCPpCzVA8PW4SEs9JLDJ8TmcwRyc4B6q7ySo",
+    "spaet": true,
+    "t": 1797378592.9281232
    }
   ],
   "uebersicht": 1797377414.727551
