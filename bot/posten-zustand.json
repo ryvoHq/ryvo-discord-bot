@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5898,
+ "laeufe": 5899,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,27 +924,6 @@
    1797370119.7776065
   ],
   "stunde": [
-   {
-    "mint": "3LJiqpbKVjXWipC8Hy89GuqRRwT8CiSQM3hT8PnvsLvn",
-    "spaet": true,
-    "t": 1797366622.0278285
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
-    "name": "time to go",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPGO",
-    "t": 1797366750.7949
-   },
-   {
-    "mint": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
-    "spaet": true,
-    "t": 1797366758.0012846
-   },
    {
     "dauer": 2.58552885055542,
     "ersteller_verkauft": false,
@@ -1295,6 +1274,55 @@
     "spaet": false,
     "symbol": "EGGCNW",
     "t": 1797370055.4759896
+   },
+   {
+    "dauer": 163.94657683372498,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "HQECLrBKTmzESvNJiWmMxbYkdjooTP4GJSuHDzMapump",
+    "name": "SOUNDCLOUD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOUNDCLOUD",
+    "t": 1797370182.4747205
+   },
+   {
+    "dauer": 183.8483772277832,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "3EdZ5jWJU3g1aofB3yrhhdGnqcPJbViPDvjvhsGEpump",
+    "name": "Feral Specter",
+    "sol": 0.11320981500000002,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1797370210.8118432
+   },
+   {
+    "mint": "7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump",
+    "spaet": true,
+    "t": 1797370328.960869
+   },
+   {
+    "dauer": 56.59817171096802,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "4d5Rg1TCtD2FFBYquQyoQYgrKBSE8RjeZuA1uMZopump",
+    "name": "Porsche",
+    "sol": 2.862318861,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797370345.6429782
+   },
+   {
+    "dauer": 69.99741506576538,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "EGnoqqhpS51rxPiVHAntzW4H2UcFtwhcuzszfVXUpump",
+    "name": "Gcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Btc",
+    "t": 1797370351.659144
    }
   ],
   "uebersicht": 1797370119.7776065
