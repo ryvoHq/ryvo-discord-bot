@@ -916,35 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5896,
+ "laeufe": 5897,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797368578.8730495
   ],
   "stunde": [
-   {
-    "dauer": 835.1628217697144,
-    "ersteller_verkauft": false,
-    "kaeufer": 238,
-    "mint": "9MFy2FT32zFqb44YuBke33vWCp6GyAbEJXyuaCUfpump",
-    "name": "Bread",
-    "sol": 60.806847481999995,
-    "spaet": false,
-    "symbol": "Bread",
-    "t": 1797365980.2829392
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
-    "name": "time to go",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPGO",
-    "t": 1797366216.499567
-   },
    {
     "dauer": 49.211007595062256,
     "ersteller_verkauft": false,
@@ -1293,6 +1271,39 @@
     "spaet": false,
     "symbol": "10x",
     "t": 1797369512.6156693
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump",
+    "name": "Marcat Maker",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1797369543.034305
+   },
+   {
+    "dauer": 3.2557623386383057,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "EoFAMFJbhva9c7fMwXKYQrYaw2Xkqr6SZpii8eyipump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797369643.5297203
+   },
+   {
+    "dauer": 217.50637650489807,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "JApvB6x6Yvq3H5ZLeUwDhws2ppihAUMx5B1oNx2opump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.07112860700000019,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1797369817.2136273
    }
   ],
   "uebersicht": 1797366123.2977173
