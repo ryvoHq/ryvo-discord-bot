@@ -899,7 +899,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5803,
+ "laeufe": 5804,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -907,17 +907,6 @@
    1797342654.6177049
   ],
   "stunde": [
-   {
-    "dauer": 146.53831434249878,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "2BHB6k1LzPib3jphemJi8Y3dBUVX1cP5C8DSYJ2xpump",
-    "name": "assface",
-    "sol": 0.4499513310000004,
-    "spaet": false,
-    "symbol": "assface",
-    "t": 1797340523.368553
-   },
    {
     "mint": "7ir6dq6cQUfGyVhyJXbFVp9NPHRof9VuM2fqHLrKspSu",
     "spaet": true,
@@ -1085,6 +1074,28 @@
     "mint": "G7RMmxjVA7nBPmWVZfCCNEbGJvwoJGjQgDTJnS5Upump",
     "spaet": true,
     "t": 1797343676.210279
+   },
+   {
+    "dauer": 526.1821126937866,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "K75q2AU9Vxhk4XmQ5jWpGBHitZTmPm9wEQDQC4spump",
+    "name": "CRIED",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CRI",
+    "t": 1797344054.6977937
+   },
+   {
+    "dauer": 131.41807746887207,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "655itMYWJeScqeMSsidXSXzazrJ7BPNTpkuefhfqpump",
+    "name": "JUMP COIN",
+    "sol": 1.7454598719999996,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1797344097.1430323
    }
   ],
   "uebersicht": 1797343554.5023513
