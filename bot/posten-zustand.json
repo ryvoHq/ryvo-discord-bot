@@ -916,22 +916,11 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5889,
+ "laeufe": 5890,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 841.7823793888092,
-    "ersteller_verkauft": true,
-    "kaeufer": 81,
-    "mint": "CCbumYxC5qRV52ViyVcdtKrFMsWVQqboHJnpz7ETdwZH",
-    "name": "A Merry Christmas",
-    "sol": 81.24241757499999,
-    "spaet": false,
-    "symbol": "AMC",
-    "t": 1797364132.653162
-   },
    {
     "dauer": 608.8839693069458,
     "ersteller_verkauft": true,
@@ -1298,6 +1287,44 @@
     "spaet": false,
     "symbol": "twompt",
     "t": 1797367436.0241194
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EobSEVXE73u4K1m1oQ22bbaXnd8HX7JxkhisVVBtpump",
+    "name": "Marcat Maker",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1797367745.497608
+   },
+   {
+    "dauer": 137.37873125076294,
+    "ersteller_verkauft": true,
+    "kaeufer": 591,
+    "mint": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+    "name": "Poll Tax⁠",
+    "sol": 85.00536007999999,
+    "spaet": false,
+    "symbol": "POLL",
+    "t": 1797367863.92941
+   },
+   {
+    "dauer": 25.067971229553223,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+    "name": "DeadManRolln",
+    "sol": 85.00535910399995,
+    "spaet": false,
+    "symbol": "DMR",
+    "t": 1797367882.9805248
+   },
+   {
+    "mint": "93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump",
+    "spaet": true,
+    "t": 1797367895.2989426
    }
   ],
   "uebersicht": 1797366123.2977173
