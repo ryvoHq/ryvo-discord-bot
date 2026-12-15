@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5853,
+ "laeufe": 5854,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,16 +924,6 @@
    1797357615.1219664
   ],
   "stunde": [
-   {
-    "mint": "86Y9FFutQYXEBVLSGeM7x49bPkv9nGcRWt8wb3WVpump",
-    "spaet": true,
-    "t": 1797354148.0259225
-   },
-   {
-    "mint": "51ymv7eq7uTyAqEPU3FE5UP1oP3rRT6YZRNYWzQ1pump",
-    "spaet": true,
-    "t": 1797354286.3558767
-   },
    {
     "dauer": 104.10647821426392,
     "ersteller_verkauft": false,
@@ -1323,6 +1313,22 @@
     "spaet": false,
     "symbol": "HYPERAGENT",
     "t": 1797357563.051523
+   },
+   {
+    "dauer": 25.91013526916504,
+    "ersteller_verkauft": false,
+    "kaeufer": 74,
+    "mint": "EvBSQsb6W66pKLDxjavWLqHNjwgmPM8E2CrkZzv1pump",
+    "name": "WeenieX",
+    "sol": 52.74704835800001,
+    "spaet": false,
+    "symbol": "WEENIEX",
+    "t": 1797357800.6553187
+   },
+   {
+    "mint": "9gAyPNW1ChSqqMCNWaTY5FwmFY3b1mP9GExYRK4cpump",
+    "spaet": true,
+    "t": 1797357889.3061867
    }
   ],
   "uebersicht": 1797355170.5085638
