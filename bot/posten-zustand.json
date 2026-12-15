@@ -897,37 +897,16 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5748,
+ "laeufe": 5749,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797325597.729019,
    1797328043.1712744,
-   1797328643.4501824
+   1797328643.4501824,
+   1797328943.241738
   ],
   "stunde": [
-   {
-    "dauer": 110.01183032989502,
-    "ersteller_verkauft": false,
-    "kaeufer": 110,
-    "mint": "9frYcwZ6P22RZgu6s3qQ6L5dpkysW4Rm1SmB8nAspump",
-    "name": "Bitcoin Wizard",
-    "sol": 85.00535919300002,
-    "spaet": false,
-    "symbol": "BIZARD",
-    "t": 1797325214.9410653
-   },
-   {
-    "dauer": 528.3914322853088,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "5afVxW1v2vB4ktscwQ1NPQCaJDG1pWE8vFmsCF22pump",
-    "name": "The Pump Shark",
-    "sol": 0.06628209900000032,
-    "spaet": false,
-    "symbol": "PSHARK",
-    "t": 1797325291.6259246
-   },
    {
     "dauer": 156.52413177490234,
     "ersteller_verkauft": false,
@@ -1150,6 +1129,17 @@
     "spaet": false,
     "symbol": "DYOR",
     "t": 1797328484.6839457
+   },
+   {
+    "dauer": 1900.798248052597,
+    "ersteller_verkauft": true,
+    "kaeufer": 598,
+    "mint": "3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump",
+    "name": "edgekit.app",
+    "sol": 83.50555708699996,
+    "spaet": false,
+    "symbol": "edgekit",
+    "t": 1797328825.0265367
    }
   ],
   "uebersicht": 1797328343.1800685
