@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5735,
+ "laeufe": 5736,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
@@ -949,6 +949,28 @@
     "mint": "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump",
     "spaet": true,
     "t": 1797324949.0845857
+   },
+   {
+    "dauer": 110.01183032989502,
+    "ersteller_verkauft": false,
+    "kaeufer": 110,
+    "mint": "9frYcwZ6P22RZgu6s3qQ6L5dpkysW4Rm1SmB8nAspump",
+    "name": "Bitcoin Wizard",
+    "sol": 85.00535919300002,
+    "spaet": false,
+    "symbol": "BIZARD",
+    "t": 1797325214.9410653
+   },
+   {
+    "dauer": 528.3914322853088,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "5afVxW1v2vB4ktscwQ1NPQCaJDG1pWE8vFmsCF22pump",
+    "name": "The Pump Shark",
+    "sol": 0.06628209900000032,
+    "spaet": false,
+    "symbol": "PSHARK",
+    "t": 1797325291.6259246
    }
   ],
   "uebersicht": 1797324697.8886733
@@ -1004,8 +1026,8 @@
    "zeit": 1797163414.9184947
   },
   "smt:BTC:ETH": {
-   "t": 1797235200000,
-   "zeit": 1797239022.5145714
+   "t": 1797321600000,
+   "zeit": 1797325296.8951018
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797231600000,
