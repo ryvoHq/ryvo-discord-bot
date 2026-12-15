@@ -916,37 +916,16 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5906,
+ "laeufe": 5907,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797370119.7776065,
    1797372219.8786728,
-   1797372219.8786728
+   1797372219.8786728,
+   1797372570.5542684
   ],
   "stunde": [
-   {
-    "dauer": 202.9508376121521,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "CjbprGivfLpLPJt9oQxutgKJ9Ak6gyZGGAK5oGYzpump",
-    "name": "MoonChacha",
-    "sol": 20.425485453,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1797368765.4324954
-   },
-   {
-    "dauer": 112.97703814506531,
-    "ersteller_verkauft": false,
-    "kaeufer": 45,
-    "mint": "HH8HjvgnpNda2qUVHZTN3ZPA2ez8akSR2zZ5di6Gpump",
-    "name": "G20 Summit Dinner",
-    "sol": 85.00535913700003,
-    "spaet": false,
-    "symbol": "G20 DINNER",
-    "t": 1797368865.0252583
-   },
    {
     "dauer": 0.43874239921569824,
     "ersteller_verkauft": false,
@@ -1486,6 +1465,48 @@
     "spaet": false,
     "symbol": "$MFRG",
     "t": 1797372219.594214
+   },
+   {
+    "mint": "7NKpzoRWhEhGVVrqWJHZyeYPUkhDGbRjBiSwi5CJpump",
+    "spaet": true,
+    "t": 1797372347.8336923
+   },
+   {
+    "mint": "AxByDayrE3pW5sqTXh6ysA3j3mhQ2itLDDLkAmkopump",
+    "spaet": true,
+    "t": 1797372376.9190779
+   },
+   {
+    "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
+    "spaet": true,
+    "t": 1797372384.2163773
+   },
+   {
+    "mint": "hVArPidprh11Zy9BvK4xF2De71gGhXpQaBSAervpump",
+    "spaet": true,
+    "t": 1797372540.6681228
+   },
+   {
+    "dauer": 192.53652834892273,
+    "ersteller_verkauft": false,
+    "kaeufer": 705,
+    "mint": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+    "name": "forkcoin",
+    "sol": 85.00536050199993,
+    "spaet": false,
+    "symbol": "fork",
+    "t": 1797372541.4852467
+   },
+   {
+    "dauer": 74.89679956436157,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "3c9FrzRzvPrVStcVteQkzTgWtxxTbnHZ1LeHgVLApump",
+    "name": "DON'T SELL ONLY BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY COIN",
+    "t": 1797372557.7983541
    }
   ],
   "uebersicht": 1797370119.7776065
