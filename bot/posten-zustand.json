@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5907,
+ "laeufe": 5908,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,28 +926,6 @@
    1797372570.5542684
   ],
   "stunde": [
-   {
-    "dauer": 0.43874239921569824,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Ga83ZHebx3ACahS3rWtGB8NJPMEULAdMRGAXsEDNpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797368976.5329466
-   },
-   {
-    "dauer": 128.89797830581665,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "Aby7JjMYHytfJcLt8FvpLERForAFm4KJwcXPC2EFpump",
-    "name": "34percent",
-    "sol": 0.7875177240000001,
-    "spaet": false,
-    "symbol": "34%",
-    "t": 1797369140.1467676
-   },
    {
     "mint": "BQQDcSprTGdtc8F3t4wjK4UZpDoWeM9VzJiy2QKdpump",
     "spaet": true,
@@ -1507,6 +1485,22 @@
     "spaet": false,
     "symbol": "BUY COIN",
     "t": 1797372557.7983541
+   },
+   {
+    "mint": "A8owUsDYZjrwJaaqwNGUyar4n7d1AEoSksmh5wfuSoMW",
+    "spaet": true,
+    "t": 1797372704.7317681
+   },
+   {
+    "dauer": 17.795769214630127,
+    "ersteller_verkauft": false,
+    "kaeufer": 163,
+    "mint": "4Fxos5kxaZW3pJaXjUjnvA5HJrNysFDiqKeR4CBRoach",
+    "name": "Cockroach",
+    "sol": 85.005359406,
+    "spaet": false,
+    "symbol": "ROACH",
+    "t": 1797372768.3126454
    }
   ],
   "uebersicht": 1797370119.7776065
