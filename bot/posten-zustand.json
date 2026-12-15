@@ -897,60 +897,15 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5749,
+ "laeufe": 5750,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797325597.729019,
    1797328043.1712744,
    1797328643.4501824,
    1797328943.241738
   ],
   "stunde": [
-   {
-    "dauer": 156.52413177490234,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "GDxrxP2P1U1YwAVqQHyC2aEXC6QkUyABfAjuBNvmpump",
-    "name": "Porsche",
-    "sol": 0.14283998200000006,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797325366.4881232
-   },
-   {
-    "dauer": 867.6733665466309,
-    "ersteller_verkauft": false,
-    "kaeufer": 703,
-    "mint": "5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump",
-    "name": "Snowheel",
-    "sol": 84.091429269998,
-    "spaet": false,
-    "symbol": "SNOWHEEL",
-    "t": 1797325370.1823428
-   },
-   {
-    "dauer": 189.04750180244446,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "Ho2yU4HDhUVsyXdYdyY2f4zTDEQKkPo2r6XyNPfppump",
-    "name": "Breast Lovers",
-    "sol": 0.1982493579999999,
-    "spaet": false,
-    "symbol": "BL",
-    "t": 1797325449.279257
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
-    "name": "MARVEL ENTERTAINMENT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797325468.6248016
-   },
    {
     "dauer": 0.0003826618194580078,
     "ersteller_verkauft": false,
@@ -1140,6 +1095,22 @@
     "spaet": false,
     "symbol": "edgekit",
     "t": 1797328825.0265367
+   },
+   {
+    "mint": "CmK6ZMgTDHAXRbC44kop8htQzcS8ckqPxvq6tSQppump",
+    "spaet": true,
+    "t": 1797329154.7076182
+   },
+   {
+    "dauer": 113.01113533973694,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "41pwvZG7AfMppqNJXpd2idc7p66t9DN7zUpzUnLqpump",
+    "name": "MJ",
+    "sol": 0.23908387099999984,
+    "spaet": false,
+    "symbol": "$HEEHEE$",
+    "t": 1797329226.3591702
    }
   ],
   "uebersicht": 1797328343.1800685
