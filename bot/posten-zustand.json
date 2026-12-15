@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5862,
+ "laeufe": 5863,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,44 +926,6 @@
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "dauer": 85.30223345756531,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "6BcdXGW5MNWy85Y7kgSXEg8FTDZxXeuBTJ6BLYNWpump",
-    "name": "La Misery",
-    "sol": 1.844310966999999,
-    "spaet": false,
-    "symbol": "LaMisery",
-    "t": 1797356497.0400999
-   },
-   {
-    "mint": "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm",
-    "spaet": true,
-    "t": 1797356580.0339165
-   },
-   {
-    "dauer": 134.68127536773682,
-    "ersteller_verkauft": true,
-    "kaeufer": 181,
-    "mint": "BC1pZw1wdPMyehAgqHLn4tjvGbmuUsrg6XnjPcsXpump",
-    "name": "Rébecca Chaillon",
-    "sol": 85.15991077500003,
-    "spaet": false,
-    "symbol": "RBECCA",
-    "t": 1797356602.2775593
-   },
-   {
-    "dauer": 310.9142162799835,
-    "ersteller_verkauft": true,
-    "kaeufer": 189,
-    "mint": "FgXNpm12kqsyi2UGcAUJ1WWfAzkcHVNFDPzhxZV3pump",
-    "name": "Q-Proof",
-    "sol": 83.99237630099991,
-    "spaet": false,
-    "symbol": "QPROOF",
-    "t": 1797356678.2135427
-   },
    {
     "dauer": 122.27604508399963,
     "ersteller_verkauft": true,
@@ -1368,6 +1330,21 @@
     "mint": "CeWJDS4WV4HVHAE3nSZGvnN56NFm4rGSeEodzg7ppump",
     "spaet": true,
     "t": 1797360013.36369
+   },
+   {
+    "mint": "9RuasGsGetLzR8mZBDT373CGwwsNaCDq6zVY3vPxpump",
+    "spaet": true,
+    "t": 1797360091.778772
+   },
+   {
+    "mint": "6qUMZtYJdm9XBuuQxPyUsQ1bWU8wSeT2P8cDz6y1pump",
+    "spaet": true,
+    "t": 1797360171.9671118
+   },
+   {
+    "mint": "CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump",
+    "spaet": true,
+    "t": 1797360274.9867637
    }
   ],
   "uebersicht": 1797358813.7785635
