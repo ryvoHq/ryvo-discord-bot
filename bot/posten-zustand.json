@@ -916,41 +916,15 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5857,
+ "laeufe": 5858,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797357615.1219664,
-   1797358813.7785635
+   1797358813.7785635,
+   1797359113.9948585
   ],
   "stunde": [
-   {
-    "mint": "9m1x6yJLUkEBE9rjUt9NQ6i5fWxpdZ1HwYNmnuQtpump",
-    "spaet": true,
-    "t": 1797355219.7728596
-   },
-   {
-    "dauer": 107.63848996162415,
-    "ersteller_verkauft": true,
-    "kaeufer": 190,
-    "mint": "3dz6wNL3zJgWA8DgLGFaCfxB3WUWtKFms7K9KsdTpump",
-    "name": "Downald",
-    "sol": 85.00535941799997,
-    "spaet": false,
-    "symbol": "Downald",
-    "t": 1797355232.770738
-   },
-   {
-    "dauer": 230.07053756713867,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "4Fxi6zBHVKiDSw6GsBxxghoNVderAer7dyvUQfQApump",
-    "name": "ANARCHY",
-    "sol": 0.13888602299999997,
-    "spaet": false,
-    "symbol": "NRK",
-    "t": 1797355395.9553516
-   },
    {
     "mint": "12cW4yY7RQ2VtCs8a2UiKVuMvyfgW6fseEn4Pnznpump",
     "spaet": true,
@@ -1289,6 +1263,28 @@
     "spaet": false,
     "symbol": "zazu",
     "t": 1797358775.0520658
+   },
+   {
+    "dauer": 182.63239789009094,
+    "ersteller_verkauft": true,
+    "kaeufer": 293,
+    "mint": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+    "name": "Muse In A Shoe",
+    "sol": 89.57074619299995,
+    "spaet": false,
+    "symbol": "SHOE",
+    "t": 1797359034.0085657
+   },
+   {
+    "dauer": 187.67315912246704,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "8PMig7FS8YrVqi8HJNiTMwce7tJa9Cgjh5nWwjLnpump",
+    "name": "beer",
+    "sol": 0.2518058549999998,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1797359075.783256
    }
   ],
   "uebersicht": 1797358813.7785635
