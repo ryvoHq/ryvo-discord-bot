@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5864,
+ "laeufe": 5865,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,33 +926,6 @@
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "y2XEnrTc6t7p8B1ezFX9sNX8yQruEM793sqSpeKpump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1797357097.6638362
-   },
-   {
-    "mint": "6Wx8rkuWb5Xma7NdiK9HCiZnk9BNKPTD5CGHJAvmL36K",
-    "spaet": true,
-    "t": 1797357185.2312355
-   },
-   {
-    "dauer": 89.42961740493774,
-    "ersteller_verkauft": true,
-    "kaeufer": 224,
-    "mint": "EABfzs9FLNNRf8DoaCQzncQQc4Rj53nDrrETYs7opump",
-    "name": "elfontheShelf",
-    "sol": 87.80785394099996,
-    "spaet": false,
-    "symbol": "ELFONTHESHELF",
-    "t": 1797357291.5938647
-   },
    {
     "mint": "BQqcUU1gzxBLLoi3tdJaiGZ5tHSTXtkuj95d2TCyg3qb",
     "spaet": true,
@@ -1328,6 +1301,44 @@
     "spaet": false,
     "symbol": "replacement",
     "t": 1797360592.6534379
+   },
+   {
+    "dauer": 372.61664056777954,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "GPRVaGbvRma3fvU6szyMxVUf3Gs2sKqN7tForSuspump",
+    "name": "Bitcoin Cat",
+    "sol": 85.00535921900001,
+    "spaet": false,
+    "symbol": "BITCAT",
+    "t": 1797360672.4412792
+   },
+   {
+    "mint": "BpxSJeoic75Z4xDj7KqKqMKGuxiUypMi3pHG6f2Yo6ug",
+    "spaet": true,
+    "t": 1797360691.3861217
+   },
+   {
+    "dauer": 46.18743395805359,
+    "ersteller_verkauft": false,
+    "kaeufer": 243,
+    "mint": "5daLHE4nfAGdQwBW5TKiLKarGYGyEr38CBVbJKo1pump",
+    "name": "Haikuddle",
+    "sol": 90.5266499810001,
+    "spaet": false,
+    "symbol": "Haikuddle",
+    "t": 1797360841.398526
+   },
+   {
+    "dauer": 314.3291382789612,
+    "ersteller_verkauft": false,
+    "kaeufer": 411,
+    "mint": "9HCCTHG92NSYAjiR23rGACJdzcappmGTS9Wd5X6Xpump",
+    "name": "The Clanker",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Clanker",
+    "t": 1797360906.3958786
    }
   ],
   "uebersicht": 1797358813.7785635
