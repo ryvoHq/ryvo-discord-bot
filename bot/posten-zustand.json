@@ -916,27 +916,11 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5888,
+ "laeufe": 5889,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 549.3824529647827,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "72jjQcoN8ki8MtT3p4X186wkAqkGhpzGbjnhMeqNpump",
-    "name": "brainrotlabs.fun™",
-    "sol": 4.541003461999999,
-    "spaet": false,
-    "symbol": "$BRAINROT",
-    "t": 1797363940.5760834
-   },
-   {
-    "mint": "56rDogDxz1HdE8vFtFsAeFotWHxpf3ouE6FohKnNpump",
-    "spaet": true,
-    "t": 1797363964.6868083
-   },
    {
     "dauer": 841.7823793888092,
     "ersteller_verkauft": true,
@@ -1303,6 +1287,17 @@
     "mint": "7Q6RkkAZXEXDTSDpEsCdvjfukQm6GmoGxyYrAR8ipump",
     "spaet": true,
     "t": 1797367377.9802508
+   },
+   {
+    "dauer": 247.63915872573853,
+    "ersteller_verkauft": true,
+    "kaeufer": 187,
+    "mint": "DwSsk2bGRpXkcwMXjbhfVLe2oQ8h9b7UxZs1pTL7pump",
+    "name": "twompt",
+    "sol": 57.36135339000004,
+    "spaet": false,
+    "symbol": "twompt",
+    "t": 1797367436.0241194
    }
   ],
   "uebersicht": 1797366123.2977173
