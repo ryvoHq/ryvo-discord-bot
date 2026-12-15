@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5754,
+ "laeufe": 5755,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -907,11 +907,6 @@
    1797330188.1459959
   ],
   "stunde": [
-   {
-    "mint": "35mbN6tqM4LmqcJuY81aDb9qgEEGNwi6PDPLmsdkpump",
-    "spaet": true,
-    "t": 1797326770.5686414
-   },
    {
     "mint": "BAayvJ4aGVFTp2uzTph3xHQrYdjPhnBxWeDztEw1pump",
     "spaet": true,
@@ -1091,6 +1086,28 @@
     "spaet": false,
     "symbol": "ROXIOM",
     "t": 1797330161.682841
+   },
+   {
+    "dauer": 193.69437670707703,
+    "ersteller_verkauft": true,
+    "kaeufer": 424,
+    "mint": "FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump",
+    "name": "Swag Coin",
+    "sol": 85.00536030299997,
+    "spaet": false,
+    "symbol": "SWAG",
+    "t": 1797330382.6284783
+   },
+   {
+    "dauer": 240.38718390464783,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FkDw4VMQS7ZsiqdYp6P53MPjs7jA78s8zTALkk26pump",
+    "name": "PumpCat",
+    "sol": 0.15530551900000006,
+    "spaet": false,
+    "symbol": "PC",
+    "t": 1797330471.5465193
    }
   ],
   "uebersicht": 1797328343.1800685
