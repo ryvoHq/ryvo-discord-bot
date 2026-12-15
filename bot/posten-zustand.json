@@ -916,36 +916,15 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5904,
+ "laeufe": 5905,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797368578.8730495,
-   1797370119.7776065
+   1797370119.7776065,
+   1797372219.8786728,
+   1797372219.8786728
   ],
   "stunde": [
-   {
-    "dauer": 228.72675967216492,
-    "ersteller_verkauft": false,
-    "kaeufer": 688,
-    "mint": "4581QkPLZrhNPgtVCxZXxF8kjCbx2gHNMpxTmhnzFVW7",
-    "name": "vibe",
-    "sol": 79.24729014899967,
-    "spaet": false,
-    "symbol": "vibe",
-    "t": 1797368356.4471247
-   },
-   {
-    "dauer": 819.7921321392059,
-    "ersteller_verkauft": true,
-    "kaeufer": 190,
-    "mint": "Ch51NtC3hV9Zd2LLUWJpXn5fqeT96wsmPsmQaW3VYuAY",
-    "name": "FIGHT",
-    "sol": 86.57068790899989,
-    "spaet": false,
-    "symbol": "FIGHT",
-    "t": 1797368537.8668413
-   },
    {
     "mint": "EdoSAagHruZarZe67wn5Sw5QvoDZchg7KGHSiayXpump",
     "spaet": true,
@@ -1446,6 +1425,72 @@
     "spaet": false,
     "symbol": "DEADMANROLIN",
     "t": 1797371774.8079607
+   },
+   {
+    "dauer": 273.5153706073761,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "BdQjnUSANGLonunDAqktcYyhPHbRTuyTBCGN2M98pump",
+    "name": "COGE",
+    "sol": 0.1850594170000006,
+    "spaet": false,
+    "symbol": "COGE",
+    "t": 1797371949.8022132
+   },
+   {
+    "dauer": 217.90083003044128,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "GwgmGFrd853EdvpMA1eruPDhYu8wxLD4NPNnZaPrpump",
+    "name": "Weird Cat",
+    "sol": 0.17820496699999996,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1797371994.534577
+   },
+   {
+    "dauer": 1794.5057895183563,
+    "ersteller_verkauft": true,
+    "kaeufer": 380,
+    "mint": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+    "name": "CryptoPixel",
+    "sol": 85.00536096899998,
+    "spaet": false,
+    "symbol": "PIXEL",
+    "t": 1797371997.4155345
+   },
+   {
+    "dauer": 196.43871569633484,
+    "ersteller_verkauft": true,
+    "kaeufer": 596,
+    "mint": "59uQCJpBxdGRPy61fC3pEyhgzZQ7xZ5uxasKb97Tpump",
+    "name": "Death Cross",
+    "sol": 85.00536035799995,
+    "spaet": false,
+    "symbol": "DEATH",
+    "t": 1797372120.3456864
+   },
+   {
+    "dauer": 596.8382987976074,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "3o7LS9rRuxiwSM9fc8CzBfReeLEQSDWyx3ph6VRypump",
+    "name": "SATOSHI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DON'T BUY",
+    "t": 1797372171.0391457
+   },
+   {
+    "dauer": 191.18954753875732,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2yJSyjZWYfDGkZVRN9Yjsr9HBMgkk4gSQkyrfXLHpump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.24360995399999993,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1797372219.594214
    }
   ],
   "uebersicht": 1797370119.7776065
@@ -1510,7 +1555,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-13",
+ "swing_tag": "2026-12-15",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-15"
