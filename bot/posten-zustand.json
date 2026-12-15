@@ -916,61 +916,14 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5897,
+ "laeufe": 5898,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797368578.8730495
+   1797368578.8730495,
+   1797370119.7776065
   ],
   "stunde": [
-   {
-    "dauer": 49.211007595062256,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "o2B7q7hymsYbUDEKkR1vYizTXfGhBMQRpdJsyjPpump",
-    "name": "RPOW",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "RPOW",
-    "t": 1797366313.9399495
-   },
-   {
-    "dauer": 6.699169874191284,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "79QSuEnL5C9sgbfr1n1JawHxKP8o8zWAaS2WxvJ9pump",
-    "name": "Bitcoin Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1797366316.664053
-   },
-   {
-    "mint": "9ejrAnWup2SEpdcseNgosiympb4oS2n7KYorH2FXybKA",
-    "spaet": true,
-    "t": 1797366334.6022322
-   },
-   {
-    "mint": "7gToBbekLFXCs8LYC9F4rNCkqXn2fzUEvmFY4Z3Jpump",
-    "spaet": true,
-    "t": 1797366501.1801643
-   },
-   {
-    "dauer": 30.873625993728638,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "5HAc7Kc1gxwBwHzaGfLx6Z1k43uy2mGJRWRtckT5pump",
-    "name": "DeadManRolln",
-    "sol": 85.10266027,
-    "spaet": false,
-    "symbol": "DMR",
-    "t": 1797366510.0167396
-   },
-   {
-    "mint": "9WRvVaABygQEqGAfnMzfrMkvYtDTBuRA5EUinrU8pump",
-    "spaet": true,
-    "t": 1797366518.97054
-   },
    {
     "mint": "3LJiqpbKVjXWipC8Hy89GuqRRwT8CiSQM3hT8PnvsLvn",
     "spaet": true,
@@ -1304,9 +1257,47 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1797369817.2136273
+   },
+   {
+    "dauer": 143.20566964149475,
+    "ersteller_verkauft": true,
+    "kaeufer": 549,
+    "mint": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+    "name": "Jobless Coin",
+    "sol": 85.00536028200001,
+    "spaet": false,
+    "symbol": "JOBLESS",
+    "t": 1797369961.7327588
+   },
+   {
+    "dauer": 336.7430086135864,
+    "ersteller_verkauft": true,
+    "kaeufer": 699,
+    "mint": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+    "name": "Catemas",
+    "sol": 85.00536108499986,
+    "spaet": false,
+    "symbol": "CATEMAS",
+    "t": 1797369987.184007
+   },
+   {
+    "mint": "GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump",
+    "spaet": true,
+    "t": 1797370018.416206
+   },
+   {
+    "dauer": 225.5660684108734,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "9WB8q2E5xcRLydbpctkuvuvTNGmxea6LQQKwRnnmJMBe",
+    "name": "Eggcoin Weeniex",
+    "sol": 0.8818009570000004,
+    "spaet": false,
+    "symbol": "EGGCNW",
+    "t": 1797370055.4759896
    }
   ],
-  "uebersicht": 1797366123.2977173
+  "uebersicht": 1797370119.7776065
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
