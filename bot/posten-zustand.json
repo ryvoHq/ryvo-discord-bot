@@ -916,31 +916,16 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5858,
+ "laeufe": 5859,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797357615.1219664,
    1797358813.7785635,
-   1797359113.9948585
+   1797359113.9948585,
+   1797359413.5495052
   ],
   "stunde": [
-   {
-    "mint": "12cW4yY7RQ2VtCs8a2UiKVuMvyfgW6fseEn4Pnznpump",
-    "spaet": true,
-    "t": 1797355568.7894483
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "NtDEDMJ4nhtULmjwAexqazFbFQKX3rMVv4vCm1opump",
-    "name": "Amazon.com, Inc.",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AMAZON",
-    "t": 1797355579.467551
-   },
    {
     "dauer": 52.89292764663696,
     "ersteller_verkauft": false,
@@ -1285,6 +1270,88 @@
     "spaet": false,
     "symbol": "beer",
     "t": 1797359075.783256
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EHrKBm6r1BrMwPJ7m28WB3PWJaGm8LLSZDr9Rizpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1797359178.68769
+   },
+   {
+    "mint": "5UWLSrwpDoCuZRTBWJzi2ZNeKLXrLWJstzjZMZ8opump",
+    "spaet": true,
+    "t": 1797359244.2792466
+   },
+   {
+    "dauer": 113.44332575798035,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "61NgLqHv7CJA8A7b851kkcK9WVSFgPfhD6AZxY2kpump",
+    "name": "MONEYY",
+    "sol": 4.1751208360000005,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1797359254.5967796
+   },
+   {
+    "dauer": 137.70873856544495,
+    "ersteller_verkauft": true,
+    "kaeufer": 540,
+    "mint": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+    "name": "Nala",
+    "sol": 78.85957753699992,
+    "spaet": false,
+    "symbol": "NALA",
+    "t": 1797359273.0552773
+   },
+   {
+    "dauer": 850.8903694152832,
+    "ersteller_verkauft": false,
+    "kaeufer": 354,
+    "mint": "AiKjDFaTGeJGxhcFcby7h9qsg46wJhJg8iecgabBd74W",
+    "name": "Passion Kid",
+    "sol": 51.495988813999936,
+    "spaet": false,
+    "symbol": "PASSION",
+    "t": 1797359307.1754842
+   },
+   {
+    "dauer": 185.02963733673096,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "BtoUhTtgk1uSHudCzTbGZfcpPi4Z4nSkeSPeXHD2pump",
+    "name": "ABU ASAWD",
+    "sol": 0.21177944900000012,
+    "spaet": false,
+    "symbol": "$ABU",
+    "t": 1797359321.8071687
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9iGTgahfR9vys67YUfzWQPMkFYD1JqGxD7pkrYabTLYL",
+    "name": "kEEPit",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "kEEPit",
+    "t": 1797359380.9349866
+   },
+   {
+    "dauer": 18.173631191253662,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "9dvSCoyN9KL8dBMH5DVzMWX3ajhZ3sfWiNefrntRSNJw",
+    "name": "kEEPit",
+    "sol": 85.00535909499997,
+    "spaet": false,
+    "symbol": "kEEPit",
+    "t": 1797359382.7537153
    }
   ],
   "uebersicht": 1797358813.7785635
