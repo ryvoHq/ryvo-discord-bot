@@ -916,70 +916,14 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5840,
+ "laeufe": 5841,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797350579.619851,
    1797351822.4483056,
    1797353922.6404808
   ],
   "stunde": [
-   {
-    "dauer": 1396.2427260875702,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "HDmjbCfqJK7u3H9EphoxUkkzfC2pNuoA1Fmth5bppump",
-    "name": "Punch",
-    "sol": 0.1445536189999999,
-    "spaet": false,
-    "symbol": "Punch",
-    "t": 1797350488.4741645
-   },
-   {
-    "dauer": 768.2110166549683,
-    "ersteller_verkauft": true,
-    "kaeufer": 357,
-    "mint": "HRciBgFBeCtX8Upv2pywEWArDCnauALQAkGggR4TWNvM",
-    "name": "CocaCola | Offical",
-    "sol": 85.00536091600009,
-    "spaet": false,
-    "symbol": "Coca-Cola",
-    "t": 1797350517.1264756
-   },
-   {
-    "dauer": 234.2234194278717,
-    "ersteller_verkauft": true,
-    "kaeufer": 634,
-    "mint": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
-    "name": "Memestocks",
-    "sol": 85.15103361499985,
-    "spaet": false,
-    "symbol": "MEMESTOCKS",
-    "t": 1797350539.3364716
-   },
-   {
-    "dauer": 282.4183440208435,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "HBACMm2RG9W6GjxFWy6adAgM1N4krE8o3GKYYjCpump",
-    "name": "jesse.base.eth",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "pollak",
-    "t": 1797350605.8393404
-   },
-   {
-    "dauer": 109.85182094573975,
-    "ersteller_verkauft": true,
-    "kaeufer": 517,
-    "mint": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
-    "name": "Translan",
-    "sol": 85.00535990799997,
-    "spaet": false,
-    "symbol": "Translan",
-    "t": 1797350623.6551378
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1212,6 +1156,11 @@
     "mint": "CCi3qjHhUAy4wphCHERbh7T2YR5ZsbFTmxE7ysDzpump",
     "spaet": true,
     "t": 1797353916.1591582
+   },
+   {
+    "mint": "86Y9FFutQYXEBVLSGeM7x49bPkv9nGcRWt8wb3WVpump",
+    "spaet": true,
+    "t": 1797354148.0259225
    }
   ],
   "uebersicht": 1797350876.5219388
