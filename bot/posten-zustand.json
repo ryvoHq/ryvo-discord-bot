@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5848,
+ "laeufe": 5849,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,11 +924,6 @@
    1797355170.5085638
   ],
   "stunde": [
-   {
-    "mint": "Dabfzo2TZCUFABf8Aau3FEtrXUpBcbUb1bpR8Uvvpump",
-    "spaet": true,
-    "t": 1797353046.760324
-   },
    {
     "dauer": 46.45644545555115,
     "ersteller_verkauft": true,
@@ -1183,6 +1178,44 @@
     "spaet": false,
     "symbol": "early",
     "t": 1797356263.8076465
+   },
+   {
+    "dauer": 80.21280717849731,
+    "ersteller_verkauft": true,
+    "kaeufer": 328,
+    "mint": "EiWrShYvsofeDkwfDN1mv15HRxK6B8FdUNbFRLShmvKN",
+    "name": "Proof of Humanity",
+    "sol": 85.00535993899977,
+    "spaet": false,
+    "symbol": "Web4",
+    "t": 1797356437.035247
+   },
+   {
+    "dauer": 85.30223345756531,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "6BcdXGW5MNWy85Y7kgSXEg8FTDZxXeuBTJ6BLYNWpump",
+    "name": "La Misery",
+    "sol": 1.844310966999999,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1797356497.0400999
+   },
+   {
+    "mint": "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm",
+    "spaet": true,
+    "t": 1797356580.0339165
+   },
+   {
+    "dauer": 134.68127536773682,
+    "ersteller_verkauft": true,
+    "kaeufer": 181,
+    "mint": "BC1pZw1wdPMyehAgqHLn4tjvGbmuUsrg6XnjPcsXpump",
+    "name": "Rébecca Chaillon",
+    "sol": 85.15991077500003,
+    "spaet": false,
+    "symbol": "RBECCA",
+    "t": 1797356602.2775593
    }
   ],
   "uebersicht": 1797355170.5085638
