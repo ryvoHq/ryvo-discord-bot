@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5860,
+ "laeufe": 5861,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,50 +926,6 @@
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "dauer": 359.29264855384827,
-    "ersteller_verkauft": true,
-    "kaeufer": 43,
-    "mint": "2n7AirUKS3gQiv6aaqPwGuAayFWCS4mwNx3SZHWppump",
-    "name": "Frog Inu",
-    "sol": 85.00604679800003,
-    "spaet": false,
-    "symbol": "FINU",
-    "t": 1797356158.180566
-   },
-   {
-    "dauer": 168.02895593643188,
-    "ersteller_verkauft": false,
-    "kaeufer": 116,
-    "mint": "7RRcmXRxAUXeDfxN1B6WeTEhdxPJxUosGv9zTyyypump",
-    "name": "OrdiLink",
-    "sol": 84.46128836499996,
-    "spaet": false,
-    "symbol": "ORDILINK",
-    "t": 1797356206.8633075
-   },
-   {
-    "dauer": 7.601020097732544,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "FJhddPgqumbYfR1Xo2T16wKxxxGH3cL7tiiFoL5hpump",
-    "name": "Bitcoin Cat",
-    "sol": 85.00535911799997,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1797356252.4931881
-   },
-   {
-    "dauer": 101.78526401519775,
-    "ersteller_verkauft": true,
-    "kaeufer": 554,
-    "mint": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
-    "name": "we're so early",
-    "sol": 85.00535998700003,
-    "spaet": false,
-    "symbol": "early",
-    "t": 1797356263.8076465
-   },
    {
     "dauer": 80.21280717849731,
     "ersteller_verkauft": true,
@@ -1374,6 +1330,55 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797359607.3972282
+   },
+   {
+    "dauer": 2685.2501590251923,
+    "ersteller_verkauft": true,
+    "kaeufer": 97,
+    "mint": "4cvMPNvQeXJLrsGNXdhu3m99XB3uc5jVVeb1ZPyopump",
+    "name": "Anti-Quantum Solana",
+    "sol": 85.34835318300006,
+    "spaet": false,
+    "symbol": "AQSolana",
+    "t": 1797359760.7499673
+   },
+   {
+    "dauer": 176.74036049842834,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "Aa6A4e2PCxz4Yno5TF5RKXqvgTsNNR6h7U1QLPU3pump",
+    "name": "BOB SNAIL",
+    "sol": -0.1539379800000001,
+    "spaet": false,
+    "symbol": "BOB SNAIL",
+    "t": 1797359832.855158
+   },
+   {
+    "dauer": 189.28114104270935,
+    "ersteller_verkauft": false,
+    "kaeufer": 387,
+    "mint": "52TRQhou5aK9hMRjPMczWQewuPPBXFdiYpdqoLtDpump",
+    "name": "Yumpi",
+    "sol": 72.23752078999992,
+    "spaet": false,
+    "symbol": "Yumpi",
+    "t": 1797359879.6668634
+   },
+   {
+    "dauer": 86.22172021865845,
+    "ersteller_verkauft": true,
+    "kaeufer": 510,
+    "mint": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+    "name": "Ugly Stupid Duck Coin",
+    "sol": 71.426390676,
+    "spaet": false,
+    "symbol": "USDC",
+    "t": 1797359908.2199867
+   },
+   {
+    "mint": "CeWJDS4WV4HVHAE3nSZGvnN56NFm4rGSeEodzg7ppump",
+    "spaet": true,
+    "t": 1797360013.36369
    }
   ],
   "uebersicht": 1797358813.7785635
