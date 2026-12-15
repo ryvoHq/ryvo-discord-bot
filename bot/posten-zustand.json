@@ -899,7 +899,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5825,
+ "laeufe": 5826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -908,28 +908,6 @@
    1797349677.4009666
   ],
   "stunde": [
-   {
-    "dauer": 57.24632477760315,
-    "ersteller_verkauft": false,
-    "kaeufer": 45,
-    "mint": "2DBia4jTfGc4nvA93BYYpbaU2QauNaN1kn8opUzjpump",
-    "name": "Anthropic | Official Team",
-    "sol": 84.73059371000001,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797346572.4363503
-   },
-   {
-    "dauer": 0.009337425231933594,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "akpCqd2ttB8B5ZxEW2MwK6rotJyQT27KHAiiSWUpump",
-    "name": "Born with a Tie",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "TIECAT",
-    "t": 1797346621.8657575
-   },
    {
     "dauer": 86.46623063087463,
     "ersteller_verkauft": false,
@@ -1277,6 +1255,44 @@
     "spaet": false,
     "symbol": "2BEATS",
     "t": 1797349906.3151453
+   },
+   {
+    "dauer": 149.48756909370422,
+    "ersteller_verkauft": false,
+    "kaeufer": 80,
+    "mint": "8SisUAf2C3LojTT14e9irLRZikamppx1TJ9ZJ8g6pump",
+    "name": "OrdiLink",
+    "sol": 85.00535924199997,
+    "spaet": false,
+    "symbol": "ORDILINK",
+    "t": 1797350118.276486
+   },
+   {
+    "dauer": 120.42705011367798,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "4gXZsbZ8kj3XmpiGc1RrFNmFwiTpRnsXjaJd4EHFpump",
+    "name": "UP",
+    "sol": 3.7766612430000004,
+    "spaet": false,
+    "symbol": "UPONLY",
+    "t": 1797350158.4679701
+   },
+   {
+    "dauer": 153.35444974899292,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "J2SJim2g7X7bSaNagrzgPJpuTuHtcHaoK8mRrrXspump",
+    "name": "ABU HOSSIEN",
+    "sol": 0.12753567300000046,
+    "spaet": false,
+    "symbol": "$ABU",
+    "t": 1797350185.5469487
+   },
+   {
+    "mint": "6isP7AFSh7pvFXf4fMgjkkuVLXQWvbKkEFrSyrJ5pump",
+    "spaet": true,
+    "t": 1797350227.4201655
    }
   ],
   "uebersicht": 1797347231.662897
