@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5901,
+ "laeufe": 5902,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,17 +924,6 @@
    1797370119.7776065
   ],
   "stunde": [
-   {
-    "dauer": 247.63915872573853,
-    "ersteller_verkauft": true,
-    "kaeufer": 187,
-    "mint": "DwSsk2bGRpXkcwMXjbhfVLe2oQ8h9b7UxZs1pTL7pump",
-    "name": "twompt",
-    "sol": 57.36135339000004,
-    "spaet": false,
-    "symbol": "twompt",
-    "t": 1797367436.0241194
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1358,6 +1347,55 @@
     "spaet": false,
     "symbol": "AI",
     "t": 1797370980.3380268
+   },
+   {
+    "dauer": 10.438518285751343,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YY3oe3VVSJ5TGEU6QEcbEMnRUPncsZxpNqtkVy7pump",
+    "name": "apple music",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "iTunes",
+    "t": 1797371030.5018094
+   },
+   {
+    "dauer": 783.7376229763031,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "BZopraGPJZxNJa658E1oRN3VtJKg5VwVhFToZ5A6pump",
+    "name": "Christmas Competition Runner",
+    "sol": 0.31425546899999995,
+    "spaet": false,
+    "symbol": "CCR",
+    "t": 1797371066.550629
+   },
+   {
+    "mint": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+    "spaet": true,
+    "t": 1797371125.785229
+   },
+   {
+    "dauer": 83.15370059013367,
+    "ersteller_verkauft": true,
+    "kaeufer": 624,
+    "mint": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+    "name": "Hugo",
+    "sol": 85.00536009599999,
+    "spaet": false,
+    "symbol": "HUGO",
+    "t": 1797371219.4194243
+   },
+   {
+    "dauer": 1.6456353664398193,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "BuR5My4okXynEpYVZqYDv5ABj71bSKbwARV4xxbYpump",
+    "name": "The Asian Bull",
+    "sol": 85.00535908599998,
+    "spaet": false,
+    "symbol": "YOKAI",
+    "t": 1797371317.6278336
    }
   ],
   "uebersicht": 1797370119.7776065
