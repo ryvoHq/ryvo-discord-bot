@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5759,
+ "laeufe": 5760,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -906,50 +906,6 @@
    1797330188.1459959
   ],
   "stunde": [
-   {
-    "dauer": 485.1158163547516,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "E5pkxsv4fWbt5UWQffL4K8zz2jMpn28QLTPSY1zjcN9Q",
-    "name": "Based Dino",
-    "sol": 0.950728936,
-    "spaet": false,
-    "symbol": "BASEDDIN",
-    "t": 1797328089.3840606
-   },
-   {
-    "dauer": 59.17277669906616,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "FRFhL5rV2hJfVUk5LKwdZThLRWy2oTLTedUDaxC1pump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797328173.8401723
-   },
-   {
-    "dauer": 128.07522916793823,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "EmYhNm3qUbnTQuEY6LZHpNd6Fgdbt9GpHozYnE4Xpump",
-    "name": "MJ",
-    "sol": 0.21936425399999998,
-    "spaet": false,
-    "symbol": "$HEEHEE$",
-    "t": 1797328284.6466625
-   },
-   {
-    "dauer": 91.28664517402649,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "C3HnPA2ZWow8t5McgBMGbaocbtT4B614smZndexDpump",
-    "name": "PORD",
-    "sol": 0.418282152,
-    "spaet": false,
-    "symbol": "PORD",
-    "t": 1797328329.8564222
-   },
    {
     "dauer": 1111.8879215717316,
     "ersteller_verkauft": true,
@@ -1177,9 +1133,47 @@
     "spaet": false,
     "symbol": "PEPEGROW",
     "t": 1797331643.3745542
+   },
+   {
+    "mint": "HsiKNoTzWRtxPYr2A4jQvXE5zpWRKdHgmcTfEbBzpump",
+    "spaet": true,
+    "t": 1797331735.922009
+   },
+   {
+    "dauer": 180.1736011505127,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "A4DJJ51Ymi86ixK4PH4Dq7Etocg6iTx2x3Rqcsuapump",
+    "name": "Romb Taider",
+    "sol": 0.4965102079999983,
+    "spaet": false,
+    "symbol": "TOMB",
+    "t": 1797331767.7439241
+   },
+   {
+    "dauer": 101.95768547058105,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "8VBHNnYfBFoSez8mdVRhBAikMgx2JCrVCPq1h7Sapump",
+    "name": "Melania Meme",
+    "sol": 1.4521669519999987,
+    "spaet": false,
+    "symbol": "MELANIA",
+    "t": 1797331771.5558746
+   },
+   {
+    "dauer": 71.16900992393494,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "EmCBZCHtmNBTdV1qznGReDpNiX8F3Es8vMPocwmfpump",
+    "name": "MJ",
+    "sol": 2.5128058909999993,
+    "spaet": false,
+    "symbol": "$HEEHEE$",
+    "t": 1797331987.6206157
    }
   ],
-  "uebersicht": 1797328343.1800685
+  "uebersicht": 1797331988.3642244
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
