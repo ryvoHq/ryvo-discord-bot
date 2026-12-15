@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5752,
+ "laeufe": 5753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -906,17 +906,6 @@
    1797328943.241738
   ],
   "stunde": [
-   {
-    "dauer": 71.1388292312622,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "Fi3zEpDnkNGXJ4yYXeaaAs1UHRnxpGtLzHkHoNLgpump",
-    "name": "canon",
-    "sol": 0.9050222080000027,
-    "spaet": false,
-    "symbol": "kittylick",
-    "t": 1797326121.6409588
-   },
    {
     "dauer": 157.7543740272522,
     "ersteller_verkauft": true,
@@ -1122,6 +1111,11 @@
     "spaet": false,
     "symbol": "ACT",
     "t": 1797329494.864243
+   },
+   {
+    "mint": "D71s3konzJ3XLXDQYSDZ4JjyzRnvPBdteATUBDcTsNSW",
+    "spaet": true,
+    "t": 1797329873.5752683
    }
   ],
   "uebersicht": 1797328343.1800685
