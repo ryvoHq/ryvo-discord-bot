@@ -916,68 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5882,
+ "laeufe": 5883,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797363722.3429751
   ],
   "stunde": [
-   {
-    "dauer": 219.7471649646759,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "74advyd1VamyoodCuQi9nUsYqjLyVZp8tYGXbzBupump",
-    "name": "Suits",
-    "sol": 0.395684574,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797362260.854287
-   },
-   {
-    "dauer": 155.87233233451843,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "2KwJeV6cBj7iDDkygzJakgL8uJ6xTzBUJ9LJJ2ndpump",
-    "name": "kEEPit",
-    "sol": 0.3684772690000009,
-    "spaet": false,
-    "symbol": "kEEPit",
-    "t": 1797362330.329255
-   },
-   {
-    "dauer": 88.04678916931152,
-    "ersteller_verkauft": true,
-    "kaeufer": 185,
-    "mint": "3kbwScGmn5T7KcZoqGVQoiLshcdJ39RUQwEaFcHupump",
-    "name": "pedolon",
-    "sol": 78.40039954199989,
-    "spaet": false,
-    "symbol": "pedolon",
-    "t": 1797362359.5168636
-   },
-   {
-    "dauer": 1832.374398946762,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "2Awo9dFCBybXkqsd9tdu4qAGdo8eGZLNabXFV2TEpump",
-    "name": "fomo",
-    "sol": 84.8263667180001,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1797362497.333235
-   },
-   {
-    "dauer": 363.2794132232666,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "FCQuESmtFh6xEJinqucGjKnfTJU2k8chbXw7iwaNpump",
-    "name": "DR doom",
-    "sol": 0.7442733559999994,
-    "spaet": false,
-    "symbol": "DRDOOM",
-    "t": 1797362512.6944335
-   },
    {
     "dauer": 2.1023082733154297,
     "ersteller_verkauft": false,
@@ -1357,9 +1302,42 @@
     "mint": "E9Qs9FEWXfALQBKpaFZLV2xNu8LgQc1dA4gjwXt2pump",
     "spaet": true,
     "t": 1797365799.7915802
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9cWZZxHnjtngumV8KnMbKdLDCmTaMzxgX4Uh84kppump",
+    "name": "Mega SantaHat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MSANTA",
+    "t": 1797365862.910934
+   },
+   {
+    "dauer": 87.0113787651062,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "25dkBemae4XKo1Wkktykto9zQpGoeBzxoCJNjSBMhC2p",
+    "name": "Givemas",
+    "sol": 51.16053111400003,
+    "spaet": false,
+    "symbol": "GIVEMAS",
+    "t": 1797365909.509089
+   },
+   {
+    "dauer": 835.1628217697144,
+    "ersteller_verkauft": false,
+    "kaeufer": 238,
+    "mint": "9MFy2FT32zFqb44YuBke33vWCp6GyAbEJXyuaCUfpump",
+    "name": "Bread",
+    "sol": 60.806847481999995,
+    "spaet": false,
+    "symbol": "Bread",
+    "t": 1797365980.2829392
    }
   ],
-  "uebersicht": 1797362454.2443724
+  "uebersicht": 1797366123.2977173
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
