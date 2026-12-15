@@ -899,7 +899,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5804,
+ "laeufe": 5805,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -907,11 +907,6 @@
    1797342654.6177049
   ],
   "stunde": [
-   {
-    "mint": "7ir6dq6cQUfGyVhyJXbFVp9NPHRof9VuM2fqHLrKspSu",
-    "spaet": true,
-    "t": 1797340756.581066
-   },
    {
     "dauer": 175.96371340751648,
     "ersteller_verkauft": true,
@@ -1096,6 +1091,39 @@
     "spaet": false,
     "symbol": "JUMP",
     "t": 1797344097.1430323
+   },
+   {
+    "dauer": 75.26039457321167,
+    "ersteller_verkauft": false,
+    "kaeufer": 56,
+    "mint": "DQdzhGZHUntL6udZK1owsx1Jw2so5hGQMVJpJwAFpump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535913700001,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797344230.3963656
+   },
+   {
+    "dauer": 337.1069688796997,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7BeLy7MuoEwfTPWFUeABptgHLV7GawWSX4mwC2UwGugB",
+    "name": "Man",
+    "sol": 0.1359684240000001,
+    "spaet": false,
+    "symbol": "MAN",
+    "t": 1797344245.6703863
+   },
+   {
+    "dauer": 86.08748173713684,
+    "ersteller_verkauft": false,
+    "kaeufer": 341,
+    "mint": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+    "name": "Messi And Ronaldo",
+    "sol": 85.00185577700002,
+    "spaet": false,
+    "symbol": "GOATS",
+    "t": 1797344400.887196
    }
   ],
   "uebersicht": 1797343554.5023513
