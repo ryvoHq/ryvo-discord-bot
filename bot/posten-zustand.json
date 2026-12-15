@@ -916,46 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5892,
+ "laeufe": 5893,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797368578.8730495
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2FtbBByXCqDwukRC5Fn9PgGvbuj1mPYfjZ5a1pqMpump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1797365103.25957
-   },
-   {
-    "dauer": 28.327858686447144,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3tEpSxfxx2x72eHGw7NkCuwxxwvq7wAvKtM1HBc3pump",
-    "name": "Justice for Bella ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "卐卐卐",
-    "t": 1797365179.686423
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
-    "name": "Two Cats",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "2CATS",
-    "t": 1797365197.5574048
-   },
    {
     "dauer": 57.88957953453064,
     "ersteller_verkauft": true,
@@ -1306,6 +1273,33 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1797368537.8668413
+   },
+   {
+    "mint": "EdoSAagHruZarZe67wn5Sw5QvoDZchg7KGHSiayXpump",
+    "spaet": true,
+    "t": 1797368668.7094812
+   },
+   {
+    "dauer": 202.9508376121521,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "CjbprGivfLpLPJt9oQxutgKJ9Ak6gyZGGAK5oGYzpump",
+    "name": "MoonChacha",
+    "sol": 20.425485453,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1797368765.4324954
+   },
+   {
+    "dauer": 112.97703814506531,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "HH8HjvgnpNda2qUVHZTN3ZPA2ez8akSR2zZ5di6Gpump",
+    "name": "G20 Summit Dinner",
+    "sol": 85.00535913700003,
+    "spaet": false,
+    "symbol": "G20 DINNER",
+    "t": 1797368865.0252583
    }
   ],
   "uebersicht": 1797366123.2977173
