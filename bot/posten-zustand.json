@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5845,
+ "laeufe": 5846,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,28 +924,6 @@
    1797355170.5085638
   ],
   "stunde": [
-   {
-    "dauer": 165.80354261398315,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "FYeUYKFa15gsSkQ1fMaMpXZY9BmoadLDLCFFEzNdpump",
-    "name": "ddd",
-    "sol": -0.024706459999999694,
-    "spaet": false,
-    "symbol": "ddd",
-    "t": 1797352020.7565079
-   },
-   {
-    "dauer": 489.35243701934814,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8GBFzZRL1LgixfEXzFkbrhZrVHn3ftBAqbj3AQ3Lpump",
-    "name": "PumpCat",
-    "sol": -0.30788026200000035,
-    "spaet": false,
-    "symbol": "PC",
-    "t": 1797352147.4241881
-   },
    {
     "dauer": 340.09533190727234,
     "ersteller_verkauft": false,
@@ -1184,6 +1162,22 @@
     "spaet": false,
     "symbol": "NRK",
     "t": 1797355395.9553516
+   },
+   {
+    "mint": "12cW4yY7RQ2VtCs8a2UiKVuMvyfgW6fseEn4Pnznpump",
+    "spaet": true,
+    "t": 1797355568.7894483
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "NtDEDMJ4nhtULmjwAexqazFbFQKX3rMVv4vCm1opump",
+    "name": "Amazon.com, Inc.",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMAZON",
+    "t": 1797355579.467551
    }
   ],
   "uebersicht": 1797355170.5085638
