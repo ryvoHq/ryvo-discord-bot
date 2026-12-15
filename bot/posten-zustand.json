@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5755,
+ "laeufe": 5756,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -907,11 +907,6 @@
    1797330188.1459959
   ],
   "stunde": [
-   {
-    "mint": "BAayvJ4aGVFTp2uzTph3xHQrYdjPhnBxWeDztEw1pump",
-    "spaet": true,
-    "t": 1797327092.955644
-   },
    {
     "dauer": 564.4293236732483,
     "ersteller_verkauft": true,
@@ -1108,6 +1103,17 @@
     "spaet": false,
     "symbol": "PC",
     "t": 1797330471.5465193
+   },
+   {
+    "dauer": 739.753438949585,
+    "ersteller_verkauft": true,
+    "kaeufer": 792,
+    "mint": "HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump",
+    "name": "Pool",
+    "sol": 84.60995352699982,
+    "spaet": false,
+    "symbol": "Pool",
+    "t": 1797330498.7384615
    }
   ],
   "uebersicht": 1797328343.1800685
@@ -1134,7 +1140,7 @@
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1796982774.686106,
   "xyz:SILVER": 1796916717.4568331,
-  "xyz:TSLA": 1797015074.0337784,
+  "xyz:TSLA": 1797330789.7285216,
   "xyz:XYZ100": 1796913647.9270172
  },
  "signale": {
