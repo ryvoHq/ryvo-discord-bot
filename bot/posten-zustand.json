@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5908,
+ "laeufe": 5909,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,75 +926,6 @@
    1797372570.5542684
   ],
   "stunde": [
-   {
-    "mint": "BQQDcSprTGdtc8F3t4wjK4UZpDoWeM9VzJiy2QKdpump",
-    "spaet": true,
-    "t": 1797369272.1962397
-   },
-   {
-    "mint": "Gp6dJKKFk6a811i5UTcKC2BERhRM8YrLoBT8S3afpump",
-    "spaet": true,
-    "t": 1797369278.962399
-   },
-   {
-    "mint": "5Mfns7W14fmuvKavDHJbJ8L6QDGQjw1zvySHcyz4pump",
-    "spaet": true,
-    "t": 1797369292.5061412
-   },
-   {
-    "mint": "G7h8mX9JPuMzRgSVKL2wetCv7U2uoTYJVHwrjeEjSw2S",
-    "spaet": true,
-    "t": 1797369294.942312
-   },
-   {
-    "dauer": 4.858304500579834,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "GKwoJfp8nrCxvyK2yjGcQFcJp5cZyVeRBULbEjWdpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797369295.0784414
-   },
-   {
-    "mint": "BwonVvwdfExiJrCMLnoUrBvGpviRUTVRr23oY287pump",
-    "spaet": true,
-    "t": 1797369420.6153996
-   },
-   {
-    "dauer": 2.3992090225219727,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8kKCa6iGRbf2TPHvQKTcqeStg6vLK4Hfi56ZnXYEpump",
-    "name": "BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1797369472.575943
-   },
-   {
-    "dauer": 268.83714985847473,
-    "ersteller_verkauft": true,
-    "kaeufer": 185,
-    "mint": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
-    "name": "10x",
-    "sol": 85.00535940699997,
-    "spaet": false,
-    "symbol": "10x",
-    "t": 1797369512.6156693
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump",
-    "name": "Marcat Maker",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MM",
-    "t": 1797369543.034305
-   },
    {
     "dauer": 3.2557623386383057,
     "ersteller_verkauft": false,
@@ -1501,6 +1432,55 @@
     "spaet": false,
     "symbol": "ROACH",
     "t": 1797372768.3126454
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+    "name": "BitBalls",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BitBalls",
+    "t": 1797372878.7853947
+   },
+   {
+    "dauer": 301.51075291633606,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "9QD7BUbBnACHHy9KMPGpPx1TnVXeeMdqNvVd4dAUpump",
+    "name": "COGE",
+    "sol": 0.26859800699999975,
+    "spaet": false,
+    "symbol": "COGE",
+    "t": 1797372921.8732054
+   },
+   {
+    "mint": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+    "spaet": true,
+    "t": 1797373030.5622623
+   },
+   {
+    "dauer": 106.82349920272827,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "CHh1C8m8jrvWkv6U5CeTbyG5iXcBKNoVT5pfPAUupump",
+    "name": "UAPcoin",
+    "sol": 0.23707044500000013,
+    "spaet": false,
+    "symbol": "UAPcoin",
+    "t": 1797373122.496334
+   },
+   {
+    "dauer": 439.26900911331177,
+    "ersteller_verkauft": false,
+    "kaeufer": 282,
+    "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
+    "name": "wifmas",
+    "sol": 85.09787947699985,
+    "spaet": false,
+    "symbol": "wifmas",
+    "t": 1797373147.6468258
    }
   ],
   "uebersicht": 1797370119.7776065
