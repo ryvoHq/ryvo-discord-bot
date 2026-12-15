@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5833,
+ "laeufe": 5834,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,22 +926,6 @@
    1797351822.4483056
   ],
   "stunde": [
-   {
-    "mint": "5Wr1Rs3rFjetHogf56aHixdZSczRv8ayY6yWgwY3pump",
-    "spaet": true,
-    "t": 1797348595.417695
-   },
-   {
-    "dauer": 44.82141399383545,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "Bgxn3FeTC17cxwr9puSvf2uS47foHAAvfRNokLuopump",
-    "name": "Haaland Hair",
-    "sol": 0.24616316100000013,
-    "spaet": false,
-    "symbol": "HALH",
-    "t": 1797348791.4378529
-   },
    {
     "dauer": 99.6096715927124,
     "ersteller_verkauft": false,
@@ -1300,6 +1284,61 @@
     "spaet": false,
     "symbol": "ddd",
     "t": 1797352020.7565079
+   },
+   {
+    "dauer": 489.35243701934814,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8GBFzZRL1LgixfEXzFkbrhZrVHn3ftBAqbj3AQ3Lpump",
+    "name": "PumpCat",
+    "sol": -0.30788026200000035,
+    "spaet": false,
+    "symbol": "PC",
+    "t": 1797352147.4241881
+   },
+   {
+    "dauer": 340.09533190727234,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "7jpLMTTraiYxRqDKvV2Kiwq6dVHkXqPQtaX3wcZhpump",
+    "name": "Pitecantropus",
+    "sol": 0.05945399900000006,
+    "spaet": false,
+    "symbol": "PC",
+    "t": 1797352237.7580743
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "nmX9WAqzuQZnckGjbf7acurQ57xRBXE59YKABD6pump",
+    "name": "Amazon.com, Inc.",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMAZON",
+    "t": 1797352294.7892466
+   },
+   {
+    "dauer": 880.9173078536987,
+    "ersteller_verkauft": false,
+    "kaeufer": 842,
+    "mint": "8Djwi1U7zaroqVa7fAZhCa1XYHt6m9nMMdwZUKz63fki",
+    "name": "Tinkcoin",
+    "sol": 82.8801282289997,
+    "spaet": false,
+    "symbol": "Tink",
+    "t": 1797352312.5392785
+   },
+   {
+    "dauer": 124.95619654655457,
+    "ersteller_verkauft": true,
+    "kaeufer": 373,
+    "mint": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+    "name": "Super Intelligence",
+    "sol": 48.01496037300002,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1797352344.715241
    }
   ],
   "uebersicht": 1797350876.5219388
