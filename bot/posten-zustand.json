@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5917,
+ "laeufe": 5918,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,50 +926,6 @@
    1797373770.4361346
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
-    "name": "Zach's Neuralink Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DEADMANROLIN",
-    "t": 1797371774.8079607
-   },
-   {
-    "dauer": 273.5153706073761,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "BdQjnUSANGLonunDAqktcYyhPHbRTuyTBCGN2M98pump",
-    "name": "COGE",
-    "sol": 0.1850594170000006,
-    "spaet": false,
-    "symbol": "COGE",
-    "t": 1797371949.8022132
-   },
-   {
-    "dauer": 217.90083003044128,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "GwgmGFrd853EdvpMA1eruPDhYu8wxLD4NPNnZaPrpump",
-    "name": "Weird Cat",
-    "sol": 0.17820496699999996,
-    "spaet": false,
-    "symbol": "WEIRDCAT",
-    "t": 1797371994.534577
-   },
-   {
-    "dauer": 1794.5057895183563,
-    "ersteller_verkauft": true,
-    "kaeufer": 380,
-    "mint": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
-    "name": "CryptoPixel",
-    "sol": 85.00536096899998,
-    "spaet": false,
-    "symbol": "PIXEL",
-    "t": 1797371997.4155345
-   },
    {
     "dauer": 196.43871569633484,
     "ersteller_verkauft": true,
@@ -1478,6 +1434,26 @@
     "spaet": false,
     "symbol": "COGE",
     "t": 1797375232.5285459
+   },
+   {
+    "mint": "N5sXEM4wvZtoSepNiCR4YGMp4GphFS3dtWTwVo3pump",
+    "spaet": true,
+    "t": 1797375407.5080242
+   },
+   {
+    "mint": "CJoUzSHCVgMx9jD6jiBCFA3uXRvne2ZgL8Nc76bLpump",
+    "spaet": true,
+    "t": 1797375417.024989
+   },
+   {
+    "mint": "GSRafbd98Pjtd8eJuQo5i4ntt5RSJjg8X5Duizeapump",
+    "spaet": true,
+    "t": 1797375475.8392649
+   },
+   {
+    "mint": "Ddt7JrMJTucTFQoQvdze2T1ubyTQSp8kRPA6HHq7oTGu",
+    "spaet": true,
+    "t": 1797375602.569003
    }
   ],
   "uebersicht": 1797373770.4361346
@@ -1537,8 +1513,8 @@
    "zeit": 1797325296.8951018
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797346800000,
-   "zeit": 1797350575.9602144
+   "t": 1797372000000,
+   "zeit": 1797375613.7306733
   }
  },
  "status_nachricht": "1575110333385801839",
