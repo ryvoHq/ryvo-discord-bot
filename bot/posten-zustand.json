@@ -897,7 +897,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5750,
+ "laeufe": 5751,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -906,17 +906,6 @@
    1797328943.241738
   ],
   "stunde": [
-   {
-    "dauer": 0.0003826618194580078,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump",
-    "name": "Buy The Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BTC",
-    "t": 1797325882.5726979
-   },
    {
     "dauer": 201.01958465576172,
     "ersteller_verkauft": true,
@@ -1111,6 +1100,39 @@
     "spaet": false,
     "symbol": "$HEEHEE$",
     "t": 1797329226.3591702
+   },
+   {
+    "dauer": 205.18059587478638,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "M1yaGAa1WBqT3RYccSFfhrKrxeHbVdVeJguA3p4pump",
+    "name": "PumpCat",
+    "sol": 0.24632279900000031,
+    "spaet": false,
+    "symbol": "PC",
+    "t": 1797329338.2810426
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AmvBguSykuFuuZeiBhJUEQBgyKmNEu4qvox3Wh4rpump",
+    "name": "Quantum Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QOGE",
+    "t": 1797329347.8638892
+   },
+   {
+    "dauer": 208.20636916160583,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump",
+    "name": "Act I : The AI Prophecy",
+    "sol": 84.98896423500007,
+    "spaet": false,
+    "symbol": "ACT",
+    "t": 1797329494.864243
    }
   ],
   "uebersicht": 1797328343.1800685
