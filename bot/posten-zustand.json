@@ -897,26 +897,14 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5760,
+ "laeufe": 5761,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797328643.4501824,
    1797328943.241738,
    1797330188.1459959
   ],
   "stunde": [
-   {
-    "dauer": 1111.8879215717316,
-    "ersteller_verkauft": true,
-    "kaeufer": 922,
-    "mint": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
-    "name": "Do Your Own Research",
-    "sol": 80.34269373499946,
-    "spaet": false,
-    "symbol": "DYOR",
-    "t": 1797328484.6839457
-   },
    {
     "dauer": 1900.798248052597,
     "ersteller_verkauft": true,
@@ -1171,6 +1159,43 @@
     "spaet": false,
     "symbol": "$HEEHEE$",
     "t": 1797331987.6206157
+   },
+   {
+    "mint": "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump",
+    "spaet": true,
+    "t": 1797332016.2091687
+   },
+   {
+    "mint": "6rry5xWEdqpgTDgjGehp2u3qbEdxdNz1wu5GVn3wpump",
+    "spaet": true,
+    "t": 1797332075.5305328
+   },
+   {
+    "dauer": 97.85339736938477,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "LdvCYEvZHvTPt4f637G44DMjTyQQc6uUdZ1X7CHpump",
+    "name": "OFFICIAL TRUMP",
+    "sol": 0.8358367709999995,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1797332124.810697
+   },
+   {
+    "dauer": 26.847157955169678,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "hFRTxgkadVp2xf5rJBRMzvK5xyi7WVCdGXd5s44pump",
+    "name": "Swag Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Swag",
+    "t": 1797332159.463576
+   },
+   {
+    "mint": "HoV1aotav2HLjB8GfrasLz2FQJvY74e4zX4G7BMXpump",
+    "spaet": true,
+    "t": 1797332254.356547
    }
   ],
   "uebersicht": 1797331988.3642244
