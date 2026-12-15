@@ -916,85 +916,15 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5865,
+ "laeufe": 5866,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797357615.1219664,
    1797358813.7785635,
    1797359113.9948585,
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "mint": "BQqcUU1gzxBLLoi3tdJaiGZ5tHSTXtkuj95d2TCyg3qb",
-    "spaet": true,
-    "t": 1797357361.4743454
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
-    "name": "TwoIdiots",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797357379.094265
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
-    "name": "SpaceX Squirrel",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Squirrel",
-    "t": 1797357404.068623
-   },
-   {
-    "mint": "HGwcDVWvjCnYzZxXb1bREXgAWfQp296BRyvG5tvepump",
-    "spaet": true,
-    "t": 1797357411.2908902
-   },
-   {
-    "mint": "8Mx6guCPaEuL6cCcAKktKwkxzh3UHNd1eheR76WNpump",
-    "spaet": true,
-    "t": 1797357451.8121536
-   },
-   {
-    "dauer": 4.881624460220337,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "BTVeK2c6HT5RxtymS4gLrGNQEcFFTarQjtn7hTzLpump",
-    "name": "Bitcoin Cat",
-    "sol": 85.00535908900002,
-    "spaet": false,
-    "symbol": "BITCAT",
-    "t": 1797357491.0985303
-   },
-   {
-    "mint": "B5DPvJT5KUhXYnHQ2rmjgrqRk2JCQfct7dPpbUPgpump",
-    "spaet": true,
-    "t": 1797357498.9089031
-   },
-   {
-    "mint": "9MArfasMTJqqNBfknd4HigcCtZvbHvmRZ6E4aLFHpump",
-    "spaet": true,
-    "t": 1797357526.4469345
-   },
-   {
-    "dauer": 208.67555856704712,
-    "ersteller_verkauft": true,
-    "kaeufer": 401,
-    "mint": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
-    "name": "Hyperagent",
-    "sol": 65.54683640699994,
-    "spaet": false,
-    "symbol": "HYPERAGENT",
-    "t": 1797357563.051523
-   },
    {
     "dauer": 25.91013526916504,
     "ersteller_verkauft": false,
@@ -1339,6 +1269,33 @@
     "spaet": false,
     "symbol": "Clanker",
     "t": 1797360906.3958786
+   },
+   {
+    "dauer": 47.82748103141785,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "8U9Ee3StkLTwJ9QduKvAjhZJyAdeyKhkzGdDsB3pump",
+    "name": "Screaming Vandal",
+    "sol": 2.3736856470000003,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797361140.4601908
+   },
+   {
+    "dauer": 75.16454815864563,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "36QRAagaD2utGZePiRiw46mu77PiwerG6QrZSETMpump",
+    "name": "LMAO",
+    "sol": 1.9083177559999964,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797361177.7671084
+   },
+   {
+    "mint": "GvHA6pHfEYDNcfZZY5S9kXDf7WEcmCCDDtiXLYUipump",
+    "spaet": true,
+    "t": 1797361207.1538765
    }
   ],
   "uebersicht": 1797358813.7785635
@@ -1382,8 +1339,8 @@
    "zeit": 1797030288.6474593
   },
   "fvg:xyz:GOLD": {
-   "t": 1797206400000,
-   "zeit": 1797210071.3273044
+   "t": 1797357600000,
+   "zeit": 1797361253.398648
   },
   "fvg:xyz:SP500": {
    "t": 1797346800000,
