@@ -916,42 +916,14 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5869,
+ "laeufe": 5870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797358813.7785635,
    1797359113.9948585,
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "dauer": 102.7558045387268,
-    "ersteller_verkauft": true,
-    "kaeufer": 320,
-    "mint": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
-    "name": "Vibeschooling",
-    "sol": 70.34248961900006,
-    "spaet": false,
-    "symbol": "VIBESCHOOL",
-    "t": 1797358555.0676754
-   },
-   {
-    "mint": "F5Ag5vtJPTbAAAgFB1gF69egh7jQz7TYvuzGzNbTpump",
-    "spaet": true,
-    "t": 1797358565.2352374
-   },
-   {
-    "dauer": 1162.652531862259,
-    "ersteller_verkauft": false,
-    "kaeufer": 531,
-    "mint": "AvDvdf5PhQLPM1yZNx1LvBrw1brSHS79Krm2Bya73mZs",
-    "name": "zazu",
-    "sol": 96.89548152699989,
-    "spaet": false,
-    "symbol": "zazu",
-    "t": 1797358775.0520658
-   },
    {
     "dauer": 182.63239789009094,
     "ersteller_verkauft": true,
@@ -1346,9 +1318,53 @@
     "mint": "9SCqagJohEWZ5FDeysKyHN28PQN1STVJEqwLP6ud4BZt",
     "spaet": true,
     "t": 1797362131.0831
+   },
+   {
+    "dauer": 0.0007262229919433594,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+    "name": "Solana Claus",
+    "sol": 85.005359063,
+    "spaet": false,
+    "symbol": "CLAUS",
+    "t": 1797362168.5920274
+   },
+   {
+    "dauer": 219.7471649646759,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "74advyd1VamyoodCuQi9nUsYqjLyVZp8tYGXbzBupump",
+    "name": "Suits",
+    "sol": 0.395684574,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1797362260.854287
+   },
+   {
+    "dauer": 155.87233233451843,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "2KwJeV6cBj7iDDkygzJakgL8uJ6xTzBUJ9LJJ2ndpump",
+    "name": "kEEPit",
+    "sol": 0.3684772690000009,
+    "spaet": false,
+    "symbol": "kEEPit",
+    "t": 1797362330.329255
+   },
+   {
+    "dauer": 88.04678916931152,
+    "ersteller_verkauft": true,
+    "kaeufer": 185,
+    "mint": "3kbwScGmn5T7KcZoqGVQoiLshcdJ39RUQwEaFcHupump",
+    "name": "pedolon",
+    "sol": 78.40039954199989,
+    "spaet": false,
+    "symbol": "pedolon",
+    "t": 1797362359.5168636
    }
   ],
-  "uebersicht": 1797358813.7785635
+  "uebersicht": 1797362454.2443724
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
