@@ -916,47 +916,16 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5831,
+ "laeufe": 5832,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797349077.0942302,
    1797349677.4009666,
-   1797350579.619851
+   1797350579.619851,
+   1797351822.4483056
   ],
   "stunde": [
-   {
-    "mint": "9NXWLoRWP4D5LhGbv8RiVaMGoU13tJmSm2XnAmdbfaj2",
-    "spaet": true,
-    "t": 1797347965.875169
-   },
-   {
-    "dauer": 137.27975749969482,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "7PbKFr49KB3QUt9FWjsoY7cjjjfrPHPmfC9SELPwpump",
-    "name": "LMAO",
-    "sol": 0.7446948360000003,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797348026.2677643
-   },
-   {
-    "dauer": 0.025696516036987305,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "HKzqchyHpkRTdQ2m8KibZqMNEUtGny35Y584XWdpump",
-    "name": "Cybercab Hostage",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "CATCAB",
-    "t": 1797348166.7957392
-   },
-   {
-    "mint": "55fDEh8Q4WGXmpbCuLbqgS5WftCxcn5Au3YLtgfZpump",
-    "spaet": true,
-    "t": 1797348210.7906861
-   },
    {
     "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
     "spaet": true,
@@ -1314,6 +1283,28 @@
     "mint": "5ZjJMQ17qeC8Z6JWhdyeHudXA2joJaAq9YpnE26NBnyG",
     "spaet": true,
     "t": 1797351487.115877
+   },
+   {
+    "dauer": 293.3024232387543,
+    "ersteller_verkauft": true,
+    "kaeufer": 578,
+    "mint": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+    "name": "Tinkcoin",
+    "sol": 84.00260033699996,
+    "spaet": false,
+    "symbol": "Tink",
+    "t": 1797351789.9504848
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump",
+    "name": "Looksmaxing",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Looksmaxing",
+    "t": 1797351809.5663855
    }
   ],
   "uebersicht": 1797350876.5219388
