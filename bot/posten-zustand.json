@@ -916,54 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5924,
+ "laeufe": 5925,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797377714.8105752
+  ],
   "stunde": [
-   {
-    "mint": "3NGWirEaJEpEMUSBwy3CJdLgVkvDpTSfA5rvY6Zwpump",
-    "spaet": true,
-    "t": 1797373854.2726743
-   },
-   {
-    "dauer": 58.73633861541748,
-    "ersteller_verkauft": true,
-    "kaeufer": 166,
-    "mint": "AbmWhak92BRxhxyYZdMBNDYQhHQpnBswyGNoRukDpump",
-    "name": "Justice For Adeline Campbell",
-    "sol": 85.00535969800005,
-    "spaet": false,
-    "symbol": "Adeline",
-    "t": 1797373957.3360026
-   },
-   {
-    "mint": "7MapiDpwLJJ4cjPsCvYe2MDLFrKhp3Qj1C2LB4Eupump",
-    "spaet": true,
-    "t": 1797373979.607516
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump",
-    "name": "NBC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797374080.45415
-   },
-   {
-    "dauer": 1520.5551345348358,
-    "ersteller_verkauft": false,
-    "kaeufer": 635,
-    "mint": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
-    "name": "Flipside Perps",
-    "sol": 84.50749433999998,
-    "spaet": false,
-    "symbol": "Flipside",
-    "t": 1797374084.7720428
-   },
    {
     "dauer": 25.213762283325195,
     "ersteller_verkauft": true,
@@ -1377,6 +1336,39 @@
     "spaet": false,
     "symbol": "MIM",
     "t": 1797377413.1211565
+   },
+   {
+    "dauer": 379.24027490615845,
+    "ersteller_verkauft": true,
+    "kaeufer": 581,
+    "mint": "8rs3vwrbPxVWDh3kH8X3xq8wSGQRNQkA6A7pFYiVgJLB",
+    "name": "Justice For the Monk Seal",
+    "sol": 85.15461724499947,
+    "spaet": false,
+    "symbol": "Seal",
+    "t": 1797377616.2084873
+   },
+   {
+    "dauer": 373.26945066452026,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "fynESsZ66sUMcpFCLy5WfVZcDFw4s8h8Gf9NvkXQxi7",
+    "name": "Justice For the Monk Seal",
+    "sol": 6.526886946000002,
+    "spaet": false,
+    "symbol": "Seal",
+    "t": 1797377629.0363493
+   },
+   {
+    "dauer": 176.1025207042694,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "7SHSyddB4WHx9fc3CgKCrd4jAxukD249bLHerYxNpump",
+    "name": "NO RISK NO 911",
+    "sol": 0.6629979790000005,
+    "spaet": false,
+    "symbol": "$911",
+    "t": 1797377645.3243356
    }
   ],
   "uebersicht": 1797377414.727551
