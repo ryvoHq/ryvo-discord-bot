@@ -916,35 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5877,
+ "laeufe": 5878,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797363722.3429751
   ],
   "stunde": [
-   {
-    "dauer": 46.18743395805359,
-    "ersteller_verkauft": false,
-    "kaeufer": 243,
-    "mint": "5daLHE4nfAGdQwBW5TKiLKarGYGyEr38CBVbJKo1pump",
-    "name": "Haikuddle",
-    "sol": 90.5266499810001,
-    "spaet": false,
-    "symbol": "Haikuddle",
-    "t": 1797360841.398526
-   },
-   {
-    "dauer": 314.3291382789612,
-    "ersteller_verkauft": false,
-    "kaeufer": 411,
-    "mint": "9HCCTHG92NSYAjiR23rGACJdzcappmGTS9Wd5X6Xpump",
-    "name": "The Clanker",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Clanker",
-    "t": 1797360906.3958786
-   },
    {
     "dauer": 47.82748103141785,
     "ersteller_verkauft": false,
@@ -1357,6 +1335,38 @@
     "spaet": false,
     "symbol": "AMC",
     "t": 1797364132.653162
+   },
+   {
+    "dauer": 608.8839693069458,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "9vZcfAD7VdXrybVfec558kQr245EZJBMyBhN1MGBpump",
+    "name": "Doge AI",
+    "sol": -0.03728571000000003,
+    "spaet": false,
+    "symbol": "Doge AI",
+    "t": 1797364382.8271933
+   },
+   {
+    "mint": "Exen3NYpckqCgNXyJfi2PAw2g17XeoYpCCrARbvGhVWV",
+    "spaet": true,
+    "t": 1797364540.6758957
+   },
+   {
+    "dauer": 92.66602158546448,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "DPxMfcWLLUAxhANEoGqBcERFEDCEVbBDPVKsz3Zspump",
+    "name": "DEAR BRUCE",
+    "sol": 4.922486928,
+    "spaet": false,
+    "symbol": "$SVJ",
+    "t": 1797364550.1586745
+   },
+   {
+    "mint": "Etvtu5FZXYJx5K2nWMdNh4WErttjn9uUuA7vQYr3pump",
+    "spaet": true,
+    "t": 1797364560.7076807
    }
   ],
   "uebersicht": 1797362454.2443724
