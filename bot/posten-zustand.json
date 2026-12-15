@@ -899,37 +899,16 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5823,
+ "laeufe": 5824,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797346331.8444595,
    1797347531.5213413,
-   1797349077.0942302
+   1797349077.0942302,
+   1797349677.4009666
   ],
   "stunde": [
-   {
-    "dauer": 53.2199547290802,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "JEAY5B2eHtdeAUFTweu6gNFbKykqsbV7WDS518Ltpump",
-    "name": "Beal’s Conjecture",
-    "sol": 85.00535907999999,
-    "spaet": false,
-    "symbol": "BC",
-    "t": 1797345796.6053262
-   },
-   {
-    "dauer": 582.8737194538116,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "8y8e7HpR8ungVwLerM32JmfAExBcHirQL8MkjWp4pump",
-    "name": "sleeppy",
-    "sol": 0.15786346400000073,
-    "spaet": false,
-    "symbol": "sleeppy",
-    "t": 1797345974.2734127
-   },
    {
     "dauer": 208.90274930000305,
     "ersteller_verkauft": true,
@@ -1234,6 +1213,55 @@
     "spaet": false,
     "symbol": "$ABU",
     "t": 1797349082.290997
+   },
+   {
+    "dauer": 433.0596306324005,
+    "ersteller_verkauft": true,
+    "kaeufer": 329,
+    "mint": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+    "name": "Aslan",
+    "sol": 85.00535934500013,
+    "spaet": false,
+    "symbol": "ASLAN",
+    "t": 1797349398.6760223
+   },
+   {
+    "mint": "DiCAiDVWSyHqAYiWCuSu2ebw9s6TCtXsjiGqn6kFpump",
+    "spaet": true,
+    "t": 1797349542.4263532
+   },
+   {
+    "dauer": 262.7797474861145,
+    "ersteller_verkauft": true,
+    "kaeufer": 628,
+    "mint": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+    "name": "soybean",
+    "sol": 85.00536048600004,
+    "spaet": false,
+    "symbol": "SOYBEAN",
+    "t": 1797349544.7060378
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UDedF61JQKhqt2FPbFG1bUinhFDGjmEVb7LBNk4pump",
+    "name": "Amazon.com, Inc.",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AMAZON",
+    "t": 1797349554.942927
+   },
+   {
+    "dauer": 82.0590877532959,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "F8NiLJwdsP1fNr8zTabbuAW7vSHVZLeCxP2v8oupump",
+    "name": "$HAVE A GOOD DAY",
+    "sol": 3.767343581999999,
+    "spaet": false,
+    "symbol": "$LA BEAST",
+    "t": 1797349616.7769983
    }
   ],
   "uebersicht": 1797347231.662897
