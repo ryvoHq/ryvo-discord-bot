@@ -899,35 +899,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5791,
+ "laeufe": 5792,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797338375.3788662
   ],
   "stunde": [
-   {
-    "dauer": 141.29696202278137,
-    "ersteller_verkauft": false,
-    "kaeufer": 76,
-    "mint": "6DJMjHKrVgYuLAtv7m6E2ejcdL7dpDzoTQwZtMYRpump",
-    "name": "would",
-    "sol": 85.00535918100005,
-    "spaet": false,
-    "symbol": "WOULD",
-    "t": 1797337097.3258283
-   },
-   {
-    "dauer": 79.64390277862549,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "HSMHCJCgaTXDzMqPzts9zAvP5mPfu3YZ4jMR5oZ6CKdz",
-    "name": "Polly",
-    "sol": 2.4622248399999997,
-    "spaet": false,
-    "symbol": "POLLY",
-    "t": 1797337197.7766042
-   },
    {
     "dauer": 132.1122658252716,
     "ersteller_verkauft": true,
@@ -1117,6 +1095,22 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1797340233.7061353
+   },
+   {
+    "dauer": 146.53831434249878,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "2BHB6k1LzPib3jphemJi8Y3dBUVX1cP5C8DSYJ2xpump",
+    "name": "assface",
+    "sol": 0.4499513310000004,
+    "spaet": false,
+    "symbol": "assface",
+    "t": 1797340523.368553
+   },
+   {
+    "mint": "7ir6dq6cQUfGyVhyJXbFVp9NPHRof9VuM2fqHLrKspSu",
+    "spaet": true,
+    "t": 1797340756.581066
    }
   ],
   "uebersicht": 1797339914.0540345
