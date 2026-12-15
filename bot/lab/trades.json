@@ -29,10 +29,15 @@
   "stop": 1.0964571428571428,
   "ziel": 1.0731857142857142,
   "grund": "Daily close 1.0885 below the prior 20-day low 1.0888 and below the 50-day average 1.1111.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 1.0929,
-  "tief": 1.0734,
-  "nachricht": "1577114545191649431"
+  "tief": 1.0731,
+  "nachricht": "1577114545191649431",
+  "ausgang": "target",
+  "ausstieg": 1.0731,
+  "geschlossen": "2026-12-15T12:09:36.478466+00:00",
+  "r": 1.87,
+  "lehre": "Breakout carried to 2R in 14 days."
  },
  {
   "id": "2026-12-01-xyz:TSLA",

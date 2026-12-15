@@ -895,42 +895,17 @@
  "krypto_tag": "2026-12-15",
  "lab_log_tag": "2026-12-13",
  "lab_scan": "2026-12-15",
- "lab_tageslog": [],
+ "lab_tageslog": [
+  "Short EUR/USD closed, win +1.87R"
+ ],
  "lab_woche": "2026-W50",
- "laeufe": 5776,
+ "laeufe": 5777,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797334129.7752388
   ],
   "stunde": [
-   {
-    "mint": "HMzFeKvb7iKTtFvDwkR5BujGxGH9qj35ZDFYvenFpump",
-    "spaet": true,
-    "t": 1797332726.2520895
-   },
-   {
-    "dauer": 47.05740427970886,
-    "ersteller_verkauft": false,
-    "kaeufer": 70,
-    "mint": "ASAiRLb3QsYnk7pohtqUwWtaPYjTxrp5kL4LzEyJpump",
-    "name": "Anthropic | Official Team",
-    "sol": 84.95597648600003,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797332795.288558
-   },
-   {
-    "dauer": 138.94254541397095,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "6QKm74teUQYLxW4jqKGeXZAb6v6Ww9cp4jmQtg3Epump",
-    "name": "MJ",
-    "sol": 0.572813904,
-    "spaet": false,
-    "symbol": "$HEEHEE$",
-    "t": 1797332898.5273967
-   },
    {
     "dauer": 193.65952134132385,
     "ersteller_verkauft": false,
@@ -1190,6 +1165,28 @@
     "mint": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
     "spaet": true,
     "t": 1797335777.774138
+   },
+   {
+    "dauer": 182.29295825958252,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "8WssY3cLKUCok9fNFSaMdVbQHHzSkGTM6VuKXavYpump",
+    "name": "Doomed Yeti",
+    "sol": 0.49224482099999983,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1797336467.609417
+   },
+   {
+    "dauer": 72.16241765022278,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "SN5Nq1sUdazoiseeuDqJZcUk1fxfU9kFyjhAx94oMKJ",
+    "name": "ape on mayhem",
+    "sol": 2.5448692790000003,
+    "spaet": false,
+    "symbol": "mayhem",
+    "t": 1797336523.8122056
    }
   ],
   "uebersicht": 1797335630.035908
