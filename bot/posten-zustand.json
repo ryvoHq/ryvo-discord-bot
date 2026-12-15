@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5859,
+ "laeufe": 5860,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,22 +926,6 @@
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "dauer": 52.89292764663696,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "CRzCa2x7VYRkHNPtaoSXvfk5eMqPhbnfuza1V5qTpump",
-    "name": "Gargen King",
-    "sol": 2.972915136999999,
-    "spaet": false,
-    "symbol": "$GKING",
-    "t": 1797355856.979867
-   },
-   {
-    "mint": "4qUX6VY1wbjHHVjwb5gDeee6pver2LFfrfXybgwzpump",
-    "spaet": true,
-    "t": 1797356084.6895065
-   },
    {
     "dauer": 359.29264855384827,
     "ersteller_verkauft": true,
@@ -1352,6 +1336,44 @@
     "spaet": false,
     "symbol": "kEEPit",
     "t": 1797359382.7537153
+   },
+   {
+    "dauer": 278.6393940448761,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "E3TrSJEBK5eFxhTdFVtAahq1yE96Aj3N5WJLXyFBpump",
+    "name": "Fed Hikes Again",
+    "sol": 84.841313804,
+    "spaet": false,
+    "symbol": "Fed Hike",
+    "t": 1797359421.565827
+   },
+   {
+    "mint": "GfvMVbtfyHWsi2RidgzFGmLoLH2SKPDrTtt5v8Mkpump",
+    "spaet": true,
+    "t": 1797359456.0680106
+   },
+   {
+    "dauer": 0.0691537857055664,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "5UVQimMyptedgq5RgYP3wnVzMTKLePQ7doidhwLMpump",
+    "name": "kEEPit",
+    "sol": 85.005359059,
+    "spaet": false,
+    "symbol": "kEEPit",
+    "t": 1797359472.6072633
+   },
+   {
+    "dauer": 341.3734152317047,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "E9aVeZQyrnGW7M4rpwJJLWUB7Pd4ZDPuuzaMhSzTpump",
+    "name": "goku coin",
+    "sol": 11.529077718000002,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797359607.3972282
    }
   ],
   "uebersicht": 1797358813.7785635
