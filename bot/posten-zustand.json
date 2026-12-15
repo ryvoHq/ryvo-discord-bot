@@ -897,18 +897,13 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5765,
+ "laeufe": 5766,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797330188.1459959
   ],
   "stunde": [
-   {
-    "mint": "D71s3konzJ3XLXDQYSDZ4JjyzRnvPBdteATUBDcTsNSW",
-    "spaet": true,
-    "t": 1797329873.5752683
-   },
    {
     "dauer": 369.7125754356384,
     "ersteller_verkauft": false,
@@ -1194,6 +1189,44 @@
     "spaet": false,
     "symbol": "$HEEHEE$",
     "t": 1797333204.158456
+   },
+   {
+    "mint": "Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG",
+    "spaet": true,
+    "t": 1797333234.126416
+   },
+   {
+    "dauer": 588.2753758430481,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "FKJTtDTXfurmvnaVyzHQAFbQytUZL3dGAVhYWFfgpump",
+    "name": "pikku",
+    "sol": 0.05911250699999987,
+    "spaet": false,
+    "symbol": "pikku",
+    "t": 1797333288.0150223
+   },
+   {
+    "dauer": 22.24012327194214,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "AQuSS7p1xwDydrGP8AcRuvwwb5tZXpATAkwvfdWVpump",
+    "name": "Captain Shib",
+    "sol": 3.537636159,
+    "spaet": false,
+    "symbol": "$SHIB",
+    "t": 1797333456.3219655
+   },
+   {
+    "dauer": 200.4092116355896,
+    "ersteller_verkauft": true,
+    "kaeufer": 150,
+    "mint": "HwPWt63a7dAybuTa6ePS5H3tJR2KnJQZNtra3He4pump",
+    "name": "OrdiLink",
+    "sol": 84.6376499749999,
+    "spaet": false,
+    "symbol": "ORDILINK",
+    "t": 1797333498.7835774
    }
   ],
   "uebersicht": 1797331988.3642244
