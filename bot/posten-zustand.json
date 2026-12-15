@@ -899,7 +899,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5788,
+ "laeufe": 5789,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1101,9 +1101,31 @@
     "mint": "6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump",
     "spaet": true,
     "t": 1797339395.4781535
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VMeanEUG4gHU3unPQp9m6ERZrMYATTRKnDH5Vcppump",
+    "name": "UOX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1797339708.3504071
+   },
+   {
+    "dauer": 195.28905701637268,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "F1JUACUAxhVmTytoVdW3Xo7ssVbJrHiV1XT4FQ2Fpump",
+    "name": "Santa Hat",
+    "sol": 85.00535934299994,
+    "spaet": false,
+    "symbol": "SANTAHAT",
+    "t": 1797339851.3494458
    }
   ],
-  "uebersicht": 1797335630.035908
+  "uebersicht": 1797339914.0540345
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
