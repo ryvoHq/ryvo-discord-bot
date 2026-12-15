@@ -916,7 +916,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5867,
+ "laeufe": 5868,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -925,16 +925,6 @@
    1797359413.5495052
   ],
   "stunde": [
-   {
-    "mint": "4AFoU4qHs29T4PSjy1xpJHhcuLCGuPZK5Jcpd7J3pump",
-    "spaet": true,
-    "t": 1797357957.5524738
-   },
-   {
-    "mint": "2rEgUvqhQL6yfEmDQNNwfJNDiHTzZJNRZfL2zk2fpump",
-    "spaet": true,
-    "t": 1797358107.6350157
-   },
    {
     "dauer": 49.08707118034363,
     "ersteller_verkauft": true,
@@ -1308,6 +1298,33 @@
     "spaet": false,
     "symbol": "MT",
     "t": 1797361477.7019608
+   },
+   {
+    "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+    "spaet": true,
+    "t": 1797361602.4271123
+   },
+   {
+    "dauer": 199.98458623886108,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "4uSAR4te6fJNyGysMDY5cLpHxNzUnLNZZanz989aojog",
+    "name": "Dice Frog",
+    "sol": 0.6924001040000001,
+    "spaet": false,
+    "symbol": "DICEFROG",
+    "t": 1797361634.2628157
+   },
+   {
+    "dauer": 274.259149312973,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "5GMNaZDq9fND5cPYe6cq4f9EVgMXRSADPV7Mu6EhbZuK",
+    "name": "A Merry Christmas",
+    "sol": 85.00535917299999,
+    "spaet": false,
+    "symbol": "AMC",
+    "t": 1797361777.4864635
    }
   ],
   "uebersicht": 1797358813.7785635
