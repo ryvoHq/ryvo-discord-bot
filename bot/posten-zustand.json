@@ -916,37 +916,14 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5844,
+ "laeufe": 5845,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797351822.4483056,
    1797353922.6404808,
    1797355170.5085638
   ],
   "stunde": [
-   {
-    "dauer": 293.3024232387543,
-    "ersteller_verkauft": true,
-    "kaeufer": 578,
-    "mint": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
-    "name": "Tinkcoin",
-    "sol": 84.00260033699996,
-    "spaet": false,
-    "symbol": "Tink",
-    "t": 1797351789.9504848
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump",
-    "name": "Looksmaxing",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Looksmaxing",
-    "t": 1797351809.5663855
-   },
    {
     "dauer": 165.80354261398315,
     "ersteller_verkauft": true,
@@ -1180,6 +1157,33 @@
     "spaet": false,
     "symbol": "REFLECT",
     "t": 1797355123.48348
+   },
+   {
+    "mint": "9m1x6yJLUkEBE9rjUt9NQ6i5fWxpdZ1HwYNmnuQtpump",
+    "spaet": true,
+    "t": 1797355219.7728596
+   },
+   {
+    "dauer": 107.63848996162415,
+    "ersteller_verkauft": true,
+    "kaeufer": 190,
+    "mint": "3dz6wNL3zJgWA8DgLGFaCfxB3WUWtKFms7K9KsdTpump",
+    "name": "Downald",
+    "sol": 85.00535941799997,
+    "spaet": false,
+    "symbol": "Downald",
+    "t": 1797355232.770738
+   },
+   {
+    "dauer": 230.07053756713867,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "4Fxi6zBHVKiDSw6GsBxxghoNVderAer7dyvUQfQApump",
+    "name": "ANARCHY",
+    "sol": 0.13888602299999997,
+    "spaet": false,
+    "symbol": "NRK",
+    "t": 1797355395.9553516
    }
   ],
   "uebersicht": 1797355170.5085638
