@@ -916,54 +916,16 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5910,
+ "laeufe": 5911,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797370119.7776065,
    1797372219.8786728,
    1797372219.8786728,
-   1797372570.5542684
+   1797372570.5542684,
+   1797373770.4361346
   ],
   "stunde": [
-   {
-    "dauer": 143.20566964149475,
-    "ersteller_verkauft": true,
-    "kaeufer": 549,
-    "mint": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
-    "name": "Jobless Coin",
-    "sol": 85.00536028200001,
-    "spaet": false,
-    "symbol": "JOBLESS",
-    "t": 1797369961.7327588
-   },
-   {
-    "dauer": 336.7430086135864,
-    "ersteller_verkauft": true,
-    "kaeufer": 699,
-    "mint": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
-    "name": "Catemas",
-    "sol": 85.00536108499986,
-    "spaet": false,
-    "symbol": "CATEMAS",
-    "t": 1797369987.184007
-   },
-   {
-    "mint": "GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump",
-    "spaet": true,
-    "t": 1797370018.416206
-   },
-   {
-    "dauer": 225.5660684108734,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "9WB8q2E5xcRLydbpctkuvuvTNGmxea6LQQKwRnnmJMBe",
-    "name": "Eggcoin Weeniex",
-    "sol": 0.8818009570000004,
-    "spaet": false,
-    "symbol": "EGGCNW",
-    "t": 1797370055.4759896
-   },
    {
     "dauer": 163.94657683372498,
     "ersteller_verkauft": true,
@@ -1550,9 +1512,101 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1797373461.7344327
+   },
+   {
+    "dauer": 163.4150791168213,
+    "ersteller_verkauft": true,
+    "kaeufer": 520,
+    "mint": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+    "name": "Green Land",
+    "sol": 79.78297874400002,
+    "spaet": false,
+    "symbol": "Land",
+    "t": 1797373473.641634
+   },
+   {
+    "dauer": 186.94921708106995,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "5PFuGj42bAT6djc9soEUAop7962q7J8YVAHhrK4Zpump",
+    "name": "COGE",
+    "sol": 1.1140788910000001,
+    "spaet": false,
+    "symbol": "COGE",
+    "t": 1797373495.1888924
+   },
+   {
+    "mint": "798ZY7EQSHLqSJD7Uv6Legg8f6v5xuvoHwpdkByppump",
+    "spaet": true,
+    "t": 1797373567.8892493
+   },
+   {
+    "mint": "BjFiswGeSzEV3Sa8VL6npvQnxB8wnRNqPvFJM7K8pump",
+    "spaet": true,
+    "t": 1797373574.3198864
+   },
+   {
+    "dauer": 338.145295381546,
+    "ersteller_verkauft": false,
+    "kaeufer": 765,
+    "mint": "3ke3E1CvC4Kwu5L4qFEvkspheBg2rKo6jE2TbdBqpump",
+    "name": "Meeko The Raccoon ",
+    "sol": 81.47828689699936,
+    "spaet": false,
+    "symbol": "Meeko",
+    "t": 1797373615.9302566
+   },
+   {
+    "dauer": 105.62580561637878,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "E5ARLWHsFSJ2Cjodr7Zu1brHLPqy5pBBP6GMhwoqQKW3",
+    "name": "Royal Balloon",
+    "sol": 0.10035256099999999,
+    "spaet": false,
+    "symbol": "ROYALBAL",
+    "t": 1797373621.4655612
+   },
+   {
+    "mint": "26cq2Viiam2KDyziuinJQ4AfKkVVxQZZ5MuKfRjH34dQ",
+    "spaet": true,
+    "t": 1797373664.3782911
+   },
+   {
+    "dauer": 122.59255599975586,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "EVy7ysebNqQQ2PP2zTEx331A1brVvyajoXJZe3R4pump",
+    "name": "LMAO",
+    "sol": -0.5010873990000005,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797373747.373177
+   },
+   {
+    "dauer": 22.14364719390869,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "H37Qa6WQsqzU1a1XhvK64jsTUFBdD9Q7zESFSwkJpump",
+    "name": "ELON MUSK JUST DIED",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ELON DIED",
+    "t": 1797373768.6929576
+   },
+   {
+    "dauer": 666.9167206287384,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "4pU4YKTZwYfWkEL1bNwL4WvyE4Y2vjTrDQK7EPG2pump",
+    "name": "The Toad Cat",
+    "sol": 0.11072881200000009,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1797373770.0347097
    }
   ],
-  "uebersicht": 1797370119.7776065
+  "uebersicht": 1797373770.4361346
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
