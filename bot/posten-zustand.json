@@ -916,49 +916,14 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5918,
+ "laeufe": 5919,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797372219.8786728,
-   1797372219.8786728,
    1797372570.5542684,
    1797373770.4361346
   ],
   "stunde": [
-   {
-    "dauer": 196.43871569633484,
-    "ersteller_verkauft": true,
-    "kaeufer": 596,
-    "mint": "59uQCJpBxdGRPy61fC3pEyhgzZQ7xZ5uxasKb97Tpump",
-    "name": "Death Cross",
-    "sol": 85.00536035799995,
-    "spaet": false,
-    "symbol": "DEATH",
-    "t": 1797372120.3456864
-   },
-   {
-    "dauer": 596.8382987976074,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "3o7LS9rRuxiwSM9fc8CzBfReeLEQSDWyx3ph6VRypump",
-    "name": "SATOSHI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DON'T BUY",
-    "t": 1797372171.0391457
-   },
-   {
-    "dauer": 191.18954753875732,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "2yJSyjZWYfDGkZVRN9Yjsr9HBMgkk4gSQkyrfXLHpump",
-    "name": "🐸 Moon Frog",
-    "sol": 0.24360995399999993,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1797372219.594214
-   },
    {
     "mint": "7NKpzoRWhEhGVVrqWJHZyeYPUkhDGbRjBiSwi5CJpump",
     "spaet": true,
@@ -1454,6 +1419,28 @@
     "mint": "Ddt7JrMJTucTFQoQvdze2T1ubyTQSp8kRPA6HHq7oTGu",
     "spaet": true,
     "t": 1797375602.569003
+   },
+   {
+    "dauer": 53.24231839179993,
+    "ersteller_verkauft": true,
+    "kaeufer": 277,
+    "mint": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+    "name": "SpaceDrop",
+    "sol": 85.00535949199993,
+    "spaet": false,
+    "symbol": "SpaceDrop",
+    "t": 1797375661.5523431
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+    "name": "Chinese Intelligence Asset",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CIA",
+    "t": 1797375710.5417519
    }
   ],
   "uebersicht": 1797373770.4361346
