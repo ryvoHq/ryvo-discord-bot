@@ -897,44 +897,13 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5767,
+ "laeufe": 5768,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797334129.7752388
+  ],
   "stunde": [
-   {
-    "dauer": 193.69437670707703,
-    "ersteller_verkauft": true,
-    "kaeufer": 424,
-    "mint": "FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump",
-    "name": "Swag Coin",
-    "sol": 85.00536030299997,
-    "spaet": false,
-    "symbol": "SWAG",
-    "t": 1797330382.6284783
-   },
-   {
-    "dauer": 240.38718390464783,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FkDw4VMQS7ZsiqdYp6P53MPjs7jA78s8zTALkk26pump",
-    "name": "PumpCat",
-    "sol": 0.15530551900000006,
-    "spaet": false,
-    "symbol": "PC",
-    "t": 1797330471.5465193
-   },
-   {
-    "dauer": 739.753438949585,
-    "ersteller_verkauft": true,
-    "kaeufer": 792,
-    "mint": "HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump",
-    "name": "Pool",
-    "sol": 84.60995352699982,
-    "spaet": false,
-    "symbol": "Pool",
-    "t": 1797330498.7384615
-   },
    {
     "dauer": 418.02205896377563,
     "ersteller_verkauft": true,
@@ -1225,6 +1194,33 @@
     "spaet": false,
     "symbol": "DOOYET",
     "t": 1797333615.3585505
+   },
+   {
+    "mint": "B5Cv9BLG2gcaiAWs2x7C4tbvBv5Wi3J8dbirzpPppump",
+    "spaet": true,
+    "t": 1797333936.7253733
+   },
+   {
+    "dauer": 947.3155205249786,
+    "ersteller_verkauft": true,
+    "kaeufer": 264,
+    "mint": "46uFBGVc8UHf394oQhVMMrUt2HdzXtn64QsuFxzSspiz",
+    "name": "SAMSUNG",
+    "sol": 84.96636606300015,
+    "spaet": false,
+    "symbol": "Samsung",
+    "t": 1797334040.978488
+   },
+   {
+    "dauer": 77.30567765235901,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "EGD7yuVqsEGe9mGvFUWfBiwiSNdaMeQuxs4UfGiapump",
+    "name": "PEPEAI",
+    "sol": 3.950402229999999,
+    "spaet": false,
+    "symbol": "PEPEAI",
+    "t": 1797334083.6548424
    }
   ],
   "uebersicht": 1797331988.3642244
