@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-15",
  "ebenen_krypto": "2026-12-15",
  "ebenen_trad": "2026-12-15",
- "ezb_tag": "2026-12-14",
+ "ezb_tag": "2026-12-15",
  "gesehen": [
   "https://www.latimes.com/business/story/2026-12-14/bitcoin-was-supposed-to-diversify-portfolios-now-its-falling-with-stocks",
   "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais",
@@ -899,7 +899,7 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5812,
+ "laeufe": 5813,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1110,6 +1110,28 @@
     "spaet": false,
     "symbol": "stable",
     "t": 1797346313.7056947
+   },
+   {
+    "dauer": 57.24632477760315,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "2DBia4jTfGc4nvA93BYYpbaU2QauNaN1kn8opUzjpump",
+    "name": "Anthropic | Official Team",
+    "sol": 84.73059371000001,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797346572.4363503
+   },
+   {
+    "dauer": 0.009337425231933594,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "akpCqd2ttB8B5ZxEW2MwK6rotJyQT27KHAiiSWUpump",
+    "name": "Born with a Tie",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "TIECAT",
+    "t": 1797346621.8657575
    }
   ],
   "uebersicht": 1797343554.5023513
@@ -1134,7 +1156,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797000441.6198072,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1796982774.686106,
+  "xyz:NVDA": 1797346636.3941748,
   "xyz:SILVER": 1797346333.4272158,
   "xyz:TSLA": 1797330789.7285216,
   "xyz:XYZ100": 1796913647.9270172
