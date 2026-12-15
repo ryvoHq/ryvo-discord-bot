@@ -916,23 +916,13 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5875,
+ "laeufe": 5876,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797363722.3429751
   ],
   "stunde": [
-   {
-    "mint": "6qUMZtYJdm9XBuuQxPyUsQ1bWU8wSeT2P8cDz6y1pump",
-    "spaet": true,
-    "t": 1797360171.9671118
-   },
-   {
-    "mint": "CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump",
-    "spaet": true,
-    "t": 1797360274.9867637
-   },
    {
     "mint": "3Co69b7UN6grCy82CZgHJX6qceh2vvSpRuw9vsaDpump",
     "spaet": true,
@@ -1388,6 +1378,22 @@
     "spaet": false,
     "symbol": "SELLSEM",
     "t": 1797363721.7524104
+   },
+   {
+    "dauer": 549.3824529647827,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "72jjQcoN8ki8MtT3p4X186wkAqkGhpzGbjnhMeqNpump",
+    "name": "brainrotlabs.fun™",
+    "sol": 4.541003461999999,
+    "spaet": false,
+    "symbol": "$BRAINROT",
+    "t": 1797363940.5760834
+   },
+   {
+    "mint": "56rDogDxz1HdE8vFtFsAeFotWHxpf3ouE6FohKnNpump",
+    "spaet": true,
+    "t": 1797363964.6868083
    }
   ],
   "uebersicht": 1797362454.2443724
