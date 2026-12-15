@@ -899,11 +899,12 @@
   "Short EUR/USD closed, win +1.87R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5798,
+ "laeufe": 5799,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797341714.6348825
+   1797341714.6348825,
+   1797342654.6177049
   ],
   "stunde": [
    {
@@ -1128,6 +1129,28 @@
     "spaet": false,
     "symbol": "COOKIE",
     "t": 1797342278.3338754
+   },
+   {
+    "dauer": 213.71088004112244,
+    "ersteller_verkauft": true,
+    "kaeufer": 451,
+    "mint": "AbRGssUuyjuj1AUCQsyYwzroTRrfDd9iExHwNix3ETCH",
+    "name": "Bitcat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCAT",
+    "t": 1797342553.1621268
+   },
+   {
+    "dauer": 52.88213539123535,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "47SUAVWAR1GJQwyzD6v4Abc1NaLQ1TFz9THa8KxDpump",
+    "name": "BABY I AM  💹 UP 1000x💹",
+    "sol": 0.6564833760000004,
+    "spaet": false,
+    "symbol": "FOMO",
+    "t": 1797342563.3616397
    }
   ],
   "uebersicht": 1797339914.0540345
