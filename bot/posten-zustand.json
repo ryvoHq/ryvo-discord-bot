@@ -930,19 +930,16 @@
  ],
  "indizes_tag": "2026-12-16",
  "krypto_tag": "2026-12-16",
- "lab_log_tag": "2026-12-15",
+ "lab_log_tag": "2026-12-16",
  "lab_scan": "2026-12-16",
- "lab_tageslog": [
-  "Short WIF 00:11 UTC, open at 0.0988",
-  "Short S&P 500 00:11 UTC, open at 6,869.3",
-  "Short NVDA 00:11 UTC, open at 117.8"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6167,
+ "laeufe": 6168,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797464403.4580247
+   1797464403.4580247,
+   1797465003.7051618
   ],
   "stunde": [
    {
@@ -1232,6 +1229,27 @@
     "spaet": false,
     "symbol": "HOLDMAS",
     "t": 1797464648.7858315
+   },
+   {
+    "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump",
+    "spaet": true,
+    "t": 1797464775.8686368
+   },
+   {
+    "dauer": 196.7865846157074,
+    "ersteller_verkauft": true,
+    "kaeufer": 570,
+    "mint": "HzZtZX5U429GYQ9RbLX8K1n6LV9qFfeomKcXMxAPpump",
+    "name": "illegals",
+    "sol": 83.82678486899974,
+    "spaet": false,
+    "symbol": "illegals",
+    "t": 1797464830.6307154
+   },
+   {
+    "mint": "CjqppKQ56tP2Cos2BrgApFAK9QgyswEYtv8K4txFpump",
+    "spaet": true,
+    "t": 1797464880.8406947
    }
   ],
   "uebersicht": 1797463203.6741855
