@@ -929,18 +929,14 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6130,
+ "laeufe": 6131,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797434493.120403
+   1797434493.120403,
+   1797434793.3399003
   ],
   "stunde": [
-   {
-    "mint": "EoWeFqKACvHix7UyBxC3uSCRQ7UeyKSGbcAEcZDDKRsc",
-    "spaet": true,
-    "t": 1797431174.4554863
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1233,9 +1229,20 @@
     "spaet": false,
     "symbol": "SPACEX GIFT",
     "t": 1797434345.3553252
+   },
+   {
+    "dauer": 416.01812744140625,
+    "ersteller_verkauft": false,
+    "kaeufer": 667,
+    "mint": "AwYnTCm3JDBscYjJUfRo8CXAAMwmqLmEYmJaT4aQpump",
+    "name": "MAX",
+    "sol": 84.88549245099958,
+    "spaet": false,
+    "symbol": "MAX",
+    "t": 1797434539.6702032
    }
   ],
-  "uebersicht": 1797431111.1373458
+  "uebersicht": 1797434793.3399003
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
