@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6131,
+ "laeufe": 6132,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,28 +937,6 @@
    1797434793.3399003
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "PMxg1JkBdNLALH5ovwejBtXGnZLV7ZHkNKygQEmpump",
-    "name": "UODF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UODF",
-    "t": 1797431214.8081684
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FxskajDzCdpvUaFFqX37yVbWHiesjj2yiLYHNemtpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1797431287.381351
-   },
    {
     "dauer": 382.18874883651733,
     "ersteller_verkauft": false,
@@ -1240,6 +1218,28 @@
     "spaet": false,
     "symbol": "MAX",
     "t": 1797434539.6702032
+   },
+   {
+    "dauer": 367.68394589424133,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "FiuTm4aGaL13EH74asd5ueSmVtcd26s11iyDXWqEpump",
+    "name": "Architect",
+    "sol": -0.0019731690000000957,
+    "spaet": false,
+    "symbol": "ARCH",
+    "t": 1797434843.0385625
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yxEAFq9fcW5QiRn1eUC4HtnRWKQ9tU2BsQBQwKApump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1797435069.629868
    }
   ],
   "uebersicht": 1797434793.3399003
