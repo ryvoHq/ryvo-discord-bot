@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5980,
+ "laeufe": 5981,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -928,39 +928,6 @@
    1797392328.0015283
   ],
   "stunde": [
-   {
-    "dauer": 76.13799715042114,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "2sRH9T6yQ2rQ24yWrx97SbXXT6KM2DhyWXhrY2s6pump",
-    "name": "Two Hearts",
-    "sol": 84.91153212000016,
-    "spaet": false,
-    "symbol": "2HEARTS",
-    "t": 1797389431.039895
-   },
-   {
-    "dauer": 203.77785730361938,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "GfXqzviJYzvQgiCMmgZRz9rVKBwvBRMMVaihgTnEpump",
-    "name": "Porsche",
-    "sol": 0.16025240200000046,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1797389547.3824418
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "C1iAxQNw3yaQ8G4WJzfi5cA3QAcbX5XQ712VieWwpump",
-    "name": "MIMICOIN",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MIMI",
-    "t": 1797389549.7719724
-   },
    {
     "dauer": 188.84117913246155,
     "ersteller_verkauft": true,
@@ -1292,6 +1259,33 @@
     "spaet": false,
     "symbol": "WIN",
     "t": 1797392891.6630316
+   },
+   {
+    "mint": "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump",
+    "spaet": true,
+    "t": 1797392971.6956086
+   },
+   {
+    "dauer": 106.42601656913757,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "EaZWLoBLkm9m92nwrg4977EsRKr8d8rgQPenXcRopump",
+    "name": "ordynals",
+    "sol": 78.62708772399995,
+    "spaet": false,
+    "symbol": "ORDYNALS",
+    "t": 1797392998.3345547
+   },
+   {
+    "dauer": 55.35107612609863,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "4hvnWiLM1EnXRM6BkLajFLbA8cBcK4XiNovrjVkgpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": 1.5085179979999999,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1797393219.5417242
    }
   ],
   "uebersicht": 1797392928.0066764
