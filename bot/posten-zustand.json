@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5943,
+ "laeufe": 5944,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -927,33 +927,6 @@
    1797382601.1257377
   ],
   "stunde": [
-   {
-    "dauer": 317.47979164123535,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "HFUuLDDbpmLnDT9KZnXsYXgAf3JQRgWCRx4Myirmpump",
-    "name": "LUCIA",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "doge",
-    "t": 1797379019.634485
-   },
-   {
-    "dauer": 93.2846794128418,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "87UhZH9u7ryx6M8hXBJUYDhNJ4bFvq9PLMXomKzhpump",
-    "name": "G20 Dinner",
-    "sol": 85.005359131,
-    "spaet": false,
-    "symbol": "G20",
-    "t": 1797379058.736425
-   },
-   {
-    "mint": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
-    "spaet": true,
-    "t": 1797379289.0593956
-   },
    {
     "dauer": 904.8309183120728,
     "ersteller_verkauft": false,
@@ -1404,6 +1377,55 @@
     "spaet": false,
     "symbol": "BEE45",
     "t": 1797382587.6656241
+   },
+   {
+    "dauer": 51.84076285362244,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8LAo5d6fFPPRhGR6e7WHPj5M6XbgM8hC7vxpu4n9wYJD",
+    "name": "Elon's Dream",
+    "sol": 4.159760054,
+    "spaet": false,
+    "symbol": "DREAM",
+    "t": 1797382677.9907196
+   },
+   {
+    "dauer": 27.181864023208618,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "6JGAuWyqKsB7mhiGjtjiw7zjvD7Dmm7x85i9Tebqpump",
+    "name": "G20 Dinner",
+    "sol": 85.005359098,
+    "spaet": false,
+    "symbol": "G20",
+    "t": 1797382696.481373
+   },
+   {
+    "mint": "F6arVMz4i18zSwuijCFev9X7Zr2wMFw28yrkLdjypump",
+    "spaet": true,
+    "t": 1797382741.2989607
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J2gA98FqnrnxCHkEpcj45zTCxPe2F4AmMNmLPo6pump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1797382832.385648
+   },
+   {
+    "dauer": 885.1415150165558,
+    "ersteller_verkauft": true,
+    "kaeufer": 135,
+    "mint": "4a8TnTgSBCAMwsPKptjzoyV3EjAUzXccuFV5VTdLpump",
+    "name": "$GTA6 Coin Solana",
+    "sol": 85.00535916300002,
+    "spaet": false,
+    "symbol": "GTA6 Coin",
+    "t": 1797382841.2148707
    }
   ],
   "uebersicht": 1797381052.753387
