@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 16.12.2026 00:05 UTC · 11 abgeschlossen · 2 Gewinner · Summe -6.06R · 7 offen
+**Stand:** 16.12.2026 00:11 UTC · 11 abgeschlossen · 2 Gewinner · Summe -6.06R · 10 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -25,3 +25,6 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 16 | SPX6900 | short | 2026-12-05T00:13 | 0.2179 | 0.2515 | 0.1508 | zu (stop) | 0.2516 | -1.01 | Stopped after 2 days; best point was +0.2R. |
 | 17 | SHIB | short | 2026-12-05T00:13 | 0.0029 | 0.0033 | 0.0022 | zu (stop) | 0.0033 | -1.04 | Stopped after 2 days; best point was +0.3R. |
 | 18 | WTI crude | short | 2026-12-12T00:10 | 76.43 | 80.04 | 69.22 | offen | – | – |  |
+| 19 | WIF | short | 2026-12-16T00:11 | 0.0988 | 0.1157 | 0.0648 | offen | – | – |  |
+| 20 | S&P 500 | short | 2026-12-16T00:11 | 6,869.3 | 7,042.2 | 6,523.4 | offen | – | – |  |
+| 21 | NVDA | short | 2026-12-16T00:11 | 117.8 | 130.5 | 92.34 | offen | – | – |  |

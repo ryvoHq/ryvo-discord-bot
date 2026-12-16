@@ -911,10 +911,14 @@
  "indizes_tag": "2026-12-15",
  "krypto_tag": "2026-12-15",
  "lab_log_tag": "2026-12-15",
- "lab_scan": "2026-12-15",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-16",
+ "lab_tageslog": [
+  "Short WIF 00:11 UTC, open at 0.0988",
+  "Short S&P 500 00:11 UTC, open at 6,869.3",
+  "Short NVDA 00:11 UTC, open at 117.8"
+ ],
  "lab_woche": "2026-W50",
- "laeufe": 5932,
+ "laeufe": 5933,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,28 +928,6 @@
    1797378014.579851
   ],
   "stunde": [
-   {
-    "dauer": 410.77387380599976,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "y6REXoWVkwmoScjuarKr5T4SYxbz9cVZjoGitBWpump",
-    "name": "Pumpi ",
-    "sol": 0.22852106900000058,
-    "spaet": false,
-    "symbol": "Pumpi",
-    "t": 1797376115.5600736
-   },
-   {
-    "dauer": 80.97690796852112,
-    "ersteller_verkauft": false,
-    "kaeufer": 399,
-    "mint": "D9KuMg9FYt2evY1C8Ld9h9ZspjqeKLjiLEp5cjJXpump",
-    "name": "Effective Decelerationism",
-    "sol": 85.00535983399979,
-    "spaet": false,
-    "symbol": "e/dec",
-    "t": 1797376133.0752032
-   },
    {
     "mint": "8QW3wkCHrzsgMv8dsqq8DuXvbtf7H4RiBG4x85kUc2vP",
     "spaet": true,
@@ -1380,6 +1362,28 @@
     "spaet": false,
     "symbol": "GIVEMAS",
     "t": 1797379378.4325714
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E6RbmsJ364u4SJibz5P3pAE1xhEgs9xyhit3e1bJpump",
+    "name": "Zach Mcmanus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Zach",
+    "t": 1797379560.8357847
+   },
+   {
+    "dauer": 83.8465325832367,
+    "ersteller_verkauft": true,
+    "kaeufer": 563,
+    "mint": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+    "name": "Fair Start",
+    "sol": 85.37181183999968,
+    "spaet": false,
+    "symbol": "FAIR",
+    "t": 1797379691.7031631
    }
   ],
   "uebersicht": 1797377414.727551
