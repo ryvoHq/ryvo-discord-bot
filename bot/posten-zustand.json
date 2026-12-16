@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6093,
+ "laeufe": 6094,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -939,17 +939,6 @@
    1797423720.4256394
   ],
   "stunde": [
-   {
-    "dauer": 18.04555368423462,
-    "ersteller_verkauft": false,
-    "kaeufer": 188,
-    "mint": "2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump",
-    "name": "RIP Edgar",
-    "sol": 85.00535958099994,
-    "spaet": false,
-    "symbol": "Edgar",
-    "t": 1797420669.696647
-   },
    {
     "dauer": 2328.4397995471954,
     "ersteller_verkauft": true,
@@ -1121,6 +1110,22 @@
     "mint": "F7FJbJqb2GHm39N2Coo8M7r7vMNgahNwhvFp53QSpump",
     "spaet": true,
     "t": 1797423840.6078134
+   },
+   {
+    "mint": "467AZiuK9JWhKzHKodcwp3DDe9fT879PnvFWkAU3pump",
+    "spaet": true,
+    "t": 1797424173.7479107
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7zDh91WY8AL6JG6NQyEeTFAjJeMYSK84wYPb9yzipump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797424327.1262105
    }
   ],
   "uebersicht": 1797423120.1690738
