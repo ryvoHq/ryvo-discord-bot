@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6053,
+ "laeufe": 6054,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,47 +937,6 @@
    1797411812.9124455
   ],
   "stunde": [
-   {
-    "dauer": 107.60333299636841,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "9eSzD9oSWTARu3KZE5MKS7Byp31tSHmy6EhhNjqYpump",
-    "name": "MJ",
-    "sol": 0.45390332499999947,
-    "spaet": false,
-    "symbol": "$HEEHEE$",
-    "t": 1797409511.2385678
-   },
-   {
-    "mint": "7T8LuJXY29vPG3eTa1T9dym1rhAU6gLwH2AJzreDpump",
-    "spaet": true,
-    "t": 1797409629.6507518
-   },
-   {
-    "mint": "QuYKChuhfvaYhHFVagVLnmtBn18vmSQkHFRpAnmpump",
-    "spaet": true,
-    "t": 1797409692.967655
-   },
-   {
-    "mint": "7QSeJYaBvew5kae6mSbxujgN45L1bkm9coYBEh3Gpump",
-    "spaet": true,
-    "t": 1797409698.8077419
-   },
-   {
-    "mint": "4eoQH19JPa1DfPnm15VaBDdVBKYBRHz3mFypVCcqpump",
-    "spaet": true,
-    "t": 1797409702.4172785
-   },
-   {
-    "mint": "9pz7fbJKQqKTuKyTjTvQcEzFkAEV6eRLsmTNy4wdpump",
-    "spaet": true,
-    "t": 1797409706.2605348
-   },
-   {
-    "mint": "HP1nnTQ4c4ahNkkC92cfhwnMFn4RF972HXn9vM93pump",
-    "spaet": true,
-    "t": 1797409710.229435
-   },
    {
     "mint": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
     "spaet": true,
@@ -1264,6 +1223,17 @@
     "spaet": false,
     "symbol": "MADPAN",
     "t": 1797413049.34065
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3gHwnR8t5idk9aaMm9ieCV4Q1tukiqsZGRJo4hCopump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797413177.012319
    }
   ],
   "uebersicht": 1797411513.1872098
