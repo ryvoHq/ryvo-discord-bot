@@ -929,19 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6054,
+ "laeufe": 6055,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797411513.1872098,
-   1797411812.9124455
+   1797411812.9124455,
+   1797413663.7620966
   ],
   "stunde": [
-   {
-    "mint": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
-    "spaet": true,
-    "t": 1797409981.01327
-   },
    {
     "mint": "Evheb6eqdv9XjGKwUu492ScBXpJtGxc8RYephHJJpump",
     "spaet": true,
@@ -1234,6 +1230,28 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1797413177.012319
+   },
+   {
+    "dauer": 952.562084197998,
+    "ersteller_verkauft": true,
+    "kaeufer": 359,
+    "mint": "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump",
+    "name": "Calla",
+    "sol": 85.00536062100004,
+    "spaet": false,
+    "symbol": "CALLA",
+    "t": 1797413445.4172497
+   },
+   {
+    "dauer": 52.50439524650574,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "716YMCec8qdqEDf1s5wi3tCqTriwMh9d2nD1rBWnpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797413554.6319516
    }
   ],
   "uebersicht": 1797411513.1872098
