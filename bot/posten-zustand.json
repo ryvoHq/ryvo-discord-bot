@@ -918,48 +918,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5976,
+ "laeufe": 5977,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797388385.8108764,
    1797389885.8794057,
-   1797390185.5570757
+   1797390185.5570757,
+   1797392028.0624323
   ],
   "stunde": [
-   {
-    "dauer": 343.59165477752686,
-    "ersteller_verkauft": false,
-    "kaeufer": 491,
-    "mint": "4pHoYSbvb1VcFPVGgDh7H9ewe5gwhYLAeneo4qhMpump",
-    "name": "Capy",
-    "sol": 108.44173652699997,
-    "spaet": false,
-    "symbol": "Capy",
-    "t": 1797388283.1922119
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "bAzJtspwHF6eNAHePLPFacz78u7rXZE8mVpMFBYpump",
-    "name": "Strategic Oil American Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOAR",
-    "t": 1797388302.127797
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "hcrcu2FD29agK4M3CrvCdSC6PHPzyULdThbCZSVpump",
-    "name": "NBC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797388427.9072871
-   },
    {
     "mint": "7nhmgf8krv2UE5RjhmuVV8scqRBbQzAem5o4Hq7vpump",
     "spaet": true,
@@ -1252,6 +1219,55 @@
     "spaet": false,
     "symbol": "Glimmas",
     "t": 1797391537.1859362
+   },
+   {
+    "dauer": 267.16540122032166,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "522vCCR6CM7Q1XL1dghWty9RefwV2MAzZduYLUpfpump",
+    "name": "GOOP HEAD",
+    "sol": 0.08950571000000003,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1797391777.9904702
+   },
+   {
+    "dauer": 242.98726773262024,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "6DJ48PHgqeZ9QNPDzd9DpPutjPJyRWbnspDQceFTpump",
+    "name": "Impossible Challenge",
+    "sol": 0.936897678,
+    "spaet": false,
+    "symbol": "$IMPOSSIB",
+    "t": 1797391787.171803
+   },
+   {
+    "dauer": 419.48692297935486,
+    "ersteller_verkauft": true,
+    "kaeufer": 572,
+    "mint": "AdeQidEMtDYYtZVjvSD5PRHjHM3X3Wtw4q6dUkRqpump",
+    "name": "Noble",
+    "sol": 84.82844602899947,
+    "spaet": false,
+    "symbol": "Noble",
+    "t": 1797391875.851651
+   },
+   {
+    "mint": "4UTfdM7TpezQPNCz4QdiZioaRCy6TUDYeH4Ybqnfpump",
+    "spaet": true,
+    "t": 1797391904.4346106
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
+    "name": "MIMICOIN",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MIMI",
+    "t": 1797391940.0828414
    }
   ],
   "uebersicht": 1797389285.6873333
