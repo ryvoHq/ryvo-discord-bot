@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6020,
+ "laeufe": 6021,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,17 +926,6 @@
    1797402657.093938
   ],
   "stunde": [
-   {
-    "dauer": 840.9492180347443,
-    "ersteller_verkauft": true,
-    "kaeufer": 128,
-    "mint": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
-    "name": "GenLayer",
-    "sol": 85.00535960299999,
-    "spaet": false,
-    "symbol": "GEN",
-    "t": 1797400530.5263944
-   },
    {
     "mint": "4K8YaetzdFGvYfS6S2Krf5BeFezSrZi8zAj75J8s6vJr",
     "spaet": true,
@@ -1254,9 +1243,31 @@
     "mint": "CHaHb1HtUGo8C6rZFTfwbA8PT3J8QJauoTbDfk8JQWhH",
     "spaet": true,
     "t": 1797403733.0084927
+   },
+   {
+    "dauer": 867.3099069595337,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "36H2UxN46wfsHZx2dBmr1m83wE7YNf38Ur8ZsVxSpump",
+    "name": "john wick",
+    "sol": 0.09992609699999984,
+    "spaet": false,
+    "symbol": "john wick",
+    "t": 1797403999.1950278
+   },
+   {
+    "dauer": 128.4957733154297,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "5RrPA3837faZiJyazM7CHiGkGvpmim8hZs3vBGU7pump",
+    "name": "pepin",
+    "sol": 0.154514541,
+    "spaet": false,
+    "symbol": "pepin",
+    "t": 1797404026.1453178
    }
   ],
-  "uebersicht": 1797400557.8632245
+  "uebersicht": 1797404198.4734657
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
