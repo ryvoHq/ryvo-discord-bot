@@ -929,22 +929,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6046,
+ "laeufe": 6047,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797411513.1872098
+  ],
   "stunde": [
-   {
-    "dauer": 120.10093975067139,
-    "ersteller_verkauft": false,
-    "kaeufer": 155,
-    "mint": "HRKFQ6H7uSFU6KW69J1D31JY4iYEmN3MYcRNKNzhpump",
-    "name": "DeadManRolln",
-    "sol": 85.00535929200011,
-    "spaet": false,
-    "symbol": "DMR",
-    "t": 1797407765.8868692
-   },
    {
     "dauer": 217.22354912757874,
     "ersteller_verkauft": true,
@@ -1210,9 +1201,69 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1797411186.1698778
+   },
+   {
+    "dauer": 996.3615548610687,
+    "ersteller_verkauft": false,
+    "kaeufer": 590,
+    "mint": "3bXY7HxDyr9UQdSFD48gJB1AnnQEXcuE7FzFyxStpump",
+    "name": "Achi's Hat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Hat",
+    "t": 1797411235.11572
+   },
+   {
+    "mint": "4iiFDCoQ19Ajxmy8Xx76MDhpkgXozCS4UXQTcMGcpump",
+    "spaet": true,
+    "t": 1797411266.454355
+   },
+   {
+    "dauer": 795.4984357357025,
+    "ersteller_verkauft": true,
+    "kaeufer": 157,
+    "mint": "4uTE8WRWq5r8LMxCAV6r8RfDEfpHVRwYy9DeXvvZRc8q",
+    "name": "Tesla Super Intelligence",
+    "sol": 85.01908057400011,
+    "spaet": false,
+    "symbol": "TESLA SI",
+    "t": 1797411366.9573524
+   },
+   {
+    "dauer": 172.6029577255249,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "HHw1Sb57KYvTapErDqX8RYoc6Q6CX7AsDRKT8rnppump",
+    "name": "MAD PANDA",
+    "sol": 0.19363026600000008,
+    "spaet": false,
+    "symbol": "MADPAN",
+    "t": 1797411453.5169094
+   },
+   {
+    "dauer": 256.07335591316223,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "BFnc82aQgxu18Lo7r1m4NGHkkXwoGcH17FggnSUBpump",
+    "name": "Ratoshi",
+    "sol": 0.026987212999999594,
+    "spaet": false,
+    "symbol": "$RAT",
+    "t": 1797411496.15718
+   },
+   {
+    "dauer": 222.09046125411987,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "JDKLnxAHLG92hVPKpHaGfHoVUqy1PE4PV3uLqe9epump",
+    "name": "BRAINROT COIN",
+    "sol": 0.08905653300000002,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1797411497.9547944
    }
   ],
-  "uebersicht": 1797407843.31051
+  "uebersicht": 1797411513.1872098
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
