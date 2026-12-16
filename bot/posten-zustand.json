@@ -918,35 +918,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6002,
+ "laeufe": 6003,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797395967.8703501
   ],
   "stunde": [
-   {
-    "dauer": 77.51865243911743,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "AMWmPoXUueb3CfS6mZPB5auoEhvy6pALfhS4rMnXpump",
-    "name": "OTTERPRENEUR",
-    "sol": 3.595848472999999,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797395568.3935068
-   },
-   {
-    "dauer": 199.05260968208313,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "CkczkF2UwzbQomA2McFNBDjj4gxZSPq84W3Gu7rfnWH1",
-    "name": "Frosty Otter",
-    "sol": 0.08298201100000023,
-    "spaet": false,
-    "symbol": "FROSTYOT",
-    "t": 1797395663.6313481
-   },
    {
     "dauer": 1695.2634136676788,
     "ersteller_verkauft": false,
@@ -1130,6 +1108,11 @@
     "spaet": false,
     "symbol": "GEN",
     "t": 1797398971.8640468
+   },
+   {
+    "mint": "9vFLquGhkQtj6G2g8W5fRCsJ4JjBfBqahFnQK1nPU3dN",
+    "spaet": true,
+    "t": 1797399301.8308716
    }
   ],
   "uebersicht": 1797396568.2475913
