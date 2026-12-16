@@ -929,16 +929,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6129,
+ "laeufe": 6130,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797434493.120403
+  ],
   "stunde": [
-   {
-    "mint": "HB4ivQW8sRnqJcz1nK2fmfuScEvK4Upg8P3nXni6pump",
-    "spaet": true,
-    "t": 1797430648.912245
-   },
    {
     "mint": "EoWeFqKACvHix7UyBxC3uSCRQ7UeyKSGbcAEcZDDKRsc",
     "spaet": true,
@@ -1203,6 +1200,39 @@
     "spaet": false,
     "symbol": "ATX",
     "t": 1797434178.5263152
+   },
+   {
+    "dauer": 406.6826694011688,
+    "ersteller_verkauft": true,
+    "kaeufer": 617,
+    "mint": "CDaDYKJE3F9PDqV9waj4CyW3zWmR8Gt2TFKuuGsJpump",
+    "name": "Quantum Cat",
+    "sol": 85.00536027200015,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1797434213.7428007
+   },
+   {
+    "dauer": 42.0452823638916,
+    "ersteller_verkauft": false,
+    "kaeufer": 50,
+    "mint": "7av644SPgadn1gVYtUW8zHfym9dLedwNt7TQ4Xqnpump",
+    "name": "Kim Mani",
+    "sol": 85.005359127,
+    "spaet": false,
+    "symbol": "KimMani",
+    "t": 1797434319.5562289
+   },
+   {
+    "dauer": 385.90664315223694,
+    "ersteller_verkauft": false,
+    "kaeufer": 60,
+    "mint": "DLGVPCoH23fnnVzVJ3K31ew11CqMgoGo4Q9ekEdJpump",
+    "name": "SpaceX Christmas",
+    "sol": 85.00535917899998,
+    "spaet": false,
+    "symbol": "SPACEX GIFT",
+    "t": 1797434345.3553252
    }
   ],
   "uebersicht": 1797431111.1373458
