@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6019,
+ "laeufe": 6020,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,17 +926,6 @@
    1797402657.093938
   ],
   "stunde": [
-   {
-    "dauer": 125.06187725067139,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "AqdVmdXtU5wAWY4NND9dgAJ1mXGx8gdvB6PqPgkXpump",
-    "name": "attention",
-    "sol": 0.44497708700000027,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1797400236.0115054
-   },
    {
     "dauer": 840.9492180347443,
     "ersteller_verkauft": true,
@@ -1260,6 +1249,11 @@
     "mint": "6byiVpDDgnBek759Cfvg6AY5a8nMqV3cSxt78ssLpump",
     "spaet": true,
     "t": 1797403441.2964334
+   },
+   {
+    "mint": "CHaHb1HtUGo8C6rZFTfwbA8PT3J8QJauoTbDfk8JQWhH",
+    "spaet": true,
+    "t": 1797403733.0084927
    }
   ],
   "uebersicht": 1797400557.8632245
