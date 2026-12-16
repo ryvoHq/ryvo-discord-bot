@@ -914,7 +914,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5931,
+ "laeufe": 5932,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,28 +924,6 @@
    1797378014.579851
   ],
   "stunde": [
-   {
-    "dauer": 53.24231839179993,
-    "ersteller_verkauft": true,
-    "kaeufer": 277,
-    "mint": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
-    "name": "SpaceDrop",
-    "sol": 85.00535949199993,
-    "spaet": false,
-    "symbol": "SpaceDrop",
-    "t": 1797375661.5523431
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
-    "name": "Chinese Intelligence Asset",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CIA",
-    "t": 1797375710.5417519
-   },
    {
     "dauer": 410.77387380599976,
     "ersteller_verkauft": true,
@@ -1375,6 +1353,33 @@
     "spaet": false,
     "symbol": "G20",
     "t": 1797379058.736425
+   },
+   {
+    "mint": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+    "spaet": true,
+    "t": 1797379289.0593956
+   },
+   {
+    "dauer": 904.8309183120728,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "Cekjh5wB6MDb2NhfArvhcJSDySF5yhdtmFGM5xcLpump",
+    "name": "WEED",
+    "sol": 0.5074731940000001,
+    "spaet": false,
+    "symbol": "W33D",
+    "t": 1797379351.292184
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8a6EspCxKVT2Gt73bLDY9f9zf2aT97aNr9k6wEiPpump",
+    "name": "Givemas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GIVEMAS",
+    "t": 1797379378.4325714
    }
   ],
   "uebersicht": 1797377414.727551
