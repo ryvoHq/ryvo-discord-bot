@@ -929,13 +929,14 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6056,
+ "laeufe": 6057,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797411513.1872098,
    1797411812.9124455,
-   1797413663.7620966
+   1797413663.7620966,
+   1797414263.661921
   ],
   "stunde": [
    {
@@ -1219,6 +1220,28 @@
     "mint": "6LQtvTfaA3nkVFgJbvxvHV7zMEsJFVPgK1eeWMCwpump",
     "spaet": true,
     "t": 1797413789.8570695
+   },
+   {
+    "dauer": 745.4794516563416,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "6Y5Upm4QGWzuYiKadxwBxYzmdkCTH9sBxdjLppr2pump",
+    "name": "HIKARI FOX",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HFOX",
+    "t": 1797414199.1872346
+   },
+   {
+    "dauer": 619.1054191589355,
+    "ersteller_verkauft": false,
+    "kaeufer": 373,
+    "mint": "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump",
+    "name": "solbench_",
+    "sol": 85.00536021899963,
+    "spaet": false,
+    "symbol": "bench",
+    "t": 1797414243.5255096
    }
   ],
   "uebersicht": 1797411513.1872098
