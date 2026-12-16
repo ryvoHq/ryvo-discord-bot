@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6150,
+ "laeufe": 6151,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,33 +937,6 @@
    1797439350.4663022
   ],
   "stunde": [
-   {
-    "dauer": 146.55198979377747,
-    "ersteller_verkauft": false,
-    "kaeufer": 131,
-    "mint": "A2oVtq8opSsdp7rJnUP8u3kqXYw2qe3bd1EsJWXTpump",
-    "name": "TwoStrangers",
-    "sol": 86.56382249300006,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797437632.5234826
-   },
-   {
-    "mint": "CFJe7X12RY4XfMd41zUzdecTuKipi79txfyuQMXopump",
-    "spaet": true,
-    "t": 1797437686.0562105
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AJzvT66mo3bEGNhesVuJn1BnHDEonHDKcXQkw5ZRpump",
-    "name": "Eve Singularity",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EVE",
-    "t": 1797437845.1891274
-   },
    {
     "dauer": 1127.318903684616,
     "ersteller_verkauft": false,
@@ -1100,6 +1073,27 @@
     "spaet": false,
     "symbol": "XSWAP",
     "t": 1797441164.2318861
+   },
+   {
+    "dauer": 72.50758457183838,
+    "ersteller_verkauft": true,
+    "kaeufer": 539,
+    "mint": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+    "name": "poichonk",
+    "sol": 63.364037956000004,
+    "spaet": false,
+    "symbol": "POICHONK",
+    "t": 1797441207.4389582
+   },
+   {
+    "mint": "GFk5i43U35VZL13bii7onSSb9g6aeV9yTNt8M3jqpump",
+    "spaet": true,
+    "t": 1797441384.9930103
+   },
+   {
+    "mint": "C1YXEw9k2NBmYVUxAg61CBkEL4dKvswfCAEX2DGMenuw",
+    "spaet": true,
+    "t": 1797441406.100024
    }
   ],
   "uebersicht": 1797438451.4018135
