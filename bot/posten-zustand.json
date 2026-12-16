@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6062,
+ "laeufe": 6063,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,38 +937,6 @@
    1797414263.661921
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7qRvD4tCN9e4rRD83HGvBCTzTnyfcmjukeZqwQypump",
-    "name": "National Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797411965.8864157
-   },
-   {
-    "mint": "B91WQYfZwFgL5HQBPgmAT1CLR99i5jTAvX9aLGMQpump",
-    "spaet": true,
-    "t": 1797412034.027567
-   },
-   {
-    "dauer": 154.8892478942871,
-    "ersteller_verkauft": true,
-    "kaeufer": 129,
-    "mint": "HJgkj9Lp8qYZHDa1AprKiV7gkBy2L7ZiYCtwaGd8pump",
-    "name": "MIMICOIN",
-    "sol": 85.00535933699996,
-    "spaet": false,
-    "symbol": "MIMI",
-    "t": 1797412071.1069148
-   },
-   {
-    "mint": "4sg7T9spuJ3UqfbyftNvWMRoxsBhjAGZL1xuGWkXd81H",
-    "spaet": true,
-    "t": 1797412150.7459092
-   },
    {
     "dauer": 298.4871425628662,
     "ersteller_verkauft": true,
@@ -1168,9 +1136,31 @@
     "spaet": false,
     "symbol": "DICE",
     "t": 1797415441.8901412
+   },
+   {
+    "dauer": 361.7295386791229,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "G8UAAiR2W3Fd7jrLVkB3p3W36RWdudNguFndP2wtWyzK",
+    "name": "Wild Frog",
+    "sol": 0.041902606000000404,
+    "spaet": false,
+    "symbol": "FROG",
+    "t": 1797415615.6747594
+   },
+   {
+    "dauer": 111.22122359275818,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "8TZ6TwZ17LBHDR7t3T4QvH3PWWeQnR9a2174LaeqWPFT",
+    "name": "Guy",
+    "sol": 0.291334155,
+    "spaet": false,
+    "symbol": "GUY",
+    "t": 1797415774.271763
    }
   ],
-  "uebersicht": 1797411513.1872098
+  "uebersicht": 1797415827.3798664
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
