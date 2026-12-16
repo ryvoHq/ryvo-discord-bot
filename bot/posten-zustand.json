@@ -929,35 +929,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6152,
+ "laeufe": 6153,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797439350.4663022
   ],
   "stunde": [
-   {
-    "dauer": 145.96618008613586,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "9MduHw1FcDoBwNxHBiVepLmosedM6cHSLJSXsuPocaY9",
-    "name": "Golden Sloth",
-    "sol": 0.2430171940000001,
-    "spaet": false,
-    "symbol": "SLOTH",
-    "t": 1797438276.4467385
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
-    "name": "Eve Singularity",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "EVE",
-    "t": 1797438364.5098238
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1092,9 +1070,42 @@
     "spaet": false,
     "symbol": "JUMP",
     "t": 1797441734.3430688
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797441835.040191
+   },
+   {
+    "dauer": 138.94535040855408,
+    "ersteller_verkauft": true,
+    "kaeufer": 106,
+    "mint": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+    "name": "GPT Astra 6.3",
+    "sol": 90.107887407,
+    "spaet": false,
+    "symbol": "ASSTRA",
+    "t": 1797441923.460336
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HJSAtWVxrLCS9Swcsm5hokwgXmStKi9qZVtuMXSpump",
+    "name": "Open Intelligence Foundation",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "OIF",
+    "t": 1797442017.8806725
    }
   ],
-  "uebersicht": 1797438451.4018135
+  "uebersicht": 1797442092.0272894
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
