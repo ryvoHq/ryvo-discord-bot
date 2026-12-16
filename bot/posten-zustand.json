@@ -929,29 +929,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6120,
+ "laeufe": 6121,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797429239.3558445
   ],
   "stunde": [
-   {
-    "mint": "7YssJhi3h12pB4yQDN9o41R4SwE8fW3nkYdqzjNtpump",
-    "spaet": true,
-    "t": 1797428129.1191578
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GFsVmFSHH46pmSVYjMgy2qYyxpUPWgz2UECeKhdMpump",
-    "name": "USQR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797428236.6168313
-   },
    {
     "dauer": 324.7585620880127,
     "ersteller_verkauft": false,
@@ -1200,6 +1184,22 @@
     "spaet": false,
     "symbol": "print",
     "t": 1797431509.6848924
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dYDrBTkDjZAACKwJxsa2KAXUwhdhqfAwtgejqu4pump",
+    "name": "Novaris Pay",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOVA",
+    "t": 1797431794.336887
+   },
+   {
+    "mint": "2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK",
+    "spaet": true,
+    "t": 1797431972.0640733
    }
   ],
   "uebersicht": 1797431111.1373458
