@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6049,
+ "laeufe": 6050,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,16 +937,6 @@
    1797411812.9124455
   ],
   "stunde": [
-   {
-    "mint": "2SXrQ4Y57Gzk1CwXaZQJt8W2GPUWgR5iZrik93QVpump",
-    "spaet": true,
-    "t": 1797408324.8350227
-   },
-   {
-    "mint": "488evwrWNMk7qDr97rmZnPeWLqypcjEMQX1QKTwUpump",
-    "spaet": true,
-    "t": 1797408538.9817455
-   },
    {
     "dauer": 31.69953155517578,
     "ersteller_verkauft": false,
@@ -1262,6 +1252,38 @@
     "spaet": false,
     "symbol": "CALLA",
     "t": 1797411731.0281687
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7qRvD4tCN9e4rRD83HGvBCTzTnyfcmjukeZqwQypump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797411965.8864157
+   },
+   {
+    "mint": "B91WQYfZwFgL5HQBPgmAT1CLR99i5jTAvX9aLGMQpump",
+    "spaet": true,
+    "t": 1797412034.027567
+   },
+   {
+    "dauer": 154.8892478942871,
+    "ersteller_verkauft": true,
+    "kaeufer": 129,
+    "mint": "HJgkj9Lp8qYZHDa1AprKiV7gkBy2L7ZiYCtwaGd8pump",
+    "name": "MIMICOIN",
+    "sol": 85.00535933699996,
+    "spaet": false,
+    "symbol": "MIMI",
+    "t": 1797412071.1069148
+   },
+   {
+    "mint": "4sg7T9spuJ3UqfbyftNvWMRoxsBhjAGZL1xuGWkXd81H",
+    "spaet": true,
+    "t": 1797412150.7459092
    }
   ],
   "uebersicht": 1797411513.1872098
