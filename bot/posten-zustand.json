@@ -918,25 +918,16 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5963,
+ "laeufe": 5964,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797385342.8187017,
    1797386242.8824875,
-   1797386242.8824875
+   1797386242.8824875,
+   1797388385.8108764
   ],
   "stunde": [
-   {
-    "mint": "71Pwm1p7Tkj6APvMaBjzXn4KvW1CiPu2bgyxprdCpump",
-    "spaet": true,
-    "t": 1797384488.2293937
-   },
-   {
-    "mint": "DM8SdoQMPe3rkuJgBR6vWiqwvvCWxDjR7VAhbDrGmyJu",
-    "spaet": true,
-    "t": 1797384551.6795025
-   },
    {
     "dauer": 42.45313048362732,
     "ersteller_verkauft": false,
@@ -1295,6 +1286,28 @@
     "spaet": false,
     "symbol": "GETPAID",
     "t": 1797388067.0354443
+   },
+   {
+    "dauer": 343.59165477752686,
+    "ersteller_verkauft": false,
+    "kaeufer": 491,
+    "mint": "4pHoYSbvb1VcFPVGgDh7H9ewe5gwhYLAeneo4qhMpump",
+    "name": "Capy",
+    "sol": 108.44173652699997,
+    "spaet": false,
+    "symbol": "Capy",
+    "t": 1797388283.1922119
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "bAzJtspwHF6eNAHePLPFacz78u7rXZE8mVpMFBYpump",
+    "name": "Strategic Oil American Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOAR",
+    "t": 1797388302.127797
    }
   ],
   "uebersicht": 1797385643.5756257
