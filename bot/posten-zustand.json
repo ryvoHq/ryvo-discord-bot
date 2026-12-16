@@ -929,33 +929,11 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6075,
+ "laeufe": 6076,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 361.7295386791229,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "G8UAAiR2W3Fd7jrLVkB3p3W36RWdudNguFndP2wtWyzK",
-    "name": "Wild Frog",
-    "sol": 0.041902606000000404,
-    "spaet": false,
-    "symbol": "FROG",
-    "t": 1797415615.6747594
-   },
-   {
-    "dauer": 111.22122359275818,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "8TZ6TwZ17LBHDR7t3T4QvH3PWWeQnR9a2174LaeqWPFT",
-    "name": "Guy",
-    "sol": 0.291334155,
-    "spaet": false,
-    "symbol": "GUY",
-    "t": 1797415774.271763
-   },
    {
     "dauer": 140.50659584999084,
     "ersteller_verkauft": true,
@@ -1242,9 +1220,30 @@
     "spaet": false,
     "symbol": "HATER",
     "t": 1797419078.4600008
+   },
+   {
+    "mint": "9F1ifo6BYh5uXkpgf39GoCzeJtPoFAvnsVbGrhL5pump",
+    "spaet": true,
+    "t": 1797419283.7852426
+   },
+   {
+    "dauer": 83.03182220458984,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "9wTf9Z6aLZbX1n4coKX2YpL9UspbzVzJEVSFZKTLpump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 5.341699791000001,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1797419311.5839467
+   },
+   {
+    "mint": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+    "spaet": true,
+    "t": 1797419399.3451407
    }
   ],
-  "uebersicht": 1797415827.3798664
+  "uebersicht": 1797419469.2786589
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
