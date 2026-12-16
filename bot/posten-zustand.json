@@ -929,47 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6146,
+ "laeufe": 6147,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797436293.0633361,
-   1797438151.549089
+   1797438151.549089,
+   1797439350.4663022
   ],
   "stunde": [
-   {
-    "dauer": 187.17793321609497,
-    "ersteller_verkauft": true,
-    "kaeufer": 63,
-    "mint": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535918799996,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797435455.6751845
-   },
-   {
-    "dauer": 144.82124257087708,
-    "ersteller_verkauft": true,
-    "kaeufer": 629,
-    "mint": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
-    "name": "Don't Tread On Me",
-    "sol": 84.175536101,
-    "spaet": false,
-    "symbol": "PUP",
-    "t": 1797435609.1281796
-   },
-   {
-    "dauer": 63.606078147888184,
-    "ersteller_verkauft": false,
-    "kaeufer": 416,
-    "mint": "BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx",
-    "name": "Shibacoin",
-    "sol": 85.25131318100021,
-    "spaet": false,
-    "symbol": "SHIBA",
-    "t": 1797435700.0844152
-   },
    {
     "mint": "4cVHGR6mrj2FQqBETNy3SbpzsWFG1hGiDSzdW96Upump",
     "spaet": true,
@@ -1223,6 +1191,50 @@
     "mint": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
     "spaet": true,
     "t": 1797438708.66786
+   },
+   {
+    "dauer": 60.52096652984619,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "Fu1yyyt5BV9Ji9q3WDv7qqT2Y1faK1aENQR2Dzvjd6Wc",
+    "name": "RiskOnPod",
+    "sol": 85.005359059,
+    "spaet": false,
+    "symbol": "RiskOn",
+    "t": 1797439076.961718
+   },
+   {
+    "dauer": 1397.929531097412,
+    "ersteller_verkauft": true,
+    "kaeufer": 369,
+    "mint": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+    "name": "RiskOnPod",
+    "sol": 104.43255853399991,
+    "spaet": false,
+    "symbol": "RiskOn",
+    "t": 1797439117.324679
+   },
+   {
+    "dauer": 140.26489329338074,
+    "ersteller_verkauft": true,
+    "kaeufer": 143,
+    "mint": "DR7DZExeFU4HQZS3f1NRs1wx9WcR1TQSejGuER3fpump",
+    "name": "TwoStrangers",
+    "sol": 84.97635927399999,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1797439207.714607
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump",
+    "name": "RiskOnPod",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "RiskOn",
+    "t": 1797439332.4458737
    }
   ],
   "uebersicht": 1797438451.4018135
