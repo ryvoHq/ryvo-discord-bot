@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5957,
+ "laeufe": 5958,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -928,39 +928,6 @@
    1797386242.8824875
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "x1pBusMefASt4igRqAjFwnT4hqq75tiS2SQeNnBpump",
-    "name": "looksmax.org",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "LOOKSMAX",
-    "t": 1797383152.343956
-   },
-   {
-    "dauer": 117.14932346343994,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "GKMFLqtrBY9XfMsx4i7P3VqTKo6wHza2D8EVrkdBpump",
-    "name": "Feral Specter",
-    "sol": 1.3242019659999993,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1797383214.200594
-   },
-   {
-    "dauer": 93.20884132385254,
-    "ersteller_verkauft": true,
-    "kaeufer": 372,
-    "mint": "EBrZwiuXtEGtp4upbVf1fMjku3sk7WPAg6TASs1Cpump",
-    "name": "Math Market Maker",
-    "sol": 85.47688580800009,
-    "spaet": false,
-    "symbol": "MMM",
-    "t": 1797383225.7501209
-   },
    {
     "dauer": 168.87692666053772,
     "ersteller_verkauft": true,
@@ -1281,6 +1248,61 @@
     "mint": "dVMCGeiBjm1gf3MG7YXYyWWZk2iPT2rr7qb5Vtapump",
     "spaet": true,
     "t": 1797386374.6430209
+   },
+   {
+    "dauer": 513.3669323921204,
+    "ersteller_verkauft": true,
+    "kaeufer": 80,
+    "mint": "HXaNFkBas1X6CSW7kWW3gQa5Ds3zEF6yExZP6YjdxA2i",
+    "name": "Cancel Netflix",
+    "sol": 85.00535921300012,
+    "spaet": false,
+    "symbol": "Netflix",
+    "t": 1797386593.021289
+   },
+   {
+    "dauer": 593.2743704319,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "G74tCWtNzqDke2vR6uNRHdm8Xc72Tci7ScgnRpYHybek",
+    "name": "Mercury Dog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MERCURYDOG",
+    "t": 1797386647.6837504
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "H4QGuhk9XFm4b8dJPVRbdEpuGeJMUjPyd4ytjzqpump",
+    "name": "WCSR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WCSR",
+    "t": 1797386695.352982
+   },
+   {
+    "dauer": 338.8608591556549,
+    "ersteller_verkauft": false,
+    "kaeufer": 366,
+    "mint": "52QJXsfHT8jjdZMjX3Sgz4BV5ZnBztSb7VYVqgSJpump",
+    "name": "skydive",
+    "sol": 84.91661878399984,
+    "spaet": false,
+    "symbol": "skydive",
+    "t": 1797386766.6904907
+   },
+   {
+    "dauer": 825.992208480835,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "GcFjv1j5iXDBUDqZHRdueLKH1ogBq3ubK68nh5gfpump",
+    "name": "wind",
+    "sol": 0.4430905539999999,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797386814.4431455
    }
   ],
   "uebersicht": 1797385643.5756257
