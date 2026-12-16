@@ -918,34 +918,14 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6014,
+ "laeufe": 6015,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797400861.1577334
+   1797400861.1577334,
+   1797402657.093938
   ],
   "stunde": [
-   {
-    "mint": "GAREPaSZwR2YXWVoEqveJVo6LfkkcxivwXdx1VeYpump",
-    "spaet": true,
-    "t": 1797398782.1516507
-   },
-   {
-    "mint": "7JmUG1WABQT4RZNnpD6Y4HjmGxa5xopqwijmHowypump",
-    "spaet": true,
-    "t": 1797398930.0598013
-   },
-   {
-    "dauer": 15.823933362960815,
-    "ersteller_verkauft": false,
-    "kaeufer": 42,
-    "mint": "ANvzhb8PboUi52kes6jwyHZtow1oM8m4EqRpQq4Npump",
-    "name": "GenLayer",
-    "sol": 85.0053591,
-    "spaet": false,
-    "symbol": "GEN",
-    "t": 1797398971.8640468
-   },
    {
     "mint": "9vFLquGhkQtj6G2g8W5fRCsJ4JjBfBqahFnQK1nPU3dN",
     "spaet": true,
@@ -1209,6 +1189,50 @@
     "spaet": false,
     "symbol": "gambul",
     "t": 1797402338.5362027
+   },
+   {
+    "dauer": 856.9331533908844,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "AYoJr1z7VBcj7TmgS9A4rqyoDYAXFfCk8nLB5THTpump",
+    "name": "blu moon",
+    "sol": 0.14986024499999995,
+    "spaet": false,
+    "symbol": "moon",
+    "t": 1797402445.586339
+   },
+   {
+    "dauer": 137.30450081825256,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "7sEyhbuKfMBUFikX3QTPFnY7tEtq5FA6CSNGJcaLpump",
+    "name": "Loneliness",
+    "sol": 0.3418486969999998,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1797402567.8826296
+   },
+   {
+    "dauer": 219.38673615455627,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "FQtMvmnzq4aKWFYSpVikaF9TyWcaA5j8KdgEwwPTpump",
+    "name": "gambul",
+    "sol": 0.18652696699999977,
+    "spaet": false,
+    "symbol": "gambul",
+    "t": 1797402579.903393
+   },
+   {
+    "dauer": 1960.8063831329346,
+    "ersteller_verkauft": true,
+    "kaeufer": 570,
+    "mint": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+    "name": "Ava AGI",
+    "sol": 84.97798416499997,
+    "spaet": false,
+    "symbol": "AVA",
+    "t": 1797402644.549813
    }
   ],
   "uebersicht": 1797400557.8632245
