@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-15",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-15",
+ "chart_tag": "2026-12-16",
  "ebenen_krypto": "2026-12-16",
  "ebenen_trad": "2026-12-15",
  "ezb_tag": "2026-12-15",
@@ -909,7 +909,7 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-15",
- "krypto_tag": "2026-12-15",
+ "krypto_tag": "2026-12-16",
  "lab_log_tag": "2026-12-15",
  "lab_scan": "2026-12-16",
  "lab_tageslog": [
@@ -918,35 +918,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6021,
+ "laeufe": 6022,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797400861.1577334,
    1797402657.093938
   ],
   "stunde": [
-   {
-    "mint": "4K8YaetzdFGvYfS6S2Krf5BeFezSrZi8zAj75J8s6vJr",
-    "spaet": true,
-    "t": 1797400718.6482298
-   },
-   {
-    "dauer": 471.95265436172485,
-    "ersteller_verkauft": true,
-    "kaeufer": 472,
-    "mint": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
-    "name": "Tree Toppurr",
-    "sol": 83.86927500200017,
-    "spaet": false,
-    "symbol": "TOPPURR",
-    "t": 1797400780.2123437
-   },
-   {
-    "mint": "BDX5YDijEMsanuoFnq6CPHApGThN9E5Dv4X71GPZpump",
-    "spaet": true,
-    "t": 1797400816.2488704
-   },
    {
     "mint": "EFjYyVNBFB2P75y88qHC4nWS69Ls86h2fJN7Lr8R8FL",
     "spaet": true,
@@ -1265,6 +1243,28 @@
     "spaet": false,
     "symbol": "pepin",
     "t": 1797404026.1453178
+   },
+   {
+    "dauer": 229.19618010520935,
+    "ersteller_verkauft": false,
+    "kaeufer": 166,
+    "mint": "5xqLidkR1P6xoP8KyocUnkNgxMMkir2z2DhETry6pump",
+    "name": "ordynals",
+    "sol": 85.00535936999994,
+    "spaet": false,
+    "symbol": "ORDYNALS",
+    "t": 1797404286.7949455
+   },
+   {
+    "dauer": 140.60853481292725,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "5DCGpqfG7V7mYr11qwNtMPDFjXonRqzAE2Knq8aBpump",
+    "name": "BTC2 HiPER",
+    "sol": 0.40353509499999984,
+    "spaet": false,
+    "symbol": "$HIPER",
+    "t": 1797404303.3885436
    }
   ],
   "uebersicht": 1797404198.4734657
