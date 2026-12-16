@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5964,
+ "laeufe": 5965,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -928,28 +928,6 @@
    1797388385.8108764
   ],
   "stunde": [
-   {
-    "dauer": 42.45313048362732,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "8xpzPKXLjfkADkq5LuRSaJz8Pf4XemNyeMbmcckwpump",
-    "name": "MoonGoat",
-    "sol": 2.971529869,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1797384957.6203325
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dg1mLuJxBsanpp1BpuCFeXgpv1SHkTBJeSqHJMapump",
-    "name": "National Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797385007.5641723
-   },
    {
     "dauer": 195.62491369247437,
     "ersteller_verkauft": false,
@@ -1308,6 +1286,27 @@
     "spaet": false,
     "symbol": "SOAR",
     "t": 1797388302.127797
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "hcrcu2FD29agK4M3CrvCdSC6PHPzyULdThbCZSVpump",
+    "name": "NBC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1797388427.9072871
+   },
+   {
+    "mint": "7nhmgf8krv2UE5RjhmuVV8scqRBbQzAem5o4Hq7vpump",
+    "spaet": true,
+    "t": 1797388441.6689463
+   },
+   {
+    "mint": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
+    "spaet": true,
+    "t": 1797388627.7716136
    }
   ],
   "uebersicht": 1797385643.5756257
