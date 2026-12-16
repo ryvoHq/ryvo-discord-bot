@@ -929,25 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6154,
+ "laeufe": 6155,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797439350.4663022,
-   1797442391.8620877
+   1797442391.8620877,
+   1797442692.3422656
   ],
   "stunde": [
-   {
-    "dauer": 60.52096652984619,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "Fu1yyyt5BV9Ji9q3WDv7qqT2Y1faK1aENQR2Dzvjd6Wc",
-    "name": "RiskOnPod",
-    "sol": 85.005359059,
-    "spaet": false,
-    "symbol": "RiskOn",
-    "t": 1797439076.961718
-   },
    {
     "dauer": 1397.929531097412,
     "ersteller_verkauft": true,
@@ -1093,6 +1083,28 @@
     "mint": "2EosW4Sm2f687tnQGE5E4iHY1mQGhTkc3huGyfftpump",
     "spaet": true,
     "t": 1797442338.6844718
+   },
+   {
+    "dauer": 94.55594563484192,
+    "ersteller_verkauft": true,
+    "kaeufer": 304,
+    "mint": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+    "name": "Super Bowl Coin",
+    "sol": 84.97808151400004,
+    "spaet": false,
+    "symbol": "SBC",
+    "t": 1797442489.8087294
+   },
+   {
+    "dauer": 325.8414235115051,
+    "ersteller_verkauft": false,
+    "kaeufer": 379,
+    "mint": "5sSpGNa534QNC7h6Tteko5uHw5EsbFmgbAamKva1pump",
+    "name": "lite",
+    "sol": 72.82966974199985,
+    "spaet": false,
+    "symbol": "lite",
+    "t": 1797442664.1661565
    }
   ],
   "uebersicht": 1797442092.0272894
