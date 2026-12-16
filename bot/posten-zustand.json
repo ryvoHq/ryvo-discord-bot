@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5994,
+ "laeufe": 5995,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -927,39 +927,6 @@
    1797395967.8703501
   ],
   "stunde": [
-   {
-    "dauer": 55.35107612609863,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "4hvnWiLM1EnXRM6BkLajFLbA8cBcK4XiNovrjVkgpump",
-    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
-    "sol": 1.5085179979999999,
-    "spaet": false,
-    "symbol": "FOMOCAT",
-    "t": 1797393219.5417242
-   },
-   {
-    "dauer": 106.94538068771362,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "BiPsqh566fF2etYmShbDYoNxJPUGcXbGEEnRLh59pump",
-    "name": "MJ",
-    "sol": 0.49506843199999984,
-    "spaet": false,
-    "symbol": "$HEEHEE$",
-    "t": 1797393285.0562
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
-    "name": "Neuralink Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NEURALINK",
-    "t": 1797393303.4015768
-   },
    {
     "dauer": 48.71584916114807,
     "ersteller_verkauft": true,
@@ -1247,6 +1214,11 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797396556.4730837
+   },
+   {
+    "mint": "2crumgB2j57YUCceuTyvz9vhAK5QEUX2TpmfmPEwpump",
+    "spaet": true,
+    "t": 1797396708.131535
    }
   ],
   "uebersicht": 1797396568.2475913
