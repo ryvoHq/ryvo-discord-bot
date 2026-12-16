@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-16",
  "ebenen_krypto": "2026-12-16",
- "ebenen_trad": "2026-12-15",
+ "ebenen_trad": "2026-12-16",
  "ezb_tag": "2026-12-15",
  "gesehen": [
   "https://www.hindustantimes.com/business/your-money-managing-cashflows-when-inflation-hits-101797405041876.html",
@@ -929,45 +929,14 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6086,
+ "laeufe": 6087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797420969.3136456
+   1797420969.3136456,
+   1797422525.628356
   ],
   "stunde": [
-   {
-    "mint": "AcgHcgMMmtg7UNtAxgn29oamVP4De4eZqw4aYjv3pump",
-    "spaet": true,
-    "t": 1797418621.2622695
-   },
-   {
-    "dauer": 137.6943883895874,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "H5JfhXc5sACZ2nhXjGVBNKQcyBGbGEqHkL4WwH2ppump",
-    "name": "Dog Think",
-    "sol": 4.030196626000002,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1797418714.8527234
-   },
-   {
-    "mint": "F9B7DRzUjCvq6xZsaRWeGh81JhsXoUYsVGGRbLcKD7oa",
-    "spaet": true,
-    "t": 1797418757.9697623
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "a5vMdsV1fnViUw2oFfvjriNftJRwLSY7BXNe95Mpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797418793.708308
-   },
    {
     "dauer": 240.1585247516632,
     "ersteller_verkauft": true,
@@ -1128,6 +1097,44 @@
     "mint": "BiAy3BsHmAXAEbpEj2pjjZFmQUkfyUPyiqAZnUHdpump",
     "spaet": true,
     "t": 1797421776.7933562
+   },
+   {
+    "dauer": 292.4493479728699,
+    "ersteller_verkauft": true,
+    "kaeufer": 421,
+    "mint": "Cdugw8UwP3xkUPGjd4kHJUKQsmBtqp4pHR3ERjTUpump",
+    "name": "星星",
+    "sol": 85.00536064699988,
+    "spaet": false,
+    "symbol": "Xingxing",
+    "t": 1797422237.5121715
+   },
+   {
+    "dauer": 321.960129737854,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "AMPfNr2o3w44itaKKib3MgSH3Zyk4WVhuVuUKzk2pump",
+    "name": "BetOnBlack",
+    "sol": 0.8543381479999999,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1797422418.8306553
+   },
+   {
+    "dauer": 111.82265973091125,
+    "ersteller_verkauft": false,
+    "kaeufer": 164,
+    "mint": "G4D3WzZw4ayvD2rybCqF4cqsj6JnXfQYM19AJcBdpump",
+    "name": "ordynals",
+    "sol": 85.00535931900009,
+    "spaet": false,
+    "symbol": "ORDYNALS",
+    "t": 1797422470.362653
+   },
+   {
+    "mint": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+    "spaet": true,
+    "t": 1797422504.4369116
    }
   ],
   "uebersicht": 1797419469.2786589
