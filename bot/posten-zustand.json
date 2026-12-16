@@ -929,12 +929,13 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6101,
+ "laeufe": 6102,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797423720.4256394,
-   1797423720.4256394
+   1797423720.4256394,
+   1797426787.1752555
   ],
   "stunde": [
    {
@@ -1163,9 +1164,36 @@
     "spaet": false,
     "symbol": "mayhem",
     "t": 1797426266.5018468
+   },
+   {
+    "dauer": 106.12235999107361,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "4BV3EaGxcZgJKcSpEkikDhAiDcvxdujkVNdJmLzDefqK",
+    "name": "Maxxer World",
+    "sol": 0.13573828400000004,
+    "spaet": false,
+    "symbol": "MAXXERWO",
+    "t": 1797426529.7795594
+   },
+   {
+    "mint": "5uFo9E4JhB2xakMnwbjcy2nUDWQVRx7s62JrnnWhpump",
+    "spaet": true,
+    "t": 1797426577.625865
+   },
+   {
+    "dauer": 282.19589018821716,
+    "ersteller_verkauft": true,
+    "kaeufer": 442,
+    "mint": "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump",
+    "name": "Company",
+    "sol": 82.59693447300005,
+    "spaet": false,
+    "symbol": "COMPANY",
+    "t": 1797426589.8395276
    }
   ],
-  "uebersicht": 1797423120.1690738
+  "uebersicht": 1797426787.1752555
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
