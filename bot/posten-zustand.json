@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6112,
+ "laeufe": 6113,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -939,17 +939,6 @@
    1797429239.3558445
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4DTazmrcRx91mwbXmpAyCEJVpLuPs6Ez9Y7iCW7Bpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797426221.9957922
-   },
    {
     "dauer": 885.9051702022552,
     "ersteller_verkauft": true,
@@ -1269,6 +1258,61 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1797429333.8925478
+   },
+   {
+    "dauer": 241.1297264099121,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FJzt6UwEzivjkoMcYpayeFKCfRKtJv8gZDQw5b7Qrj6g",
+    "name": "goonix",
+    "sol": 0.07306982899999949,
+    "spaet": false,
+    "symbol": "goonix",
+    "t": 1797429620.609215
+   },
+   {
+    "dauer": 2248.197835445404,
+    "ersteller_verkauft": true,
+    "kaeufer": 421,
+    "mint": "9RwRiEAo3aLAC8hyV44gu9RhM2FEQFmyrpKbxbfwpump",
+    "name": "Tiny AgenC",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "tAgenC",
+    "t": 1797429659.9784698
+   },
+   {
+    "dauer": 756.7440903186798,
+    "ersteller_verkauft": true,
+    "kaeufer": 432,
+    "mint": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+    "name": "ON PAPER",
+    "sol": 84.28437170100018,
+    "spaet": false,
+    "symbol": "ONPAPER",
+    "t": 1797429696.944375
+   },
+   {
+    "dauer": 142.58514380455017,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "FpZ88wWYM4WDRaRQgACAL9swDd5XvFWgCaW3Hodwpump",
+    "name": "wind",
+    "sol": 0.4572081900000002,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797429729.785665
+   },
+   {
+    "dauer": 58.015464305877686,
+    "ersteller_verkauft": false,
+    "kaeufer": 60,
+    "mint": "EyTeXYbc7jZcZE7txfvGGt9Hrn51PpD2oP4VznqSpump",
+    "name": "Brok",
+    "sol": 85.00535914500003,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797429800.5581815
    }
   ],
   "uebersicht": 1797426787.1752555
