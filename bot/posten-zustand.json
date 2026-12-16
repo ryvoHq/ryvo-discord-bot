@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5996,
+ "laeufe": 5997,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,38 +926,6 @@
    1797395967.8703501
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump",
-    "name": "Ultima",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ULTIMA",
-    "t": 1797393702.0876656
-   },
-   {
-    "mint": "GnuEG3VTEaceoVB6qznXcZ6aWrthswenw9s6EuX5pump",
-    "spaet": true,
-    "t": 1797393766.9647326
-   },
-   {
-    "dauer": 109.06661033630371,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "BRJFyFXBKRxtPTnR7D5qL5D1FSCFLLPzhYi3HE5Spump",
-    "name": "BURGERCOIN",
-    "sol": 0.5559379720000001,
-    "spaet": false,
-    "symbol": "BURGER",
-    "t": 1797393773.7174003
-   },
-   {
-    "mint": "3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump",
-    "spaet": true,
-    "t": 1797393828.4683154
-   },
    {
     "dauer": 184.45736718177795,
     "ersteller_verkauft": true,
@@ -1191,6 +1159,44 @@
     "spaet": false,
     "symbol": "Queen",
     "t": 1797397146.1424282
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HjMDUdqxUZV25HTKNRQJGwBCyDZwUPnWt35fvpFmpump",
+    "name": "MCU",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797397230.039404
+   },
+   {
+    "mint": "4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump",
+    "spaet": true,
+    "t": 1797397238.6150215
+   },
+   {
+    "dauer": 175.83297991752625,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "Ephfj6RBRh3pW9tv5oWE2fYTqKw9CAuka5SPzVpMpump",
+    "name": "World of scrapers",
+    "sol": 0.35876979000000003,
+    "spaet": false,
+    "symbol": "SCRAPER",
+    "t": 1797397244.341479
+   },
+   {
+    "dauer": 50.460325956344604,
+    "ersteller_verkauft": false,
+    "kaeufer": 49,
+    "mint": "FFgtgSppQ3AVMWAVHEFzyXwyxm3rRhHe3Z5vURHQpump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535911400004,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797397360.102404
    }
   ],
   "uebersicht": 1797396568.2475913
