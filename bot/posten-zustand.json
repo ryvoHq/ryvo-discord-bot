@@ -918,25 +918,16 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5977,
+ "laeufe": 5978,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797389885.8794057,
    1797390185.5570757,
-   1797392028.0624323
+   1797392028.0624323,
+   1797392328.0015283
   ],
   "stunde": [
-   {
-    "mint": "7nhmgf8krv2UE5RjhmuVV8scqRBbQzAem5o4Hq7vpump",
-    "spaet": true,
-    "t": 1797388441.6689463
-   },
-   {
-    "mint": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-    "spaet": true,
-    "t": 1797388627.7716136
-   },
    {
     "dauer": 225.6748993396759,
     "ersteller_verkauft": false,
@@ -1268,6 +1259,33 @@
     "spaet": false,
     "symbol": "MIMI",
     "t": 1797391940.0828414
+   },
+   {
+    "dauer": 99.05789875984192,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "AyJ3SmK9BBuc1JQYPa124SxpDXJFbd9jKdwvLa2xpump",
+    "name": "Freefall",
+    "sol": 1.1957643499999988,
+    "spaet": false,
+    "symbol": "freefall",
+    "t": 1797392053.583609
+   },
+   {
+    "dauer": 332.3634901046753,
+    "ersteller_verkauft": false,
+    "kaeufer": 471,
+    "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+    "name": "Achi",
+    "sol": 85.00536099199971,
+    "spaet": false,
+    "symbol": "Achi",
+    "t": 1797392060.2599528
+   },
+   {
+    "mint": "88BaXKTgX8hnXniyZEK4CUNwy8F5WAyZscJBwTyCKDwV",
+    "spaet": true,
+    "t": 1797392305.446599
    }
   ],
   "uebersicht": 1797389285.6873333
