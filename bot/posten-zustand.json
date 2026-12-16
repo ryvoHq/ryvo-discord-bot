@@ -929,27 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6143,
+ "laeufe": 6144,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797434793.3399003,
    1797435392.9354627,
    1797436293.0633361,
    1797438151.549089
   ],
   "stunde": [
-   {
-    "dauer": 367.68394589424133,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "FiuTm4aGaL13EH74asd5ueSmVtcd26s11iyDXWqEpump",
-    "name": "Architect",
-    "sol": -0.0019731690000000957,
-    "spaet": false,
-    "symbol": "ARCH",
-    "t": 1797434843.0385625
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1236,9 +1224,42 @@
     "spaet": false,
     "symbol": "40K WAR",
     "t": 1797438116.8767447
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump",
+    "name": "Avengers Doomsday",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797438187.8816812
+   },
+   {
+    "dauer": 145.96618008613586,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "9MduHw1FcDoBwNxHBiVepLmosedM6cHSLJSXsuPocaY9",
+    "name": "Golden Sloth",
+    "sol": 0.2430171940000001,
+    "spaet": false,
+    "symbol": "SLOTH",
+    "t": 1797438276.4467385
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+    "name": "Eve Singularity",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "EVE",
+    "t": 1797438364.5098238
    }
   ],
-  "uebersicht": 1797434793.3399003
+  "uebersicht": 1797438451.4018135
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
