@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6133,
+ "laeufe": 6134,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -938,22 +938,6 @@
    1797435392.9354627
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dYDrBTkDjZAACKwJxsa2KAXUwhdhqfAwtgejqu4pump",
-    "name": "Novaris Pay",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOVA",
-    "t": 1797431794.336887
-   },
-   {
-    "mint": "2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK",
-    "spaet": true,
-    "t": 1797431972.0640733
-   },
    {
     "dauer": 44.27567148208618,
     "ersteller_verkauft": true,
@@ -1268,6 +1252,39 @@
     "spaet": false,
     "symbol": "NORMAL",
     "t": 1797435298.4375823
+   },
+   {
+    "dauer": 0.0002620220184326172,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "FyfKA8VyzVWCn9cvqBwkcds8Zg4AdYGtkV3X2qrfpump",
+    "name": "jaredfromsubway.eth",
+    "sol": 85.005359064,
+    "spaet": false,
+    "symbol": "JARED",
+    "t": 1797435436.2311935
+   },
+   {
+    "dauer": 187.17793321609497,
+    "ersteller_verkauft": true,
+    "kaeufer": 63,
+    "mint": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535918799996,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797435455.6751845
+   },
+   {
+    "dauer": 144.82124257087708,
+    "ersteller_verkauft": true,
+    "kaeufer": 629,
+    "mint": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+    "name": "Don't Tread On Me",
+    "sol": 84.175536101,
+    "spaet": false,
+    "symbol": "PUP",
+    "t": 1797435609.1281796
    }
   ],
   "uebersicht": 1797434793.3399003
