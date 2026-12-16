@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6138,
+ "laeufe": 6139,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -939,33 +939,6 @@
    1797436293.0633361
   ],
   "stunde": [
-   {
-    "dauer": 133.25173711776733,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "4uxG11PV867HArdscvvTHyaHtsAJQ7Heq7GmdbLSpump",
-    "name": "TRUST NO ONE",
-    "sol": 0.44672075099999964,
-    "spaet": false,
-    "symbol": "$NO TRUST",
-    "t": 1797433117.1402037
-   },
-   {
-    "dauer": 316.2992787361145,
-    "ersteller_verkauft": false,
-    "kaeufer": 62,
-    "mint": "8GtpDAkKhe3d3YqsSRM4YAmk91wS5FJyDEtHC35Ppump",
-    "name": "A Horse Everyday",
-    "sol": 85.00535914200005,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1797433152.295588
-   },
-   {
-    "mint": "BrwMuK9iPRMfjMxhZh77fDMQpTrgGnQCbTSC4Uiwpump",
-    "spaet": true,
-    "t": 1797433338.6819012
-   },
    {
     "mint": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
     "spaet": true,
@@ -1251,6 +1224,28 @@
     "mint": "3ZDdToYKEoiAHTipNnti868h6k6WCebfLenFM9TT7i55",
     "spaet": true,
     "t": 1797436486.5336008
+   },
+   {
+    "dauer": 98.08297276496887,
+    "ersteller_verkauft": true,
+    "kaeufer": 240,
+    "mint": "2EmwXrSoWqDE8k4NcDRQp5pVjxtSB46UGfiyXuCwpump",
+    "name": "Pickle AI",
+    "sol": 85.00535943699992,
+    "spaet": false,
+    "symbol": "PICKLE",
+    "t": 1797436682.3258336
+   },
+   {
+    "dauer": 91.52921557426453,
+    "ersteller_verkauft": true,
+    "kaeufer": 601,
+    "mint": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+    "name": "The Chip Heist",
+    "sol": 85.00536016299976,
+    "spaet": false,
+    "symbol": "CHIP",
+    "t": 1797436847.6999645
    }
   ],
   "uebersicht": 1797434793.3399003
@@ -1286,8 +1281,8 @@
    "zeit": 1797163414.9184947
   },
   "fvg:ETH": {
-   "t": 1797141600000,
-   "zeit": 1797145441.9082844
+   "t": 1797433200000,
+   "zeit": 1797436949.1841257
   },
   "fvg:SOL": {
    "t": 1797026400000,
