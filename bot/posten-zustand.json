@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6144,
+ "laeufe": 6145,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -938,17 +938,6 @@
    1797438151.549089
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "yxEAFq9fcW5QiRn1eUC4HtnRWKQ9tU2BsQBQwKApump",
-    "name": "GOTF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOTF",
-    "t": 1797435069.629868
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1257,6 +1246,33 @@
     "spaet": false,
     "symbol": "EVE",
     "t": 1797438364.5098238
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FXr5bXmi7ycvyrY1LqgsdvhvrdQogwJWAQteXyDdpump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797438550.9689271
+   },
+   {
+    "dauer": 78.75014781951904,
+    "ersteller_verkauft": true,
+    "kaeufer": 583,
+    "mint": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+    "name": "PumpMen Cult",
+    "sol": 85.00536022100007,
+    "spaet": false,
+    "symbol": "PUMPMEN",
+    "t": 1797438572.0571399
+   },
+   {
+    "mint": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+    "spaet": true,
+    "t": 1797438708.66786
    }
   ],
   "uebersicht": 1797438451.4018135
