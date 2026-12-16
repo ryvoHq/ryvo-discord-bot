@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6033,
+ "laeufe": 6034,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,28 +937,6 @@
    1797407243.8452306
   ],
   "stunde": [
-   {
-    "dauer": 867.3099069595337,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "36H2UxN46wfsHZx2dBmr1m83wE7YNf38Ur8ZsVxSpump",
-    "name": "john wick",
-    "sol": 0.09992609699999984,
-    "spaet": false,
-    "symbol": "john wick",
-    "t": 1797403999.1950278
-   },
-   {
-    "dauer": 128.4957733154297,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "5RrPA3837faZiJyazM7CHiGkGvpmim8hZs3vBGU7pump",
-    "name": "pepin",
-    "sol": 0.154514541,
-    "spaet": false,
-    "symbol": "pepin",
-    "t": 1797404026.1453178
-   },
    {
     "dauer": 229.19618010520935,
     "ersteller_verkauft": false,
@@ -1130,9 +1108,20 @@
     "spaet": false,
     "symbol": "$HIPER",
     "t": 1797407287.470732
+   },
+   {
+    "dauer": 120.10093975067139,
+    "ersteller_verkauft": false,
+    "kaeufer": 155,
+    "mint": "HRKFQ6H7uSFU6KW69J1D31JY4iYEmN3MYcRNKNzhpump",
+    "name": "DeadManRolln",
+    "sol": 85.00535929200011,
+    "spaet": false,
+    "symbol": "DMR",
+    "t": 1797407765.8868692
    }
   ],
-  "uebersicht": 1797404198.4734657
+  "uebersicht": 1797407843.31051
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
