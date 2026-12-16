@@ -929,19 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6105,
+ "laeufe": 6106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797426787.1752555,
-   1797427087.230953
+   1797427087.230953,
+   1797427739.761451
   ],
   "stunde": [
-   {
-    "mint": "F7FJbJqb2GHm39N2Coo8M7r7vMNgahNwhvFp53QSpump",
-    "spaet": true,
-    "t": 1797423840.6078134
-   },
    {
     "mint": "467AZiuK9JWhKzHKodcwp3DDe9fT879PnvFWkAU3pump",
     "spaet": true,
@@ -1200,6 +1196,44 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1797427414.4472666
+   },
+   {
+    "mint": "HeWn8bw5WBb1NFyKQg7wBTvuqRPbMtHS1B2VsiTVpump",
+    "spaet": true,
+    "t": 1797427472.0899487
+   },
+   {
+    "dauer": 97.6418867111206,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "3MH3iSnpg3MRBzDDP3Gi69iGBtmm7sNvvBAh8g8qpump",
+    "name": "Temporally Informed Tissue Sim",
+    "sol": 85.00535908799992,
+    "spaet": false,
+    "symbol": "TITS",
+    "t": 1797427612.5380971
+   },
+   {
+    "dauer": 130.5759871006012,
+    "ersteller_verkauft": true,
+    "kaeufer": 427,
+    "mint": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+    "name": "Shiba Wif Hat",
+    "sol": 85.00536025800005,
+    "spaet": false,
+    "symbol": "Wif",
+    "t": 1797427637.6289258
+   },
+   {
+    "dauer": 520.1320180892944,
+    "ersteller_verkauft": true,
+    "kaeufer": 446,
+    "mint": "ojn3idzMn8hgwaU4RmBqXcthc2gAbR3xWN1vxE5pump",
+    "name": "98-Year-Old Push-Up King",
+    "sol": 84.70802270000001,
+    "spaet": false,
+    "symbol": "PUSHUP98",
+    "t": 1797427679.5515409
    }
   ],
   "uebersicht": 1797426787.1752555
