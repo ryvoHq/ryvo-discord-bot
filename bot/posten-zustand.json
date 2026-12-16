@@ -929,26 +929,16 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6102,
+ "laeufe": 6103,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797423720.4256394,
    1797423720.4256394,
-   1797426787.1752555
+   1797426787.1752555,
+   1797427087.230953
   ],
   "stunde": [
-   {
-    "dauer": 1539.375337600708,
-    "ersteller_verkauft": true,
-    "kaeufer": 284,
-    "mint": "5yAoDHwF67QEb7LVQhjBqmbQz3YFgx9CHaabE5miq4GW",
-    "name": "Pokémon",
-    "sol": 85.00733530000001,
-    "spaet": false,
-    "symbol": "Pokémon",
-    "t": 1797423440.5918348
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1191,6 +1181,33 @@
     "spaet": false,
     "symbol": "COMPANY",
     "t": 1797426589.8395276
+   },
+   {
+    "dauer": 154.18621635437012,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "mPj4tW16sE8QA4WMqq1qyKEupf42fVpy4FKq41jpump",
+    "name": "merry BootyXmas",
+    "sol": 0.7696845429999999,
+    "spaet": false,
+    "symbol": "BootyXmas",
+    "t": 1797426887.2102163
+   },
+   {
+    "mint": "Ahc2DBPw4kyooS2D4XHdFmybbUmP1PR2vJs1gKVipump",
+    "spaet": true,
+    "t": 1797426918.2333138
+   },
+   {
+    "dauer": 370.6207480430603,
+    "ersteller_verkauft": true,
+    "kaeufer": 326,
+    "mint": "C6Xbbw7ystXYHuJEwap35jFJqu7RhH3zA2yyXs1wpump",
+    "name": "Aggie",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AGGIE",
+    "t": 1797427045.338112
    }
   ],
   "uebersicht": 1797426787.1752555
