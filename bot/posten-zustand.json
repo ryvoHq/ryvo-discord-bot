@@ -914,7 +914,7 @@
  "lab_scan": "2026-12-15",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 5930,
+ "laeufe": 5931,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -924,26 +924,6 @@
    1797378014.579851
   ],
   "stunde": [
-   {
-    "mint": "N5sXEM4wvZtoSepNiCR4YGMp4GphFS3dtWTwVo3pump",
-    "spaet": true,
-    "t": 1797375407.5080242
-   },
-   {
-    "mint": "CJoUzSHCVgMx9jD6jiBCFA3uXRvne2ZgL8Nc76bLpump",
-    "spaet": true,
-    "t": 1797375417.024989
-   },
-   {
-    "mint": "GSRafbd98Pjtd8eJuQo5i4ntt5RSJjg8X5Duizeapump",
-    "spaet": true,
-    "t": 1797375475.8392649
-   },
-   {
-    "mint": "Ddt7JrMJTucTFQoQvdze2T1ubyTQSp8kRPA6HHq7oTGu",
-    "spaet": true,
-    "t": 1797375602.569003
-   },
    {
     "dauer": 53.24231839179993,
     "ersteller_verkauft": true,
@@ -1362,6 +1342,39 @@
     "spaet": false,
     "symbol": "COGE",
     "t": 1797378887.2991064
+   },
+   {
+    "dauer": 101.68952941894531,
+    "ersteller_verkauft": true,
+    "kaeufer": 295,
+    "mint": "bqSaqEMgbBhMRP4D3kYCTeRj112mWSVJawbyE2ipump",
+    "name": "just ape",
+    "sol": 75.24110634199998,
+    "spaet": false,
+    "symbol": "APE",
+    "t": 1797378977.1720636
+   },
+   {
+    "dauer": 317.47979164123535,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "HFUuLDDbpmLnDT9KZnXsYXgAf3JQRgWCRx4Myirmpump",
+    "name": "LUCIA",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "doge",
+    "t": 1797379019.634485
+   },
+   {
+    "dauer": 93.2846794128418,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "87UhZH9u7ryx6M8hXBJUYDhNJ4bFvq9PLMXomKzhpump",
+    "name": "G20 Dinner",
+    "sol": 85.005359131,
+    "spaet": false,
+    "symbol": "G20",
+    "t": 1797379058.736425
    }
   ],
   "uebersicht": 1797377414.727551
