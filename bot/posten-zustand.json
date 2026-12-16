@@ -918,59 +918,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 5983,
+ "laeufe": 5984,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797390185.5570757,
    1797392028.0624323,
    1797392328.0015283,
    1797393528.222739
   ],
   "stunde": [
-   {
-    "mint": "25YJ4vrFN24MjnHZsALcEJdrHrg7zLMJVDspdCZ2pump",
-    "spaet": true,
-    "t": 1797389968.5763423
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8vmw3f4CVos3r77ioNdFqbAkMkujJGikuvUQQ1AFpump",
-    "name": "MIMICOIN",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MIMI",
-    "t": 1797390003.6672661
-   },
-   {
-    "mint": "FVHBCqbYZhPtUtJwJ52EcSD3q3NUSn3xiga7myw3gfxZ",
-    "spaet": true,
-    "t": 1797390116.2620564
-   },
-   {
-    "dauer": 304.24480843544006,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "3YDi4UyR1Hg89W1jxk7XZZX5agsuMvDd4Mgnh6Z2pump",
-    "name": "LMAO",
-    "sol": 0.06582399000000001,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797390137.4564304
-   },
-   {
-    "dauer": 2053.699630498886,
-    "ersteller_verkauft": true,
-    "kaeufer": 519,
-    "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-    "name": "Matrioshka Brain",
-    "sol": 102.1320233389997,
-    "spaet": false,
-    "symbol": "Matrioshka",
-    "t": 1797390140.9134839
-   },
    {
     "mint": "3bwbuTGaL8o8p9cdRAq6vk7Rz1vCHJm4JVELA2BWpump",
     "spaet": true,
@@ -1319,6 +1275,48 @@
     "spaet": false,
     "symbol": "CCR",
     "t": 1797393505.4876075
+   },
+   {
+    "mint": "4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs",
+    "spaet": true,
+    "t": 1797393593.4514942
+   },
+   {
+    "mint": "6Z97NWBohZoBWRzCuVps9HkZAEjU7T8yZWxmGpZXBNT1",
+    "spaet": true,
+    "t": 1797393609.4671695
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump",
+    "name": "Ultima",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ULTIMA",
+    "t": 1797393702.0876656
+   },
+   {
+    "mint": "GnuEG3VTEaceoVB6qznXcZ6aWrthswenw9s6EuX5pump",
+    "spaet": true,
+    "t": 1797393766.9647326
+   },
+   {
+    "dauer": 109.06661033630371,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "BRJFyFXBKRxtPTnR7D5qL5D1FSCFLLPzhYi3HE5Spump",
+    "name": "BURGERCOIN",
+    "sol": 0.5559379720000001,
+    "spaet": false,
+    "symbol": "BURGER",
+    "t": 1797393773.7174003
+   },
+   {
+    "mint": "3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump",
+    "spaet": true,
+    "t": 1797393828.4683154
    }
   ],
   "uebersicht": 1797392928.0066764
@@ -1366,12 +1364,12 @@
    "zeit": 1797361253.398648
   },
   "fvg:xyz:SP500": {
-   "t": 1797346800000,
-   "zeit": 1797350575.9602144
+   "t": 1797390000000,
+   "zeit": 1797393866.9905193
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797159600000,
-   "zeit": 1797163414.9184947
+   "t": 1797390000000,
+   "zeit": 1797393866.9905193
   },
   "smt:BTC:ETH": {
    "t": 1797321600000,
