@@ -918,7 +918,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6017,
+ "laeufe": 6018,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -926,33 +926,6 @@
    1797402657.093938
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6TSd6km5ezmhYbpMzYxLjuU5wZvmpbHQ3E3c2oJKpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797399431.3228214
-   },
-   {
-    "dauer": 1798.752811908722,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "AHoeNJrF4zXPA2WLd4hrpWu7BJcTKXSqERjT4VQrpump",
-    "name": "SpaceX",
-    "sol": 85.939082168,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1797399566.816592
-   },
-   {
-    "mint": "22dmEqWBj5W8CNRHX71vgcgCb4AvWybP2V6EQRCkpump",
-    "spaet": true,
-    "t": 1797399574.7092643
-   },
    {
     "mint": "98pBFe6BuJxKrwY2uCysC6qzYVoCGK89KnXkeuWJpump",
     "spaet": true,
@@ -1244,6 +1217,66 @@
     "spaet": false,
     "symbol": "PXDG",
     "t": 1797402853.9894664
+   },
+   {
+    "dauer": 53.70398449897766,
+    "ersteller_verkauft": false,
+    "kaeufer": 55,
+    "mint": "TTzhTjwtWu75ERE1bHr1SoWdHJVzk7FTxZGJzsEpump",
+    "name": "FloodPad",
+    "sol": 84.73059370000009,
+    "spaet": false,
+    "symbol": "Flood",
+    "t": 1797403023.1285865
+   },
+   {
+    "mint": "6sgn5NpDpLK4dernBTAQriEzLievRkbyXEkNc2iSpump",
+    "spaet": true,
+    "t": 1797403040.6745317
+   },
+   {
+    "dauer": 133.77531814575195,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Bs9PJsJNaXPCZvh6zXMS2iem9Tac3hXjs26oeqAZpump",
+    "name": "world cyber attack",
+    "sol": 0.16714178699999976,
+    "spaet": false,
+    "symbol": "CYBER",
+    "t": 1797403069.3581972
+   },
+   {
+    "dauer": 179.60921955108643,
+    "ersteller_verkauft": true,
+    "kaeufer": 464,
+    "mint": "AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump",
+    "name": "Colossus",
+    "sol": 85.00536046799998,
+    "spaet": false,
+    "symbol": "COLOSSUS",
+    "t": 1797403149.0366974
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "htFhuwNjN8qXab9xksyd2oXzNmnZAvTY7my4oXUpump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1797403275.78565
+   },
+   {
+    "dauer": 373.7116506099701,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8fCFuzfbHPmqej6gh92QVQFwtSySae5BVQ2oVevepump",
+    "name": "john wick",
+    "sol": 0.5992811049999999,
+    "spaet": false,
+    "symbol": "john wick",
+    "t": 1797403287.8137515
    }
   ],
   "uebersicht": 1797400557.8632245
