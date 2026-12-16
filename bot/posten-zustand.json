@@ -929,25 +929,15 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6132,
+ "laeufe": 6133,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797434493.120403,
-   1797434793.3399003
+   1797434793.3399003,
+   1797435392.9354627
   ],
   "stunde": [
-   {
-    "dauer": 382.18874883651733,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "7ZvGYXKJ1auoLLvMdmCpY9gYG3xYdiJgrUZdCBEtpump",
-    "name": "Need More Ink",
-    "sol": 0.13354415199999997,
-    "spaet": false,
-    "symbol": "print",
-    "t": 1797431509.6848924
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1240,6 +1230,44 @@
     "spaet": false,
     "symbol": "GOTF",
     "t": 1797435069.629868
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797435158.0216696
+   },
+   {
+    "dauer": 14.252226829528809,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "CvFNxbdUoM8ZwLXHfUfzHbxhRMLNVuK5bkuEdnxVpump",
+    "name": "Mix Souvlaki",
+    "sol": 0.293535148,
+    "spaet": false,
+    "symbol": "MIX",
+    "t": 1797435185.208611
+   },
+   {
+    "mint": "3n2ygbBbdY5i6fqFfdZpv93UsV3JQJNziNnQNcsadwuR",
+    "spaet": true,
+    "t": 1797435272.2606204
+   },
+   {
+    "dauer": 680.1103031635284,
+    "ersteller_verkauft": true,
+    "kaeufer": 367,
+    "mint": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+    "name": "Normal Computing",
+    "sol": 85.04821490199996,
+    "spaet": false,
+    "symbol": "NORMAL",
+    "t": 1797435298.4375823
    }
   ],
   "uebersicht": 1797434793.3399003
