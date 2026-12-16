@@ -929,7 +929,7 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6034,
+ "laeufe": 6035,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -937,28 +937,6 @@
    1797407243.8452306
   ],
   "stunde": [
-   {
-    "dauer": 229.19618010520935,
-    "ersteller_verkauft": false,
-    "kaeufer": 166,
-    "mint": "5xqLidkR1P6xoP8KyocUnkNgxMMkir2z2DhETry6pump",
-    "name": "ordynals",
-    "sol": 85.00535936999994,
-    "spaet": false,
-    "symbol": "ORDYNALS",
-    "t": 1797404286.7949455
-   },
-   {
-    "dauer": 140.60853481292725,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "5DCGpqfG7V7mYr11qwNtMPDFjXonRqzAE2Knq8aBpump",
-    "name": "BTC2 HiPER",
-    "sol": 0.40353509499999984,
-    "spaet": false,
-    "symbol": "$HIPER",
-    "t": 1797404303.3885436
-   },
    {
     "dauer": 80.29466962814331,
     "ersteller_verkauft": false,
@@ -1119,6 +1097,33 @@
     "spaet": false,
     "symbol": "DMR",
     "t": 1797407765.8868692
+   },
+   {
+    "dauer": 217.22354912757874,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+    "name": "Zerocoin",
+    "sol": 85.00535916000003,
+    "spaet": false,
+    "symbol": "ZERO",
+    "t": 1797407980.838391
+   },
+   {
+    "mint": "R7f5Zn2ySz9CuFq8ZL3JbgpdY3Pdpquy5qrsfNNpump",
+    "spaet": true,
+    "t": 1797407982.0792189
+   },
+   {
+    "dauer": 217.36812782287598,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "CsPoPxUCFatwuwL4hdXKbbXXJiPS1q7x2AtVoKcTSN6X",
+    "name": "Hearts",
+    "sol": 0.1334161880000001,
+    "spaet": false,
+    "symbol": "HEARTS",
+    "t": 1797408069.8171144
    }
   ],
   "uebersicht": 1797407843.31051
