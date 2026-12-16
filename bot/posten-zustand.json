@@ -938,11 +938,39 @@
   "Short NVDA 00:11 UTC, open at 117.8"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6158,
+ "laeufe": 6159,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
-  "stunde": [],
+  "stunde": [
+   {
+    "dauer": 1.5979256629943848,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "64sHHo1AZU6LvVv5zPZUe3SiLS1voMERtQFGNbEppump",
+    "name": "HOW UZMAN WAS MADE пидр",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "UZMAN FAM",
+    "t": 1797462043.637409
+   },
+   {
+    "mint": "H2zqfWMLZ7NKrQXFszwPpXioTtdZy2rTfLTjQs4Pf34r",
+    "spaet": true,
+    "t": 1797462120.5561595
+   },
+   {
+    "dauer": 173.70489192008972,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "EjHxrQn3P9FrUFeJfgQKcNWNCGm9RUG2kpqNUfjenVb3",
+    "name": "Frosty Koala",
+    "sol": 0.0732988300000001,
+    "spaet": false,
+    "symbol": "FROSTYKO",
+    "t": 1797462211.7419307
+   }
+  ],
   "uebersicht": 1797442092.0272894
  },
  "momentum_sperre": {
