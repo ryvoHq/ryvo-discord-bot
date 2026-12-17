@@ -349,10 +349,15 @@
   "stop": 7042.228571428572,
   "ziel": 6523.442857142858,
   "grund": "Daily close 6,881.1 below the prior 20-day low 6,971.8 and below the 50-day average 7,350.4.",
-  "status": "offen",
-  "hoch": 7041.2,
+  "status": "zu",
+  "hoch": 7043.2,
   "tief": 6857.9,
-  "nachricht": "1582550590272176319"
+  "nachricht": "1582550590272176319",
+  "ausgang": "stop",
+  "ausstieg": 7043.2,
+  "geschlossen": "2026-12-17T09:25:53.900885+00:00",
+  "r": -1.05,
+  "lehre": "Stopped after 1 days; best point was +0.0R."
  },
  {
   "id": "2026-12-16-xyz:NVDA",
@@ -365,7 +370,7 @@
   "ziel": 92.33642857142858,
   "grund": "Daily close 118.4 below the prior 20-day low 122.0 and below the 50-day average 160.3.",
   "status": "offen",
-  "hoch": 128.81,
+  "hoch": 128.83,
   "tief": 117.46,
   "nachricht": "1582550599742922873"
  },
@@ -380,7 +385,7 @@
   "ziel": 1.0466785714285716,
   "grund": "Daily close 1.0677 below the prior 20-day low 1.0726 and below the 50-day average 1.0983.",
   "status": "offen",
-  "hoch": 1.0707,
+  "hoch": 1.071,
   "tief": 1.0675,
   "nachricht": "1582913069489594479"
  }

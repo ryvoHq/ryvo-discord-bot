@@ -951,69 +951,17 @@
  "lab_log_tag": "2026-12-16",
  "lab_scan": "2026-12-17",
  "lab_tageslog": [
-  "Short EUR/USD 00:11 UTC, open at 1.0680"
+  "Short EUR/USD 00:11 UTC, open at 1.0680",
+  "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6292,
+ "laeufe": 6293,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797498585.1182244
   ],
   "stunde": [
-   {
-    "mint": "5iyBs3gBQA1ZkJChMe9msvJ8mAqG5yk1e3x5ZCZfpump",
-    "spaet": true,
-    "t": 1797495702.0188854
-   },
-   {
-    "dauer": 95.27599239349365,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "dV65XHGjzN1a6G7WY7mTLkrGTtNnaMSbmz3ZXXzpump",
-    "name": "The riot ",
-    "sol": 2.2074703149999997,
-    "spaet": false,
-    "symbol": "Riot",
-    "t": 1797495718.6985002
-   },
-   {
-    "mint": "BprUi4bqUcM7rhSbNHftb8xtHUeHGdTPsserEXPkpump",
-    "spaet": true,
-    "t": 1797495737.4072757
-   },
-   {
-    "dauer": 179.40137100219727,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "BNQXonrSmUAcsGMpVirL6SZkWcDc2kmKiEq3nUsTpump",
-    "name": "whale emoji",
-    "sol": 0.21200621000000006,
-    "spaet": false,
-    "symbol": "whales",
-    "t": 1797495791.8672078
-   },
-   {
-    "dauer": 166.26346373558044,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "3aYNYXiwvYfmUVGo4RzJAPx2yEZGThpk6CYNPzVzpump",
-    "name": "CDAP",
-    "sol": 0.5640135339999994,
-    "spaet": false,
-    "symbol": "CAP",
-    "t": 1797495866.0376148
-   },
-   {
-    "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
-    "spaet": true,
-    "t": 1797495899.1122568
-   },
-   {
-    "mint": "6AsWKf2wzptMRGLJ8KcKprjvj2mgLE3bBKwKkEfZgBaB",
-    "spaet": true,
-    "t": 1797495947.1390402
-   },
    {
     "mint": "ByCiPm44EDCAthXxe8hvfcW4hhBq8xnN5hsmZ2ZUpump",
     "spaet": true,
@@ -1278,6 +1226,44 @@
     "mint": "Aqknan41tRWQzatn2YDrQcmk23y8FdqHpqT5b4tmT6DF",
     "spaet": true,
     "t": 1797499074.265092
+   },
+   {
+    "dauer": 119.42959427833557,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "AoqRAdDdggbwJUK6AtgLPyhRksokKKY4yJD1LjYFpump",
+    "name": "green energy rocket",
+    "sol": 0.731404286,
+    "spaet": false,
+    "symbol": "rocket",
+    "t": 1797499293.8220544
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3p2n64SxSdKGdyronMTy396681aLKqqzQByETwDKpump",
+    "name": "Anthropic Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1797499303.3736327
+   },
+   {
+    "dauer": 82.23905444145203,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HXdKUyQk6KXo17jTBp1xMPbxR97DDaBG8DSRWfidpump",
+    "name": "goku coin",
+    "sol": 0.296560372,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797499336.860424
+   },
+   {
+    "mint": "8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
+    "spaet": true,
+    "t": 1797499505.284642
    }
   ],
   "uebersicht": 1797497384.6859834
