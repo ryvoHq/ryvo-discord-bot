@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6239,
+ "laeufe": 6240,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,17 +952,6 @@
    1797483326.6088498
   ],
   "stunde": [
-   {
-    "dauer": 21.160711765289307,
-    "ersteller_verkauft": false,
-    "kaeufer": 66,
-    "mint": "EFUQvgcjqTnotnDqdxuQZk3nhZUgT6RoRWDFjcWcpump",
-    "name": "fomo",
-    "sol": 85.00535917700002,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1797481014.9133544
-   },
    {
     "dauer": 154.56594729423523,
     "ersteller_verkauft": true,
@@ -1244,6 +1233,17 @@
     "spaet": false,
     "symbol": "NEMOCHONK",
     "t": 1797484561.439302
+   },
+   {
+    "dauer": 421.68157601356506,
+    "ersteller_verkauft": true,
+    "kaeufer": 152,
+    "mint": "3q3qMBghkm72kr6k5R5KjYG7W1zBi88Pjx8Bh6CvuqAH",
+    "name": "MCU",
+    "sol": 85.00535945099996,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797484604.9727018
    }
   ],
   "uebersicht": 1797482126.8070793
