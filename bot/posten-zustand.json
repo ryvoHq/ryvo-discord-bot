@@ -942,18 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6216,
+ "laeufe": 6217,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "mint": "gdGwxArkxEUYfcNwJ4F8HSkXHEyo2SsCfqZJc4rpump",
-    "spaet": true,
-    "t": 1797474603.8048282
-   },
    {
     "mint": "HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump",
     "spaet": true,
@@ -1234,9 +1229,47 @@
     "spaet": false,
     "symbol": "ESKIMOEX",
     "t": 1797477995.4941485
+   },
+   {
+    "dauer": 174.40915966033936,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "Cys3o6w9q1mXo8HJUJaoNbyTaK3BsHah5QEPb9V2pump",
+    "name": "SPACEXTRUMP",
+    "sol": 0.1599978220000001,
+    "spaet": false,
+    "symbol": "TRUMPX",
+    "t": 1797478227.088519
+   },
+   {
+    "dauer": 52.37109613418579,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "8931Ao6HCFLJCKy3sYmQT8AvLSCLtJmWD2dd6aAWpqh3",
+    "name": "Stonks World",
+    "sol": 7.437229488000001,
+    "spaet": false,
+    "symbol": "STONKSWO",
+    "t": 1797478313.9870276
+   },
+   {
+    "dauer": 6.23790431022644,
+    "ersteller_verkauft": false,
+    "kaeufer": 73,
+    "mint": "12pXDkGcgYT5oRFniGfJYgaw8ZbkV77vDPfoyeUFpump",
+    "name": "Guillaume Lample",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GUILLAUME",
+    "t": 1797478417.1150615
+   },
+   {
+    "mint": "2LMydnM9NRpE4wpvdZ4LzkdTDgjyUYvJpAtuVBnopump",
+    "spaet": true,
+    "t": 1797478454.2147272
    }
   ],
-  "uebersicht": 1797474196.2686403
+  "uebersicht": 1797478479.48907
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
