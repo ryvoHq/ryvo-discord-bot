@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6448,
+ "laeufe": 6449,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -999,39 +999,6 @@
    1797540562.828397
   ],
   "stunde": [
-   {
-    "dauer": 123.76611304283142,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "8EumSrhswiHNn2Z8wRDwMenjhKWDnMX9g71vVDL6pump",
-    "name": "GAZA",
-    "sol": 0.12208972200000019,
-    "spaet": false,
-    "symbol": "GAZA",
-    "t": 1797539240.8262644
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
-    "name": "AgenC Xmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AgenX",
-    "t": 1797539368.0789127
-   },
-   {
-    "dauer": 82.19229578971863,
-    "ersteller_verkauft": true,
-    "kaeufer": 627,
-    "mint": "CH8sNzAEkT16wmdnn7HRWg9pi9i9udrJjup7N2cjpump",
-    "name": "Shark Inu",
-    "sol": 85.00536017099995,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1797539390.8235302
-   },
    {
     "dauer": 71.44294023513794,
     "ersteller_verkauft": true,
@@ -1448,9 +1415,42 @@
     "spaet": false,
     "symbol": "CRIMECOIN",
     "t": 1797542678.4860156
+   },
+   {
+    "dauer": 214.05547523498535,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "28yYfqwYMU8oLKkSoWZdKQwqT3iw9AcCvR4kHS1wpump",
+    "name": "SnoodleCoin",
+    "sol": 0.13223788399999997,
+    "spaet": false,
+    "symbol": "Snoodle",
+    "t": 1797542876.4615343
+   },
+   {
+    "dauer": 353.34568905830383,
+    "ersteller_verkauft": true,
+    "kaeufer": 41,
+    "mint": "8C2gEfHafD7NxUii4XeFCRtxLK9Y7iFBK1HKwZHipump",
+    "name": "Epstein Files",
+    "sol": 83.10658557100002,
+    "spaet": false,
+    "symbol": "EPSTEIN",
+    "t": 1797542951.729842
+   },
+   {
+    "dauer": 15.100566625595093,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "9hJgjS9zqFeVsf2AxKvG4g78gy9g9gKxsDfD4Dpupump",
+    "name": "ELONMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ELONMAS",
+    "t": 1797542963.8193393
    }
   ],
-  "uebersicht": 1797539363.0495038
+  "uebersicht": 1797543019.9199216
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
