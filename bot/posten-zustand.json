@@ -984,26 +984,16 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6405,
+ "laeufe": 6406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797527748.3028393,
    1797528949.5361164,
-   1797530204.6595175
+   1797530204.6595175,
+   1797531104.826837
   ],
   "stunde": [
-   {
-    "dauer": 73.45135307312012,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "7W3QiZPG2cjboesQQG8WvAyAcvSVfcBePzGSuW5rpump",
-    "name": "Destroy Dick December",
-    "sol": 0.6815544659999997,
-    "spaet": false,
-    "symbol": "$DDD",
-    "t": 1797527402.7228138
-   },
    {
     "mint": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
     "spaet": true,
@@ -1438,6 +1428,77 @@
     "spaet": false,
     "symbol": "XMAS",
     "t": 1797530774.5978298
+   },
+   {
+    "dauer": 74.75140070915222,
+    "ersteller_verkauft": true,
+    "kaeufer": 604,
+    "mint": "GBdhDywTx2hJVgFG4kdLZBPJ8Yad13gTfAyV9BWjpump",
+    "name": "INU",
+    "sol": 85.00536009899986,
+    "spaet": false,
+    "symbol": "INU",
+    "t": 1797530825.6361258
+   },
+   {
+    "dauer": 360.6786596775055,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "75SJzf6sDgAGnNyYsnzUXuHnBmnP4PnPKfMahDo7pump",
+    "name": "ANCHOR",
+    "sol": 1.9178789049999996,
+    "spaet": false,
+    "symbol": "ANCHR",
+    "t": 1797531006.7674456
+   },
+   {
+    "mint": "ArfsRLEfMpsb5hYooyJzAnJBiJMvHTr2XCHFdQUJ2Jz1",
+    "spaet": true,
+    "t": 1797531045.9950125
+   },
+   {
+    "dauer": 395.3499491214752,
+    "ersteller_verkauft": false,
+    "kaeufer": 615,
+    "mint": "HKN8sUhegoT5KAhpdxjC5EdeVBD1D71rue4GDmpxpump",
+    "name": "BabyPino",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BABYPINO",
+    "t": 1797531046.4292502
+   },
+   {
+    "dauer": 808.8776984214783,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "EWYh85Vdc2mveehtibRvFXy4KR2gi5VzTxZdbnKvpump",
+    "name": "NOAH",
+    "sol": 0.10428494699999989,
+    "spaet": false,
+    "symbol": "NoahAI",
+    "t": 1797531068.1020434
+   },
+   {
+    "dauer": 180.56936883926392,
+    "ersteller_verkauft": false,
+    "kaeufer": 163,
+    "mint": "H7WR8A1eWYdDehQ3A5r8yhZqn4puzymguiFgfSK1pump",
+    "name": "Two Hearts",
+    "sol": 85.00535933099992,
+    "spaet": false,
+    "symbol": "2HEARTS",
+    "t": 1797531098.704192
+   },
+   {
+    "dauer": 421.1344130039215,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "G9QSjiVFqXWzQRfUFdTgMMsdtonbpZg4aSWYCuGTNaKK",
+    "name": "Feral Shark",
+    "sol": -0.01673379799999995,
+    "spaet": false,
+    "symbol": "SHARK",
+    "t": 1797531104.657231
    }
   ],
   "uebersicht": 1797528048.3567178
