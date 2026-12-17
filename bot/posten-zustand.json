@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6237,
+ "laeufe": 6238,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,27 +952,6 @@
    1797483326.6088498
   ],
   "stunde": [
-   {
-    "dauer": 70.6333920955658,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "2486fq32ggGCzqVGwVkA5YKvFEKM13aGhJYpX6rdpump",
-    "name": "Jimbroota",
-    "sol": 0.341251702,
-    "spaet": false,
-    "symbol": "JIM",
-    "t": 1797480417.1632206
-   },
-   {
-    "mint": "4bgN9M7sRbgfS4E68eqMmKwu2BGMSYPHfWrWWeaedpqR",
-    "spaet": true,
-    "t": 1797480470.7630527
-   },
-   {
-    "mint": "n8sHc6qzHGjqKLoiC7NLgQrSHFLpYdCffhkVMAkpump",
-    "spaet": true,
-    "t": 1797480475.8338652
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1237,6 +1216,39 @@
     "spaet": false,
     "symbol": "LABS",
     "t": 1797483955.952183
+   },
+   {
+    "dauer": 134.66821837425232,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "EWVueqsopcCbbtdENgw3HYEp4aor1bwnLJKJgKijpump",
+    "name": "buzz cut",
+    "sol": 0.1218171320000002,
+    "spaet": false,
+    "symbol": "buzz",
+    "t": 1797484022.5082445
+   },
+   {
+    "dauer": 176.17141914367676,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "4Hxor3LzLyXmUhZ9CvjnNH28p3tD2WQcX6xXT15dpump",
+    "name": "BRAINROT COIN",
+    "sol": 0.07824581699999998,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1797484125.5875907
+   },
+   {
+    "dauer": 84.4336907863617,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "FNP88btewXqaovChVNsqame4y5Bk3neL7iBzippqCVQs",
+    "name": "Rogue Doge",
+    "sol": 0.43192230799999953,
+    "spaet": false,
+    "symbol": "DOGE",
+    "t": 1797484156.5301647
    }
   ],
   "uebersicht": 1797482126.8070793
