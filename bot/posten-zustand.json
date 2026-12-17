@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6182,
+ "laeufe": 6183,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,21 +951,6 @@
    1797468076.196917
   ],
   "stunde": [
-   {
-    "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
-    "spaet": true,
-    "t": 1797465188.991246
-   },
-   {
-    "mint": "Hee4D6vrAfv7xr48Bw5dUSzwAjDKzJCcKajoq2KBpump",
-    "spaet": true,
-    "t": 1797465194.7197301
-   },
-   {
-    "mint": "HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump",
-    "spaet": true,
-    "t": 1797465202.6663647
-   },
    {
     "mint": "6tLwfU4W9k2NF1i8jE2ZMn9rr9zCMs9Z6T4Gu41rpump",
     "spaet": true,
@@ -1338,6 +1323,44 @@
     "spaet": false,
     "symbol": "ElonCoin",
     "t": 1797468664.7389586
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "q4w4AktZGwf6anTC3iPcRRbgtied5JSQxN95Xi6pump",
+    "name": "Anthropug",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Anthropug",
+    "t": 1797468756.6398394
+   },
+   {
+    "mint": "2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump",
+    "spaet": true,
+    "t": 1797468803.8772798
+   },
+   {
+    "dauer": 155.7238700389862,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "291ZvaeKNURRaXi6qwqAWP9yMJr35nQmNRxJXmvGpump",
+    "name": "RIZZMAS3",
+    "sol": 0.31379573200000044,
+    "spaet": false,
+    "symbol": "RIZZMAS3",
+    "t": 1797468985.0419304
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AgKQQgJTvECzHsRpkqe9gPYZmxbDfTL6AHh6Y2aypump",
+    "name": "Butthole Intelligence",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BI",
+    "t": 1797468986.222079
    }
   ],
   "uebersicht": 1797466876.2540379
