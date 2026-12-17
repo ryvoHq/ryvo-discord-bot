@@ -956,7 +956,7 @@
   "Short FARTCOIN closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6310,
+ "laeufe": 6311,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -964,28 +964,6 @@
    1797504099.9365647
   ],
   "stunde": [
-   {
-    "dauer": 116.39676785469055,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "CpsyHrfJctF3iQ95wuZiXGinRKmyVzgA4aPZTHU9uoiq",
-    "name": "Weird Whitex",
-    "sol": 0.30152004599999993,
-    "spaet": false,
-    "symbol": "Weirdwhit",
-    "t": 1797500835.9201686
-   },
-   {
-    "dauer": 138.04230070114136,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8qTbrN3ZwT9GzkVDWUhDP7hyRfQt2hsFgagEcm1Kpump",
-    "name": "chair",
-    "sol": 0.41510531799999983,
-    "spaet": false,
-    "symbol": "ch",
-    "t": 1797501069.1265411
-   },
    {
     "mint": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump",
     "spaet": true,
@@ -1245,9 +1223,31 @@
     "mint": "DabRG6pdPhDgbq1q9ah7D9NvfVe3YAB8fvWK6znvpump",
     "spaet": true,
     "t": 1797504334.4860296
+   },
+   {
+    "dauer": 105.37179017066956,
+    "ersteller_verkauft": false,
+    "kaeufer": 78,
+    "mint": "GDai3CstYVwzZFhh1YGsghM2iRDbGt1XtZMryeKopump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.00535921200004,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1797504473.625676
+   },
+   {
+    "dauer": 109.6123468875885,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2PZnmkoyfdYJMU7e4DQgqXdgMdv4ZYkTK98Nxxddpump",
+    "name": "DOGE PAID",
+    "sol": 2.237032268,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1797504662.350647
    }
   ],
-  "uebersicht": 1797501052.503124
+  "uebersicht": 1797504698.9003808
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
