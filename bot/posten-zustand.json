@@ -956,19 +956,15 @@
   "Short FARTCOIN closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6316,
+ "laeufe": 6317,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797503499.2259188,
-   1797504099.9365647
+   1797504099.9365647,
+   1797506251.696681
   ],
   "stunde": [
-   {
-    "mint": "JDY8VSs5uBsoeQvDFScEiFqdj61NSn1Na1js6PBzpump",
-    "spaet": true,
-    "t": 1797502371.1896346
-   },
    {
     "dauer": 84.68580794334412,
     "ersteller_verkauft": true,
@@ -1164,6 +1160,17 @@
     "spaet": false,
     "symbol": "GTQ",
     "t": 1797505704.6888907
+   },
+   {
+    "dauer": 557.4279918670654,
+    "ersteller_verkauft": true,
+    "kaeufer": 716,
+    "mint": "5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump",
+    "name": "Snowball",
+    "sol": 84.91904996499956,
+    "spaet": false,
+    "symbol": "Snowball",
+    "t": 1797506064.4668376
    }
   ],
   "uebersicht": 1797504698.9003808
