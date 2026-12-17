@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-16",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-16",
- "ebenen_krypto": "2026-12-16",
+ "ebenen_krypto": "2026-12-17",
  "ebenen_trad": "2026-12-16",
  "ezb_tag": "2026-12-16",
  "gesehen": [
@@ -942,40 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6248,
+ "laeufe": 6249,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797485480.1913798
   ],
   "stunde": [
-   {
-    "dauer": 0.0024514198303222656,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "CjEV6E3xxuTjZqbUBhnzozRqvcs9e6zNPhsAYUcpump",
-    "name": "duh",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "DUH",
-    "t": 1797483532.000411
-   },
-   {
-    "mint": "pxiGJxT873KXfMSZ5cqES2LnJXAdju6eh8zt5p5pump",
-    "spaet": true,
-    "t": 1797483667.9924254
-   },
-   {
-    "dauer": 146.00263047218323,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "3JjXnHHBnzGcSAfUkCcS8mSfggbxyQZvFkQC4GFDdQR5",
-    "name": "Brainrot",
-    "sol": 0.20260102300000013,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1797483718.7414129
-   },
    {
     "dauer": 88.17523789405823,
     "ersteller_verkauft": false,
@@ -1237,6 +1210,39 @@
     "spaet": false,
     "symbol": "GENOME",
     "t": 1797486937.0038412
+   },
+   {
+    "dauer": 85.22763395309448,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "CGjWggKt2dPkZ9ig4XQzmCmWkDz5CnM6ZE1xBYhdbBgu",
+    "name": "Turbo Cat",
+    "sol": 0.20910354199999978,
+    "spaet": false,
+    "symbol": "CAT",
+    "t": 1797487045.2653153
+   },
+   {
+    "dauer": 129.76336812973022,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "BXpDVBGFgsKZoUvKq4uGY84Dg8uPE7FbHhDqgAxVtcUs",
+    "name": "Rocky Uinhim",
+    "sol": 0.17642902200000005,
+    "spaet": false,
+    "symbol": "ROCKYUI",
+    "t": 1797487079.0224977
+   },
+   {
+    "dauer": 96.83801126480103,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "4qm2Mwkw23Ui6aXfWc7SzqHkTLJ1Ht82xEmhGco1pump",
+    "name": "Porsche",
+    "sol": 0.6949077030000002,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1797487306.1726074
    }
   ],
   "uebersicht": 1797485779.8786132
