@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6280,
+ "laeufe": 6281,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,33 +962,6 @@
    1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 38.93304944038391,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "FqxEXhuUAQ33jFXTvSP5VkipnQP1ysrQQzygFEJ4pump",
-    "name": "Brok",
-    "sol": 85.00535913900003,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797492306.6596498
-   },
-   {
-    "dauer": 189.21422481536865,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "E26c4rZUXAmNNVs6JjK7oGZiVUVfMzX3Biupq58Cpump",
-    "name": "ford fiesta",
-    "sol": -0.01875865199999969,
-    "spaet": false,
-    "symbol": "Shitbox",
-    "t": 1797492343.694617
-   },
-   {
-    "mint": "4rh2KH3g9VjhkPhEd8g6Dxfp1A25BUSHecrb2vM3pump",
-    "spaet": true,
-    "t": 1797492538.6254451
-   },
    {
     "dauer": 112.42863011360168,
     "ersteller_verkauft": false,
@@ -1360,6 +1333,48 @@
     "spaet": false,
     "symbol": "CAP",
     "t": 1797495866.0376148
+   },
+   {
+    "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+    "spaet": true,
+    "t": 1797495899.1122568
+   },
+   {
+    "mint": "6AsWKf2wzptMRGLJ8KcKprjvj2mgLE3bBKwKkEfZgBaB",
+    "spaet": true,
+    "t": 1797495947.1390402
+   },
+   {
+    "mint": "ByCiPm44EDCAthXxe8hvfcW4hhBq8xnN5hsmZ2ZUpump",
+    "spaet": true,
+    "t": 1797495979.8455412
+   },
+   {
+    "mint": "BPf5weeA29otKSvksce1cBDeVT7eUnonf5aK4L4mpump",
+    "spaet": true,
+    "t": 1797496012.8279839
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3vgfcxnu6xCFGNYFqaxRirxkkX9NET7Jvdh5TDu9pump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797496067.402637
+   },
+   {
+    "dauer": 241.8243854045868,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "91uCpEG6D9eQjHHKhvpw9x8qNmhP3VYZp1SnfphfmF8Z",
+    "name": "Lucky Otter",
+    "sol": 0.05474235600000017,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797496168.1093953
    }
   ],
   "uebersicht": 1797493721.1040764
