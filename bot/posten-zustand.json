@@ -954,38 +954,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6266,
+ "laeufe": 6267,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797488832.2441576,
    1797490080.3666425,
    1797490680.9262302,
    1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 384.4038438796997,
-    "ersteller_verkauft": true,
-    "kaeufer": 562,
-    "mint": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
-    "name": "HODL",
-    "sol": 85.0053608770001,
-    "spaet": false,
-    "symbol": "HODL",
-    "t": 1797488702.678681
-   },
-   {
-    "dauer": 280.3728303909302,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "Fju3mYrvGmJ5ZMyJxaHfy66tkmb7Qa5gZEyJVM2Hpump",
-    "name": "The Chosen",
-    "sol": 0.07291613999999977,
-    "spaet": false,
-    "symbol": "Comeandsee",
-    "t": 1797488739.240818
-   },
    {
     "dauer": 48.70482659339905,
     "ersteller_verkauft": false,
@@ -1215,6 +1192,28 @@
     "spaet": false,
     "symbol": "MOOSE",
     "t": 1797492132.51931
+   },
+   {
+    "dauer": 38.93304944038391,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "FqxEXhuUAQ33jFXTvSP5VkipnQP1ysrQQzygFEJ4pump",
+    "name": "Brok",
+    "sol": 85.00535913900003,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797492306.6596498
+   },
+   {
+    "dauer": 189.21422481536865,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "E26c4rZUXAmNNVs6JjK7oGZiVUVfMzX3Biupq58Cpump",
+    "name": "ford fiesta",
+    "sol": -0.01875865199999969,
+    "spaet": false,
+    "symbol": "Shitbox",
+    "t": 1797492343.694617
    }
   ],
   "uebersicht": 1797489433.1238198
