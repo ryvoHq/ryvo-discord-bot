@@ -983,7 +983,7 @@
   "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6371,
+ "laeufe": 6372,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -991,22 +991,6 @@
    1797521335.928645
   ],
   "stunde": [
-   {
-    "mint": "Fk1mADyE5ufwfLYgH2gomwwypATojL6tWQbjGMU6pump",
-    "spaet": true,
-    "t": 1797517762.1456938
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EocY5oqqAcRi6ieT27VRANEpK6BmFjGH8J1qKS8pump",
-    "name": "National Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797517789.9851491
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1378,6 +1362,17 @@
     "spaet": false,
     "symbol": "ElonBull",
     "t": 1797521249.9816222
+   },
+   {
+    "dauer": 255.47111678123474,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8BRCF3Q6xr91CiZG3mV3cHqGg1Cm3hqat9fiPHQVpump",
+    "name": "Rogue Inu",
+    "sol": 0.08763868899999992,
+    "spaet": false,
+    "symbol": "RI",
+    "t": 1797521604.2049167
    }
   ],
   "uebersicht": 1797519754.3771675
