@@ -956,7 +956,7 @@
   "Short FARTCOIN closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6315,
+ "laeufe": 6316,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -964,27 +964,6 @@
    1797504099.9365647
   ],
   "stunde": [
-   {
-    "mint": "9QT5SVrdunmybkYNy2AgBL1d56PS84NJTW5v16rNpump",
-    "spaet": true,
-    "t": 1797502053.305041
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A6GZ7YsKW8SZ6MxopbqzKw9nsswb9eiDCTJyf3apump",
-    "name": "Rizzmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Rizzmas",
-    "t": 1797502171.6165814
-   },
-   {
-    "mint": "Avy9YN6PKAtuMdtFPHNdaRjyRNq19y3vy1Au7whSpump",
-    "spaet": true,
-    "t": 1797502284.5513077
-   },
    {
     "mint": "JDY8VSs5uBsoeQvDFScEiFqdj61NSn1Na1js6PBzpump",
     "spaet": true,
@@ -1174,6 +1153,17 @@
     "spaet": false,
     "symbol": "TWO",
     "t": 1797505209.8630424
+   },
+   {
+    "dauer": 159.36549043655396,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "9JGkUJ44eK68g2btTCCYAvuHSPDLAq5kbqAgHLakpump",
+    "name": "get rich quick ",
+    "sol": 0.2310478709999998,
+    "spaet": false,
+    "symbol": "GTQ",
+    "t": 1797505704.6888907
    }
   ],
   "uebersicht": 1797504698.9003808
