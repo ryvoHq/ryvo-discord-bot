@@ -956,29 +956,13 @@
   "Short FARTCOIN closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6323,
+ "laeufe": 6324,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797506251.696681
   ],
   "stunde": [
-   {
-    "mint": "DabRG6pdPhDgbq1q9ah7D9NvfVe3YAB8fvWK6znvpump",
-    "spaet": true,
-    "t": 1797504334.4860296
-   },
-   {
-    "dauer": 105.37179017066956,
-    "ersteller_verkauft": false,
-    "kaeufer": 78,
-    "mint": "GDai3CstYVwzZFhh1YGsghM2iRDbGt1XtZMryeKopump",
-    "name": "Bitcoin Pepe",
-    "sol": 85.00535921200004,
-    "spaet": false,
-    "symbol": "BITPE",
-    "t": 1797504473.625676
-   },
    {
     "dauer": 109.6123468875885,
     "ersteller_verkauft": true,
@@ -1126,6 +1110,17 @@
     "spaet": false,
     "symbol": "trench",
     "t": 1797507434.1121368
+   },
+   {
+    "dauer": 43.050530195236206,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "A9Z4mBtbhZzGqBnGTFNcYySnrny9Kqgf9zjYGnjszeHF",
+    "name": "Mega Moose",
+    "sol": 14.757697306999999,
+    "spaet": false,
+    "symbol": "MOOSE",
+    "t": 1797507869.8819356
    }
   ],
   "uebersicht": 1797504698.9003808
