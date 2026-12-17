@@ -955,25 +955,13 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6302,
+ "laeufe": 6303,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797498585.1182244,
    1797500452.8389773
   ],
   "stunde": [
-   {
-    "dauer": 1225.408932685852,
-    "ersteller_verkauft": false,
-    "kaeufer": 580,
-    "mint": "DW1dcKpq39LQNgAGVGFm5SdhHAnmWsiTuW2hZejZpump",
-    "name": "Full Send Wallet",
-    "sol": 85.00536122800001,
-    "spaet": false,
-    "symbol": "SEND",
-    "t": 1797498422.5822337
-   },
    {
     "mint": "F2FeJycxJxrbpA5zWdgcNP7QVQt8frFkLgZqEEmHpump",
     "spaet": true,
@@ -1268,6 +1256,27 @@
     "spaet": false,
     "symbol": "chartup",
     "t": 1797501896.3823075
+   },
+   {
+    "mint": "9QT5SVrdunmybkYNy2AgBL1d56PS84NJTW5v16rNpump",
+    "spaet": true,
+    "t": 1797502053.305041
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A6GZ7YsKW8SZ6MxopbqzKw9nsswb9eiDCTJyf3apump",
+    "name": "Rizzmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Rizzmas",
+    "t": 1797502171.6165814
+   },
+   {
+    "mint": "Avy9YN6PKAtuMdtFPHNdaRjyRNq19y3vy1Au7whSpump",
+    "spaet": true,
+    "t": 1797502284.5513077
    }
   ],
   "uebersicht": 1797501052.503124
