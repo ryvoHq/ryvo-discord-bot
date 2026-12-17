@@ -979,25 +979,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680",
   "Short S&P 500 closed, loss -1.05R",
   "Short FARTCOIN closed, loss -1.02R",
-  "Short WTI crude closed, loss -1.02R"
+  "Short WTI crude closed, loss -1.02R",
+  "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6358,
+ "laeufe": 6359,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 168.82456350326538,
-    "ersteller_verkauft": false,
-    "kaeufer": 79,
-    "mint": "4jvWwTT1hGLmh5WfccZgAZkuNwNZ5hxKfC9uqLTqpump",
-    "name": "X Money",
-    "sol": 85.78044016999992,
-    "spaet": false,
-    "symbol": "X Money",
-    "t": 1797514301.5984213
-   },
    {
     "dauer": 552.3205170631409,
     "ersteller_verkauft": false,
@@ -1175,6 +1165,22 @@
     "mint": "Cqs4sv4bUzw3TMhAgvZtLVTQwAnwgPNkNvwqTM5qpump",
     "spaet": true,
     "t": 1797517590.0870214
+   },
+   {
+    "mint": "Fk1mADyE5ufwfLYgH2gomwwypATojL6tWQbjGMU6pump",
+    "spaet": true,
+    "t": 1797517762.1456938
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EocY5oqqAcRi6ieT27VRANEpK6BmFjGH8J1qKS8pump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797517789.9851491
    }
   ],
   "uebersicht": 1797516063.46863
@@ -1199,7 +1205,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797000441.6198072,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1797346636.3941748,
+  "xyz:NVDA": 1797517961.5563278,
   "xyz:SILVER": 1797346333.4272158,
   "xyz:TSLA": 1797431713.8350363,
   "xyz:XYZ100": 1796913647.9270172
