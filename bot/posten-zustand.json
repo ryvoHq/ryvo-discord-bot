@@ -954,35 +954,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6255,
+ "laeufe": 6256,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797488832.2441576
   ],
   "stunde": [
-   {
-    "dauer": 75.06466102600098,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "GegZjCueu6KPB9LxQ5MhXZveTVvJfnD5TVRgnJr4pump",
-    "name": "pandoku",
-    "sol": 3.225802936,
-    "spaet": false,
-    "symbol": "pandoku",
-    "t": 1797485645.604422
-   },
-   {
-    "dauer": 109.32044053077698,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "Cw3ymh5XsPrCina2KMF3TKPw3CrFQCioxxuVLeR5pump",
-    "name": "chirp",
-    "sol": 0.3195978649999999,
-    "spaet": false,
-    "symbol": "chirp",
-    "t": 1797485712.0295844
-   },
    {
     "dauer": 234.77524662017822,
     "ersteller_verkauft": true,
@@ -1217,9 +1195,20 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797489091.1297603
+   },
+   {
+    "dauer": 1959.9619965553284,
+    "ersteller_verkauft": true,
+    "kaeufer": 47,
+    "mint": "QR6fxstNZB9i5pLExtEDULYjJErZMRotuzejsxDpump",
+    "name": "CPR Sheep",
+    "sol": 85.00535918100003,
+    "spaet": false,
+    "symbol": "CPR",
+    "t": 1797489432.1397257
    }
   ],
-  "uebersicht": 1797485779.8786132
+  "uebersicht": 1797489433.1238198
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
