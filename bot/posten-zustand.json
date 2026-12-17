@@ -990,54 +990,11 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6455,
+ "laeufe": 6456,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 144.87843346595764,
-    "ersteller_verkauft": false,
-    "kaeufer": 567,
-    "mint": "9tnndtaXc8VdziQ4nYPHnd8hWrC4vn1ZZoUpTtN5pump",
-    "name": "Peni",
-    "sol": 85.9238434519999,
-    "spaet": false,
-    "symbol": "PENI",
-    "t": 1797540997.0674398
-   },
-   {
-    "dauer": 61.412031412124634,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "4tuQaAUvj1PpA2c5XAobkhGWGhzshHnPbMEV43Vapump",
-    "name": "guy with a fetish",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GWAF",
-    "t": 1797541053.4619946
-   },
-   {
-    "mint": "4cyXgJWzJcx3TNgqbhpnWSwwZELdvHtRNJcTs8hTpump",
-    "spaet": true,
-    "t": 1797541072.5808542
-   },
-   {
-    "mint": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
-    "spaet": true,
-    "t": 1797541222.3980823
-   },
-   {
-    "dauer": 121.18378448486328,
-    "ersteller_verkauft": true,
-    "kaeufer": 337,
-    "mint": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
-    "name": "Crimeless Coin",
-    "sol": 85.005359551,
-    "spaet": false,
-    "symbol": "CRIMELESS",
-    "t": 1797541261.124525
-   },
    {
     "dauer": 509.05241894721985,
     "ersteller_verkauft": true,
@@ -1432,6 +1389,16 @@
     "spaet": false,
     "symbol": "EARTH(MODDED)",
     "t": 1797544499.852168
+   },
+   {
+    "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+    "spaet": true,
+    "t": 1797544583.9554222
+   },
+   {
+    "mint": "FVhxUsHbBF9EmwfxMxPmdmyviH3U948PH8UsAuvZpump",
+    "spaet": true,
+    "t": 1797544644.8457336
    }
   ],
   "uebersicht": 1797543019.9199216
@@ -1496,7 +1463,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-16",
+ "swing_tag": "2026-12-17",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-17"
