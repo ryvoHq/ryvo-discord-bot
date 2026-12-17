@@ -997,7 +997,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6469,
+ "laeufe": 6470,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1006,27 +1006,6 @@
    1797548514.6866014
   ],
   "stunde": [
-   {
-    "mint": "ERAsAr4RbaAR4KuswqaPmr8Nju1Wx4x2Ty6EQqGtpump",
-    "spaet": true,
-    "t": 1797544977.5037427
-   },
-   {
-    "mint": "4BbuHWhRnWK61gTfvZUxH9GKy9ZHybjQPHN8QvRwpump",
-    "spaet": true,
-    "t": 1797544979.6467113
-   },
-   {
-    "dauer": 78.51379179954529,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "HRn2Vdb56gaYyr4vTx41z1qpi9FpE3JGjUj55mdEpump",
-    "name": "BLU",
-    "sol": 0.8761698889999998,
-    "spaet": false,
-    "symbol": "BLU",
-    "t": 1797544984.7474008
-   },
    {
     "dauer": 40.43246555328369,
     "ersteller_verkauft": true,
@@ -1353,6 +1332,39 @@
     "spaet": false,
     "symbol": "EDGE",
     "t": 1797548466.3957393
+   },
+   {
+    "dauer": 59.1640362739563,
+    "ersteller_verkauft": true,
+    "kaeufer": 273,
+    "mint": "DP5B1FkfhAyzZHJbgmSp3R4vsHc3KsKnAFJefT7hpump",
+    "name": "Edgenet",
+    "sol": 60.729083780999936,
+    "spaet": false,
+    "symbol": "EDGENET",
+    "t": 1797548520.1629708
+   },
+   {
+    "dauer": 155.5024836063385,
+    "ersteller_verkauft": true,
+    "kaeufer": 537,
+    "mint": "5xkS5q88AM2V4kj6usUEKN9bJdbU1rML9gXBZ29Vh8KE",
+    "name": "ARTEX",
+    "sol": 64.39347197599973,
+    "spaet": false,
+    "symbol": "ARTEX",
+    "t": 1797548691.8609679
+   },
+   {
+    "dauer": 127.21914672851562,
+    "ersteller_verkauft": true,
+    "kaeufer": 318,
+    "mint": "AKasbCFhsgaDV7cFcyHvZMQ2j4MM6QFr8ubq9WTCpump",
+    "name": "ARTEX",
+    "sol": 79.60532613600012,
+    "spaet": false,
+    "symbol": "ARTEX",
+    "t": 1797548760.9696493
    }
   ],
   "uebersicht": 1797546668.7934415
