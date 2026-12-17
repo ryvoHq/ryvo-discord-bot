@@ -957,47 +957,15 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6337,
+ "laeufe": 6338,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797510497.140579,
-   1797510497.140579
+   1797510497.140579,
+   1797512072.4793363
   ],
   "stunde": [
-   {
-    "dauer": 13.084808826446533,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "GJHU1jsm5SZxHs1bcAjfKePqjnZ7f6eF48vQgz82Y6kW",
-    "name": "Rogue Mochi",
-    "sol": 5.231652625000001,
-    "spaet": false,
-    "symbol": "MOCHI",
-    "t": 1797508227.9130435
-   },
-   {
-    "dauer": 24.692636013031006,
-    "ersteller_verkauft": false,
-    "kaeufer": 68,
-    "mint": "F5atb378tqCx1LXgqbqBvCYXd9dsHVr1M6yDZ5qzpump",
-    "name": "X Money",
-    "sol": 85.00535918500003,
-    "spaet": false,
-    "symbol": "X Money",
-    "t": 1797508354.857915
-   },
-   {
-    "dauer": 340.0988657474518,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "4kaLaDRBzyy8KNAGh1VLLTwfR7rjRd1tUGLE4po2pump",
-    "name": "Sofia",
-    "sol": 0.1662026840000006,
-    "spaet": false,
-    "symbol": "SOFIA",
-    "t": 1797508432.6090512
-   },
    {
     "dauer": 39.779040575027466,
     "ersteller_verkauft": true,
@@ -1341,6 +1309,22 @@
     "spaet": false,
     "symbol": "CAT",
     "t": 1797511422.2947717
+   },
+   {
+    "dauer": 551.5878343582153,
+    "ersteller_verkauft": true,
+    "kaeufer": 773,
+    "mint": "DRHYB1QFPgARtiTU3RhKzdxyhyAZtmpng7ZbwZsffXhj",
+    "name": "The Last Penguin",
+    "sol": 84.86675497899958,
+    "spaet": false,
+    "symbol": "Penguin",
+    "t": 1797511783.1391535
+   },
+   {
+    "mint": "6XnEsoJ12WYnuC2fZwbYHB2DzYHosMevxDxFBU9Gpump",
+    "spaet": true,
+    "t": 1797511790.7442942
    }
   ],
   "uebersicht": 1797508697.0884356
