@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6211,
+ "laeufe": 6212,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,39 +951,6 @@
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "dauer": 101.3376317024231,
-    "ersteller_verkauft": false,
-    "kaeufer": 384,
-    "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
-    "name": "The Final Coin",
-    "sol": 77.29059863599998,
-    "spaet": false,
-    "symbol": "Coin",
-    "t": 1797473576.6234932
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9bM2fzTM2cWdQG4PXTMPfS5R2suNkyCpw19y5K1Zpump",
-    "name": "MARVEL ENTER",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797473580.2536714
-   },
-   {
-    "dauer": 1031.7014517784119,
-    "ersteller_verkauft": false,
-    "kaeufer": 479,
-    "mint": "67T7kbN9PBC2ujwfw7YJZoEvEekiFg14UMSceL4BNasF",
-    "name": "Pablito",
-    "sol": 51.38283000099997,
-    "spaet": false,
-    "symbol": "Pablo",
-    "t": 1797473620.4931006
-   },
    {
     "mint": "37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump",
     "spaet": true,
@@ -1246,6 +1213,39 @@
     "spaet": false,
     "symbol": "POICHONK",
     "t": 1797476824.2211723
+   },
+   {
+    "dauer": 95.94027876853943,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "BXXwJP4bUsewHbPXjXVN39vimuGZJYXTbLXi5f9Dpump",
+    "name": "Dog Think",
+    "sol": 0.34590680599999996,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1797476938.3571336
+   },
+   {
+    "dauer": 55.04358792304993,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "7JJkoGcZp7Kch3uM3mbWynNR1o4G8d9sgziLinWgpump",
+    "name": "TwoStrangers",
+    "sol": 84.955976455,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1797477185.0252638
+   },
+   {
+    "dauer": 481.0560450553894,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "3xVwKAaZEueGzWrLWEsci236BShWmzStiZCYE1YCpump",
+    "name": "SPACEXTRUMP",
+    "sol": 0.265015226,
+    "spaet": false,
+    "symbol": "TRUMPX",
+    "t": 1797477217.6600943
    }
   ],
   "uebersicht": 1797474196.2686403
