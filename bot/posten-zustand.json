@@ -957,7 +957,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6327,
+ "laeufe": 6328,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1237,6 +1237,33 @@
     "spaet": false,
     "symbol": "ANSEM",
     "t": 1797508934.0463781
+   },
+   {
+    "dauer": 40.79381322860718,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "4SKror6eMXHRZ8f1XKfnqZVsDurjvPVpghcjsfoQpump",
+    "name": "USMS",
+    "sol": 0.00408732899999999,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1797509044.401634
+   },
+   {
+    "mint": "Fc62CcgoT9igy3GYvmHKKJ3CwWgAw7vqUbbeSokgpump",
+    "spaet": true,
+    "t": 1797509154.3695805
+   },
+   {
+    "dauer": 244.69511461257935,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "43FSphuLkpnGxh95qqGgVukDvgodyLrsrN3Pqmyopump",
+    "name": "Whaleback",
+    "sol": 0.038477496999999465,
+    "spaet": false,
+    "symbol": "WHALE",
+    "t": 1797509250.4615986
    }
   ],
   "uebersicht": 1797508697.0884356
