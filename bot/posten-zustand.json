@@ -942,59 +942,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6198,
+ "laeufe": 6199,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797469931.6447415,
    1797470831.6389093,
    1797472997.6274152
   ],
   "stunde": [
-   {
-    "dauer": 1464.5436186790466,
-    "ersteller_verkauft": false,
-    "kaeufer": 352,
-    "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
-    "name": "Post Quantum",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1797469805.9296167
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump",
-    "name": "Anthropug",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Anthropug",
-    "t": 1797469890.7889264
-   },
-   {
-    "dauer": 409.07963824272156,
-    "ersteller_verkauft": true,
-    "kaeufer": 420,
-    "mint": "2ZqfV3pcyKZiQJuAtuEnuj8ygJbWFRKzDLDst1Hypump",
-    "name": "Beenz",
-    "sol": 89.24715692599976,
-    "spaet": false,
-    "symbol": "Beenz",
-    "t": 1797469903.2589622
-   },
-   {
-    "dauer": 1293.5469584465027,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "3WWNjZJ3PshuZdJFKJNuXwwShLdTp9H3nX29edAJpump",
-    "name": "Fake",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FAKE",
-    "t": 1797469957.7955804
-   },
    {
     "dauer": 85.38485217094421,
     "ersteller_verkauft": true,
@@ -1330,6 +1285,28 @@
     "spaet": false,
     "symbol": "Pablo",
     "t": 1797473210.4282873
+   },
+   {
+    "dauer": 101.3376317024231,
+    "ersteller_verkauft": false,
+    "kaeufer": 384,
+    "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+    "name": "The Final Coin",
+    "sol": 77.29059863599998,
+    "spaet": false,
+    "symbol": "Coin",
+    "t": 1797473576.6234932
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9bM2fzTM2cWdQG4PXTMPfS5R2suNkyCpw19y5K1Zpump",
+    "name": "MARVEL ENTER",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797473580.2536714
    }
   ],
   "uebersicht": 1797470531.7066727
