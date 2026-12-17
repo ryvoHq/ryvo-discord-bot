@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-17",
  "ebenen_krypto": "2026-12-17",
  "ebenen_trad": "2026-12-17",
- "ezb_tag": "2026-12-16",
+ "ezb_tag": "2026-12-17",
  "gesehen": [
   "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
   "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-jetzt-live-dritte-zinserhoehung-seit-juni-das-sagt-lagarde/100278642.html",
@@ -983,23 +983,14 @@
   "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6370,
+ "laeufe": 6371,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797521035.2457871
+   1797521035.2457871,
+   1797521335.928645
   ],
   "stunde": [
-   {
-    "mint": "AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg",
-    "spaet": true,
-    "t": 1797517456.2287035
-   },
-   {
-    "mint": "Cqs4sv4bUzw3TMhAgvZtLVTQwAnwgPNkNvwqTM5qpump",
-    "spaet": true,
-    "t": 1797517590.0870214
-   },
    {
     "mint": "Fk1mADyE5ufwfLYgH2gomwwypATojL6tWQbjGMU6pump",
     "spaet": true,
@@ -1349,6 +1340,44 @@
     "mint": "Cw1H9AHaPZ6YnPHQQBwNdUuMyn8WHF3FifiKJqaCzo44",
     "spaet": true,
     "t": 1797521017.4366033
+   },
+   {
+    "dauer": 237.4591817855835,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "F6vhbKNmaQ3gF4GtzDz941D1XyjBnQWDGT3RSz2bpump",
+    "name": "Bored Goon",
+    "sol": 0.10768409699999995,
+    "spaet": false,
+    "symbol": "BGN",
+    "t": 1797521112.0218673
+   },
+   {
+    "dauer": 0.001828908920288086,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "mqDogGEEZ1Q8LkPuBSTiZqvq4DdxSFk42ab7k6zpump",
+    "name": "I Was Napping",
+    "sol": 85.00535905800001,
+    "spaet": false,
+    "symbol": "SEEDS",
+    "t": 1797521115.3978314
+   },
+   {
+    "mint": "FT5r3nFnhsvH2gRKdSrGLXb6BX3JUiUZiJMghCccpump",
+    "spaet": true,
+    "t": 1797521165.1610684
+   },
+   {
+    "dauer": 246.2016224861145,
+    "ersteller_verkauft": true,
+    "kaeufer": 611,
+    "mint": "2Z4MKVMj9juyjJTFbJLAykGHDXj585byqPUi9DkEpump",
+    "name": "ElonBull",
+    "sol": 85.005360379,
+    "spaet": false,
+    "symbol": "ElonBull",
+    "t": 1797521249.9816222
    }
   ],
   "uebersicht": 1797519754.3771675
