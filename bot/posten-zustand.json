@@ -942,27 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6243,
+ "laeufe": 6244,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797482426.8202379,
    1797483027.0154932,
    1797483326.6088498,
    1797485480.1913798
   ],
   "stunde": [
-   {
-    "dauer": 1534.757996082306,
-    "ersteller_verkauft": true,
-    "kaeufer": 587,
-    "mint": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
-    "name": "ORDOK",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ORDOK",
-    "t": 1797482422.9149506
-   },
    {
     "dauer": 384.1321976184845,
     "ersteller_verkauft": true,
@@ -1268,6 +1256,28 @@
     "spaet": false,
     "symbol": "chirp",
     "t": 1797485712.0295844
+   },
+   {
+    "dauer": 234.77524662017822,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "DkBqRF1DThrLaHg5zHKPXazggHzoukx5ySni1nB7pump",
+    "name": "FROGGER",
+    "sol": 0.24210647200000093,
+    "spaet": false,
+    "symbol": "FROGGER",
+    "t": 1797485958.7453318
+   },
+   {
+    "dauer": 159.4953236579895,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "6pX7QFxp2Cqd4GvxfqjjLC5Vs7DbQBkbNEVqsShKpump",
+    "name": "Le Nemo Chonk",
+    "sol": 0.5046102929999999,
+    "spaet": false,
+    "symbol": "NEMO",
+    "t": 1797485961.1132247
    }
   ],
   "uebersicht": 1797485779.8786132
