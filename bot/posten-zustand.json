@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6262,
+ "laeufe": 6263,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,33 +963,6 @@
    1797490680.9262302
   ],
   "stunde": [
-   {
-    "dauer": 155.56359148025513,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "9VjavzUjCJPQKfFSxT98xWyjqWBYwFeZfFUKbsDtpump",
-    "name": "17/Dec",
-    "sol": 0.06302201599999982,
-    "spaet": false,
-    "symbol": "2026",
-    "t": 1797487478.9536233
-   },
-   {
-    "mint": "4NAhVHTgQzXUiYJ5axfXZ7oopfutrSES9oP8WxHypump",
-    "spaet": true,
-    "t": 1797487568.2122216
-   },
-   {
-    "dauer": 93.47463798522949,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "7q8g8Fx5eAgHhZxg5N8MiSYLqtKLUKaoDS4GGMD3pump",
-    "name": "FROGGER",
-    "sol": 0.30019768900000027,
-    "spaet": false,
-    "symbol": "FROGGER",
-    "t": 1797487572.855897
-   },
    {
     "dauer": 115.69854807853699,
     "ersteller_verkauft": true,
@@ -1203,6 +1176,17 @@
     "spaet": false,
     "symbol": "BASEDBUL",
     "t": 1797490895.3948786
+   },
+   {
+    "dauer": 177.43185544013977,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "GuPC473YFqptkpgQegRCyuhgqfxnr9cnVUAQZMAupump",
+    "name": "TIKA",
+    "sol": 1.5011140999999988,
+    "spaet": false,
+    "symbol": "TIKA",
+    "t": 1797491034.4494674
    }
   ],
   "uebersicht": 1797489433.1238198
