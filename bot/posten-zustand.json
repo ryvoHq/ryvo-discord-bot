@@ -982,25 +982,13 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6350,
+ "laeufe": 6351,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797512072.4793363,
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "dauer": 1039.3983590602875,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "5KRaoVeeNJwfiFATzwpNxvqf8GAnwZpcKon653RBigDp",
-    "name": "Based Snail",
-    "sol": 0.10906726200000014,
-    "spaet": false,
-    "symbol": "SNAIL",
-    "t": 1797512112.1813107
-   },
    {
     "dauer": 52.89087390899658,
     "ersteller_verkauft": false,
@@ -1174,6 +1162,28 @@
     "spaet": false,
     "symbol": "FckTrump",
     "t": 1797515339.5395427
+   },
+   {
+    "dauer": 152.41757225990295,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "6qccseG57p1LhjatL942fKVT2QMgAvacgF5huFxWpump",
+    "name": "smolting",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "smolting",
+    "t": 1797515651.4993246
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797515725.4809206
    }
   ],
   "uebersicht": 1797512373.3228688
