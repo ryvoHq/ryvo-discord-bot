@@ -942,54 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6187,
+ "laeufe": 6188,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797466876.2540379,
    1797468076.196917,
    1797469631.5223422,
    1797469931.6447415
   ],
   "stunde": [
-   {
-    "dauer": 267.0201063156128,
-    "ersteller_verkauft": false,
-    "kaeufer": 966,
-    "mint": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
-    "name": "Gincoin",
-    "sol": 86.23834991900003,
-    "spaet": false,
-    "symbol": "GIN",
-    "t": 1797466676.362084
-   },
-   {
-    "dauer": 441.8443112373352,
-    "ersteller_verkauft": false,
-    "kaeufer": 356,
-    "mint": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
-    "name": "Outbid",
-    "sol": 85.12263041399999,
-    "spaet": false,
-    "symbol": "OUTBID",
-    "t": 1797466697.2713459
-   },
-   {
-    "dauer": 339.1207311153412,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "5cZcXQLudtAF5SFukYJhWm1t5fUsV9tU6YjiRjFPpump",
-    "name": "Megan Fox",
-    "sol": 0.04824034000000016,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1797466742.7133627
-   },
-   {
-    "mint": "Gu8QgmQdnPC13p6WHeaRyxdhKcP7NidHzgAsUK77pump",
-    "spaet": true,
-    "t": 1797466812.3243086
-   },
    {
     "dauer": 156.8740611076355,
     "ersteller_verkauft": true,
@@ -1437,9 +1398,42 @@
     "mint": "2mnrQgUja3vQBpLRU6jV84Z6aRN3uSQp7BSWAWhzpump",
     "spaet": true,
     "t": 1797470227.1544635
+   },
+   {
+    "dauer": 402.75983023643494,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "He44cDy6J7AmYLNBHrTbD6qT5diuramVr9y6WWCyQbE6",
+    "name": "Super Dog",
+    "sol": 0.250451878,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1797470264.4748447
+   },
+   {
+    "dauer": 226.70296478271484,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "o91sDg8LMNXB6dDdgd3Bhz3Ag67NSmnuec8z34Qpump",
+    "name": "SPERM",
+    "sol": 1.0239536589999987,
+    "spaet": false,
+    "symbol": "SPERM",
+    "t": 1797470316.4502444
+   },
+   {
+    "dauer": 181.09053754806519,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+    "name": "Butthole Intelligence",
+    "sol": 85.00535919900004,
+    "spaet": false,
+    "symbol": "BI",
+    "t": 1797470459.8410823
    }
   ],
-  "uebersicht": 1797466876.2540379
+  "uebersicht": 1797470531.7066727
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
