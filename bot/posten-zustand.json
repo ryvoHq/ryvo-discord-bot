@@ -952,10 +952,11 @@
  "lab_scan": "2026-12-17",
  "lab_tageslog": [
   "Short EUR/USD 00:11 UTC, open at 1.0680",
-  "Short S&P 500 closed, loss -1.05R"
+  "Short S&P 500 closed, loss -1.05R",
+  "Short FARTCOIN closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6307,
+ "laeufe": 6308,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,6 +1213,39 @@
     "spaet": false,
     "symbol": "Binu",
     "t": 1797503436.6339417
+   },
+   {
+    "dauer": 136.91760396957397,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "HCaFLZTELpV3tnEspefrBYcZvYp5xresuhziHzhfpump",
+    "name": "OldAnaconda",
+    "sol": 0.17391580999999998,
+    "spaet": false,
+    "symbol": "Dragon90",
+    "t": 1797503543.8726218
+   },
+   {
+    "dauer": 113.30532598495483,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "9FqsoSVhCBm3KXeSWAg3pgQVgzrABcgtToAUs942pump",
+    "name": "Bitcoin Pepe",
+    "sol": 85.00535917900001,
+    "spaet": false,
+    "symbol": "BITPE",
+    "t": 1797503603.7506623
+   },
+   {
+    "dauer": 575.6738557815552,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Eqnkk65bMxMT5QF3DsEWn25VHAT14atWUcu5jK2Kpump",
+    "name": "chartup",
+    "sol": 0.0819917130000001,
+    "spaet": false,
+    "symbol": "chartup",
+    "t": 1797503612.2500887
    }
   ],
   "uebersicht": 1797501052.503124

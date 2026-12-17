@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 17.12.2026 10:31 UTC · 12 abgeschlossen · 2 Gewinner · Summe -7.11R · 10 offen
+**Stand:** 17.12.2026 10:36 UTC · 13 abgeschlossen · 2 Gewinner · Summe -8.13R · 9 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 9 | PEPE | short | 2026-12-05T00:13 | 0.0027 | 0.0032 | 0.0017 | zu (stop) | 0.0032 | -1.01 | Stopped after 1 days; best point was +0.2R. |
 | 10 | BONK | short | 2026-12-05T00:13 | 0.0017 | 0.0019 | 0.0011 | zu (stop) | 0.0019 | -1.01 | Stopped after 2 days; best point was +0.2R. |
 | 11 | POPCAT | short | 2026-12-05T00:13 | 0.0212 | 0.0249 | 0.0138 | zu (stop) | 0.0250 | -1.02 | Stopped after 4 days; best point was +0.3R. |
-| 12 | FARTCOIN | short | 2026-12-05T00:13 | 0.0573 | 0.0704 | 0.0310 | offen | – | – |  |
+| 12 | FARTCOIN | short | 2026-12-05T00:13 | 0.0573 | 0.0704 | 0.0310 | zu (stop) | 0.0706 | -1.02 | Stopped after 12 days; best point was +0.6R. |
 | 13 | PENGU | short | 2026-12-05T00:13 | 0.0033 | 0.0039 | 0.0021 | offen | – | – |  |
 | 14 | MOODENG | short | 2026-12-05T00:13 | 0.0220 | 0.0261 | 0.0138 | zu (stop) | 0.0261 | -1.02 | Stopped after 2 days; best point was +0.1R. |
 | 15 | BRETT | short | 2026-12-05T00:13 | 0.0025 | 0.0029 | 0.0017 | zu (stop) | 0.0029 | -1.02 | Stopped after 1 days; best point was +0.3R. |
