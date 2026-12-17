@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6207,
+ "laeufe": 6208,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,38 +951,6 @@
    1797474196.2686403
   ],
   "stunde": [
-   {
-    "mint": "EPzE7b8gwqpohLbtQaG2eYX54mTHMgtkF2QbJddzpump",
-    "spaet": true,
-    "t": 1797472151.146719
-   },
-   {
-    "mint": "13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump",
-    "spaet": true,
-    "t": 1797472350.085
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EFYZXheE8UJcde6Yxu4thUbBrMAtS6ZyYo4ExisMpump",
-    "name": "NOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797472376.6521947
-   },
-   {
-    "dauer": 94.6402006149292,
-    "ersteller_verkauft": false,
-    "kaeufer": 314,
-    "mint": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
-    "name": "Pablito",
-    "sol": 78.50824708199997,
-    "spaet": false,
-    "symbol": "Pablito",
-    "t": 1797472386.7158403
-   },
    {
     "dauer": 854.2056102752686,
     "ersteller_verkauft": true,
@@ -1208,6 +1176,54 @@
     "mint": "w2QNyVuSZP9MMJUeWc3zYpU8wcpck33vmQohqSJpump",
     "spaet": true,
     "t": 1797475711.6113582
+   },
+   {
+    "mint": "4Dx14gQ8Jw2aAdRsLyvsPgdVCWPqP3ta7VhTLjLtpump",
+    "spaet": true,
+    "t": 1797475799.7144713
+   },
+   {
+    "dauer": 79.79995226860046,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "EEtzPXyZwFxrHtSc9uRYKakS95VW9ZiKxQd2t13Mpump",
+    "name": "mayhem.ape",
+    "sol": 1.4315469579999998,
+    "spaet": false,
+    "symbol": "MayhemApe",
+    "t": 1797475876.294566
+   },
+   {
+    "mint": "AdhEhfngPger88HZGByVDsiJ2KYify64HnbhD73TWrHB",
+    "spaet": true,
+    "t": 1797475963.9507582
+   },
+   {
+    "mint": "35L6ENts6cTUcqEoqshDA1AwXxrVc6xbASmUxQ3hyYsT",
+    "spaet": true,
+    "t": 1797475976.3937724
+   },
+   {
+    "dauer": 227.47515034675598,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "2jU5Ywvq2ptbJhZtUYDtzcy34BTz6F7Ss3XMKcqHpump",
+    "name": "100000",
+    "sol": 0.8187308020000003,
+    "spaet": false,
+    "symbol": "100001",
+    "t": 1797475983.9874754
+   },
+   {
+    "dauer": 108.9244532585144,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "2zmVsxffm278BSRsE7Tc8J69bfNXJ9yGgcx6YSVFpump",
+    "name": "SAMSUNG",
+    "sol": 1.2006977959999994,
+    "spaet": false,
+    "symbol": "SAMSUNG",
+    "t": 1797475989.843041
    }
   ],
   "uebersicht": 1797474196.2686403
