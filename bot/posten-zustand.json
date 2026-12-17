@@ -954,24 +954,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6258,
+ "laeufe": 6259,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797488832.2441576
+   1797488832.2441576,
+   1797490080.3666425
   ],
   "stunde": [
-   {
-    "dauer": 174.21822714805603,
-    "ersteller_verkauft": false,
-    "kaeufer": 339,
-    "mint": "8u1mDsLbUtJ6ekA2LzW17SMM9yQTz2XdmMn1xHyvpump",
-    "name": "Epsteinu",
-    "sol": 85.00536000899982,
-    "spaet": false,
-    "symbol": "Epsteinu",
-    "t": 1797486198.2461636
-   },
    {
     "mint": "3ggvj41gXcqJ5qEkeZ9rLnwLzRoNEeLZ4HC7MdxewWQd",
     "spaet": true,
@@ -1200,6 +1190,17 @@
     "spaet": false,
     "symbol": "Mipuchi",
     "t": 1797489698.2875507
+   },
+   {
+    "dauer": 433.2124938964844,
+    "ersteller_verkauft": true,
+    "kaeufer": 403,
+    "mint": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+    "name": "Pixel Rainbow",
+    "sol": 84.85188688400021,
+    "spaet": false,
+    "symbol": "Pixel",
+    "t": 1797490047.025629
    }
   ],
   "uebersicht": 1797489433.1238198
