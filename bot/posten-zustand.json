@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6208,
+ "laeufe": 6209,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,17 +951,6 @@
    1797474196.2686403
   ],
   "stunde": [
-   {
-    "dauer": 854.2056102752686,
-    "ersteller_verkauft": true,
-    "kaeufer": 322,
-    "mint": "Bpch1GJHGnGesoDgy1FWk8GhqpgdinDz4pu1xwJ7pump",
-    "name": "mythos(jailbreak:451)deployed",
-    "sol": 72.2777698590002,
-    "spaet": false,
-    "symbol": "m/451",
-    "t": 1797472724.180158
-   },
    {
     "mint": "W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump",
     "spaet": true,
@@ -1224,6 +1213,28 @@
     "spaet": false,
     "symbol": "SAMSUNG",
     "t": 1797475989.843041
+   },
+   {
+    "dauer": 111.15961623191833,
+    "ersteller_verkauft": false,
+    "kaeufer": 172,
+    "mint": "HhAUJo1m6XnGh8vmGT1AXZRmpN7ZXWTnArUqt8Sdpump",
+    "name": "ordynals",
+    "sol": 79.61474210099992,
+    "spaet": false,
+    "symbol": "ORDYNALS",
+    "t": 1797476056.73557
+   },
+   {
+    "dauer": 165.8729875087738,
+    "ersteller_verkauft": true,
+    "kaeufer": 380,
+    "mint": "FSqdSLSTNs2XFdpmzafpUtBsJrTDFM2EgC1NGJ2CFW3C",
+    "name": "Post Quantum Cat",
+    "sol": 84.90758255899989,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1797476250.1875906
    }
   ],
   "uebersicht": 1797474196.2686403
