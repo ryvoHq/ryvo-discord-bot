@@ -942,53 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6197,
+ "laeufe": 6198,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797469631.5223422,
    1797469931.6447415,
    1797470831.6389093,
    1797472997.6274152
   ],
   "stunde": [
-   {
-    "dauer": 1099.0393092632294,
-    "ersteller_verkauft": false,
-    "kaeufer": 413,
-    "mint": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
-    "name": "Riko the Monkey",
-    "sol": 86.7391157659999,
-    "spaet": false,
-    "symbol": "RIKO",
-    "t": 1797469428.825905
-   },
-   {
-    "mint": "4TF45p9WTzfE8kSzbkPrFHjPrMkfqyzMSpAVksT6pump",
-    "spaet": true,
-    "t": 1797469463.3050463
-   },
-   {
-    "mint": "37QGPHhBNmqUPyijASKYe7smxCaMoWTQ3jMjCf6upump",
-    "spaet": true,
-    "t": 1797469478.556957
-   },
-   {
-    "mint": "9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump",
-    "spaet": true,
-    "t": 1797469635.051646
-   },
-   {
-    "dauer": 188.03982019424438,
-    "ersteller_verkauft": true,
-    "kaeufer": 363,
-    "mint": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
-    "name": "Joyride",
-    "sol": 49.90491276499984,
-    "spaet": false,
-    "symbol": "Joyride",
-    "t": 1797469685.9889102
-   },
    {
     "dauer": 1464.5436186790466,
     "ersteller_verkauft": false,
@@ -1335,6 +1297,39 @@
     "mint": "W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump",
     "spaet": true,
     "t": 1797472938.2208467
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3se9o3ivDpRzZGeHujk5K96Lxd43awTbE512XqGSpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797473059.5645924
+   },
+   {
+    "dauer": 131.20396518707275,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "BH9LxmcSXk8V2jApkT1h3oVs6fUkD5jWf17Y8Cocpump",
+    "name": "Hustler Coin",
+    "sol": 1.2278256490000006,
+    "spaet": false,
+    "symbol": "HC",
+    "t": 1797473184.8568451
+   },
+   {
+    "dauer": 30.790823459625244,
+    "ersteller_verkauft": false,
+    "kaeufer": 174,
+    "mint": "Ckcpw2rqMKBhh1qerdHNTNMxLZZDXwymQiyqBcr1pump",
+    "name": "Pablito",
+    "sol": 85.00535936999998,
+    "spaet": false,
+    "symbol": "Pablo",
+    "t": 1797473210.4282873
    }
   ],
   "uebersicht": 1797470531.7066727
