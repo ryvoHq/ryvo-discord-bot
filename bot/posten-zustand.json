@@ -954,46 +954,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6290,
+ "laeufe": 6291,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797498585.1182244
   ],
   "stunde": [
-   {
-    "dauer": 69.67337560653687,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "f1cA6kKtwDmRSog7Gvdt95LEy2AUdphPdif38DDpump",
-    "name": "trench life",
-    "sol": 9.018994279000001,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1797495166.9175198
-   },
-   {
-    "dauer": 48.60959053039551,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "5skcqXxR5TrZQfmaJV7x45czXtMNKzg9RsvKeyZd4L5u",
-    "name": "Ghost DUHON",
-    "sol": 0.9660453460000001,
-    "spaet": false,
-    "symbol": "ghostd78",
-    "t": 1797495239.9903364
-   },
-   {
-    "dauer": 108.214439868927,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "9iLFVRbTV68cBLKw7x84tWBzi9B7agifpF1bAntCpump",
-    "name": "CHRISTMAS MOOSE",
-    "sol": 0.70186188,
-    "spaet": false,
-    "symbol": "MOOSE",
-    "t": 1797495301.936133
-   },
    {
     "dauer": 26.109044075012207,
     "ersteller_verkauft": false,
@@ -1295,6 +1262,44 @@
     "spaet": false,
     "symbol": "SEND",
     "t": 1797498422.5822337
+   },
+   {
+    "mint": "F2FeJycxJxrbpA5zWdgcNP7QVQt8frFkLgZqEEmHpump",
+    "spaet": true,
+    "t": 1797498703.5066545
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CZcr882BM5QhnTZdHi4MsUpQUXfeDFyAbttsB4B4pump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797498741.4204736
+   },
+   {
+    "dauer": 57.49548125267029,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "BgTswdkwf2QArzYW1Kfn98FEp8CvKKteS6uw6oNbpump",
+    "name": "CDAP",
+    "sol": 0.6083182639999999,
+    "spaet": false,
+    "symbol": "CAP",
+    "t": 1797498836.5721867
+   },
+   {
+    "dauer": 153.99322962760925,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "EU7T9uh6CWcMqvkHGQkVALRWow4TYZMBcEQzUqmTpump",
+    "name": "duck",
+    "sol": 0.6770045809999999,
+    "spaet": false,
+    "symbol": "duck",
+    "t": 1797498947.7570832
    }
   ],
   "uebersicht": 1797497384.6859834
