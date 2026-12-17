@@ -957,10 +957,13 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6331,
+ "laeufe": 6332,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797510497.140579,
+   1797510497.140579
+  ],
   "stunde": [
    {
     "dauer": 144.84720635414124,
@@ -1278,6 +1281,50 @@
     "spaet": false,
     "symbol": "DICE",
     "t": 1797510167.0456624
+   },
+   {
+    "dauer": 287.7219235897064,
+    "ersteller_verkauft": false,
+    "kaeufer": 481,
+    "mint": "2HzSsHVKkks2LXHwDcNvJTyuD4Zs14WPDDKUPiqqpump",
+    "name": "Trump Account Coin",
+    "sol": 85.00536069999998,
+    "spaet": false,
+    "symbol": "TAC",
+    "t": 1797510306.0759788
+   },
+   {
+    "dauer": 243.81017971038818,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "7s3R5aSBGubkMBq8z35CYaWANwz9G2Q38GqrZaukyY9a",
+    "name": "Internet Animals",
+    "sol": 0.04865493600000062,
+    "spaet": false,
+    "symbol": "INTERNET",
+    "t": 1797510372.3374147
+   },
+   {
+    "dauer": 378.0378158092499,
+    "ersteller_verkauft": true,
+    "kaeufer": 699,
+    "mint": "8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump",
+    "name": "Trump Account Coin",
+    "sol": 85.00536113399994,
+    "spaet": false,
+    "symbol": "TAC",
+    "t": 1797510390.7204926
+   },
+   {
+    "dauer": 76.84904789924622,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "H4STiNyaniXYWN6FQvhZTjZVt9geQ5KtvxFeqcD5UePi",
+    "name": "Degen Club",
+    "sol": 0.22848571899999992,
+    "spaet": false,
+    "symbol": "DEGENCLU",
+    "t": 1797510431.3866596
    }
   ],
   "uebersicht": 1797508697.0884356
