@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6238,
+ "laeufe": 6239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,33 +952,6 @@
    1797483326.6088498
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EUjstYQF1HhtPcKPGo2RUMHeze1BT4x7AU1HRPNpump",
-    "name": "UOX",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1797480865.4846087
-   },
-   {
-    "dauer": 185.13682913780212,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump",
-    "name": "KLEDAI",
-    "sol": 0.3918266229999993,
-    "spaet": false,
-    "symbol": "KLED",
-    "t": 1797480880.7685087
-   },
-   {
-    "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump",
-    "spaet": true,
-    "t": 1797480881.5287673
-   },
    {
     "dauer": 21.160711765289307,
     "ersteller_verkauft": false,
@@ -1249,6 +1222,28 @@
     "spaet": false,
     "symbol": "DOGE",
     "t": 1797484156.5301647
+   },
+   {
+    "dauer": 106.65165543556213,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "3wtmpj8H2uu4QB98AADr7tydyYKM1kgDn1cmeVfqpump",
+    "name": "sher",
+    "sol": 0.6946445340000007,
+    "spaet": false,
+    "symbol": "sher",
+    "t": 1797484541.5310926
+   },
+   {
+    "dauer": 164.80190753936768,
+    "ersteller_verkauft": false,
+    "kaeufer": 330,
+    "mint": "6fPgJkFtfrAaA6YPdyGAgxfppxyjbSCmoY4Pi7cMpump",
+    "name": "Le NemoChonk",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NEMOCHONK",
+    "t": 1797484561.439302
    }
   ],
   "uebersicht": 1797482126.8070793
