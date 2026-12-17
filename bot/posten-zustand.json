@@ -6,6 +6,12 @@
  "ebenen_trad": "2026-12-17",
  "ezb_tag": "2026-12-17",
  "gesehen": [
+  "https://www.moneycontrol.com/news/business/commodities/oil-prices-up-more-than-3-as-middle-east-tanker-attacks-fan-supply-concerns-14106498.html",
+  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
+  "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-legt-die-ezb-im-maerz-nach-auf-diese-acht-faktoren-kommt-es-an/100277855.html",
+  "https://www.wiwo.de/finanzen/boerse/ezb-zinserhoehung-was-der-zinsschritt-fuer-die-maerkte-bedeutet/100278565.html",
+  "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "https://www.bnnbloomberg.ca/business/economics/2026/12/17/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
   "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
   "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-jetzt-live-dritte-zinserhoehung-seit-juni-das-sagt-lagarde/100278642.html",
   "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-leitzins-im-euro-raum-steigt-auf-275-prozent/100277855.html",
@@ -49,6 +55,8 @@
   "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns",
   "https://www.faz.net/premium/digitalwirtschaft/zukunft-der-arbeit/ezb-studie-ki-spart-arbeitszeit-doch-fast-die-haelfte-der-beschaeftigten-profitiert-nicht-accg-201774035.html",
   "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+  "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+  "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
   "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-bowman-flags-inflation-risks-warns-of-ai-linked-financial-vulnerabilities/articleshow/136798645.cms",
   "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827",
   "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
@@ -56,8 +64,6 @@
   "https://www.latimes.com/b2b/banking-finance/story/2026-12-16/trade-nyse-nasdaq-stocks-on-blockchain-nantx-gets-finra-ok",
   "https://economictimes.indiatimes.com/nri/latest-updates/oil-tanker-carrying-12-indians-damaged-by-falling-debris-near-iraq/articleshow/136797331.cms",
   "https://www.thehindu.com/news/national/all-12-indian-seafarers-safe-after-oil-tanker-sustains-damage-near-iraq-sonowal/article71824017.ece",
-  "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-  "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
   "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
   "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
@@ -984,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6412,
+ "laeufe": 6413,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -992,11 +998,6 @@
    1797531104.826837
   ],
   "stunde": [
-   {
-    "mint": "BN49Utat85rhPz5PtfDejPCge2BGDBWapSLjmZRFpump",
-    "spaet": true,
-    "t": 1797529049.3932533
-   },
    {
     "mint": "7LbuFnKS2AMPKsoguQmWgp6vFiAejWEf7Gkr4FMMpvH4",
     "spaet": true,
@@ -1436,6 +1437,17 @@
     "mint": "CsajLrSwDNFc6Bnhuwry7KQfeRxPra4hyEYpJfCDETCH",
     "spaet": true,
     "t": 1797532629.291936
+   },
+   {
+    "dauer": 313.9378023147583,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "D61jU1CTHob1ZDGaBgQZooLtE51mUQVG1Kxr4di9pump",
+    "name": "ANCHOR",
+    "sol": 1.4940596699999995,
+    "spaet": false,
+    "symbol": "ANCHR",
+    "t": 1797532738.334359
    }
   ],
   "uebersicht": 1797531705.1863956
