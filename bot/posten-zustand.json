@@ -955,7 +955,7 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6301,
+ "laeufe": 6302,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,28 +963,6 @@
    1797500452.8389773
   ],
   "stunde": [
-   {
-    "dauer": 104.35986375808716,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "ALpVtq8tsX3gHA6w1zYeUGp63jRBsA813G9q4xG3pump",
-    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
-    "sol": 0.3413429809999999,
-    "spaet": false,
-    "symbol": "FOMOCAT",
-    "t": 1797498126.53215
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "D8tEB5c86xJAJdhaSgsTrtoxrVT7wQSw55Go4vapump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797498247.481587
-   },
    {
     "dauer": 1225.408932685852,
     "ersteller_verkauft": false,
@@ -1279,6 +1257,17 @@
     "spaet": false,
     "symbol": "GTFS",
     "t": 1797501592.0379
+   },
+   {
+    "dauer": 145.6916425228119,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "Ca5cWtrCmtrF2BvUKHWbjp532CtrL3jt6HynjRmEpump",
+    "name": "chartup",
+    "sol": 0.31103115,
+    "spaet": false,
+    "symbol": "chartup",
+    "t": 1797501896.3823075
    }
   ],
   "uebersicht": 1797501052.503124
