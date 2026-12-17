@@ -954,36 +954,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6275,
+ "laeufe": 6276,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797491580.6294293,
-   1797494621.5205054
+   1797494621.5205054,
+   1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 177.43185544013977,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "GuPC473YFqptkpgQegRCyuhgqfxnr9cnVUAQZMAupump",
-    "name": "TIKA",
-    "sol": 1.5011140999999988,
-    "spaet": false,
-    "symbol": "TIKA",
-    "t": 1797491034.4494674
-   },
-   {
-    "dauer": 115.16640877723694,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "AQ1vFQeXDZMgsbYNhkBbY4ynL6ebiCCx37wZVemyeV3d",
-    "name": "Feral Otter",
-    "sol": 4.846132286,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797491314.1274064
-   },
    {
     "dauer": 782.5930254459381,
     "ersteller_verkauft": false,
@@ -1317,6 +1296,50 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1797494514.4181066
+   },
+   {
+    "dauer": 1376.598648071289,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "99qCUKD78DkVDTLKYmm7coZLnR6BTWGdTGihh51Hpump",
+    "name": "put in put in",
+    "sol": 0.03786486099999993,
+    "spaet": false,
+    "symbol": "PUT IT IN",
+    "t": 1797494627.5557826
+   },
+   {
+    "dauer": 133.05741548538208,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "5wpqGMJechKxnLmgJKwLBHkj9kSabLrk1Ysxe1bppump",
+    "name": "MJ",
+    "sol": 2.762786207999998,
+    "spaet": false,
+    "symbol": "$HEEHEE$",
+    "t": 1797494805.2694335
+   },
+   {
+    "dauer": 438.78489875793457,
+    "ersteller_verkauft": true,
+    "kaeufer": 559,
+    "mint": "2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump",
+    "name": "Megacorp",
+    "sol": 85.0429551509997,
+    "spaet": false,
+    "symbol": "MEGA",
+    "t": 1797494840.9349673
+   },
+   {
+    "dauer": 375.16150975227356,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "Aj2zY9TJ3U57dXk7DJjh2Y1AdVWd437NRuSwDyD1pump",
+    "name": "CBR RR",
+    "sol": 0.22477725699999904,
+    "spaet": false,
+    "symbol": "cbr",
+    "t": 1797494897.3101702
    }
   ],
   "uebersicht": 1797493721.1040764
