@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6269,
+ "laeufe": 6270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,17 +963,6 @@
    1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 1959.9619965553284,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "QR6fxstNZB9i5pLExtEDULYjJErZMRotuzejsxDpump",
-    "name": "CPR Sheep",
-    "sol": 85.00535918100003,
-    "spaet": false,
-    "symbol": "CPR",
-    "t": 1797489432.1397257
-   },
    {
     "mint": "3v1aPrQCbPuY6g9uHALAjFkMvvPcTe8n4hh7Eq8apump",
     "spaet": true,
@@ -1208,6 +1197,61 @@
     "mint": "4rh2KH3g9VjhkPhEd8g6Dxfp1A25BUSHecrb2vM3pump",
     "spaet": true,
     "t": 1797492538.6254451
+   },
+   {
+    "dauer": 112.42863011360168,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "GbxAySZTewaNEHhjARZXuzD3bkf8WirjwqY2yWpEpump",
+    "name": "dduck",
+    "sol": 0.3899371729999999,
+    "spaet": false,
+    "symbol": "dduck",
+    "t": 1797492831.8102112
+   },
+   {
+    "dauer": 21.926254272460938,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "AZa1HZ6rF9K43pEAoR7fzTWz6iEotgTmKTup1hKsKqcZ",
+    "name": "Dog Time",
+    "sol": 8.218189255,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1797492836.9522727
+   },
+   {
+    "dauer": 97.26221966743469,
+    "ersteller_verkauft": false,
+    "kaeufer": 167,
+    "mint": "6dskoE5x6nRaDnGZ2ouAbHtsXZyvhCTfVCZW1dDupump",
+    "name": "Two Hearts",
+    "sol": 85.00535935300005,
+    "spaet": false,
+    "symbol": "2HEARTS",
+    "t": 1797492863.0331073
+   },
+   {
+    "dauer": 163.3461413383484,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "BUigLDkboddBgAiYsiL6nFJpAZwao5ocDWUmCCPiFoQ2",
+    "name": "Wild Bull",
+    "sol": 0.2027891959999997,
+    "spaet": false,
+    "symbol": "BULL",
+    "t": 1797493042.1981387
+   },
+   {
+    "dauer": 337.4022560119629,
+    "ersteller_verkauft": true,
+    "kaeufer": 86,
+    "mint": "53Lqw4PvsyTDBTd1WKqjToMg9xzu5vUnJnorFeWwSttt",
+    "name": "NVIDIA MEME Token",
+    "sol": 85.005359288,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797493077.7790751
    }
   ],
   "uebersicht": 1797489433.1238198
