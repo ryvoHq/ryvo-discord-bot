@@ -953,10 +953,11 @@
  "lab_tageslog": [
   "Short EUR/USD 00:11 UTC, open at 1.0680",
   "Short S&P 500 closed, loss -1.05R",
-  "Short FARTCOIN closed, loss -1.02R"
+  "Short FARTCOIN closed, loss -1.02R",
+  "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6325,
+ "laeufe": 6326,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,9 +1133,75 @@
     "spaet": false,
     "symbol": "X Money",
     "t": 1797508354.857915
+   },
+   {
+    "dauer": 340.0988657474518,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "4kaLaDRBzyy8KNAGh1VLLTwfR7rjRd1tUGLE4po2pump",
+    "name": "Sofia",
+    "sol": 0.1662026840000006,
+    "spaet": false,
+    "symbol": "SOFIA",
+    "t": 1797508432.6090512
+   },
+   {
+    "dauer": 39.779040575027466,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "DGed7cZJ7pyH1eUwtNbkytjuNqcnKfosRS3n7bMApump",
+    "name": "BetOnBlack",
+    "sol": 41.288113034000006,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1797508499.19336
+   },
+   {
+    "dauer": 309.3487389087677,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "DJKxKrqyReh1AXiYVdndCFaUwcSPxL6ZnhxaVGQkpump",
+    "name": "Anarchy 2027",
+    "sol": 0.09053930899999463,
+    "spaet": false,
+    "symbol": "Any27",
+    "t": 1797508532.0793734
+   },
+   {
+    "dauer": 17.72698211669922,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "F2ZYSfWvdQrFxvbksQLWSfCb4meeT2cf9UwGjXDHpump",
+    "name": "Anarchy 2027",
+    "sol": 20.437138262,
+    "spaet": false,
+    "symbol": "Any27",
+    "t": 1797508544.2419815
+   },
+   {
+    "dauer": 52.274996519088745,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "GXpKvRxhegm9YFn4i5h8er7VVFp8XbuBhK7XaZzVpump",
+    "name": "chair",
+    "sol": 20.452207014000003,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1797508618.4076624
+   },
+   {
+    "dauer": 12.72581672668457,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "CNg7Ap4fwp6XBPdY4scnv6qNvaPCQZjBcKCAeh78pump",
+    "name": "AURACOIN",
+    "sol": 31.710750431,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1797508689.9225957
    }
   ],
-  "uebersicht": 1797504698.9003808
+  "uebersicht": 1797508697.0884356
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,

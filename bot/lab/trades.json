@@ -324,10 +324,15 @@
   "stop": 80.03557142857144,
   "ziel": 69.21885714285715,
   "grund": "Daily close 76.41 below the prior 20-day low 79.08 and below the 50-day average 88.56.",
-  "status": "offen",
-  "hoch": 80.028,
+  "status": "zu",
+  "hoch": 80.039,
   "tief": 75.288,
-  "nachricht": "1581100942755893290"
+  "nachricht": "1581100942755893290",
+  "ausgang": "stop",
+  "ausstieg": 80.039,
+  "geschlossen": "2026-12-17T11:58:17.774201+00:00",
+  "r": -1.02,
+  "lehre": "Stopped after 5 days; best point was +0.3R."
  },
  {
   "id": "2026-12-16-WIF",
