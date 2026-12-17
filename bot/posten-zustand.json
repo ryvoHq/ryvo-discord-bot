@@ -984,7 +984,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6404,
+ "laeufe": 6405,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -993,33 +993,6 @@
    1797530204.6595175
   ],
   "stunde": [
-   {
-    "dauer": 144.13585376739502,
-    "ersteller_verkauft": true,
-    "kaeufer": 493,
-    "mint": "41Kxwhy1NknhiowHXPumnff33FsF5h2ToGpWBVf2pump",
-    "name": "BioNeMo Agent",
-    "sol": 85.00536009700001,
-    "spaet": false,
-    "symbol": "BIONEMO",
-    "t": 1797526992.3255436
-   },
-   {
-    "mint": "Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568",
-    "spaet": true,
-    "t": 1797527013.09125
-   },
-   {
-    "dauer": 149.29569005966187,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "DHtxNDXVsqfX6fAMCyYqpmYMF4H4tpgKisbKY329pump",
-    "name": "Soljack",
-    "sol": 0.08997190600000012,
-    "spaet": false,
-    "symbol": "$SLJK",
-    "t": 1797527029.2857535
-   },
    {
     "dauer": 73.45135307312012,
     "ersteller_verkauft": false,
@@ -1454,6 +1427,17 @@
     "spaet": false,
     "symbol": "TUNG",
     "t": 1797530470.8033335
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+    "name": "XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1797530774.5978298
    }
   ],
   "uebersicht": 1797528048.3567178
