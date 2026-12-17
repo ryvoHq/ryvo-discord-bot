@@ -990,33 +990,13 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6460,
+ "laeufe": 6461,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797546368.7916558
+  ],
   "stunde": [
-   {
-    "dauer": 161.84413027763367,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "AkTt4vTWZwjnhjagdWo3zNmwZ78H269zL4CfrHdBpump",
-    "name": "Burgercat",
-    "sol": -0.06170011300000008,
-    "spaet": false,
-    "symbol": "BURGERCAT",
-    "t": 1797542616.6417282
-   },
-   {
-    "dauer": 13.310323476791382,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6H8vc4C9qxpnz7GBEwFLP1eWwi9jGTakAvFBL5ZApump",
-    "name": "Crimecoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CRIMECOIN",
-    "t": 1797542678.4860156
-   },
    {
     "dauer": 214.05547523498535,
     "ersteller_verkauft": true,
@@ -1357,6 +1337,55 @@
     "spaet": false,
     "symbol": "GTP",
     "t": 1797546062.9525452
+   },
+   {
+    "mint": "EBYNbkWiQTADh4cMS56SNy9FUN98Kfnd6NLJKdUtpump",
+    "spaet": true,
+    "t": 1797546135.8157578
+   },
+   {
+    "dauer": 108.20208406448364,
+    "ersteller_verkauft": false,
+    "kaeufer": 465,
+    "mint": "CkdN3n2mtNUK6JTBX1GvkZiZKoai3ZZeaNUkjsGXpump",
+    "name": "Loop",
+    "sol": 84.56699861299998,
+    "spaet": false,
+    "symbol": "LOOP",
+    "t": 1797546232.3056767
+   },
+   {
+    "dauer": 57.65359950065613,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CaWxBUpihip8KuL829wktXfhvFbZ3b13Y6kPMkpz2XwA",
+    "name": "ORBURAUS APE",
+    "sol": 0.592719784,
+    "spaet": false,
+    "symbol": "ORBRSP",
+    "t": 1797546316.492027
+   },
+   {
+    "dauer": 5.310214281082153,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "FsDxQFuswLe8Kt4voB1Yk3DA32kTqXJZziMCMHi9pump",
+    "name": "My Neuralink Fund",
+    "sol": 85.00535940299993,
+    "spaet": false,
+    "symbol": " Neuralink",
+    "t": 1797546360.2292814
+   },
+   {
+    "dauer": 256.0493838787079,
+    "ersteller_verkauft": true,
+    "kaeufer": 546,
+    "mint": "4mWxx6AqbfExj5nPWAoHfUb863rQa8ws6muuocdgpump",
+    "name": "ECONOMIC SECURITY 500",
+    "sol": 72.29094017099993,
+    "spaet": false,
+    "symbol": "ES500",
+    "t": 1797546362.007447
    }
   ],
   "uebersicht": 1797543019.9199216
