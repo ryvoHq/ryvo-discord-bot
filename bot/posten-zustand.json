@@ -936,37 +936,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6174,
+ "laeufe": 6175,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797464403.4580247,
    1797465003.7051618,
-   1797466276.152137
+   1797466276.152137,
+   1797466876.2540379
   ],
   "stunde": [
-   {
-    "dauer": 230.25798916816711,
-    "ersteller_verkauft": false,
-    "kaeufer": 77,
-    "mint": "7TSMqJnu5LngGpoLj2K543F352xir3jdaKCbVk3Ppump",
-    "name": "Jaredfromsubway.eth",
-    "sol": 85.005359232,
-    "spaet": false,
-    "symbol": "$JARED",
-    "t": 1797463064.393388
-   },
-   {
-    "dauer": 522.5220150947571,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "Da4DQrC99MGtoQjzmwGWxNjKdyi6kkMGgqz1m3Kfpump",
-    "name": "MUSK Neuralink Revolution",
-    "sol": 85.00535912900001,
-    "spaet": false,
-    "symbol": "NEURALINK",
-    "t": 1797463201.8866355
-   },
    {
     "mint": "A47WE5Qjv743x7AAuHPuFYd4MaLQJXDDwUYkmddopump",
     "spaet": true,
@@ -1268,9 +1247,58 @@
     "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
     "spaet": true,
     "t": 1797466539.9218407
+   },
+   {
+    "dauer": 190.05857038497925,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "DBgVN8LsQsH1Rs1UVEQKcdr3HCw9i3ZSXuiv4jrDpump",
+    "name": "BetOnBlack",
+    "sol": 0.7334123240000002,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1797466628.8984108
+   },
+   {
+    "dauer": 267.0201063156128,
+    "ersteller_verkauft": false,
+    "kaeufer": 966,
+    "mint": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+    "name": "Gincoin",
+    "sol": 86.23834991900003,
+    "spaet": false,
+    "symbol": "GIN",
+    "t": 1797466676.362084
+   },
+   {
+    "dauer": 441.8443112373352,
+    "ersteller_verkauft": false,
+    "kaeufer": 356,
+    "mint": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+    "name": "Outbid",
+    "sol": 85.12263041399999,
+    "spaet": false,
+    "symbol": "OUTBID",
+    "t": 1797466697.2713459
+   },
+   {
+    "dauer": 339.1207311153412,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "5cZcXQLudtAF5SFukYJhWm1t5fUsV9tU6YjiRjFPpump",
+    "name": "Megan Fox",
+    "sol": 0.04824034000000016,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1797466742.7133627
+   },
+   {
+    "mint": "Gu8QgmQdnPC13p6WHeaRyxdhKcP7NidHzgAsUK77pump",
+    "spaet": true,
+    "t": 1797466812.3243086
    }
   ],
-  "uebersicht": 1797463203.6741855
+  "uebersicht": 1797466876.2540379
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
