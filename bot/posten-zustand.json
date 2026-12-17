@@ -942,53 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6241,
+ "laeufe": 6242,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797481826.4265568,
    1797482426.8202379,
    1797483027.0154932,
-   1797483326.6088498
+   1797483326.6088498,
+   1797485480.1913798
   ],
   "stunde": [
-   {
-    "mint": "FVnyNBEecwuEAYaR4hwhypwWegM8kBzp6e7jn6Lg8Xqn",
-    "spaet": true,
-    "t": 1797481582.391261
-   },
-   {
-    "mint": "ETbhwuNFNiLX2BzU6MgdYHNhNet5TMGF6NnC8NKApump",
-    "spaet": true,
-    "t": 1797481638.97489
-   },
-   {
-    "dauer": 1115.4750845432281,
-    "ersteller_verkauft": false,
-    "kaeufer": 363,
-    "mint": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
-    "name": "catgospinn",
-    "sol": 85.00536072700002,
-    "spaet": false,
-    "symbol": "spinn",
-    "t": 1797481661.7922235
-   },
-   {
-    "dauer": 191.5699577331543,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "68msskbRE6FppFccuynky3zxU3tRnsMveDWu9mLjpump",
-    "name": "Punch the Monkey",
-    "sol": 0.09483363800000028,
-    "spaet": false,
-    "symbol": "PUNCH",
-    "t": 1797481755.7376118
-   },
-   {
-    "mint": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
-    "spaet": true,
-    "t": 1797481772.6499963
-   },
    {
     "dauer": 55.873810052871704,
     "ersteller_verkauft": false,
@@ -1261,6 +1224,28 @@
     "spaet": false,
     "symbol": "$CCOW",
     "t": 1797485145.073254
+   },
+   {
+    "dauer": 985.861202955246,
+    "ersteller_verkauft": false,
+    "kaeufer": 529,
+    "mint": "7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
+    "name": "Le Nemo Chonk",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NEMO",
+    "t": 1797485432.8670013
+   },
+   {
+    "dauer": 173.76946926116943,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "Gf1dN6MBZh5VurfksTkYYsj4AJwf8oB4abSX7Hgxpump",
+    "name": "purple",
+    "sol": 0.08149284999999998,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1797485446.5530183
    }
   ],
   "uebersicht": 1797482126.8070793
