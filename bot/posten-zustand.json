@@ -955,51 +955,13 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6303,
+ "laeufe": 6304,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797500452.8389773
   ],
   "stunde": [
-   {
-    "mint": "F2FeJycxJxrbpA5zWdgcNP7QVQt8frFkLgZqEEmHpump",
-    "spaet": true,
-    "t": 1797498703.5066545
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CZcr882BM5QhnTZdHi4MsUpQUXfeDFyAbttsB4B4pump",
-    "name": "CashmereLabs",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CSM",
-    "t": 1797498741.4204736
-   },
-   {
-    "dauer": 57.49548125267029,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "BgTswdkwf2QArzYW1Kfn98FEp8CvKKteS6uw6oNbpump",
-    "name": "CDAP",
-    "sol": 0.6083182639999999,
-    "spaet": false,
-    "symbol": "CAP",
-    "t": 1797498836.5721867
-   },
-   {
-    "dauer": 153.99322962760925,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "EU7T9uh6CWcMqvkHGQkVALRWow4TYZMBcEQzUqmTpump",
-    "name": "duck",
-    "sol": 0.6770045809999999,
-    "spaet": false,
-    "symbol": "duck",
-    "t": 1797498947.7570832
-   },
    {
     "mint": "Aqknan41tRWQzatn2YDrQcmk23y8FdqHpqT5b4tmT6DF",
     "spaet": true,
@@ -1277,6 +1239,11 @@
     "mint": "Avy9YN6PKAtuMdtFPHNdaRjyRNq19y3vy1Au7whSpump",
     "spaet": true,
     "t": 1797502284.5513077
+   },
+   {
+    "mint": "JDY8VSs5uBsoeQvDFScEiFqdj61NSn1Na1js6PBzpump",
+    "spaet": true,
+    "t": 1797502371.1896346
    }
   ],
   "uebersicht": 1797501052.503124
