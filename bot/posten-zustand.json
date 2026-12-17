@@ -942,38 +942,11 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6225,
+ "laeufe": 6226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 55.04358792304993,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "7JJkoGcZp7Kch3uM3mbWynNR1o4G8d9sgziLinWgpump",
-    "name": "TwoStrangers",
-    "sol": 84.955976455,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797477185.0252638
-   },
-   {
-    "dauer": 481.0560450553894,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "3xVwKAaZEueGzWrLWEsci236BShWmzStiZCYE1YCpump",
-    "name": "SPACEXTRUMP",
-    "sol": 0.265015226,
-    "spaet": false,
-    "symbol": "TRUMPX",
-    "t": 1797477217.6600943
-   },
-   {
-    "mint": "D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump",
-    "spaet": true,
-    "t": 1797477311.8190043
-   },
    {
     "mint": "2kXXPTvYWXZk7mGwBCVBPH8cTtYTABHjss981DBWpump",
     "spaet": true,
@@ -1256,6 +1229,33 @@
     "mint": "n8sHc6qzHGjqKLoiC7NLgQrSHFLpYdCffhkVMAkpump",
     "spaet": true,
     "t": 1797480475.8338652
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EUjstYQF1HhtPcKPGo2RUMHeze1BT4x7AU1HRPNpump",
+    "name": "UOX",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1797480865.4846087
+   },
+   {
+    "dauer": 185.13682913780212,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump",
+    "name": "KLEDAI",
+    "sol": 0.3918266229999993,
+    "spaet": false,
+    "symbol": "KLED",
+    "t": 1797480880.7685087
+   },
+   {
+    "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump",
+    "spaet": true,
+    "t": 1797480881.5287673
    }
   ],
   "uebersicht": 1797478479.48907
