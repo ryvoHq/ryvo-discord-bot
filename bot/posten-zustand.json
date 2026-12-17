@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6259,
+ "laeufe": 6260,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,16 +962,6 @@
    1797490080.3666425
   ],
   "stunde": [
-   {
-    "mint": "3ggvj41gXcqJ5qEkeZ9rLnwLzRoNEeLZ4HC7MdxewWQd",
-    "spaet": true,
-    "t": 1797486610.7881172
-   },
-   {
-    "mint": "4WhFU8kVktGb4uHibhkgxFB4bFdwseDKBLAgVDAixeiL",
-    "spaet": true,
-    "t": 1797486623.626167
-   },
    {
     "dauer": 173.82254672050476,
     "ersteller_verkauft": true,
@@ -1201,6 +1191,39 @@
     "spaet": false,
     "symbol": "Pixel",
     "t": 1797490047.025629
+   },
+   {
+    "dauer": 249.91140484809875,
+    "ersteller_verkauft": true,
+    "kaeufer": 91,
+    "mint": "EJwFXcDmHu8kK9rXuqPQPJcWDPM6dk9z81uKW2ZNjP5R",
+    "name": "아이유",
+    "sol": 85.05474201099996,
+    "spaet": false,
+    "symbol": "IU Jieun",
+    "t": 1797490165.8975778
+   },
+   {
+    "dauer": 24.232170820236206,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "5o9yVN3wrnS1FkVu7u1t8ZEfEHQaittHNXJz9qBwpump",
+    "name": "DOOBIE",
+    "sol": 5.582037143,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1797490218.705236
+   },
+   {
+    "dauer": 201.5401952266693,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "5DBoiJEY9fRVBDUMERJZKEBr4AyCXACL7AwSYggnpump",
+    "name": "whatsapp",
+    "sol": -0.0975713170000001,
+    "spaet": false,
+    "symbol": "whatsapp",
+    "t": 1797490223.5906222
    }
   ],
   "uebersicht": 1797489433.1238198
