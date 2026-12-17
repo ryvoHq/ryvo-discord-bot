@@ -942,33 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6228,
+ "laeufe": 6229,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797481826.4265568
+  ],
   "stunde": [
-   {
-    "dauer": 104.98149061203003,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "FwtteCGj2pBsCfEb2mDVXH6QCBAxxH5AJSszyFB7pump",
-    "name": "MECHANTA",
-    "sol": 85.00535915099998,
-    "spaet": false,
-    "symbol": "MECHANTA",
-    "t": 1797477967.5120106
-   },
-   {
-    "dauer": 53.02065467834473,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "4Di86ZR24m7s1KA9oFiqYWhz63oHQFWFWsYvkPxzi67X",
-    "name": "Eskimoex Peak",
-    "sol": 2.4460489120000006,
-    "spaet": false,
-    "symbol": "ESKIMOEX",
-    "t": 1797477995.4941485
-   },
    {
     "dauer": 174.40915966033936,
     "ersteller_verkauft": true,
@@ -1251,6 +1231,43 @@
     "mint": "enDFGcXCUEQ2qoTK5H3ouqeMpqyx4yfZTaWELXHpump",
     "spaet": true,
     "t": 1797481465.0163052
+   },
+   {
+    "mint": "FVnyNBEecwuEAYaR4hwhypwWegM8kBzp6e7jn6Lg8Xqn",
+    "spaet": true,
+    "t": 1797481582.391261
+   },
+   {
+    "mint": "ETbhwuNFNiLX2BzU6MgdYHNhNet5TMGF6NnC8NKApump",
+    "spaet": true,
+    "t": 1797481638.97489
+   },
+   {
+    "dauer": 1115.4750845432281,
+    "ersteller_verkauft": false,
+    "kaeufer": 363,
+    "mint": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+    "name": "catgospinn",
+    "sol": 85.00536072700002,
+    "spaet": false,
+    "symbol": "spinn",
+    "t": 1797481661.7922235
+   },
+   {
+    "dauer": 191.5699577331543,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "68msskbRE6FppFccuynky3zxU3tRnsMveDWu9mLjpump",
+    "name": "Punch the Monkey",
+    "sol": 0.09483363800000028,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1797481755.7376118
+   },
+   {
+    "mint": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
+    "spaet": true,
+    "t": 1797481772.6499963
    }
   ],
   "uebersicht": 1797478479.48907
