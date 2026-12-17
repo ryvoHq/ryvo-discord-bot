@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6416,
+ "laeufe": 6417,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,61 +998,6 @@
    1797533548.4754372
   ],
   "stunde": [
-   {
-    "dauer": 332.88117480278015,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5WsZQYcnaBc3ytWruHqgF4Ty85tteQYfDucMZ8X1pump",
-    "name": "PIZZA",
-    "sol": 0.07465552799999983,
-    "spaet": false,
-    "symbol": "PIZZA",
-    "t": 1797530300.3297825
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9pCYx5wR9imrJQr84jYK7wJbQoyeG8Bvs7R4DK4tpump",
-    "name": "XMAS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XMAS",
-    "t": 1797530304.0738833
-   },
-   {
-    "dauer": 73.54717350006104,
-    "ersteller_verkauft": true,
-    "kaeufer": 250,
-    "mint": "62cwN987buhJTgxFPNnGyjWLJ1dWfD9MxBKBvFqxpump",
-    "name": "Bio Inu",
-    "sol": 85.00535942500008,
-    "spaet": false,
-    "symbol": "BI",
-    "t": 1797530449.4403887
-   },
-   {
-    "dauer": 78.43654131889343,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FdhTsVMSeP9ckBgjELCskgXUP67AP8TsiiVtBoSzvXij",
-    "name": "WOBWEX",
-    "sol": 2.895168618,
-    "spaet": false,
-    "symbol": "$WOBWEX",
-    "t": 1797530451.22618
-   },
-   {
-    "dauer": 194.3727343082428,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "Br6WckrxhNv3dEjJojQTxVkfRrvcDJqkTBm2zn8s5rrw",
-    "name": "Tung",
-    "sol": 0.3705829750000001,
-    "spaet": false,
-    "symbol": "TUNG",
-    "t": 1797530470.8033335
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1394,6 +1339,61 @@
     "spaet": false,
     "symbol": "SPCX25T",
     "t": 1797533706.0335777
+   },
+   {
+    "dauer": 115.52450942993164,
+    "ersteller_verkauft": false,
+    "kaeufer": 557,
+    "mint": "6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump",
+    "name": "AssCoin",
+    "sol": 85.00536059399992,
+    "spaet": false,
+    "symbol": "AssCoin",
+    "t": 1797533909.2633913
+   },
+   {
+    "dauer": 137.59309267997742,
+    "ersteller_verkauft": true,
+    "kaeufer": 375,
+    "mint": "6hpeX8fLti53UY1WVupo9Hi4SDUdBAwaSfEnx2gtpump",
+    "name": "Post Quantum Cat",
+    "sol": 86.68701333500003,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1797534006.1787467
+   },
+   {
+    "dauer": 383.3885533809662,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "CxWCd1C5USDcV1YfMHAG1AWPis5RR4SKLH59QM1Tpump",
+    "name": "ANCHOR",
+    "sol": 0.9374929439999994,
+    "spaet": false,
+    "symbol": "ANCHR",
+    "t": 1797534026.9476209
+   },
+   {
+    "dauer": 18.608410835266113,
+    "ersteller_verkauft": false,
+    "kaeufer": 130,
+    "mint": "GvrvsmKGZ42d4DiyTrHGCzysKSYySZVrknRng8tmpump",
+    "name": "AssCoin",
+    "sol": 85.00535936500003,
+    "spaet": false,
+    "symbol": "AssCoin",
+    "t": 1797534049.6998801
+   },
+   {
+    "dauer": 157.99730944633484,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "28xt8Kp1iHxUizVAwuGALf2YHWvEnPvEvefrtQTKpump",
+    "name": "AssCoin",
+    "sol": 0.19164063800000017,
+    "spaet": false,
+    "symbol": "AssCoin",
+    "t": 1797534079.725503
    }
   ],
   "uebersicht": 1797531705.1863956
@@ -1437,8 +1437,8 @@
    "zeit": 1797476637.0886323
   },
   "fvg:xyz:GOLD": {
-   "t": 1797411600000,
-   "zeit": 1797415226.4020383
+   "t": 1797530400000,
+   "zeit": 1797534147.1018379
   },
   "fvg:xyz:SP500": {
    "t": 1797519600000,
