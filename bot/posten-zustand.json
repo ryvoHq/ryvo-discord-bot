@@ -982,40 +982,11 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6351,
+ "laeufe": 6352,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797512373.3228688
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 52.89087390899658,
-    "ersteller_verkauft": false,
-    "kaeufer": 63,
-    "mint": "8dmAtfVTqWr7FZGUqFxaa5UhAVXABojZozDKNQgvpump",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535916300001,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797512167.1899126
-   },
-   {
-    "dauer": 443.2999200820923,
-    "ersteller_verkauft": true,
-    "kaeufer": 556,
-    "mint": "DusKYusjQuy4Qb1Y794ajbknHfbapMvJCuWcDHkZpump",
-    "name": "Save The Penguins",
-    "sol": 84.57113156099972,
-    "spaet": false,
-    "symbol": "PENGUINS",
-    "t": 1797512198.3202224
-   },
-   {
-    "mint": "Djpv8FmzadVyggjcWKnKiz24TRT5z7iVyKqjEFxKpump",
-    "spaet": true,
-    "t": 1797512270.7691627
-   },
    {
     "mint": "6KWeQWhh39L74muvfHw3xooSByDKze8kEx4b33D3KPdE",
     "spaet": true,
@@ -1184,9 +1155,20 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1797515725.4809206
+   },
+   {
+    "dauer": 45.44380807876587,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+    "name": "Lab",
+    "sol": 85.00535908099995,
+    "spaet": false,
+    "symbol": "Lab",
+    "t": 1797515958.2769477
    }
   ],
-  "uebersicht": 1797512373.3228688
+  "uebersicht": 1797516063.46863
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
