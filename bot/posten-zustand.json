@@ -942,34 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6217,
+ "laeufe": 6218,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "mint": "HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump",
-    "spaet": true,
-    "t": 1797475075.8184485
-   },
-   {
-    "mint": "FP4FhtoU6cEHZ5xNSAP8qMMDPCqRURvz3187SFvspump",
-    "spaet": true,
-    "t": 1797475134.7492325
-   },
-   {
-    "dauer": 71.43133187294006,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "Gqw15cVix3QLeNCufG549xgH9thARWDFqfP4s6fypump",
-    "name": "ordynals",
-    "sol": 78.74297675499997,
-    "spaet": false,
-    "symbol": "ORDYNALS",
-    "t": 1797475160.2220716
-   },
    {
     "dauer": 79.90010476112366,
     "ersteller_verkauft": false,
@@ -1267,6 +1246,28 @@
     "mint": "2LMydnM9NRpE4wpvdZ4LzkdTDgjyUYvJpAtuVBnopump",
     "spaet": true,
     "t": 1797478454.2147272
+   },
+   {
+    "dauer": 305.3296811580658,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "CiQNvvLaacQKfry7ZsPHakDJGEdhbpXBZuPGarGfpump",
+    "name": "Kabosu",
+    "sol": 0.15585746299999848,
+    "spaet": false,
+    "symbol": "Kabosu",
+    "t": 1797478617.5198581
+   },
+   {
+    "dauer": 1236.7413036823273,
+    "ersteller_verkauft": true,
+    "kaeufer": 66,
+    "mint": "9gUoQZLqamEYn2ggZQWaBYvHaULp51foVGcZ4fcx27xS",
+    "name": "Tesla Super Intelligence",
+    "sol": 88.609047272,
+    "spaet": false,
+    "symbol": "TESLA SI",
+    "t": 1797478677.1848304
    }
   ],
   "uebersicht": 1797478479.48907
