@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-17",
  "ebenen_krypto": "2026-12-17",
- "ebenen_trad": "2026-12-16",
+ "ebenen_trad": "2026-12-17",
  "ezb_tag": "2026-12-16",
  "gesehen": [
   "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
@@ -957,35 +957,13 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6326,
+ "laeufe": 6327,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797506251.696681
   ],
   "stunde": [
-   {
-    "dauer": 88.04365062713623,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "Dbg816ZBRrKocWS1tSATKoyMAW8rDU5sayDrYs1Dpump",
-    "name": "lion",
-    "sol": 0.38372703599999963,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797505107.501637
-   },
-   {
-    "dauer": 159.86882638931274,
-    "ersteller_verkauft": false,
-    "kaeufer": 179,
-    "mint": "Eyro2BEnaQ6ec7t9LfeZ5v8Z35SzAkGdxX8mASscpump",
-    "name": "TwoStrangers",
-    "sol": 85.00535941999992,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797505209.8630424
-   },
    {
     "dauer": 159.36549043655396,
     "ersteller_verkauft": true,
@@ -1199,6 +1177,66 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1797508689.9225957
+   },
+   {
+    "dauer": 195.95934510231018,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "Du18YySeWHZrVA8qxzXRgJHaV7ikqDB7xFpCiJ2Npump",
+    "name": "The Cancer Vaccine",
+    "sol": 0.7058596210000003,
+    "spaet": false,
+    "symbol": "Intismeran",
+    "t": 1797508705.1513243
+   },
+   {
+    "dauer": 119.34340858459473,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "DCfxDk3Q65RpmJKmkqg1jTycf1t9o11T7xCjjQo1pump",
+    "name": "PINK MONSTER TOKEN",
+    "sol": 0.25824626800000006,
+    "spaet": false,
+    "symbol": "PMCOIN",
+    "t": 1797508840.3278663
+   },
+   {
+    "mint": "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7",
+    "spaet": true,
+    "t": 1797508878.6774247
+   },
+   {
+    "dauer": 264.54853558540344,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "34choiFYh8iqFeEritnppnXP5yd1UdQJYxH2irKSpump",
+    "name": "Anarchy 2027",
+    "sol": 0.321654157,
+    "spaet": false,
+    "symbol": "Any27",
+    "t": 1797508881.5441144
+   },
+   {
+    "dauer": 29.77556037902832,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "4JjC76fG9DT2B4Xj9ebWpyqVvqTGHDUH8tmiANywpump",
+    "name": "X Money",
+    "sol": 85.00535919100003,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797508893.008359
+   },
+   {
+    "dauer": 86.32912588119507,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "pvAXSyukCoGnKVnt5HKSpQx6Yw4xTQr2m1ZrV98pump",
+    "name": "The Black Bull",
+    "sol": 0.5833809390000001,
+    "spaet": false,
+    "symbol": "ANSEM",
+    "t": 1797508934.0463781
    }
   ],
   "uebersicht": 1797508697.0884356
@@ -1234,8 +1272,8 @@
    "zeit": 1797163414.9184947
   },
   "fvg:ETH": {
-   "t": 1797472800000,
-   "zeit": 1797476637.0886323
+   "t": 1797505200000,
+   "zeit": 1797508996.3538969
   },
   "fvg:SOL": {
    "t": 1797472800000,
