@@ -984,30 +984,15 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6397,
+ "laeufe": 6398,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797525887.5607324,
-   1797527748.3028393
+   1797527748.3028393,
+   1797528949.5361164
   ],
   "stunde": [
-   {
-    "mint": "5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ",
-    "spaet": true,
-    "t": 1797525072.336261
-   },
-   {
-    "dauer": 137.64033436775208,
-    "ersteller_verkauft": true,
-    "kaeufer": 383,
-    "mint": "2FCq8Dvnup9C4xytn8bde5fcn73rLBj8MP9yg7HJpump",
-    "name": "ルマ",
-    "sol": 85.38710780399981,
-    "spaet": false,
-    "symbol": "ルマ",
-    "t": 1797525312.719007
-   },
    {
     "mint": "G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump",
     "spaet": true,
@@ -1321,6 +1306,50 @@
     "spaet": false,
     "symbol": "ETF",
     "t": 1797528637.3711731
+   },
+   {
+    "dauer": 1187.6633234024048,
+    "ersteller_verkauft": false,
+    "kaeufer": 1420,
+    "mint": "3XBRtsj251him3TsrkLCxYoPUsjETUBnaJ1FeEXcpump",
+    "name": "The Friendly Dog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CLAUDE",
+    "t": 1797528706.2011456
+   },
+   {
+    "dauer": 112.27696108818054,
+    "ersteller_verkauft": false,
+    "kaeufer": 141,
+    "mint": "DNrDejocRkXPbkdLRGFjCNoBA23zMbHqnLG8c55Mpump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.20340774899996,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797528750.0243704
+   },
+   {
+    "dauer": 211.615660905838,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "9gbxpG3LZFtKusw54hU9XJXAuwZuiYXkh2TWpz1Hpump",
+    "name": "haha",
+    "sol": 0.003618091000000034,
+    "spaet": false,
+    "symbol": "Ha",
+    "t": 1797528902.5238829
+   },
+   {
+    "dauer": 2124.5054547786713,
+    "ersteller_verkauft": true,
+    "kaeufer": 85,
+    "mint": "6kpUSVsZmK71fKdtF5s2akhTYmVsaYh5qCQHXPQDuoWL",
+    "name": "NVIDIA MEME Token",
+    "sol": 86.67079702800004,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797528905.4800014
    }
   ],
   "uebersicht": 1797528048.3567178
