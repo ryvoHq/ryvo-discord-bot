@@ -957,35 +957,11 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6329,
+ "laeufe": 6330,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797506251.696681
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 557.4279918670654,
-    "ersteller_verkauft": true,
-    "kaeufer": 716,
-    "mint": "5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump",
-    "name": "Snowball",
-    "sol": 84.91904996499956,
-    "spaet": false,
-    "symbol": "Snowball",
-    "t": 1797506064.4668376
-   },
-   {
-    "dauer": 57.11207866668701,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "5bPC75yNv1jfQ8yNdJF1ryjPCw2Q47ecg5jsnh92pump",
-    "name": "MEOW",
-    "sol": 1.586687557999999,
-    "spaet": false,
-    "symbol": "MEOW",
-    "t": 1797506257.0940034
-   },
    {
     "dauer": 39.28827953338623,
     "ersteller_verkauft": true,
@@ -1258,6 +1234,44 @@
     "mint": "Cb7X8gHFhsfNSFzjpNZN7NDbhY5csY5S1DJtQTBPpump",
     "spaet": true,
     "t": 1797509304.4062638
+   },
+   {
+    "dauer": 18.532965898513794,
+    "ersteller_verkauft": false,
+    "kaeufer": 78,
+    "mint": "4KW3A8iQ3j7Be8imcBbUxWTpNcRkek5mSSVjUSVJpump",
+    "name": "X Money",
+    "sol": 85.005359213,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797509630.390441
+   },
+   {
+    "mint": "CkCG6MkmKBXbSqn24pN3TTrGbHJjstf6MVkoSrw4pump",
+    "spaet": true,
+    "t": 1797509805.3882525
+   },
+   {
+    "dauer": 418.6900451183319,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "7su5BSUvPrU8xpoHpxZbjCEpkDUNyKofQDacWbgkpump",
+    "name": "Screaming Vandal",
+    "sol": -0.019143609999999894,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797509821.9315002
+   },
+   {
+    "dauer": 175.2648687362671,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "aDYqhibdSfvAHpiVxpjHrCn2ci3QHc174pztW78pump",
+    "name": "Moderna Inu",
+    "sol": 0.11513690399999986,
+    "spaet": false,
+    "symbol": "MI",
+    "t": 1797509829.2521217
    }
   ],
   "uebersicht": 1797508697.0884356
