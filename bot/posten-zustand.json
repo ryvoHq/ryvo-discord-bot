@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6268,
+ "laeufe": 6269,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,17 +963,6 @@
    1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 48.70482659339905,
-    "ersteller_verkauft": false,
-    "kaeufer": 59,
-    "mint": "DUGfwd3m1beBnckdEAFUPs9yJ2nJ7vjhLSP3AcFmpump",
-    "name": "Anthropic | Official Team",
-    "sol": 84.73059374400003,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797489091.1297603
-   },
    {
     "dauer": 1959.9619965553284,
     "ersteller_verkauft": true,
@@ -1214,6 +1203,11 @@
     "spaet": false,
     "symbol": "Shitbox",
     "t": 1797492343.694617
+   },
+   {
+    "mint": "4rh2KH3g9VjhkPhEd8g6Dxfp1A25BUSHecrb2vM3pump",
+    "spaet": true,
+    "t": 1797492538.6254451
    }
   ],
   "uebersicht": 1797489433.1238198
