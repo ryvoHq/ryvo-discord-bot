@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6242,
+ "laeufe": 6243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,17 +952,6 @@
    1797485480.1913798
   ],
   "stunde": [
-   {
-    "dauer": 55.873810052871704,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "4cCuL3bz2DwGShp3K26sUutm2x7ojJGxLNcXgJRBpump",
-    "name": "TwoStrangers",
-    "sol": 85.005359134,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797481989.2649858
-   },
    {
     "dauer": 1534.757996082306,
     "ersteller_verkauft": true,
@@ -1246,9 +1235,42 @@
     "spaet": false,
     "symbol": "pruple",
     "t": 1797485446.5530183
+   },
+   {
+    "dauer": 303.3909366130829,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "GnCNVHBecMPyH8GfPoU4xBc3tE78cZqZd5nLm681pump",
+    "name": "FROGGER",
+    "sol": 0.4699744859999999,
+    "spaet": false,
+    "symbol": "FROGGER",
+    "t": 1797485496.7818263
+   },
+   {
+    "dauer": 75.06466102600098,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "GegZjCueu6KPB9LxQ5MhXZveTVvJfnD5TVRgnJr4pump",
+    "name": "pandoku",
+    "sol": 3.225802936,
+    "spaet": false,
+    "symbol": "pandoku",
+    "t": 1797485645.604422
+   },
+   {
+    "dauer": 109.32044053077698,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "Cw3ymh5XsPrCina2KMF3TKPw3CrFQCioxxuVLeR5pump",
+    "name": "chirp",
+    "sol": 0.3195978649999999,
+    "spaet": false,
+    "symbol": "chirp",
+    "t": 1797485712.0295844
    }
   ],
-  "uebersicht": 1797482126.8070793
+  "uebersicht": 1797485779.8786132
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
