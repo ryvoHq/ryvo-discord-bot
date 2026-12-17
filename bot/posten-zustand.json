@@ -984,48 +984,14 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6411,
+ "laeufe": 6412,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797528949.5361164,
    1797530204.6595175,
    1797531104.826837
   ],
   "stunde": [
-   {
-    "dauer": 112.27696108818054,
-    "ersteller_verkauft": false,
-    "kaeufer": 141,
-    "mint": "DNrDejocRkXPbkdLRGFjCNoBA23zMbHqnLG8c55Mpump",
-    "name": "Anthropic | Official Team",
-    "sol": 85.20340774899996,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797528750.0243704
-   },
-   {
-    "dauer": 211.615660905838,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "9gbxpG3LZFtKusw54hU9XJXAuwZuiYXkh2TWpz1Hpump",
-    "name": "haha",
-    "sol": 0.003618091000000034,
-    "spaet": false,
-    "symbol": "Ha",
-    "t": 1797528902.5238829
-   },
-   {
-    "dauer": 2124.5054547786713,
-    "ersteller_verkauft": true,
-    "kaeufer": 85,
-    "mint": "6kpUSVsZmK71fKdtF5s2akhTYmVsaYh5qCQHXPQDuoWL",
-    "name": "NVIDIA MEME Token",
-    "sol": 86.67079702800004,
-    "spaet": false,
-    "symbol": "NVIDIA",
-    "t": 1797528905.4800014
-   },
    {
     "mint": "BN49Utat85rhPz5PtfDejPCge2BGDBWapSLjmZRFpump",
     "spaet": true,
@@ -1454,6 +1420,22 @@
     "spaet": false,
     "symbol": "Sol",
     "t": 1797532271.4220016
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump",
+    "name": "AgenC SI-02",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI-02",
+    "t": 1797532535.026019
+   },
+   {
+    "mint": "CsajLrSwDNFc6Bnhuwry7KQfeRxPra4hyEYpJfCDETCH",
+    "spaet": true,
+    "t": 1797532629.291936
    }
   ],
   "uebersicht": 1797531705.1863956
