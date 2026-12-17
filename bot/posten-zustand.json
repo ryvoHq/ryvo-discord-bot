@@ -984,42 +984,14 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6395,
+ "laeufe": 6396,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797524687.4281137,
    1797525887.5607324,
    1797527748.3028393
   ],
   "stunde": [
-   {
-    "dauer": 400.5785131454468,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "5Kc6XsonK2Sy1jcjLCfbMSbwHEnVn3F8m2BSZ2Yypump",
-    "name": "king",
-    "sol": 2.464236114999999,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797524506.4011538
-   },
-   {
-    "dauer": 888.2249536514282,
-    "ersteller_verkauft": true,
-    "kaeufer": 343,
-    "mint": "HsqhFsvL99xhodmuHZsVQWPWBCXcno9j2vPBWTqvpump",
-    "name": "George The Hare",
-    "sol": 82.17421040699999,
-    "spaet": false,
-    "symbol": "George",
-    "t": 1797524517.6906228
-   },
-   {
-    "mint": "3LK6qii1qj1f6HigQh5megvjHu92yj2zXY2tT3XKpump",
-    "spaet": true,
-    "t": 1797524622.903342
-   },
    {
     "mint": "6mRr1mR9mn7ELjufkUdiBiA3FrtyGxQF7j6qnrN2pump",
     "spaet": true,
@@ -1305,6 +1277,33 @@
     "spaet": false,
     "symbol": "VESSEL",
     "t": 1797528021.9467168
+   },
+   {
+    "dauer": 56.91850757598877,
+    "ersteller_verkauft": true,
+    "kaeufer": 274,
+    "mint": "C7Jg6gkvgUsTbVjKoaoCfGiJ8VrQnA96MHUgkZ2ipump",
+    "name": "hatcoin",
+    "sol": 40.91942437199999,
+    "spaet": false,
+    "symbol": "HAT",
+    "t": 1797528051.9066517
+   },
+   {
+    "mint": "Hps2w7u3kMjFujWoGCG96dV33Tph6BSDi6rPpU4Epump",
+    "spaet": true,
+    "t": 1797528081.8510134
+   },
+   {
+    "dauer": 1579.3097758293152,
+    "ersteller_verkauft": false,
+    "kaeufer": 147,
+    "mint": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+    "name": "Etch A Model",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ETCH",
+    "t": 1797528108.9503772
    }
   ],
   "uebersicht": 1797528048.3567178
