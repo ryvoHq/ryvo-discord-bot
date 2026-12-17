@@ -954,26 +954,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6271,
+ "laeufe": 6272,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797490080.3666425,
    1797490680.9262302,
    1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 433.2124938964844,
-    "ersteller_verkauft": true,
-    "kaeufer": 403,
-    "mint": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
-    "name": "Pixel Rainbow",
-    "sol": 84.85188688400021,
-    "spaet": false,
-    "symbol": "Pixel",
-    "t": 1797490047.025629
-   },
    {
     "dauer": 249.91140484809875,
     "ersteller_verkauft": true,
@@ -1247,9 +1235,64 @@
     "spaet": false,
     "symbol": "spcx",
     "t": 1797493263.362785
+   },
+   {
+    "dauer": 816.0808963775635,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "9f9SEhFqXg28cBxQuYh2zPLV4cTC1jgcALf9HGNYpump",
+    "name": "REALM RUPTURE",
+    "sol": -0.37869849399999594,
+    "spaet": false,
+    "symbol": "RUPTR",
+    "t": 1797493434.0633419
+   },
+   {
+    "dauer": 64.9878740310669,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "Gd2igPtKp21khvNyxdXtPHdBUPRo696SbfbBzQsfpump",
+    "name": "Suits",
+    "sol": 0.504346504,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1797493486.0954037
+   },
+   {
+    "dauer": 63.1334228515625,
+    "ersteller_verkauft": false,
+    "kaeufer": 332,
+    "mint": "C3y1j6ZHfXR94gnZUGZ1uZWeXXXJaKYmKGMYqaLQpump",
+    "name": "We The People",
+    "sol": 85.00535996300002,
+    "spaet": false,
+    "symbol": "WEE",
+    "t": 1797493592.489606
+   },
+   {
+    "dauer": 134.6617934703827,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "9KfHwKvfES6mcrkqiYCvuENfdujBsivKFoNkxCNopump",
+    "name": "Suits",
+    "sol": 2.915934397000001,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1797493637.5672736
+   },
+   {
+    "dauer": 132.5065701007843,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "Gtd1f5tjCBMG7B9VZPFfWfKCKs1gDVXPFbUhw4nupump",
+    "name": "uinhim",
+    "sol": 0.8441642889999994,
+    "spaet": false,
+    "symbol": "uinhim",
+    "t": 1797493711.171637
    }
   ],
-  "uebersicht": 1797489433.1238198
+  "uebersicht": 1797493721.1040764
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
