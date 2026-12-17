@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6284,
+ "laeufe": 6285,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,50 +962,6 @@
    1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 64.9878740310669,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Gd2igPtKp21khvNyxdXtPHdBUPRo696SbfbBzQsfpump",
-    "name": "Suits",
-    "sol": 0.504346504,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797493486.0954037
-   },
-   {
-    "dauer": 63.1334228515625,
-    "ersteller_verkauft": false,
-    "kaeufer": 332,
-    "mint": "C3y1j6ZHfXR94gnZUGZ1uZWeXXXJaKYmKGMYqaLQpump",
-    "name": "We The People",
-    "sol": 85.00535996300002,
-    "spaet": false,
-    "symbol": "WEE",
-    "t": 1797493592.489606
-   },
-   {
-    "dauer": 134.6617934703827,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "9KfHwKvfES6mcrkqiYCvuENfdujBsivKFoNkxCNopump",
-    "name": "Suits",
-    "sol": 2.915934397000001,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797493637.5672736
-   },
-   {
-    "dauer": 132.5065701007843,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "Gtd1f5tjCBMG7B9VZPFfWfKCKs1gDVXPFbUhw4nupump",
-    "name": "uinhim",
-    "sol": 0.8441642889999994,
-    "spaet": false,
-    "symbol": "uinhim",
-    "t": 1797493711.171637
-   },
    {
     "dauer": 87.84523296356201,
     "ersteller_verkauft": false,
@@ -1418,9 +1374,30 @@
     "spaet": false,
     "symbol": "DAX",
     "t": 1797497062.4852412
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1797497251.6897635
+   },
+   {
+    "mint": "tXeJqnFai8DDzY2ZFJqTQ6dTcSA76x5scNysy4Lpump",
+    "spaet": true,
+    "t": 1797497330.8723686
+   },
+   {
+    "mint": "FxePGbJbp7Wv7BNse7bEZy9ww3dgPCFvtqe1VVnDpump",
+    "spaet": true,
+    "t": 1797497378.8692973
    }
   ],
-  "uebersicht": 1797493721.1040764
+  "uebersicht": 1797497384.6859834
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
