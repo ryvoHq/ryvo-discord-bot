@@ -957,7 +957,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6346,
+ "laeufe": 6347,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -965,33 +965,6 @@
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "dauer": 352.5619020462036,
-    "ersteller_verkauft": true,
-    "kaeufer": 51,
-    "mint": "6GMfT1WfKETb8URn9GDBodhtxz6zjkZhTQPt8EaL5Tvh",
-    "name": "Vaccine",
-    "sol": 0.5602002299999987,
-    "spaet": false,
-    "symbol": "VACCINE",
-    "t": 1797510743.0847793
-   },
-   {
-    "dauer": 59.48478651046753,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "4WqsANehVmxSWbd3wwU5ZnPnRwoy6uZnAbhGufJ8HDeV",
-    "name": "Riko Hatex",
-    "sol": 0.10781055,
-    "spaet": false,
-    "symbol": "Riko hatex",
-    "t": 1797510794.107713
-   },
-   {
-    "mint": "DWq2SzJV4PeNMjgjtH7SWoju71BwkfzhAjiQgbEbpump",
-    "spaet": true,
-    "t": 1797510896.1385944
-   },
    {
     "dauer": 102.54954099655151,
     "ersteller_verkauft": true,
@@ -1182,6 +1155,28 @@
     "spaet": false,
     "symbol": "kittylick",
     "t": 1797513841.5687163
+   },
+   {
+    "dauer": 168.82456350326538,
+    "ersteller_verkauft": false,
+    "kaeufer": 79,
+    "mint": "4jvWwTT1hGLmh5WfccZgAZkuNwNZ5hxKfC9uqLTqpump",
+    "name": "X Money",
+    "sol": 85.78044016999992,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797514301.5984213
+   },
+   {
+    "dauer": 552.3205170631409,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "565UsNfGy5yHNSmiyVAHz4TdMmAzh8Xr4QWoWFs7pump",
+    "name": "CastileMan",
+    "sol": 0.114080279,
+    "spaet": false,
+    "symbol": "2CM",
+    "t": 1797514558.2290487
    }
   ],
   "uebersicht": 1797512373.3228688
