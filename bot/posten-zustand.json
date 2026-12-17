@@ -955,7 +955,7 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6298,
+ "laeufe": 6299,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,22 +963,6 @@
    1797500452.8389773
   ],
   "stunde": [
-   {
-    "mint": "AEdWCMstDdzs2aqJYLjuB8e4axe4zyMfsn6s4fuGpump",
-    "spaet": true,
-    "t": 1797497673.9142442
-   },
-   {
-    "dauer": 104.58105421066284,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "5gYobaAfS9H7sxxBmcHHFHeSHToy7xZxH2LZsrxFpump",
-    "name": "MARVEL ENTERTAINMENT",
-    "sol": 0.415071591,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797497721.7900755
-   },
    {
     "dauer": 104.35986375808716,
     "ersteller_verkauft": true,
@@ -1202,6 +1186,55 @@
     "spaet": false,
     "symbol": "Weirdwhit",
     "t": 1797500835.9201686
+   },
+   {
+    "dauer": 138.04230070114136,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8qTbrN3ZwT9GzkVDWUhDP7hyRfQt2hsFgagEcm1Kpump",
+    "name": "chair",
+    "sol": 0.41510531799999983,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1797501069.1265411
+   },
+   {
+    "mint": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump",
+    "spaet": true,
+    "t": 1797501164.9900272
+   },
+   {
+    "dauer": 196.4358515739441,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "9YM7EDBFdpDXpdskSHJECD9Wf4nN4vaqjzrTFXKVpump",
+    "name": "Hot&cool",
+    "sol": 0.18590462800000007,
+    "spaet": false,
+    "symbol": "Thispencer",
+    "t": 1797501173.312586
+   },
+   {
+    "dauer": 83.27228689193726,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "HvLS5pNjcXKK7gAK2e8dJQ71W9DntGhkRQtkM2eLpump",
+    "name": "DOGE PAID",
+    "sol": 1.298115931,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1797501288.2302809
+   },
+   {
+    "dauer": 96.84579968452454,
+    "ersteller_verkauft": false,
+    "kaeufer": 59,
+    "mint": "277PswqcGoA1weNYT4LMKPMLWfwERaMBSDeQ35fgpump",
+    "name": "DeadManRolln",
+    "sol": 85.00535915500005,
+    "spaet": false,
+    "symbol": "DMR",
+    "t": 1797501302.2302368
    }
   ],
   "uebersicht": 1797501052.503124
