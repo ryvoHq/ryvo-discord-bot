@@ -982,27 +982,11 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6352,
+ "laeufe": 6353,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6KWeQWhh39L74muvfHw3xooSByDKze8kEx4b33D3KPdE",
-    "spaet": true,
-    "t": 1797512487.1814158
-   },
-   {
-    "dauer": 281.0420067310333,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "3qrdV3Ae62yrpZ2DFY86c9QfP33WsJPpNTys4EETpump",
-    "name": "AgenUk",
-    "sol": 0.028509492999999757,
-    "spaet": false,
-    "symbol": "QQ7",
-    "t": 1797512524.4731898
-   },
    {
     "dauer": 116.91279602050781,
     "ersteller_verkauft": true,
@@ -1166,6 +1150,39 @@
     "spaet": false,
     "symbol": "Lab",
     "t": 1797515958.2769477
+   },
+   {
+    "dauer": 208.12717413902283,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "DHAqmuJURicjhjFUyic5QSJfYeAXYKoP1ETiY5qEpump",
+    "name": "AYE",
+    "sol": 0.08817982699999996,
+    "spaet": false,
+    "symbol": "AYE",
+    "t": 1797516119.6881492
+   },
+   {
+    "dauer": 72.46451926231384,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "2Xd2vJxUNEqcZc3sm21ruDDnVvKvGNa6mZaKoFFMpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797516159.3033466
+   },
+   {
+    "dauer": 475.9892010688782,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "b9eVWu6mM9E2FuH1Gcu5HDmQJbJBLaByR6vzrsmpump",
+    "name": "Middle Management",
+    "sol": 85.005359096,
+    "spaet": false,
+    "symbol": "61435",
+    "t": 1797516181.3375037
    }
   ],
   "uebersicht": 1797516063.46863
@@ -1221,8 +1238,8 @@
    "zeit": 1797505350.964639
   },
   "smt:BTC:ETH": {
-   "t": 1797490800000,
-   "zeit": 1797494619.4619906
+   "t": 1797512400000,
+   "zeit": 1797516362.4765942
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797501600000,
