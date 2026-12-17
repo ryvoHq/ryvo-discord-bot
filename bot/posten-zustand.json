@@ -942,48 +942,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6246,
+ "laeufe": 6247,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797483027.0154932,
    1797483326.6088498,
    1797485480.1913798
   ],
   "stunde": [
-   {
-    "dauer": 698.149064540863,
-    "ersteller_verkauft": false,
-    "kaeufer": 619,
-    "mint": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
-    "name": "HoloWire",
-    "sol": 85.00536142199995,
-    "spaet": false,
-    "symbol": "WIRE",
-    "t": 1797482862.1765714
-   },
-   {
-    "dauer": 129.58092331886292,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "B56fDjjF8yCFN9KeRLahwEL7i3USTtKoSpWJp9LRpump",
-    "name": "HABIBO",
-    "sol": 0.44511954500000006,
-    "spaet": false,
-    "symbol": "HABIBO",
-    "t": 1797482987.1560783
-   },
-   {
-    "dauer": 533.3137676715851,
-    "ersteller_verkauft": false,
-    "kaeufer": 459,
-    "mint": "5RbTZnGPRnEut7e2NYnNPvgPDPUg27dpoEGCRZcSpump",
-    "name": "TRUMPEDO",
-    "sol": 85.33422938899993,
-    "spaet": false,
-    "symbol": "TRUMPEDO",
-    "t": 1797483129.8117821
-   },
    {
     "dauer": 59.590585231781006,
     "ersteller_verkauft": true,
@@ -1262,6 +1228,16 @@
     "spaet": false,
     "symbol": "Epsteinu",
     "t": 1797486198.2461636
+   },
+   {
+    "mint": "3ggvj41gXcqJ5qEkeZ9rLnwLzRoNEeLZ4HC7MdxewWQd",
+    "spaet": true,
+    "t": 1797486610.7881172
+   },
+   {
+    "mint": "4WhFU8kVktGb4uHibhkgxFB4bFdwseDKBLAgVDAixeiL",
+    "spaet": true,
+    "t": 1797486623.626167
    }
   ],
   "uebersicht": 1797485779.8786132
