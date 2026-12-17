@@ -980,10 +980,11 @@
   "Short S&P 500 closed, loss -1.05R",
   "Short FARTCOIN closed, loss -1.02R",
   "Short WTI crude closed, loss -1.02R",
-  "Short NVDA closed, loss -1.13R"
+  "Short NVDA closed, loss -1.13R",
+  "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6389,
+ "laeufe": 6390,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -991,33 +992,6 @@
    1797525887.5607324
   ],
   "stunde": [
-   {
-    "dauer": 51.907997369766235,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "FHtvBrAwFd9cbvXpkrferWgsUkgLLGidK1pKjSsspump",
-    "name": "FrankDeGods",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FrankDeGod",
-    "t": 1797522717.3926685
-   },
-   {
-    "mint": "9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
-    "spaet": true,
-    "t": 1797522756.9793828
-   },
-   {
-    "dauer": 141.36413550376892,
-    "ersteller_verkauft": true,
-    "kaeufer": 423,
-    "mint": "6K9T89oEVDCd6d9usL9inJW7kcKCPPrMDnryb4Lbpump",
-    "name": "The Invisible Prison",
-    "sol": 85.0053608459998,
-    "spaet": false,
-    "symbol": "Prison",
-    "t": 1797522827.9209452
-   },
    {
     "dauer": 50.412553548812866,
     "ersteller_verkauft": true,
@@ -1301,6 +1275,22 @@
     "mint": "Fy3pd4HBZNWmRbk9y52sCcXmY5guTM2bdefyyL5Rpump",
     "spaet": true,
     "t": 1797525871.2546487
+   },
+   {
+    "mint": "HHdwhQe7QLgMuJ7G1AFj6vhbzbdizj5ba2oLpJKQuTeo",
+    "spaet": true,
+    "t": 1797526337.3928683
+   },
+   {
+    "dauer": 32.61921143531799,
+    "ersteller_verkauft": true,
+    "kaeufer": 84,
+    "mint": "AJAvpNcyadFdgLeo5dAnx9YzemJZu5xZjaqSA4Kcpump",
+    "name": "ECONOMIC SECURITY 500",
+    "sol": 75.587456626,
+    "spaet": false,
+    "symbol": "ES500",
+    "t": 1797526509.0912306
    }
   ],
   "uebersicht": 1797524387.6145558

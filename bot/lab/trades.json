@@ -344,10 +344,15 @@
   "stop": 0.11571425,
   "ziel": 0.0648215,
   "grund": "Daily close 0.0993 below the prior 20-day low 0.1027 and below the 50-day average 0.1401.",
-  "status": "offen",
-  "hoch": 0.11553,
+  "status": "zu",
+  "hoch": 0.11579,
   "tief": 0.09815,
-  "nachricht": "1582550579757195274"
+  "nachricht": "1582550579757195274",
+  "ausgang": "stop",
+  "ausstieg": 0.11579,
+  "geschlossen": "2026-12-17T16:55:51.297520+00:00",
+  "r": -1.01,
+  "lehre": "Stopped after 2 days; best point was +0.0R."
  },
  {
   "id": "2026-12-16-xyz:SP500",
