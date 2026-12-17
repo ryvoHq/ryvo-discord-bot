@@ -990,59 +990,16 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6429,
+ "laeufe": 6430,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797535048.6304395,
    1797536314.4359074,
-   1797536314.4359074
+   1797536314.4359074,
+   1797537814.4483469
   ],
   "stunde": [
-   {
-    "dauer": 137.59309267997742,
-    "ersteller_verkauft": true,
-    "kaeufer": 375,
-    "mint": "6hpeX8fLti53UY1WVupo9Hi4SDUdBAwaSfEnx2gtpump",
-    "name": "Post Quantum Cat",
-    "sol": 86.68701333500003,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1797534006.1787467
-   },
-   {
-    "dauer": 383.3885533809662,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "CxWCd1C5USDcV1YfMHAG1AWPis5RR4SKLH59QM1Tpump",
-    "name": "ANCHOR",
-    "sol": 0.9374929439999994,
-    "spaet": false,
-    "symbol": "ANCHR",
-    "t": 1797534026.9476209
-   },
-   {
-    "dauer": 18.608410835266113,
-    "ersteller_verkauft": false,
-    "kaeufer": 130,
-    "mint": "GvrvsmKGZ42d4DiyTrHGCzysKSYySZVrknRng8tmpump",
-    "name": "AssCoin",
-    "sol": 85.00535936500003,
-    "spaet": false,
-    "symbol": "AssCoin",
-    "t": 1797534049.6998801
-   },
-   {
-    "dauer": 157.99730944633484,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "28xt8Kp1iHxUizVAwuGALf2YHWvEnPvEvefrtQTKpump",
-    "name": "AssCoin",
-    "sol": 0.19164063800000017,
-    "spaet": false,
-    "symbol": "AssCoin",
-    "t": 1797534079.725503
-   },
    {
     "dauer": 510.0732526779175,
     "ersteller_verkauft": true,
@@ -1549,6 +1506,44 @@
     "spaet": false,
     "symbol": "KIMCHI",
     "t": 1797537506.1194046
+   },
+   {
+    "dauer": 66.78498697280884,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "GtsddBV8NWqTU4dodWXGf6FcquSkUgWg1wSRtz56pump",
+    "name": "DERPCAT",
+    "sol": 0.22603219400000005,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1797537657.4157786
+   },
+   {
+    "dauer": 1473.4205420017242,
+    "ersteller_verkauft": false,
+    "kaeufer": 811,
+    "mint": "4h1iVT9XwcprofPabBCH39JcyanKxZ3PYByifnDfpump",
+    "name": "Claude the Golden Retriever",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Claude",
+    "t": 1797537696.641897
+   },
+   {
+    "dauer": 675.7819123268127,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "DDucxG7enEGFap653MiHAn7GBpNVhyPbTpBmJ1MLpump",
+    "name": "Farty",
+    "sol": 0.10383978300000046,
+    "spaet": false,
+    "symbol": "Farty",
+    "t": 1797537806.0120144
+   },
+   {
+    "mint": "6Ez6CHvgmFprzRQFMUxjroqmoGJo2m86owGHEkaApump",
+    "spaet": true,
+    "t": 1797537813.5170863
    }
   ],
   "uebersicht": 1797535348.4202967
