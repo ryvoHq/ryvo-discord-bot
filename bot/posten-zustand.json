@@ -990,7 +990,7 @@
  "lab_scan": "2026-12-17",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6480,
+ "laeufe": 6481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,33 +998,6 @@
    1797549714.1536775
   ],
   "stunde": [
-   {
-    "dauer": 137.88565182685852,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "HsDiHRchRGAwznz2Jw1tgPqTJH9JcNrc83yzwAU3pump",
-    "name": "who",
-    "sol": 3.2615313699999966,
-    "spaet": false,
-    "symbol": "who",
-    "t": 1797547963.6573138
-   },
-   {
-    "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
-    "spaet": true,
-    "t": 1797547988.6919653
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797548031.7753062
-   },
    {
     "dauer": 222.12304186820984,
     "ersteller_verkauft": true,
@@ -1443,6 +1416,39 @@
     "spaet": false,
     "symbol": "SANTACHAT",
     "t": 1797551467.263238
+   },
+   {
+    "dauer": 209.9399175643921,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "6mWpqbHHz8GGaEZgK1rn693CZhCaD1rFBGpKD3X7pump",
+    "name": "Pablito",
+    "sol": 2.933052125999999,
+    "spaet": false,
+    "symbol": "PABLITO",
+    "t": 1797551705.6615798
+   },
+   {
+    "dauer": 204.37057948112488,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "ETEFksxJiLQBgdfizDTK3rr6QzBemkAkQBuAFC8ppump",
+    "name": "wrappedape",
+    "sol": 0.473335385,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1797551762.4929044
+   },
+   {
+    "dauer": 57.65310978889465,
+    "ersteller_verkauft": true,
+    "kaeufer": 92,
+    "mint": "6HEyFtfjX4XCNwvPNiWhGhcdh4duXbf2cdv2Bjikpump",
+    "name": "Saylor Moon",
+    "sol": 85.005359182,
+    "spaet": false,
+    "symbol": "SAYLORMOON",
+    "t": 1797551770.1042292
    }
   ],
   "uebersicht": 1797550314.1068237
