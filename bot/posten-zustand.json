@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6186,
+ "laeufe": 6187,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,33 +952,6 @@
    1797469931.6447415
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
-    "name": "AgenTWO",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AgenTWO",
-    "t": 1797466342.6935987
-   },
-   {
-    "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
-    "spaet": true,
-    "t": 1797466539.9218407
-   },
-   {
-    "dauer": 190.05857038497925,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "DBgVN8LsQsH1Rs1UVEQKcdr3HCw9i3ZSXuiv4jrDpump",
-    "name": "BetOnBlack",
-    "sol": 0.7334123240000002,
-    "spaet": false,
-    "symbol": "BetOnBlak",
-    "t": 1797466628.8984108
-   },
    {
     "dauer": 267.0201063156128,
     "ersteller_verkauft": false,
@@ -1394,6 +1367,76 @@
     "spaet": false,
     "symbol": "Beenz",
     "t": 1797469903.2589622
+   },
+   {
+    "dauer": 1293.5469584465027,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "3WWNjZJ3PshuZdJFKJNuXwwShLdTp9H3nX29edAJpump",
+    "name": "Fake",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FAKE",
+    "t": 1797469957.7955804
+   },
+   {
+    "dauer": 85.38485217094421,
+    "ersteller_verkauft": true,
+    "kaeufer": 244,
+    "mint": "4ZxjoBVQCBQet2T7MEBxDYixZbTFGMpbs95AcHTrpump",
+    "name": "CrackTheEgg",
+    "sol": 84.97937904399988,
+    "spaet": false,
+    "symbol": "CrackTheEgg",
+    "t": 1797470035.1673331
+   },
+   {
+    "dauer": 737.2915182113647,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "CtMhvnZ8Sg6b19u6ATyxPhwdFKnJNpTJdHqrCBRftYh",
+    "name": "Big Titty Coin",
+    "sol": 84.94633297600001,
+    "spaet": false,
+    "symbol": "BTC",
+    "t": 1797470044.040274
+   },
+   {
+    "dauer": 70.14449954032898,
+    "ersteller_verkauft": true,
+    "kaeufer": 600,
+    "mint": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+    "name": "inuflation",
+    "sol": 84.98776452399989,
+    "spaet": false,
+    "symbol": "INUFLATION",
+    "t": 1797470091.7329404
+   },
+   {
+    "mint": "9JMqkY95QYtpBSDB3zC2g3RrgEqkANnUDffsidJMpump",
+    "spaet": true,
+    "t": 1797470137.7254832
+   },
+   {
+    "dauer": 276.70537996292114,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "8PSQBC3g3E4LFApT3ZUxmDkNN8io7VNFBQV1GQf1pump",
+    "name": "Pump it up",
+    "sol": 0.3076323240000002,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1797470192.3469718
+   },
+   {
+    "mint": "G7ibgDEQuKA8aVLoJhWdjnqDCWnU2TzKVr6B6Stcpump",
+    "spaet": true,
+    "t": 1797470202.4544842
+   },
+   {
+    "mint": "2mnrQgUja3vQBpLRU6jV84Z6aRN3uSQp7BSWAWhzpump",
+    "spaet": true,
+    "t": 1797470227.1544635
    }
   ],
   "uebersicht": 1797466876.2540379
