@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6235,
+ "laeufe": 6236,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,61 +952,6 @@
    1797483326.6088498
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump",
-    "name": "Achimas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Achimas",
-    "t": 1797479932.900073
-   },
-   {
-    "dauer": 236.03839802742004,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "sEEZi78Ub5sDvwpsD9sxXUZGAQpbfdhCEMHbmbfpump",
-    "name": "Niggafwog",
-    "sol": 0.24253644100000063,
-    "spaet": false,
-    "symbol": "Niggafwog",
-    "t": 1797479990.7267747
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "eN3296v1WY1nfCd69n8rD3G13KGf44WfKCnQsK4pump",
-    "name": "Grokmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Grokmas",
-    "t": 1797480018.2354317
-   },
-   {
-    "dauer": 80.62172031402588,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "5Pt8BxMLJC1gHPMDiVoSpaXiSneXD8WxUug8JMTYpump",
-    "name": "MoonGoat",
-    "sol": 0.32704342700000044,
-    "spaet": false,
-    "symbol": "MGOAT",
-    "t": 1797480019.2525132
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "QzmNgkcrhSTMXFyJCGFRE17m26MQt9raQ3Jm1eqpump",
-    "name": "National Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797480047.1628404
-   },
    {
     "dauer": 82.53883409500122,
     "ersteller_verkauft": false,
@@ -1233,6 +1178,22 @@
     "spaet": false,
     "symbol": "INTERNET",
     "t": 1797483185.184476
+   },
+   {
+    "dauer": 0.0024514198303222656,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "CjEV6E3xxuTjZqbUBhnzozRqvcs9e6zNPhsAYUcpump",
+    "name": "duh",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "DUH",
+    "t": 1797483532.000411
+   },
+   {
+    "mint": "pxiGJxT873KXfMSZ5cqES2LnJXAdju6eh8zt5p5pump",
+    "spaet": true,
+    "t": 1797483667.9924254
    }
   ],
   "uebersicht": 1797482126.8070793
@@ -1300,5 +1261,5 @@
  "swing_tag": "2026-12-16",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-16"
+ "thread_tag": "2026-12-17"
 }
