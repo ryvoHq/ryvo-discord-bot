@@ -983,33 +983,11 @@
   "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6363,
+ "laeufe": 6364,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 152.41757225990295,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "6qccseG57p1LhjatL942fKVT2QMgAvacgF5huFxWpump",
-    "name": "smolting",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "smolting",
-    "t": 1797515651.4993246
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump",
-    "name": "USQR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797515725.4809206
-   },
    {
     "dauer": 45.44380807876587,
     "ersteller_verkauft": false,
@@ -1252,6 +1230,60 @@
     "mint": "BqAeyf8sBisoT8m5T8MuVn8ZLyLv9gRqqtD4zf9vpump",
     "spaet": true,
     "t": 1797519137.301745
+   },
+   {
+    "mint": "8CZrVrovnbjWvumCjy4KbaUUHGPBmMWNoeUzaMRfpump",
+    "spaet": true,
+    "t": 1797519315.8160806
+   },
+   {
+    "dauer": 102.59862685203552,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "2aBhJUWiKVydrEGoAL8qbG9VgtsnTcZLt5TbRbSapump",
+    "name": "X Money",
+    "sol": 85.00535919899993,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797519359.904488
+   },
+   {
+    "dauer": 84.55832862854004,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "2Z9bNprHu4L8C7uhUKNfsHdCqerCyYXTvrKunC5kpump",
+    "name": "Brok",
+    "sol": 85.00535916,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797519367.3275096
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HGmNoPpaWm1TGp42FoAUaPRk6ARJ4qG8zf7qCSmZpump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797519417.2183564
+   },
+   {
+    "mint": "CovLzQvmLM6gtmn5ehNyxw8ftwSzrNeY5tjM8B2Vpump",
+    "spaet": true,
+    "t": 1797519427.036614
+   },
+   {
+    "dauer": 4.850459814071655,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A3jRZ2nXpaLNZYN6n5HbKqTRAehsBYzG9o5Bi1sKpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "buy",
+    "t": 1797519431.8870738
    }
   ],
   "uebersicht": 1797516063.46863
@@ -1278,7 +1310,7 @@
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1797517961.5563278,
   "xyz:SILVER": 1797346333.4272158,
-  "xyz:TSLA": 1797431713.8350363,
+  "xyz:TSLA": 1797519460.114683,
   "xyz:XYZ100": 1796913647.9270172
  },
  "signale": {
