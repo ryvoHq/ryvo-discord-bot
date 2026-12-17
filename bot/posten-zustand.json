@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6426,
+ "laeufe": 6427,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,33 +1000,6 @@
    1797536314.4359074
   ],
   "stunde": [
-   {
-    "mint": "9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump",
-    "spaet": true,
-    "t": 1797533043.336668
-   },
-   {
-    "dauer": 393.9386670589447,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "HVR6u5ycUoLWpaBCoCnwaee3FVReRLrKpvTg7Rpxpump",
-    "name": "PEPEAI",
-    "sol": 0.04268739799999887,
-    "spaet": false,
-    "symbol": "PEPEAI",
-    "t": 1797533080.6462276
-   },
-   {
-    "dauer": 269.6162848472595,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "5ZbSL2RcjGRii93955JVD3FfVzqeCX7Er1PMv1Sfpump",
-    "name": "ANCHOR",
-    "sol": 1.1983201539999997,
-    "spaet": false,
-    "symbol": "ANCHR",
-    "t": 1797533157.5429082
-   },
    {
     "dauer": 358.40231347084045,
     "ersteller_verkauft": true,
@@ -1458,6 +1431,49 @@
     "spaet": false,
     "symbol": "MCU",
     "t": 1797536604.2204108
+   },
+   {
+    "dauer": 188.75732827186584,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "3qCaPZunfXF3aff2JauJjThEwhGWUi3bkjzV3YGqpump",
+    "name": "Missed Call From Mom",
+    "sol": 0.2078152180000001,
+    "spaet": false,
+    "symbol": "MCFM",
+    "t": 1797536744.7112224
+   },
+   {
+    "dauer": 117.48373413085938,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "8NX4aWwLQZ2NowVRsKNEnqmgnkXB5MuSxXSafYhcpump",
+    "name": "SpaceX Shares",
+    "sol": 85.00535912299999,
+    "spaet": false,
+    "symbol": "SPACEXSHARES",
+    "t": 1797536748.6657813
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4ZA3RJSXmu3eGcyG9hWBv79C7r7rjEVc75VK3sSopump",
+    "name": "XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1797536771.0795074
+   },
+   {
+    "mint": "W7qgjR86T3hbghev2dXsEJyr1bsk2U59VmnTPzFMkK3",
+    "spaet": true,
+    "t": 1797536775.70474
+   },
+   {
+    "mint": "FVUxE93gpQsG4EGCGcvZfzFurVL9emQsCAMEhrAupump",
+    "spaet": true,
+    "t": 1797536810.0440044
    }
   ],
   "uebersicht": 1797535348.4202967
