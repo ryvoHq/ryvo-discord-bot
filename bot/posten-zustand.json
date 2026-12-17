@@ -942,75 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6188,
+ "laeufe": 6189,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797468076.196917,
    1797469631.5223422,
-   1797469931.6447415
+   1797469931.6447415,
+   1797470831.6389093
   ],
   "stunde": [
-   {
-    "dauer": 156.8740611076355,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "6RhBDPjQAteoMPMyXaeScNV8f28igUrFGTuUdhyVpump",
-    "name": "YOU ARE THE CHOSEN ONE",
-    "sol": 0.28870035299999997,
-    "spaet": false,
-    "symbol": "CHOSENONE",
-    "t": 1797466954.2792816
-   },
-   {
-    "dauer": 334.46873021125793,
-    "ersteller_verkauft": false,
-    "kaeufer": 607,
-    "mint": "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump",
-    "name": "lil",
-    "sol": 87.15641799999958,
-    "spaet": false,
-    "symbol": "lil",
-    "t": 1797466977.0564277
-   },
-   {
-    "dauer": 238.8934941291809,
-    "ersteller_verkauft": true,
-    "kaeufer": 656,
-    "mint": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
-    "name": "Fumo",
-    "sol": 84.90581596099992,
-    "spaet": false,
-    "symbol": "FUMO",
-    "t": 1797467035.3422067
-   },
-   {
-    "dauer": 103.08160090446472,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "GYUqpujpsWuYhA8MMczddiss5Wqy4zpyCFLpoq9QM4Ek",
-    "name": "Brave Dog",
-    "sol": 0.15124002599999997,
-    "spaet": false,
-    "symbol": "DOG",
-    "t": 1797467141.0717413
-   },
-   {
-    "mint": "CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump",
-    "spaet": true,
-    "t": 1797467182.3715284
-   },
-   {
-    "dauer": 979.311910867691,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "5R9q16cThkHGCMyaMo6YTvuwe59oWSpCwZ6mCd3JdTFx",
-    "name": "Brave Snail",
-    "sol": 0.05963936700000008,
-    "spaet": false,
-    "symbol": "BRAVESNA",
-    "t": 1797467198.8493552
-   },
    {
     "dauer": 326.14179968833923,
     "ersteller_verkauft": true,
@@ -1431,6 +1372,50 @@
     "spaet": false,
     "symbol": "BI",
     "t": 1797470459.8410823
+   },
+   {
+    "dauer": 93.29797172546387,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "5YQyXd9Yk83R5pmwLKLbe87tnBXrbyCnx4fCe6Yapump",
+    "name": "PUMP",
+    "sol": 0.8042623719999994,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1797470546.279871
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "gYTiD8L3mWmhx49GhmipgP2VgxfDiUJRkGGKxqopump",
+    "name": "UCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UCR",
+    "t": 1797470600.671853
+   },
+   {
+    "dauer": 1320.8109874725342,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "6Vat5Zj6NEt7sj9yfVQ3ojw4QRBvJEMbmTva1UZQpump",
+    "name": "punch",
+    "sol": 0.026663233999999623,
+    "spaet": false,
+    "symbol": "punch",
+    "t": 1797470662.9658418
+   },
+   {
+    "dauer": 997.9877228736877,
+    "ersteller_verkauft": true,
+    "kaeufer": 827,
+    "mint": "8mvRzf5qna5Ls3YzwwoD3frydEyB9MmUA5GgQsJW3r9G",
+    "name": "Joyride",
+    "sol": 78.79863865499988,
+    "spaet": false,
+    "symbol": "Joyride",
+    "t": 1797470817.2861953
    }
   ],
   "uebersicht": 1797470531.7066727
