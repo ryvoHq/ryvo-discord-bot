@@ -982,7 +982,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6349,
+ "laeufe": 6350,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -990,22 +990,6 @@
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "dauer": 551.5878343582153,
-    "ersteller_verkauft": true,
-    "kaeufer": 773,
-    "mint": "DRHYB1QFPgARtiTU3RhKzdxyhyAZtmpng7ZbwZsffXhj",
-    "name": "The Last Penguin",
-    "sol": 84.86675497899958,
-    "spaet": false,
-    "symbol": "Penguin",
-    "t": 1797511783.1391535
-   },
-   {
-    "mint": "6XnEsoJ12WYnuC2fZwbYHB2DzYHosMevxDxFBU9Gpump",
-    "spaet": true,
-    "t": 1797511790.7442942
-   },
    {
     "dauer": 1039.3983590602875,
     "ersteller_verkauft": true,
@@ -1179,6 +1163,17 @@
     "mint": "3VCJ8hgBjNHKu1PyCXD5tg8Fr7tZ3k6iBah73mjPpump",
     "spaet": true,
     "t": 1797514938.8939831
+   },
+   {
+    "dauer": 77.24902105331421,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "3hdtmu1DM9LcL9ubgE3ZaniF3A3wumALk1ets6yRpump",
+    "name": "Fuck Trump",
+    "sol": 0.3669655109999999,
+    "spaet": false,
+    "symbol": "FckTrump",
+    "t": 1797515339.5395427
    }
   ],
   "uebersicht": 1797512373.3228688
