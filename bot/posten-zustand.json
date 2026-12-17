@@ -955,7 +955,7 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6297,
+ "laeufe": 6298,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -963,27 +963,6 @@
    1797500452.8389773
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797497251.6897635
-   },
-   {
-    "mint": "tXeJqnFai8DDzY2ZFJqTQ6dTcSA76x5scNysy4Lpump",
-    "spaet": true,
-    "t": 1797497330.8723686
-   },
-   {
-    "mint": "FxePGbJbp7Wv7BNse7bEZy9ww3dgPCFvtqe1VVnDpump",
-    "spaet": true,
-    "t": 1797497378.8692973
-   },
    {
     "mint": "AEdWCMstDdzs2aqJYLjuB8e4axe4zyMfsn6s4fuGpump",
     "spaet": true,
@@ -1212,9 +1191,20 @@
     "spaet": false,
     "symbol": "HANS",
     "t": 1797500686.3407257
+   },
+   {
+    "dauer": 116.39676785469055,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "CpsyHrfJctF3iQ95wuZiXGinRKmyVzgA4aPZTHU9uoiq",
+    "name": "Weird Whitex",
+    "sol": 0.30152004599999993,
+    "spaet": false,
+    "symbol": "Weirdwhit",
+    "t": 1797500835.9201686
    }
   ],
-  "uebersicht": 1797497384.6859834
+  "uebersicht": 1797501052.503124
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
