@@ -942,13 +942,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6184,
+ "laeufe": 6185,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797466276.152137,
    1797466876.2540379,
-   1797468076.196917
+   1797468076.196917,
+   1797469631.5223422
   ],
   "stunde": [
    {
@@ -1351,6 +1352,32 @@
     "spaet": false,
     "symbol": "NOF",
     "t": 1797469135.4061873
+   },
+   {
+    "mint": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+    "spaet": true,
+    "t": 1797469363.8756125
+   },
+   {
+    "dauer": 1099.0393092632294,
+    "ersteller_verkauft": false,
+    "kaeufer": 413,
+    "mint": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
+    "name": "Riko the Monkey",
+    "sol": 86.7391157659999,
+    "spaet": false,
+    "symbol": "RIKO",
+    "t": 1797469428.825905
+   },
+   {
+    "mint": "4TF45p9WTzfE8kSzbkPrFHjPrMkfqyzMSpAVksT6pump",
+    "spaet": true,
+    "t": 1797469463.3050463
+   },
+   {
+    "mint": "37QGPHhBNmqUPyijASKYe7smxCaMoWTQ3jMjCf6upump",
+    "spaet": true,
+    "t": 1797469478.556957
    }
   ],
   "uebersicht": 1797466876.2540379
