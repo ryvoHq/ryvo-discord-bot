@@ -942,20 +942,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6209,
+ "laeufe": 6210,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797472997.6274152,
    1797473896.9033833,
    1797474196.2686403
   ],
   "stunde": [
-   {
-    "mint": "W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump",
-    "spaet": true,
-    "t": 1797472938.2208467
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1235,6 +1229,17 @@
     "spaet": false,
     "symbol": "PQC",
     "t": 1797476250.1875906
+   },
+   {
+    "dauer": 146.0891146659851,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "6jQoDAn6xeSkYY1x27dXr5aihzN734GjE1Ryeyaypump",
+    "name": "SPACEXTRUMP",
+    "sol": 0.10650701199999998,
+    "spaet": false,
+    "symbol": "TRUMPX",
+    "t": 1797476351.845859
    }
   ],
   "uebersicht": 1797474196.2686403
@@ -1270,12 +1275,12 @@
    "zeit": 1797163414.9184947
   },
   "fvg:ETH": {
-   "t": 1797433200000,
-   "zeit": 1797436949.1841257
+   "t": 1797472800000,
+   "zeit": 1797476637.0886323
   },
   "fvg:SOL": {
-   "t": 1797026400000,
-   "zeit": 1797030288.6474593
+   "t": 1797472800000,
+   "zeit": 1797476637.0886323
   },
   "fvg:xyz:GOLD": {
    "t": 1797411600000,
