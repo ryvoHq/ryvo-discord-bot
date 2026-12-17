@@ -936,7 +936,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6173,
+ "laeufe": 6174,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -945,17 +945,6 @@
    1797466276.152137
   ],
   "stunde": [
-   {
-    "dauer": 180.02189707756042,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "2EGDS57zHnsjcNLsv7YkzNExpQ7NLeJZ2PVtGHZwMaDC",
-    "name": "Happy Otter",
-    "sol": 2.1847624269999995,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797462774.8463376
-   },
    {
     "dauer": 230.25798916816711,
     "ersteller_verkauft": false,
@@ -1241,6 +1230,44 @@
     "spaet": false,
     "symbol": "eˣ",
     "t": 1797466209.9695494
+   },
+   {
+    "dauer": 439.48519349098206,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "BzumvveBVwRntzmhi5e1ESuNjGpctZ4SbDwVPcYgpump",
+    "name": "DOOMSDAY",
+    "sol": 0.04388378499999975,
+    "spaet": false,
+    "symbol": "DMD",
+    "t": 1797466307.7647536
+   },
+   {
+    "dauer": 43.14131832122803,
+    "ersteller_verkauft": true,
+    "kaeufer": 228,
+    "mint": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+    "name": "Return To Memes",
+    "sol": 82.77965692600004,
+    "spaet": false,
+    "symbol": "MEMES",
+    "t": 1797466321.3267987
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+    "name": "AgenTWO",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AgenTWO",
+    "t": 1797466342.6935987
+   },
+   {
+    "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
+    "spaet": true,
+    "t": 1797466539.9218407
    }
   ],
   "uebersicht": 1797463203.6741855
