@@ -942,21 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6181,
+ "laeufe": 6182,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797465003.7051618,
    1797466276.152137,
    1797466876.2540379,
    1797468076.196917
   ],
   "stunde": [
-   {
-    "mint": "CjqppKQ56tP2Cos2BrgApFAK9QgyswEYtv8K4txFpump",
-    "spaet": true,
-    "t": 1797464880.8406947
-   },
    {
     "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
     "spaet": true,
@@ -1307,6 +1301,43 @@
     "spaet": false,
     "symbol": "TRENCHER",
     "t": 1797468426.5478969
+   },
+   {
+    "mint": "6MBzpzNLFSbksiBtWjabb5HV6F3EUmPmtWmD6fbMpump",
+    "spaet": true,
+    "t": 1797468455.7377343
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yrZqrQ4XUkwSW4q2wx6Wz7VhSLrJ1FsdfK9Ehdzpump",
+    "name": "The Vault",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VLT",
+    "t": 1797468471.1620173
+   },
+   {
+    "mint": "D6aVqTFJF3QVihGRdLnXYEkh1ceCduqzF6q7KSuBD4ar",
+    "spaet": true,
+    "t": 1797468555.5550086
+   },
+   {
+    "mint": "Gi3ggN8bxUTJXVw3rEktX3TbvaKCCVvDSqbnimhUpump",
+    "spaet": true,
+    "t": 1797468616.3827558
+   },
+   {
+    "dauer": 78.98445320129395,
+    "ersteller_verkauft": true,
+    "kaeufer": 238,
+    "mint": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+    "name": "ElonCoin",
+    "sol": 70.51175290499997,
+    "spaet": false,
+    "symbol": "ElonCoin",
+    "t": 1797468664.7389586
    }
   ],
   "uebersicht": 1797466876.2540379
