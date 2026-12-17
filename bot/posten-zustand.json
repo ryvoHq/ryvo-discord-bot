@@ -957,7 +957,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6341,
+ "laeufe": 6342,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -967,17 +967,6 @@
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "dauer": 18.532965898513794,
-    "ersteller_verkauft": false,
-    "kaeufer": 78,
-    "mint": "4KW3A8iQ3j7Be8imcBbUxWTpNcRkek5mSSVjUSVJpump",
-    "name": "X Money",
-    "sol": 85.005359213,
-    "spaet": false,
-    "symbol": "X Money",
-    "t": 1797509630.390441
-   },
    {
     "mint": "CkCG6MkmKBXbSqn24pN3TTrGbHJjstf6MVkoSrw4pump",
     "spaet": true,
@@ -1244,6 +1233,28 @@
     "spaet": false,
     "symbol": "LUCKYUNI",
     "t": 1797512815.843929
+   },
+   {
+    "dauer": 93.46969723701477,
+    "ersteller_verkauft": true,
+    "kaeufer": 329,
+    "mint": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+    "name": "Pillworks",
+    "sol": 85.00536026700013,
+    "spaet": false,
+    "symbol": "Pillworks",
+    "t": 1797512997.073506
+   },
+   {
+    "dauer": 71.59404349327087,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "3sgipwMSVNKhSdEofWtaLKkmaQstxYM24Qv3MBpbpump",
+    "name": "ordynals",
+    "sol": 85.00535920400002,
+    "spaet": false,
+    "symbol": "ORDYNALS",
+    "t": 1797513179.590757
    }
   ],
   "uebersicht": 1797512373.3228688
