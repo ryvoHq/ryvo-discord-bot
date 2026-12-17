@@ -942,47 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6210,
+ "laeufe": 6211,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797473896.9033833,
-   1797474196.2686403
+   1797474196.2686403,
+   1797476937.9043043
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3se9o3ivDpRzZGeHujk5K96Lxd43awTbE512XqGSpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797473059.5645924
-   },
-   {
-    "dauer": 131.20396518707275,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "BH9LxmcSXk8V2jApkT1h3oVs6fUkD5jWf17Y8Cocpump",
-    "name": "Hustler Coin",
-    "sol": 1.2278256490000006,
-    "spaet": false,
-    "symbol": "HC",
-    "t": 1797473184.8568451
-   },
-   {
-    "dauer": 30.790823459625244,
-    "ersteller_verkauft": false,
-    "kaeufer": 174,
-    "mint": "Ckcpw2rqMKBhh1qerdHNTNMxLZZDXwymQiyqBcr1pump",
-    "name": "Pablito",
-    "sol": 85.00535936999998,
-    "spaet": false,
-    "symbol": "Pablo",
-    "t": 1797473210.4282873
-   },
    {
     "dauer": 101.3376317024231,
     "ersteller_verkauft": false,
@@ -1240,6 +1208,44 @@
     "spaet": false,
     "symbol": "TRUMPX",
     "t": 1797476351.845859
+   },
+   {
+    "dauer": 186.71605229377747,
+    "ersteller_verkauft": true,
+    "kaeufer": 447,
+    "mint": "73MkjNzh91kfatEVj8UYUxK4LeVdEQ2eBKCvZM2dpump",
+    "name": "JShred",
+    "sol": 85.00536053499994,
+    "spaet": false,
+    "symbol": "JSHRED",
+    "t": 1797476647.9523578
+   },
+   {
+    "dauer": 39.177734375,
+    "ersteller_verkauft": false,
+    "kaeufer": 182,
+    "mint": "6gqG2cM8fsaTGjrHaSjf3h1Jp94GFuh5gzmqQxitpump",
+    "name": "Le Poisson Fat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FAT",
+    "t": 1797476719.597359
+   },
+   {
+    "mint": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+    "spaet": true,
+    "t": 1797476729.3904233
+   },
+   {
+    "dauer": 27.23235774040222,
+    "ersteller_verkauft": true,
+    "kaeufer": 108,
+    "mint": "A7HSDmXR7iRirgzk5b5irRyNuquonPC44NqJEUNppump",
+    "name": "poichonk",
+    "sol": 85.00535937900007,
+    "spaet": false,
+    "symbol": "POICHONK",
+    "t": 1797476824.2211723
    }
   ],
   "uebersicht": 1797474196.2686403
