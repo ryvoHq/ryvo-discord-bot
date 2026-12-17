@@ -997,24 +997,15 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6468,
+ "laeufe": 6469,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797546368.7916558,
-   1797546969.3651357
+   1797546969.3651357,
+   1797548514.6866014
   ],
   "stunde": [
-   {
-    "mint": "FVhxUsHbBF9EmwfxMxPmdmyviH3U948PH8UsAuvZpump",
-    "spaet": true,
-    "t": 1797544644.8457336
-   },
-   {
-    "mint": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump",
-    "spaet": true,
-    "t": 1797544884.8301797
-   },
    {
     "mint": "ERAsAr4RbaAR4KuswqaPmr8Nju1Wx4x2Ty6EQqGtpump",
     "spaet": true,
@@ -1340,6 +1331,28 @@
     "spaet": false,
     "symbol": "USFF",
     "t": 1797548031.7753062
+   },
+   {
+    "dauer": 222.12304186820984,
+    "ersteller_verkauft": true,
+    "kaeufer": 597,
+    "mint": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+    "name": "Gemification",
+    "sol": 75.804354634,
+    "spaet": false,
+    "symbol": "Gem",
+    "t": 1797548388.426156
+   },
+   {
+    "dauer": 159.2154257297516,
+    "ersteller_verkauft": false,
+    "kaeufer": 584,
+    "mint": "2AT2EXJHTZie4oUZbTXvBEYdvBPo7AftJVxnXGn3pump",
+    "name": "Edge",
+    "sol": 85.0053608779997,
+    "spaet": false,
+    "symbol": "EDGE",
+    "t": 1797548466.3957393
    }
   ],
   "uebersicht": 1797546668.7934415
