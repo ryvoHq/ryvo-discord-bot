@@ -982,22 +982,11 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6356,
+ "laeufe": 6357,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 18.977933168411255,
-    "ersteller_verkauft": false,
-    "kaeufer": 63,
-    "mint": "623AB9n22H3FMev64WkfhwbM4CXXRFiGvboX37xpump",
-    "name": "TwoStrangers",
-    "sol": 85.00535917300004,
-    "spaet": false,
-    "symbol": "TWO",
-    "t": 1797513518.1033819
-   },
    {
     "dauer": 279.5631618499756,
     "ersteller_verkauft": true,
@@ -1188,6 +1177,16 @@
     "spaet": false,
     "symbol": "CSM",
     "t": 1797516961.249336
+   },
+   {
+    "mint": "HksdaXx4na3FHr7AxuiPkLPmrMeot8AzSd96QhiGpump",
+    "spaet": true,
+    "t": 1797517301.7463021
+   },
+   {
+    "mint": "DHutUWm1aSgbNBSJSNoyZkqhV8M2PbTD267hvGGsuFcQ",
+    "spaet": true,
+    "t": 1797517322.316627
    }
   ],
   "uebersicht": 1797516063.46863
