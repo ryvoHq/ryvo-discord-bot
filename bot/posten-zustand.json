@@ -942,35 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6221,
+ "laeufe": 6222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "dauer": 165.8729875087738,
-    "ersteller_verkauft": true,
-    "kaeufer": 380,
-    "mint": "FSqdSLSTNs2XFdpmzafpUtBsJrTDFM2EgC1NGJ2CFW3C",
-    "name": "Post Quantum Cat",
-    "sol": 84.90758255899989,
-    "spaet": false,
-    "symbol": "PQC",
-    "t": 1797476250.1875906
-   },
-   {
-    "dauer": 146.0891146659851,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "6jQoDAn6xeSkYY1x27dXr5aihzN734GjE1Ryeyaypump",
-    "name": "SPACEXTRUMP",
-    "sol": 0.10650701199999998,
-    "spaet": false,
-    "symbol": "TRUMPX",
-    "t": 1797476351.845859
-   },
    {
     "dauer": 186.71605229377747,
     "ersteller_verkauft": true,
@@ -1242,6 +1220,17 @@
     "spaet": false,
     "symbol": "Apple",
     "t": 1797479592.8838077
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump",
+    "name": "Achimas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Achimas",
+    "t": 1797479932.900073
    }
   ],
   "uebersicht": 1797478479.48907
