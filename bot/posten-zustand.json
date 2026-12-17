@@ -942,71 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6178,
+ "laeufe": 6179,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797464403.4580247,
    1797465003.7051618,
    1797466276.152137,
-   1797466876.2540379
+   1797466876.2540379,
+   1797468076.196917
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4rSDNwhbGvJoYe3VitFGAkLdiWxVMtttv3ufX3t8pump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797464187.081292
-   },
-   {
-    "dauer": 1537.0348937511444,
-    "ersteller_verkauft": true,
-    "kaeufer": 315,
-    "mint": "2i7tabhEUvfNXCb9Nz2Pgruxq2orYoXiVv1D699jpump",
-    "name": "Unemployed Corp",
-    "sol": 87.16702819600002,
-    "spaet": false,
-    "symbol": "UNEMPLOYED",
-    "t": 1797464263.0543559
-   },
-   {
-    "dauer": 304.8572506904602,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "CzrmPk6zZseeZM3YKziq8rsnQx8LrCKHwLxT1j6upump",
-    "name": "Candle Wick",
-    "sol": 0.1490735109999997,
-    "spaet": false,
-    "symbol": "GREEN",
-    "t": 1797464279.4714086
-   },
-   {
-    "dauer": 864.9476306438446,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "8c4MjvgJTz3RMzQ5pN4CinhsPyaDAKkcbarojmkcpump",
-    "name": "Last Chance",
-    "sol": 0.21015267200000004,
-    "spaet": false,
-    "symbol": "last",
-    "t": 1797464441.4140267
-   },
-   {
-    "dauer": 80.19310975074768,
-    "ersteller_verkauft": true,
-    "kaeufer": 228,
-    "mint": "2mQVkc3w3Mwsaddk1Q4V53ztADqTcNburKV3pLS1pump",
-    "name": "if",
-    "sol": 85.00535941899997,
-    "spaet": false,
-    "symbol": "if",
-    "t": 1797464465.92379
-   },
    {
     "dauer": 79.43258309364319,
     "ersteller_verkauft": true,
@@ -1352,6 +1297,38 @@
     "mint": "5AtmyaUGsEnvUoNAAEWY2Vq69wFdXwZ1AvDaBuQgpump",
     "spaet": true,
     "t": 1797467769.8249297
+   },
+   {
+    "dauer": 329.2483868598938,
+    "ersteller_verkauft": true,
+    "kaeufer": 356,
+    "mint": "2ihr4q1GCyaGDxc3sVHYjAQB9PTcDSrEuyA72VWkpump",
+    "name": "Jarhead",
+    "sol": 85.00536033699989,
+    "spaet": false,
+    "symbol": "Jarhead",
+    "t": 1797467823.4736419
+   },
+   {
+    "dauer": 99.8487331867218,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "DyyRYbQtrrFjjxwTY8mmaDiSuJRE8HN7XsKEer6Rpump",
+    "name": "Hitman Cat",
+    "sol": 0.31276266000000025,
+    "spaet": false,
+    "symbol": "$HITCAT",
+    "t": 1797467853.1571476
+   },
+   {
+    "mint": "9RuuNnZaxURhTh1wvDzGw1o6baCsN7JxxnQMqzeFpump",
+    "spaet": true,
+    "t": 1797467941.6135406
+   },
+   {
+    "mint": "3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump",
+    "spaet": true,
+    "t": 1797467950.7538226
    }
   ],
   "uebersicht": 1797466876.2540379
