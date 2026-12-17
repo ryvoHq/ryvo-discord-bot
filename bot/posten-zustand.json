@@ -954,26 +954,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6263,
+ "laeufe": 6264,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797488832.2441576,
    1797490080.3666425,
-   1797490680.9262302
+   1797490680.9262302,
+   1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 115.69854807853699,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "67oEFUzh2fvuhKGRZSVfbw6TmY2o8PKNnL2WB454tjr3",
-    "name": "Royal Dec",
-    "sol": 0.13073234800000005,
-    "spaet": false,
-    "symbol": "ROYALDEC",
-    "t": 1797487862.2089458
-   },
    {
     "dauer": 42.82086515426636,
     "ersteller_verkauft": true,
@@ -1187,6 +1177,50 @@
     "spaet": false,
     "symbol": "TIKA",
     "t": 1797491034.4494674
+   },
+   {
+    "dauer": 115.16640877723694,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "AQ1vFQeXDZMgsbYNhkBbY4ynL6ebiCCx37wZVemyeV3d",
+    "name": "Feral Otter",
+    "sol": 4.846132286,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797491314.1274064
+   },
+   {
+    "dauer": 782.5930254459381,
+    "ersteller_verkauft": false,
+    "kaeufer": 980,
+    "mint": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+    "name": "1nu",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "1nu",
+    "t": 1797491354.5932608
+   },
+   {
+    "dauer": 80.68136429786682,
+    "ersteller_verkauft": false,
+    "kaeufer": 145,
+    "mint": "G8gX31whdQ3cSFXSyD8hXRPB73F75k9zrtm5sEKrpump",
+    "name": "Two Hearts",
+    "sol": 79.66412474799996,
+    "spaet": false,
+    "symbol": "2HEARTS",
+    "t": 1797491393.2196667
+   },
+   {
+    "dauer": 159.52759099006653,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "CAR1nvzvHCoVjdALZGtVLUSXCAKXKsj3udEpnDZBx567",
+    "name": "Frosty Koala",
+    "sol": 0.04197508600000006,
+    "spaet": false,
+    "symbol": "KOALA",
+    "t": 1797491543.8729048
    }
   ],
   "uebersicht": 1797489433.1238198
