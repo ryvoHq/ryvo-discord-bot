@@ -942,48 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6200,
+ "laeufe": 6201,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797470831.6389093,
    1797472997.6274152,
-   1797473896.9033833
+   1797473896.9033833,
+   1797474196.2686403
   ],
   "stunde": [
-   {
-    "dauer": 226.70296478271484,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "o91sDg8LMNXB6dDdgd3Bhz3Ag67NSmnuec8z34Qpump",
-    "name": "SPERM",
-    "sol": 1.0239536589999987,
-    "spaet": false,
-    "symbol": "SPERM",
-    "t": 1797470316.4502444
-   },
-   {
-    "dauer": 181.09053754806519,
-    "ersteller_verkauft": true,
-    "kaeufer": 50,
-    "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-    "name": "Butthole Intelligence",
-    "sol": 85.00535919900004,
-    "spaet": false,
-    "symbol": "BI",
-    "t": 1797470459.8410823
-   },
-   {
-    "dauer": 93.29797172546387,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "5YQyXd9Yk83R5pmwLKLbe87tnBXrbyCnx4fCe6Yapump",
-    "name": "PUMP",
-    "sol": 0.8042623719999994,
-    "spaet": false,
-    "symbol": "PUMP",
-    "t": 1797470546.279871
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1254,9 +1222,58 @@
     "mint": "37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump",
     "spaet": true,
     "t": 1797473742.1906278
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "oNsBJpfDY71vzZPV2NvYLEGPqYGXTTPoj4vbs5Lpump",
+    "name": "THOR DIES IN DOOMSDAY",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ThorDead",
+    "t": 1797473951.42064
+   },
+   {
+    "dauer": 193.21033263206482,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CJdXaydYSea6aiu6RXFVnT1vKE4JEe6jPrHvnAhx7aJ6",
+    "name": "Royal Llama",
+    "sol": 0.07626912099999975,
+    "spaet": false,
+    "symbol": "LLAMA",
+    "t": 1797474022.7965627
+   },
+   {
+    "mint": "7WCY7aRMz3KrkKXbGAUmYgUhGwnJakgtQx9Sxcdqpump",
+    "spaet": true,
+    "t": 1797474151.6213176
+   },
+   {
+    "dauer": 346.5297634601593,
+    "ersteller_verkauft": true,
+    "kaeufer": 350,
+    "mint": "1ZxAkY9fhawXeVQRFMH1UgRumYY7q7ctwxbEijTpump",
+    "name": "Make Memes Great Again",
+    "sol": 72.67747140299994,
+    "spaet": false,
+    "symbol": "MMGA",
+    "t": 1797474161.8606915
+   },
+   {
+    "dauer": 2012.0080687999725,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "3TSS3L3t8GbM5sqEwidM97MuHANhpkTPTKebSkRCpump",
+    "name": "FUCKDON",
+    "sol": 0.20216212599999983,
+    "spaet": false,
+    "symbol": "$FCD",
+    "t": 1797474163.1554904
    }
   ],
-  "uebersicht": 1797470531.7066727
+  "uebersicht": 1797474196.2686403
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
