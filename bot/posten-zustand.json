@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6425,
+ "laeufe": 6426,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,22 +1000,6 @@
    1797536314.4359074
   ],
   "stunde": [
-   {
-    "dauer": 313.9378023147583,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "D61jU1CTHob1ZDGaBgQZooLtE51mUQVG1Kxr4di9pump",
-    "name": "ANCHOR",
-    "sol": 1.4940596699999995,
-    "spaet": false,
-    "symbol": "ANCHR",
-    "t": 1797532738.334359
-   },
-   {
-    "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
-    "spaet": true,
-    "t": 1797532950.6464942
-   },
    {
     "mint": "9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump",
     "spaet": true,
@@ -1403,6 +1387,77 @@
     "spaet": false,
     "symbol": "JUST64",
     "t": 1797536290.1260514
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CekpBiokqvSLhGNCc8oLJJhmLdSgf4AGjkvfNfeWpump",
+    "name": "XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1797536379.3174152
+   },
+   {
+    "mint": "C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump",
+    "spaet": true,
+    "t": 1797536382.778616
+   },
+   {
+    "dauer": 121.59949660301208,
+    "ersteller_verkauft": true,
+    "kaeufer": 448,
+    "mint": "3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump",
+    "name": "Claude the Golden Retriever",
+    "sol": 85.00535991400001,
+    "spaet": false,
+    "symbol": "Claude",
+    "t": 1797536387.8398104
+   },
+   {
+    "dauer": 206.00213837623596,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "9jCJtAF8GMabvzuivKc7ZaKgh5QnthnMLxzzi9W4pump",
+    "name": "launchoor mayhem",
+    "sol": 0.09471813299999995,
+    "spaet": false,
+    "symbol": "mayhm",
+    "t": 1797536406.50863
+   },
+   {
+    "dauer": 19.252004861831665,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HrfCPcVJqzvVQwnYkEXuA8K2XHzmarKC3TFoB4jQpump",
+    "name": "Nekocoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NEKOCOIN",
+    "t": 1797536420.3490102
+   },
+   {
+    "dauer": 100.19440126419067,
+    "ersteller_verkauft": true,
+    "kaeufer": 632,
+    "mint": "BRypAV1xzr9vccEMDu17jDVBpwceyYRxU3uhyntGpump",
+    "name": "thruds",
+    "sol": 84.89400654200003,
+    "spaet": false,
+    "symbol": "thruds",
+    "t": 1797536559.7177098
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "hRvxGoTrH2TbU1atLh6kWBX2yKpTyFHkm9h1Chtpump",
+    "name": "MCU",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797536604.2204108
    }
   ],
   "uebersicht": 1797535348.4202967
