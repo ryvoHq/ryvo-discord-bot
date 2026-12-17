@@ -955,29 +955,14 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6295,
+ "laeufe": 6296,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797498585.1182244
+   1797498585.1182244,
+   1797500452.8389773
   ],
   "stunde": [
-   {
-    "mint": "Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
-    "spaet": true,
-    "t": 1797496724.9399319
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B4xZoE9a84v8663nQP4swpy7f6HCriSdJzHDtZGxpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797496762.3961425
-   },
    {
     "dauer": 97.96137976646423,
     "ersteller_verkauft": false,
@@ -1260,6 +1245,28 @@
     "spaet": false,
     "symbol": "1million",
     "t": 1797499884.8103774
+   },
+   {
+    "dauer": 1537.4529168605804,
+    "ersteller_verkauft": true,
+    "kaeufer": 472,
+    "mint": "Hxdzx6gmRaJwFWmizubBDns8m2BfUmPkNmNZXwuAhGW6",
+    "name": "xpayllc",
+    "sol": 85.0053604650003,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797500199.1279159
+   },
+   {
+    "dauer": 292.1685574054718,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "8V5v8yQxZ3MrAk3Jh4X4RAqccdQvG8wSxbumfP9Gpump",
+    "name": "launchoor mayhem",
+    "sol": 0.059612931999999466,
+    "spaet": false,
+    "symbol": "mayhm",
+    "t": 1797500407.7232544
    }
   ],
   "uebersicht": 1797497384.6859834
