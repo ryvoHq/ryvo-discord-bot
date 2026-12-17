@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6183,
+ "laeufe": 6184,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,38 +951,6 @@
    1797468076.196917
   ],
   "stunde": [
-   {
-    "mint": "6tLwfU4W9k2NF1i8jE2ZMn9rr9zCMs9Z6T4Gu41rpump",
-    "spaet": true,
-    "t": 1797465549.8309166
-   },
-   {
-    "dauer": 71.41113662719727,
-    "ersteller_verkauft": true,
-    "kaeufer": 600,
-    "mint": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
-    "name": "Nothingburger",
-    "sol": 85.27214134399998,
-    "spaet": false,
-    "symbol": "NOTHINGBURGER",
-    "t": 1797465567.1881974
-   },
-   {
-    "dauer": 40.9891619682312,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "7uYcnU44HbVCoEewZgsvJXmX54iX2EVuAKUecbHZpump",
-    "name": "marlboro ",
-    "sol": 0.20756269100000002,
-    "spaet": false,
-    "symbol": "marlboro",
-    "t": 1797465604.2959895
-   },
-   {
-    "mint": "6qtjxwwx4AaWrW1m1kpKwRQ4FD8hBHEkodu65vemgHDb",
-    "spaet": true,
-    "t": 1797465694.7516336
-   },
    {
     "dauer": 446.1279447078705,
     "ersteller_verkauft": false,
@@ -1361,6 +1329,28 @@
     "spaet": false,
     "symbol": "BI",
     "t": 1797468986.222079
+   },
+   {
+    "dauer": 361.33910036087036,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "FowpkgTM7gbH5qmZNeKrRYEwfPVpsHzt3sRXLj7dpump",
+    "name": "SPERM",
+    "sol": 0.46814302699999977,
+    "spaet": false,
+    "symbol": "SPERM",
+    "t": 1797469036.4241812
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5EaJBnZSXSvDorEWNEn4fB2z4tgtqbk9NoZWtzKrpump",
+    "name": "NOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797469135.4061873
    }
   ],
   "uebersicht": 1797466876.2540379
