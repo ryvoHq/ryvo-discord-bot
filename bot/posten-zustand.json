@@ -942,49 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6185,
+ "laeufe": 6186,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797466276.152137,
    1797466876.2540379,
    1797468076.196917,
-   1797469631.5223422
+   1797469631.5223422,
+   1797469931.6447415
   ],
   "stunde": [
-   {
-    "dauer": 446.1279447078705,
-    "ersteller_verkauft": false,
-    "kaeufer": 466,
-    "mint": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
-    "name": "Exponential Curve",
-    "sol": 95.73842064499986,
-    "spaet": false,
-    "symbol": "eˣ",
-    "t": 1797466209.9695494
-   },
-   {
-    "dauer": 439.48519349098206,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "BzumvveBVwRntzmhi5e1ESuNjGpctZ4SbDwVPcYgpump",
-    "name": "DOOMSDAY",
-    "sol": 0.04388378499999975,
-    "spaet": false,
-    "symbol": "DMD",
-    "t": 1797466307.7647536
-   },
-   {
-    "dauer": 43.14131832122803,
-    "ersteller_verkauft": true,
-    "kaeufer": 228,
-    "mint": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
-    "name": "Return To Memes",
-    "sol": 82.77965692600004,
-    "spaet": false,
-    "symbol": "MEMES",
-    "t": 1797466321.3267987
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1378,6 +1345,55 @@
     "mint": "37QGPHhBNmqUPyijASKYe7smxCaMoWTQ3jMjCf6upump",
     "spaet": true,
     "t": 1797469478.556957
+   },
+   {
+    "mint": "9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump",
+    "spaet": true,
+    "t": 1797469635.051646
+   },
+   {
+    "dauer": 188.03982019424438,
+    "ersteller_verkauft": true,
+    "kaeufer": 363,
+    "mint": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
+    "name": "Joyride",
+    "sol": 49.90491276499984,
+    "spaet": false,
+    "symbol": "Joyride",
+    "t": 1797469685.9889102
+   },
+   {
+    "dauer": 1464.5436186790466,
+    "ersteller_verkauft": false,
+    "kaeufer": 352,
+    "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+    "name": "Post Quantum",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PQC",
+    "t": 1797469805.9296167
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump",
+    "name": "Anthropug",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Anthropug",
+    "t": 1797469890.7889264
+   },
+   {
+    "dauer": 409.07963824272156,
+    "ersteller_verkauft": true,
+    "kaeufer": 420,
+    "mint": "2ZqfV3pcyKZiQJuAtuEnuj8ygJbWFRKzDLDst1Hypump",
+    "name": "Beenz",
+    "sol": 89.24715692599976,
+    "spaet": false,
+    "symbol": "Beenz",
+    "t": 1797469903.2589622
    }
   ],
   "uebersicht": 1797466876.2540379
