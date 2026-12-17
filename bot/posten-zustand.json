@@ -983,7 +983,7 @@
   "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6378,
+ "laeufe": 6379,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -993,55 +993,6 @@
    1797522535.373882
   ],
   "stunde": [
-   {
-    "dauer": 69.20179867744446,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "AFDDCfUz1jMPnTwtAdJ73N4v3pY8uD5WLiW9Xubr5mxy",
-    "name": "Tiny Cat",
-    "sol": 0.46475382800000015,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1797519704.787905
-   },
-   {
-    "dauer": 465.22777700424194,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "AVUTkBpCCbBDWj8HgysJJPspPM2YSo8V3YhWs85Ypump",
-    "name": "RobotPersia",
-    "sol": 0.05247568200000016,
-    "spaet": false,
-    "symbol": " NotWomen",
-    "t": 1797519715.1109364
-   },
-   {
-    "dauer": 61.219839096069336,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "EJvDze2xHXgjPB8B1cDdaQtVwmRiVBnFvWPYZg44pump",
-    "name": "CHRISTMAS MIRACLE COIN",
-    "sol": 1.8210677850000005,
-    "spaet": false,
-    "symbol": "miracle",
-    "t": 1797519754.678263
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ZBeU8aubtPCgCPBxt31LiwfgboFdtpsBN7PKGwJpump",
-    "name": "GTFS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797519818.6554372
-   },
-   {
-    "mint": "Dm7nYqnxwSMK2GEUoR6zjbejwRFiL75cx7iKjpA7tqn3",
-    "spaet": true,
-    "t": 1797519857.8236306
-   },
    {
     "dauer": 119.40780735015869,
     "ersteller_verkauft": true,
@@ -1397,6 +1348,21 @@
     "spaet": false,
     "symbol": "XMASPEPE",
     "t": 1797523036.393941
+   },
+   {
+    "mint": "BAknks7mqvp8yfYWCEfZziPgJLQTeBX6CHtvNkKFpump",
+    "spaet": true,
+    "t": 1797523187.8372636
+   },
+   {
+    "mint": "6UoYDafDsyZZAYcSktKz9mH5KZ8Yguqo61V8Kt3Xpump",
+    "spaet": true,
+    "t": 1797523225.2064676
+   },
+   {
+    "mint": "HByG5f7h4gRNvADdsarQfgtUMeDf9wbBEfhtXBsCpump",
+    "spaet": true,
+    "t": 1797523430.8629453
    }
   ],
   "uebersicht": 1797519754.3771675
@@ -1444,12 +1410,12 @@
    "zeit": 1797415226.4020383
   },
   "fvg:xyz:SP500": {
-   "t": 1797501600000,
-   "zeit": 1797505350.964639
+   "t": 1797519600000,
+   "zeit": 1797523486.2049336
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797501600000,
-   "zeit": 1797505350.964639
+   "t": 1797519600000,
+   "zeit": 1797523486.2049336
   },
   "smt:BTC:ETH": {
    "t": 1797512400000,
