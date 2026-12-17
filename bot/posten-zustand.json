@@ -936,7 +936,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6175,
+ "laeufe": 6176,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -946,22 +946,6 @@
    1797466876.2540379
   ],
   "stunde": [
-   {
-    "mint": "A47WE5Qjv743x7AAuHPuFYd4MaLQJXDDwUYkmddopump",
-    "spaet": true,
-    "t": 1797463418.7383695
-   },
-   {
-    "dauer": 512.9502954483032,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "7VHFPB4ptrbfpEtkD9PBLs21LBGye7N8LYuTuhpzpump",
-    "name": "SpaceX Christmas",
-    "sol": 85.05474184199998,
-    "spaet": false,
-    "symbol": "SPACEX GIFT",
-    "t": 1797463474.0660696
-   },
    {
     "mint": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
     "spaet": true,
@@ -1296,6 +1280,50 @@
     "mint": "Gu8QgmQdnPC13p6WHeaRyxdhKcP7NidHzgAsUK77pump",
     "spaet": true,
     "t": 1797466812.3243086
+   },
+   {
+    "dauer": 156.8740611076355,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "6RhBDPjQAteoMPMyXaeScNV8f28igUrFGTuUdhyVpump",
+    "name": "YOU ARE THE CHOSEN ONE",
+    "sol": 0.28870035299999997,
+    "spaet": false,
+    "symbol": "CHOSENONE",
+    "t": 1797466954.2792816
+   },
+   {
+    "dauer": 334.46873021125793,
+    "ersteller_verkauft": false,
+    "kaeufer": 607,
+    "mint": "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump",
+    "name": "lil",
+    "sol": 87.15641799999958,
+    "spaet": false,
+    "symbol": "lil",
+    "t": 1797466977.0564277
+   },
+   {
+    "dauer": 238.8934941291809,
+    "ersteller_verkauft": true,
+    "kaeufer": 656,
+    "mint": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+    "name": "Fumo",
+    "sol": 84.90581596099992,
+    "spaet": false,
+    "symbol": "FUMO",
+    "t": 1797467035.3422067
+   },
+   {
+    "dauer": 103.08160090446472,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "GYUqpujpsWuYhA8MMczddiss5Wqy4zpyCFLpoq9QM4Ek",
+    "name": "Brave Dog",
+    "sol": 0.15124002599999997,
+    "spaet": false,
+    "symbol": "DOG",
+    "t": 1797467141.0717413
    }
   ],
   "uebersicht": 1797466876.2540379
