@@ -942,26 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6192,
+ "laeufe": 6193,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797468076.196917,
    1797469631.5223422,
    1797469931.6447415,
    1797470831.6389093
   ],
   "stunde": [
-   {
-    "mint": "9RuuNnZaxURhTh1wvDzGw1o6baCsN7JxxnQMqzeFpump",
-    "spaet": true,
-    "t": 1797467941.6135406
-   },
-   {
-    "mint": "3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump",
-    "spaet": true,
-    "t": 1797467950.7538226
-   },
    {
     "mint": "7GHahZbw5cdVNeGvmDdwNLLFs2kN5JrxUS4drVD9h69d",
     "spaet": true,
@@ -1365,6 +1354,39 @@
     "mint": "DGuAwh8dMmHJqqe7nu3BgsyztxUbXmwUCJApiwvNpump",
     "spaet": true,
     "t": 1797471482.8845947
+   },
+   {
+    "dauer": 139.87913131713867,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Bqic8Q98WJRrCLR4FccwswgMmfn7pLoFu57ppVSDpump",
+    "name": "MJ",
+    "sol": 0.1824680870000001,
+    "spaet": false,
+    "symbol": "$HEEHEE$",
+    "t": 1797471621.849164
+   },
+   {
+    "dauer": 75.22506666183472,
+    "ersteller_verkauft": true,
+    "kaeufer": 566,
+    "mint": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+    "name": "FOMO CAT",
+    "sol": 80.61934671899992,
+    "spaet": false,
+    "symbol": "招财猫",
+    "t": 1797471650.5639913
+   },
+   {
+    "dauer": 74.25285315513611,
+    "ersteller_verkauft": true,
+    "kaeufer": 183,
+    "mint": "776MQswohpXtE8pYqw9cqwM6x4YwqMdnAxLuB6KQpump",
+    "name": "FOMO CAT",
+    "sol": 74.23748832200006,
+    "spaet": false,
+    "symbol": "财运猫",
+    "t": 1797471684.6488311
    }
   ],
   "uebersicht": 1797470531.7066727
