@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6286,
+ "laeufe": 6287,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,39 +962,6 @@
    1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 148.47732973098755,
-    "ersteller_verkauft": false,
-    "kaeufer": 174,
-    "mint": "E42bMG93EJULJg34g2fhikKS2vV8bCxrdKK1rupRpump",
-    "name": "ordynals",
-    "sol": 85.00526057399993,
-    "spaet": false,
-    "symbol": "ORDYNALS",
-    "t": 1797494178.7801073
-   },
-   {
-    "dauer": 42.35761642456055,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "C8Ei7xVghYVHrgSUixwHS3NuoLu9SZUvcn9nkmnopump",
-    "name": "We The People",
-    "sol": 0.358611786,
-    "spaet": false,
-    "symbol": "WEE",
-    "t": 1797494220.7446413
-   },
-   {
-    "dauer": 577.638899564743,
-    "ersteller_verkauft": true,
-    "kaeufer": 79,
-    "mint": "LWEgfcbKr1fDsC7PsFEoGY71GoEUZrFroWUt2ccaj17",
-    "name": "Claude | Official",
-    "sol": 85.00535931200001,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1797494373.0347152
-   },
    {
     "dauer": 725.8953876495361,
     "ersteller_verkauft": true,
@@ -1373,6 +1340,17 @@
     "mint": "AEdWCMstDdzs2aqJYLjuB8e4axe4zyMfsn6s4fuGpump",
     "spaet": true,
     "t": 1797497673.9142442
+   },
+   {
+    "dauer": 104.58105421066284,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "5gYobaAfS9H7sxxBmcHHFHeSHToy7xZxH2LZsrxFpump",
+    "name": "MARVEL ENTERTAINMENT",
+    "sol": 0.415071591,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797497721.7900755
    }
   ],
   "uebersicht": 1797497384.6859834
