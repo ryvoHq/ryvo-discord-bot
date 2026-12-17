@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6231,
+ "laeufe": 6232,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -950,55 +950,6 @@
    1797482426.8202379
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "mjqcbrCzA1DQhC2zPwK5GUGNHgThBoiWduxikvPpump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1797478903.4731696
-   },
-   {
-    "dauer": 27.93876338005066,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "7jcPjqnEoGJxDk126HpK2y92jVHNthK2vzytjkFbH4RW",
-    "name": "Golden Shark",
-    "sol": 3.088345381,
-    "spaet": false,
-    "symbol": "SHARK",
-    "t": 1797478941.326737
-   },
-   {
-    "mint": "J4XFBKcFjdyzEWixK5hvL4BKq1fB4n4jztxXeku7pump",
-    "spaet": true,
-    "t": 1797478953.5220025
-   },
-   {
-    "dauer": 22.822391986846924,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "GdjRPYE51jncD9Ej3og6jrbMhb6Md5NfWDaZSVTnfj8L",
-    "name": "wetx",
-    "sol": 7.404070675,
-    "spaet": false,
-    "symbol": "wetx",
-    "t": 1797479013.648045
-   },
-   {
-    "dauer": 29.86023712158203,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "Dsixwi6Y5n8CGkRMyXBqFQKtH2M48gGgvBczzzTxpump",
-    "name": "NAPPING CAT",
-    "sol": 0.10580596799999994,
-    "spaet": false,
-    "symbol": "NAPPING",
-    "t": 1797479052.769272
-   },
    {
     "dauer": 137.96750688552856,
     "ersteller_verkauft": true,
@@ -1231,6 +1182,33 @@
     "spaet": false,
     "symbol": "ORDOK",
     "t": 1797482422.9149506
+   },
+   {
+    "dauer": 384.1321976184845,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "DRw8ruLVJ4kmXhGTQNPZEMpJGe2wjWyw8fCyL52Jpump",
+    "name": "Christmas Stonk Cat",
+    "sol": 0.02943612500000042,
+    "spaet": false,
+    "symbol": "StonkCat",
+    "t": 1797482622.668309
+   },
+   {
+    "mint": "7bBhxo9uGqpm5Lhsy67CBjGAJKZtVDC4nkVb4b9jP64",
+    "spaet": true,
+    "t": 1797482631.0273554
+   },
+   {
+    "dauer": 246.22995138168335,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "9jnwVVR2bZTy7htGYrhXbViw2p9WjmtQJgNB52KLpump",
+    "name": "$SOMAD",
+    "sol": 0.06377319099999984,
+    "spaet": false,
+    "symbol": "SOMA",
+    "t": 1797482639.267277
    }
   ],
   "uebersicht": 1797482126.8070793
