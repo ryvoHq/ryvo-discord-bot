@@ -984,30 +984,15 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6393,
+ "laeufe": 6394,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797524687.4281137,
-   1797525887.5607324
+   1797525887.5607324,
+   1797527748.3028393
   ],
   "stunde": [
-   {
-    "dauer": 162.93775415420532,
-    "ersteller_verkauft": false,
-    "kaeufer": 156,
-    "mint": "H1Ev9vzgrCjAbVmc2akaC1SesX6p6Z384oeUkRuApump",
-    "name": "SpaceX - Backpack Securities",
-    "sol": 79.80919067099998,
-    "spaet": false,
-    "symbol": "SPCX",
-    "t": 1797524004.5284367
-   },
-   {
-    "mint": "6V9J7UA2bXbqSBv9NaQ42LP7ggCtpZ3EeJAgDWLjs2qn",
-    "spaet": true,
-    "t": 1797524022.711106
-   },
    {
     "mint": "F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump",
     "spaet": true,
@@ -1271,6 +1256,49 @@
     "spaet": false,
     "symbol": "$DDD",
     "t": 1797527402.7228138
+   },
+   {
+    "mint": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+    "spaet": true,
+    "t": 1797527526.2218714
+   },
+   {
+    "dauer": 72.23431873321533,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "989PirvVd5cHEFUFVYJaQctJXNKbLgWk7imEU3wWpump",
+    "name": "AgenC SI-02",
+    "sol": 85.00535910400001,
+    "spaet": false,
+    "symbol": "SI-02",
+    "t": 1797527532.6274164
+   },
+   {
+    "dauer": 23.93960189819336,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "2cRHrrSTV9mk6mFcofr9vi78HZdBCYJNvxg6yyqekoqT",
+    "name": "This IS Fineito",
+    "sol": 1.897274321,
+    "spaet": false,
+    "symbol": "THIS",
+    "t": 1797527636.0144718
+   },
+   {
+    "mint": "6M5KVGhHeXzAXxPTS4omvawFZzTBEfXbC5fg9Li1pump",
+    "spaet": true,
+    "t": 1797527652.4734132
+   },
+   {
+    "dauer": 317.42580103874207,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "Echk7BnsENsB8Uqa6Zf7eDtrnF1z7t8BFStWamnYpump",
+    "name": "Sol",
+    "sol": 87.9816313609998,
+    "spaet": false,
+    "symbol": "Sol",
+    "t": 1797527693.0983598
    }
   ],
   "uebersicht": 1797524387.6145558
