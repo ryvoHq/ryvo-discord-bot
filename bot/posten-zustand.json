@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6279,
+ "laeufe": 6280,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,28 +962,6 @@
    1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 290.87199091911316,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "7xs83XKyXMLWvyPTzHeHgfEZMUzq6KmbiBDTE2xxefif",
-    "name": "Tiny Wizard",
-    "sol": 0.6139110639999983,
-    "spaet": false,
-    "symbol": "WIZARD",
-    "t": 1797492028.7599804
-   },
-   {
-    "dauer": 117.68672895431519,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "ChiyRp9JhYMNmMjjWpLhmE3oo61e7mMd4NzGN81MehzV",
-    "name": "Based Moose",
-    "sol": 0.6062502999999999,
-    "spaet": false,
-    "symbol": "MOOSE",
-    "t": 1797492132.51931
-   },
    {
     "dauer": 38.93304944038391,
     "ersteller_verkauft": false,
@@ -1334,6 +1312,54 @@
     "spaet": false,
     "symbol": "WAVE",
     "t": 1797495518.219614
+   },
+   {
+    "mint": "4Fsm1h1KUS89DRjir8Lg4Ghi9L9sKJ5Qa66n8MMtpump",
+    "spaet": true,
+    "t": 1797495614.7200422
+   },
+   {
+    "mint": "5iyBs3gBQA1ZkJChMe9msvJ8mAqG5yk1e3x5ZCZfpump",
+    "spaet": true,
+    "t": 1797495702.0188854
+   },
+   {
+    "dauer": 95.27599239349365,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "dV65XHGjzN1a6G7WY7mTLkrGTtNnaMSbmz3ZXXzpump",
+    "name": "The riot ",
+    "sol": 2.2074703149999997,
+    "spaet": false,
+    "symbol": "Riot",
+    "t": 1797495718.6985002
+   },
+   {
+    "mint": "BprUi4bqUcM7rhSbNHftb8xtHUeHGdTPsserEXPkpump",
+    "spaet": true,
+    "t": 1797495737.4072757
+   },
+   {
+    "dauer": 179.40137100219727,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "BNQXonrSmUAcsGMpVirL6SZkWcDc2kmKiEq3nUsTpump",
+    "name": "whale emoji",
+    "sol": 0.21200621000000006,
+    "spaet": false,
+    "symbol": "whales",
+    "t": 1797495791.8672078
+   },
+   {
+    "dauer": 166.26346373558044,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3aYNYXiwvYfmUVGo4RzJAPx2yEZGThpk6CYNPzVzpump",
+    "name": "CDAP",
+    "sol": 0.5640135339999994,
+    "spaet": false,
+    "symbol": "CAP",
+    "t": 1797495866.0376148
    }
   ],
   "uebersicht": 1797493721.1040764
