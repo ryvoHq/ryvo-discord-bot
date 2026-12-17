@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6282,
+ "laeufe": 6283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -962,28 +962,6 @@
    1797494921.3322432
   ],
   "stunde": [
-   {
-    "dauer": 163.3461413383484,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "BUigLDkboddBgAiYsiL6nFJpAZwao5ocDWUmCCPiFoQ2",
-    "name": "Wild Bull",
-    "sol": 0.2027891959999997,
-    "spaet": false,
-    "symbol": "BULL",
-    "t": 1797493042.1981387
-   },
-   {
-    "dauer": 337.4022560119629,
-    "ersteller_verkauft": true,
-    "kaeufer": 86,
-    "mint": "53Lqw4PvsyTDBTd1WKqjToMg9xzu5vUnJnorFeWwSttt",
-    "name": "NVIDIA MEME Token",
-    "sol": 85.005359288,
-    "spaet": false,
-    "symbol": "NVIDIA",
-    "t": 1797493077.7790751
-   },
    {
     "dauer": 45.96473956108093,
     "ersteller_verkauft": true,
@@ -1369,6 +1347,22 @@
     "spaet": false,
     "symbol": "ROYALTIG",
     "t": 1797496453.500538
+   },
+   {
+    "mint": "Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
+    "spaet": true,
+    "t": 1797496724.9399319
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B4xZoE9a84v8663nQP4swpy7f6HCriSdJzHDtZGxpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797496762.3961425
    }
   ],
   "uebersicht": 1797493721.1040764
