@@ -955,50 +955,13 @@
   "Short S&P 500 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6293,
+ "laeufe": 6294,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797498585.1182244
   ],
   "stunde": [
-   {
-    "mint": "ByCiPm44EDCAthXxe8hvfcW4hhBq8xnN5hsmZ2ZUpump",
-    "spaet": true,
-    "t": 1797495979.8455412
-   },
-   {
-    "mint": "BPf5weeA29otKSvksce1cBDeVT7eUnonf5aK4L4mpump",
-    "spaet": true,
-    "t": 1797496012.8279839
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3vgfcxnu6xCFGNYFqaxRirxkkX9NET7Jvdh5TDu9pump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797496067.402637
-   },
-   {
-    "dauer": 241.8243854045868,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "91uCpEG6D9eQjHHKhvpw9x8qNmhP3VYZp1SnfphfmF8Z",
-    "name": "Lucky Otter",
-    "sol": 0.05474235600000017,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797496168.1093953
-   },
-   {
-    "mint": "2mco8QXUdanMZwyvp56FSnW5hXvyXENKWYRK5iaupump",
-    "spaet": true,
-    "t": 1797496212.6543899
-   },
    {
     "dauer": 263.2604877948761,
     "ersteller_verkauft": true,
@@ -1264,6 +1227,39 @@
     "mint": "8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
     "spaet": true,
     "t": 1797499505.284642
+   },
+   {
+    "dauer": 109.01302862167358,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "9fzYSjM63Xgc8fqHSnvNtNEksgUG4iXWJBpLTnc3pump",
+    "name": "Fart",
+    "sol": 0.3608492620000001,
+    "spaet": false,
+    "symbol": "FART",
+    "t": 1797499640.6833625
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6vmYabP17Jy5MDz5zuvF7ZDuCGjNCAUc1dwU1FFBpump",
+    "name": "Santa Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1797499824.512058
+   },
+   {
+    "dauer": 75.23382949829102,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "7t9jFc1LcsPtE1q3YiS1VRBtjRzzZvF5NaF6CG3ypump",
+    "name": "Noob",
+    "sol": 85.005359156,
+    "spaet": false,
+    "symbol": "Noob",
+    "t": 1797499829.333884
    }
   ],
   "uebersicht": 1797497384.6859834
