@@ -984,7 +984,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6394,
+ "laeufe": 6395,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -993,60 +993,6 @@
    1797527748.3028393
   ],
   "stunde": [
-   {
-    "mint": "F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump",
-    "spaet": true,
-    "t": 1797524176.5562177
-   },
-   {
-    "dauer": 64.91587710380554,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "DGGzpUHHP1Pvt9TPM4tpqT9vFcixVkn2tYw9b66gpump",
-    "name": "Pasternak",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Pasternak",
-    "t": 1797524221.3485577
-   },
-   {
-    "dauer": 90.36882901191711,
-    "ersteller_verkauft": true,
-    "kaeufer": 560,
-    "mint": "8hc8umfG1XEHEs7Tv4mSj4ad2cjjzY87YribndU6pump",
-    "name": "danueila amudei",
-    "sol": 75.61833920399998,
-    "spaet": false,
-    "symbol": "danueila",
-    "t": 1797524252.1914892
-   },
-   {
-    "mint": "29oB17Whj7Y9iVpzJZxVAW54NpMf7cdRep6FxYC2pump",
-    "spaet": true,
-    "t": 1797524329.2041118
-   },
-   {
-    "dauer": 223.45270371437073,
-    "ersteller_verkauft": true,
-    "kaeufer": 359,
-    "mint": "8Lc5aGV89pCqJNb5vEW5Jp4Kp7ogctUpnHUzQB2hpump",
-    "name": "Family Guy",
-    "sol": 84.21548997699983,
-    "spaet": false,
-    "symbol": "FAMILY",
-    "t": 1797524333.5487895
-   },
-   {
-    "dauer": 232.8444790840149,
-    "ersteller_verkauft": true,
-    "kaeufer": 565,
-    "mint": "F1dxxdsBCE3tv7YCV4fC6TJykH3krJdD7Vkjv4Abpump",
-    "name": "OnlyUP",
-    "sol": 84.37008594799994,
-    "spaet": false,
-    "symbol": "UP",
-    "t": 1797524406.5983448
-   },
    {
     "dauer": 400.5785131454468,
     "ersteller_verkauft": false,
@@ -1299,9 +1245,69 @@
     "spaet": false,
     "symbol": "Sol",
     "t": 1797527693.0983598
+   },
+   {
+    "dauer": 472.45454573631287,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "8TsSwAcyESNmw2q9UK6B6mttnuc8Jb2xGQherQjpump",
+    "name": "runes.fun",
+    "sol": 0.44628914199999936,
+    "spaet": false,
+    "symbol": "RUNE",
+    "t": 1797527798.9465408
+   },
+   {
+    "dauer": 155.08243346214294,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "FFrGqeQBhHfNLyoPvWd7QPRLkf34yPdxfCgKQAAhpump",
+    "name": "Santa’s Most Wanted",
+    "sol": 0.12557978400000003,
+    "spaet": false,
+    "symbol": "WANTED",
+    "t": 1797527826.0474205
+   },
+   {
+    "dauer": 20.387043714523315,
+    "ersteller_verkauft": false,
+    "kaeufer": 149,
+    "mint": "DPcuSqtmK5sBg9nz6me7eYsUcHPNKrroHbpyZmHzpump",
+    "name": "chick",
+    "sol": 85.00535944299992,
+    "spaet": false,
+    "symbol": "chick",
+    "t": 1797527946.411982
+   },
+   {
+    "mint": "JD3jdhiT9ZMvMMeWdoVUVtyhKuBa8pNKhSNCgsNKpump",
+    "spaet": true,
+    "t": 1797527967.770492
+   },
+   {
+    "dauer": 145.45470142364502,
+    "ersteller_verkauft": true,
+    "kaeufer": 386,
+    "mint": "F6sekqMpv9jJZnz6fck3mPZC9j7nrKNnv1qTtQf8pump",
+    "name": "SLEEPCAT",
+    "sol": 78.12871863000008,
+    "spaet": false,
+    "symbol": "SLEEPCAT",
+    "t": 1797528017.6949575
+   },
+   {
+    "dauer": 222.99974298477173,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "DedQmdkqe3nFhj5kDzLpNzmWCjBzz5ds3XszYeJBLfJQ",
+    "name": "Pixel Vessel",
+    "sol": -0.018233961999999406,
+    "spaet": false,
+    "symbol": "VESSEL",
+    "t": 1797528021.9467168
    }
   ],
-  "uebersicht": 1797524387.6145558
+  "uebersicht": 1797528048.3567178
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
