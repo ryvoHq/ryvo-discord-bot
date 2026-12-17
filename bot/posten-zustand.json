@@ -983,7 +983,7 @@
   "Short NVDA closed, loss -1.13R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6372,
+ "laeufe": 6373,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -991,22 +991,6 @@
    1797521335.928645
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "L1b7ajebyz7TMfsmdqtQ8GGjEqajGCagyFJpqnupump",
-    "name": "NBC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797518151.5412655
-   },
-   {
-    "mint": "AwZT8ELmubUXJYPLcNN8FbniVUkjJQUMfxVFRPu5pump",
-    "spaet": true,
-    "t": 1797518158.7332044
-   },
    {
     "mint": "2mShenbWTEdcvvSD9NYToWPXWnzJJGxdAwgGmioApump",
     "spaet": true,
@@ -1373,6 +1357,27 @@
     "spaet": false,
     "symbol": "RI",
     "t": 1797521604.2049167
+   },
+   {
+    "mint": "7MpnJoZMzntrZhUMS7vAibHnujqkymYf55EjKWCrpump",
+    "spaet": true,
+    "t": 1797521749.657777
+   },
+   {
+    "dauer": 25.752591133117676,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "8RsZK6yY2xbh72e15pP3KnqK5DfwkSxzBxobGHSRpump",
+    "name": "A Horse Everyday",
+    "sol": 85.00535917799999,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1797521856.7398088
+   },
+   {
+    "mint": "2PUobdU19VmNj9GPR1GkCqwcyGW3RiGGH2ZjeJiFpump",
+    "spaet": true,
+    "t": 1797521908.8539898
    }
   ],
   "uebersicht": 1797519754.3771675
