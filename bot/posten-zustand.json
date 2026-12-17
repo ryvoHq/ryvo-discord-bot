@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6413,
+ "laeufe": 6414,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,16 +998,6 @@
    1797531104.826837
   ],
   "stunde": [
-   {
-    "mint": "7LbuFnKS2AMPKsoguQmWgp6vFiAejWEf7Gkr4FMMpvH4",
-    "spaet": true,
-    "t": 1797529366.5090365
-   },
-   {
-    "mint": "FAjeyPLjjHbZ2ZkPyU5jungtZ5MpogXr2ufc4uVFEmAH",
-    "spaet": true,
-    "t": 1797529382.032602
-   },
    {
     "dauer": 324.17894554138184,
     "ersteller_verkauft": true,
@@ -1448,6 +1438,38 @@
     "spaet": false,
     "symbol": "ANCHR",
     "t": 1797532738.334359
+   },
+   {
+    "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+    "spaet": true,
+    "t": 1797532950.6464942
+   },
+   {
+    "mint": "9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump",
+    "spaet": true,
+    "t": 1797533043.336668
+   },
+   {
+    "dauer": 393.9386670589447,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "HVR6u5ycUoLWpaBCoCnwaee3FVReRLrKpvTg7Rpxpump",
+    "name": "PEPEAI",
+    "sol": 0.04268739799999887,
+    "spaet": false,
+    "symbol": "PEPEAI",
+    "t": 1797533080.6462276
+   },
+   {
+    "dauer": 269.6162848472595,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "5ZbSL2RcjGRii93955JVD3FfVzqeCX7Er1PMv1Sfpump",
+    "name": "ANCHOR",
+    "sol": 1.1983201539999997,
+    "spaet": false,
+    "symbol": "ANCHR",
+    "t": 1797533157.5429082
    }
   ],
   "uebersicht": 1797531705.1863956
