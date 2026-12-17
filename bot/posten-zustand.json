@@ -942,35 +942,14 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6230,
+ "laeufe": 6231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797481826.4265568
+   1797481826.4265568,
+   1797482426.8202379
   ],
   "stunde": [
-   {
-    "dauer": 305.3296811580658,
-    "ersteller_verkauft": true,
-    "kaeufer": 44,
-    "mint": "CiQNvvLaacQKfry7ZsPHakDJGEdhbpXBZuPGarGfpump",
-    "name": "Kabosu",
-    "sol": 0.15585746299999848,
-    "spaet": false,
-    "symbol": "Kabosu",
-    "t": 1797478617.5198581
-   },
-   {
-    "dauer": 1236.7413036823273,
-    "ersteller_verkauft": true,
-    "kaeufer": 66,
-    "mint": "9gUoQZLqamEYn2ggZQWaBYvHaULp51foVGcZ4fcx27xS",
-    "name": "Tesla Super Intelligence",
-    "sol": 88.609047272,
-    "spaet": false,
-    "symbol": "TESLA SI",
-    "t": 1797478677.1848304
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1241,6 +1220,17 @@
     "spaet": false,
     "symbol": "TWO",
     "t": 1797481989.2649858
+   },
+   {
+    "dauer": 1534.757996082306,
+    "ersteller_verkauft": true,
+    "kaeufer": 587,
+    "mint": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+    "name": "ORDOK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ORDOK",
+    "t": 1797482422.9149506
    }
   ],
   "uebersicht": 1797482126.8070793
