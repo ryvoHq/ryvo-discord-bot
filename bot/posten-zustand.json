@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6191,
+ "laeufe": 6192,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -952,44 +952,6 @@
    1797470831.6389093
   ],
   "stunde": [
-   {
-    "dauer": 293.84082198143005,
-    "ersteller_verkauft": false,
-    "kaeufer": 528,
-    "mint": "2hyu1T1gZos86b6VjRppuyNTstfjc4Bu8Wu9YYh7pump",
-    "name": "The Inu",
-    "sol": 85.37115887799983,
-    "spaet": false,
-    "symbol": "INU",
-    "t": 1797467719.7955976
-   },
-   {
-    "mint": "5AtmyaUGsEnvUoNAAEWY2Vq69wFdXwZ1AvDaBuQgpump",
-    "spaet": true,
-    "t": 1797467769.8249297
-   },
-   {
-    "dauer": 329.2483868598938,
-    "ersteller_verkauft": true,
-    "kaeufer": 356,
-    "mint": "2ihr4q1GCyaGDxc3sVHYjAQB9PTcDSrEuyA72VWkpump",
-    "name": "Jarhead",
-    "sol": 85.00536033699989,
-    "spaet": false,
-    "symbol": "Jarhead",
-    "t": 1797467823.4736419
-   },
-   {
-    "dauer": 99.8487331867218,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "DyyRYbQtrrFjjxwTY8mmaDiSuJRE8HN7XsKEer6Rpump",
-    "name": "Hitman Cat",
-    "sol": 0.31276266000000025,
-    "spaet": false,
-    "symbol": "$HITCAT",
-    "t": 1797467853.1571476
-   },
    {
     "mint": "9RuuNnZaxURhTh1wvDzGw1o6baCsN7JxxnQMqzeFpump",
     "spaet": true,
@@ -1382,6 +1344,27 @@
     "mint": "2bcPQFB5zobmfmNQBcHhWpoxmkhttf1teoNX8L5Zpump",
     "spaet": true,
     "t": 1797471114.1627362
+   },
+   {
+    "dauer": 63.561553955078125,
+    "ersteller_verkauft": true,
+    "kaeufer": 267,
+    "mint": "87BkZPxtb8DeyFUr3gNWSwxrPJAU9dnvfVpYigMbpump",
+    "name": "招财猫",
+    "sol": 85.07255665599995,
+    "spaet": false,
+    "symbol": "招财猫",
+    "t": 1797471270.8130116
+   },
+   {
+    "mint": "JCzdgyu1aFT3y7kgqbdTcy1neS144EUDhGf2HH5fpump",
+    "spaet": true,
+    "t": 1797471378.4686296
+   },
+   {
+    "mint": "DGuAwh8dMmHJqqe7nu3BgsyztxUbXmwUCJApiwvNpump",
+    "spaet": true,
+    "t": 1797471482.8845947
    }
   ],
   "uebersicht": 1797470531.7066727
