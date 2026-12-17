@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6417,
+ "laeufe": 6418,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,28 +998,6 @@
    1797533548.4754372
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
-    "name": "XMAS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XMAS",
-    "t": 1797530774.5978298
-   },
-   {
-    "dauer": 74.75140070915222,
-    "ersteller_verkauft": true,
-    "kaeufer": 604,
-    "mint": "GBdhDywTx2hJVgFG4kdLZBPJ8Yad13gTfAyV9BWjpump",
-    "name": "INU",
-    "sol": 85.00536009899986,
-    "spaet": false,
-    "symbol": "INU",
-    "t": 1797530825.6361258
-   },
    {
     "dauer": 360.6786596775055,
     "ersteller_verkauft": false,
@@ -1394,6 +1372,33 @@
     "spaet": false,
     "symbol": "AssCoin",
     "t": 1797534079.725503
+   },
+   {
+    "dauer": 510.0732526779175,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "3xeNxyFZjStB9MhNDTNnwKZjhN89E81m2Lj4im6Qpump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.09539261899999847,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1797534270.1186914
+   },
+   {
+    "dauer": 108.50392079353333,
+    "ersteller_verkauft": true,
+    "kaeufer": 626,
+    "mint": "J2mYakN8mwMCdNL5pz4ibtzWcgdcmbufghgt7fNhpump",
+    "name": "cludfler",
+    "sol": 85.00536022699993,
+    "spaet": false,
+    "symbol": "cludfler",
+    "t": 1797534287.2824457
+   },
+   {
+    "mint": "Cx1smYV7vw1hQS5m65NoD2Ud6FKBvsvAhzx96wT7UEti",
+    "spaet": true,
+    "t": 1797534328.3705113
    }
   ],
   "uebersicht": 1797531705.1863956
