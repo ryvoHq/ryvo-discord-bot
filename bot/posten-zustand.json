@@ -942,34 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6215,
+ "laeufe": 6216,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "mint": "EXyHkeq3WGTD9g2cEDsnKYAZine2qPN2TcyYmehTpump",
-    "spaet": true,
-    "t": 1797474292.2660983
-   },
-   {
-    "dauer": 76.02040266990662,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "Cn4xqr1WjuBnhYAJ46eZwAKGfrB3AYKmRUzS8zshpump",
-    "name": "World of scrapers",
-    "sol": 0.21816912900000018,
-    "spaet": false,
-    "symbol": "SCRAPER",
-    "t": 1797474471.722313
-   },
-   {
-    "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
-    "spaet": true,
-    "t": 1797474490.464526
-   },
    {
     "mint": "gdGwxArkxEUYfcNwJ4F8HSkXHEyo2SsCfqZJc4rpump",
     "spaet": true,
@@ -1233,6 +1212,28 @@
     "spaet": false,
     "symbol": "MCU",
     "t": 1797477664.760935
+   },
+   {
+    "dauer": 104.98149061203003,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "FwtteCGj2pBsCfEb2mDVXH6QCBAxxH5AJSszyFB7pump",
+    "name": "MECHANTA",
+    "sol": 85.00535915099998,
+    "spaet": false,
+    "symbol": "MECHANTA",
+    "t": 1797477967.5120106
+   },
+   {
+    "dauer": 53.02065467834473,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "4Di86ZR24m7s1KA9oFiqYWhz63oHQFWFWsYvkPxzi67X",
+    "name": "Eskimoex Peak",
+    "sol": 2.4460489120000006,
+    "spaet": false,
+    "symbol": "ESKIMOEX",
+    "t": 1797477995.4941485
    }
   ],
   "uebersicht": 1797474196.2686403
