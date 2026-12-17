@@ -942,33 +942,11 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6227,
+ "laeufe": 6228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 110.53694176673889,
-    "ersteller_verkauft": false,
-    "kaeufer": 170,
-    "mint": "8zFNMngiu7KHYRf4JWNK1vv3BuhmqDAybcj74dU2pump",
-    "name": "AgenC",
-    "sol": 85.15217066999979,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797477652.3021383
-   },
-   {
-    "dauer": 272.6885633468628,
-    "ersteller_verkauft": true,
-    "kaeufer": 166,
-    "mint": "4Xj26fWm263sU8GHVhBjEMaW4anui39SnrYoPLd9H9Ad",
-    "name": "MCU",
-    "sol": 85.00848915199991,
-    "spaet": false,
-    "symbol": "MCU",
-    "t": 1797477664.760935
-   },
    {
     "dauer": 104.98149061203003,
     "ersteller_verkauft": false,
@@ -1246,6 +1224,33 @@
     "spaet": false,
     "symbol": "fomo",
     "t": 1797481014.9133544
+   },
+   {
+    "dauer": 154.56594729423523,
+    "ersteller_verkauft": true,
+    "kaeufer": 431,
+    "mint": "5tH4HpTtza5Xko7BkfKH1u4bBirMd4HdVoE63Viupump",
+    "name": "25ch.jp",
+    "sol": 85.00536036999985,
+    "spaet": false,
+    "symbol": "25CH",
+    "t": 1797481357.9666367
+   },
+   {
+    "dauer": 144.29981350898743,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "E7mmUvvh7UdmVTmvQfL4LTK6xY9Bv73uQjRRiYh9pump",
+    "name": "DOOBIE",
+    "sol": 0.07756026399999982,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1797481438.2484345
+   },
+   {
+    "mint": "enDFGcXCUEQ2qoTK5H3ouqeMpqyx4yfZTaWELXHpump",
+    "spaet": true,
+    "t": 1797481465.0163052
    }
   ],
   "uebersicht": 1797478479.48907
