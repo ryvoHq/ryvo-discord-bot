@@ -368,5 +368,20 @@
   "hoch": 125.88,
   "tief": 117.46,
   "nachricht": "1582550599742922873"
+ },
+ {
+  "id": "2026-12-17-xyz:EUR",
+  "coin": "xyz:EUR",
+  "name": "EUR/USD",
+  "seite": "short",
+  "eroeffnet": "2026-12-17T00:11:24.310412+00:00",
+  "einstieg": 1.068,
+  "stop": 1.0786607142857143,
+  "ziel": 1.0466785714285716,
+  "grund": "Daily close 1.0677 below the prior 20-day low 1.0726 and below the 50-day average 1.0983.",
+  "status": "offen",
+  "hoch": 1.068,
+  "tief": 1.068,
+  "nachricht": "1582913069489594479"
  }
 ]
