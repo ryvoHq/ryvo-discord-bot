@@ -954,7 +954,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6264,
+ "laeufe": 6265,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -964,39 +964,6 @@
    1797491580.6294293
   ],
   "stunde": [
-   {
-    "dauer": 42.82086515426636,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "93JmUKv1pidLBupozTPjs5b4ED5sp9wfm17p6rCSYi72",
-    "name": "Turbo Owl",
-    "sol": 0.06013073700000001,
-    "spaet": false,
-    "symbol": "OWL",
-    "t": 1797488126.4013028
-   },
-   {
-    "dauer": 108.11030435562134,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "8iDjumCtqDLgyZStGK7DDJekMqddvtogLWZUoC2Cpump",
-    "name": "He did too",
-    "sol": 0.35047440800000007,
-    "spaet": false,
-    "symbol": "AMEN",
-    "t": 1797488174.2517383
-   },
-   {
-    "dauer": 0.010501861572265625,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "RrERdCComkSHM718FLZpjE7EE2xpnfv3pmVFUFypump",
-    "name": "Happy Horse Day",
-    "sol": 43.81563226000001,
-    "spaet": false,
-    "symbol": "HORSEDAY",
-    "t": 1797488212.4007485
-   },
    {
     "dauer": 37.02165961265564,
     "ersteller_verkauft": false,
@@ -1221,6 +1188,44 @@
     "spaet": false,
     "symbol": "KOALA",
     "t": 1797491543.8729048
+   },
+   {
+    "dauer": 1275.0998487472534,
+    "ersteller_verkauft": true,
+    "kaeufer": 657,
+    "mint": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+    "name": "swarmed mm",
+    "sol": 85.03615250499959,
+    "spaet": false,
+    "symbol": "swarmed",
+    "t": 1797491669.452803
+   },
+   {
+    "dauer": 774.6617350578308,
+    "ersteller_verkauft": false,
+    "kaeufer": 672,
+    "mint": "BUHiUtbQ2ESeUo1pDusB9z9xsAWTZZiWKbDqh5Enpump",
+    "name": "Sharia Coin",
+    "sol": 85.00536181499996,
+    "spaet": false,
+    "symbol": "SHARIA",
+    "t": 1797491696.349194
+   },
+   {
+    "mint": "BZAWpiFn6BhcKgjWVyTfJ2WxMyKwLVcmN1vxbdHspump",
+    "spaet": true,
+    "t": 1797491712.2510757
+   },
+   {
+    "dauer": 185.64167141914368,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "Cvc24gE9jUz962wWZxB5rAns5u9qJ5RaZaabVM4vj2D3",
+    "name": "Grokmas",
+    "sol": 85.00535920699986,
+    "spaet": false,
+    "symbol": "Grokmas",
+    "t": 1797491761.493773
    }
   ],
   "uebersicht": 1797489433.1238198
