@@ -984,30 +984,15 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6402,
+ "laeufe": 6403,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797527748.3028393,
-   1797528949.5361164
+   1797528949.5361164,
+   1797530204.6595175
   ],
   "stunde": [
-   {
-    "mint": "HHdwhQe7QLgMuJ7G1AFj6vhbzbdizj5ba2oLpJKQuTeo",
-    "spaet": true,
-    "t": 1797526337.3928683
-   },
-   {
-    "dauer": 32.61921143531799,
-    "ersteller_verkauft": true,
-    "kaeufer": 84,
-    "mint": "AJAvpNcyadFdgLeo5dAnx9YzemJZu5xZjaqSA4Kcpump",
-    "name": "ECONOMIC SECURITY 500",
-    "sol": 75.587456626,
-    "spaet": false,
-    "symbol": "ES500",
-    "t": 1797526509.0912306
-   },
    {
     "dauer": 189.85667729377747,
     "ersteller_verkauft": false,
@@ -1338,6 +1323,93 @@
     "mint": "39A7dvnw4GZG8ZXxhyJVrpd9n4kDNUxfEsqbhvmWpump",
     "spaet": true,
     "t": 1797529889.1669242
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9UXfuYYHHriZddv64prAvjucjmuBiL9kyx4DLMqzpump",
+    "name": "XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1797529905.478073
+   },
+   {
+    "dauer": 144.9432783126831,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "8oe9vQaNsCSN8n4PqyJbJcJ8deQML8K6his4thkCpump",
+    "name": "Dream Coin",
+    "sol": 0.14941973799999989,
+    "spaet": false,
+    "symbol": "Dream",
+    "t": 1797529914.9095507
+   },
+   {
+    "mint": "8XQN3mx3iAcMazsnVPNgc7KpSxAfjN9rBzpNicBTpump",
+    "spaet": true,
+    "t": 1797529916.3812542
+   },
+   {
+    "dauer": 98.8673586845398,
+    "ersteller_verkauft": true,
+    "kaeufer": 475,
+    "mint": "G43Z9QN2jceeTHLWUCa41pZRb8nrRXjn9FvAcE9Npump",
+    "name": "Nano",
+    "sol": 84.50806858500003,
+    "spaet": false,
+    "symbol": "Nano",
+    "t": 1797529955.6120636
+   },
+   {
+    "dauer": 77.58306670188904,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "4p99A6zRfkMUu7Vjp4YNE54hjRB5UfyvFhw8PUN3pxR6",
+    "name": "uncle brimwex",
+    "sol": 0.43154927800000004,
+    "spaet": false,
+    "symbol": "BRIMWEX",
+    "t": 1797530013.7534628
+   },
+   {
+    "dauer": 289.29379057884216,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "44YgjTZFKgrSUiqLM8AxCDoLjUik48MV7TuNZviVpump",
+    "name": "ANCHOR",
+    "sol": 0.5497714850000002,
+    "spaet": false,
+    "symbol": "ANCHR",
+    "t": 1797530087.8854709
+   },
+   {
+    "dauer": 427.87388157844543,
+    "ersteller_verkauft": false,
+    "kaeufer": 754,
+    "mint": "BZctKkFo7XVVMQSC7AwCwe3NEVPiXiuWb76i7ctEpump",
+    "name": "Baldwin the Raccoon",
+    "sol": 72.0113264459992,
+    "spaet": false,
+    "symbol": "Baldwin",
+    "t": 1797530143.9957123
+   },
+   {
+    "mint": "dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump",
+    "spaet": true,
+    "t": 1797530173.2581706
+   },
+   {
+    "dauer": 62.05456209182739,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "C4UCKAy4XYtEBA72eoVeU1uCR63cBZzykAxB5Xj5WpEb",
+    "name": "vexarix brok",
+    "sol": 0.18902176599999984,
+    "spaet": false,
+    "symbol": "VXRXB",
+    "t": 1797530201.5774965
    }
   ],
   "uebersicht": 1797528048.3567178
