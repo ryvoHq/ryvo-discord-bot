@@ -982,7 +982,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6348,
+ "laeufe": 6349,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -990,39 +990,6 @@
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "dauer": 102.54954099655151,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "G8X1YRoA6Hhb6sRKCxJYUvDRo7NLvNFF65enfwVkpump",
-    "name": "Kim the dog",
-    "sol": 0.27226447300000045,
-    "spaet": false,
-    "symbol": "KTD",
-    "t": 1797511341.5949621
-   },
-   {
-    "dauer": 125.45595335960388,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "33fVhCtrpui5efXtzuLwD5vRqeer9LCv1H9TqtLvpump",
-    "name": "Koji",
-    "sol": 0.39371543299999984,
-    "spaet": false,
-    "symbol": "Koji",
-    "t": 1797511370.7869406
-   },
-   {
-    "dauer": 110.50387978553772,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "5ByVnPzt5WLxiEzXgFD8HSSSpzjoo76kBc3wjB8ueP2x",
-    "name": "Cat",
-    "sol": 0.16956927600000024,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1797511422.2947717
-   },
    {
     "dauer": 551.5878343582153,
     "ersteller_verkauft": true,
@@ -1207,6 +1174,11 @@
     "mint": "74v8r1Mj2LX8wmpKfVY6yhN8WRBXNLJFYJczbt3fmmwn",
     "spaet": true,
     "t": 1797514832.5927649
+   },
+   {
+    "mint": "3VCJ8hgBjNHKu1PyCXD5tg8Fr7tZ3k6iBah73mjPpump",
+    "spaet": true,
+    "t": 1797514938.8939831
    }
   ],
   "uebersicht": 1797512373.3228688
