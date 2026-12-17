@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6218,
+ "laeufe": 6219,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1268,6 +1268,55 @@
     "spaet": false,
     "symbol": "TESLA SI",
     "t": 1797478677.1848304
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "mjqcbrCzA1DQhC2zPwK5GUGNHgThBoiWduxikvPpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1797478903.4731696
+   },
+   {
+    "dauer": 27.93876338005066,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "7jcPjqnEoGJxDk126HpK2y92jVHNthK2vzytjkFbH4RW",
+    "name": "Golden Shark",
+    "sol": 3.088345381,
+    "spaet": false,
+    "symbol": "SHARK",
+    "t": 1797478941.326737
+   },
+   {
+    "mint": "J4XFBKcFjdyzEWixK5hvL4BKq1fB4n4jztxXeku7pump",
+    "spaet": true,
+    "t": 1797478953.5220025
+   },
+   {
+    "dauer": 22.822391986846924,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "GdjRPYE51jncD9Ej3og6jrbMhb6Md5NfWDaZSVTnfj8L",
+    "name": "wetx",
+    "sol": 7.404070675,
+    "spaet": false,
+    "symbol": "wetx",
+    "t": 1797479013.648045
+   },
+   {
+    "dauer": 29.86023712158203,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "Dsixwi6Y5n8CGkRMyXBqFQKtH2M48gGgvBczzzTxpump",
+    "name": "NAPPING CAT",
+    "sol": 0.10580596799999994,
+    "spaet": false,
+    "symbol": "NAPPING",
+    "t": 1797479052.769272
    }
   ],
   "uebersicht": 1797478479.48907
