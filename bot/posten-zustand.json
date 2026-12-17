@@ -957,7 +957,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6342,
+ "laeufe": 6343,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -967,55 +967,6 @@
    1797512373.3228688
   ],
   "stunde": [
-   {
-    "mint": "CkCG6MkmKBXbSqn24pN3TTrGbHJjstf6MVkoSrw4pump",
-    "spaet": true,
-    "t": 1797509805.3882525
-   },
-   {
-    "dauer": 418.6900451183319,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "7su5BSUvPrU8xpoHpxZbjCEpkDUNyKofQDacWbgkpump",
-    "name": "Screaming Vandal",
-    "sol": -0.019143609999999894,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1797509821.9315002
-   },
-   {
-    "dauer": 175.2648687362671,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "aDYqhibdSfvAHpiVxpjHrCn2ci3QHc174pztW78pump",
-    "name": "Moderna Inu",
-    "sol": 0.11513690399999986,
-    "spaet": false,
-    "symbol": "MI",
-    "t": 1797509829.2521217
-   },
-   {
-    "dauer": 83.83544826507568,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "J2WXcp1tfriofyc54jGWXc6xcNbhbubiLcbpYSUgpump",
-    "name": "Galleri",
-    "sol": 0.2157808409999989,
-    "spaet": false,
-    "symbol": "GALLERI",
-    "t": 1797509900.5712326
-   },
-   {
-    "dauer": 162.34141206741333,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CisKxoodiRN4azumM5AgPtMJ6ZHWi9rG5gzotsMfUHLC",
-    "name": "Hyper Crab",
-    "sol": 0.10711882599999994,
-    "spaet": false,
-    "symbol": "HYPERCRA",
-    "t": 1797509965.7899108
-   },
    {
     "dauer": 223.73555970191956,
     "ersteller_verkauft": true,
@@ -1255,6 +1206,39 @@
     "spaet": false,
     "symbol": "ORDYNALS",
     "t": 1797513179.590757
+   },
+   {
+    "dauer": 219.2569863796234,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "DVymmL8fu4Y4aRG2fmFQxziggZJMwxMqKj8LBxxtUncw",
+    "name": "Cosmic Snail",
+    "sol": 0.17361580299999982,
+    "spaet": false,
+    "symbol": "COSMICSN",
+    "t": 1797513346.2070417
+   },
+   {
+    "dauer": 461.6137545108795,
+    "ersteller_verkauft": false,
+    "kaeufer": 324,
+    "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
+    "name": "Binu",
+    "sol": 85.4346750810001,
+    "spaet": false,
+    "symbol": "Binu",
+    "t": 1797513414.831449
+   },
+   {
+    "dauer": 18.977933168411255,
+    "ersteller_verkauft": false,
+    "kaeufer": 63,
+    "mint": "623AB9n22H3FMev64WkfhwbM4CXXRFiGvboX37xpump",
+    "name": "TwoStrangers",
+    "sol": 85.00535917300004,
+    "spaet": false,
+    "symbol": "TWO",
+    "t": 1797513518.1033819
    }
   ],
   "uebersicht": 1797512373.3228688
