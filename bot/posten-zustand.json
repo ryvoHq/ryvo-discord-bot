@@ -942,57 +942,13 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6214,
+ "laeufe": 6215,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797474196.2686403,
    1797476937.9043043
   ],
   "stunde": [
-   {
-    "dauer": 193.21033263206482,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CJdXaydYSea6aiu6RXFVnT1vKE4JEe6jPrHvnAhx7aJ6",
-    "name": "Royal Llama",
-    "sol": 0.07626912099999975,
-    "spaet": false,
-    "symbol": "LLAMA",
-    "t": 1797474022.7965627
-   },
-   {
-    "mint": "7WCY7aRMz3KrkKXbGAUmYgUhGwnJakgtQx9Sxcdqpump",
-    "spaet": true,
-    "t": 1797474151.6213176
-   },
-   {
-    "dauer": 346.5297634601593,
-    "ersteller_verkauft": true,
-    "kaeufer": 350,
-    "mint": "1ZxAkY9fhawXeVQRFMH1UgRumYY7q7ctwxbEijTpump",
-    "name": "Make Memes Great Again",
-    "sol": 72.67747140299994,
-    "spaet": false,
-    "symbol": "MMGA",
-    "t": 1797474161.8606915
-   },
-   {
-    "dauer": 2012.0080687999725,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "3TSS3L3t8GbM5sqEwidM97MuHANhpkTPTKebSkRCpump",
-    "name": "FUCKDON",
-    "sol": 0.20216212599999983,
-    "spaet": false,
-    "symbol": "$FCD",
-    "t": 1797474163.1554904
-   },
-   {
-    "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
-    "spaet": true,
-    "t": 1797474264.418236
-   },
    {
     "mint": "EXyHkeq3WGTD9g2cEDsnKYAZine2qPN2TcyYmehTpump",
     "spaet": true,
@@ -1255,6 +1211,28 @@
     "spaet": false,
     "symbol": "BROK",
     "t": 1797477460.9657707
+   },
+   {
+    "dauer": 110.53694176673889,
+    "ersteller_verkauft": false,
+    "kaeufer": 170,
+    "mint": "8zFNMngiu7KHYRf4JWNK1vv3BuhmqDAybcj74dU2pump",
+    "name": "AgenC",
+    "sol": 85.15217066999979,
+    "spaet": false,
+    "symbol": "AgenC",
+    "t": 1797477652.3021383
+   },
+   {
+    "dauer": 272.6885633468628,
+    "ersteller_verkauft": true,
+    "kaeufer": 166,
+    "mint": "4Xj26fWm263sU8GHVhBjEMaW4anui39SnrYoPLd9H9Ad",
+    "name": "MCU",
+    "sol": 85.00848915199991,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797477664.760935
    }
   ],
   "uebersicht": 1797474196.2686403
