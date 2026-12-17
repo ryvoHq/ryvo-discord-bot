@@ -990,7 +990,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6447,
+ "laeufe": 6448,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -999,17 +999,6 @@
    1797540562.828397
   ],
   "stunde": [
-   {
-    "dauer": 311.07896733283997,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2KsaqN7yZ3vcWSBS38oasNJcVNXYC4MeiUy5Jf12pump",
-    "name": "ELONMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ELONMAS",
-    "t": 1797538876.6120348
-   },
    {
     "dauer": 123.76611304283142,
     "ersteller_verkauft": false,
@@ -1415,6 +1404,50 @@
     "mint": "6utm8u4feiNi5cRaNAX5SmcQptHuNCn9ezvq6HcEpump",
     "spaet": true,
     "t": 1797542358.6038036
+   },
+   {
+    "dauer": 351.8303039073944,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "E7gQDByD8SfjJVzMiBmBYkc1wti4XZR5vz1N4tWkpump",
+    "name": "AURACOIN",
+    "sol": 0.062445888000000116,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1797542426.3069146
+   },
+   {
+    "dauer": 199.9129674434662,
+    "ersteller_verkauft": true,
+    "kaeufer": 69,
+    "mint": "H1M52pAQyFAzwJuXdVpuyZuPmbU91kUaRvdqF5s9DwYJ",
+    "name": "Santa Rally",
+    "sol": 68.80635751999999,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797542441.3332512
+   },
+   {
+    "dauer": 161.84413027763367,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "AkTt4vTWZwjnhjagdWo3zNmwZ78H269zL4CfrHdBpump",
+    "name": "Burgercat",
+    "sol": -0.06170011300000008,
+    "spaet": false,
+    "symbol": "BURGERCAT",
+    "t": 1797542616.6417282
+   },
+   {
+    "dauer": 13.310323476791382,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6H8vc4C9qxpnz7GBEwFLP1eWwi9jGTakAvFBL5ZApump",
+    "name": "Crimecoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CRIMECOIN",
+    "t": 1797542678.4860156
    }
   ],
   "uebersicht": 1797539363.0495038
