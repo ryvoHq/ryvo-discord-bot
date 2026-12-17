@@ -997,7 +997,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6474,
+ "laeufe": 6475,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1006,17 +1006,6 @@
    1797549714.1536775
   ],
   "stunde": [
-   {
-    "dauer": 1682.2239165306091,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "HmdkG9H74a1vBS5wbjAVosxA9x5FUdDkaetWnrj4pump",
-    "name": "The Twizted Two",
-    "sol": 0.030114080000000026,
-    "spaet": false,
-    "symbol": "TTT",
-    "t": 1797546415.876744
-   },
    {
     "dauer": 41.49686050415039,
     "ersteller_verkauft": true,
@@ -1435,9 +1424,53 @@
     "spaet": false,
     "symbol": "ZML",
     "t": 1797549961.3172555
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+    "name": "Groksia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Groksia",
+    "t": 1797550019.8918316
+   },
+   {
+    "dauer": 127.86328768730164,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "Dmf3VKw3ezurogPsn6ZNaom84ohrQLbELdAEggprpump",
+    "name": "DERPCAT",
+    "sol": 7.185042191,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1797550242.8226402
+   },
+   {
+    "dauer": 478.65754866600037,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "93DRWT2VHUBwyJa32vPBUnJBo56TCzyEfohCSvFDpump",
+    "name": "green cat",
+    "sol": -1.415914847000001,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1797550256.4713106
+   },
+   {
+    "dauer": 121.9582200050354,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4USXyeM5nwg1nNpzVFcax85BB5ruEiXiL1rieUFPpump",
+    "name": "Musk Neuralink Revolution",
+    "sol": 29.634820336000008,
+    "spaet": false,
+    "symbol": "NEURALINK",
+    "t": 1797550313.3274596
    }
   ],
-  "uebersicht": 1797546668.7934415
+  "uebersicht": 1797550314.1068237
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
