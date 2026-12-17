@@ -942,32 +942,11 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6226,
+ "laeufe": 6227,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "2kXXPTvYWXZk7mGwBCVBPH8cTtYTABHjss981DBWpump",
-    "spaet": true,
-    "t": 1797477425.3079104
-   },
-   {
-    "mint": "HNDUhy6UGcAkoWzH1tmNkT2CAZ9g669Tu2Kqp6B5pump",
-    "spaet": true,
-    "t": 1797477450.6746142
-   },
-   {
-    "dauer": 56.74101114273071,
-    "ersteller_verkauft": false,
-    "kaeufer": 50,
-    "mint": "6VT4h8rw4ydrMxneTZxfVwBWH6S86XwK3FPqkzfppump",
-    "name": "Brok",
-    "sol": 85.00535912800001,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797477460.9657707
-   },
    {
     "dauer": 110.53694176673889,
     "ersteller_verkauft": false,
@@ -1256,6 +1235,17 @@
     "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump",
     "spaet": true,
     "t": 1797480881.5287673
+   },
+   {
+    "dauer": 21.160711765289307,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "EFUQvgcjqTnotnDqdxuQZk3nhZUgT6RoRWDFjcWcpump",
+    "name": "fomo",
+    "sol": 85.00535917700002,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1797481014.9133544
    }
   ],
   "uebersicht": 1797478479.48907
