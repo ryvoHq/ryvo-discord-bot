@@ -990,30 +990,16 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6424,
+ "laeufe": 6425,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797533548.4754372,
-   1797535048.6304395
+   1797535048.6304395,
+   1797536314.4359074,
+   1797536314.4359074
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump",
-    "name": "AgenC SI-02",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SI-02",
-    "t": 1797532535.026019
-   },
-   {
-    "mint": "CsajLrSwDNFc6Bnhuwry7KQfeRxPra4hyEYpJfCDETCH",
-    "spaet": true,
-    "t": 1797532629.291936
-   },
    {
     "dauer": 313.9378023147583,
     "ersteller_verkauft": false,
@@ -1379,6 +1365,44 @@
     "spaet": false,
     "symbol": "XMAS",
     "t": 1797535997.9770029
+   },
+   {
+    "dauer": 258.1259825229645,
+    "ersteller_verkauft": false,
+    "kaeufer": 685,
+    "mint": "2pspqEk8M6MpP3w3JPaYeQ6UfYfoWCGz5AkKyK4tpump",
+    "name": "Nyaa-Chan",
+    "sol": 85.15669328599945,
+    "spaet": false,
+    "symbol": "NYAA",
+    "t": 1797536083.5003948
+   },
+   {
+    "dauer": 383.0360748767853,
+    "ersteller_verkauft": false,
+    "kaeufer": 614,
+    "mint": "6PkHbkc7p33DfcFX9bs6e43guJcbdD8iko2i3Q91pump",
+    "name": "Nekocoin",
+    "sol": 74.1781985969997,
+    "spaet": false,
+    "symbol": "NEKO",
+    "t": 1797536084.124051
+   },
+   {
+    "mint": "G4sCSexb1JDrkwRxfP2xwHeDGfCM6DnZspoa4Gxmpump",
+    "spaet": true,
+    "t": 1797536196.7277417
+   },
+   {
+    "dauer": 132.63035559654236,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CgATen6h7MYgmGTxfJzwZXHJ5TnmWPfQ6ppVDXYKDZik",
+    "name": "Justice Moongoat",
+    "sol": 0.11649912500000002,
+    "spaet": false,
+    "symbol": "JUST64",
+    "t": 1797536290.1260514
    }
   ],
   "uebersicht": 1797535348.4202967
