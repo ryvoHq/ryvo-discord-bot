@@ -997,7 +997,7 @@
   "Short WIF closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6467,
+ "laeufe": 6468,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1005,33 +1005,6 @@
    1797546969.3651357
   ],
   "stunde": [
-   {
-    "dauer": 29.737160444259644,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "9JPXs458oAAhAgXf2hVPF9uPVoQpDJGkNcB7eTMCpump",
-    "name": "Cortana",
-    "sol": 0.5286535510000001,
-    "spaet": false,
-    "symbol": "Cortana",
-    "t": 1797544383.988393
-   },
-   {
-    "dauer": 46.709818601608276,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "7ogoKUGzGBddMiBiq1fVjQrHj2JdF1PoPKBJ3Kcfpump",
-    "name": "Earth (modded)",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "EARTH(MODDED)",
-    "t": 1797544499.852168
-   },
-   {
-    "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
-    "spaet": true,
-    "t": 1797544583.9554222
-   },
    {
     "mint": "FVhxUsHbBF9EmwfxMxPmdmyviH3U948PH8UsAuvZpump",
     "spaet": true,
@@ -1329,6 +1302,44 @@
     "mint": "3AuX7VPuTeZC22bRgCBApoTgh9cMHJdgmo1uEE9oshE6",
     "spaet": true,
     "t": 1797547831.780435
+   },
+   {
+    "dauer": 0.3892643451690674,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump",
+    "name": "WRAPPED",
+    "sol": 85.00535906699999,
+    "spaet": false,
+    "symbol": "WRAPPED",
+    "t": 1797547953.0333197
+   },
+   {
+    "dauer": 137.88565182685852,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "HsDiHRchRGAwznz2Jw1tgPqTJH9JcNrc83yzwAU3pump",
+    "name": "who",
+    "sol": 3.2615313699999966,
+    "spaet": false,
+    "symbol": "who",
+    "t": 1797547963.6573138
+   },
+   {
+    "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+    "spaet": true,
+    "t": 1797547988.6919653
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797548031.7753062
    }
   ],
   "uebersicht": 1797546668.7934415
