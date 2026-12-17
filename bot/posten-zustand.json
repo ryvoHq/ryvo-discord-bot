@@ -942,54 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6202,
+ "laeufe": 6203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797470831.6389093,
    1797472997.6274152,
    1797473896.9033833,
    1797474196.2686403
   ],
   "stunde": [
-   {
-    "dauer": 1320.8109874725342,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "6Vat5Zj6NEt7sj9yfVQ3ojw4QRBvJEMbmTva1UZQpump",
-    "name": "punch",
-    "sol": 0.026663233999999623,
-    "spaet": false,
-    "symbol": "punch",
-    "t": 1797470662.9658418
-   },
-   {
-    "dauer": 997.9877228736877,
-    "ersteller_verkauft": true,
-    "kaeufer": 827,
-    "mint": "8mvRzf5qna5Ls3YzwwoD3frydEyB9MmUA5GgQsJW3r9G",
-    "name": "Joyride",
-    "sol": 78.79863865499988,
-    "spaet": false,
-    "symbol": "Joyride",
-    "t": 1797470817.2861953
-   },
-   {
-    "dauer": 248.01966738700867,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "95pGcFAUEh1nw6V2vhPkJf73xXaBg9Aete9GkTfipump",
-    "name": "DOOBIE",
-    "sol": 0.072381852,
-    "spaet": false,
-    "symbol": "DOOB",
-    "t": 1797470900.0908124
-   },
-   {
-    "mint": "8w7y4v2yAuYMBYvKJ3Rt6zy18VyS4qjw1pi37uNpump",
-    "spaet": true,
-    "t": 1797470922.8174615
-   },
    {
     "dauer": 192.59651947021484,
     "ersteller_verkauft": true,
@@ -1260,6 +1221,32 @@
     "spaet": false,
     "symbol": "$FCD",
     "t": 1797474163.1554904
+   },
+   {
+    "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+    "spaet": true,
+    "t": 1797474264.418236
+   },
+   {
+    "mint": "EXyHkeq3WGTD9g2cEDsnKYAZine2qPN2TcyYmehTpump",
+    "spaet": true,
+    "t": 1797474292.2660983
+   },
+   {
+    "dauer": 76.02040266990662,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "Cn4xqr1WjuBnhYAJ46eZwAKGfrB3AYKmRUzS8zshpump",
+    "name": "World of scrapers",
+    "sol": 0.21816912900000018,
+    "spaet": false,
+    "symbol": "SCRAPER",
+    "t": 1797474471.722313
+   },
+   {
+    "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+    "spaet": true,
+    "t": 1797474490.464526
    }
   ],
   "uebersicht": 1797474196.2686403
