@@ -942,7 +942,7 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6203,
+ "laeufe": 6204,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -951,22 +951,6 @@
    1797474196.2686403
   ],
   "stunde": [
-   {
-    "dauer": 192.59651947021484,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "CKK12gNcPWT27P2M6Ehvcwm6FeczW89dQoTGpVY2pump",
-    "name": "Whale Vamp",
-    "sol": -0.8461432899999995,
-    "spaet": false,
-    "symbol": "Whale",
-    "t": 1797471006.5379348
-   },
-   {
-    "mint": "2bcPQFB5zobmfmNQBcHhWpoxmkhttf1teoNX8L5Zpump",
-    "spaet": true,
-    "t": 1797471114.1627362
-   },
    {
     "dauer": 63.561553955078125,
     "ersteller_verkauft": true,
@@ -1247,6 +1231,11 @@
     "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
     "spaet": true,
     "t": 1797474490.464526
+   },
+   {
+    "mint": "gdGwxArkxEUYfcNwJ4F8HSkXHEyo2SsCfqZJc4rpump",
+    "spaet": true,
+    "t": 1797474603.8048282
    }
   ],
   "uebersicht": 1797474196.2686403
