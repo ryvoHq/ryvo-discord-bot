@@ -942,31 +942,16 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6196,
+ "laeufe": 6197,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797469631.5223422,
    1797469931.6447415,
-   1797470831.6389093
+   1797470831.6389093,
+   1797472997.6274152
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5EaJBnZSXSvDorEWNEn4fB2z4tgtqbk9NoZWtzKrpump",
-    "name": "NOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797469135.4061873
-   },
-   {
-    "mint": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
-    "spaet": true,
-    "t": 1797469363.8756125
-   },
    {
     "dauer": 1099.0393092632294,
     "ersteller_verkauft": false,
@@ -1334,6 +1319,22 @@
     "spaet": false,
     "symbol": "Pablito",
     "t": 1797472386.7158403
+   },
+   {
+    "dauer": 854.2056102752686,
+    "ersteller_verkauft": true,
+    "kaeufer": 322,
+    "mint": "Bpch1GJHGnGesoDgy1FWk8GhqpgdinDz4pu1xwJ7pump",
+    "name": "mythos(jailbreak:451)deployed",
+    "sol": 72.2777698590002,
+    "spaet": false,
+    "symbol": "m/451",
+    "t": 1797472724.180158
+   },
+   {
+    "mint": "W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump",
+    "spaet": true,
+    "t": 1797472938.2208467
    }
   ],
   "uebersicht": 1797470531.7066727
@@ -1389,8 +1390,8 @@
    "zeit": 1797393866.9905193
   },
   "smt:BTC:ETH": {
-   "t": 1797321600000,
-   "zeit": 1797325296.8951018
+   "t": 1797469200000,
+   "zeit": 1797472995.307499
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797462000000,
