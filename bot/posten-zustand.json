@@ -942,25 +942,15 @@
   "Short EUR/USD 00:11 UTC, open at 1.0680"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6232,
+ "laeufe": 6233,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797481826.4265568,
-   1797482426.8202379
+   1797482426.8202379,
+   1797483027.0154932
   ],
   "stunde": [
-   {
-    "dauer": 137.96750688552856,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "GLyPRi95ope3nekK7MqHGV2mZhNbTjvA81xpmZenpump",
-    "name": "jelly-my-jelly",
-    "sol": 1.230248606,
-    "spaet": false,
-    "symbol": "jellyjelly",
-    "t": 1797479250.7514405
-   },
    {
     "dauer": 70.45249700546265,
     "ersteller_verkauft": false,
@@ -1209,6 +1199,28 @@
     "spaet": false,
     "symbol": "SOMA",
     "t": 1797482639.267277
+   },
+   {
+    "dauer": 698.149064540863,
+    "ersteller_verkauft": false,
+    "kaeufer": 619,
+    "mint": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+    "name": "HoloWire",
+    "sol": 85.00536142199995,
+    "spaet": false,
+    "symbol": "WIRE",
+    "t": 1797482862.1765714
+   },
+   {
+    "dauer": 129.58092331886292,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "B56fDjjF8yCFN9KeRLahwEL7i3USTtKoSpWJp9LRpump",
+    "name": "HABIBO",
+    "sol": 0.44511954500000006,
+    "spaet": false,
+    "symbol": "HABIBO",
+    "t": 1797482987.1560783
    }
   ],
   "uebersicht": 1797482126.8070793
