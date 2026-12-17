@@ -957,7 +957,7 @@
   "Short WTI crude closed, loss -1.02R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6334,
+ "laeufe": 6335,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -965,17 +965,6 @@
    1797510497.140579
   ],
   "stunde": [
-   {
-    "dauer": 274.57625555992126,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "AvXer77pw5Wih1yphDZSm9itopJdWPTeeNuEzE2Bpump",
-    "name": "trench life",
-    "sol": 0.043011068000000055,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1797507434.1121368
-   },
    {
     "dauer": 43.050530195236206,
     "ersteller_verkauft": true,
@@ -1325,6 +1314,11 @@
     "spaet": false,
     "symbol": "Riko hatex",
     "t": 1797510794.107713
+   },
+   {
+    "mint": "DWq2SzJV4PeNMjgjtH7SWoju71BwkfzhAjiQgbEbpump",
+    "spaet": true,
+    "t": 1797510896.1385944
    }
   ],
   "uebersicht": 1797508697.0884356
