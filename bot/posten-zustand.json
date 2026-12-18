@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6508,
+ "laeufe": 6509,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1002,28 +1002,6 @@
    1797558847.4260654
   ],
   "stunde": [
-   {
-    "dauer": 684.070597410202,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "HhBEKceiPj8GWLL4QKmeWkmJybjJTAYvbPoXv874pump",
-    "name": "WINSDAY",
-    "sol": 2.4010304089999805,
-    "spaet": false,
-    "symbol": "WIN",
-    "t": 1797555904.9051468
-   },
-   {
-    "dauer": 8.431522369384766,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
-    "name": "effective optimism",
-    "sol": 85.00535906200001,
-    "spaet": false,
-    "symbol": "e/opt",
-    "t": 1797556085.261529
-   },
    {
     "dauer": 1305.9262115955353,
     "ersteller_verkauft": false,
@@ -1511,6 +1489,22 @@
     "spaet": false,
     "symbol": "FROSTYTA",
     "t": 1797559430.8240433
+   },
+   {
+    "mint": "8QP2DyYwNKLB4LMNBtx9cMg5EYfMjwXmF8K3f7Mtpump",
+    "spaet": true,
+    "t": 1797559463.2673168
+   },
+   {
+    "dauer": 90.10181331634521,
+    "ersteller_verkauft": true,
+    "kaeufer": 381,
+    "mint": "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa",
+    "name": "Affective Autism",
+    "sol": 85.00536030600001,
+    "spaet": false,
+    "symbol": "a/aut",
+    "t": 1797559624.3753014
    }
   ],
   "uebersicht": 1797558547.4315825
