@@ -1043,29 +1043,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6786,
+ "laeufe": 6787,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797634580.7755425
   ],
   "stunde": [
-   {
-    "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
-    "spaet": true,
-    "t": 1797632954.9009888
-   },
-   {
-    "dauer": 76.61715960502625,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "38ejhbw44c6v4tJBEYUWBCMiiA6uHChPpn4i1m4qpump",
-    "name": "Grok Bot",
-    "sol": 5.711099601000001,
-    "spaet": false,
-    "symbol": "GROK",
-    "t": 1797632986.0061452
-   },
    {
     "mint": "DMQZo4WyZmJdcY8sm2URjMs8xKYRK3yAWwtG4auipump",
     "spaet": true,
@@ -1487,6 +1471,50 @@
     "spaet": false,
     "symbol": "ANGELS",
     "t": 1797636363.1830654
+   },
+   {
+    "dauer": 141.54341197013855,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "ASYtThg7PZ8gh9G1S61goCyaLn1pTUzyXBRMcSxDpump",
+    "name": "Partners in Hope",
+    "sol": 85.324365521,
+    "spaet": false,
+    "symbol": "HOPE",
+    "t": 1797636528.3163517
+   },
+   {
+    "dauer": 225.12498712539673,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "Dc4xPswh8HWG936LdzHERgcCZm6PCTAtCudao1KkCZnB",
+    "name": "SUSHIERS",
+    "sol": 0.013383008999999937,
+    "spaet": false,
+    "symbol": "SSHR",
+    "t": 1797636575.5393744
+   },
+   {
+    "dauer": 58.467419147491455,
+    "ersteller_verkauft": false,
+    "kaeufer": 435,
+    "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+    "name": "The Cage Is All i Know",
+    "sol": 87.12673255000004,
+    "spaet": false,
+    "symbol": "Polly",
+    "t": 1797636617.647537
+   },
+   {
+    "dauer": 145.22225260734558,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "ALD9HMXVdiy9UzeXSx7bd4nDLLhDy5ssnEhNg8aDpump",
+    "name": "green cat",
+    "sol": 0.18801347199999996,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1797636700.5569088
    }
   ],
   "uebersicht": 1797634580.7755425
