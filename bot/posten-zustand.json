@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6554,
+ "laeufe": 6555,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1001,22 +1001,6 @@
    1797571975.360164
   ],
   "stunde": [
-   {
-    "mint": "2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump",
-    "spaet": true,
-    "t": 1797568530.0149922
-   },
-   {
-    "dauer": 235.65287017822266,
-    "ersteller_verkauft": false,
-    "kaeufer": 330,
-    "mint": "4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump",
-    "name": "Millionaire Gong",
-    "sol": 85.00536076300006,
-    "spaet": false,
-    "symbol": "宮百萬",
-    "t": 1797568667.3312075
-   },
    {
     "mint": "C2EGit6W332uF4XLBeVeqqKSeEQx3Hx7Ph7NtWgdpump",
     "spaet": true,
@@ -1222,6 +1206,43 @@
     "spaet": false,
     "symbol": "NETWORK",
     "t": 1797571939.8118012
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4zbwsvuVvWmPxDS86AdiGZYzffM7TwZ4KhhJ1Eu5pump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797572036.310246
+   },
+   {
+    "mint": "GsV6cg4zuYLPVo5t9Sx3HHYvEPVa9DF1a8RLPrEQBA2w",
+    "spaet": true,
+    "t": 1797572059.1675332
+   },
+   {
+    "mint": "5wAFPh3EyCbtj6Gqg8m86yRcFipkbm7yUYpaadxKAkFQ",
+    "spaet": true,
+    "t": 1797572187.1132708
+   },
+   {
+    "mint": "46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump",
+    "spaet": true,
+    "t": 1797572246.7135284
+   },
+   {
+    "dauer": 35.405895471572876,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "ESNJga7RK8ZCmkSftTRhVxo66XvEdYsKtwCdhaZ6pump",
+    "name": "fluffy",
+    "sol": 0.6083627090000003,
+    "spaet": false,
+    "symbol": "FLUFFY",
+    "t": 1797572281.943803
    }
   ],
   "uebersicht": 1797569875.769817
