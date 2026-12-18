@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6590,
+ "laeufe": 6591,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1029,33 +1029,6 @@
    1797580802.6421888
   ],
   "stunde": [
-   {
-    "mint": "2BysBVGRwU8m6ZV7eEgGJyQs4kfQihhB3SXcKmVRpump",
-    "spaet": true,
-    "t": 1797578558.7203045
-   },
-   {
-    "dauer": 84.56077575683594,
-    "ersteller_verkauft": true,
-    "kaeufer": 45,
-    "mint": "3qeYqJhmYo4iQGa8tRkjZtrAvyFHwwmh5Dw4T5NKJQ8z",
-    "name": "ChatGPT",
-    "sol": 85.005359131,
-    "spaet": false,
-    "symbol": "ChatGPT",
-    "t": 1797578617.4574628
-   },
-   {
-    "dauer": 155.40038061141968,
-    "ersteller_verkauft": false,
-    "kaeufer": 71,
-    "mint": "5epkwZ7BFQjVNjSodLkiz1KwfVnDPnqZ4xABpWr8pump",
-    "name": "Marvel Avengers: Doomsday",
-    "sol": 85.00535920000002,
-    "spaet": false,
-    "symbol": "DOOMSDAY",
-    "t": 1797578691.514876
-   },
    {
     "mint": "BXU2qcStBMZGZ1RTqX7o4VTg3vU6awm6VaBppG1Zpump",
     "spaet": true,
@@ -1376,6 +1349,17 @@
     "spaet": false,
     "symbol": "$MEOW$",
     "t": 1797582002.8441598
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump",
+    "name": "Effective Optimism",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "e/opt",
+    "t": 1797582202.5520563
    }
   ],
   "uebersicht": 1797580802.6421888
