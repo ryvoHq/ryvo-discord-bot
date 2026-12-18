@@ -992,27 +992,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6515,
+ "laeufe": 6516,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797557947.7016673,
    1797558847.4260654,
    1797558847.4260654,
    1797560692.8323884
   ],
   "stunde": [
-   {
-    "dauer": 127.97519207000732,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "2ggC7cUigPZKrfgwvU39xjeWBhk4LBh47BPgo1cTpump",
-    "name": "goat coin",
-    "sol": 0.344152184,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1797557801.163836
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1458,6 +1446,17 @@
     "spaet": false,
     "symbol": "CHUPE",
     "t": 1797561261.8931742
+   },
+   {
+    "dauer": 293.1137065887451,
+    "ersteller_verkauft": true,
+    "kaeufer": 41,
+    "mint": "AMFfR7ZeoSFhL4o92YnMiP8mepWJ4atqSC2cviehpump",
+    "name": "dogbaton",
+    "sol": 0.21034767899999918,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1797561584.5657234
    }
   ],
   "uebersicht": 1797558547.4315825
