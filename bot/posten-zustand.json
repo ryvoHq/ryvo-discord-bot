@@ -1035,26 +1035,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6741,
+ "laeufe": 6742,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797620519.403361,
    1797623262.9937735,
    1797623862.0756538
   ],
   "stunde": [
-   {
-    "dauer": 266.8263967037201,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "ASfALJhDq7wbvPCP7fjodqMRhQ3Tcp98kXgNcm8upump",
-    "name": "Gang Gang",
-    "sol": 0.0440570200000005,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1797620512.0482895
-   },
    {
     "mint": "ERACUMBeCRTCQhDBXrutTd7YmYiV5VVRVfjVg8JuBTip",
     "spaet": true,
@@ -1302,6 +1290,43 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1797623783.4742546
+   },
+   {
+    "mint": "822hb2thQtwFMbx4QyjEgJwPZKYTz4EykWfPjtfUpump",
+    "spaet": true,
+    "t": 1797623955.6525283
+   },
+   {
+    "mint": "GjMEmf1c6Wgk6PdntY1ZW1dJbHZBix6ZN4D42hqnpump",
+    "spaet": true,
+    "t": 1797624068.4158947
+   },
+   {
+    "dauer": 70.35714316368103,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "8vgS3JZJWLDXtnH9VWKtDV5NfBPUJTJJg6XcGxFjpump",
+    "name": "song coin",
+    "sol": 0.49600700900000005,
+    "spaet": false,
+    "symbol": "song",
+    "t": 1797624076.2240546
+   },
+   {
+    "mint": "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump",
+    "spaet": true,
+    "t": 1797624080.8310552
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump",
+    "name": "Fuck You Higher",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1797624111.2445898
    }
   ],
   "uebersicht": 1797622961.6954925
@@ -1361,8 +1386,8 @@
    "zeit": 1797613519.3283474
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797501600000,
-   "zeit": 1797505350.964639
+   "t": 1797620400000,
+   "zeit": 1797624249.7969246
   }
  },
  "status_nachricht": "1575110333385801839",
