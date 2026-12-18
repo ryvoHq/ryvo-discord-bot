@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6604,
+ "laeufe": 6605,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,11 +1028,6 @@
    1797583849.5614674
   ],
   "stunde": [
-   {
-    "mint": "GAYKy9f75kod3poPuEf895tf6d25dkim1rQATVyDpump",
-    "spaet": true,
-    "t": 1797582582.3976192
-   },
    {
     "dauer": 82.13100862503052,
     "ersteller_verkauft": true,
@@ -1324,6 +1319,28 @@
     "spaet": false,
     "symbol": "LUCKYOWL",
     "t": 1797585908.1158557
+   },
+   {
+    "dauer": 23.74736499786377,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "EN3HaKVN9zvo52bDqJcRZznDzuDGEAF7AgUS15Uhi4vT",
+    "name": "Starbucks Corporation",
+    "sol": 85.00535910800004,
+    "spaet": false,
+    "symbol": "STARBUCKS",
+    "t": 1797586170.9630258
+   },
+   {
+    "dauer": 111.53765511512756,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "99i1AVqsw2xmPQV87RJCgFwh6L7m7m9VhGpALvSXpump",
+    "name": "attention",
+    "sol": 0.24541628100000001,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1797586306.339409
    }
   ],
   "uebersicht": 1797585412.383212
