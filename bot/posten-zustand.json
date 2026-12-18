@@ -1027,38 +1027,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6702,
+ "laeufe": 6703,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797609869.762052,
    1797611066.0728452,
    1797611366.0978155,
    1797612319.9423277
   ],
   "stunde": [
-   {
-    "dauer": 208.1329755783081,
-    "ersteller_verkauft": true,
-    "kaeufer": 214,
-    "mint": "2Q1vMTebqmsy37bBqAAo1NAyU4djiR321efwYqtQpump",
-    "name": "Buy And Do Nothing",
-    "sol": 75.97095868899993,
-    "spaet": false,
-    "symbol": "Pickles",
-    "t": 1797609658.7000358
-   },
-   {
-    "dauer": 576.0287780761719,
-    "ersteller_verkauft": false,
-    "kaeufer": 758,
-    "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
-    "name": "Chepe",
-    "sol": 92.30560286999959,
-    "spaet": false,
-    "symbol": "CHEPE",
-    "t": 1797609803.97552
-   },
    {
     "dauer": 100.56011581420898,
     "ersteller_verkauft": true,
@@ -1328,6 +1305,33 @@
     "spaet": false,
     "symbol": "AgenC",
     "t": 1797613188.1860962
+   },
+   {
+    "dauer": 125.68120431900024,
+    "ersteller_verkauft": true,
+    "kaeufer": 591,
+    "mint": "C1wy9Ei433gjUPKyfqhYEci9QJdMQqMWgevPJUYMpump",
+    "name": "AnTT",
+    "sol": 85.35716698299998,
+    "spaet": false,
+    "symbol": "ANTT",
+    "t": 1797613280.0961535
+   },
+   {
+    "mint": "HdiZMMU2FcYxkNqZrYos78jyPwp9SDEHcxnhraM917Yt",
+    "spaet": true,
+    "t": 1797613421.855542
+   },
+   {
+    "dauer": 160.83839964866638,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "47H99eHsmkw5XpUya9B251Wg7HighktT5kNyuHTDpump",
+    "name": "Screaming Vandal",
+    "sol": 0.17186877500000028,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797613495.3615575
    }
   ],
   "uebersicht": 1797611366.0978155
@@ -1383,8 +1387,8 @@
    "zeit": 1797613221.4665468
   },
   "smt:BTC:ETH": {
-   "t": 1797588000000,
-   "zeit": 1797591830.6957154
+   "t": 1797609600000,
+   "zeit": 1797613519.3283474
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797501600000,
