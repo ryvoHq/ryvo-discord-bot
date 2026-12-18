@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6670,
+ "laeufe": 6671,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1035,50 +1035,6 @@
    1797603734.1169603
   ],
   "stunde": [
-   {
-    "dauer": 191.30129170417786,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "GxNkRpwUktDVwY3akzGa3uSWsiSyPzRZgvEbPzHApump",
-    "name": "STENKS",
-    "sol": 0.06448541,
-    "spaet": false,
-    "symbol": "STENKS",
-    "t": 1797600852.6515315
-   },
-   {
-    "dauer": 92.34442257881165,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "HbcgTn9uLjhpetDXA6wrXLyUVShFPE85JdXX65mMpump",
-    "name": "Banks",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Banks",
-    "t": 1797600862.6276307
-   },
-   {
-    "dauer": 508.66146326065063,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "3Bz5ju1RRtUqHqeFKumVroW2F6spXaDDBg9dySxdjuVs",
-    "name": "Rocket Glitch Lemon",
-    "sol": 0.11402583399999994,
-    "spaet": false,
-    "symbol": "RGL",
-    "t": 1797600922.651205
-   },
-   {
-    "dauer": 165.55466651916504,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4Fdmi77giCF351Rf68kxfNcA5VgZNoWBjS1BepLtpump",
-    "name": "PepeVSEveryone",
-    "sol": 1.419253639,
-    "spaet": false,
-    "symbol": "PepeVE",
-    "t": 1797601013.8737812
-   },
    {
     "dauer": 1019.513504743576,
     "ersteller_verkauft": false,
@@ -1414,6 +1370,17 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1797604267.9939754
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "82VtFjY5mkDtG4PKoUDQEzSHXneuFPYEY2hczbtspump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797604534.5082388
    }
   ],
   "uebersicht": 1797604033.253141
@@ -1440,7 +1407,7 @@
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1797550664.554757,
   "xyz:SILVER": 1797346333.4272158,
-  "xyz:TSLA": 1797519460.114683,
+  "xyz:TSLA": 1797604636.2191691,
   "xyz:XYZ100": 1796913647.9270172
  },
  "signale": {
