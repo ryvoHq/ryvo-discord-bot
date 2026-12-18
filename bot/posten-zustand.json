@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6692,
+ "laeufe": 6693,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1036,28 +1036,6 @@
    1797609869.762052
   ],
   "stunde": [
-   {
-    "dauer": 402.78362488746643,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "89931gZvAtwZg3xCRVW4EDZLLVNBAFFwNfCt46nFpump",
-    "name": "STARPAT",
-    "sol": 0.05070075599999978,
-    "spaet": false,
-    "symbol": "RICKHOLE",
-    "t": 1797607086.5697086
-   },
-   {
-    "dauer": 188.89706087112427,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "5gkh4aMjtLXd7Zpyk41Ccs8cTr2JVQxmAKuL4ssEgC4J",
-    "name": "Rest",
-    "sol": 0.5485717979999999,
-    "spaet": false,
-    "symbol": "REST",
-    "t": 1797607145.2551167
-   },
    {
     "dauer": 184.94922423362732,
     "ersteller_verkauft": false,
@@ -1334,6 +1312,22 @@
     "spaet": false,
     "symbol": "USFF",
     "t": 1797610321.778803
+   },
+   {
+    "dauer": 65.91048336029053,
+    "ersteller_verkauft": true,
+    "kaeufer": 261,
+    "mint": "HsF1mQ77qm2GeWjjZw5kjj3mmHH3XCERKYaDkoq7pump",
+    "name": "santamis",
+    "sol": 82.0423965059998,
+    "spaet": false,
+    "symbol": "SANTAMIS",
+    "t": 1797610474.0001214
+   },
+   {
+    "mint": "8Ad1aDfv1HhgHpFQRKJ1FcjF34vt5pTGfpoXrX14pump",
+    "spaet": true,
+    "t": 1797610692.0285
    }
   ],
   "uebersicht": 1797607684.6754222
