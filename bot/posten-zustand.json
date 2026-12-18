@@ -992,36 +992,16 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6512,
+ "laeufe": 6513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797557947.7016673,
    1797558847.4260654,
-   1797558847.4260654
+   1797558847.4260654,
+   1797560692.8323884
   ],
   "stunde": [
-   {
-    "mint": "9wtCGKNhYAnkL5dE6LwcQE9nHergK4bECYLXMmTtmaV6",
-    "spaet": true,
-    "t": 1797556799.4280794
-   },
-   {
-    "mint": "v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump",
-    "spaet": true,
-    "t": 1797556839.387491
-   },
-   {
-    "dauer": 92.80144810676575,
-    "ersteller_verkauft": true,
-    "kaeufer": 525,
-    "mint": "9zgiGtvoiFgRu5xaj7My94pYjvFciD9Ao4xFof4Upump",
-    "name": "PROVE HIM WRONG",
-    "sol": 84.74900541599989,
-    "spaet": false,
-    "symbol": "HODL",
-    "t": 1797557001.302288
-   },
    {
     "mint": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
     "spaet": true,
@@ -1417,6 +1397,61 @@
     "spaet": false,
     "symbol": "dogbaton",
     "t": 1797560386.0598345
+   },
+   {
+    "dauer": 219.9337499141693,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "9fGDhsAuaRc3PRGVQvKmBe73awCpQnArAF1jThNFpump",
+    "name": "funny dwarf in the club",
+    "sol": 0.177260664,
+    "spaet": false,
+    "symbol": "dwarf",
+    "t": 1797560395.8155372
+   },
+   {
+    "dauer": 486.43329215049744,
+    "ersteller_verkauft": false,
+    "kaeufer": 547,
+    "mint": "4d4YrAJU2ymqmm3gywgMDm1ha7jDnkfsCMbgTKQEpump",
+    "name": "Hamachi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HAMI",
+    "t": 1797560476.4006238
+   },
+   {
+    "dauer": 42.323740005493164,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "G71kA6nYPuxQLQCoRJScx9nEiAATYPubksDpYrgD19GP",
+    "name": "Turbo Panda",
+    "sol": 1.4554739030000001,
+    "spaet": false,
+    "symbol": "PANDA",
+    "t": 1797560542.783192
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+    "name": "Anime Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABTC",
+    "t": 1797560604.137193
+   },
+   {
+    "dauer": 148.90831589698792,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "BJDKSF8fFrRyDsyWwwsk4rF2Y8wYnhTcRQBqZazPpump",
+    "name": "Put Down Dog",
+    "sol": 0.11698713999999989,
+    "spaet": false,
+    "symbol": "PUT DOWN",
+    "t": 1797560626.3036222
    }
   ],
   "uebersicht": 1797558547.4315825
