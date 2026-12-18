@@ -1043,7 +1043,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6777,
+ "laeufe": 6778,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1051,16 +1051,6 @@
    1797632736.2629244
   ],
   "stunde": [
-   {
-    "mint": "8X5e7ATZ2QmjJufrsFB4sCHa35KqoLKT4N5o6oh4pump",
-    "spaet": true,
-    "t": 1797630424.0128698
-   },
-   {
-    "mint": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
-    "spaet": true,
-    "t": 1797630437.7433777
-   },
    {
     "dauer": 213.67770147323608,
     "ersteller_verkauft": true,
@@ -1424,6 +1414,44 @@
     "spaet": false,
     "symbol": "Pisto53",
     "t": 1797633968.501057
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "138z2J6fJUabMg4vkCgvNgjUiAiEhVbXkTs5w7iNpump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1797634015.306921
+   },
+   {
+    "mint": "HvbyseLAY9S1y5kdtCdEkMsGfXYirgrYEmrLm95gpump",
+    "spaet": true,
+    "t": 1797634202.907515
+   },
+   {
+    "dauer": 151.5448033809662,
+    "ersteller_verkauft": false,
+    "kaeufer": 533,
+    "mint": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+    "name": "DecemBEAR",
+    "sol": 83.58234529099997,
+    "spaet": false,
+    "symbol": "DecemBEAR",
+    "t": 1797634266.9653294
+   },
+   {
+    "dauer": 2.969482660293579,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2AAEMU2jtWSxJs15aj9D25tKyRnUwvfGs1gwitnXpump",
+    "name": "CRICKETS COIN",
+    "sol": 84.325135857,
+    "spaet": false,
+    "symbol": "CRICKETS",
+    "t": 1797634271.6756465
    }
   ],
   "uebersicht": 1797630937.266457
