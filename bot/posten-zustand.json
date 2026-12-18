@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6594,
+ "laeufe": 6595,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,39 +1028,6 @@
    1797580802.6421888
   ],
   "stunde": [
-   {
-    "dauer": 102.56640410423279,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "G2bD8qKQEifjqHTbkgbbdYUdxGA6GfrLyqDeaCiHZNrf",
-    "name": "Moose",
-    "sol": 0.335254229,
-    "spaet": false,
-    "symbol": "MOOSE",
-    "t": 1797579793.4731135
-   },
-   {
-    "dauer": 76.56941556930542,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "zRV3WmUJFmJJHsndGfPvxuHY4mfUS7GM12mFCNipump",
-    "name": "Two Sakuras",
-    "sol": 85.00535909700005,
-    "spaet": false,
-    "symbol": "2SAKURAS",
-    "t": 1797579903.3557427
-   },
-   {
-    "dauer": 1387.1252222061157,
-    "ersteller_verkauft": true,
-    "kaeufer": 615,
-    "mint": "GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs",
-    "name": "PeerSwap",
-    "sol": 73.83238860099974,
-    "spaet": false,
-    "symbol": "PEERSWAP",
-    "t": 1797579949.1632519
-   },
    {
     "dauer": 220.91769433021545,
     "ersteller_verkauft": false,
@@ -1311,6 +1278,11 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1797582798.727534
+   },
+   {
+    "mint": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+    "spaet": true,
+    "t": 1797583481.0831656
    }
   ],
   "uebersicht": 1797580802.6421888
