@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6699,
+ "laeufe": 6700,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1037,17 +1037,6 @@
    1797612319.9423277
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "qf6h5QhieVNZAKkNU8tTJcg7ySwrNi1x7Np3fMEpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797608906.9370525
-   },
    {
     "mint": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
     "spaet": true,
@@ -1290,6 +1279,22 @@
     "mint": "kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump",
     "spaet": true,
     "t": 1797612290.6572838
+   },
+   {
+    "dauer": 105.01504683494568,
+    "ersteller_verkauft": true,
+    "kaeufer": 646,
+    "mint": "FpsomvpnPEoXfpjgMtqj2LBoreveGi3koAGUiuNwpump",
+    "name": "Embrace Uncertainty",
+    "sol": 84.782815155,
+    "spaet": false,
+    "symbol": "Uncertainty",
+    "t": 1797612399.9527483
+   },
+   {
+    "mint": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+    "spaet": true,
+    "t": 1797612418.6120105
    }
   ],
   "uebersicht": 1797611366.0978155
