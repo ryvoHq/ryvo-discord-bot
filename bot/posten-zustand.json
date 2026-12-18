@@ -1035,7 +1035,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6743,
+ "laeufe": 6744,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1043,32 +1043,6 @@
    1797623862.0756538
   ],
   "stunde": [
-   {
-    "mint": "ERACUMBeCRTCQhDBXrutTd7YmYiV5VVRVfjVg8JuBTip",
-    "spaet": true,
-    "t": 1797620979.2893147
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
-    "name": "Clanker Memes",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CLANKER",
-    "t": 1797621186.6881328
-   },
-   {
-    "mint": "DYrrKX69h1hrGTff5WQdQfnBtyz2Q4sbU4KmcBGqpump",
-    "spaet": true,
-    "t": 1797621202.6667569
-   },
-   {
-    "mint": "AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump",
-    "spaet": true,
-    "t": 1797621212.7503414
-   },
    {
     "mint": "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump",
     "spaet": true,
@@ -1338,6 +1312,39 @@
     "spaet": false,
     "symbol": "100k",
     "t": 1797624477.951762
+   },
+   {
+    "dauer": 110.40673637390137,
+    "ersteller_verkauft": true,
+    "kaeufer": 335,
+    "mint": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+    "name": "The Worm Rider",
+    "sol": 85.00535972799986,
+    "spaet": false,
+    "symbol": "RIDER",
+    "t": 1797624602.647941
+   },
+   {
+    "dauer": 111.28266930580139,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "GkjJs3GAgSMVcVWBPsubUudzY6GuFEcSzygZ5LD5pump",
+    "name": "TJR",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TJR",
+    "t": 1797624735.4004102
+   },
+   {
+    "dauer": 761.9257280826569,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "H5eWrWcPC1KTYLxXyGZWJLamiqvu6BJhgkV9p3VEpump",
+    "name": "Neblina run",
+    "sol": 0.1387380409999998,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797624796.2288637
    }
   ],
   "uebersicht": 1797622961.6954925
