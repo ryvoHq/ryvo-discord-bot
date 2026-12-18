@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6583,
+ "laeufe": 6584,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1029,39 +1029,6 @@
    1797580201.824452
   ],
   "stunde": [
-   {
-    "dauer": 1025.3843965530396,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "38f89YGzhMCZ4spPZprJNUkQ7qtboidPTwp7wfgZpump",
-    "name": "ponyo",
-    "sol": 0.1476149679999999,
-    "spaet": false,
-    "symbol": "ponyo",
-    "t": 1797576695.300589
-   },
-   {
-    "dauer": 19.069727420806885,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
-    "name": "ANOMALY01",
-    "sol": 85.00535910299995,
-    "spaet": false,
-    "symbol": "ANOMALY01",
-    "t": 1797576814.0725763
-   },
-   {
-    "dauer": 69.69713282585144,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "ir3oryqnte29Ru78JcAYJtxeHuJcRuG1tka54b4pump",
-    "name": "trench life",
-    "sol": 1.101988447,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1797576820.959573
-   },
    {
     "mint": "8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump",
     "spaet": true,
@@ -1305,6 +1272,28 @@
     "spaet": false,
     "symbol": "SCRVAN",
     "t": 1797580039.6936057
+   },
+   {
+    "dauer": 118.74852514266968,
+    "ersteller_verkauft": false,
+    "kaeufer": 70,
+    "mint": "BDJvaYYTjSFz1h4XPEBujYVfbmwHL4sjd61tXMzwpump",
+    "name": "Brok",
+    "sol": 85.00535916699995,
+    "spaet": false,
+    "symbol": "BROK",
+    "t": 1797580204.728247
+   },
+   {
+    "dauer": 184.14163827896118,
+    "ersteller_verkauft": true,
+    "kaeufer": 189,
+    "mint": "3VodC4miKzK2Vwa6owDtWJqnWFRx2F9SE1i2hiZTpump",
+    "name": "PQC-Sakura",
+    "sol": 85.00535941199999,
+    "spaet": false,
+    "symbol": "PQCS",
+    "t": 1797580260.8821933
    }
   ],
   "uebersicht": 1797577158.6477501
