@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6701,
+ "laeufe": 6702,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1037,44 +1037,6 @@
    1797612319.9423277
   ],
   "stunde": [
-   {
-    "mint": "zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL",
-    "spaet": true,
-    "t": 1797609338.0842438
-   },
-   {
-    "dauer": 102.55775809288025,
-    "ersteller_verkauft": true,
-    "kaeufer": 317,
-    "mint": "CpS878DSosKRx4wxnUNkLPS9Y6GDJdqZTd68P3dBpump",
-    "name": "Justice for Liang Jie Cai",
-    "sol": 78.33888426699991,
-    "spaet": false,
-    "symbol": "梁杰财",
-    "t": 1797609382.2224493
-   },
-   {
-    "dauer": 433.8729467391968,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "4QdAQkPJvZY3ZRE6o5n2M5fASZDBnX2KeyVp1toqZKNi",
-    "name": "Based Brainrot",
-    "sol": 0.06849512500000039,
-    "spaet": false,
-    "symbol": "BASEDBRA",
-    "t": 1797609526.6104016
-   },
-   {
-    "dauer": 213.5969545841217,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "43NUzFMGT2Hf4YZXfiJA4vYy5vLSgSaW6b1CP6f3bS6X",
-    "name": "Dream of Elon",
-    "sol": 0.09694761899999993,
-    "spaet": false,
-    "symbol": "DREAM",
-    "t": 1797609573.276153
-   },
    {
     "dauer": 208.1329755783081,
     "ersteller_verkauft": true,
@@ -1334,6 +1296,38 @@
     "spaet": false,
     "symbol": "UNDOCAT",
     "t": 1797612915.210585
+   },
+   {
+    "dauer": 209.5766589641571,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "EH5a1kzpCVVWcVruwVgExvPhkQ5q7ZF1bCiGvsZJxon4",
+    "name": "PANDAERS",
+    "sol": 0.428706665,
+    "spaet": false,
+    "symbol": "PNDR",
+    "t": 1797612947.821801
+   },
+   {
+    "mint": "717y4rdAXVebMNQwJfmFZ96mK4WXYfewGeiYwvVkpump",
+    "spaet": true,
+    "t": 1797613164.052402
+   },
+   {
+    "mint": "1hXLDNBnjJsNviz8Jaon8a6cpMQ7u8UPPXZX8dApump",
+    "spaet": true,
+    "t": 1797613179.9634228
+   },
+   {
+    "dauer": 223.01845240592957,
+    "ersteller_verkauft": true,
+    "kaeufer": 173,
+    "mint": "C1Hbk7Lgf1PqRLRgmM1bXhzRHxYfM3v9gLWMX3RDpump",
+    "name": "AgenC",
+    "sol": 84.75002355000004,
+    "spaet": false,
+    "symbol": "AgenC",
+    "t": 1797613188.1860962
    }
   ],
   "uebersicht": 1797611366.0978155
@@ -1385,8 +1379,8 @@
    "zeit": 1797609865.4040706
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797519600000,
-   "zeit": 1797523486.2049336
+   "t": 1797609600000,
+   "zeit": 1797613221.4665468
   },
   "smt:BTC:ETH": {
    "t": 1797588000000,
