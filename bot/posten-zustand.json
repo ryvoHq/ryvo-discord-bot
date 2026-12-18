@@ -992,125 +992,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6511,
+ "laeufe": 6512,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797556707.5352838,
    1797557947.7016673,
    1797558847.4260654,
    1797558847.4260654
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AEpu2PHfeQ5Dgs8KGfnE8ax4KA8KeVGkrnkJjw6dpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1797556504.8996835
-   },
-   {
-    "mint": "HkybU71JS65BjYd9iMXykkjzhi2xo5uAQD9pAM1EETCH",
-    "spaet": true,
-    "t": 1797556543.5518277
-   },
-   {
-    "dauer": 89.02982115745544,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "9mfXBbZ3cJDyZ1AeedDvJGqpf48mLa8bBdHBMVQTKw3z",
-    "name": "ANTENNA",
-    "sol": 0.08948335099999952,
-    "spaet": false,
-    "symbol": "$ANTENNA",
-    "t": 1797556568.3076851
-   },
-   {
-    "dauer": 1.388608455657959,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "EHwz6dAFjmR5QwHMZYJ8qCpNmeGn8DnaHFA2kjB6pump",
-    "name": "Cable Rat",
-    "sol": 85.005359071,
-    "spaet": false,
-    "symbol": "GNAW",
-    "t": 1797556584.8497963
-   },
-   {
-    "dauer": 60.53613996505737,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "ETtf6akULpShkYXtArHmszZmYn17EXXg5AKAy37apump",
-    "name": "1B RUNNER",
-    "sol": 0.10905483900000006,
-    "spaet": false,
-    "symbol": "1B",
-    "t": 1797556598.2740617
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ipZzfJ6DcRm1pHU4F9WuGwoz15TtgLkG3yEbBXDpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1797556611.8854005
-   },
-   {
-    "dauer": 77.37489342689514,
-    "ersteller_verkauft": true,
-    "kaeufer": 459,
-    "mint": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
-    "name": "Ollie",
-    "sol": 81.63579787099992,
-    "spaet": false,
-    "symbol": "Ollie",
-    "t": 1797556633.3057377
-   },
-   {
-    "dauer": 189.77082061767578,
-    "ersteller_verkauft": true,
-    "kaeufer": 383,
-    "mint": "5zxssrDArVN577QQatu1A4qRMgybHkibToPVfYMrpump",
-    "name": "Artificial Google Intelligence",
-    "sol": 84.95971577899992,
-    "spaet": false,
-    "symbol": "AGI",
-    "t": 1797556657.6893883
-   },
-   {
-    "dauer": 189.2592077255249,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "3X1bttS5oMXKmvkwjRM5KrkN7sPUVT98C8F89HqEpump",
-    "name": "Doomed Rocket",
-    "sol": 0.10352620399999998,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1797556678.6573482
-   },
-   {
-    "dauer": 108.13310670852661,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "F6fWre12CvZ1qnSEQu1SY6zjFRyRVBpQeacMVcuDpump",
-    "name": "goku coin",
-    "sol": 0.731292721,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797556696.4766562
-   },
-   {
-    "mint": "3WmHnNeAfWEwuxC7U8w45XYKpByhpee7m1ERvLskpump",
-    "spaet": true,
-    "t": 1797556753.8334851
-   },
    {
     "mint": "9wtCGKNhYAnkL5dE6LwcQE9nHergK4bECYLXMmTtmaV6",
     "spaet": true,
@@ -1483,6 +1373,50 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797560057.7314694
+   },
+   {
+    "dauer": 160.79948830604553,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "5dxgvGW4apypWzWkJd3ERpiRqsykry9h8CvFp73fpump",
+    "name": "makemerich",
+    "sol": 1.0439142040000005,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1797560162.2835479
+   },
+   {
+    "dauer": 50.07857012748718,
+    "ersteller_verkauft": false,
+    "kaeufer": 88,
+    "mint": "4wniGgvU9o1Xb1ND3p55rax2KTQkv4Hu8NFFRCnrpump",
+    "name": "X Money",
+    "sol": 85.00535921400007,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797560176.8837862
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9jNaAQNAstpFDX5nRKdGnmieqp8hUiQ9p9WwMbXRpump",
+    "name": "Santa Claudia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Santadia",
+    "t": 1797560301.9153237
+   },
+   {
+    "dauer": 135.0614938735962,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "4CtoNR9zVmaA2oB9PhtEX6Ea8kVyL87ik86tvBUupump",
+    "name": "dogbaton",
+    "sol": 1.5483021980000025,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1797560386.0598345
    }
   ],
   "uebersicht": 1797558547.4315825
