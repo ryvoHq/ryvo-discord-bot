@@ -1020,30 +1020,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6636,
+ "laeufe": 6637,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797592131.9622364,
-   1797593331.850619
+   1797593331.850619,
+   1797595172.7225978
   ],
   "stunde": [
-   {
-    "mint": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
-    "spaet": true,
-    "t": 1797591478.2093105
-   },
-   {
-    "dauer": 17.584126472473145,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BQd8uBwXa4xPZDCWgfuKc7YNsCV64PofuJp232WZpump",
-    "name": "PeerSwap",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PEERSWAP",
-    "t": 1797591497.2886846
-   },
    {
     "dauer": 1002.2162268161774,
     "ersteller_verkauft": true,
@@ -1248,6 +1233,28 @@
     "spaet": false,
     "symbol": "GrenCAT",
     "t": 1797594870.2665792
+   },
+   {
+    "dauer": 236.07426261901855,
+    "ersteller_verkauft": true,
+    "kaeufer": 410,
+    "mint": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+    "name": "God Candle",
+    "sol": 84.96988700799982,
+    "spaet": false,
+    "symbol": "Candle",
+    "t": 1797594928.966103
+   },
+   {
+    "dauer": 96.74371027946472,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "GHeJeDAKPXmz637YAQbYNMTmtSqn2KHCCCRoWv46pump",
+    "name": "The Bitcoin Bull",
+    "sol": 2.6165409680000025,
+    "spaet": false,
+    "symbol": "BTCB",
+    "t": 1797595042.7727342
    }
   ],
   "uebersicht": 1797592732.7388315
