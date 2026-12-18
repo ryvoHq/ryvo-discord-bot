@@ -1035,54 +1035,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6727,
+ "laeufe": 6728,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797620519.403361
+  ],
   "stunde": [
-   {
-    "mint": "BtSbggKMHQq4AbKRhhSgufV1JnCjg5UqZCdNeRG2pump",
-    "spaet": true,
-    "t": 1797616626.2245607
-   },
-   {
-    "mint": "9Zp26Z4UFJRsFqwqM5aWDZ4iCZZTFa3RpuKSCABwpump",
-    "spaet": true,
-    "t": 1797616637.0833113
-   },
-   {
-    "dauer": 185.7925910949707,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "AF8eQvCtwJVHDgHaBU5Uf58Yocs9eLPP6PhBthiBXpyN",
-    "name": "HOURGLASS",
-    "sol": 0.2268951279999995,
-    "spaet": false,
-    "symbol": "HOURG",
-    "t": 1797616787.3707113
-   },
-   {
-    "dauer": 736.3853514194489,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "9hQoZtiHQGgZfJ6tVX27qigtdT1amP9fPNEvADWE7i1B",
-    "name": "Soljack Slipper",
-    "sol": 0.2868039279999999,
-    "spaet": false,
-    "symbol": "Sljckslp",
-    "t": 1797616902.3943043
-   },
-   {
-    "dauer": 24.57495379447937,
-    "ersteller_verkauft": true,
-    "kaeufer": 58,
-    "mint": "CAWuTm3QLE5hoRjEtYPdJ6TCDBS1C3xC5F3B3qEpxxAB",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535915599998,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797616917.3992958
-   },
    {
     "dauer": 1642.5152974128723,
     "ersteller_verkauft": true,
@@ -1490,6 +1449,39 @@
     "spaet": false,
     "symbol": "RATS",
     "t": 1797620194.756995
+   },
+   {
+    "dauer": 191.34083890914917,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "5pi5bMnQAycLbdqDymfXqsED9b3ygv1wZu1YZ2iupump",
+    "name": "toly",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "toly",
+    "t": 1797620295.9402416
+   },
+   {
+    "dauer": 239.6544120311737,
+    "ersteller_verkauft": true,
+    "kaeufer": 564,
+    "mint": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+    "name": "Quantum Proof Money⁠",
+    "sol": 85.00554884300013,
+    "spaet": false,
+    "symbol": "QPM",
+    "t": 1797620311.487235
+   },
+   {
+    "dauer": 266.8263967037201,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "ASfALJhDq7wbvPCP7fjodqMRhQ3Tcp98kXgNcm8upump",
+    "name": "Gang Gang",
+    "sol": 0.0440570200000005,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1797620512.0482895
    }
   ],
   "uebersicht": 1797619318.081508
