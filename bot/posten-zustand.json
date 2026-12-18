@@ -992,46 +992,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6568,
+ "laeufe": 6569,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797574412.7607863
   ],
   "stunde": [
-   {
-    "dauer": 67.69971418380737,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "7iAwJiiKEGe64n2aciQMzi8zYWEPQZHP7bKt3vdpump",
-    "name": "Camel Hand",
-    "sol": 1.2945314960000007,
-    "spaet": false,
-    "symbol": "CAMc",
-    "t": 1797572416.142983
-   },
-   {
-    "dauer": 73.39343190193176,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "6vAPsNqfUY4JgepTMpBqznQUqyUjR6Gv4fc8CxJDpump",
-    "name": "Looksmax CATE",
-    "sol": 1.4177700670000002,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1797572457.5342047
-   },
-   {
-    "dauer": 72.44744944572449,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "7Ua2Nqz54AzXDZhRK9dSEBiRwdhxtBqEYs95od2rpump",
-    "name": "fluffy",
-    "sol": 1.4994203019999999,
-    "spaet": false,
-    "symbol": "FLUFFY",
-    "t": 1797572595.3097844
-   },
    {
     "dauer": 108.64723110198975,
     "ersteller_verkauft": true,
@@ -1373,6 +1340,33 @@
     "spaet": false,
     "symbol": "DONUT",
     "t": 1797575885.5976424
+   },
+   {
+    "dauer": 229.01909852027893,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "3NUa1FFEv3MDehwRe5LLCQhAdfmyQz4yVoX5vGXFpump",
+    "name": "Looksmax CATE",
+    "sol": 0.1357980940000005,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797575987.066371
+   },
+   {
+    "dauer": 60.00279402732849,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "7r8e5pBp7JGCug4iXc52yJJiQy9y42jm6gY2wbyZpump",
+    "name": "ANOMALY01",
+    "sol": 85.00535911600001,
+    "spaet": false,
+    "symbol": "ANOMALY01",
+    "t": 1797576002.4680438
+   },
+   {
+    "mint": "EaMHvPNXHKLRgApBBPGDmkzawiWoKAjw94yxe4Xmpump",
+    "spaet": true,
+    "t": 1797576094.9303088
    }
   ],
   "uebersicht": 1797573512.9540825
