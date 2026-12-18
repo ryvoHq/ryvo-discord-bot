@@ -1027,48 +1027,16 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6698,
+ "laeufe": 6699,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797609869.762052,
    1797611066.0728452,
-   1797611366.0978155
+   1797611366.0978155,
+   1797612319.9423277
   ],
   "stunde": [
-   {
-    "dauer": 48.90994691848755,
-    "ersteller_verkauft": true,
-    "kaeufer": 45,
-    "mint": "2uFuAH4YPGu2E6g3mo323SbMhzEpXjorixvp2a8fc7XL",
-    "name": "NVIDIA MEME Token",
-    "sol": 85.00535913099999,
-    "spaet": false,
-    "symbol": "NVIDIA",
-    "t": 1797608485.278885
-   },
-   {
-    "dauer": 118.30034160614014,
-    "ersteller_verkauft": true,
-    "kaeufer": 134,
-    "mint": "9rmK2D8wC7vmFMMcVDZY44tgkTbPSuLpg12PxW87pump",
-    "name": "CatFi",
-    "sol": 80.748569162,
-    "spaet": false,
-    "symbol": "CatFi",
-    "t": 1797608501.0459192
-   },
-   {
-    "dauer": 802.405793428421,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "8Gp3mgQpJ3s4RHaxmy3JfkVvvML8b7sM7aQ77QNKKDSv",
-    "name": "HOOD",
-    "sol": 26.653923277999983,
-    "spaet": false,
-    "symbol": "Robinhood",
-    "t": 1797608541.684341
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1295,6 +1263,33 @@
     "spaet": false,
     "symbol": "HI",
     "t": 1797611971.268947
+   },
+   {
+    "dauer": 125.13272190093994,
+    "ersteller_verkauft": true,
+    "kaeufer": 126,
+    "mint": "64DXEnrV5cxbJLrHD4YebtGqfaYDFDn2XXUD8QEKpump",
+    "name": "Effective Optimism⁠",
+    "sol": 83.881823525,
+    "spaet": false,
+    "symbol": "e/opt",
+    "t": 1797612103.201092
+   },
+   {
+    "dauer": 273.96774983406067,
+    "ersteller_verkauft": false,
+    "kaeufer": 818,
+    "mint": "4pgMRZ4Ueo6YgwP7En9QzL9HP98rk7Bn8Jn9X2pZpump",
+    "name": "Index",
+    "sol": 88.74983145199994,
+    "spaet": false,
+    "symbol": "INDEX",
+    "t": 1797612117.0685844
+   },
+   {
+    "mint": "kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump",
+    "spaet": true,
+    "t": 1797612290.6572838
    }
   ],
   "uebersicht": 1797611366.0978155
