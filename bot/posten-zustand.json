@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6700,
+ "laeufe": 6701,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1037,11 +1037,6 @@
    1797612319.9423277
   ],
   "stunde": [
-   {
-    "mint": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
-    "spaet": true,
-    "t": 1797609066.1440995
-   },
    {
     "mint": "zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL",
     "spaet": true,
@@ -1295,6 +1290,50 @@
     "mint": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
     "spaet": true,
     "t": 1797612418.6120105
+   },
+   {
+    "dauer": 675.7877926826477,
+    "ersteller_verkauft": false,
+    "kaeufer": 411,
+    "mint": "Cpc2RVDDZuSZAHFoBULwfSEwEqkEDAhnaCHmYFH8pump",
+    "name": "PerPad",
+    "sol": 84.76554527599986,
+    "spaet": false,
+    "symbol": "PERP",
+    "t": 1797612663.9327536
+   },
+   {
+    "dauer": 62.40693545341492,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "EB3A3Ae3gR9U53VQ5WRARGiHhEG9nRLoWJUEgTWkiTCK",
+    "name": "Nahoo Pillow",
+    "sol": 0.37986797300000014,
+    "spaet": false,
+    "symbol": "Nahoo",
+    "t": 1797612773.878201
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2o7GyswhPAwdxemncXeJVZZuhTTsXycnQk9inSWTpump",
+    "name": "MonkeyDex",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MDX",
+    "t": 1797612880.455875
+   },
+   {
+    "dauer": 204.96003365516663,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "9dc2uyrUEtduyQauWWsMd3QxnGwVdtc9FEzfCeyBpump",
+    "name": "undocat",
+    "sol": 77.37524191999998,
+    "spaet": false,
+    "symbol": "UNDOCAT",
+    "t": 1797612915.210585
    }
   ],
   "uebersicht": 1797611366.0978155
