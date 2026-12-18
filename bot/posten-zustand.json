@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6682,
+ "laeufe": 6683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1035,22 +1035,6 @@
    1797607684.6754222
   ],
   "stunde": [
-   {
-    "mint": "9vxUqJuo1WDBds8wJRtgRwdL1emJPjSPm6JgV7aFpump",
-    "spaet": true,
-    "t": 1797604143.8523352
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2diUFer1p7XL3cTNsjtD4Cg7Awn7vMWpzTTF2TFppump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797604267.9939754
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1284,6 +1268,39 @@
     "spaet": false,
     "symbol": "FOX",
     "t": 1797607661.145291
+   },
+   {
+    "dauer": 505.63255405426025,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "HQzyidZuGx2swumtCPhyCpLmeBYmXy88q9VWTTeXpump",
+    "name": "DOOM SCROLLING",
+    "sol": -0.003974274999999947,
+    "spaet": false,
+    "symbol": "$DOOMS",
+    "t": 1797607814.2612388
+   },
+   {
+    "dauer": 56.146310567855835,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7jf1emQjyCUpaGDvHubFfJtMAjHnaz546DHnn91ipump",
+    "name": "Looksmax CATE",
+    "sol": 0.17784442599999992,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797607842.0376477
+   },
+   {
+    "dauer": 85.30281519889832,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "2Q8JAu5vHEMQvBnnAD8F4nahsMrA5mcAiDgrZ4hhpump",
+    "name": "dogbaton",
+    "sol": 0.8200381000000002,
+    "spaet": false,
+    "symbol": "dogbaton",
+    "t": 1797607971.4130843
    }
   ],
   "uebersicht": 1797607684.6754222
