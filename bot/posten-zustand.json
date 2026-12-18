@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6513,
+ "laeufe": 6514,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1002,44 +1002,6 @@
    1797560692.8323884
   ],
   "stunde": [
-   {
-    "mint": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
-    "spaet": true,
-    "t": 1797557156.2118897
-   },
-   {
-    "dauer": 88.32095623016357,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "GKBeDdqesyNbbBjCd3mDT51jTzb7Bp8Ek7Jzi3gipump",
-    "name": "ape",
-    "sol": 0.3625125719999999,
-    "spaet": false,
-    "symbol": "ape",
-    "t": 1797557201.8224823
-   },
-   {
-    "dauer": 128.0554165840149,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5m72UStRzn9QdqATJ1BFtUgnHQPeryGuBPZhqncrpump",
-    "name": "Stupid Hamster",
-    "sol": 0.4523286630000003,
-    "spaet": false,
-    "symbol": "Hamster",
-    "t": 1797557306.6609025
-   },
-   {
-    "dauer": 122.93388485908508,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "991hX9CaFbJukb77xuU43K7bcvtVdoKn94x8jXJdpump",
-    "name": "song coin",
-    "sol": 1.609143911000001,
-    "spaet": false,
-    "symbol": "song",
-    "t": 1797557346.7293026
-   },
    {
     "mint": "9dieQBTavY8uT9UjK6oq8GQxn6TSC4JNejKucJURpvfu",
     "spaet": true,
@@ -1452,6 +1414,50 @@
     "spaet": false,
     "symbol": "PUT DOWN",
     "t": 1797560626.3036222
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3CJmaVYptLXixokB1rGsAhvSqpWfpqoyBa17qanNpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797560797.3383853
+   },
+   {
+    "dauer": 728.1028892993927,
+    "ersteller_verkauft": true,
+    "kaeufer": 73,
+    "mint": "2HketWuKannMc75183wfRAcgL1pVhSJBeD4cvScYjKrx",
+    "name": "TheSimpsons",
+    "sol": 85.00535920300013,
+    "spaet": false,
+    "symbol": "Simpsons",
+    "t": 1797560843.4978638
+   },
+   {
+    "dauer": 7.129211664199829,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "2iX1v7q1bGqEkktePhEdgGKNeU6auKPpu6jxJYYfpump",
+    "name": "ZAZU",
+    "sol": 85.005359179,
+    "spaet": false,
+    "symbol": "ZAZU",
+    "t": 1797560860.8681962
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+    "name": "Santa Claudia",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Santadia",
+    "t": 1797560886.604185
    }
   ],
   "uebersicht": 1797558547.4315825
