@@ -992,42 +992,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6552,
+ "laeufe": 6553,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797568328.666815,
    1797568928.9762263,
-   1797571675.117758
+   1797571675.117758,
+   1797571975.360164
   ],
   "stunde": [
-   {
-    "dauer": 176.35282588005066,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "HU7TqRW3XbDb7KQMw41tyBz6FiphLbzHvXfUNQnnpump",
-    "name": "Skynet",
-    "sol": 0.11449386900000005,
-    "spaet": false,
-    "symbol": "SKYNET",
-    "t": 1797568136.1521444
-   },
-   {
-    "dauer": 276.32966589927673,
-    "ersteller_verkauft": true,
-    "kaeufer": 463,
-    "mint": "2tULPcPxEHVgiBmuGg39XDQ14e8MTQkYUDVRohBvpump",
-    "name": "Capinu",
-    "sol": 85.69205292499959,
-    "spaet": false,
-    "symbol": "Capinu",
-    "t": 1797568223.2702258
-   },
-   {
-    "mint": "44stY2gxmdcNX4US5KDCHiV43FnuvPstq7gJbMQSpump",
-    "spaet": true,
-    "t": 1797568232.7665796
-   },
    {
     "mint": "2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump",
     "spaet": true,
@@ -1205,6 +1178,50 @@
     "mint": "BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump",
     "spaet": true,
     "t": 1797571554.2583694
+   },
+   {
+    "dauer": 206.17509770393372,
+    "ersteller_verkauft": true,
+    "kaeufer": 189,
+    "mint": "C1K2HLcngKFWHvp7FA3nYVyLnUqFNmgejHAmNq23pump",
+    "name": "The Network",
+    "sol": 85.005359826,
+    "spaet": false,
+    "symbol": "NETWORK",
+    "t": 1797571690.8315442
+   },
+   {
+    "dauer": 108.29111242294312,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "2SsX7ieCRFjcMZaNhFhszCwucQzKAkRvLQd57HnFpump",
+    "name": "ANOMALY01",
+    "sol": 85.00535927499996,
+    "spaet": false,
+    "symbol": "ANOMALY01",
+    "t": 1797571840.071768
+   },
+   {
+    "dauer": 0.007368326187133789,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "p5a8xqU8yKDQtvER1PjCxVk9wMzRh7BhvLGmcFXpump",
+    "name": "Even Wilder",
+    "sol": 85.00535905800001,
+    "spaet": false,
+    "symbol": "WILDER",
+    "t": 1797571879.4445808
+   },
+   {
+    "dauer": 211.6749746799469,
+    "ersteller_verkauft": true,
+    "kaeufer": 430,
+    "mint": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
+    "name": "The Network",
+    "sol": 80.52065306299994,
+    "spaet": false,
+    "symbol": "NETWORK",
+    "t": 1797571939.8118012
    }
   ],
   "uebersicht": 1797569875.769817
