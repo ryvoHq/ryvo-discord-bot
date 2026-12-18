@@ -1020,13 +1020,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6655,
+ "laeufe": 6656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797597617.2024093,
    1797597916.8194573,
-   1797598816.944241
+   1797598816.944241,
+   1797600385.792777
   ],
   "stunde": [
    {
@@ -1348,9 +1349,80 @@
     "mint": "G76PasSNqBpPZMarwQrJj4JibK9PyFzrkRPxCuN5pump",
     "spaet": true,
     "t": 1797600007.9858916
+   },
+   {
+    "mint": "DVyuCCBzMpeT6a5kHjs3x5HWjntQcAxUuCfNKT3epump",
+    "spaet": true,
+    "t": 1797600097.6090534
+   },
+   {
+    "dauer": 550.1998023986816,
+    "ersteller_verkauft": true,
+    "kaeufer": 807,
+    "mint": "751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump",
+    "name": "Nietzschean Fox",
+    "sol": 86.00362379899941,
+    "spaet": false,
+    "symbol": "FOX",
+    "t": 1797600136.5836122
+   },
+   {
+    "dauer": 197.47072529792786,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "BaVjPHxkTTmtFPQVeThpRmJdjTe5oJV6vzvysn9MvySY",
+    "name": "compass type",
+    "sol": 0.14357190500000006,
+    "spaet": false,
+    "symbol": "co77",
+    "t": 1797600205.4863756
+   },
+   {
+    "dauer": 223.07499289512634,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8FUFWcSsppYsazncbDawL2chgCd7VmCpBdhVphvoQrmn",
+    "name": "Mighty Mochi",
+    "sol": 0.19969525300000002,
+    "spaet": false,
+    "symbol": "MOCHI",
+    "t": 1797600232.9606721
+   },
+   {
+    "dauer": 105.38624382019043,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "rsjQsFmYivYfgQuB53JxqPYoKUMSd1aZaPUuYHEpump",
+    "name": "PepeVSEveryone",
+    "sol": 0.17315961500000002,
+    "spaet": false,
+    "symbol": "PepeVE",
+    "t": 1797600373.2892377
+   },
+   {
+    "dauer": 295.6359615325928,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "BjeChXgfqFsqYXCSMqdAGbfYAqRfqMoeMvpKjp5Qpump",
+    "name": "PepeVSEveryone",
+    "sol": 0.07792907299999877,
+    "spaet": false,
+    "symbol": "PepeVE",
+    "t": 1797600376.629673
+   },
+   {
+    "dauer": 142.16572093963623,
+    "ersteller_verkauft": true,
+    "kaeufer": 342,
+    "mint": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
+    "name": "くまモン",
+    "sol": 86.09264777199996,
+    "spaet": false,
+    "symbol": "KUMAMON",
+    "t": 1797600380.1274736
    }
   ],
-  "uebersicht": 1797596372.553897
+  "uebersicht": 1797600385.792777
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
