@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6642,
+ "laeufe": 6643,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,22 +1028,6 @@
    1797595172.7225978
   ],
   "stunde": [
-   {
-    "mint": "EYVMVxVQtK28nVWZ1SPgmP8zJerR5g7CEwnTY4Bhpump",
-    "spaet": true,
-    "t": 1797592854.3858643
-   },
-   {
-    "dauer": 1489.6882979869843,
-    "ersteller_verkauft": false,
-    "kaeufer": 85,
-    "mint": "6qG5NnMYnaCCfgpmEGqGSbXtqpinBvkSkPufnfVipump",
-    "name": "X Money",
-    "sol": 85.00535922300001,
-    "spaet": false,
-    "symbol": "X Money",
-    "t": 1797592862.9842944
-   },
    {
     "dauer": 508.9880130290985,
     "ersteller_verkauft": true,
@@ -1261,6 +1245,11 @@
     "spaet": false,
     "symbol": "DOOMSDAY",
     "t": 1797596159.8652706
+   },
+   {
+    "mint": "G5KKjkLiwoH6TLFVfBB45UY6nkqKa6Rv9LmBE7mppump",
+    "spaet": true,
+    "t": 1797596455.657226
    }
   ],
   "uebersicht": 1797596372.553897
