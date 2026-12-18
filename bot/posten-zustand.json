@@ -990,7 +990,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6500,
+ "laeufe": 6501,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,28 +998,6 @@
    1797556707.5352838
   ],
   "stunde": [
-   {
-    "dauer": 145.45679354667664,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4AgTpCPihpBcfUyLSiA6KrCzhf2zPPWUNk5MdRDypump",
-    "name": "CAROLINE",
-    "sol": 0.12369844199999994,
-    "spaet": false,
-    "symbol": "CAROLINE",
-    "t": 1797553457.1121159
-   },
-   {
-    "dauer": 189.55543518066406,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "Avz9n6wtXbvUUmP5VSp54aWYtjmoD6uiCxyEyMcxpump",
-    "name": "diamonds",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "diamonds",
-    "t": 1797553577.2353349
-   },
    {
     "mint": "G8icM1tbX7PBqFJQS1tRQxv7zvCp13dLaq3Dqipfpump",
     "spaet": true,
@@ -1513,6 +1491,44 @@
     "spaet": false,
     "symbol": "HODL",
     "t": 1797557001.302288
+   },
+   {
+    "mint": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
+    "spaet": true,
+    "t": 1797557156.2118897
+   },
+   {
+    "dauer": 88.32095623016357,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "GKBeDdqesyNbbBjCd3mDT51jTzb7Bp8Ek7Jzi3gipump",
+    "name": "ape",
+    "sol": 0.3625125719999999,
+    "spaet": false,
+    "symbol": "ape",
+    "t": 1797557201.8224823
+   },
+   {
+    "dauer": 128.0554165840149,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5m72UStRzn9QdqATJ1BFtUgnHQPeryGuBPZhqncrpump",
+    "name": "Stupid Hamster",
+    "sol": 0.4523286630000003,
+    "spaet": false,
+    "symbol": "Hamster",
+    "t": 1797557306.6609025
+   },
+   {
+    "dauer": 122.93388485908508,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "991hX9CaFbJukb77xuU43K7bcvtVdoKn94x8jXJdpump",
+    "name": "song coin",
+    "sol": 1.609143911000001,
+    "spaet": false,
+    "symbol": "song",
+    "t": 1797557346.7293026
    }
   ],
   "uebersicht": 1797554907.7736309
