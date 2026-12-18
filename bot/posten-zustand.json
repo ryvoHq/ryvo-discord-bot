@@ -1035,7 +1035,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6755,
+ "laeufe": 6756,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1044,17 +1044,6 @@
    1797627591.7505493
   ],
   "stunde": [
-   {
-    "dauer": 138.72507166862488,
-    "ersteller_verkauft": true,
-    "kaeufer": 601,
-    "mint": "DEdyRL7rsykEmn9EJJ6bPukoqYTeRVsdcW8i2Xjvpump",
-    "name": "i identify as a 100k topper⁠",
-    "sol": 84.86952979000009,
-    "spaet": false,
-    "symbol": "100k",
-    "t": 1797624477.951762
-   },
    {
     "dauer": 110.40673637390137,
     "ersteller_verkauft": true,
@@ -1447,6 +1436,22 @@
     "spaet": false,
     "symbol": "$CIPHER",
     "t": 1797627877.1537137
+   },
+   {
+    "mint": "31jQSb2JVKRYt3S5pAcmE3NBu8srKkSuN3ansTz5pump",
+    "spaet": true,
+    "t": 1797627935.7382326
+   },
+   {
+    "dauer": 97.64582371711731,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "68JxXHPQs9xbfdYmgePWMQo2yNqukBsgjnV9zasppump",
+    "name": "GAY token",
+    "sol": 2.5552531329999995,
+    "spaet": false,
+    "symbol": "Truth",
+    "t": 1797628064.4036202
    }
   ],
   "uebersicht": 1797626649.806954
