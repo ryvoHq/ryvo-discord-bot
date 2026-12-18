@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6686,
+ "laeufe": 6687,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1036,44 +1036,6 @@
    1797608283.6086833
   ],
   "stunde": [
-   {
-    "dauer": 220.1370987892151,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "FUBtSNN7KCGk43DfrbokK2bsvCmGZgKx11S83U6fpump",
-    "name": "CLUCKZ",
-    "sol": 0.6923147250000011,
-    "spaet": false,
-    "symbol": "CLUCKZ",
-    "t": 1797605187.1599264
-   },
-   {
-    "mint": "HvtvMQqvBQhH1puo3JGdFZ2UNNePgYWvgyCVCJ2ipump",
-    "spaet": true,
-    "t": 1797605243.2677424
-   },
-   {
-    "dauer": 732.7209560871124,
-    "ersteller_verkauft": true,
-    "kaeufer": 57,
-    "mint": "BjubuZLMVpY1bta667XDitmmvSZ4WdxV2RksVAycwtEk",
-    "name": "Fomofamily | Official Team",
-    "sol": 84.75209416800001,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1797605269.3742437
-   },
-   {
-    "dauer": 282.13952708244324,
-    "ersteller_verkauft": true,
-    "kaeufer": 535,
-    "mint": "3vv3QSZqyHqc4BexMPxpw3fmwTJpqmf11SNP1CHqoHpp",
-    "name": "Living Solana",
-    "sol": 81.13916864199959,
-    "spaet": false,
-    "symbol": "Solana",
-    "t": 1797605358.171655
-   },
    {
     "mint": "GoxvEadPihQCMsiPL9rBzu3L22Zmifgd6vdeqBrQpump",
     "spaet": true,
@@ -1351,6 +1313,17 @@
     "spaet": false,
     "symbol": "Robinhood",
     "t": 1797608541.684341
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "qf6h5QhieVNZAKkNU8tTJcg7ySwrNi1x7Np3fMEpump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797608906.9370525
    }
   ],
   "uebersicht": 1797607684.6754222
