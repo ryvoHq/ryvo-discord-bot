@@ -1035,47 +1035,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6766,
+ "laeufe": 6767,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797627591.7505493,
    1797628492.4270275,
-   1797629991.7912362
+   1797629991.7912362,
+   1797631235.9445505
   ],
   "stunde": [
-   {
-    "dauer": 225.9930100440979,
-    "ersteller_verkauft": true,
-    "kaeufer": 394,
-    "mint": "53JTvWGuvSXA3n2JzVnWvb3GYEYaQwKEQ5k6QPVKpump",
-    "name": "Hugging Face⁠",
-    "sol": 89.80409556600004,
-    "spaet": false,
-    "symbol": "🤗",
-    "t": 1797627362.9991481
-   },
-   {
-    "dauer": 191.6676745414734,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "4SLgvddg5d2jgMnHzqCySQLsqAAkQVFBrciqF5g7DNkT",
-    "name": "Lmao HELMET Fox",
-    "sol": -1.2360803140000005,
-    "spaet": false,
-    "symbol": "LHF",
-    "t": 1797627430.8142235
-   },
-   {
-    "mint": "Dq7Euj5UnCb3eeWecAo6KcXQ9rFyY9d6fLvzK7fKpump",
-    "spaet": true,
-    "t": 1797627446.1173108
-   },
-   {
-    "mint": "3pTVNhGbkRbqXX7J5KsGEymTf11rSrFsSeRtgemVpump",
-    "spaet": true,
-    "t": 1797627515.1928306
-   },
    {
     "dauer": 58.845616579055786,
     "ersteller_verkauft": false,
@@ -1318,6 +1286,39 @@
     "spaet": false,
     "symbol": "PRAY",
     "t": 1797630789.2270646
+   },
+   {
+    "dauer": 158.4321060180664,
+    "ersteller_verkauft": true,
+    "kaeufer": 405,
+    "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+    "name": "Tesla Bullish",
+    "sol": 85.44222568699996,
+    "spaet": false,
+    "symbol": "Tesla",
+    "t": 1797630957.721717
+   },
+   {
+    "dauer": 345.57388830184937,
+    "ersteller_verkauft": false,
+    "kaeufer": 521,
+    "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
+    "name": "Slop Factory",
+    "sol": 84.60247039099978,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1797631070.7828176
+   },
+   {
+    "dauer": 95.07979106903076,
+    "ersteller_verkauft": true,
+    "kaeufer": 47,
+    "mint": "253Aev17DwLq4FrYv1necJtN7PUZy58kcuNp97H9vq2j",
+    "name": "Google | Official Team",
+    "sol": 85.00535914399998,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1797631144.4366493
    }
   ],
   "uebersicht": 1797630937.266457
@@ -1382,7 +1383,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-17",
+ "swing_tag": "2026-12-18",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-18"
