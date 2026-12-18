@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6640,
+ "laeufe": 6641,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,11 +1028,6 @@
    1797595172.7225978
   ],
   "stunde": [
-   {
-    "mint": "5Cb4tpQevbxRP58UUTwmhdFvNWf8G4kNVxsc59fZpump",
-    "spaet": true,
-    "t": 1797592578.2433598
-   },
    {
     "mint": "EYVMVxVQtK28nVWZ1SPgmP8zJerR5g7CEwnTY4Bhpump",
     "spaet": true,
@@ -1255,9 +1250,20 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797596030.3166265
+   },
+   {
+    "dauer": 38.167946338653564,
+    "ersteller_verkauft": false,
+    "kaeufer": 76,
+    "mint": "DtgzSkewDjYFnysgzSfMfoaAskYp7CbDGczLhZwNpump",
+    "name": "Marvel Avengers: Doomsday",
+    "sol": 85.00535919100005,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797596159.8652706
    }
   ],
-  "uebersicht": 1797592732.7388315
+  "uebersicht": 1797596372.553897
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
