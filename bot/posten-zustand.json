@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6529,
+ "laeufe": 6530,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,17 +1000,6 @@
    1797563479.4920053
   ],
   "stunde": [
-   {
-    "dauer": 109.38461232185364,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "2ZeUvZmoja9MCZd3XmQSDJ6gA1641qfyZbDPzUjDpump",
-    "name": "Brok",
-    "sol": 85.03687169700002,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797561795.6011431
-   },
    {
     "dauer": 1055.92800283432,
     "ersteller_verkauft": false,
@@ -1266,6 +1255,33 @@
     "spaet": false,
     "symbol": "PIXELMUS",
     "t": 1797565222.5535495
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8wNjGm3DSrR4ybYbVyNE4cYMUmQwugBdmjG7a9Uapump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797565288.193253
+   },
+   {
+    "dauer": 70.48631191253662,
+    "ersteller_verkauft": true,
+    "kaeufer": 81,
+    "mint": "Fba2K2HMMjQRb3Pt9DwtLNdrMiua1oX3CXR722Xjpump",
+    "name": "Marvel Avengers: Doomsday",
+    "sol": 85.00535924699994,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797565376.009631
+   },
+   {
+    "mint": "8EUm4fBSfqLkEvYC1cMtqUe5jRNiCSJWzcyMwVMjpump",
+    "spaet": true,
+    "t": 1797565459.3610961
    }
   ],
   "uebersicht": 1797562192.7431023
