@@ -1020,44 +1020,11 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6623,
+ "laeufe": 6624,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 351.0311052799225,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5GrRjTGtqTXQTGHQXSYr5Q5szwDgqNi3QJHaduPqSgu6",
-    "name": "Singing",
-    "sol": 0.04465832300000001,
-    "spaet": false,
-    "symbol": "SINGING",
-    "t": 1797587719.5768023
-   },
-   {
-    "dauer": 69.09684467315674,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "FFmnEJFtHwUUm3Fyt98NfYgzKVkcSRHbHtF2X3QApump",
-    "name": "The Goat Rimuru Tempest",
-    "sol": 1.7400591189999994,
-    "spaet": false,
-    "symbol": "Goat",
-    "t": 1797587759.5125945
-   },
-   {
-    "dauer": 95.33458590507507,
-    "ersteller_verkauft": false,
-    "kaeufer": 149,
-    "mint": "E4XEKuwZcsvHoTVfvLG9vatmkcUVYnjQZ1xiWrZApump",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535930100006,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797587833.421426
-   },
    {
     "dauer": 71.23975896835327,
     "ersteller_verkauft": true,
@@ -1283,6 +1250,44 @@
     "mint": "9Sv5UsWQXKzTB659vjBw9G2aHmDwMJxbzv7aFZDHCcoW",
     "spaet": true,
     "t": 1797591076.6485662
+   },
+   {
+    "dauer": 75.26108503341675,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "5sewKW9wozGbsyEDSRRKD34mzojF8VBLHqQsFYWrSAWF",
+    "name": "Degen Skateboard",
+    "sol": 0.07116104900000002,
+    "spaet": false,
+    "symbol": "DGNSKT",
+    "t": 1797591239.5964699
+   },
+   {
+    "dauer": 211.03376245498657,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "CWHFnUbudMjJ8ywVrrxPWmUcsLczrrZHxj3tRb4BPyx3",
+    "name": "MEH",
+    "sol": 0.1343043449999999,
+    "spaet": false,
+    "symbol": "MH",
+    "t": 1797591272.5135157
+   },
+   {
+    "mint": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
+    "spaet": true,
+    "t": 1797591478.2093105
+   },
+   {
+    "dauer": 17.584126472473145,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BQd8uBwXa4xPZDCWgfuKc7YNsCV64PofuJp232WZpump",
+    "name": "PeerSwap",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEERSWAP",
+    "t": 1797591497.2886846
    }
   ],
   "uebersicht": 1797589061.215424
