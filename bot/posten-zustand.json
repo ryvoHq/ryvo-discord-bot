@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6546,
+ "laeufe": 6547,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,16 +1000,6 @@
    1797568928.9762263
   ],
   "stunde": [
-   {
-    "mint": "HYHDWPf7tydNRBsEzS1uf9Ws559zFopoFmJiHUzSpump",
-    "spaet": true,
-    "t": 1797566437.1674087
-   },
-   {
-    "mint": "GvD8fKFqZGa1XiZPikMJLKRa83kQ2T3pMyyJYh2Npump",
-    "spaet": true,
-    "t": 1797566464.7605138
-   },
    {
     "dauer": 689.2122282981873,
     "ersteller_verkauft": true,
@@ -1193,6 +1183,28 @@
     "mint": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
     "spaet": true,
     "t": 1797569716.8654466
+   },
+   {
+    "dauer": 275.7223656177521,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "876HMMhN5aTsTnBnnL5iSYoBz2GBDX2orNEcNDM1pump",
+    "name": "Megan Fox",
+    "sol": 0.16642952099999891,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1797569923.8502052
+   },
+   {
+    "dauer": 87.40726780891418,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "BggiWPg8gmKc5aSX113eDGmWDV2k9aF1CdbHUWDFrkJW",
+    "name": "Vexux QPEEPEE",
+    "sol": 0.19695222399999981,
+    "spaet": false,
+    "symbol": "VXXQPP",
+    "t": 1797570164.4552515
    }
   ],
   "uebersicht": 1797569875.769817
@@ -1260,5 +1272,5 @@
  "swing_tag": "2026-12-17",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-17"
+ "thread_tag": "2026-12-18"
 }
