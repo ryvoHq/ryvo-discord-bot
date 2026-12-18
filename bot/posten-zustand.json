@@ -1027,34 +1027,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6681,
+ "laeufe": 6682,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797605533.5551414
+   1797605533.5551414,
+   1797607684.6754222
   ],
   "stunde": [
-   {
-    "dauer": 55.847532987594604,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
-    "name": "Lip Reader",
-    "sol": 85.00535908300002,
-    "spaet": false,
-    "symbol": "LIPREADER",
-    "t": 1797604024.0344527
-   },
-   {
-    "mint": "8bQ7KEn57YakeQbqU1R3BELCi2W7NcLoUQpgc6aopump",
-    "spaet": true,
-    "t": 1797604032.1385574
-   },
-   {
-    "mint": "GzeY3CWQnzgcQDBJzkFWTpRUNyvVfJQXDobAmoSupump",
-    "spaet": true,
-    "t": 1797604077.481543
-   },
    {
     "mint": "9vxUqJuo1WDBds8wJRtgRwdL1emJPjSPm6JgV7aFpump",
     "spaet": true,
@@ -1261,9 +1241,52 @@
     "spaet": false,
     "symbol": "NULLA",
     "t": 1797607217.6217773
+   },
+   {
+    "dauer": 570.010532617569,
+    "ersteller_verkauft": false,
+    "kaeufer": 402,
+    "mint": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
+    "name": "Multipool",
+    "sol": 74.99076523099997,
+    "spaet": false,
+    "symbol": "MULTIPOOL",
+    "t": 1797607501.2024958
+   },
+   {
+    "dauer": 196.7356607913971,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9UCQCm4GnGqk2BnufAb8vDgMjA5fsVgkFRPmyquXRYG5",
+    "name": "phew jukebox",
+    "sol": 0.043675953999999996,
+    "spaet": false,
+    "symbol": "phwjkb",
+    "t": 1797607520.1385117
+   },
+   {
+    "mint": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+    "spaet": true,
+    "t": 1797607583.262496
+   },
+   {
+    "mint": "3fwdhegSM78UQpXyPMZVv61SQNm3FtmUbopJZCCbpump",
+    "spaet": true,
+    "t": 1797607609.9572709
+   },
+   {
+    "dauer": 46.80773591995239,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "6fwMAjCXHeJh4oXsSWp6NXxdrSckAMoVEix2tnW7VgR",
+    "name": "Lucky Fox",
+    "sol": 2.1810976399999995,
+    "spaet": false,
+    "symbol": "FOX",
+    "t": 1797607661.145291
    }
   ],
-  "uebersicht": 1797604033.253141
+  "uebersicht": 1797607684.6754222
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
