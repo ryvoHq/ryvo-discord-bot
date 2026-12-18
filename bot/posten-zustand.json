@@ -1043,41 +1043,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6791,
+ "laeufe": 6792,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797634580.7755425,
    1797637037.9820738
   ],
   "stunde": [
-   {
-    "dauer": 57.73051929473877,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "DG7GdVTZsN2no8Hv2Tqh75wz7p2qunBu2kyzD6YP9MxP",
-    "name": "Galaxy Scamcoin",
-    "sol": 0.10659196699999997,
-    "spaet": false,
-    "symbol": "GALA57",
-    "t": 1797634472.603426
-   },
-   {
-    "mint": "8gwyy75ZD4b3AqK1YDDDfBXMb2eMLGSnjzTx6Q4upump",
-    "spaet": true,
-    "t": 1797634502.432941
-   },
-   {
-    "dauer": 157.25202322006226,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "GUMEz7J6HZJTfaptYdWbp2V8UEjMEzE6QPrPShErpump",
-    "name": "suck my Sol",
-    "sol": 0.17942291100000024,
-    "spaet": false,
-    "symbol": "sms",
-    "t": 1797634609.882942
-   },
    {
     "dauer": 147.27342104911804,
     "ersteller_verkauft": true,
@@ -1456,9 +1428,25 @@
     "mint": "BoS4AxYbMdLy6bRxezUnYJX7QDADwVrRFGc7Tixcpump",
     "spaet": true,
     "t": 1797637870.606179
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4aYNMd7PJXLozgjjGNWvkovSUptqh4kEQ4GEkvycpump",
+    "name": "Solana Angels",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ANGELS",
+    "t": 1797637987.4187603
+   },
+   {
+    "mint": "6do8JgbyKHiVa9zMz8TPbuRta3piyf2cr2diFE89pump",
+    "spaet": true,
+    "t": 1797638091.2076304
    }
   ],
-  "uebersicht": 1797634580.7755425
+  "uebersicht": 1797638237.9692044
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
