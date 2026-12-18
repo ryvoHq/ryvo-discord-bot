@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6510,
+ "laeufe": 6511,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1002,44 +1002,6 @@
    1797558847.4260654
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "C9ZMBWjJorSNimHcqN56zjCBw2Gx3y8gFooXkZ1rpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797556199.319992
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
-    "name": "Chaddy Christmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CHADMAS",
-    "t": 1797556209.5958312
-   },
-   {
-    "mint": "HWy9tX8cC9C14mMgFM9QJYXeJWbVBx5To9jiXqiNpump",
-    "spaet": true,
-    "t": 1797556286.5305188
-   },
-   {
-    "dauer": 7.803902626037598,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "33ChHeonJBFBYSL18tqi8AaSHXBdMsjMpjMF9GPekjcX",
-    "name": "Cat of Elon",
-    "sol": 0.129877544,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1797556308.5485168
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1494,6 +1456,33 @@
     "spaet": false,
     "symbol": "a/aut",
     "t": 1797559624.3753014
+   },
+   {
+    "mint": "2svgF7Z53mspQGF4sroA3bSG7EXg3DLBupMdKsR3pump",
+    "spaet": true,
+    "t": 1797559985.0615907
+   },
+   {
+    "dauer": 209.56112098693848,
+    "ersteller_verkauft": true,
+    "kaeufer": 70,
+    "mint": "3iHUkTr3kAtjgtHhaS3LWPDG2NgjFdksvKRHDR5Tpump",
+    "name": "X Money",
+    "sol": 85.00535923399997,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797560045.2050245
+   },
+   {
+    "dauer": 105.5661392211914,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "571k2gpBT397bfETWr7p4jXieAf8ygmuzn3S6ZwApump",
+    "name": "Anthropic | Official Team",
+    "sol": 45.67459823000002,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797560057.7314694
    }
   ],
   "uebersicht": 1797558547.4315825
