@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6669,
+ "laeufe": 6670,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1035,28 +1035,6 @@
    1797603734.1169603
   ],
   "stunde": [
-   {
-    "dauer": 97.36008739471436,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "HZ6z6HJMiwankkCiUkWvZspXCnJY2PWeMvSbZ2xfpump",
-    "name": "Banks",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Banks",
-    "t": 1797600691.8448858
-   },
-   {
-    "dauer": 104.46977090835571,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "5re83BBuZpgYPhmz3GZ4ciWHfEt5gatxJXY7C8Crpump",
-    "name": "EVILcoin",
-    "sol": 0.4545931080000005,
-    "spaet": false,
-    "symbol": "EVIL",
-    "t": 1797600710.379114
-   },
    {
     "dauer": 191.30129170417786,
     "ersteller_verkauft": true,
@@ -1415,6 +1393,27 @@
     "mint": "8bQ7KEn57YakeQbqU1R3BELCi2W7NcLoUQpgc6aopump",
     "spaet": true,
     "t": 1797604032.1385574
+   },
+   {
+    "mint": "GzeY3CWQnzgcQDBJzkFWTpRUNyvVfJQXDobAmoSupump",
+    "spaet": true,
+    "t": 1797604077.481543
+   },
+   {
+    "mint": "9vxUqJuo1WDBds8wJRtgRwdL1emJPjSPm6JgV7aFpump",
+    "spaet": true,
+    "t": 1797604143.8523352
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2diUFer1p7XL3cTNsjtD4Cg7Awn7vMWpzTTF2TFppump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1797604267.9939754
    }
   ],
   "uebersicht": 1797604033.253141
