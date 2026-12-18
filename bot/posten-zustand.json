@@ -1020,25 +1020,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6582,
+ "laeufe": 6583,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797578059.4009688,
-   1797579601.7451463
+   1797579601.7451463,
+   1797580201.824452
   ],
   "stunde": [
-   {
-    "dauer": 107.63149642944336,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "8a6nAqneUrT8jzbUbTN85sBo7eQnzNZnj4YU1cHtpump",
-    "name": "LMAO",
-    "sol": 0.2760801850000001,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797576357.1181784
-   },
    {
     "dauer": 1025.3843965530396,
     "ersteller_verkauft": true,
@@ -1282,6 +1272,39 @@
     "spaet": false,
     "symbol": "MOOSE",
     "t": 1797579793.4731135
+   },
+   {
+    "dauer": 76.56941556930542,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "zRV3WmUJFmJJHsndGfPvxuHY4mfUS7GM12mFCNipump",
+    "name": "Two Sakuras",
+    "sol": 85.00535909700005,
+    "spaet": false,
+    "symbol": "2SAKURAS",
+    "t": 1797579903.3557427
+   },
+   {
+    "dauer": 1387.1252222061157,
+    "ersteller_verkauft": true,
+    "kaeufer": 615,
+    "mint": "GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs",
+    "name": "PeerSwap",
+    "sol": 73.83238860099974,
+    "spaet": false,
+    "symbol": "PEERSWAP",
+    "t": 1797579949.1632519
+   },
+   {
+    "dauer": 220.91769433021545,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump",
+    "name": "Screaming Vandal",
+    "sol": 1.3615429570000002,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1797580039.6936057
    }
   ],
   "uebersicht": 1797577158.6477501
