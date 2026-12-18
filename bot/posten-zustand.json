@@ -1020,46 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6614,
+ "laeufe": 6615,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797586912.4464905
   ],
   "stunde": [
-   {
-    "dauer": 66.79809093475342,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "BQMETKJuCqR4dcHxUCDZn7boRD4rHdQmeUA5EwNMpump",
-    "name": "Sakura Fren",
-    "sol": 85.00535909699997,
-    "spaet": false,
-    "symbol": "Ino",
-    "t": 1797585247.8140452
-   },
-   {
-    "dauer": 252.84843826293945,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "6Tn5opKuVqj5kQf9qN756jhX81QZ9ZznC6NqT7DJpump",
-    "name": "CANCER SUCKS",
-    "sol": 0.0471812719999998,
-    "spaet": false,
-    "symbol": "Rosie",
-    "t": 1797585323.568045
-   },
-   {
-    "dauer": 88.22960662841797,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "AwxePzmYcrDeK7fDPiV6wnuwagKJYP1hzXYp3x5bpump",
-    "name": "CASHKITTY",
-    "sol": 0.9066293349999995,
-    "spaet": false,
-    "symbol": "$MEOW$",
-    "t": 1797585433.3788536
-   },
    {
     "dauer": 57.9992892742157,
     "ersteller_verkauft": true,
@@ -1332,9 +1299,19 @@
     "spaet": false,
     "symbol": "ASTRA 6.3",
     "t": 1797588564.6584022
+   },
+   {
+    "mint": "2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump",
+    "spaet": true,
+    "t": 1797588829.4164176
+   },
+   {
+    "mint": "BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump",
+    "spaet": true,
+    "t": 1797589000.0818756
    }
   ],
-  "uebersicht": 1797585412.383212
+  "uebersicht": 1797589061.215424
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
