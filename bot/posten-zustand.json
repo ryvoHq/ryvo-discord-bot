@@ -1035,7 +1035,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6752,
+ "laeufe": 6753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1044,22 +1044,6 @@
    1797626649.806954
   ],
   "stunde": [
-   {
-    "dauer": 120.33178472518921,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "D5NbHDdzFrxM72aJGkmBjLuvE6MjQ1qpTEbBeYnvpump",
-    "name": "Christmas Week",
-    "sol": 86.98339554400002,
-    "spaet": false,
-    "symbol": "Christmas",
-    "t": 1797623494.885002
-   },
-   {
-    "mint": "FmLAMcYhN1Bgshs2K7iafsj4Tpat1mqt5HNyVH5dpump",
-    "spaet": true,
-    "t": 1797623616.9782653
-   },
    {
     "dauer": 2644.878105401993,
     "ersteller_verkauft": false,
@@ -1411,6 +1395,58 @@
     "mint": "C1MhdbNsMVfKCRXVmr2f7LnziFsBA4sQqXsd447ppump",
     "spaet": true,
     "t": 1797626814.16889
+   },
+   {
+    "mint": "GH96eph6hbpA5QZFkNzKUk3cmUgcSLtSa77cZXrUpump",
+    "spaet": true,
+    "t": 1797626998.843616
+   },
+   {
+    "mint": "7pTovQLePUR1tUrnBjRNtkXKZGpnoTn6UEF1dh2Dpump",
+    "spaet": true,
+    "t": 1797627076.822491
+   },
+   {
+    "mint": "Hj8yT1UnjKXkkSG19yqoRFtgW7XDGw1H5pgeVV1Npump",
+    "spaet": true,
+    "t": 1797627088.2094586
+   },
+   {
+    "mint": "GQrYQYf619ANMBBviYGZWkQFLZgJWhKGQtko4Djpump",
+    "spaet": true,
+    "t": 1797627096.288102
+   },
+   {
+    "mint": "GVCce9DsXGUpunmAy9EH7MvLdY9tNAkbrj3ihFw4pump",
+    "spaet": true,
+    "t": 1797627121.1797109
+   },
+   {
+    "mint": "84YPVYZNgKvp5cKTLZK2nZPoptGQXQuvKkdqzXnHpump",
+    "spaet": true,
+    "t": 1797627138.28731
+   },
+   {
+    "dauer": 33.336578130722046,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "EuexfF2nGuACmkCZCC7NjCosU9mhd95bsEqfhEoWpump",
+    "name": "サンタクロム",
+    "sol": 77.10412455299999,
+    "spaet": false,
+    "symbol": "Kuromu",
+    "t": 1797627168.0071044
+   },
+   {
+    "dauer": 0.20151925086975098,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+    "name": "infinite swarm",
+    "sol": 85.005359067,
+    "spaet": false,
+    "symbol": "iSWARM",
+    "t": 1797627280.1454873
    }
   ],
   "uebersicht": 1797626649.806954
