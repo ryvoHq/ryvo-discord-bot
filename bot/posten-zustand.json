@@ -992,33 +992,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6539,
+ "laeufe": 6540,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797568328.666815
+  ],
   "stunde": [
-   {
-    "dauer": 190.6641001701355,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "2vekmasFnRSLcVLz66Dn2V3kagrUAgpcvsTAciE51dPf",
-    "name": "CODEDIA",
-    "sol": 0.5255649930000004,
-    "spaet": false,
-    "symbol": "$CODEDIA",
-    "t": 1797564478.6543145
-   },
-   {
-    "dauer": 129.8599750995636,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "E1UbgcYXwMNPNpzCXrCj8E9bMxRkoBXzNqM6s9gZpump",
-    "name": "DICE",
-    "sol": 0.08428601200000002,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1797564584.6364222
-   },
    {
     "dauer": 41.00305914878845,
     "ersteller_verkauft": false,
@@ -1247,6 +1227,33 @@
     "spaet": false,
     "symbol": "NOF",
     "t": 1797567860.4252088
+   },
+   {
+    "dauer": 176.35282588005066,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "HU7TqRW3XbDb7KQMw41tyBz6FiphLbzHvXfUNQnnpump",
+    "name": "Skynet",
+    "sol": 0.11449386900000005,
+    "spaet": false,
+    "symbol": "SKYNET",
+    "t": 1797568136.1521444
+   },
+   {
+    "dauer": 276.32966589927673,
+    "ersteller_verkauft": true,
+    "kaeufer": 463,
+    "mint": "2tULPcPxEHVgiBmuGg39XDQ14e8MTQkYUDVRohBvpump",
+    "name": "Capinu",
+    "sol": 85.69205292499959,
+    "spaet": false,
+    "symbol": "Capinu",
+    "t": 1797568223.2702258
+   },
+   {
+    "mint": "44stY2gxmdcNX4US5KDCHiV43FnuvPstq7gJbMQSpump",
+    "spaet": true,
+    "t": 1797568232.7665796
    }
   ],
   "uebersicht": 1797565879.8412144
