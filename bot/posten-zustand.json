@@ -1020,11 +1020,12 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6629,
+ "laeufe": 6630,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797592131.9622364
+   1797592131.9622364,
+   1797593331.850619
   ],
   "stunde": [
    {
@@ -1300,6 +1301,39 @@
     "spaet": false,
     "symbol": "X Money",
     "t": 1797592862.9842944
+   },
+   {
+    "dauer": 508.9880130290985,
+    "ersteller_verkauft": true,
+    "kaeufer": 67,
+    "mint": "DyoerU8pwVkhsijxLdBBdYiis9ypxqd9FDLY5ZUSrKv8",
+    "name": "Tesla Super Intelligence",
+    "sol": 85.00535917799999,
+    "spaet": false,
+    "symbol": "TESLA SI",
+    "t": 1797593174.7963595
+   },
+   {
+    "dauer": 478.96154379844666,
+    "ersteller_verkauft": true,
+    "kaeufer": 627,
+    "mint": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+    "name": "RoboClaw",
+    "sol": 85.00536137199983,
+    "spaet": false,
+    "symbol": "RoboClaw",
+    "t": 1797593191.7595732
+   },
+   {
+    "dauer": 132.07782673835754,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "3QTHdjpfvH4PPhmPNUNFixgSAQUJRkx42M4zcHdHEnfG",
+    "name": "zimuus",
+    "sol": 0.10170912100000004,
+    "spaet": false,
+    "symbol": "zimuus",
+    "t": 1797593325.7145753
    }
   ],
   "uebersicht": 1797592732.7388315
