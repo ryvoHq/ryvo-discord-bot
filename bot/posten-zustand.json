@@ -1027,57 +1027,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6671,
+ "laeufe": 6672,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797601285.9885292,
    1797603734.1169603
   ],
   "stunde": [
-   {
-    "dauer": 1019.513504743576,
-    "ersteller_verkauft": false,
-    "kaeufer": 463,
-    "mint": "A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump",
-    "name": "Relay",
-    "sol": 85.17286554299984,
-    "spaet": false,
-    "symbol": "RELAY",
-    "t": 1797601053.3278854
-   },
-   {
-    "mint": "V6E2iKxM4bWaUkMEdeD9jee5sPoa43TACBHc1oFpump",
-    "spaet": true,
-    "t": 1797601068.251219
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "J6zJvGw1qsCJY3pduLZ7JeZhGqdP26TaFRNsd2b7pump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797601146.371255
-   },
-   {
-    "mint": "DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump",
-    "spaet": true,
-    "t": 1797601216.3256614
-   },
-   {
-    "dauer": 300.8139913082123,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "7fjTCW1MPoKBJTEvBPGuQtEaNuUeCtMM6NkSpbpapump",
-    "name": "Illumanati Club",
-    "sol": 0.09492028199999976,
-    "spaet": false,
-    "symbol": "👁️",
-    "t": 1797601262.0577626
-   },
    {
     "dauer": 176.76692295074463,
     "ersteller_verkauft": false,
@@ -1381,6 +1337,17 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1797604534.5082388
+   },
+   {
+    "dauer": 987.795836687088,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "2p8swMErVmXgYVoUaMBuXXnWGWxL6TrrLxP5xNEapump",
+    "name": "Moonmas",
+    "sol": 85.005359148,
+    "spaet": false,
+    "symbol": "MOONMAS",
+    "t": 1797604900.9436707
    }
   ],
   "uebersicht": 1797604033.253141
