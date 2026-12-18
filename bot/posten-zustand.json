@@ -992,27 +992,11 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6538,
+ "laeufe": 6539,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797564252.3813808
-   },
-   {
-    "mint": "2AbnFrxxZE7T78s9zSV5zdcxLBogLgTmYFWujyQkpump",
-    "spaet": true,
-    "t": 1797564254.6460834
-   },
    {
     "dauer": 190.6641001701355,
     "ersteller_verkauft": true,
@@ -1230,6 +1214,39 @@
     "spaet": false,
     "symbol": "HYPERDOO",
     "t": 1797567403.9001877
+   },
+   {
+    "dauer": 211.49831914901733,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "HxmPCHm5AtB6kDzT6YGG6JWC5qn34Ns9F6KHuzrqpump",
+    "name": "Coinmas",
+    "sol": 0.947824799,
+    "spaet": false,
+    "symbol": "Coinmas",
+    "t": 1797567810.4367542
+   },
+   {
+    "dauer": 43.08767580986023,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "6Vz1WdjGQYmijPdzMTXD6eoWkf15Jam1KNtEaS47pump",
+    "name": "OTTERPRENEUR",
+    "sol": 1.3398861410000003,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797567836.170661
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dV8SFYqfJ3U9wkWcM31P1WptoypThKD47M7sofmpump",
+    "name": "NOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797567860.4252088
    }
   ],
   "uebersicht": 1797565879.8412144
