@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6556,
+ "laeufe": 6557,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,16 +1000,6 @@
    1797571975.360164
   ],
   "stunde": [
-   {
-    "mint": "C2EGit6W332uF4XLBeVeqqKSeEQx3Hx7Ph7NtWgdpump",
-    "spaet": true,
-    "t": 1797569150.1670792
-   },
-   {
-    "mint": "7HKqrbB4iSDR1tNfwikdJkKcMhXMMsiJkRrFFN7spump",
-    "spaet": true,
-    "t": 1797569261.3606381
-   },
    {
     "mint": "GfkjaiU71LcPFVBdszwiYxioeK4ZwTzNTKBJ52ZJpump",
     "spaet": true,
@@ -1275,6 +1265,39 @@
     "spaet": false,
     "symbol": "FLUFFY",
     "t": 1797572595.3097844
+   },
+   {
+    "dauer": 108.64723110198975,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
+    "name": "Effective Optimism",
+    "sol": 85.00535910100002,
+    "spaet": false,
+    "symbol": "e/opt",
+    "t": 1797572731.6514688
+   },
+   {
+    "dauer": 89.54731774330139,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2Xynyvnd1fW8MwnDNJySadReCCRL5HDxnX4FEtx3pump",
+    "name": "Looksmax CATE",
+    "sol": 2.378210979,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797572746.329415
+   },
+   {
+    "dauer": 90.05918145179749,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "GJ2nLHgzFhykA3yd1pZAzgbkg6wSnWYPgf2ohJphoKCX",
+    "name": "Skycraft",
+    "sol": 0.5167649479999996,
+    "spaet": false,
+    "symbol": "SKYCRAFT",
+    "t": 1797572751.2564533
    }
   ],
   "uebersicht": 1797569875.769817
