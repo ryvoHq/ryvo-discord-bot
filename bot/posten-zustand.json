@@ -1027,59 +1027,16 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6694,
+ "laeufe": 6695,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797607684.6754222,
    1797608283.6086833,
    1797609869.762052,
-   1797611066.0728452
+   1797611066.0728452,
+   1797611366.0978155
   ],
   "stunde": [
-   {
-    "dauer": 570.010532617569,
-    "ersteller_verkauft": false,
-    "kaeufer": 402,
-    "mint": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
-    "name": "Multipool",
-    "sol": 74.99076523099997,
-    "spaet": false,
-    "symbol": "MULTIPOOL",
-    "t": 1797607501.2024958
-   },
-   {
-    "dauer": 196.7356607913971,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "9UCQCm4GnGqk2BnufAb8vDgMjA5fsVgkFRPmyquXRYG5",
-    "name": "phew jukebox",
-    "sol": 0.043675953999999996,
-    "spaet": false,
-    "symbol": "phwjkb",
-    "t": 1797607520.1385117
-   },
-   {
-    "mint": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
-    "spaet": true,
-    "t": 1797607583.262496
-   },
-   {
-    "mint": "3fwdhegSM78UQpXyPMZVv61SQNm3FtmUbopJZCCbpump",
-    "spaet": true,
-    "t": 1797607609.9572709
-   },
-   {
-    "dauer": 46.80773591995239,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "6fwMAjCXHeJh4oXsSWp6NXxdrSckAMoVEix2tnW7VgR",
-    "name": "Lucky Fox",
-    "sol": 2.1810976399999995,
-    "spaet": false,
-    "symbol": "FOX",
-    "t": 1797607661.145291
-   },
    {
     "dauer": 505.63255405426025,
     "ersteller_verkauft": false,
@@ -1339,9 +1296,36 @@
     "spaet": false,
     "symbol": "bob",
     "t": 1797611044.7944858
+   },
+   {
+    "mint": "8xpNFBmg8KCquTtbom2XzU6nVnxn9miXckKNfRPtpump",
+    "spaet": true,
+    "t": 1797611231.8534741
+   },
+   {
+    "dauer": 273.8094093799591,
+    "ersteller_verkauft": true,
+    "kaeufer": 621,
+    "mint": "GBybfVybc9pZi1wNzx4qnvcttMt2ZBLS5VriwZVXpump",
+    "name": "same vibes",
+    "sol": 84.416258143,
+    "spaet": false,
+    "symbol": "vibes",
+    "t": 1797611277.984662
+   },
+   {
+    "dauer": 38.68874549865723,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "9LgCj54SfQk7v7e1GxG7weQ316GwuehVVGF6G4bpump",
+    "name": "The Toad Cat",
+    "sol": 1.4393600849999995,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1797611359.9156497
    }
   ],
-  "uebersicht": 1797607684.6754222
+  "uebersicht": 1797611366.0978155
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
