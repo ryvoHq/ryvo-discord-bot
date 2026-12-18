@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6603,
+ "laeufe": 6604,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,17 +1028,6 @@
    1797583849.5614674
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump",
-    "name": "Effective Optimism",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "e/opt",
-    "t": 1797582202.5520563
-   },
    {
     "mint": "GAYKy9f75kod3poPuEf895tf6d25dkim1rQATVyDpump",
     "spaet": true,
@@ -1313,6 +1302,28 @@
     "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump",
     "spaet": true,
     "t": 1797585570.4434237
+   },
+   {
+    "dauer": 116.36907625198364,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "DbKunK7BJS7Run4gxMJtq59Agz86wSKGmf3E7xJGZkb9",
+    "name": "Happy Turtle",
+    "sol": 0.974967909999998,
+    "spaet": false,
+    "symbol": "HAPPYTUR",
+    "t": 1797585753.6025155
+   },
+   {
+    "dauer": 204.0653851032257,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "Fhh5kMy81Hj5CWrCzZ7PXNWRU4L3jP7L1R3HMYGWRapL",
+    "name": "Lucky Owl",
+    "sol": 0.059060988999999925,
+    "spaet": false,
+    "symbol": "LUCKYOWL",
+    "t": 1797585908.1158557
    }
   ],
   "uebersicht": 1797585412.383212
