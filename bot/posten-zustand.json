@@ -1027,79 +1027,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6672,
+ "laeufe": 6673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797603734.1169603
   ],
   "stunde": [
-   {
-    "dauer": 176.76692295074463,
-    "ersteller_verkauft": false,
-    "kaeufer": 78,
-    "mint": "7rkVM7VtuzRmbzJekXUrWJmQgWZ5oPfx4Ja2Va78pump",
-    "name": "ASTRA 6.3",
-    "sol": 85.00535921999999,
-    "spaet": false,
-    "symbol": "ASTRA 6.3",
-    "t": 1797601380.089748
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6GQW5VgxEDrxncfVKGjfPmwdtCXcRrkJRok3mixMpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797601413.0246642
-   },
-   {
-    "dauer": 127.09371829032898,
-    "ersteller_verkauft": true,
-    "kaeufer": 143,
-    "mint": "9NLoXa3cXRfKwAp9w4QTGgHfucmxVYCx6eeKdgAjpump",
-    "name": "AgenC",
-    "sol": 85.0053593179999,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797601538.1363792
-   },
-   {
-    "dauer": 58.39472985267639,
-    "ersteller_verkauft": false,
-    "kaeufer": 70,
-    "mint": "6rRvU6JUkigDuBCzf3TJpUjFoh3jwYFuMq2UUhghpump",
-    "name": "Justice For Doc",
-    "sol": 85.00535918699998,
-    "spaet": false,
-    "symbol": "DOC",
-    "t": 1797601600.7168314
-   },
-   {
-    "dauer": 60.05806565284729,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "CT6xQpUgH3VLLm7jfiDfi1bcheZEU6aYQMf97p2Te2P6",
-    "name": "Christmas 557",
-    "sol": 0.5142740540000001,
-    "spaet": false,
-    "symbol": "Chr78",
-    "t": 1797601625.3421507
-   },
-   {
-    "dauer": 326.24481081962585,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "5LJLR6WqhAnuiCd1bEusdyizHG56m715k6Vd456Mpump",
-    "name": "GOOP HEAD",
-    "sol": 0.08942054000000002,
-    "spaet": false,
-    "symbol": "GOOPER",
-    "t": 1797601632.7736402
-   },
    {
     "dauer": 231.73273849487305,
     "ersteller_verkauft": true,
@@ -1348,21 +1282,37 @@
     "spaet": false,
     "symbol": "MOONMAS",
     "t": 1797604900.9436707
+   },
+   {
+    "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "spaet": true,
+    "t": 1797605040.109087
+   },
+   {
+    "dauer": 220.1370987892151,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "FUBtSNN7KCGk43DfrbokK2bsvCmGZgKx11S83U6fpump",
+    "name": "CLUCKZ",
+    "sol": 0.6923147250000011,
+    "spaet": false,
+    "symbol": "CLUCKZ",
+    "t": 1797605187.1599264
    }
   ],
   "uebersicht": 1797604033.253141
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1797004441.1497345,
+  "BTC": 1797605236.7773573,
   "DOGE": 1796424691.6215265,
-  "ETH": 1797550963.914066,
+  "ETH": 1797605236.7773573,
   "FARTCOIN": 1797506556.8184347,
   "HYPE": 1797358513.9740133,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
-  "SOL": 1796844972.9766037,
+  "SOL": 1797605236.7773573,
   "SPX": 1796424393.6692154,
   "TRUMP": 1796424691.6215265,
   "WIF": 1796475338.0823486,
