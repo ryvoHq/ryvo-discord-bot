@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6587,
+ "laeufe": 6588,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1030,28 +1030,6 @@
    1797580802.6421888
   ],
   "stunde": [
-   {
-    "dauer": 173.50824093818665,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "CC1chdomsKYwD3EJyzGDcvFVHuHzAC5ywDvEtWJipump",
-    "name": "100000",
-    "sol": 1.0664121310000003,
-    "spaet": false,
-    "symbol": "100001",
-    "t": 1797577684.3248239
-   },
-   {
-    "dauer": 26.373773336410522,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF",
-    "name": "Starbucks Corporation",
-    "sol": 85.00535912599996,
-    "spaet": false,
-    "symbol": "STARBUCKS",
-    "t": 1797577769.6614342
-   },
    {
     "dauer": 821.3093793392181,
     "ersteller_verkauft": false,
@@ -1318,6 +1296,38 @@
     "spaet": false,
     "symbol": "E",
     "t": 1797581085.4496303
+   },
+   {
+    "mint": "BZNCmFGMHPzFrMAXfPVAXXq6FALn2tHvzYT1QF19SKkB",
+    "spaet": true,
+    "t": 1797581251.9410398
+   },
+   {
+    "dauer": 171.40593934059143,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3gP6Qhy3bbPSxSNH2WnD2eVFxmVMdseLwWS7F9Q4pump",
+    "name": "laptop",
+    "sol": 0.1585867790000001,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1797581342.2397208
+   },
+   {
+    "mint": "H2GSFUESgtHvfHRo2S7ySRJfZBgxk5LS9o9sJ9qeuLdq",
+    "spaet": true,
+    "t": 1797581377.7731504
+   },
+   {
+    "dauer": 31.56116223335266,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "D9qKroYz8FnC5SHq3oJrCopzacuetx23gdX9KebLpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.24111032,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1797581430.7538662
    }
   ],
   "uebersicht": 1797580802.6421888
