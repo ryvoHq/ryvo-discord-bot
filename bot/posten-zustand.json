@@ -1020,35 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6577,
+ "laeufe": 6578,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797578059.4009688
   ],
   "stunde": [
-   {
-    "dauer": 51.164111852645874,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "A4SwAm9ZKq4eMTQrVDhrrhLg5h4eGZgTG9atBrX3pump",
-    "name": "Looksmax CATE",
-    "sol": 0.34998190299999976,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1797574859.0872934
-   },
-   {
-    "dauer": 74.15654301643372,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "3foYeSPmVHXZPNbm2vv2M73fGMYPvvNd7qZgc5GtDCiJ",
-    "name": "mimia 409",
-    "sol": 1.14962465,
-    "spaet": false,
-    "symbol": "mimia",
-    "t": 1797574931.3773856
-   },
    {
     "mint": "81u79VUhP4dY3MuNKerBqHgS5BiYb5962SR8tocDrwnN",
     "spaet": true,
@@ -1281,6 +1259,44 @@
     "spaet": false,
     "symbol": "SEND",
     "t": 1797578049.601072
+   },
+   {
+    "dauer": 230.08908653259277,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "8ZR5Nn8BPBX3CSVEcSWUrob61Ym3sJLugur3RH1wpump",
+    "name": "NEKO",
+    "sol": -0.03645870599999967,
+    "spaet": false,
+    "symbol": "NEKO",
+    "t": 1797578410.990324
+   },
+   {
+    "mint": "2BysBVGRwU8m6ZV7eEgGJyQs4kfQihhB3SXcKmVRpump",
+    "spaet": true,
+    "t": 1797578558.7203045
+   },
+   {
+    "dauer": 84.56077575683594,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "3qeYqJhmYo4iQGa8tRkjZtrAvyFHwwmh5Dw4T5NKJQ8z",
+    "name": "ChatGPT",
+    "sol": 85.005359131,
+    "spaet": false,
+    "symbol": "ChatGPT",
+    "t": 1797578617.4574628
+   },
+   {
+    "dauer": 155.40038061141968,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "5epkwZ7BFQjVNjSodLkiz1KwfVnDPnqZ4xABpWr8pump",
+    "name": "Marvel Avengers: Doomsday",
+    "sol": 85.00535920000002,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797578691.514876
    }
   ],
   "uebersicht": 1797577158.6477501
