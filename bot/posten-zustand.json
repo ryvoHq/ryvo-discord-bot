@@ -1020,29 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6626,
+ "laeufe": 6627,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797592131.9622364
   ],
   "stunde": [
-   {
-    "dauer": 1.9371473789215088,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "APCzf9MAjURXWgUJ9oypyS5ZPu63v7VchoiTeABWpump",
-    "name": "ASTRA 6.3",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ASTRA 6.3",
-    "t": 1797588564.6584022
-   },
-   {
-    "mint": "2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump",
-    "spaet": true,
-    "t": 1797588829.4164176
-   },
    {
     "mint": "BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump",
     "spaet": true,
@@ -1279,6 +1263,49 @@
     "spaet": false,
     "symbol": "Edgeball",
     "t": 1797592090.1916125
+   },
+   {
+    "mint": "2pvhS5uxCGk2Nr5Adx56Se3AusMmMUW6UhSKLR6ppump",
+    "spaet": true,
+    "t": 1797592190.1032052
+   },
+   {
+    "dauer": 642.5035572052002,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "9yut8VTQFSofY2cL9GYPmfNywv5B7p1UPCkfrZBipump",
+    "name": "DOOBIE",
+    "sol": 1.0204291409999997,
+    "spaet": false,
+    "symbol": "DOOB",
+    "t": 1797592251.2976506
+   },
+   {
+    "dauer": 144.24317526817322,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "9iYKehJPNyniUuKghGF7zA4Rr1yzgUbRmdVTPDXC9DU8",
+    "name": "VEXIWEX",
+    "sol": 0.14788141599999977,
+    "spaet": false,
+    "symbol": "VXWX",
+    "t": 1797592263.6495547
+   },
+   {
+    "mint": "B35tSvrZfG4RpQKdn6t7PwJieW3xGfY8rxMd69x8pump",
+    "spaet": true,
+    "t": 1797592306.7798295
+   },
+   {
+    "dauer": 681.6962170600891,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "AhD8y2fS6w5c4tTBrcufQzemgaXXVL3zX2oq1U8fpump",
+    "name": "OTTERPRENEUR",
+    "sol": 0.09665208000000006,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797592331.6435764
    }
   ],
   "uebersicht": 1797589061.215424
