@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6601,
+ "laeufe": 6602,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,22 +1028,6 @@
    1797583849.5614674
   ],
   "stunde": [
-   {
-    "dauer": 67.89200472831726,
-    "ersteller_verkauft": true,
-    "kaeufer": 43,
-    "mint": "DkWk3Fg6UPcviy7UHm9fUbgbH5aJVLdjA4mcEjAwx2fE",
-    "name": "Blanda",
-    "sol": 85.00535911299997,
-    "spaet": false,
-    "symbol": "Blanda",
-    "t": 1797581689.833037
-   },
-   {
-    "mint": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
-    "spaet": true,
-    "t": 1797581732.3005013
-   },
    {
     "dauer": 176.87255764007568,
     "ersteller_verkauft": true,
@@ -1324,9 +1308,42 @@
     "spaet": false,
     "symbol": "FORCESKIN",
     "t": 1797585079.049461
+   },
+   {
+    "dauer": 185.41793060302734,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "CPDTgwWDvEMi6Y8qPyraxd6xoAuQjYcQtf5m6Y6mpump",
+    "name": "100000",
+    "sol": 0.22925394400000015,
+    "spaet": false,
+    "symbol": "100001",
+    "t": 1797585150.3641999
+   },
+   {
+    "dauer": 66.79809093475342,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "BQMETKJuCqR4dcHxUCDZn7boRD4rHdQmeUA5EwNMpump",
+    "name": "Sakura Fren",
+    "sol": 85.00535909699997,
+    "spaet": false,
+    "symbol": "Ino",
+    "t": 1797585247.8140452
+   },
+   {
+    "dauer": 252.84843826293945,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "6Tn5opKuVqj5kQf9qN756jhX81QZ9ZznC6NqT7DJpump",
+    "name": "CANCER SUCKS",
+    "sol": 0.0471812719999998,
+    "spaet": false,
+    "symbol": "Rosie",
+    "t": 1797585323.568045
    }
   ],
-  "uebersicht": 1797580802.6421888
+  "uebersicht": 1797585412.383212
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
