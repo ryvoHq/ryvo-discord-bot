@@ -1020,27 +1020,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6588,
+ "laeufe": 6589,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797578059.4009688,
    1797579601.7451463,
    1797580201.824452,
    1797580802.6421888
   ],
   "stunde": [
-   {
-    "dauer": 821.3093793392181,
-    "ersteller_verkauft": false,
-    "kaeufer": 724,
-    "mint": "ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump",
-    "name": "SpecialEducationalNeedDisability",
-    "sol": 82.74010742399956,
-    "spaet": false,
-    "symbol": "SEND",
-    "t": 1797578049.601072
-   },
    {
     "dauer": 230.08908653259277,
     "ersteller_verkauft": true,
@@ -1328,6 +1316,22 @@
     "spaet": false,
     "symbol": "GETPAID",
     "t": 1797581430.7538662
+   },
+   {
+    "dauer": 67.89200472831726,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "DkWk3Fg6UPcviy7UHm9fUbgbH5aJVLdjA4mcEjAwx2fE",
+    "name": "Blanda",
+    "sol": 85.00535911299997,
+    "spaet": false,
+    "symbol": "Blanda",
+    "t": 1797581689.833037
+   },
+   {
+    "mint": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
+    "spaet": true,
+    "t": 1797581732.3005013
    }
   ],
   "uebersicht": 1797580802.6421888
