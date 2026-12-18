@@ -1027,55 +1027,11 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6722,
+ "laeufe": 6723,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 127.11108493804932,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "291LPEaeUFzMZCbCguCAWEuu1cEUs4ENQai31XEKpump",
-    "name": "Waltercoin",
-    "sol": -0.04773823900000009,
-    "spaet": false,
-    "symbol": "WALTER",
-    "t": 1797615141.8371158
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "KjRbMDpCAuuY5sxTSJYXiPR3aGU5jeY9fvPSfa7pump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797615226.2885153
-   },
-   {
-    "dauer": 193.26982522010803,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "4u1aa8krd2G2iVtW9Tf76AZE4u4M1UJj5BJwmFqipump",
-    "name": "Axolotl",
-    "sol": 0.34927835799999946,
-    "spaet": false,
-    "symbol": "AXOL",
-    "t": 1797615337.862441
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "divbLDNBhbdLZCqVQQXNjzBRWKX2Gof8NcfgjeApump",
-    "name": "United States Asset Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USAR",
-    "t": 1797615391.897147
-   },
    {
     "dauer": 68.30100631713867,
     "ersteller_verkauft": false,
@@ -1586,6 +1542,22 @@
     "spaet": false,
     "symbol": "dogbaton",
     "t": 1797618596.3459673
+   },
+   {
+    "dauer": 86.99465560913086,
+    "ersteller_verkauft": true,
+    "kaeufer": 53,
+    "mint": "2NGh6fGAYsGVbimLLqKi5hyT4ZdyNQaEHtw3Nb9rpump",
+    "name": "Fancy Ducky",
+    "sol": 85.00535915400002,
+    "spaet": false,
+    "symbol": "FANCYDUCKY",
+    "t": 1797618747.9721375
+   },
+   {
+    "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+    "spaet": true,
+    "t": 1797618820.18917
    }
   ],
   "uebersicht": 1797615666.0377421
