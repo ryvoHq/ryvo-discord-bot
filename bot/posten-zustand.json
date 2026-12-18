@@ -1020,36 +1020,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6595,
+ "laeufe": 6596,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797580201.824452,
-   1797580802.6421888
+   1797580802.6421888,
+   1797583849.5614674,
+   1797583849.5614674
   ],
   "stunde": [
-   {
-    "dauer": 220.91769433021545,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump",
-    "name": "Screaming Vandal",
-    "sol": 1.3615429570000002,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1797580039.6936057
-   },
-   {
-    "dauer": 118.74852514266968,
-    "ersteller_verkauft": false,
-    "kaeufer": 70,
-    "mint": "BDJvaYYTjSFz1h4XPEBujYVfbmwHL4sjd61tXMzwpump",
-    "name": "Brok",
-    "sol": 85.00535916699995,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797580204.728247
-   },
    {
     "dauer": 184.14163827896118,
     "ersteller_verkauft": true,
@@ -1283,6 +1262,60 @@
     "mint": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
     "spaet": true,
     "t": 1797583481.0831656
+   },
+   {
+    "mint": "5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J",
+    "spaet": true,
+    "t": 1797583612.5454717
+   },
+   {
+    "dauer": 78.82830619812012,
+    "ersteller_verkauft": false,
+    "kaeufer": 185,
+    "mint": "7LJ6raFH75k26iKWs6xy5p51g6kyiRBjWvBpDABjpump",
+    "name": "AgenC",
+    "sol": 85.00535935599991,
+    "spaet": false,
+    "symbol": "AgenC",
+    "t": 1797583675.948946
+   },
+   {
+    "dauer": 182.80610251426697,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9FBSEqukyrFi6WTRCNm44LCeXqwd75V1RZfJBRw9pump",
+    "name": "Looksmax CATE",
+    "sol": 0.12141630699999999,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797583701.3788803
+   },
+   {
+    "mint": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump",
+    "spaet": true,
+    "t": 1797583723.7259285
+   },
+   {
+    "dauer": 1322.7384786605835,
+    "ersteller_verkauft": true,
+    "kaeufer": 424,
+    "mint": "8P54QnfNQpD5Dm6xFGuDrnfRemDVDo83TGihkuLfvCVg",
+    "name": "SAMSUNG",
+    "sol": 85.0053612450001,
+    "spaet": false,
+    "symbol": "Samsung",
+    "t": 1797583769.1690927
+   },
+   {
+    "dauer": 240.39308094978333,
+    "ersteller_verkauft": true,
+    "kaeufer": 342,
+    "mint": "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump",
+    "name": "qChat",
+    "sol": 76.16910866099984,
+    "spaet": false,
+    "symbol": "qChat",
+    "t": 1797583776.6187656
    }
   ],
   "uebersicht": 1797580802.6421888
