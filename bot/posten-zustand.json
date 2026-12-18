@@ -1027,25 +1027,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6689,
+ "laeufe": 6690,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797607684.6754222,
-   1797608283.6086833
+   1797608283.6086833,
+   1797609869.762052
   ],
   "stunde": [
-   {
-    "dauer": 141.36860918998718,
-    "ersteller_verkauft": false,
-    "kaeufer": 160,
-    "mint": "4Gk4UZDnWCxXvRXZ48zxxpJc83Jkga7W3cJhga4Cpump",
-    "name": "AgenC",
-    "sol": 84.66934687000003,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797606221.57399
-   },
    {
     "dauer": 190.6296889781952,
     "ersteller_verkauft": true,
@@ -1328,6 +1318,39 @@
     "spaet": false,
     "symbol": "BASEDBRA",
     "t": 1797609526.6104016
+   },
+   {
+    "dauer": 213.5969545841217,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "43NUzFMGT2Hf4YZXfiJA4vYy5vLSgSaW6b1CP6f3bS6X",
+    "name": "Dream of Elon",
+    "sol": 0.09694761899999993,
+    "spaet": false,
+    "symbol": "DREAM",
+    "t": 1797609573.276153
+   },
+   {
+    "dauer": 208.1329755783081,
+    "ersteller_verkauft": true,
+    "kaeufer": 214,
+    "mint": "2Q1vMTebqmsy37bBqAAo1NAyU4djiR321efwYqtQpump",
+    "name": "Buy And Do Nothing",
+    "sol": 75.97095868899993,
+    "spaet": false,
+    "symbol": "Pickles",
+    "t": 1797609658.7000358
+   },
+   {
+    "dauer": 576.0287780761719,
+    "ersteller_verkauft": false,
+    "kaeufer": 758,
+    "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+    "name": "Chepe",
+    "sol": 92.30560286999959,
+    "spaet": false,
+    "symbol": "CHEPE",
+    "t": 1797609803.97552
    }
   ],
   "uebersicht": 1797607684.6754222
@@ -1359,12 +1382,12 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797159600000,
-   "zeit": 1797163414.9184947
+   "t": 1797606000000,
+   "zeit": 1797609865.4040706
   },
   "fvg:ETH": {
-   "t": 1797562800000,
-   "zeit": 1797566528.6589773
+   "t": 1797606000000,
+   "zeit": 1797609865.4040706
   },
   "fvg:SOL": {
    "t": 1797472800000,
@@ -1375,8 +1398,8 @@
    "zeit": 1797591830.6957154
   },
   "fvg:xyz:SP500": {
-   "t": 1797519600000,
-   "zeit": 1797523486.2049336
+   "t": 1797606000000,
+   "zeit": 1797609865.4040706
   },
   "fvg:xyz:XYZ100": {
    "t": 1797519600000,
