@@ -992,58 +992,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6566,
+ "laeufe": 6567,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797571975.360164,
    1797574412.7607863
   ],
   "stunde": [
-   {
-    "dauer": 108.29111242294312,
-    "ersteller_verkauft": false,
-    "kaeufer": 54,
-    "mint": "2SsX7ieCRFjcMZaNhFhszCwucQzKAkRvLQd57HnFpump",
-    "name": "ANOMALY01",
-    "sol": 85.00535927499996,
-    "spaet": false,
-    "symbol": "ANOMALY01",
-    "t": 1797571840.071768
-   },
-   {
-    "dauer": 0.007368326187133789,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "p5a8xqU8yKDQtvER1PjCxVk9wMzRh7BhvLGmcFXpump",
-    "name": "Even Wilder",
-    "sol": 85.00535905800001,
-    "spaet": false,
-    "symbol": "WILDER",
-    "t": 1797571879.4445808
-   },
-   {
-    "dauer": 211.6749746799469,
-    "ersteller_verkauft": true,
-    "kaeufer": 430,
-    "mint": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
-    "name": "The Network",
-    "sol": 80.52065306299994,
-    "spaet": false,
-    "symbol": "NETWORK",
-    "t": 1797571939.8118012
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4zbwsvuVvWmPxDS86AdiGZYzffM7TwZ4KhhJ1Eu5pump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797572036.310246
-   },
    {
     "mint": "GsV6cg4zuYLPVo5t9Sx3HHYvEPVa9DF1a8RLPrEQBA2w",
     "spaet": true,
@@ -1401,6 +1356,38 @@
     "mint": "DSWsf6duoCMRNrMhg2JJBSkH2BKYd5SUkqUAChcJBCUM",
     "spaet": true,
     "t": 1797575180.4639552
+   },
+   {
+    "dauer": 151.84614276885986,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "7kcMPwgwf4uiGHfgNR7FCWQnjTde8ejPhb1VoHyepump",
+    "name": "ANOMALY01",
+    "sol": 85.00535920399999,
+    "spaet": false,
+    "symbol": "ANOMALY01",
+    "t": 1797575463.6847749
+   },
+   {
+    "mint": "Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump",
+    "spaet": true,
+    "t": 1797575487.4155996
+   },
+   {
+    "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump",
+    "spaet": true,
+    "t": 1797575583.2363663
+   },
+   {
+    "dauer": 115.33680772781372,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "AKu9CfhBcCS4VewYsuV5LS9fPqoL7e4SVVs5qWudpump",
+    "name": "Looksmax CATE",
+    "sol": 0.5042737599999997,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1797575631.8958979
    }
   ],
   "uebersicht": 1797573512.9540825
