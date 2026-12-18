@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6544,
+ "laeufe": 6545,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1000,39 +1000,6 @@
    1797568928.9762263
   ],
   "stunde": [
-   {
-    "dauer": 565.3811142444611,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "5SoFtNzFb6jQTYMyf65xpB1YeKaHYmoGKSBRGA1RDiEN",
-    "name": "PAXORUS",
-    "sol": 0.026853025999999867,
-    "spaet": false,
-    "symbol": "$PAXO",
-    "t": 1797565750.5171602
-   },
-   {
-    "dauer": 177.28221607208252,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "8hYqxEbGN2pZSJtpuV63H5rBxdY9kzfTRW1EcCu1ujv5",
-    "name": "Mega Doge",
-    "sol": 0.04260654000000005,
-    "spaet": false,
-    "symbol": "DOGE",
-    "t": 1797565766.6103294
-   },
-   {
-    "dauer": 425.83619713783264,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "BKXZAdg4f7WvsPgrUu7DzikFagXqbZFu9D4R1HWVPtjZ",
-    "name": "Sleepy Dragon",
-    "sol": 0.0402043990000002,
-    "spaet": false,
-    "symbol": "DRAGON",
-    "t": 1797565832.1148012
-   },
    {
     "mint": "95bgVyHU1bfaRWsqHvnyr1NWx5MYfS2tZrEH7zRimG3E",
     "spaet": true,
@@ -1210,6 +1177,22 @@
     "mint": "7HKqrbB4iSDR1tNfwikdJkKcMhXMMsiJkRrFFN7spump",
     "spaet": true,
     "t": 1797569261.3606381
+   },
+   {
+    "mint": "GfkjaiU71LcPFVBdszwiYxioeK4ZwTzNTKBJ52ZJpump",
+    "spaet": true,
+    "t": 1797569383.738309
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "QfxhQaDnEEYk8p6VKqwf9i9g7iUPzbrjsZ6Bs34pump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1797569545.271809
    }
   ],
   "uebersicht": 1797565879.8412144
