@@ -1043,7 +1043,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6776,
+ "laeufe": 6777,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1051,16 +1051,6 @@
    1797632736.2629244
   ],
   "stunde": [
-   {
-    "mint": "8dn4YuBhF7JKqFeB2Cn71fayheCrfmrn7b2wECf1qWrN",
-    "spaet": true,
-    "t": 1797630088.7537258
-   },
-   {
-    "mint": "9HSZbr6yMKrEy8Nbs7aYu6wLCWWSBn2guPpa1kn6pump",
-    "spaet": true,
-    "t": 1797630288.5041704
-   },
    {
     "mint": "8X5e7ATZ2QmjJufrsFB4sCHa35KqoLKT4N5o6oh4pump",
     "spaet": true,
@@ -1385,6 +1375,55 @@
     "spaet": false,
     "symbol": "brimabo",
     "t": 1797633568.902602
+   },
+   {
+    "mint": "H7Y2KbTNi4KehHrqgV8jNFLTXxP2Lsyj6yQiMZnrpump",
+    "spaet": true,
+    "t": 1797633751.8097842
+   },
+   {
+    "dauer": 232.61421251296997,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "2oQrs4kHne7hNDtrxkSjcjkCz1ffHfg8UCT7YqLQpump",
+    "name": "The Chosen",
+    "sol": 0.07584647300000005,
+    "spaet": false,
+    "symbol": "ComeSee",
+    "t": 1797633753.0310984
+   },
+   {
+    "dauer": 30.571643829345703,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "HcaQSKarJ4YLZPTo7MkQH5fS883iDLPG5ZjCERs5pump",
+    "name": "Slopocracy",
+    "sol": 85.005359112,
+    "spaet": false,
+    "symbol": "SLOPOCRACY",
+    "t": 1797633805.7290463
+   },
+   {
+    "dauer": 51.45738101005554,
+    "ersteller_verkauft": false,
+    "kaeufer": 270,
+    "mint": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
+    "name": "tism",
+    "sol": 85.00535968499997,
+    "spaet": false,
+    "symbol": "tism",
+    "t": 1797633828.2771745
+   },
+   {
+    "dauer": 117.58275985717773,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "B1mzGmmZDtUsXgyK4WzTxdsHdauDtith7f3mshuFQcP8",
+    "name": "Piston Moo",
+    "sol": 0.116451418,
+    "spaet": false,
+    "symbol": "Pisto53",
+    "t": 1797633968.501057
    }
   ],
   "uebersicht": 1797630937.266457
