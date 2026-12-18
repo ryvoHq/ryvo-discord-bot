@@ -1027,7 +1027,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6684,
+ "laeufe": 6685,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1036,17 +1036,6 @@
    1797608283.6086833
   ],
   "stunde": [
-   {
-    "dauer": 987.795836687088,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "2p8swMErVmXgYVoUaMBuXXnWGWxL6TrrLxP5xNEapump",
-    "name": "Moonmas",
-    "sol": 85.005359148,
-    "spaet": false,
-    "symbol": "MOONMAS",
-    "t": 1797604900.9436707
-   },
    {
     "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
     "spaet": true,
@@ -1318,6 +1307,55 @@
     "spaet": false,
     "symbol": "kiti",
     "t": 1797608169.6912255
+   },
+   {
+    "mint": "EhnjjmpY95ag79GEgo7AKgbieQYnoR9mDUNQY3kkpump",
+    "spaet": true,
+    "t": 1797608312.8332627
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9dpeoXyriaS6hdpQgyXGF1dn3PmTioR5vC6ge7Wqpump",
+    "name": "GTFS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1797608347.3200107
+   },
+   {
+    "dauer": 48.90994691848755,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "2uFuAH4YPGu2E6g3mo323SbMhzEpXjorixvp2a8fc7XL",
+    "name": "NVIDIA MEME Token",
+    "sol": 85.00535913099999,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797608485.278885
+   },
+   {
+    "dauer": 118.30034160614014,
+    "ersteller_verkauft": true,
+    "kaeufer": 134,
+    "mint": "9rmK2D8wC7vmFMMcVDZY44tgkTbPSuLpg12PxW87pump",
+    "name": "CatFi",
+    "sol": 80.748569162,
+    "spaet": false,
+    "symbol": "CatFi",
+    "t": 1797608501.0459192
+   },
+   {
+    "dauer": 802.405793428421,
+    "ersteller_verkauft": true,
+    "kaeufer": 69,
+    "mint": "8Gp3mgQpJ3s4RHaxmy3JfkVvvML8b7sM7aQ77QNKKDSv",
+    "name": "HOOD",
+    "sol": 26.653923277999983,
+    "spaet": false,
+    "symbol": "Robinhood",
+    "t": 1797608541.684341
    }
   ],
   "uebersicht": 1797607684.6754222
