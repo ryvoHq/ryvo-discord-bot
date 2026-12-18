@@ -992,25 +992,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6522,
+ "laeufe": 6523,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797560692.8323884,
-   1797562492.3949413
+   1797562492.3949413,
+   1797563479.4920053
   ],
   "stunde": [
-   {
-    "dauer": 90.10181331634521,
-    "ersteller_verkauft": true,
-    "kaeufer": 381,
-    "mint": "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa",
-    "name": "Affective Autism",
-    "sol": 85.00536030600001,
-    "spaet": false,
-    "symbol": "a/aut",
-    "t": 1797559624.3753014
-   },
    {
     "mint": "2svgF7Z53mspQGF4sroA3bSG7EXg3DLBupMdKsR3pump",
     "spaet": true,
@@ -1294,6 +1284,17 @@
     "mint": "6V7RTkQp9m3P3q9cpJPGEvMZ3uUUEyKiScQqMXTSpump",
     "spaet": true,
     "t": 1797563131.1353214
+   },
+   {
+    "dauer": 371.34403586387634,
+    "ersteller_verkauft": false,
+    "kaeufer": 421,
+    "mint": "iGVtydjY6pedoBJVwfryuXDAHFWdf2Bzt227muCpump",
+    "name": "Razer Sumi",
+    "sol": 85.03179106799998,
+    "spaet": false,
+    "symbol": "SUMI",
+    "t": 1797563451.1073792
    }
   ],
   "uebersicht": 1797562192.7431023
