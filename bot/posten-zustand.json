@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6602,
+ "laeufe": 6603,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,61 +1028,6 @@
    1797583849.5614674
   ],
   "stunde": [
-   {
-    "dauer": 176.87255764007568,
-    "ersteller_verkauft": true,
-    "kaeufer": 50,
-    "mint": "3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump",
-    "name": "PQC-Sakura",
-    "sol": 84.988219578,
-    "spaet": false,
-    "symbol": "PQCS",
-    "t": 1797581830.9077594
-   },
-   {
-    "dauer": 80.386798620224,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "CyWDast2qjX2BdT4HxyFZBmt9x7RDuavejRxLRcrpump",
-    "name": "Claudia",
-    "sol": 0.18296994200000016,
-    "spaet": false,
-    "symbol": "claudia",
-    "t": 1797581831.8949661
-   },
-   {
-    "dauer": 136.00075507164001,
-    "ersteller_verkauft": false,
-    "kaeufer": 295,
-    "mint": "2ticx6v578Z4Wm6ebkmUbjrr1cHmzK7Fi83Nit2Spump",
-    "name": "eCoin",
-    "sol": 84.85869335599992,
-    "spaet": false,
-    "symbol": "e",
-    "t": 1797581888.7518172
-   },
-   {
-    "dauer": 63.9757866859436,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "AEWFYADzLtmwzH7cXrzn5fG1NuD1y22qgcYbudZApump",
-    "name": "Two Sakuras",
-    "sol": 85.00535907300001,
-    "spaet": false,
-    "symbol": "2SAKURAS",
-    "t": 1797581890.3590364
-   },
-   {
-    "dauer": 41.554266929626465,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7udUPAjdE57vE9SvQEzjT5GQRhS4huYFYBj8FEFypump",
-    "name": "CASHKITTY",
-    "sol": 0.5167872889999998,
-    "spaet": false,
-    "symbol": "$MEOW$",
-    "t": 1797582002.8441598
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1341,6 +1286,33 @@
     "spaet": false,
     "symbol": "Rosie",
     "t": 1797585323.568045
+   },
+   {
+    "dauer": 88.22960662841797,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "AwxePzmYcrDeK7fDPiV6wnuwagKJYP1hzXYp3x5bpump",
+    "name": "CASHKITTY",
+    "sol": 0.9066293349999995,
+    "spaet": false,
+    "symbol": "$MEOW$",
+    "t": 1797585433.3788536
+   },
+   {
+    "dauer": 57.9992892742157,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "J8gXf62NpduExu7bvzyAAq5Qo7hdvxJV7W3h48Jbpump",
+    "name": "WEMBY",
+    "sol": 3.1824891450000004,
+    "spaet": false,
+    "symbol": "WEMBY",
+    "t": 1797585528.1575482
+   },
+   {
+    "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump",
+    "spaet": true,
+    "t": 1797585570.4434237
    }
   ],
   "uebersicht": 1797585412.383212
