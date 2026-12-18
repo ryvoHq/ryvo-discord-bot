@@ -1035,26 +1035,16 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6749,
+ "laeufe": 6750,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797623262.9937735,
    1797623862.0756538,
-   1797626050.122242
+   1797626050.122242,
+   1797626649.806954
   ],
   "stunde": [
-   {
-    "dauer": 42.96615743637085,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B2DDEe9VJrRk8TF5UNGRC4McUy1gZB4dLgHrCRLPpump",
-    "name": "Lyx",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LYX",
-    "t": 1797622984.6001284
-   },
    {
     "dauer": 342.06084394454956,
     "ersteller_verkauft": true,
@@ -1412,9 +1402,58 @@
     "spaet": false,
     "symbol": "DVXX",
     "t": 1797626293.2926004
+   },
+   {
+    "dauer": 459.509073972702,
+    "ersteller_verkauft": true,
+    "kaeufer": 605,
+    "mint": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+    "name": "ELON FREE MONEY",
+    "sol": 85.82534566199985,
+    "spaet": false,
+    "symbol": "ELONMONEY",
+    "t": 1797626382.8518505
+   },
+   {
+    "dauer": 209.6173689365387,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "H7qLb4XkHv92vQ2R7nbE399yrUcrMCFVMAzDoQyJpump",
+    "name": "LiMonad",
+    "sol": 0.8221129519999998,
+    "spaet": false,
+    "symbol": "LM",
+    "t": 1797626561.4779563
+   },
+   {
+    "mint": "BAWtPLwWDxxivjWknDmrXJAXKhJeec4MJDWrr9sfpump",
+    "spaet": true,
+    "t": 1797626584.5360513
+   },
+   {
+    "dauer": 47.31232714653015,
+    "ersteller_verkauft": true,
+    "kaeufer": 42,
+    "mint": "Ab3x9tvXzbuwT58ndH7S31tVMmRKdssYMHhogk1mpump",
+    "name": "the thesis is simple",
+    "sol": 85.00535912700008,
+    "spaet": false,
+    "symbol": "SIMPLE",
+    "t": 1797626619.9509444
+   },
+   {
+    "dauer": 879.0584287643433,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "4V5KMKwfM6waszp4TFp2kiRqTvXWKKmjAMrrjdK8pump",
+    "name": "SANTASOL",
+    "sol": 0.08780304099999933,
+    "spaet": false,
+    "symbol": "$SNTA",
+    "t": 1797626631.610072
    }
   ],
-  "uebersicht": 1797622961.6954925
+  "uebersicht": 1797626649.806954
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
