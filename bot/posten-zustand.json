@@ -992,48 +992,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6525,
+ "laeufe": 6526,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797560692.8323884,
    1797562492.3949413,
    1797563479.4920053
   ],
   "stunde": [
-   {
-    "dauer": 42.323740005493164,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "G71kA6nYPuxQLQCoRJScx9nEiAATYPubksDpYrgD19GP",
-    "name": "Turbo Panda",
-    "sol": 1.4554739030000001,
-    "spaet": false,
-    "symbol": "PANDA",
-    "t": 1797560542.783192
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
-    "name": "Anime Bitcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABTC",
-    "t": 1797560604.137193
-   },
-   {
-    "dauer": 148.90831589698792,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "BJDKSF8fFrRyDsyWwwsk4rF2Y8wYnhTcRQBqZazPpump",
-    "name": "Put Down Dog",
-    "sol": 0.11698713999999989,
-    "spaet": false,
-    "symbol": "PUT DOWN",
-    "t": 1797560626.3036222
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1311,6 +1277,22 @@
     "spaet": false,
     "symbol": "Gemini",
     "t": 1797564032.5442948
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797564252.3813808
+   },
+   {
+    "mint": "2AbnFrxxZE7T78s9zSV5zdcxLBogLgTmYFWujyQkpump",
+    "spaet": true,
+    "t": 1797564254.6460834
    }
   ],
   "uebersicht": 1797562192.7431023
