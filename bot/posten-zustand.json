@@ -992,47 +992,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6551,
+ "laeufe": 6552,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797568328.666815,
-   1797568928.9762263
+   1797568928.9762263,
+   1797571675.117758
   ],
   "stunde": [
-   {
-    "dauer": 211.49831914901733,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "HxmPCHm5AtB6kDzT6YGG6JWC5qn34Ns9F6KHuzrqpump",
-    "name": "Coinmas",
-    "sol": 0.947824799,
-    "spaet": false,
-    "symbol": "Coinmas",
-    "t": 1797567810.4367542
-   },
-   {
-    "dauer": 43.08767580986023,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "6Vz1WdjGQYmijPdzMTXD6eoWkf15Jam1KNtEaS47pump",
-    "name": "OTTERPRENEUR",
-    "sol": 1.3398861410000003,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797567836.170661
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dV8SFYqfJ3U9wkWcM31P1WptoypThKD47M7sofmpump",
-    "name": "NOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOF",
-    "t": 1797567860.4252088
-   },
    {
     "dauer": 176.35282588005066,
     "ersteller_verkauft": true,
@@ -1194,6 +1162,49 @@
     "spaet": false,
     "symbol": "Fih",
     "t": 1797571148.0369232
+   },
+   {
+    "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
+    "spaet": true,
+    "t": 1797571408.395839
+   },
+   {
+    "dauer": 163.65868735313416,
+    "ersteller_verkauft": true,
+    "kaeufer": 73,
+    "mint": "5gqAV9UMuDrda5rYM5AswRmpivZPSYi89b6ZpWBdpump",
+    "name": "Marvel Avengers: Doomsday",
+    "sol": 85.00535924399996,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797571435.2184553
+   },
+   {
+    "dauer": 333.55670642852783,
+    "ersteller_verkauft": false,
+    "kaeufer": 773,
+    "mint": "8dKqPu38q1JSXabLaiFQJaHdJjJGEops5n3qynj4pump",
+    "name": "MaggieCoin",
+    "sol": 84.10905552699663,
+    "spaet": false,
+    "symbol": "MaggieCoin",
+    "t": 1797571457.0684745
+   },
+   {
+    "dauer": 155.64952492713928,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "4jNTvykdCe8X4uMzSo7hfoLCSXELYg8QSUh3Mrf1pump",
+    "name": "Fish",
+    "sol": 0.20627684400000013,
+    "spaet": false,
+    "symbol": "Fih",
+    "t": 1797571537.6194465
+   },
+   {
+    "mint": "BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump",
+    "spaet": true,
+    "t": 1797571554.2583694
    }
   ],
   "uebersicht": 1797569875.769817
