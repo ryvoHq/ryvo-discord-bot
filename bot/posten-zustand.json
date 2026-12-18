@@ -992,24 +992,11 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6535,
+ "laeufe": 6536,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797563479.4920053
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 371.34403586387634,
-    "ersteller_verkauft": false,
-    "kaeufer": 421,
-    "mint": "iGVtydjY6pedoBJVwfryuXDAHFWdf2Bzt227muCpump",
-    "name": "Razer Sumi",
-    "sol": 85.03179106799998,
-    "spaet": false,
-    "symbol": "SUMI",
-    "t": 1797563451.1073792
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1286,6 +1273,39 @@
     "spaet": false,
     "symbol": "Batman",
     "t": 1797566730.314959
+   },
+   {
+    "dauer": 56.31419110298157,
+    "ersteller_verkauft": true,
+    "kaeufer": 72,
+    "mint": "EeYcecmPZnthTwx3Meuyrvzssixcxe6589SqCmaopump",
+    "name": "Marvel Avengers: Doomsday",
+    "sol": 85.005359217,
+    "spaet": false,
+    "symbol": "DOOMSDAY",
+    "t": 1797566894.9732058
+   },
+   {
+    "dauer": 220.25479674339294,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "25vH3mnmB72izv585by8EqcyZJxDLLYMD4L7aoHQFAbv",
+    "name": "Super Llama",
+    "sol": 0.888767237000001,
+    "spaet": false,
+    "symbol": "LLAMA",
+    "t": 1797566944.6157267
+   },
+   {
+    "dauer": 119.89145469665527,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "7GinM7EqiN9zaaMwJkEXQX2Qike6osbm9faEEPypump",
+    "name": "NVIDIA MEME Token",
+    "sol": 85.00535932900004,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797566963.350927
    }
   ],
   "uebersicht": 1797565879.8412144
