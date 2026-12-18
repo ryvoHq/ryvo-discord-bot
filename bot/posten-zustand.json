@@ -1020,24 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6628,
+ "laeufe": 6629,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797592131.9622364
   ],
   "stunde": [
-   {
-    "dauer": 106.97468137741089,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "GLEV5CmAGMQaHL6CHKLkbFV61pVSicxbxtUPrH6Zpump",
-    "name": "Justice For Doc",
-    "sol": 85.005359183,
-    "spaet": false,
-    "symbol": "DOC",
-    "t": 1797589275.0467532
-   },
    {
     "dauer": 38.48569965362549,
     "ersteller_verkauft": false,
@@ -1295,6 +1284,22 @@
     "mint": "5Cb4tpQevbxRP58UUTwmhdFvNWf8G4kNVxsc59fZpump",
     "spaet": true,
     "t": 1797592578.2433598
+   },
+   {
+    "mint": "EYVMVxVQtK28nVWZ1SPgmP8zJerR5g7CEwnTY4Bhpump",
+    "spaet": true,
+    "t": 1797592854.3858643
+   },
+   {
+    "dauer": 1489.6882979869843,
+    "ersteller_verkauft": false,
+    "kaeufer": 85,
+    "mint": "6qG5NnMYnaCCfgpmEGqGSbXtqpinBvkSkPufnfVipump",
+    "name": "X Money",
+    "sol": 85.00535922300001,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797592862.9842944
    }
   ],
   "uebersicht": 1797592732.7388315
