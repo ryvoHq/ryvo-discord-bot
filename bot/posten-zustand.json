@@ -992,35 +992,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6540,
+ "laeufe": 6541,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797568328.666815
   ],
   "stunde": [
-   {
-    "dauer": 41.00305914878845,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "CGN5NtCmYgbK7D8rcVY5siEzLkX9A3QwyjBqneKPpump",
-    "name": "MJ",
-    "sol": 0.1513005669999998,
-    "spaet": false,
-    "symbol": "$HEEHEE$",
-    "t": 1797564808.1370194
-   },
-   {
-    "dauer": 101.1215922832489,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "GTeGDrCKdbZ9w4sNVyWKSyw53Ci2dYxxqmrPirhm4N8d",
-    "name": "Poichonk Snoodlecoin",
-    "sol": 0.10103412699999999,
-    "spaet": false,
-    "symbol": "PCHN",
-    "t": 1797564814.1189888
-   },
    {
     "dauer": 231.47245168685913,
     "ersteller_verkauft": true,
@@ -1254,6 +1232,11 @@
     "mint": "44stY2gxmdcNX4US5KDCHiV43FnuvPstq7gJbMQSpump",
     "spaet": true,
     "t": 1797568232.7665796
+   },
+   {
+    "mint": "2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump",
+    "spaet": true,
+    "t": 1797568530.0149922
    }
   ],
   "uebersicht": 1797565879.8412144
