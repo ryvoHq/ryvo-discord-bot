@@ -1035,54 +1035,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6750,
+ "laeufe": 6751,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797623262.9937735,
    1797623862.0756538,
    1797626050.122242,
    1797626649.806954
   ],
   "stunde": [
-   {
-    "dauer": 342.06084394454956,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "3suttqXp1BnmdBzqGkqnTMMm8HEUtPDj1Gy1bAshtCB7",
-    "name": "MEH CRYPTOGRAPHY",
-    "sol": 0.05482793400000021,
-    "spaet": false,
-    "symbol": "mehc",
-    "t": 1797623212.7008822
-   },
-   {
-    "mint": "6rJq2BvNbhhvfmzwYtWRymJVENxUmdBXheR7hVacpump",
-    "spaet": true,
-    "t": 1797623213.3925583
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DFLgssMs6rBJAa1HuBtknwNnFRGGfVVgVSqhbXYKpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797623213.9395375
-   },
-   {
-    "dauer": 266.11473178863525,
-    "ersteller_verkauft": false,
-    "kaeufer": 598,
-    "mint": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
-    "name": "20267",
-    "sol": 73.49808535399984,
-    "spaet": false,
-    "symbol": "20267",
-    "t": 1797623229.748422
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1451,6 +1412,27 @@
     "spaet": false,
     "symbol": "$SNTA",
     "t": 1797626631.610072
+   },
+   {
+    "mint": "2WKLsesNRoD4fCi78pRLsZusW9CXJkyqgW4yLQb9pump",
+    "spaet": true,
+    "t": 1797626686.6490393
+   },
+   {
+    "dauer": 2201.489238500595,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "BkP34hZxPqV39u2QZhn17dthVpAmesVk1qTJWJ2qpump",
+    "name": "💯",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "💯",
+    "t": 1797626774.391055
+   },
+   {
+    "mint": "C1MhdbNsMVfKCRXVmr2f7LnziFsBA4sQqXsd447ppump",
+    "spaet": true,
+    "t": 1797626814.16889
    }
   ],
   "uebersicht": 1797626649.806954
