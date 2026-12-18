@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6589,
+ "laeufe": 6590,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1029,17 +1029,6 @@
    1797580802.6421888
   ],
   "stunde": [
-   {
-    "dauer": 230.08908653259277,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "8ZR5Nn8BPBX3CSVEcSWUrob61Ym3sJLugur3RH1wpump",
-    "name": "NEKO",
-    "sol": -0.03645870599999967,
-    "spaet": false,
-    "symbol": "NEKO",
-    "t": 1797578410.990324
-   },
    {
     "mint": "2BysBVGRwU8m6ZV7eEgGJyQs4kfQihhB3SXcKmVRpump",
     "spaet": true,
@@ -1332,6 +1321,61 @@
     "mint": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
     "spaet": true,
     "t": 1797581732.3005013
+   },
+   {
+    "dauer": 176.87255764007568,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump",
+    "name": "PQC-Sakura",
+    "sol": 84.988219578,
+    "spaet": false,
+    "symbol": "PQCS",
+    "t": 1797581830.9077594
+   },
+   {
+    "dauer": 80.386798620224,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CyWDast2qjX2BdT4HxyFZBmt9x7RDuavejRxLRcrpump",
+    "name": "Claudia",
+    "sol": 0.18296994200000016,
+    "spaet": false,
+    "symbol": "claudia",
+    "t": 1797581831.8949661
+   },
+   {
+    "dauer": 136.00075507164001,
+    "ersteller_verkauft": false,
+    "kaeufer": 295,
+    "mint": "2ticx6v578Z4Wm6ebkmUbjrr1cHmzK7Fi83Nit2Spump",
+    "name": "eCoin",
+    "sol": 84.85869335599992,
+    "spaet": false,
+    "symbol": "e",
+    "t": 1797581888.7518172
+   },
+   {
+    "dauer": 63.9757866859436,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "AEWFYADzLtmwzH7cXrzn5fG1NuD1y22qgcYbudZApump",
+    "name": "Two Sakuras",
+    "sol": 85.00535907300001,
+    "spaet": false,
+    "symbol": "2SAKURAS",
+    "t": 1797581890.3590364
+   },
+   {
+    "dauer": 41.554266929626465,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "7udUPAjdE57vE9SvQEzjT5GQRhS4huYFYBj8FEFypump",
+    "name": "CASHKITTY",
+    "sol": 0.5167872889999998,
+    "spaet": false,
+    "symbol": "$MEOW$",
+    "t": 1797582002.8441598
    }
   ],
   "uebersicht": 1797580802.6421888
