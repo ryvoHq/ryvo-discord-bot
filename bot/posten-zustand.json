@@ -1020,34 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6578,
+ "laeufe": 6579,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797578059.4009688
   ],
   "stunde": [
-   {
-    "mint": "81u79VUhP4dY3MuNKerBqHgS5BiYb5962SR8tocDrwnN",
-    "spaet": true,
-    "t": 1797575114.195779
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7yg5QEzKQQKCMHxVb3cnGxuZFUCmSGPwb6YeRzabpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797575163.3682013
-   },
-   {
-    "mint": "DSWsf6duoCMRNrMhg2JJBSkH2BKYd5SUkqUAChcJBCUM",
-    "spaet": true,
-    "t": 1797575180.4639552
-   },
    {
     "dauer": 151.84614276885986,
     "ersteller_verkauft": false,
@@ -1297,6 +1276,27 @@
     "spaet": false,
     "symbol": "DOOMSDAY",
     "t": 1797578691.514876
+   },
+   {
+    "mint": "BXU2qcStBMZGZ1RTqX7o4VTg3vU6awm6VaBppG1Zpump",
+    "spaet": true,
+    "t": 1797578801.4343815
+   },
+   {
+    "dauer": 163.02388620376587,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "6FqGDGPM8xjhmJS7K7RnZiKmrxsjFokw4XQSLdhVZ7kD",
+    "name": "Sunny Hamster",
+    "sol": 0.11669254900000012,
+    "spaet": false,
+    "symbol": "SUNNYHAM",
+    "t": 1797578944.682915
+   },
+   {
+    "mint": "7vSeNrxL922oube9LYqVAuMB8DNJHski9DioUCPDpump",
+    "spaet": true,
+    "t": 1797578947.283543
    }
   ],
   "uebersicht": 1797577158.6477501
