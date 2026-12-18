@@ -992,42 +992,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6565,
+ "laeufe": 6566,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797571675.117758,
    1797571975.360164,
    1797574412.7607863
   ],
   "stunde": [
-   {
-    "dauer": 155.64952492713928,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "4jNTvykdCe8X4uMzSo7hfoLCSXELYg8QSUh3Mrf1pump",
-    "name": "Fish",
-    "sol": 0.20627684400000013,
-    "spaet": false,
-    "symbol": "Fih",
-    "t": 1797571537.6194465
-   },
-   {
-    "mint": "BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump",
-    "spaet": true,
-    "t": 1797571554.2583694
-   },
-   {
-    "dauer": 206.17509770393372,
-    "ersteller_verkauft": true,
-    "kaeufer": 189,
-    "mint": "C1K2HLcngKFWHvp7FA3nYVyLnUqFNmgejHAmNq23pump",
-    "name": "The Network",
-    "sol": 85.005359826,
-    "spaet": false,
-    "symbol": "NETWORK",
-    "t": 1797571690.8315442
-   },
    {
     "dauer": 108.29111242294312,
     "ersteller_verkauft": false,
@@ -1408,6 +1380,27 @@
     "spaet": false,
     "symbol": "mimia",
     "t": 1797574931.3773856
+   },
+   {
+    "mint": "81u79VUhP4dY3MuNKerBqHgS5BiYb5962SR8tocDrwnN",
+    "spaet": true,
+    "t": 1797575114.195779
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7yg5QEzKQQKCMHxVb3cnGxuZFUCmSGPwb6YeRzabpump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797575163.3682013
+   },
+   {
+    "mint": "DSWsf6duoCMRNrMhg2JJBSkH2BKYd5SUkqUAChcJBCUM",
+    "spaet": true,
+    "t": 1797575180.4639552
    }
   ],
   "uebersicht": 1797573512.9540825
