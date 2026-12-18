@@ -1020,33 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6625,
+ "laeufe": 6626,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797592131.9622364
+  ],
   "stunde": [
-   {
-    "dauer": 24.167134761810303,
-    "ersteller_verkauft": false,
-    "kaeufer": 36,
-    "mint": "5s9X4pkh45pvJyrqpT7iB1KJEVCsf6XSWHmbzx9hpump",
-    "name": "Freaky Runner Coin",
-    "sol": 2.4235872229999993,
-    "spaet": false,
-    "symbol": "RUNNER",
-    "t": 1797588280.3725872
-   },
-   {
-    "dauer": 645.3760576248169,
-    "ersteller_verkauft": true,
-    "kaeufer": 243,
-    "mint": "7ahMHZdwVQWCCiaGLUayXSjAei61XrMTpk5bZpumVPgJ",
-    "name": "Grab That Ass",
-    "sol": 85.00536004800006,
-    "spaet": false,
-    "symbol": "GTA",
-    "t": 1797588358.093239
-   },
    {
     "dauer": 1.9371473789215088,
     "ersteller_verkauft": false,
@@ -1277,6 +1257,28 @@
     "spaet": false,
     "symbol": "PEERSWAP",
     "t": 1797591497.2886846
+   },
+   {
+    "dauer": 1002.2162268161774,
+    "ersteller_verkauft": true,
+    "kaeufer": 272,
+    "mint": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+    "name": "CatFi",
+    "sol": 85.04334021800003,
+    "spaet": false,
+    "symbol": "CatFi",
+    "t": 1797592028.1955552
+   },
+   {
+    "dauer": 37.83938813209534,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "7BVKq79jU6tg88LQ6CCDJps514p5zdnMAVjgUhVWpump",
+    "name": "Edgeball",
+    "sol": 85.005359151,
+    "spaet": false,
+    "symbol": "Edgeball",
+    "t": 1797592090.1916125
    }
   ],
   "uebersicht": 1797589061.215424
