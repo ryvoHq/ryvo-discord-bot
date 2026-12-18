@@ -992,7 +992,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6504,
+ "laeufe": 6505,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1001,61 +1001,6 @@
    1797557947.7016673
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1797554787.969918
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6LBwFhr2qCGrsVnbwgYjxwwgATY22dLpE36tbwzRpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797554843.4159074
-   },
-   {
-    "dauer": 74.41189050674438,
-    "ersteller_verkauft": false,
-    "kaeufer": 151,
-    "mint": "G8Gt349urzkne2SFDqJWd6kFMLwrvtYj268ks3q2pump",
-    "name": "Edgepad",
-    "sol": 85.00535953299976,
-    "spaet": false,
-    "symbol": "EDGEPAD",
-    "t": 1797554877.9406173
-   },
-   {
-    "dauer": 15.049902200698853,
-    "ersteller_verkauft": false,
-    "kaeufer": 55,
-    "mint": "6ofPe4LAAFoumEkAubTCpkqfW7tnqa4gbj76D7Tzpump",
-    "name": "Taskr",
-    "sol": 85.00535919499993,
-    "spaet": false,
-    "symbol": "TASKR",
-    "t": 1797554884.8144999
-   },
-   {
-    "dauer": 274.6833117008209,
-    "ersteller_verkauft": false,
-    "kaeufer": 359,
-    "mint": "84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump",
-    "name": "edge",
-    "sol": 85.00535987799952,
-    "spaet": false,
-    "symbol": "edge",
-    "t": 1797554925.5458467
-   },
    {
     "dauer": 129.14565229415894,
     "ersteller_verkauft": false,
@@ -1486,9 +1431,74 @@
     "spaet": false,
     "symbol": "🌙 BUCK",
     "t": 1797558197.0406501
+   },
+   {
+    "dauer": 30.701666593551636,
+    "ersteller_verkauft": false,
+    "kaeufer": 78,
+    "mint": "C1wPax8hptPxToN8RfsqJpyhzdjjHwZxn6V9vzuvpump",
+    "name": "X Money",
+    "sol": 85.00535917200004,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797558300.5320399
+   },
+   {
+    "mint": "Yw9aU7vJRyjVzdeHmrnJF1rH9egHTsLzwFdQ6Fnpump",
+    "spaet": true,
+    "t": 1797558322.602249
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump",
+    "name": "Big Titty Christmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTC",
+    "t": 1797558369.130021
+   },
+   {
+    "dauer": 165.94917607307434,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "B9KCJmCA9wFBG8FgFREkF8x92RvcsA5mAHfXJVesKngN",
+    "name": "PUBLICIUM",
+    "sol": 0.3088055909999998,
+    "spaet": false,
+    "symbol": "PUBLI",
+    "t": 1797558381.063036
+   },
+   {
+    "mint": "BiHWvNUYRX6m85qhDm5t7zjde4GiguEFsopY4yg5pump",
+    "spaet": true,
+    "t": 1797558394.6317804
+   },
+   {
+    "dauer": 255.3091197013855,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "4nqTYpRhqi8DDMgYkzDQfA3jqxasfpwYVtHHjLqupump",
+    "name": "ROBTHEMAYHEMBOT",
+    "sol": 0.10152554400000019,
+    "spaet": false,
+    "symbol": "PEPEGROW",
+    "t": 1797558493.4996977
+   },
+   {
+    "dauer": 141.56055092811584,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "7u1thw5LjXtrSZbNJB4jTFxF3rJ42muQcQ99JEnypump",
+    "name": "The Toad Cat",
+    "sol": 0.141838547,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1797558508.2215967
    }
   ],
-  "uebersicht": 1797554907.7736309
+  "uebersicht": 1797558547.4315825
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
