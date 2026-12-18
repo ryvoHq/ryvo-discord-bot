@@ -990,7 +990,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6501,
+ "laeufe": 6502,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -998,27 +998,6 @@
    1797556707.5352838
   ],
   "stunde": [
-   {
-    "mint": "G8icM1tbX7PBqFJQS1tRQxv7zvCp13dLaq3Dqipfpump",
-    "spaet": true,
-    "t": 1797553866.7482178
-   },
-   {
-    "mint": "9cSK1wHVuwMDyRQUr5tLm3S2THFdrPUKSMrmhKCpVytT",
-    "spaet": true,
-    "t": 1797553935.8163211
-   },
-   {
-    "dauer": 10.77938437461853,
-    "ersteller_verkauft": false,
-    "kaeufer": 88,
-    "mint": "59G5uufRvHgq1fxKLsFUcV9Kx7neWFW4B1LdknFFxE9r",
-    "name": "Quantum Peepee⁠",
-    "sol": 77.17077204499995,
-    "spaet": false,
-    "symbol": "PEEPEE",
-    "t": 1797553954.7096968
-   },
    {
     "dauer": 14.33996057510376,
     "ersteller_verkauft": false,
@@ -1529,6 +1508,33 @@
     "spaet": false,
     "symbol": "song",
     "t": 1797557346.7293026
+   },
+   {
+    "mint": "9dieQBTavY8uT9UjK6oq8GQxn6TSC4JNejKucJURpvfu",
+    "spaet": true,
+    "t": 1797557414.4338078
+   },
+   {
+    "dauer": 119.82401084899902,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "3gYY5zJoTt6fxpZUea1XnkQKX2PkbCgPa4CTrymfpump",
+    "name": "lets take a snack break",
+    "sol": 0.7068480329999995,
+    "spaet": false,
+    "symbol": "letssnack",
+    "t": 1797557457.0531647
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+    "name": "Bitcoin Catboy",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTCAT",
+    "t": 1797557531.1172574
    }
   ],
   "uebersicht": 1797554907.7736309
