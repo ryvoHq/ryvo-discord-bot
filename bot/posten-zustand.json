@@ -992,39 +992,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6567,
+ "laeufe": 6568,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797574412.7607863
   ],
   "stunde": [
-   {
-    "mint": "GsV6cg4zuYLPVo5t9Sx3HHYvEPVa9DF1a8RLPrEQBA2w",
-    "spaet": true,
-    "t": 1797572059.1675332
-   },
-   {
-    "mint": "5wAFPh3EyCbtj6Gqg8m86yRcFipkbm7yUYpaadxKAkFQ",
-    "spaet": true,
-    "t": 1797572187.1132708
-   },
-   {
-    "mint": "46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump",
-    "spaet": true,
-    "t": 1797572246.7135284
-   },
-   {
-    "dauer": 35.405895471572876,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "ESNJga7RK8ZCmkSftTRhVxo66XvEdYsKtwCdhaZ6pump",
-    "name": "fluffy",
-    "sol": 0.6083627090000003,
-    "spaet": false,
-    "symbol": "FLUFFY",
-    "t": 1797572281.943803
-   },
    {
     "dauer": 67.69971418380737,
     "ersteller_verkauft": false,
@@ -1388,6 +1362,17 @@
     "spaet": false,
     "symbol": "BPCATE",
     "t": 1797575631.8958979
+   },
+   {
+    "dauer": 518.454758644104,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "E1vDPhbNjwQW4QVMKcABWX1MQRH4fuspKwQAUjiLM9Jw",
+    "name": "Wild Donut",
+    "sol": 0.125983964,
+    "spaet": false,
+    "symbol": "DONUT",
+    "t": 1797575885.5976424
    }
   ],
   "uebersicht": 1797573512.9540825
