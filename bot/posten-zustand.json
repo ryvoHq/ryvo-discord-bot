@@ -1020,35 +1020,14 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6580,
+ "laeufe": 6581,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797578059.4009688
+   1797578059.4009688,
+   1797579601.7451463
   ],
   "stunde": [
-   {
-    "dauer": 518.454758644104,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "E1vDPhbNjwQW4QVMKcABWX1MQRH4fuspKwQAUjiLM9Jw",
-    "name": "Wild Donut",
-    "sol": 0.125983964,
-    "spaet": false,
-    "symbol": "DONUT",
-    "t": 1797575885.5976424
-   },
-   {
-    "dauer": 229.01909852027893,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "3NUa1FFEv3MDehwRe5LLCQhAdfmyQz4yVoX5vGXFpump",
-    "name": "Looksmax CATE",
-    "sol": 0.1357980940000005,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1797575987.066371
-   },
    {
     "dauer": 60.00279402732849,
     "ersteller_verkauft": false,
@@ -1298,6 +1277,27 @@
     "spaet": false,
     "symbol": "X Money",
     "t": 1797579246.3807905
+   },
+   {
+    "dauer": 280.0933096408844,
+    "ersteller_verkauft": true,
+    "kaeufer": 291,
+    "mint": "GNnMvs4Qjq7q8ADD4AcQaDTN2cPgFUyACtu132chpump",
+    "name": "PQC-Sakura",
+    "sol": 85.00535959199995,
+    "spaet": false,
+    "symbol": "PQCS",
+    "t": 1797579309.7874613
+   },
+   {
+    "mint": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump",
+    "spaet": true,
+    "t": 1797579341.92223
+   },
+   {
+    "mint": "85LmoUosRmQ9gvhSv8hgxhPRD686Zf8sGczT28zbpump",
+    "spaet": true,
+    "t": 1797579432.9592452
    }
   ],
   "uebersicht": 1797577158.6477501
