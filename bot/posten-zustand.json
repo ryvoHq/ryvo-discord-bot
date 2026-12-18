@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6632,
+ "laeufe": 6633,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1028,27 +1028,6 @@
    1797593331.850619
   ],
   "stunde": [
-   {
-    "dauer": 105.28543138504028,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "fPWTZYYzju3YNdHr3jEDN9x2wMGHVrCTutc2uPrpump",
-    "name": "Borscht",
-    "sol": 1.1298543139999997,
-    "spaet": false,
-    "symbol": "$BORSCH",
-    "t": 1797590106.9227707
-   },
-   {
-    "mint": "D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9",
-    "spaet": true,
-    "t": 1797590145.896884
-   },
-   {
-    "mint": "7AtKu8ffAYpebg7LfcxPscknZyS5Vn22LNchiX17pump",
-    "spaet": true,
-    "t": 1797590348.9829137
-   },
    {
     "mint": "DUsiiC2dTwFes1PNH22FU4NcZKBJ7iRhGbGsJCUhpump",
     "spaet": true,
@@ -1300,6 +1279,22 @@
     "mint": "CTkU6cwqpw61tGBhkVctNYvxEUdX9qkkE8ZvfEmApump",
     "spaet": true,
     "t": 1797593557.4407763
+   },
+   {
+    "dauer": 37.15157675743103,
+    "ersteller_verkauft": true,
+    "kaeufer": 63,
+    "mint": "4z3FKta5QvqTxaASfoNEbz8g8p7PSR7AuxkwTwANpump",
+    "name": "X Money",
+    "sol": 85.005359192,
+    "spaet": false,
+    "symbol": "X Money",
+    "t": 1797593679.337121
+   },
+   {
+    "mint": "6Eg3khzr7qiUubfi1SRHFV9N8CzP4iNcFBU2GFLrrEmX",
+    "spaet": true,
+    "t": 1797593800.817472
    }
   ],
   "uebersicht": 1797592732.7388315
