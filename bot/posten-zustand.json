@@ -1020,24 +1020,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6618,
+ "laeufe": 6619,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797586912.4464905
   ],
   "stunde": [
-   {
-    "dauer": 181.13520121574402,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "Dz8XfCuohNyWGhdzp97okYtqPuNkZYK8hrN8Hwwypump",
-    "name": "Looksmax CATE",
-    "sol": 0.1413068580000003,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1797586464.8215463
-   },
    {
     "dauer": 91.64773178100586,
     "ersteller_verkauft": false,
@@ -1282,6 +1271,60 @@
     "spaet": false,
     "symbol": "DOOMSDAY",
     "t": 1797589943.89076
+   },
+   {
+    "mint": "DWiPFQDfZB8PNzyg8Xba1H2TZhK2vdVWyYqDKPAXpump",
+    "spaet": true,
+    "t": 1797590017.365163
+   },
+   {
+    "dauer": 194.29238986968994,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "FKM8TqXNStEVwi3U686d5Sv8HGwKF9Cx8TtrMv11pump",
+    "name": "BLEP THE CAT",
+    "sol": 0.08587801199999993,
+    "spaet": false,
+    "symbol": "blep",
+    "t": 1797590046.484732
+   },
+   {
+    "dauer": 16.956157445907593,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "E8uYbpgQfG32jW79AP3r8V8Qf9bom4ZxQBNtNGUthLra",
+    "name": "ASTRA 6.3",
+    "sol": 85.005359113,
+    "spaet": false,
+    "symbol": "ASTRA 6.3",
+    "t": 1797590051.4396927
+   },
+   {
+    "dauer": 29.126188039779663,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4KMnYGGnPWhyQpvpqhFc7rid2VNkb4J3i2MHUuGjpump",
+    "name": "PeerSwap",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEERSWAP",
+    "t": 1797590054.94785
+   },
+   {
+    "dauer": 105.28543138504028,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "fPWTZYYzju3YNdHr3jEDN9x2wMGHVrCTutc2uPrpump",
+    "name": "Borscht",
+    "sol": 1.1298543139999997,
+    "spaet": false,
+    "symbol": "$BORSCH",
+    "t": 1797590106.9227707
+   },
+   {
+    "mint": "D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9",
+    "spaet": true,
+    "t": 1797590145.896884
    }
   ],
   "uebersicht": 1797589061.215424
