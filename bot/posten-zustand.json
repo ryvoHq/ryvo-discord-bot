@@ -1027,22 +1027,11 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6720,
+ "laeufe": 6721,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 69.86190247535706,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "GiWnAuswAJyfmoqCYYMgm3NyUeDRgQv4mjnwV3BSpump",
-    "name": "Carl",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CARL",
-    "t": 1797614525.5506587
-   },
    {
     "dauer": 13.821738481521606,
     "ersteller_verkauft": false,
@@ -1581,6 +1570,44 @@
     "spaet": false,
     "symbol": "USFF",
     "t": 1797618039.5275989
+   },
+   {
+    "dauer": 51.40353178977966,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "GnE5sdghmUwxpURHEn7gqZotzucZg4QhL4McVKNDbh13",
+    "name": "Cat Post Brainrot",
+    "sol": 0.08316965700000001,
+    "spaet": false,
+    "symbol": "CPB",
+    "t": 1797618123.6908746
+   },
+   {
+    "dauer": 308.12750601768494,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "AsP4rU41HZ1YmrFoyrpauzCyLdCMpv1Nkftsy2kdpump",
+    "name": "LMAO",
+    "sol": -0.012080352000000235,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797618144.084935
+   },
+   {
+    "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
+    "spaet": true,
+    "t": 1797618233.6020756
+   },
+   {
+    "dauer": 24.07413339614868,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "HZM1AbpVhASdUyznr6iBH7J37HTApLxJzswKwNYFBTuX",
+    "name": "Girl Cherry",
+    "sol": 0.31646920100000003,
+    "spaet": false,
+    "symbol": "$GRLCHRRY",
+    "t": 1797618272.4858613
    }
   ],
   "uebersicht": 1797615666.0377421
