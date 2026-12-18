@@ -1027,25 +1027,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6683,
+ "laeufe": 6684,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797605533.5551414,
-   1797607684.6754222
+   1797607684.6754222,
+   1797608283.6086833
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "82VtFjY5mkDtG4PKoUDQEzSHXneuFPYEY2hczbtspump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797604534.5082388
-   },
    {
     "dauer": 987.795836687088,
     "ersteller_verkauft": true,
@@ -1301,6 +1291,33 @@
     "spaet": false,
     "symbol": "dogbaton",
     "t": 1797607971.4130843
+   },
+   {
+    "dauer": 76.20654273033142,
+    "ersteller_verkauft": true,
+    "kaeufer": 329,
+    "mint": "GZjhvRCht5zsjpQq4d1kwe2psLc8aMJWgEgYgxaKpump",
+    "name": "Luigi",
+    "sol": 84.44818340999983,
+    "spaet": false,
+    "symbol": "Luigi",
+    "t": 1797608000.304552
+   },
+   {
+    "mint": "7zhev1pvoojQHt1b2Cb2SpEJh8MxzaVV2z4voFQApump",
+    "spaet": true,
+    "t": 1797608078.3087351
+   },
+   {
+    "dauer": 2150.7523415088654,
+    "ersteller_verkauft": false,
+    "kaeufer": 479,
+    "mint": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+    "name": "kiti",
+    "sol": 88.64502736799996,
+    "spaet": false,
+    "symbol": "kiti",
+    "t": 1797608169.6912255
    }
   ],
   "uebersicht": 1797607684.6754222
