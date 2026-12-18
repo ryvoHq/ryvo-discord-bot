@@ -1020,36 +1020,15 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6646,
+ "laeufe": 6647,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797595172.7225978,
-   1797597617.2024093
+   1797597617.2024093,
+   1797597916.8194573
   ],
   "stunde": [
-   {
-    "dauer": 159.71010947227478,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "DCMSCpquf4i15FkTSJYEMLiNMXDkbdHv1PmsCvi2J4GG",
-    "name": "Lumumiux",
-    "sol": 0.19823987600000006,
-    "spaet": false,
-    "symbol": "LMM",
-    "t": 1797594064.5043428
-   },
-   {
-    "dauer": 109.00899457931519,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "CYrAc2n8ZWxxSCTQ9PxDTpo24WQCNivh8emV5RvFpump",
-    "name": "Sakura Fren",
-    "sol": 85.00535914800003,
-    "spaet": false,
-    "symbol": "Ino",
-    "t": 1797594206.755896
-   },
    {
     "dauer": 161.41098880767822,
     "ersteller_verkauft": true,
@@ -1299,6 +1278,50 @@
     "mint": "HqQkXoKz7x7JSRZFF3nRkjMiYejHM6VQofrqnXZ8pump",
     "spaet": true,
     "t": 1797597594.3645709
+   },
+   {
+    "dauer": 331.5261344909668,
+    "ersteller_verkauft": true,
+    "kaeufer": 532,
+    "mint": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump",
+    "name": "Bounded Adaptive Liquidity Loop",
+    "sol": 83.35173876399978,
+    "spaet": false,
+    "symbol": "BALL",
+    "t": 1797597844.9553163
+   },
+   {
+    "dauer": 68.70968818664551,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "5DmnWKgWPPkjEiD1prK3drGyT7Nw96H3yGRCuvZGKXDa",
+    "name": "boyz",
+    "sol": 0.9948792619999995,
+    "spaet": false,
+    "symbol": "BOYZ",
+    "t": 1797597870.4094422
+   },
+   {
+    "dauer": 193.89704203605652,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "CAuv1RpktD4GWtPFLMXJhvxADxeLjMRk18Go6yUuB9Qy",
+    "name": "Google | Official Team",
+    "sol": 85.005359157,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1797597873.0582194
+   },
+   {
+    "dauer": 294.8107395172119,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "68ETP3uRj83WKGUX4m9zPYNwi8n3wEoowYaAGebQpump",
+    "name": "Monkey wif cap",
+    "sol": 0.09506762200000227,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1797597880.9669185
    }
   ],
   "uebersicht": 1797596372.553897
