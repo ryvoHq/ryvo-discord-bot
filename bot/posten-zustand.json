@@ -1020,25 +1020,16 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6584,
+ "laeufe": 6585,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797578059.4009688,
    1797579601.7451463,
-   1797580201.824452
+   1797580201.824452,
+   1797580802.6421888
   ],
   "stunde": [
-   {
-    "mint": "8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump",
-    "spaet": true,
-    "t": 1797576994.5986557
-   },
-   {
-    "mint": "5v5JuEAtGnUfoMs2M6QGzWCRskhnDXKcH93Jb68upump",
-    "spaet": true,
-    "t": 1797577176.373439
-   },
    {
     "dauer": 553.7631561756134,
     "ersteller_verkauft": true,
@@ -1294,9 +1285,42 @@
     "spaet": false,
     "symbol": "PQCS",
     "t": 1797580260.8821933
+   },
+   {
+    "dauer": 2455.048895597458,
+    "ersteller_verkauft": false,
+    "kaeufer": 580,
+    "mint": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+    "name": "Dou Dou",
+    "sol": 97.16771883800007,
+    "spaet": false,
+    "symbol": " 豆豆",
+    "t": 1797580597.9783475
+   },
+   {
+    "dauer": 24.548563480377197,
+    "ersteller_verkauft": true,
+    "kaeufer": 46,
+    "mint": "4eyensAr6WRxgCYEzzKy9P13dH3nEbLDt7u4izogoMiH",
+    "name": "MCU",
+    "sol": 85.00535913299998,
+    "spaet": false,
+    "symbol": "MCU",
+    "t": 1797580637.162182
+   },
+   {
+    "dauer": 1469.0902259349823,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "HkhH9T7NAMmULQRWqijAVLtsev7vXjN2ExoRHBaWpump",
+    "name": "laptop",
+    "sol": 1.2457568099999987,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1797580663.416452
    }
   ],
-  "uebersicht": 1797577158.6477501
+  "uebersicht": 1797580802.6421888
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
