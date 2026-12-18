@@ -1020,7 +1020,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6654,
+ "laeufe": 6655,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1029,11 +1029,6 @@
    1797598816.944241
   ],
   "stunde": [
-   {
-    "mint": "G5KKjkLiwoH6TLFVfBB45UY6nkqKa6Rv9LmBE7mppump",
-    "spaet": true,
-    "t": 1797596455.657226
-   },
    {
     "dauer": 201.10229396820068,
     "ersteller_verkauft": true,
@@ -1326,6 +1321,33 @@
     "spaet": false,
     "symbol": "DICE",
     "t": 1797599785.16357
+   },
+   {
+    "dauer": 184.99870228767395,
+    "ersteller_verkauft": false,
+    "kaeufer": 166,
+    "mint": "BHJWTXiiCgChpcLb2Zryep6gxGBUR1Eo793X1qbopump",
+    "name": "Two Hearts",
+    "sol": 85.00535934099996,
+    "spaet": false,
+    "symbol": "2HEARTS",
+    "t": 1797599843.1223345
+   },
+   {
+    "dauer": 149.13952660560608,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "9Cg1LwR53fWgt7EPFbk8eop1TKuYVCLVVh1m8PeLpump",
+    "name": "Titties Save Lives",
+    "sol": 0.229844028,
+    "spaet": false,
+    "symbol": "Tits",
+    "t": 1797599971.3570583
+   },
+   {
+    "mint": "G76PasSNqBpPZMarwQrJj4JibK9PyFzrkRPxCuN5pump",
+    "spaet": true,
+    "t": 1797600007.9858916
    }
   ],
   "uebersicht": 1797596372.553897
