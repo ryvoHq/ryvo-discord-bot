@@ -1027,29 +1027,13 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6710,
+ "laeufe": 6711,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797612319.9423277
   ],
   "stunde": [
-   {
-    "mint": "5Lk6qb6mFj6T2krKKsBZPF2YtNGWy4ApTGnANeJkPeXx",
-    "spaet": true,
-    "t": 1797611816.5288138
-   },
-   {
-    "dauer": 95.69523167610168,
-    "ersteller_verkauft": true,
-    "kaeufer": 646,
-    "mint": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
-    "name": "Helium Inu",
-    "sol": 85.00536016899983,
-    "spaet": false,
-    "symbol": "HI",
-    "t": 1797611971.268947
-   },
    {
     "dauer": 125.13272190093994,
     "ersteller_verkauft": true,
@@ -1485,9 +1469,75 @@
     "spaet": false,
     "symbol": "AXOL",
     "t": 1797615337.862441
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "divbLDNBhbdLZCqVQQXNjzBRWKX2Gof8NcfgjeApump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1797615391.897147
+   },
+   {
+    "dauer": 68.30100631713867,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+    "name": "WALTER",
+    "sol": 85.40499798500002,
+    "spaet": false,
+    "symbol": "WALTER",
+    "t": 1797615436.826006
+   },
+   {
+    "dauer": 103.4680871963501,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "2hNYDN1XjhmR6YXcu15QLBaMvVB1CqWP22VrtbWcpump",
+    "name": "Waltercoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WALTERCOIN",
+    "t": 1797615513.1293766
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+    "name": "Two Sakuras",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "2SAKURAS",
+    "t": 1797615565.6143546
+   },
+   {
+    "dauer": 334.2374196052551,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "9f6ypR7rU3eJvjchwJ3ktDv2D4FFh1X8V3FuuFAQxCJX",
+    "name": "Project World",
+    "sol": 0.356342714,
+    "spaet": false,
+    "symbol": "PROJECTW",
+    "t": 1797615583.219659
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Qeb1SivqnK4W2ARTLhwFK8UCxgycJgGw2wedv7xpump",
+    "name": "Global Oil Trust Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1797615584.5252883
    }
   ],
-  "uebersicht": 1797611366.0978155
+  "uebersicht": 1797615666.0377421
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
