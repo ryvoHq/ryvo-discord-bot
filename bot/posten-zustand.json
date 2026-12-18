@@ -1035,7 +1035,7 @@
  "lab_scan": "2026-12-18",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 6746,
+ "laeufe": 6747,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1043,33 +1043,6 @@
    1797623862.0756538
   ],
   "stunde": [
-   {
-    "dauer": 126.86549639701843,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "CArZNN8yMpHBv83kjRy6gcBH4CwFzHNYKenLRFFopump",
-    "name": "PEPEUP",
-    "sol": 0.45305763,
-    "spaet": false,
-    "symbol": "PEPEUP",
-    "t": 1797621972.4062603
-   },
-   {
-    "mint": "GafJ2GNqA1h5jmt7Xntd9dE9rNv4qNQTycoegiaTMJD5",
-    "spaet": true,
-    "t": 1797621983.0994027
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "Giwd6MGwMfSAKTwJXyaC1xv7AM9jwaC9Nn5vznCcpump",
-    "name": "Post-Quantum Cat Alliance",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "PQCA",
-    "t": 1797622096.4473212
-   },
    {
     "mint": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
     "spaet": true,
@@ -1383,6 +1356,27 @@
     "spaet": false,
     "symbol": "GrenCAT",
     "t": 1797625374.5935137
+   },
+   {
+    "mint": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+    "spaet": true,
+    "t": 1797625531.5511038
+   },
+   {
+    "dauer": 336.1726896762848,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "7fJ5khXExrbNyQixDrCUgSMrPbfb2HLSydkxyudfpump",
+    "name": "SANTASOL",
+    "sol": 0.1847110289999998,
+    "spaet": false,
+    "symbol": "$SNTA",
+    "t": 1797625674.605681
+   },
+   {
+    "mint": "B2knC5nZWJvwWPPaZsrG3rRGidtQVqZiNex6jHD3pump",
+    "spaet": true,
+    "t": 1797625705.041016
    }
   ],
   "uebersicht": 1797622961.6954925
