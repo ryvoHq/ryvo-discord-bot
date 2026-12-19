@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6974,
+ "laeufe": 6975,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1075,17 +1075,6 @@
    1797687976.2177389
   ],
   "stunde": [
-   {
-    "dauer": 96.30756497383118,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "8chNQ7Rg3xxoD1PpU2dKeGNgHo8f8RN8tyHcoWuSpump",
-    "name": "$CHIMPSHOT",
-    "sol": 1.3555249869999997,
-    "spaet": false,
-    "symbol": "CHIMP",
-    "t": 1797685291.7213542
-   },
    {
     "dauer": 68.64815521240234,
     "ersteller_verkauft": true,
@@ -1323,6 +1312,22 @@
     "mint": "B27Mw8HVYo2rfMrPhTECUNc23Vy379KrXHYMc6kKpump",
     "spaet": true,
     "t": 1797688634.0988576
+   },
+   {
+    "dauer": 0.018394947052001953,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "81vfhtp5F9dJo3LasgKVJvKk5uUnLiLq6wAGmA4pump",
+    "name": "Meowchiavelli",
+    "sol": 85.00535905800001,
+    "spaet": false,
+    "symbol": "MEOWCIA",
+    "t": 1797688749.5568388
+   },
+   {
+    "mint": "FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H",
+    "spaet": true,
+    "t": 1797688853.4201505
    }
   ],
   "uebersicht": 1797687676.0280828
@@ -1382,8 +1387,8 @@
    "zeit": 1797660191.0767007
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797660000000,
-   "zeit": 1797663881.0364385
+   "t": 1797685200000,
+   "zeit": 1797688937.5337503
   }
  },
  "status_nachricht": "1575110333385801839",
