@@ -1066,25 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7012,
+ "laeufe": 7013,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797695930.006285,
    1797698078.6488895
   ],
   "stunde": [
-   {
-    "dauer": 257.8051190376282,
-    "ersteller_verkauft": false,
-    "kaeufer": 554,
-    "mint": "8MrWJd2s8aWXhW8ySmdTsP2U4YA5BgQWuswL8FF8coin",
-    "name": "coin",
-    "sol": 91.59024606399971,
-    "spaet": false,
-    "symbol": "coin",
-    "t": 1797695758.550077
-   },
    {
     "mint": "7d5v9PehgbEpJUvD2dDUFk4HHXyVps8h7FWJ2q2zpump",
     "spaet": true,
@@ -1342,6 +1330,33 @@
     "spaet": false,
     "symbol": "GOAL",
     "t": 1797699054.872697
+   },
+   {
+    "mint": "AecwGdnwUF3WbjHcCkxuSzApTmWo6WyJUrEvokJ1pump",
+    "spaet": true,
+    "t": 1797699431.5191085
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E34NBm9enfoht3okUvGvXdasfe9fCZDD4wJcBHLppump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1797699531.1727498
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6iFyUhzcZXvATAmX3j6amDxNmYpYvdreDyP3hGxUpump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1797699558.965165
    }
   ],
   "uebersicht": 1797699278.6215298
