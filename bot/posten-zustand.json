@@ -1070,7 +1070,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7096,
+ "laeufe": 7097,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1079,55 +1079,6 @@
    1797721002.739991
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "d6rPEcjCVf32pXJg9wPkauko2d8bTDvxwA4bArFpump",
-    "name": "DOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1797718994.0958025
-   },
-   {
-    "mint": "88BUZJkfckfZ3hxm5VH1jCZbmK1VpM6SzGUY1wkUpump",
-    "spaet": true,
-    "t": 1797719040.9539793
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
-    "name": "Christmas Asset",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CA",
-    "t": 1797719044.0798264
-   },
-   {
-    "dauer": 0.00030875205993652344,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "gdP8f2rDWU7nozfYX6dRXQtPjG3e2UJXrcaFytkpump",
-    "name": "Elf On MUSK",
-    "sol": 85.005359068,
-    "spaet": false,
-    "symbol": "ELFON",
-    "t": 1797719054.780593
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-    "name": "Declaude",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DECLAUDE",
-    "t": 1797719087.4793637
-   },
    {
     "dauer": 65.76229786872864,
     "ersteller_verkauft": true,
@@ -1514,6 +1465,28 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1797722514.7382421
+   },
+   {
+    "dauer": 187.31066703796387,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "3E9cFTRvrbvtYgbe8ipqgvUJkpLfFQjM6VrXGh8m5QMj",
+    "name": "Raccoon",
+    "sol": 0.5642524920000002,
+    "spaet": false,
+    "symbol": "RACCOON",
+    "t": 1797722734.037127
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+    "name": "Santa Balls",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTABALLS",
+    "t": 1797722826.4017055
    }
   ],
   "uebersicht": 1797722546.8770027
