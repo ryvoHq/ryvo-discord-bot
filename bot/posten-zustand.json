@@ -1066,47 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7005,
+ "laeufe": 7006,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797693783.8258243,
    1797695930.006285
   ],
   "stunde": [
-   {
-    "dauer": 5.693650245666504,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "29FieoWnDWAvogaJiwBj6EjEpU7GbH4fTtuoBXVPpump",
-    "name": "billion",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "bill",
-    "t": 1797693737.928599
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump",
-    "name": "Tetsuo Wave",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WAVE",
-    "t": 1797693791.8352187
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HH5YVW3gNgcwS2BBzpcrmVh3QBjHzCCujyLsFbwCpump",
-    "name": "CashmereLabs",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CSM",
-    "t": 1797693841.855801
-   },
    {
     "dauer": 20.125206232070923,
     "ersteller_verkauft": false,
@@ -1367,6 +1333,16 @@
     "spaet": false,
     "symbol": "ANTI",
     "t": 1797697088.6357336
+   },
+   {
+    "mint": "7hgNvZbcqDaduXHFZUK3zgiQ1DvUXfTuJPHR9GTFbesT",
+    "spaet": true,
+    "t": 1797697348.8334863
+   },
+   {
+    "mint": "B98hFnMGoZVXZ27Hekgp9KqkWQz1uJaEMSPN9QNLX8SF",
+    "spaet": true,
+    "t": 1797697360.2922015
    }
   ],
   "uebersicht": 1797695630.6244757
