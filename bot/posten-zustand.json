@@ -1067,48 +1067,16 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7058,
+ "laeufe": 7059,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797709382.9042323,
    1797711534.245271,
-   1797712133.6855993
+   1797712133.6855993,
+   1797712433.3848932
   ],
   "stunde": [
-   {
-    "dauer": 265.8884310722351,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump",
-    "name": "Catility",
-    "sol": 85.97744599299999,
-    "spaet": false,
-    "symbol": "CATILITY",
-    "t": 1797708606.02441
-   },
-   {
-    "dauer": 656.4776003360748,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "D6tM1VvrXuRacBpdDh5bFrZ7C8PjhzETDC1mEaggpump",
-    "name": "MAYHEM MODE",
-    "sol": 0.127379158,
-    "spaet": false,
-    "symbol": "MAYHEM",
-    "t": 1797708672.693144
-   },
-   {
-    "dauer": 102.8827223777771,
-    "ersteller_verkauft": true,
-    "kaeufer": 742,
-    "mint": "3vvkEppEv8c8L3GJFFHpq5bcVnW2ZFoRzrv2tfUbTi7j",
-    "name": "Astra Dog Translator",
-    "sol": 85.00536075800022,
-    "spaet": false,
-    "symbol": "BarkLM",
-    "t": 1797708746.6846151
-   },
    {
     "dauer": 190.68990921974182,
     "ersteller_verkauft": true,
@@ -1442,6 +1410,87 @@
     "spaet": false,
     "symbol": "FERSPE",
     "t": 1797712111.5066278
+   },
+   {
+    "dauer": 520.074960231781,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HunM4h2J9VgdT91C2xPN6K7HjsqqnR3hBJAJPDzFpump",
+    "name": "GPT 6.3 Astra",
+    "sol": 0.08055695700000001,
+    "spaet": false,
+    "symbol": "Astra",
+    "t": 1797712143.4323192
+   },
+   {
+    "dauer": 510.2290406227112,
+    "ersteller_verkauft": false,
+    "kaeufer": 380,
+    "mint": "CT3qEKn6dRALwnrX6Zk7dFdXzbgPrpi3XkHLdgBdpump",
+    "name": "Local",
+    "sol": 84.51647134799988,
+    "spaet": false,
+    "symbol": "LOCAL",
+    "t": 1797712159.548674
+   },
+   {
+    "mint": "M7wSaYxncnZVGLxs8nWH4wajVr5AoDcgS6Kdaq1pump",
+    "spaet": true,
+    "t": 1797712196.9279785
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ChgSsVJYAKCjK2kUyPuyS7ijwjwrSzdz4hmnn1THpump",
+    "name": "Christmas Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMASCOIN",
+    "t": 1797712261.4648206
+   },
+   {
+    "mint": "C8TM5RCAMsoJwcWvcvty6U9ArkeYeGdafJNTcF9fpump",
+    "spaet": true,
+    "t": 1797712279.7362742
+   },
+   {
+    "dauer": 918.486686706543,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AUsse1aZxZTtC2u6hDkTba7TY23fUE5W222zvUmBpump",
+    "name": "pepe doge coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEPEDOGE",
+    "t": 1797712310.103625
+   },
+   {
+    "mint": "FqDYSTmW8x2knUHYBK6iHRoCDL7PzAdo291RDE9Npump",
+    "spaet": true,
+    "t": 1797712347.5326512
+   },
+   {
+    "dauer": 999.1153585910797,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GEdvuLt24Y1ZgBAoEWe8hvLgQgsrZ9iGeYmEHKgcpump",
+    "name": "pepe doge coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEPEDOGE",
+    "t": 1797712392.7962317
+   },
+   {
+    "dauer": 979.388179063797,
+    "ersteller_verkauft": true,
+    "kaeufer": 59,
+    "mint": "3yre1rNoFfRY9Cf2Zws3nv9S2S8LPCcCnBEKB6rAcsP1",
+    "name": "BREAKING",
+    "sol": 85.005359175,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1797712430.5959642
    }
   ],
   "uebersicht": 1797710933.8763318
