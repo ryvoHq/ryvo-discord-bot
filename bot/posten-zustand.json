@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6967,
+ "laeufe": 6968,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1074,17 +1074,6 @@
    1797686776.083835
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FepY2NwtDirRFdRWXn871CyodaAsDFtMs8hRww3jpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797683315.952209
-   },
    {
     "dauer": 456.2963557243347,
     "ersteller_verkauft": false,
@@ -1327,6 +1316,27 @@
     "spaet": false,
     "symbol": "SHRINK",
     "t": 1797686703.7252793
+   },
+   {
+    "dauer": 247.14417028427124,
+    "ersteller_verkauft": true,
+    "kaeufer": 94,
+    "mint": "CZpaU8vDMGbKfgrGxU2Mi9cursEAZ7SuKpGQcJEbpump",
+    "name": "monk",
+    "sol": 1.5092058310000016,
+    "spaet": false,
+    "symbol": "monk",
+    "t": 1797686786.2098677
+   },
+   {
+    "mint": "3188AVwrFULYjYELf92z37QFuouXbjuHZ9oBPJvgpump",
+    "spaet": true,
+    "t": 1797686917.33265
+   },
+   {
+    "mint": "FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU",
+    "spaet": true,
+    "t": 1797687024.8910456
    }
   ],
   "uebersicht": 1797683992.238728
