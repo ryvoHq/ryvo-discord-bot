@@ -1067,7 +1067,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7066,
+ "laeufe": 7067,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1077,27 +1077,6 @@
    1797713980.2435884
   ],
   "stunde": [
-   {
-    "mint": "AniBTjRUr9zGXwAHMS87EsNmJAaU8EsNuhSeZ5dHpump",
-    "spaet": true,
-    "t": 1797710872.312051
-   },
-   {
-    "mint": "CsA2rAHtkKdRc8Ha6VDTpjroytHYe8rBcKpzMAbGpump",
-    "spaet": true,
-    "t": 1797710942.9967349
-   },
-   {
-    "dauer": 321.14131450653076,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "CSgoUmvHuQGkDw4ZEYGSVuuZPDeTGEfJaxq5E7HKpump",
-    "name": "Tigrocoin",
-    "sol": 0.9399229809999999,
-    "spaet": false,
-    "symbol": "TGR",
-    "t": 1797710978.4509923
-   },
    {
     "dauer": 169.07240653038025,
     "ersteller_verkauft": true,
@@ -1555,9 +1534,69 @@
     "spaet": false,
     "symbol": "Rothschil",
     "t": 1797714237.681541
+   },
+   {
+    "dauer": 26.419026374816895,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "P58Vb2SZXSt4w1PjYTbxCr8yh5nSXEfANu5wrGSpump",
+    "name": "Animal Language Model",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ALM",
+    "t": 1797714372.346204
+   },
+   {
+    "dauer": 130.57667517662048,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "5qZcLKcY8hKBdEzeEEkt1iTuczTpc3euuam6mr63pump",
+    "name": "uinhim",
+    "sol": 1.527586663000001,
+    "spaet": false,
+    "symbol": "uinhim",
+    "t": 1797714387.5578802
+   },
+   {
+    "dauer": 49.17299556732178,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2SZoysjZyLKTjTMcnwjNceD53mF1BzGsHSUZoJV2pump",
+    "name": "Animal Language Model",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ALM",
+    "t": 1797714392.9811938
+   },
+   {
+    "dauer": 88.32038688659668,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Ud152uaZXjxpyRA4KuJARZPFysxoRgaixAYA1jxpump",
+    "name": "Animal Language Model",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ALM",
+    "t": 1797714431.13323
+   },
+   {
+    "dauer": 175.32256031036377,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "6VQukRswjijNgQePvDv3E9w4V4dErZfHHmpLmGT9pump",
+    "name": "MONEYY",
+    "sol": 0.12713374200000013,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1797714432.1090841
+   },
+   {
+    "mint": "E8puqgGSAh4r8eT5mQQkg27XGzjk6WHo3RmY2CFJpump",
+    "spaet": true,
+    "t": 1797714542.688778
    }
   ],
-  "uebersicht": 1797710933.8763318
+  "uebersicht": 1797714580.3835475
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
