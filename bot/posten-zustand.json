@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7000,
+ "laeufe": 7001,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1074,50 +1074,6 @@
    1797695930.006285
   ],
   "stunde": [
-   {
-    "dauer": 141.83779525756836,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "6183GCZo2Y28bSsNnENXRLQEUAo4PP5rAzxxxSncpump",
-    "name": "green cat",
-    "sol": 18.231721119000003,
-    "spaet": false,
-    "symbol": "GrenCAT",
-    "t": 1797692401.5979595
-   },
-   {
-    "dauer": 422.79602217674255,
-    "ersteller_verkauft": false,
-    "kaeufer": 170,
-    "mint": "7fmtmv8A24h8Ne9Q5mSxGFxT7aNbQTgN4yc3fMgMpump",
-    "name": "Banthropic",
-    "sol": 85.03385685200004,
-    "spaet": false,
-    "symbol": "Banthropic",
-    "t": 1797692429.0754116
-   },
-   {
-    "dauer": 10.14065670967102,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "BK7pPAKDABMAJaqp9TQiyYCCJr3pxwq1sS4rM2SCpump",
-    "name": "Project Kimchi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIMCHI",
-    "t": 1797692443.0225806
-   },
-   {
-    "dauer": 23.422383546829224,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "6wmj5Hne7kbhAH95Ket6dEoy4M4sDAAJsyRkd2nWpump",
-    "name": "Project Kimchi",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIMCHI",
-    "t": 1797692541.6779642
-   },
    {
     "dauer": 135.4814157485962,
     "ersteller_verkauft": false,
@@ -1308,6 +1264,16 @@
     "spaet": false,
     "symbol": "coin",
     "t": 1797695758.550077
+   },
+   {
+    "mint": "7d5v9PehgbEpJUvD2dDUFk4HHXyVps8h7FWJ2q2zpump",
+    "spaet": true,
+    "t": 1797696127.1605284
+   },
+   {
+    "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
+    "spaet": true,
+    "t": 1797696200.081728
    }
   ],
   "uebersicht": 1797695630.6244757
