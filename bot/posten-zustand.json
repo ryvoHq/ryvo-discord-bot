@@ -1062,24 +1062,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6956,
+ "laeufe": 6957,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797681246.128654
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "C4SDSvxV8hCBwyszSu7EkJGrQdA3n8Z9wUprjq4ipump",
-    "name": "SOWHOSRIGHT",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WHOSRIGHT",
-    "t": 1797680178.558842
-   },
    {
     "dauer": 268.3067800998688,
     "ersteller_verkauft": true,
@@ -1322,9 +1311,36 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797683628.1740642
+   },
+   {
+    "dauer": 217.78027057647705,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "HUakbzqdyq9EoUFbtf4DPGtmdgdqo8buRd9WyBEhpump",
+    "name": "MoonGoat",
+    "sol": 1.6518789010000001,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1797683696.9037998
+   },
+   {
+    "mint": "AAQi6F3L25UyJmqPoAWQWUMbYGPVRRocDpC6KYaHpump",
+    "spaet": true,
+    "t": 1797683891.974409
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "m2pn37RsZmkjDpNxfiMTdRVfQtXecgfL7SHa6yUpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1797683956.667311
    }
   ],
-  "uebersicht": 1797680345.7262957
+  "uebersicht": 1797683992.238728
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
