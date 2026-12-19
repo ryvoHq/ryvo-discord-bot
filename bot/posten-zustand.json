@@ -1066,23 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7013,
+ "laeufe": 7014,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797698078.6488895
   ],
   "stunde": [
-   {
-    "mint": "7d5v9PehgbEpJUvD2dDUFk4HHXyVps8h7FWJ2q2zpump",
-    "spaet": true,
-    "t": 1797696127.1605284
-   },
-   {
-    "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
-    "spaet": true,
-    "t": 1797696200.081728
-   },
    {
     "dauer": 298.94764256477356,
     "ersteller_verkauft": true,
@@ -1357,6 +1347,39 @@
     "spaet": false,
     "symbol": "GTFS",
     "t": 1797699558.965165
+   },
+   {
+    "dauer": 502.37477922439575,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "DqCGfYjLwZCFywRd8VNigda2uyfhxAdhnKKmSAoYpump",
+    "name": "mao",
+    "sol": 0.5052096280000015,
+    "spaet": false,
+    "symbol": "MAO",
+    "t": 1797699599.1898198
+   },
+   {
+    "dauer": 0.008048295974731445,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
+    "name": "Meowchiavelli",
+    "sol": 43.82424696100001,
+    "spaet": false,
+    "symbol": "MEOWCIA",
+    "t": 1797699721.518376
+   },
+   {
+    "dauer": 795.0991837978363,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "3KKmAQ4sfGf4w3xVArgDkdUwYnGCF5qx7eCJDfLuXzgU",
+    "name": "GRANDPA MORURAUS",
+    "sol": 1.5526379239999997,
+    "spaet": false,
+    "symbol": "MORURAUS",
+    "t": 1797699795.4915826
    }
   ],
   "uebersicht": 1797699278.6215298
