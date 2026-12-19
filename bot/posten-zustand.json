@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7044,
+ "laeufe": 7045,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1076,44 +1076,6 @@
    1797707582.9107869
   ],
   "stunde": [
-   {
-    "dauer": 19.186460733413696,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Tv1JwjDybsy3fxhb66CPa9YaBazBrzbpSGE6H9Lpump",
-    "name": "blind ape",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLINDAPE",
-    "t": 1797704714.7726607
-   },
-   {
-    "mint": "9t8tBWtkVAhWdsBkPnwgnkoZ56a453njpCNWMqB5pump",
-    "spaet": true,
-    "t": 1797704774.008815
-   },
-   {
-    "dauer": 31.80717158317566,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CJ98wi4zSaugU2cUj4c8YhC2bDwQpVeU8UWyiWExpump",
-    "name": "blind ape",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLINDAPE",
-    "t": 1797704852.9531195
-   },
-   {
-    "dauer": 38.39845609664917,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "6p6uWEuT3Z1shYJNKZhWWyLGKUETkN35JQNV3ffKpump",
-    "name": "hoodinu",
-    "sol": 85.00535913499999,
-    "spaet": false,
-    "symbol": "HOODINU",
-    "t": 1797704853.4427319
-   },
    {
     "dauer": 92.70949959754944,
     "ersteller_verkauft": false,
@@ -1762,6 +1724,33 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1797708151.224296
+   },
+   {
+    "dauer": 125.71347212791443,
+    "ersteller_verkauft": true,
+    "kaeufer": 602,
+    "mint": "FrAYX9cndrW7KRxgJ8DBTrdABGuBwSJJBxRjRjsDpump",
+    "name": "Sovereign Inu",
+    "sol": 84.78216027400009,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1797708230.8553383
+   },
+   {
+    "mint": "DqZpUDNwKiAWLLmKqieHx7zsa3LJZ3eBbQ9f4KPpump",
+    "spaet": true,
+    "t": 1797708328.3618135
+   },
+   {
+    "dauer": 410.53188705444336,
+    "ersteller_verkauft": false,
+    "kaeufer": 643,
+    "mint": "dZRyAE8tBAdeNujJHnT2s64Q95A38o36jLpxfCCpump",
+    "name": "Knox",
+    "sol": 85.00536122199962,
+    "spaet": false,
+    "symbol": "KNOX",
+    "t": 1797708469.7345088
    }
   ],
   "uebersicht": 1797707283.0589046
