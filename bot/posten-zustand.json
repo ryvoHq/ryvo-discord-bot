@@ -1054,7 +1054,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6869,
+ "laeufe": 6870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1063,17 +1063,6 @@
    1797659292.1236594
   ],
   "stunde": [
-   {
-    "dauer": 142.60775208473206,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "Hey4AtyWXLGfR7zpShUdSCNoydzQXvmJd7tpfqLJpump",
-    "name": "Santas sack",
-    "sol": 0.20299590699999992,
-    "spaet": false,
-    "symbol": "sack",
-    "t": 1797656194.6329908
-   },
    {
     "dauer": 1045.2136130332947,
     "ersteller_verkauft": true,
@@ -1359,6 +1348,11 @@
     "mint": "53crTfYp3HzPXXkUMRDeBjBSmqqdhQPQdG82mHsppump",
     "spaet": true,
     "t": 1797659500.6001403
+   },
+   {
+    "mint": "DJkYXKvnPxwXWNRGpgNmjRzdJn25LwDHgneaQt7Upump",
+    "spaet": true,
+    "t": 1797659719.504655
    }
   ],
   "uebersicht": 1797657444.1698346
