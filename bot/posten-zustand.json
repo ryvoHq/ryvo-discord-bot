@@ -1053,7 +1053,7 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6829,
+ "laeufe": 6830,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1061,50 +1061,6 @@
    1797647386.307783
   ],
   "stunde": [
-   {
-    "dauer": 33.63718295097351,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "9cXHytxKix75fqFyYJNrZdepHpt7QxL15T6MUiDdpump",
-    "name": "wind",
-    "sol": 1.5387589079999997,
-    "spaet": false,
-    "symbol": "wind",
-    "t": 1797644778.1119657
-   },
-   {
-    "dauer": 220.60004496574402,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "HPHsH9MfwA2G6HDhnqiP9fLCDZujoty4cK48v4PNpump",
-    "name": "ULTRAPAID",
-    "sol": 0.11662395700000047,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797644947.214963
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
-    "name": "tipcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "tip",
-    "t": 1797644993.5858998
-   },
-   {
-    "dauer": 1080.2071423530579,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "9JtPxWJkw1QkRBqS3hv4EwbrGrezERJNpoV3MrGNpump",
-    "name": "MitsukiCoin",
-    "sol": 0.011309365999999807,
-    "spaet": false,
-    "symbol": "Mitsuki",
-    "t": 1797645023.3067572
-   },
    {
     "dauer": 36.6711540222168,
     "ersteller_verkauft": false,
@@ -1380,6 +1336,27 @@
     "spaet": false,
     "symbol": "CLAVICULAR",
     "t": 1797648085.3365812
+   },
+   {
+    "mint": "8F1FMgrpnWzX4wEmsvwW2oBgHBASo9QVx7ekatfCpump",
+    "spaet": true,
+    "t": 1797648393.7405279
+   },
+   {
+    "dauer": 73.71935677528381,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "4dRUW9xn3UN9TAKUYANi2Nh6a6JJvosBWnL4CR3Bp7Zg",
+    "name": "Protonex",
+    "sol": 0.15776477599999997,
+    "spaet": false,
+    "symbol": "PROT67",
+    "t": 1797648477.199077
+   },
+   {
+    "mint": "3xeknP8bzY9tVjQ6XTgPc4jSg3hpjyRoRwxnrmH3kXhw",
+    "spaet": true,
+    "t": 1797648489.4267032
    }
   ],
   "uebersicht": 1797646486.8922276
