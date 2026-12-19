@@ -1066,22 +1066,11 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7024,
+ "laeufe": 7025,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 292.869455575943,
-    "ersteller_verkauft": true,
-    "kaeufer": 49,
-    "mint": "B6Z51Snpg5YLzaaVRMoWVsbz3it9LqUjsuQvST7pump",
-    "name": "My Turn",
-    "sol": 1.4926965950000037,
-    "spaet": false,
-    "symbol": "GOAL",
-    "t": 1797699054.872697
-   },
    {
     "mint": "AecwGdnwUF3WbjHcCkxuSzApTmWo6WyJUrEvokJ1pump",
     "spaet": true,
@@ -1364,9 +1353,52 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1797702578.5775375
+   },
+   {
+    "dauer": 20.65500783920288,
+    "ersteller_verkauft": false,
+    "kaeufer": 134,
+    "mint": "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump",
+    "name": "UNEMPLOYED CORP.",
+    "sol": 85.00535933900005,
+    "spaet": false,
+    "symbol": "UNEMPLOYED",
+    "t": 1797702627.5712264
+   },
+   {
+    "mint": "BhvM2xbb79QeFc1A9Yn1yWFVywJmveaXwFwiem1tpump",
+    "spaet": true,
+    "t": 1797702667.3916976
+   },
+   {
+    "dauer": 301.0601100921631,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "92Rxbwv9sPb2pvwVU1Y1WNeRqYeUGKQBg8YtVaWApump",
+    "name": "Doge AI",
+    "sol": 0.07908480399999998,
+    "spaet": false,
+    "symbol": "Doge AI",
+    "t": 1797702740.9621103
+   },
+   {
+    "dauer": 339.2260627746582,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "FDiHpfYpvmF5AhDqW5cw5BdwDsjr2BrCUXUuD6vvpump",
+    "name": "Chaos Goose",
+    "sol": 1.1345417179999995,
+    "spaet": false,
+    "symbol": "HONK",
+    "t": 1797702784.280814
+   },
+   {
+    "mint": "FcFngDGB7NsAgm1xsKrDuMAKgEKH6SKACesQuw62pump",
+    "spaet": true,
+    "t": 1797702835.5038624
    }
   ],
-  "uebersicht": 1797699278.6215298
+  "uebersicht": 1797702927.0917656
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
