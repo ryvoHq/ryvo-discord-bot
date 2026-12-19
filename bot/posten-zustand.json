@@ -1040,48 +1040,20 @@
  "indizes_tag": "2026-12-18",
  "krypto_tag": "2026-12-18",
  "lab_log_tag": "2026-12-18",
- "lab_scan": "2026-12-18",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-19",
+ "lab_tageslog": [
+  "Long PEPE 00:12 UTC, open at 0.0040",
+  "Long Nasdaq 100 00:12 UTC, open at 27,860"
+ ],
  "lab_woche": "2026-W50",
- "laeufe": 6794,
+ "laeufe": 6795,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797637037.9820738
+   1797637037.9820738,
+   1797639138.2954786
   ],
   "stunde": [
-   {
-    "mint": "AhKEGY8TinKPUmhUz1EucFQi1uFKkx7UJeqbvGYkpump",
-    "spaet": true,
-    "t": 1797635383.675899
-   },
-   {
-    "dauer": 2057.4293501377106,
-    "ersteller_verkauft": false,
-    "kaeufer": 51,
-    "mint": "7AcH6SrcitSfrejFESynBivXTb1vhCv3Y7xz9w2bpump",
-    "name": "clavicular world",
-    "sol": 85.00535912800004,
-    "spaet": false,
-    "symbol": "clav",
-    "t": 1797635488.3609328
-   },
-   {
-    "dauer": 76.95855617523193,
-    "ersteller_verkauft": false,
-    "kaeufer": 289,
-    "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-    "name": "KING",
-    "sol": 85.00552129899982,
-    "spaet": false,
-    "symbol": "KING",
-    "t": 1797635488.5510855
-   },
-   {
-    "mint": "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump",
-    "spaet": true,
-    "t": 1797635538.2721343
-   },
    {
     "mint": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
     "spaet": true,
@@ -1400,6 +1372,72 @@
     "spaet": false,
     "symbol": "Shao",
     "t": 1797638831.2414618
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+    "name": "Anime Jesus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Jesus",
+    "t": 1797638864.4710937
+   },
+   {
+    "dauer": 189.64472079277039,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "DxrXm6rkdXyaujGYRUz8CwVPEii1u8owkK5N7RVApump",
+    "name": "Chaotic Rocket",
+    "sol": 3.2552555950000004,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1797638887.7634861
+   },
+   {
+    "dauer": 227.34214520454407,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "4JaVK1LhyWH1jnRy3wi4uw4AmQeB7fK8Rn4G3CP6pump",
+    "name": "lazy dur",
+    "sol": -0.009607748999999867,
+    "spaet": false,
+    "symbol": "LZY DUR",
+    "t": 1797638927.2896323
+   },
+   {
+    "dauer": 1175.9757878780365,
+    "ersteller_verkauft": false,
+    "kaeufer": 473,
+    "mint": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+    "name": "Blue Gigabart",
+    "sol": 74.12695844299967,
+    "spaet": false,
+    "symbol": "BGB",
+    "t": 1797638961.685102
+   },
+   {
+    "dauer": 154.88274598121643,
+    "ersteller_verkauft": false,
+    "kaeufer": 346,
+    "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+    "name": "The Trench 100",
+    "sol": 91.90675623699994,
+    "spaet": false,
+    "symbol": "T100",
+    "t": 1797639076.8253455
+   },
+   {
+    "dauer": 57.76736855506897,
+    "ersteller_verkauft": true,
+    "kaeufer": 516,
+    "mint": "Cstpm8w5sXnvf1hAw5J8T4c6FC1rh7CGc498ePBZpump",
+    "name": "The Halo Effect⁠",
+    "sol": 83.81605541299997,
+    "spaet": false,
+    "symbol": "Halo",
+    "t": 1797639136.0987177
    }
   ],
   "uebersicht": 1797638237.9692044

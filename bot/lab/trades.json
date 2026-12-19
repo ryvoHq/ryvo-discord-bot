@@ -408,5 +408,35 @@
   "hoch": 1.0748,
   "tief": 1.067,
   "nachricht": "1582913069489594479"
+ },
+ {
+  "id": "2026-12-19-kPEPE",
+  "coin": "kPEPE",
+  "name": "PEPE",
+  "seite": "long",
+  "eroeffnet": "2026-12-19T00:12:21.978067+00:00",
+  "einstieg": 0.003968,
+  "stop": 0.003551107142857143,
+  "ziel": 0.004801785714285714,
+  "grund": "Daily close 0.0040 above the prior 20-day high 0.0039 and above the 50-day average 0.0039.",
+  "status": "offen",
+  "hoch": 0.003968,
+  "tief": 0.003968,
+  "nachricht": "1583638087739777134"
+ },
+ {
+  "id": "2026-12-19-xyz:XYZ100",
+  "coin": "xyz:XYZ100",
+  "name": "Nasdaq 100",
+  "seite": "long",
+  "eroeffnet": "2026-12-19T00:12:26.917734+00:00",
+  "einstieg": 27860.0,
+  "stop": 26844.285714285714,
+  "ziel": 29891.428571428572,
+  "grund": "Daily close 27,851 above the prior 20-day high 27,776 and above the 50-day average 27,025.",
+  "status": "offen",
+  "hoch": 27860.0,
+  "tief": 27860.0,
+  "nachricht": "1583638109575450775"
  }
 ]
