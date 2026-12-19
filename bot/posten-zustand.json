@@ -1066,32 +1066,15 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7046,
+ "laeufe": 7047,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797705397.0927074,
    1797705696.4053807,
    1797706296.6032681,
    1797707582.9107869
   ],
   "stunde": [
-   {
-    "dauer": 438.2269010543823,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "86WYzdgNK9uCw9ZorT9JwZgkLsR9b6ZZbninqtcHpump",
-    "name": "blind ape",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLINDAPE",
-    "t": 1797705261.2177253
-   },
-   {
-    "mint": "3q27m9S1GvsAzSn11QN7jBaMFxf8smoMib7zvY3XcDMw",
-    "spaet": true,
-    "t": 1797705471.3730292
-   },
    {
     "mint": "E9eik2h2mLAnfeGmmWnP5sjZ7m1q6LAFFQVAwsAHwuwf",
     "spaet": true,
@@ -1745,6 +1728,28 @@
     "spaet": false,
     "symbol": "BarkLM",
     "t": 1797708746.6846151
+   },
+   {
+    "dauer": 190.68990921974182,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "7mNg5BmLwm7poLrC5pZsh1PaPsGA1MKKbnFikyGVpump",
+    "name": "MJ",
+    "sol": 0.08507254100000032,
+    "spaet": false,
+    "symbol": "$HEEHEE$",
+    "t": 1797708885.542625
+   },
+   {
+    "dauer": 1326.575864315033,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "BRPtUV85WH1V7N8vTdx9JXHrr9kVehtN2N4iaMMVpump",
+    "name": "Doge AI",
+    "sol": 0.027306040999999726,
+    "spaet": false,
+    "symbol": "Doge AI",
+    "t": 1797708906.30099
    }
   ],
   "uebersicht": 1797707283.0589046
