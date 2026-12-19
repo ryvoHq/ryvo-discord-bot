@@ -1066,12 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7034,
+ "laeufe": 7035,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797703227.3294795,
-   1797705397.0927074
+   1797705397.0927074,
+   1797705696.4053807
   ],
   "stunde": [
    {
@@ -1519,6 +1520,60 @@
     "spaet": false,
     "symbol": "BLINDAPE",
     "t": 1797705261.2177253
+   },
+   {
+    "mint": "3q27m9S1GvsAzSn11QN7jBaMFxf8smoMib7zvY3XcDMw",
+    "spaet": true,
+    "t": 1797705471.3730292
+   },
+   {
+    "mint": "E9eik2h2mLAnfeGmmWnP5sjZ7m1q6LAFFQVAwsAHwuwf",
+    "spaet": true,
+    "t": 1797705500.637555
+   },
+   {
+    "dauer": 80.50927662849426,
+    "ersteller_verkauft": false,
+    "kaeufer": 241,
+    "mint": "9WNHnGJLb3pKZFwcNTz9k4G4QS8z68qfMTQyZumXKz4p",
+    "name": "flo",
+    "sol": 85.00535983499992,
+    "spaet": false,
+    "symbol": "flo",
+    "t": 1797705548.8200955
+   },
+   {
+    "dauer": 612.41756772995,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "mJpkHiCr24u4516ZGWpfY4KCtJCc46qkMGBp1A4pump",
+    "name": "Breast Lovers",
+    "sol": 0.08802975200000007,
+    "spaet": false,
+    "symbol": "BL",
+    "t": 1797705587.8317323
+   },
+   {
+    "dauer": 857.228981256485,
+    "ersteller_verkauft": false,
+    "kaeufer": 285,
+    "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+    "name": "SixM",
+    "sol": 91.13137603299998,
+    "spaet": false,
+    "symbol": "SixM",
+    "t": 1797705667.6352563
+   },
+   {
+    "dauer": 102.87205767631531,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "D99FUwj4Kr3VWX1kML1xrais5HS87dDb3h4Aupfipump",
+    "name": "Thor",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "THOR",
+    "t": 1797705680.9172497
    }
   ],
   "uebersicht": 1797702927.0917656
