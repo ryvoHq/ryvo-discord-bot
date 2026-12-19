@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6987,
+ "laeufe": 6988,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1074,27 +1074,6 @@
    1797690738.9888592
   ],
   "stunde": [
-   {
-    "dauer": 0.018394947052001953,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "81vfhtp5F9dJo3LasgKVJvKk5uUnLiLq6wAGmA4pump",
-    "name": "Meowchiavelli",
-    "sol": 85.00535905800001,
-    "spaet": false,
-    "symbol": "MEOWCIA",
-    "t": 1797688749.5568388
-   },
-   {
-    "mint": "FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H",
-    "spaet": true,
-    "t": 1797688853.4201505
-   },
-   {
-    "mint": "4CMgaaEzELtoMvMci6RBVR1WduyE9N4b6uESZAvDpump",
-    "spaet": true,
-    "t": 1797688951.5211694
-   },
    {
     "mint": "E97Jryuf3TMpP8fTuxTXmq5RPaR6epRd7bKCYkGLpump",
     "spaet": true,
@@ -1398,6 +1377,61 @@
     "mint": "8zGt4tGV3Drajd1F849wRABNcjKYMkG8rcmX4emTpump",
     "spaet": true,
     "t": 1797692197.904312
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yPti7qq5vXDJBmdgPmpKVjFo2x3i5456F7P4Tespump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797692293.8471196
+   },
+   {
+    "dauer": 141.83779525756836,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "6183GCZo2Y28bSsNnENXRLQEUAo4PP5rAzxxxSncpump",
+    "name": "green cat",
+    "sol": 18.231721119000003,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1797692401.5979595
+   },
+   {
+    "dauer": 422.79602217674255,
+    "ersteller_verkauft": false,
+    "kaeufer": 170,
+    "mint": "7fmtmv8A24h8Ne9Q5mSxGFxT7aNbQTgN4yc3fMgMpump",
+    "name": "Banthropic",
+    "sol": 85.03385685200004,
+    "spaet": false,
+    "symbol": "Banthropic",
+    "t": 1797692429.0754116
+   },
+   {
+    "dauer": 10.14065670967102,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BK7pPAKDABMAJaqp9TQiyYCCJr3pxwq1sS4rM2SCpump",
+    "name": "Project Kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797692443.0225806
+   },
+   {
+    "dauer": 23.422383546829224,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "6wmj5Hne7kbhAH95Ket6dEoy4M4sDAAJsyRkd2nWpump",
+    "name": "Project Kimchi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1797692541.6779642
    }
   ],
   "uebersicht": 1797691984.1080768
