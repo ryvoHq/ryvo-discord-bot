@@ -1066,59 +1066,15 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7039,
+ "laeufe": 7040,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797703227.3294795,
    1797705397.0927074,
    1797705696.4053807,
    1797706296.6032681
   ],
   "stunde": [
-   {
-    "dauer": 1629.7284178733826,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "2TfZMWXp5pv4q3LmLpuBESQVyMmWJxkrtfgkQbEUpump",
-    "name": "SpaceX Christmas",
-    "sol": 85.00535913100005,
-    "spaet": false,
-    "symbol": "SPACEX GIFT",
-    "t": 1797703121.319302
-   },
-   {
-    "dauer": 1505.4019422531128,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "9KZK5ueWcZavzvJF3vdXbThBwNEikgoBE6gSn2ewpump",
-    "name": "991 Ronaldo",
-    "sol": 3.324061531999998,
-    "spaet": false,
-    "symbol": "CR991",
-    "t": 1797703191.2032065
-   },
-   {
-    "mint": "ESbkW6mGsvwn18RZ2TqKpZaTfCHgLAyXz8BXV1EYpump",
-    "spaet": true,
-    "t": 1797703349.1725693
-   },
-   {
-    "dauer": 67.68444800376892,
-    "ersteller_verkauft": false,
-    "kaeufer": 206,
-    "mint": "3is7YNTetc1SFVj5TsWHMWwPFXNU1pqCnDJETZpKpump",
-    "name": "The Mog-scot",
-    "sol": 89.55323417400005,
-    "spaet": false,
-    "symbol": "Tony",
-    "t": 1797703368.9935076
-   },
-   {
-    "mint": "2mGx9N4gXWscF5pcL3jSZBr6h97WFmbb5EfUUKMEpump",
-    "spaet": true,
-    "t": 1797703370.1168997
-   },
    {
     "dauer": 158.2420632839203,
     "ersteller_verkauft": true,
@@ -1677,6 +1633,39 @@
     "spaet": false,
     "symbol": "SANTARALLY",
     "t": 1797706682.384202
+   },
+   {
+    "dauer": 121.93709015846252,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "7NojiPm76moSwrS29jExT9rF3EoMHwTRgnLFD7KEwvRy",
+    "name": "Tibozonik Gnome",
+    "sol": 0.206424915,
+    "spaet": false,
+    "symbol": "TBZNKG",
+    "t": 1797706906.5690897
+   },
+   {
+    "dauer": 68.47753667831421,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "4z33C3ALv5siAgCShDkTvXTW2Ywq688PL2eyGFT4pump",
+    "name": "westworld",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WESTWORLD",
+    "t": 1797706916.4651284
+   },
+   {
+    "dauer": 107.25722742080688,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3qt5vb3pHss8XLky6wgonNuXnK1YKMrBCvUfSNeVpump",
+    "name": "westworld",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WESTWORLD",
+    "t": 1797706978.40268
    }
   ],
   "uebersicht": 1797702927.0917656
@@ -1712,20 +1701,20 @@
    "zeit": 1797609865.4040706
   },
   "fvg:ETH": {
-   "t": 1797642000000,
-   "zeit": 1797645885.1921241
+   "t": 1797703200000,
+   "zeit": 1797706982.2658799
   },
   "fvg:SOL": {
    "t": 1797642000000,
    "zeit": 1797645885.1921241
   },
   "fvg:xyz:GOLD": {
-   "t": 1797588000000,
-   "zeit": 1797591830.6957154
+   "t": 1797703200000,
+   "zeit": 1797706982.2658799
   },
   "fvg:xyz:SP500": {
-   "t": 1797606000000,
-   "zeit": 1797609865.4040706
+   "t": 1797703200000,
+   "zeit": 1797706982.2658799
   },
   "fvg:xyz:XYZ100": {
    "t": 1797609600000,
