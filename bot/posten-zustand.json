@@ -1067,7 +1067,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7086,
+ "laeufe": 7087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1077,27 +1077,6 @@
    1797719802.777649
   ],
   "stunde": [
-   {
-    "mint": "C9nzXB5jXBSzEcQqCQ652cyebpfSrP3TDrM1p6onpump",
-    "spaet": true,
-    "t": 1797716374.1290517
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E1VyA3Tc1UVaJ2mmwn4jmEuDdo9xb1CA9wwzXfA9pump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797716455.1243596
-   },
-   {
-    "mint": "Bgi2rFovD8mSw1fHRP9x2ui5qS3eLpq6XtQNo6KHpump",
-    "spaet": true,
-    "t": 1797716487.836498
-   },
    {
     "dauer": 166.26132488250732,
     "ersteller_verkauft": true,
@@ -1648,6 +1627,44 @@
     "spaet": false,
     "symbol": "fsfdd",
     "t": 1797719745.1136687
+   },
+   {
+    "mint": "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
+    "spaet": true,
+    "t": 1797719876.5465293
+   },
+   {
+    "dauer": 67.02559232711792,
+    "ersteller_verkauft": true,
+    "kaeufer": 605,
+    "mint": "CSrSV1NM2KEWMBZPQKdaxVdyMdZQKDSzMCE2WswWpump",
+    "name": "Elon Coin",
+    "sol": 87.07305209299992,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1797720056.2187371
+   },
+   {
+    "dauer": 65.73209166526794,
+    "ersteller_verkauft": true,
+    "kaeufer": 90,
+    "mint": "B8pXQKmMbWrTsHXdB2NtowSuBpfzF9EF7TLAwCaDpump",
+    "name": "Universal Inu",
+    "sol": 85.519795265,
+    "spaet": false,
+    "symbol": "UI",
+    "t": 1797720062.1747425
+   },
+   {
+    "dauer": 360.73852705955505,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "5UddD1iBueRbQU5oV26kRcpdwV4imaDy2xjs4XQXdcAK",
+    "name": "Selank MAYNE",
+    "sol": 0.023670515999999923,
+    "spaet": false,
+    "symbol": "SLNKMY",
+    "t": 1797720102.3926702
    }
   ],
   "uebersicht": 1797718251.5834546
