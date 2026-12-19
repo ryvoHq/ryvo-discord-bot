@@ -1066,37 +1066,15 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6976,
+ "laeufe": 6977,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797685875.9573524,
    1797686776.083835,
-   1797687976.2177389
+   1797687976.2177389,
+   1797689539.2166796
   ],
   "stunde": [
-   {
-    "dauer": 146.36618328094482,
-    "ersteller_verkauft": true,
-    "kaeufer": 58,
-    "mint": "FDESsgp3pfMdukTFszLBJDVLH1hzR83urWxL3twM2VeF",
-    "name": "Starbucks Corporation",
-    "sol": 85.00535918900002,
-    "spaet": false,
-    "symbol": "STARBUCKS",
-    "t": 1797685750.8520637
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JmZcebN99aoV5LcsdgfzCih8PjemYxCj8AQEDRbpump",
-    "name": "WCSR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WCSR",
-    "t": 1797685904.932291
-   },
    {
     "mint": "5MYoGpKvsyPDq6ASd8TGMRg9XPqtAkRM681Cyxvypump",
     "spaet": true,
@@ -1338,6 +1316,33 @@
     "spaet": false,
     "symbol": "DOOMSDAY",
     "t": 1797689183.2326238
+   },
+   {
+    "dauer": 716.0103015899658,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump",
+    "name": "taya popstar",
+    "sol": 85.00535920199997,
+    "spaet": false,
+    "symbol": "TAYA",
+    "t": 1797689355.6207857
+   },
+   {
+    "mint": "EPC6AC5Rm21QvGwrHYj2femK4vYDVyF6CNh5apnzC4BA",
+    "spaet": true,
+    "t": 1797689503.5268152
+   },
+   {
+    "dauer": 292.3631680011749,
+    "ersteller_verkauft": false,
+    "kaeufer": 547,
+    "mint": "92DBgLaRu5Gsdb26HPppa8bwxAvzn9Tp2bppCfYCjnfp",
+    "name": "Post Quantum Artificial Inu",
+    "sol": 82.9063674129998,
+    "spaet": false,
+    "symbol": "PQAI",
+    "t": 1797689529.2685223
    }
   ],
   "uebersicht": 1797687676.0280828
