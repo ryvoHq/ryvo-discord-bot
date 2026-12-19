@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-18",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-18",
+ "chart_tag": "2026-12-19",
  "ebenen_krypto": "2026-12-19",
  "ebenen_trad": "2026-12-18",
  "ezb_tag": "2026-12-18",
@@ -1052,7 +1052,7 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-18",
- "krypto_tag": "2026-12-18",
+ "krypto_tag": "2026-12-19",
  "lab_log_tag": "2026-12-18",
  "lab_scan": "2026-12-19",
  "lab_tageslog": [
@@ -1062,46 +1062,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6884,
+ "laeufe": 6885,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797660492.2050555
   ],
   "stunde": [
-   {
-    "dauer": 83.59058141708374,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "4SyH7sZNfg9kwUnuszKZm6m9MeDQkazbJ1Q2vGRGpump",
-    "name": "AssButtCumDickErectionFartGooc",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ASSBUTTCUMDIC",
-    "t": 1797660131.4229357
-   },
-   {
-    "dauer": 433.6212296485901,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "x8Lha6paLcQagmM95opkhvtmEDmWW5fhUfsnNue9jKu",
-    "name": "Herald Waffle Dispatch",
-    "sol": 0.032925999000000136,
-    "spaet": false,
-    "symbol": "$HWD",
-    "t": 1797660181.6874003
-   },
-   {
-    "dauer": 59.89576983451843,
-    "ersteller_verkauft": false,
-    "kaeufer": 81,
-    "mint": "BmwF41vBiVhWdK3xwjSe7Cx4EjevfyLyB1rJ25tUpump",
-    "name": "A Horse Everyday",
-    "sol": 85.00535920100002,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1797660198.155731
-   },
    {
     "dauer": 601.288223028183,
     "ersteller_verkauft": true,
@@ -1317,6 +1284,17 @@
     "spaet": false,
     "symbol": "X",
     "t": 1797663061.057974
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BXxn81xYHC1HZvPqtoNYMb92zRrPa8begcrVEV98pump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797663856.3113694
    }
   ],
   "uebersicht": 1797661438.7539043
@@ -1376,8 +1354,8 @@
    "zeit": 1797660191.0767007
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797620400000,
-   "zeit": 1797624249.7969246
+   "t": 1797660000000,
+   "zeit": 1797663881.0364385
   }
  },
  "status_nachricht": "1575110333385801839",
