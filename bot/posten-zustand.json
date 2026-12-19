@@ -1066,49 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7025,
+ "laeufe": 7026,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797703227.3294795
+  ],
   "stunde": [
-   {
-    "mint": "AecwGdnwUF3WbjHcCkxuSzApTmWo6WyJUrEvokJ1pump",
-    "spaet": true,
-    "t": 1797699431.5191085
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E34NBm9enfoht3okUvGvXdasfe9fCZDD4wJcBHLppump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1797699531.1727498
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6iFyUhzcZXvATAmX3j6amDxNmYpYvdreDyP3hGxUpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797699558.965165
-   },
-   {
-    "dauer": 502.37477922439575,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "DqCGfYjLwZCFywRd8VNigda2uyfhxAdhnKKmSAoYpump",
-    "name": "mao",
-    "sol": 0.5052096280000015,
-    "spaet": false,
-    "symbol": "MAO",
-    "t": 1797699599.1898198
-   },
    {
     "dauer": 0.008048295974731445,
     "ersteller_verkauft": false,
@@ -1396,6 +1360,61 @@
     "mint": "FcFngDGB7NsAgm1xsKrDuMAKgEKH6SKACesQuw62pump",
     "spaet": true,
     "t": 1797702835.5038624
+   },
+   {
+    "dauer": 134.73921942710876,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "6kaJM8LT8nGTfbQVAxT57C2ZuaW4JpQyAB4yiuQGpump",
+    "name": "Starlink Aviation",
+    "sol": 85.00535913800002,
+    "spaet": false,
+    "symbol": "SKYLINK",
+    "t": 1797702936.3148856
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump",
+    "name": "Tetsuo Wave",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WAVE",
+    "t": 1797702981.264576
+   },
+   {
+    "dauer": 635.6889560222626,
+    "ersteller_verkauft": true,
+    "kaeufer": 525,
+    "mint": "7V8te69ruoijRkaHPq9xrm1U5stDrTsoWQ4U4rB7pump",
+    "name": "PlaySixM",
+    "sol": 81.3325569559997,
+    "spaet": false,
+    "symbol": "SixM",
+    "t": 1797702990.5553596
+   },
+   {
+    "dauer": 1629.7284178733826,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "2TfZMWXp5pv4q3LmLpuBESQVyMmWJxkrtfgkQbEUpump",
+    "name": "SpaceX Christmas",
+    "sol": 85.00535913100005,
+    "spaet": false,
+    "symbol": "SPACEX GIFT",
+    "t": 1797703121.319302
+   },
+   {
+    "dauer": 1505.4019422531128,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "9KZK5ueWcZavzvJF3vdXbThBwNEikgoBE6gSn2ewpump",
+    "name": "991 Ronaldo",
+    "sol": 3.324061531999998,
+    "spaet": false,
+    "symbol": "CR991",
+    "t": 1797703191.2032065
    }
   ],
   "uebersicht": 1797702927.0917656
