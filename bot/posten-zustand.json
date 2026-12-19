@@ -1066,29 +1066,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6964,
+ "laeufe": 6965,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797685875.9573524
   ],
   "stunde": [
-   {
-    "dauer": 298.86959624290466,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "rrimdPZ5TRqZeDWLw3NJdVwtnUMyFTTnjXWdn6Vpump",
-    "name": "Inutility",
-    "sol": 0.037837714000000085,
-    "spaet": false,
-    "symbol": "$INU",
-    "t": 1797682342.4731812
-   },
-   {
-    "mint": "7azjNk4qQUt25mveQjReXLD16mCPehMJNZe9SMe9otFx",
-    "spaet": true,
-    "t": 1797682485.2971666
-   },
    {
     "dauer": 241.86937141418457,
     "ersteller_verkauft": true,
@@ -1331,6 +1315,27 @@
     "spaet": false,
     "symbol": "STARBUCKS",
     "t": 1797685750.8520637
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JmZcebN99aoV5LcsdgfzCih8PjemYxCj8AQEDRbpump",
+    "name": "WCSR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WCSR",
+    "t": 1797685904.932291
+   },
+   {
+    "mint": "5MYoGpKvsyPDq6ASd8TGMRg9XPqtAkRM681Cyxvypump",
+    "spaet": true,
+    "t": 1797685959.5226412
+   },
+   {
+    "mint": "Ep7NcbBEpPpBHGnJqqgSTJMejPZAJmXprNxJrZKWpump",
+    "spaet": true,
+    "t": 1797686137.0709891
    }
   ],
   "uebersicht": 1797683992.238728
