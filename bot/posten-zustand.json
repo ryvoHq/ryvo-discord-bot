@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7011,
+ "laeufe": 7012,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1074,50 +1074,6 @@
    1797698078.6488895
   ],
   "stunde": [
-   {
-    "dauer": 305.24739384651184,
-    "ersteller_verkauft": false,
-    "kaeufer": 67,
-    "mint": "H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump",
-    "name": "Oatmeow",
-    "sol": 85.66958561700002,
-    "spaet": false,
-    "symbol": "Oatmeow",
-    "t": 1797695575.6532123
-   },
-   {
-    "dauer": 612.355185508728,
-    "ersteller_verkauft": false,
-    "kaeufer": 81,
-    "mint": "AUxBgY9gny87eKLmpTRrfqsB7FVnGPFzKd9affbcpump",
-    "name": "A Horse Everyday",
-    "sol": 84.55583846200004,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1797695638.19664
-   },
-   {
-    "dauer": 71.01374530792236,
-    "ersteller_verkauft": false,
-    "kaeufer": 136,
-    "mint": "pYm5AfH4oQB9AnJocUZ8Six95kkc7sB5efai8Hupump",
-    "name": "Two Hearts",
-    "sol": 80.74856913699996,
-    "spaet": false,
-    "symbol": "2HEARTS",
-    "t": 1797695645.6910691
-   },
-   {
-    "dauer": 64.80789256095886,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "CMHpevk5mEMa7QQMZ4i6hyhFUSK5tPQuBofb3Dz4pump",
-    "name": "CASHKITTY",
-    "sol": 0.793270591,
-    "spaet": false,
-    "symbol": "$MEOW$",
-    "t": 1797695659.502777
-   },
    {
     "dauer": 257.8051190376282,
     "ersteller_verkauft": false,
@@ -1364,9 +1320,31 @@
     "spaet": false,
     "symbol": "CHIMP",
     "t": 1797698857.701794
+   },
+   {
+    "dauer": 98.72659373283386,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "F4DVqEj2GNHfT4o1UXqsaCYuWh5nuYp3iAc8WfBtpump",
+    "name": "beer",
+    "sol": 0.37760879399999975,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1797699014.718518
+   },
+   {
+    "dauer": 292.869455575943,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "B6Z51Snpg5YLzaaVRMoWVsbz3it9LqUjsuQvST7pump",
+    "name": "My Turn",
+    "sol": 1.4926965950000037,
+    "spaet": false,
+    "symbol": "GOAL",
+    "t": 1797699054.872697
    }
   ],
-  "uebersicht": 1797695630.6244757
+  "uebersicht": 1797699278.6215298
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
