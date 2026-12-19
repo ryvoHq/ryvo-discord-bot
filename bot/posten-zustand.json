@@ -1062,22 +1062,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6946,
+ "laeufe": 6947,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797681246.128654
+  ],
   "stunde": [
-   {
-    "dauer": 54.17109417915344,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "AAiFWu4WZ8nsFm67ApWAzAJ8rhYKuvn3VVEH9tsQExpJ",
-    "name": "Golden Banana",
-    "sol": 1.9848578180000003,
-    "spaet": false,
-    "symbol": "GOLDENBA",
-    "t": 1797677397.647807
-   },
    {
     "dauer": 86.71942591667175,
     "ersteller_verkauft": true,
@@ -1304,6 +1295,28 @@
     "mint": "DJoVAVogLdNmv29axdt7dn6tEE7mczsBbPqNJmugpump",
     "spaet": true,
     "t": 1797680802.1148288
+   },
+   {
+    "dauer": 391.5585696697235,
+    "ersteller_verkauft": false,
+    "kaeufer": 511,
+    "mint": "HCKAqosYfriczGCD1t8EAqd54y4QnEeYVAR1ybQdpump",
+    "name": "SoichiCoin",
+    "sol": 84.75602747499983,
+    "spaet": false,
+    "symbol": "SOICHI",
+    "t": 1797680976.2012277
+   },
+   {
+    "dauer": 910.1674001216888,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "ggyZfGGxy83YUGEehaAwLASbHYAQVynidzYM6EetgHj",
+    "name": "Mega Donut",
+    "sol": 0.02581244600000017,
+    "spaet": false,
+    "symbol": "DONUT",
+    "t": 1797681180.4665086
    }
   ],
   "uebersicht": 1797680345.7262957
