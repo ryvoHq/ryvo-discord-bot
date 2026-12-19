@@ -1053,19 +1053,15 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6834,
+ "laeufe": 6835,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797646786.5364716,
-   1797647386.307783
+   1797647386.307783,
+   1797650148.4527001
   ],
   "stunde": [
-   {
-    "mint": "GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump",
-    "spaet": true,
-    "t": 1797646517.4500113
-   },
    {
     "dauer": 659.6281898021698,
     "ersteller_verkauft": true,
@@ -1380,9 +1376,42 @@
     "spaet": false,
     "symbol": "QUOTA",
     "t": 1797649798.686679
+   },
+   {
+    "dauer": 236.42338180541992,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "HZfv1oPTznC8iDUci7RfxcDqifS89Z7mhL66hqjbpump",
+    "name": "Turbo Stack",
+    "sol": 0.05716428999999997,
+    "spaet": false,
+    "symbol": "TBO",
+    "t": 1797649927.7336452
+   },
+   {
+    "dauer": 1260.5431926250458,
+    "ersteller_verkauft": true,
+    "kaeufer": 783,
+    "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+    "name": "Santa Claus",
+    "sol": 80.91727282199979,
+    "spaet": false,
+    "symbol": "Santa",
+    "t": 1797650005.490385
+   },
+   {
+    "dauer": 14.997481107711792,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BXpsJGiW5BvWiYzWPUJkwpHb14Z6q1oQFGWfot1Mjjt4",
+    "name": "SCHLONG",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SCHLONG",
+    "t": 1797650018.9698806
    }
   ],
-  "uebersicht": 1797646486.8922276
+  "uebersicht": 1797650148.4527001
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
