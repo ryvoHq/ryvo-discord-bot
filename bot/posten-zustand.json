@@ -1062,16 +1062,11 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6890,
+ "laeufe": 6891,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "En6oskbfhPSAi3y8BGymfvonLn2Bu1TvkYvLusQKRpPr",
-    "spaet": true,
-    "t": 1797662076.971793
-   },
    {
     "dauer": 206.21809339523315,
     "ersteller_verkauft": true,
@@ -1230,6 +1225,17 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1797665273.0076222
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "TpKWxbgjhu3dTbo3vJyeYg8TRqbS6YKcG3CTDVWpump",
+    "name": "National Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOF",
+    "t": 1797665449.0610995
    }
   ],
   "uebersicht": 1797665082.3873854
