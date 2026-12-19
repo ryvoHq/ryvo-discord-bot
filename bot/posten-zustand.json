@@ -1050,10 +1050,11 @@
  "lab_tageslog": [
   "Long PEPE 00:12 UTC, open at 0.0040",
   "Long Nasdaq 100 00:12 UTC, open at 27,860",
-  "Short XRP closed, win +0.93R"
+  "Short XRP closed, win +0.93R",
+  "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6868,
+ "laeufe": 6869,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1353,6 +1354,11 @@
     "mint": "4BJY6afWd21KPTcY9y2zCReoXkkJWfDZhoceBXmipump",
     "spaet": true,
     "t": 1797659084.4158103
+   },
+   {
+    "mint": "53crTfYp3HzPXXkUMRDeBjBSmqqdhQPQdG82mHsppump",
+    "spaet": true,
+    "t": 1797659500.6001403
    }
   ],
   "uebersicht": 1797657444.1698346
