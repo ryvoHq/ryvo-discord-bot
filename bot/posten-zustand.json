@@ -1053,46 +1053,14 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6824,
+ "laeufe": 6825,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797646786.5364716
+   1797646786.5364716,
+   1797647386.307783
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8LD7HsfrZUTVBSK2STSv1zn9HFxYvBVpyM4o2RgHpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797643565.265491
-   },
-   {
-    "dauer": 391.2296862602234,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "GdcWJHrbb69MNbJ1oSQRMkAFu3SvFr57NQhDDxFjpump",
-    "name": "pain",
-    "sol": 0.044003321999999886,
-    "spaet": false,
-    "symbol": "PAIN",
-    "t": 1797643701.3602066
-   },
-   {
-    "dauer": 42.726964712142944,
-    "ersteller_verkauft": false,
-    "kaeufer": 56,
-    "mint": "CmQQsaowU4iCg9thivFJzm8Q1buf8djLg2xZEPPDpump",
-    "name": "Brok",
-    "sol": 27.478383326,
-    "spaet": false,
-    "symbol": "BROK",
-    "t": 1797643711.3849866
-   },
    {
     "mint": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump",
     "spaet": true,
@@ -1340,6 +1308,39 @@
     "spaet": false,
     "symbol": "QUOTA",
     "t": 1797646922.1244774
+   },
+   {
+    "dauer": 553.6049077510834,
+    "ersteller_verkauft": false,
+    "kaeufer": 774,
+    "mint": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+    "name": "SONIA",
+    "sol": 80.02223126799943,
+    "spaet": false,
+    "symbol": "SONIA",
+    "t": 1797647208.6988904
+   },
+   {
+    "dauer": 373.13649559020996,
+    "ersteller_verkauft": true,
+    "kaeufer": 79,
+    "mint": "3EJH4urQmKUVzWYN5TgM3cqiaa55XQbB9L65G9ji1yGQ",
+    "name": "Claude | Official",
+    "sol": 85.00535920400003,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1797647273.872732
+   },
+   {
+    "dauer": 107.61022329330444,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "GbgWLRsGp6dJVt3iF9eipZth3faCi1YLRQt6HdsFpump",
+    "name": "wind",
+    "sol": 0.5033299719999997,
+    "spaet": false,
+    "symbol": "wind",
+    "t": 1797647352.6883218
    }
   ],
   "uebersicht": 1797646486.8922276
