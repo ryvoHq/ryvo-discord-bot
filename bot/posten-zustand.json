@@ -1062,10 +1062,12 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6893,
+ "laeufe": 6894,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797666583.219549
+  ],
   "stunde": [
    {
     "dauer": 370.6594808101654,
@@ -1181,6 +1183,39 @@
     "spaet": false,
     "symbol": "song",
     "t": 1797665954.1287546
+   },
+   {
+    "dauer": 2364.0166194438934,
+    "ersteller_verkauft": true,
+    "kaeufer": 718,
+    "mint": "3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump",
+    "name": "Quindecillionaire",
+    "sol": 85.32180732099985,
+    "spaet": false,
+    "symbol": "Q48",
+    "t": 1797666360.8274176
+   },
+   {
+    "dauer": 883.2001714706421,
+    "ersteller_verkauft": true,
+    "kaeufer": 77,
+    "mint": "9a8rvAQRFJg87Q4StkedG7XJgTwXiD2ubk91WFBYrQKV",
+    "name": "Hermes",
+    "sol": 85.00535930500003,
+    "spaet": false,
+    "symbol": "HERMES",
+    "t": 1797666394.4967647
+   },
+   {
+    "dauer": 1120.9130585193634,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "4jNDJPtJe6hnRLt4gmM4Ca7VwxdY254iLaWeWkoKpump",
+    "name": "人类智能",
+    "sol": 0.23592001299999965,
+    "spaet": false,
+    "symbol": "智",
+    "t": 1797666439.4890406
    }
   ],
   "uebersicht": 1797665082.3873854
