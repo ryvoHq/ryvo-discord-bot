@@ -1067,54 +1067,15 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7077,
+ "laeufe": 7078,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797713980.2435884,
    1797716151.8633826,
    1797717051.7019346,
    1797717051.7019346
   ],
   "stunde": [
-   {
-    "dauer": 281.60777020454407,
-    "ersteller_verkauft": true,
-    "kaeufer": 497,
-    "mint": "45iYZhxXkXvN8nH8By39WHdJfnBH4dsVg6fs4Kxxpump",
-    "name": "Animal Language Model",
-    "sol": 88.70900215799927,
-    "spaet": false,
-    "symbol": "ALM",
-    "t": 1797713834.6637442
-   },
-   {
-    "mint": "8GgY949erc77MYuv3imW6QrnQRFnLdVEEitcySDRpump",
-    "spaet": true,
-    "t": 1797713849.1898892
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3oZFJ9DyqC65vMiGK6DdC1X3j9zYXq5tx1kbmw2YEKsv",
-    "name": "サクラ",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Sakura",
-    "t": 1797713854.4928
-   },
-   {
-    "dauer": 218.6462230682373,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "2ZcpMeyqszcj9RUizADEPBKg57NN12tQWwAwTZ8wpump",
-    "name": "SATINU",
-    "sol": 0.5012620540000008,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1797713930.9963062
-   },
    {
     "mint": "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump",
     "spaet": true,
@@ -1676,6 +1637,17 @@
     "spaet": false,
     "symbol": "100x",
     "t": 1797717300.8316786
+   },
+   {
+    "dauer": 438.54276418685913,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "BMvurBaxTo6G3QZYaSZDi4pC8ASBg48SCFT3y1wkpump",
+    "name": "JUMP tramp",
+    "sol": 0.3205011380000004,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1797717549.2705944
    }
   ],
   "uebersicht": 1797714580.3835475
@@ -1740,7 +1712,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-18",
+ "swing_tag": "2026-12-19",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-19"
