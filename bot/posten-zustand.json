@@ -1062,18 +1062,15 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6911,
+ "laeufe": 6912,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797669063.863538
+   1797669063.863538,
+   1797671507.9898338,
+   1797671507.9898338
   ],
   "stunde": [
-   {
-    "mint": "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
-    "spaet": true,
-    "t": 1797667888.8400607
-   },
    {
     "dauer": 267.2686576843262,
     "ersteller_verkauft": true,
@@ -1287,6 +1284,39 @@
     "spaet": false,
     "symbol": "SANTAMUS",
     "t": 1797671080.3700576
+   },
+   {
+    "dauer": 320.70314025878906,
+    "ersteller_verkauft": true,
+    "kaeufer": 533,
+    "mint": "7rBgRwajyC9ZCKLu9Nr1jenY2Kz46dSmmaJAvuV2pump",
+    "name": "Collective Engine",
+    "sol": 85.00536069199973,
+    "spaet": false,
+    "symbol": "Collective",
+    "t": 1797671214.1568527
+   },
+   {
+    "dauer": 482.21966195106506,
+    "ersteller_verkauft": true,
+    "kaeufer": 513,
+    "mint": "Ejz4AtwALFid94MNgepj5oMtiE1igKZqFQgPUQ65pump",
+    "name": "Equilibrium",
+    "sol": 85.0053611019993,
+    "spaet": false,
+    "symbol": "EQUIL",
+    "t": 1797671377.4752614
+   },
+   {
+    "dauer": 159.02270102500916,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "H1XF4Er9145iy8EenEcKPuponQpBRbTRqDGaEqe8KLkh",
+    "name": "Crabito HELMET",
+    "sol": 0.010459654999999197,
+    "spaet": false,
+    "symbol": "PET",
+    "t": 1797671476.4742064
    }
   ],
   "uebersicht": 1797668764.134859
