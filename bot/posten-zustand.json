@@ -1067,13 +1067,14 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7064,
+ "laeufe": 7065,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797711534.245271,
    1797712133.6855993,
-   1797712433.3848932
+   1797712433.3848932,
+   1797713980.2435884
   ],
   "stunde": [
    {
@@ -1501,6 +1502,49 @@
     "spaet": false,
     "symbol": "TJ",
     "t": 1797713668.087327
+   },
+   {
+    "mint": "F5W5cv5RUmCFy54goXQuLyrV8dUodrf3gaqDLRp1pump",
+    "spaet": true,
+    "t": 1797713720.9637003
+   },
+   {
+    "dauer": 281.60777020454407,
+    "ersteller_verkauft": true,
+    "kaeufer": 497,
+    "mint": "45iYZhxXkXvN8nH8By39WHdJfnBH4dsVg6fs4Kxxpump",
+    "name": "Animal Language Model",
+    "sol": 88.70900215799927,
+    "spaet": false,
+    "symbol": "ALM",
+    "t": 1797713834.6637442
+   },
+   {
+    "mint": "8GgY949erc77MYuv3imW6QrnQRFnLdVEEitcySDRpump",
+    "spaet": true,
+    "t": 1797713849.1898892
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3oZFJ9DyqC65vMiGK6DdC1X3j9zYXq5tx1kbmw2YEKsv",
+    "name": "サクラ",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Sakura",
+    "t": 1797713854.4928
+   },
+   {
+    "dauer": 218.6462230682373,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "2ZcpMeyqszcj9RUizADEPBKg57NN12tQWwAwTZ8wpump",
+    "name": "SATINU",
+    "sol": 0.5012620540000008,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1797713930.9963062
    }
   ],
   "uebersicht": 1797710933.8763318
