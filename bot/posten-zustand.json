@@ -1062,24 +1062,13 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6910,
+ "laeufe": 6911,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797669063.863538
   ],
   "stunde": [
-   {
-    "dauer": 44.87847137451172,
-    "ersteller_verkauft": false,
-    "kaeufer": 66,
-    "mint": "3UKKz7N3ERG66gLLpiXZgbjtLGyFvi9WKqTux4H6pump",
-    "name": "AgenC",
-    "sol": 85.005359159,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797667380.351225
-   },
    {
     "mint": "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
     "spaet": true,
@@ -1265,6 +1254,39 @@
     "spaet": false,
     "symbol": "SANTARALLY",
     "t": 1797670889.9197454
+   },
+   {
+    "dauer": 476.2180211544037,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "3VekBaihVio2e2S4sQi38tRuK7E4LKYxuHXmXitRpump",
+    "name": "The Amazon Monkey",
+    "sol": 0.36861306800000004,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1797670993.9336162
+   },
+   {
+    "dauer": 246.89081597328186,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "93RG15bsHkUQ5MwBaSYgRvnWssW7yN8zRNSfLwkk2VUR",
+    "name": "Three",
+    "sol": 0.19614450700000008,
+    "spaet": false,
+    "symbol": "THREE",
+    "t": 1797671041.1615522
+   },
+   {
+    "dauer": 281.81804609298706,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+    "name": "Santa Optimus",
+    "sol": 85.00516000199998,
+    "spaet": false,
+    "symbol": "SANTAMUS",
+    "t": 1797671080.3700576
    }
   ],
   "uebersicht": 1797668764.134859
