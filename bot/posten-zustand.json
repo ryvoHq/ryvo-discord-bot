@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7001,
+ "laeufe": 7002,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1074,17 +1074,6 @@
    1797695930.006285
   ],
   "stunde": [
-   {
-    "dauer": 135.4814157485962,
-    "ersteller_verkauft": false,
-    "kaeufer": 138,
-    "mint": "8iYgGknNf9fG1ZAG4LyvM3i64FSw2v2WK5VoNuSBpump",
-    "name": "AgenC",
-    "sol": 81.09200219199994,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797692806.3538444
-   },
    {
     "dauer": 715.3236510753632,
     "ersteller_verkauft": false,
@@ -1274,6 +1263,33 @@
     "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
     "spaet": true,
     "t": 1797696200.081728
+   },
+   {
+    "dauer": 298.94764256477356,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "HoY5AsdFtX93TT78WgzBbPL2oT992ycTNDBouXc2pump",
+    "name": "Rizzmas",
+    "sol": -0.27554474500000004,
+    "spaet": false,
+    "symbol": "RIZZMAS",
+    "t": 1797696313.927279
+   },
+   {
+    "mint": "4pxS92PXGLTExKbFKzFtkL7cJjxrMwNT5X86SpWb2yDN",
+    "spaet": true,
+    "t": 1797696447.1128206
+   },
+   {
+    "dauer": 7.086559295654297,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FJxFxhmXUaaJVrcmyTbe54KAXnv9pVGoDtQ9vYvfpump",
+    "name": "BUY ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797696515.8664155
    }
   ],
   "uebersicht": 1797695630.6244757
