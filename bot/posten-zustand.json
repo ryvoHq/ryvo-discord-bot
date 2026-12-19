@@ -1062,32 +1062,11 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6886,
+ "laeufe": 6887,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 136.0283236503601,
-    "ersteller_verkauft": false,
-    "kaeufer": 183,
-    "mint": "9NHNAYLBA8E38kYqR7B8jAapRgQkFTRTYBQ5rxwRpump",
-    "name": "AgenC",
-    "sol": 80.40486554099999,
-    "spaet": false,
-    "symbol": "AgenC",
-    "t": 1797660778.1385214
-   },
-   {
-    "mint": "36bjsGiN7AsRcSNDosvFkt1moBZUu1snYEezNDRs24Hk",
-    "spaet": true,
-    "t": 1797660833.275852
-   },
-   {
-    "mint": "AYmJRuQWyTohccgez1wqUAzjjF1zLLwJWkcqxAsLpump",
-    "spaet": true,
-    "t": 1797660836.9731464
-   },
    {
     "mint": "2jXsoVahHCevdZ5Z79DP7ZDqeATBbgDpKoGcvKftzVHf",
     "spaet": true,
@@ -1260,6 +1239,44 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1797663856.3113694
+   },
+   {
+    "dauer": 747.7284505367279,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "HfhvSg1uY8xtJRrjZ71GCedpzkywNESHfeE8qpwDpump",
+    "name": "Snake ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FOXHOUND ",
+    "t": 1797664395.1593072
+   },
+   {
+    "mint": "ADgx35Vn5Xsq1Mqh9RtkiR2jvhabP15A7SDX6GxnvFUS",
+    "spaet": true,
+    "t": 1797664414.3637683
+   },
+   {
+    "dauer": 273.6975619792938,
+    "ersteller_verkauft": false,
+    "kaeufer": 171,
+    "mint": "ArTHEUWNjW7qeA7i6YGUhSWATui1qDgGxJjDTTRDpump",
+    "name": "Two Hearts",
+    "sol": 84.74631291200012,
+    "spaet": false,
+    "symbol": "2HEARTS",
+    "t": 1797664453.680253
+   },
+   {
+    "dauer": 15.063598871231079,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "FP4XxSw37R1FCVaxMLztjDQdMfJKgcZkJo1QiBD7pump",
+    "name": "goku coin",
+    "sol": 1.9132680570000002,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797664481.1692965
    }
   ],
   "uebersicht": 1797661438.7539043
