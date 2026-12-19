@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 19.12.2026 00:13 UTC · 16 abgeschlossen · 2 Gewinner · Summe -11.29R · 8 offen
+**Stand:** 19.12.2026 00:18 UTC · 17 abgeschlossen · 3 Gewinner · Summe -10.36R · 7 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 2 | EUR/USD | short | 2026-12-01T00:10 | 1.0887 | 1.0965 | 1.0732 | zu (target) | 1.0731 | +1.87 | Breakout carried to 2R in 14 days. |
 | 3 | TSLA | long | 2026-12-01T00:10 | 412.4 | 388.7 | 459.8 | zu (stop) | 372.5 | -1.70 | Stopped after 6 days; best point was +0.7R. |
 | 4 | BTC | short | 2026-12-04T00:14 | 52,683 | 57,912 | 42,226 | zu (target) | 42,056 | +2.02 | Breakout carried to 2R in 2 days. |
-| 5 | XRP | short | 2026-12-04T00:14 | 0.8500 | 0.9311 | 0.6878 | offen | – | – |  |
+| 5 | XRP | short | 2026-12-04T00:14 | 0.8500 | 0.9311 | 0.6878 | zu (time) | 0.7734 | +0.93 | No follow-through in 15 days (best point +1.9R). |
 | 6 | ETH | short | 2026-12-05T00:13 | 1,400.8 | 1,569.2 | 1,064.0 | offen | – | – |  |
 | 7 | SOL | short | 2026-12-05T00:13 | 56.48 | 64.42 | 40.60 | offen | – | – |  |
 | 8 | DOGE | short | 2026-12-05T00:13 | 0.0459 | 0.0522 | 0.0335 | offen | – | – |  |
