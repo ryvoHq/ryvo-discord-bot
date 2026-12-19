@@ -1053,53 +1053,14 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6862,
+ "laeufe": 6863,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797654099.8101354,
    1797656544.206451,
    1797657143.7631724
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5KjuC8YLrYEpCR1dbWxSqAg9PRzygkx38PsHzP2Hpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797653922.6853216
-   },
-   {
-    "mint": "iaNCLKbDw3ZYTK9shndRCwWLFj4fJ8qz33gr5dipump",
-    "spaet": true,
-    "t": 1797654055.4503393
-   },
-   {
-    "dauer": 51.41263794898987,
-    "ersteller_verkauft": false,
-    "kaeufer": 172,
-    "mint": "EiXQU2QHhUh6MfNnP3RNkh7wY27gxUF9UHSRTQNtpump",
-    "name": "Elf on the shelf",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ELF",
-    "t": 1797654092.766265
-   },
-   {
-    "dauer": 105.54924964904785,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "3atZ8wo2ZfGsW3CBhrVEykTcM253gYbuPB9n73nQpump",
-    "name": "grinch",
-    "sol": 0.18416976999999965,
-    "spaet": false,
-    "symbol": "grinch",
-    "t": 1797654128.7187922
-   },
    {
     "dauer": 320.2660975456238,
     "ersteller_verkauft": true,
@@ -1427,6 +1388,11 @@
     "spaet": false,
     "symbol": "TikTok US",
     "t": 1797657345.8077555
+   },
+   {
+    "mint": "H8eVkuAhPPqwwZoc97ggkp1ydhgd6KhBQNP5aCFspump",
+    "spaet": true,
+    "t": 1797657729.9947288
    }
   ],
   "uebersicht": 1797657444.1698346
