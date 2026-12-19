@@ -1053,25 +1053,13 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6819,
+ "laeufe": 6820,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797642191.612608,
    1797642843.972598
   ],
   "stunde": [
-   {
-    "dauer": 80.43754720687866,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "5rmH3DjNRvuDPgsyckkVpbGHXsf6uQ6SPaSUqUJjGxzR",
-    "name": "BetTricycle",
-    "sol": 2.4591702459999993,
-    "spaet": false,
-    "symbol": "BTT",
-    "t": 1797642070.4480054
-   },
    {
     "mint": "BBQPpwQT9oekSL4cBcvMThKmFwJahVDtaHBSsJ45pump",
     "spaet": true,
@@ -1346,6 +1334,49 @@
     "spaet": false,
     "symbol": "$CAT",
     "t": 1797645573.518042
+   },
+   {
+    "mint": "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump",
+    "spaet": true,
+    "t": 1797645651.6330469
+   },
+   {
+    "dauer": 103.62080645561218,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "Dq2TEEFS8feDRU9BwmBQF5JxmNoFdL3kNRRPV1fDmPt6",
+    "name": "Seldle GENIE Chepe BETONBLACK",
+    "sol": 0.10141253299999997,
+    "spaet": false,
+    "symbol": "SLDLGNC",
+    "t": 1797645675.400506
+   },
+   {
+    "mint": "38XVf7qJv82jGw77pbgnH7QGyEn3nh6KGLFnkPoKpump",
+    "spaet": true,
+    "t": 1797645766.2265155
+   },
+   {
+    "dauer": 127.18007326126099,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+    "name": "Monktopuna",
+    "sol": 85.00535916499997,
+    "spaet": false,
+    "symbol": "Monktopuna",
+    "t": 1797645811.085898
+   },
+   {
+    "dauer": 381.6696949005127,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "6tzCtHa4MhkMPCW42tfERkT7fnj2usDBY1PmSKMLpump",
+    "name": "Haaland Hair",
+    "sol": 0.111943259,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1797645854.9622562
    }
   ],
   "uebersicht": 1797641891.9160993
@@ -1381,12 +1412,12 @@
    "zeit": 1797609865.4040706
   },
   "fvg:ETH": {
-   "t": 1797606000000,
-   "zeit": 1797609865.4040706
+   "t": 1797642000000,
+   "zeit": 1797645885.1921241
   },
   "fvg:SOL": {
-   "t": 1797472800000,
-   "zeit": 1797476637.0886323
+   "t": 1797642000000,
+   "zeit": 1797645885.1921241
   },
   "fvg:xyz:GOLD": {
    "t": 1797588000000,
