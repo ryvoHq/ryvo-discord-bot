@@ -1066,7 +1066,7 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6983,
+ "laeufe": 6984,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1075,39 +1075,6 @@
    1797690738.9888592
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6kJ5mcVf3V1xnv1gao8W4SFnpcKjx6tcXdPeNn7jpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797687499.5737054
-   },
-   {
-    "dauer": 107.11544013023376,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "FUoZbNfmxzVc1rqENfeZVgKZsd3nGf6wmbEJ52zxpump",
-    "name": "HANS",
-    "sol": 4.408159489,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1797687722.3066142
-   },
-   {
-    "dauer": 789.1729288101196,
-    "ersteller_verkauft": true,
-    "kaeufer": 497,
-    "mint": "F2FjTPd35nHb2MmJu9hG3JvDPMEwY7ZYToDhTRAHpump",
-    "name": "taya popstar",
-    "sol": 85.08970091599981,
-    "spaet": false,
-    "symbol": "TAYA",
-    "t": 1797687744.6796362
-   },
    {
     "dauer": 184.31866884231567,
     "ersteller_verkauft": false,
@@ -1405,6 +1372,11 @@
     "spaet": false,
     "symbol": "Tucker28",
     "t": 1797690966.2974472
+   },
+   {
+    "mint": "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3",
+    "spaet": true,
+    "t": 1797691351.9892094
    }
   ],
   "uebersicht": 1797687676.0280828
