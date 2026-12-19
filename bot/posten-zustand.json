@@ -1047,7 +1047,7 @@
   "Short XRP closed, win +0.93R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6801,
+ "laeufe": 6802,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1055,17 +1055,6 @@
    1797640692.1362805
   ],
   "stunde": [
-   {
-    "dauer": 73.01274943351746,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "8QmdBmkThqp3WzMzV1Xva6vEKCUwWWHHBNStKvX1pump",
-    "name": "wrappedape",
-    "sol": 9.742776321000004,
-    "spaet": false,
-    "symbol": "wApe",
-    "t": 1797637342.6513493
-   },
    {
     "dauer": 1224.7090384960175,
     "ersteller_verkauft": true,
@@ -1335,6 +1324,33 @@
     "spaet": false,
     "symbol": "Shonen",
     "t": 1797640651.7631757
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "eapVpzJTRLQzqmRgRX5FGeLYotm4ZRZ1eqNVxXZpump",
+    "name": "United States Asset Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USAR",
+    "t": 1797640698.2074337
+   },
+   {
+    "dauer": 9.323551177978516,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "Aeau63foBDQtkQMUzeuuYuy9oHqB3LvqtWqsNqPNpump",
+    "name": "SPACEBALLS",
+    "sol": 85.00535910599999,
+    "spaet": false,
+    "symbol": "SPACEBALLS",
+    "t": 1797640714.4224489
+   },
+   {
+    "mint": "5Qr4jWiPmRCAUNUi68rrWrLtJVV4UMXXx4EgTAcKrEfi",
+    "spaet": true,
+    "t": 1797640816.542227
    }
   ],
   "uebersicht": 1797638237.9692044
