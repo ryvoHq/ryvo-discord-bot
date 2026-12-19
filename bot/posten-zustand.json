@@ -1066,32 +1066,11 @@
   "Short ETH closed, loss -1.01R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 6962,
+ "laeufe": 6963,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 377.61889457702637,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5mRVfGQp1uMDM1SiG9YnN1y7cGHpvejzp1eRcUfRpump",
-    "name": "CATECOIN",
-    "sol": 2.1658427129999995,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1797681813.7835064
-   },
-   {
-    "mint": "6bPyVqDuiM3JvdqKdKyfXduuEAndpp3oipd1KdEopump",
-    "spaet": true,
-    "t": 1797681909.07934
-   },
-   {
-    "mint": "FQT4H6Bff2qujehmRG5tyvbyCbN3ktawZEMAtUP4pump",
-    "spaet": true,
-    "t": 1797681916.627299
-   },
    {
     "mint": "6ksLPAD6zVbdkZzdiJwumHbSMSEMWCejZWHESw5fpump",
     "spaet": true,
@@ -1344,6 +1323,28 @@
     "mint": "msaJQoEebxe8GEirCkEjnPstsdngek33ekc5sALpump",
     "spaet": true,
     "t": 1797684866.7965271
+   },
+   {
+    "dauer": 96.30756497383118,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "8chNQ7Rg3xxoD1PpU2dKeGNgHo8f8RN8tyHcoWuSpump",
+    "name": "$CHIMPSHOT",
+    "sol": 1.3555249869999997,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1797685291.7213542
+   },
+   {
+    "dauer": 68.64815521240234,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "A4gsxHFMpvwmc6ZuUnmaFUVkZ23ZmZrLn1PVwGknpump",
+    "name": "NUDGE",
+    "sol": 6.218828613000001,
+    "spaet": false,
+    "symbol": "nudge",
+    "t": 1797685487.2336123
    }
   ],
   "uebersicht": 1797683992.238728
