@@ -1076,46 +1076,14 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7330,
+ "laeufe": 7331,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797785319.9894192
+   1797785319.9894192,
+   1797787794.4857106
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9KCiEPNdFpzqrbMKLDTckzUJ4A3AHguAjXBaGkuSpump",
-    "name": "American Bitcoin Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABF",
-    "t": 1797783943.2286055
-   },
-   {
-    "dauer": 23.336348295211792,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "5MMcS6czNFVwdHkbDsgb7zpPdsE2DVmfzvnzG6ibpump",
-    "name": "Singularity Index",
-    "sol": 0.14641714700000003,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1797784080.7798781
-   },
-   {
-    "dauer": 200.66384029388428,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "HdKbd7CSRTG4EzuvcTjaRWd48fxhcJWSb26kBvHupump",
-    "name": "100%",
-    "sol": 0.13424826999999998,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1797784189.6708891
-   },
    {
     "dauer": 62.475247621536255,
     "ersteller_verkauft": true,
@@ -1508,6 +1476,54 @@
     "mint": "5914g1wDrnFBwdMBhyBtPdecc5YnCxffTUKKLFowpump",
     "spaet": true,
     "t": 1797787359.4529736
+   },
+   {
+    "dauer": 1059.1485500335693,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "BcvkhX7heugxD5BvbfDR9yGw6ezVSt3unsmGQDMbRj2g",
+    "name": "Lady Ziman",
+    "sol": 0.15122138000000002,
+    "spaet": false,
+    "symbol": "Ldyz",
+    "t": 1797787517.6595728
+   },
+   {
+    "mint": "BchM2gBMznsAc48VkV7Z75LNb7HsRGVEhSBHNnKpump",
+    "spaet": true,
+    "t": 1797787556.9211233
+   },
+   {
+    "mint": "F357amVw5QNkU16vshkPmJSAD9zRtFBNmpXVafZypump",
+    "spaet": true,
+    "t": 1797787567.4043996
+   },
+   {
+    "dauer": 529.0197880268097,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump",
+    "name": "Mimic",
+    "sol": 85.01973301899987,
+    "spaet": false,
+    "symbol": "MIMIC",
+    "t": 1797787570.5283248
+   },
+   {
+    "dauer": 186.03337836265564,
+    "ersteller_verkauft": true,
+    "kaeufer": 108,
+    "mint": "DKmcMcTsXbwi7rXCYtKHR3SLxRXkTBEtFVuJk582pump",
+    "name": "Elon's New Dog",
+    "sol": 83.96791960000002,
+    "spaet": false,
+    "symbol": "PEARL",
+    "t": 1797787614.8078852
+   },
+   {
+    "mint": "Bqix4doGH45isKTgK6mMbsxjXcAEbH5WeU5AU9pcpump",
+    "spaet": true,
+    "t": 1797787727.6923645
    }
   ],
   "uebersicht": 1797787194.8810816
