@@ -1076,7 +1076,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7315,
+ "laeufe": 7316,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1084,38 +1084,6 @@
    1797782556.3458457
   ],
   "stunde": [
-   {
-    "dauer": 32.32403230667114,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "3dmJQQw5sbmaYpaj2fPZji5HVCTQ9Hw5JMCA92xtpump",
-    "name": "makemerich",
-    "sol": 0.713905489,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1797779739.736098
-   },
-   {
-    "dauer": 70.43629431724548,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "B5QTAo1w9fppubyLFsKNDkHfqQbL1pe16ybbQp6qpump",
-    "name": "SATINU",
-    "sol": 1.1214173079999998,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1797779801.3228037
-   },
-   {
-    "mint": "6uTRQ3bPMzcPyJtWraMpsRRGSnKch9rEx2yFCGATpump",
-    "spaet": true,
-    "t": 1797779807.1069217
-   },
-   {
-    "mint": "Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH",
-    "spaet": true,
-    "t": 1797779814.0921533
-   },
    {
     "dauer": 116.20314931869507,
     "ersteller_verkauft": false,
@@ -1380,9 +1348,31 @@
     "mint": "HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump",
     "spaet": true,
     "t": 1797783127.964622
+   },
+   {
+    "dauer": 87.89470505714417,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "4wSzsq5CQshBscf42UUZfgEorQm6R7kirs9fAQMZpump",
+    "name": "invisible reindeer",
+    "sol": -0.05013537200000037,
+    "spaet": false,
+    "symbol": "reindeer",
+    "t": 1797783335.5483587
+   },
+   {
+    "dauer": 125.33284902572632,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "5oEFxkhdeZ7mivcufUavwbcD7NhQrHuvauB7FQUnpump",
+    "name": "AI DEV",
+    "sol": 0.185041927,
+    "spaet": false,
+    "symbol": "XrAI",
+    "t": 1797783488.863988
    }
   ],
-  "uebersicht": 1797779210.3017163
+  "uebersicht": 1797783519.9897532
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
