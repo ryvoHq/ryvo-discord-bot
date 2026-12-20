@@ -1078,7 +1078,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 7341,
+ "laeufe": 7342,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1088,28 +1088,6 @@
    1797789673.0516217
   ],
   "stunde": [
-   {
-    "dauer": 96.18099880218506,
-    "ersteller_verkauft": true,
-    "kaeufer": 624,
-    "mint": "C5q6yVzHsrfW7Wi9ywvKC9Gpz62q7aoW8tt4KT6ypump",
-    "name": "Timothée Camelet",
-    "sol": 85.00536022399982,
-    "spaet": false,
-    "symbol": "CAMELET",
-    "t": 1797786994.4238722
-   },
-   {
-    "dauer": 910.1926484107971,
-    "ersteller_verkauft": true,
-    "kaeufer": 35,
-    "mint": "2yCG6DtASw2GrC8n8kpzCSdLFZiwMg7QkGocM49xHSqk",
-    "name": "ReactoriumGoat",
-    "sol": 0.08714962499999994,
-    "spaet": false,
-    "symbol": "RE58",
-    "t": 1797787170.3550787
-   },
    {
     "dauer": 399.8523676395416,
     "ersteller_verkauft": true,
@@ -1467,9 +1445,25 @@
     "spaet": false,
     "symbol": "DUCK⁠",
     "t": 1797790539.070349
+   },
+   {
+    "dauer": 297.86608600616455,
+    "ersteller_verkauft": true,
+    "kaeufer": 491,
+    "mint": "8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump",
+    "name": "Flywheel",
+    "sol": 79.50217021599973,
+    "spaet": false,
+    "symbol": "Flywheel",
+    "t": 1797790655.838119
+   },
+   {
+    "mint": "7ZTLUzPy3qLHKaovR9jWMbpwVfTn5Qp9AmKuZNhyEnXy",
+    "spaet": true,
+    "t": 1797790682.889232
    }
   ],
-  "uebersicht": 1797787194.8810816
+  "uebersicht": 1797790871.9677556
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
