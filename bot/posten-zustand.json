@@ -1069,7 +1069,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7121,
+ "laeufe": 7122,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1079,28 +1079,6 @@
    1797728963.8558528
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump",
-    "name": "Open Source",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "OS",
-    "t": 1797725991.209506
-   },
-   {
-    "dauer": 49.81581115722656,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "3XwbQAkNGabJ8Qq4z3g9xBwwc1Uv48Zgk6APH58HxEGC",
-    "name": "Crayon For Breakfast",
-    "sol": 1.995162614,
-    "spaet": false,
-    "symbol": "CRYNFRBR",
-    "t": 1797726065.4140146
-   },
    {
     "dauer": 48.08771276473999,
     "ersteller_verkauft": true,
@@ -1521,9 +1499,97 @@
     "spaet": false,
     "symbol": "INSTAR",
     "t": 1797729512.7204907
+   },
+   {
+    "mint": "3r1XhUAPZVKUjFRDo8xbtiY9Bwa3aG8YbQMBfzfypump",
+    "spaet": true,
+    "t": 1797729609.892228
+   },
+   {
+    "mint": "G1kuxUgkLUK9sThRqp2sNFERkSEx7VrdM5Q16YCepump",
+    "spaet": true,
+    "t": 1797729612.1810517
+   },
+   {
+    "mint": "2RhAnB4iMjL1Ch6PkZFxenME2NKrucChwRVZELSjpump",
+    "spaet": true,
+    "t": 1797729612.9044201
+   },
+   {
+    "mint": "DL59PMgid4sHEtyRjVJgWZEvG44dwkWsy2oDTs4Gpump",
+    "spaet": true,
+    "t": 1797729615.2569942
+   },
+   {
+    "mint": "3MaBhjuP8yTEQQtwG5niCxb4RvUo3wTL4wBkLBRgpump",
+    "spaet": true,
+    "t": 1797729618.111843
+   },
+   {
+    "mint": "65jhu2Yk5dZ5mPrSvpHDHcHRQ9qwwW7VxCqS6ADjpump",
+    "spaet": true,
+    "t": 1797729620.8460019
+   },
+   {
+    "mint": "7gdvHD6sEhjxgzdnp3tLJyt8fQ2WKGhWzdQTrTGHpump",
+    "spaet": true,
+    "t": 1797729623.6139545
+   },
+   {
+    "mint": "3seAnfxPK9FVoPv5Ar3HG42SbqgoXWUe5VKDK9nnpump",
+    "spaet": true,
+    "t": 1797729627.2007082
+   },
+   {
+    "mint": "E1Y9rNBNuMJzTTF8S9H6dEVWmpzxX9QoyngUD98Ppump",
+    "spaet": true,
+    "t": 1797729629.7636428
+   },
+   {
+    "mint": "2ZJkDwoKibMkqWPwXViF8o5fxKzN8EtvueLgna7mpump",
+    "spaet": true,
+    "t": 1797729632.3155978
+   },
+   {
+    "mint": "EXTccGis1mtqkGUNpo7YTrRh35THrXvZSadD3heLpump",
+    "spaet": true,
+    "t": 1797729723.4379737
+   },
+   {
+    "dauer": 493.38422656059265,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "E2mgVNzxD8kRrUXzn7iQcLAgdox8yvt6ZshghUaCpump",
+    "name": "Jingle Bags",
+    "sol": 1.0174756810000016,
+    "spaet": false,
+    "symbol": "JINGLEBAG",
+    "t": 1797729745.0368962
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "TFVDZ1wCBe2Hd4ru2ceKSmtqj651RCdcHXwA1cjpump",
+    "name": "FCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1797729753.998919
+   },
+   {
+    "dauer": 85.77463030815125,
+    "ersteller_verkauft": true,
+    "kaeufer": 590,
+    "mint": "BUQKQ9Y2VTKezWq52bmKBHwSfCkFaFuB4kTrPghLpump",
+    "name": "Luxury Caveman",
+    "sol": 85.05474294900003,
+    "spaet": false,
+    "symbol": "GLAMP",
+    "t": 1797729777.5729864
    }
   ],
-  "uebersicht": 1797726208.5315263
+  "uebersicht": 1797729864.1939173
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
