@@ -1071,16 +1071,11 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7208,
+ "laeufe": 7209,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump",
-    "spaet": true,
-    "t": 1797750070.9645135
-   },
    {
     "dauer": 219.62650346755981,
     "ersteller_verkauft": true,
@@ -1271,6 +1266,33 @@
     "spaet": false,
     "symbol": "MEME",
     "t": 1797753626.5486624
+   },
+   {
+    "dauer": 4.606994867324829,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3pgnqrKZGPVcXgMtv3FtvQeqCp2rGj1eMqhEcciSz6R1",
+    "name": "Slop",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1797753642.9200385
+   },
+   {
+    "dauer": 2.138152599334717,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "wyxdRkDJZGc1EUkCo1uYxjGcDNxUNDAWWd263L5sGmj",
+    "name": "NPC",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NPC",
+    "t": 1797753660.5992413
+   },
+   {
+    "mint": "89bVQPQfTsvNKVVdtjHUxw7NhkfdqgSwku5v4jH2pump",
+    "spaet": true,
+    "t": 1797753699.8445427
    }
   ],
   "uebersicht": 1797753331.0768101
