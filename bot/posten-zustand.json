@@ -1073,15 +1073,11 @@
  ],
  "indizes_tag": "2026-12-20",
  "krypto_tag": "2026-12-20",
- "lab_log_tag": "2026-12-19",
+ "lab_log_tag": "2026-12-20",
  "lab_scan": "2026-12-20",
- "lab_tageslog": [
-  "Short SOL closed, loss -0.45R",
-  "Short DOGE closed, loss -0.66R",
-  "Short PENGU closed, loss -0.19R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7413,
+ "laeufe": 7414,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1091,11 +1087,6 @@
    1797808253.3329375
   ],
   "stunde": [
-   {
-    "mint": "2HXbdcMQhuNJSquGxLXqJMssH6181Jqqw21sDTzvpump",
-    "spaet": true,
-    "t": 1797806819.2683113
-   },
    {
     "mint": "3TqVrYaAGicSwC7pg6KV3Wv3ozcc7bAZbQVqC6mipump",
     "spaet": true,
@@ -1548,6 +1539,38 @@
     "spaet": false,
     "symbol": "LAYQ",
     "t": 1797810391.607263
+   },
+   {
+    "dauer": 240.78153681755066,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "6TKDqye5ppv1dSAAycok6cW3feBPhxKr4b4L5Adspump",
+    "name": "brokeagain",
+    "sol": 1.4640988470000005,
+    "spaet": false,
+    "symbol": "broke",
+    "t": 1797810430.8827953
+   },
+   {
+    "mint": "F2BNy27gtwmJksWXZdk3PcCneVRpvykuQ4VsSNcPpump",
+    "spaet": true,
+    "t": 1797810437.7804337
+   },
+   {
+    "mint": "9Aj4fKWC3x9wKzHgQTFgJKSGi77AXZwVcTG9yv9Rpump",
+    "spaet": true,
+    "t": 1797810477.7425857
+   },
+   {
+    "dauer": 550.4698524475098,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "4g7J6koakAt7hpHd3bXsFsWzSutLr9j8hzv7TqNHpump",
+    "name": "Possible",
+    "sol": 0.006583709000000047,
+    "spaet": false,
+    "symbol": "PSB",
+    "t": 1797810686.8359668
    }
   ],
   "uebersicht": 1797810054.0256789
