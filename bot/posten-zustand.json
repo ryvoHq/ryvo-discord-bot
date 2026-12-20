@@ -1069,7 +1069,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7150,
+ "laeufe": 7151,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1079,27 +1079,6 @@
    1797737510.3886209
   ],
   "stunde": [
-   {
-    "mint": "FkScWp8Vo3vfSpHZScSAZGLBk2BR1HaVZcdy32UHnvTD",
-    "spaet": true,
-    "t": 1797734015.0735874
-   },
-   {
-    "dauer": 121.8894453048706,
-    "ersteller_verkauft": false,
-    "kaeufer": 127,
-    "mint": "93vx4groSEyEeCqov7mFUQNxHZtYJptuBAeumZ5dpump",
-    "name": "A Horse Everyday",
-    "sol": 80.404865554,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1797734019.0471861
-   },
-   {
-    "mint": "B1qmTvUwYBdC18fv6Ma3GVWSqENRmWJGjALQpoFtpump",
-    "spaet": true,
-    "t": 1797734207.4746506
-   },
    {
     "mint": "5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH",
     "spaet": true,
@@ -1294,9 +1273,31 @@
     "spaet": false,
     "symbol": "POPCAT",
     "t": 1797737506.2001173
+   },
+   {
+    "dauer": 86.78176021575928,
+    "ersteller_verkauft": false,
+    "kaeufer": 277,
+    "mint": "5LZey1XJQTMSxa1oQKDNCJzgbdvpPGN4EJb4sgXHpump",
+    "name": "Dr. Smolder Bravestone",
+    "sol": 85.00535963200001,
+    "spaet": false,
+    "symbol": "Smodler",
+    "t": 1797737639.206134
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FniUfiCTBBBGhFsmdBhyQ74iLA4fTVQwFwQRoXWfpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797737758.162643
    }
   ],
-  "uebersicht": 1797733507.4960601
+  "uebersicht": 1797737811.150344
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
