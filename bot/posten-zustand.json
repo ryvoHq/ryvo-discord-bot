@@ -1076,7 +1076,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7285,
+ "laeufe": 7286,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1084,49 +1084,6 @@
    1797774362.0949695
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6zNMdvoBsZqF9opP7zKFXSwxac2miQBdw42i7AM3pump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797771369.7244468
-   },
-   {
-    "mint": "2t2Tn1Y9cR2SRDcGH3uvyye3f5PxeKrqA5sAmq3kpump",
-    "spaet": true,
-    "t": 1797771424.0827947
-   },
-   {
-    "dauer": 29.420547008514404,
-    "ersteller_verkauft": false,
-    "kaeufer": 77,
-    "mint": "H766owCsEfFHdxipKz92ap5c9tweBfJqsHgx3VqLpump",
-    "name": "ANIME BITCOIN",
-    "sol": 85.005359171,
-    "spaet": false,
-    "symbol": "ANIME",
-    "t": 1797771428.168178
-   },
-   {
-    "mint": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
-    "spaet": true,
-    "t": 1797771595.2212903
-   },
-   {
-    "dauer": 382.1393578052521,
-    "ersteller_verkauft": true,
-    "kaeufer": 521,
-    "mint": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump",
-    "name": "Dawn of Raiders",
-    "sol": 85.00536082200001,
-    "spaet": false,
-    "symbol": "DOR",
-    "t": 1797771652.59097
-   },
    {
     "mint": "CTsq5Hc3ACmrmq76R6FZDXer5oetRjEx6XiEzsgh1Hx6",
     "spaet": true,
@@ -1364,6 +1321,17 @@
     "spaet": false,
     "symbol": "PULSAR FOX",
     "t": 1797774820.047945
+   },
+   {
+    "dauer": 246.5017638206482,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "9AKxJMyUGYphW4MDyTEt6sP96NqZhRGJc9vSm3kpZWbR",
+    "name": "Harmonica Blackoo",
+    "sol": 9.355550867999993,
+    "spaet": false,
+    "symbol": "BLACKOO",
+    "t": 1797775246.0433962
    }
   ],
   "uebersicht": 1797771918.349971
@@ -1419,8 +1387,8 @@
    "zeit": 1797764629.5546114
   },
   "smt:BTC:ETH": {
-   "t": 1797735600000,
-   "zeit": 1797739309.4671152
+   "t": 1797771600000,
+   "zeit": 1797775262.033335
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797757200000,
