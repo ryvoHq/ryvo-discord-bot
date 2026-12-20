@@ -1069,34 +1069,14 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7175,
+ "laeufe": 7176,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797742356.7552958
+   1797742356.7552958,
+   1797744802.5270553
   ],
   "stunde": [
-   {
-    "mint": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
-    "spaet": true,
-    "t": 1797741041.5025506
-   },
-   {
-    "dauer": 290.36774587631226,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "6CgycYvmL5XnPgrBtXUz1mMogoR8fpngMDqJehrUixGg",
-    "name": "Wolf Courier",
-    "sol": 0.3965326770000003,
-    "spaet": false,
-    "symbol": "Wlfcrr",
-    "t": 1797741087.2994576
-   },
-   {
-    "mint": "AV1iyRp5PKdoA46LFudTAxM58hox4jMHR3s1m3nvETCH",
-    "spaet": true,
-    "t": 1797741134.864987
-   },
    {
     "dauer": 1644.8163521289825,
     "ersteller_verkauft": false,
@@ -1265,6 +1245,33 @@
     "spaet": false,
     "symbol": "DOF",
     "t": 1797744437.95502
+   },
+   {
+    "dauer": 985.3756382465363,
+    "ersteller_verkauft": true,
+    "kaeufer": 388,
+    "mint": "AX9s6YpBDiVsGLT2nvwxbQvAiErw36Yx8zEbmdd5pump",
+    "name": "Human For Sale",
+    "sol": 84.99012496400003,
+    "spaet": false,
+    "symbol": "HUMAN",
+    "t": 1797744517.0927503
+   },
+   {
+    "dauer": 567.4465780258179,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "GBp2WCEDYa4VNCE9A3rtdgf7fnSnfnQhbQS9EjUJpump",
+    "name": "HELP",
+    "sol": 0.05659022600000055,
+    "spaet": false,
+    "symbol": "HP",
+    "t": 1797744602.5322628
+   },
+   {
+    "mint": "A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump",
+    "spaet": true,
+    "t": 1797744605.086415
    }
   ],
   "uebersicht": 1797741456.9893084
