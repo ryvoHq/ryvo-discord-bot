@@ -1076,7 +1076,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7317,
+ "laeufe": 7318,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1084,22 +1084,6 @@
    1797782556.3458457
   ],
   "stunde": [
-   {
-    "dauer": 67.97255349159241,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "E686uDJKsk9sx2uami7JZfUmmmyvKrt5bz2Js71opump",
-    "name": "DOOBIE",
-    "sol": 1.118536314,
-    "spaet": false,
-    "symbol": "DOOB",
-    "t": 1797780274.6982093
-   },
-   {
-    "mint": "F5Mm8KCRrr63XX7KtkzcP2bffZ35YHxpD5BtiiFqxYse",
-    "spaet": true,
-    "t": 1797780499.9606965
-   },
    {
     "dauer": 584.6252853870392,
     "ersteller_verkauft": false,
@@ -1386,6 +1370,28 @@
     "mint": "EfTC9DKzzRPbx3xjzzdTugB6zPJfSJKACL7cJsG5pump",
     "spaet": true,
     "t": 1797783754.5818298
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9KCiEPNdFpzqrbMKLDTckzUJ4A3AHguAjXBaGkuSpump",
+    "name": "American Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABF",
+    "t": 1797783943.2286055
+   },
+   {
+    "dauer": 23.336348295211792,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "5MMcS6czNFVwdHkbDsgb7zpPdsE2DVmfzvnzG6ibpump",
+    "name": "Singularity Index",
+    "sol": 0.14641714700000003,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1797784080.7798781
    }
   ],
   "uebersicht": 1797783519.9897532
