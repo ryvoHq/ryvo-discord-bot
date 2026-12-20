@@ -1069,7 +1069,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7193,
+ "laeufe": 7194,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1077,11 +1077,6 @@
    1797748443.6106617
   ],
   "stunde": [
-   {
-    "mint": "GtDWh2UbMxtTCPiDCDsqjt5DTgzu9pS7gxN1NXospump",
-    "spaet": true,
-    "t": 1797746082.5740252
-   },
    {
     "mint": "A2tGVNfA13TNwnTV4RKbWeTf9LdZnN1mNrpmWBYbpump",
     "spaet": true,
@@ -1380,6 +1375,61 @@
     "spaet": false,
     "symbol": "X Money",
     "t": 1797749301.6163754
+   },
+   {
+    "dauer": 133.76333355903625,
+    "ersteller_verkauft": true,
+    "kaeufer": 89,
+    "mint": "34bEghDXbQYKSY35vkTHS8Fb45iheyoqGs1169pPpump",
+    "name": "Santa Claus Rally",
+    "sol": 85.00535919199999,
+    "spaet": false,
+    "symbol": "SANTARALLY",
+    "t": 1797749447.3161747
+   },
+   {
+    "dauer": 208.23897647857666,
+    "ersteller_verkauft": true,
+    "kaeufer": 51,
+    "mint": "5Lcp9UWdUuPmVP6VbbtAoHLfFremsfxsHN6Xpokqm5UG",
+    "name": "NVIDIA MEME Token",
+    "sol": 85.00535915500002,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797749513.2059417
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BgHNvYFNemSP6ttqxNdD2kzmGTeaLZWysnCQxR8pump",
+    "name": "American Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABF",
+    "t": 1797749529.430301
+   },
+   {
+    "dauer": 175.2425615787506,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "EG79Tc43kwRJVcv9sbxqyHaJEDzXrh5LDHAyNWrVpump",
+    "name": "AgenC",
+    "sol": 85.00535919700002,
+    "spaet": false,
+    "symbol": "AgenC",
+    "t": 1797749586.0893176
+   },
+   {
+    "dauer": 30.772062063217163,
+    "ersteller_verkauft": true,
+    "kaeufer": 48,
+    "mint": "DhQ89YFijJcAQAwm2VBg6igyJ4q1gDnfupkFWDHHymZB",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535913599997,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797749661.3415194
    }
   ],
   "uebersicht": 1797748744.12708
