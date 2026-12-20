@@ -21,8 +21,6 @@
   "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
   "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
   "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-  "https://www.businesstimes.com.sg/international/us-consumer-sentiment-improves-december-inflation-concerns-remain",
-  "https://www.morningstar.com/economy/interest-rate-hikes-cuts-or-pause-what-expect-fed-2027",
   "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
   "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826",
   "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
@@ -32,6 +30,8 @@
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
   "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "https://www.businesstimes.com.sg/international/us-consumer-sentiment-improves-december-inflation-concerns-remain",
+  "https://www.morningstar.com/economy/interest-rate-hikes-cuts-or-pause-what-expect-fed-2027",
   "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/",
   "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
   "https://www.arabnews.com/middle-east/tunisia-to-seek-larger-higher-value-olive-oil-export-quotas-with-eu-3017026",
@@ -1069,66 +1069,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7129,
+ "laeufe": 7130,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797728963.8558528
   ],
   "stunde": [
-   {
-    "mint": "Bko3KKq7UqMt31axr69zaG5PBpk984tHnDFzfrKQpump",
-    "spaet": true,
-    "t": 1797728192.292605
-   },
-   {
-    "dauer": 99.62366580963135,
-    "ersteller_verkauft": true,
-    "kaeufer": 346,
-    "mint": "4oEy3kRNkZp7ThPFH3B4CxvQokRxpzee4wMk4Tshpump",
-    "name": "AfterQ",
-    "sol": 86.63910834400005,
-    "spaet": false,
-    "symbol": "AFTER",
-    "t": 1797728225.7215152
-   },
-   {
-    "dauer": 57.13709831237793,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "47Kj3dbPbvjaisdmcRRjgbzCvRo2zFHbRihNpvSXpump",
-    "name": "Last Ciss",
-    "sol": 0.8988657140000003,
-    "spaet": false,
-    "symbol": "LastCiss",
-    "t": 1797728263.0369163
-   },
-   {
-    "dauer": 78.86254644393921,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8UMXV7o383W5xdM3YLfqTme1SCqydPpDXWB7PwQQr5ob",
-    "name": "WOBOBAWEX",
-    "sol": 0.07615506400000008,
-    "spaet": false,
-    "symbol": "WOBOB",
-    "t": 1797728351.757236
-   },
-   {
-    "mint": "Dd2B2LQaBphrctgd6h77MGMCNdTYfAhvdgEBuaiypump",
-    "spaet": true,
-    "t": 1797728363.6867585
-   },
-   {
-    "mint": "9n1L8tRVUjTxLxAUPHeqFkDYznLfyEytCspKJKSkyUue",
-    "spaet": true,
-    "t": 1797728402.9835181
-   },
-   {
-    "mint": "C15ubiTNN5JsXUQwWH6TFJwXdAXY1BoXyWgGJuEmpump",
-    "spaet": true,
-    "t": 1797728403.6330473
-   },
    {
     "dauer": 4.096884250640869,
     "ersteller_verkauft": false,
@@ -1586,6 +1533,39 @@
     "spaet": false,
     "symbol": "$ILLUS",
     "t": 1797731604.1837301
+   },
+   {
+    "dauer": 36.84845590591431,
+    "ersteller_verkauft": false,
+    "kaeufer": 89,
+    "mint": "AvfLhW96Wwi4i2ackRNon4LEFMrxJyVF4KJmu9Rkpump",
+    "name": "Project Billion",
+    "sol": 85.00535922300003,
+    "spaet": false,
+    "symbol": "BILLION",
+    "t": 1797731853.3901823
+   },
+   {
+    "dauer": 0.6831331253051758,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "5rdeRsBge97LgQRbaoNr8AXrctCarz6Lfrup5jWApump",
+    "name": "こむぎ",
+    "sol": 85.005359066,
+    "spaet": false,
+    "symbol": "KOMUGI",
+    "t": 1797731943.0854998
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8PqRFEKpw5SAJ4CnfWauVxQb3CXFbcMgMSVPz1j7pump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797731970.3489568
    }
   ],
   "uebersicht": 1797729864.1939173
