@@ -1071,24 +1071,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7218,
+ "laeufe": 7219,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797756072.44902
   ],
   "stunde": [
-   {
-    "dauer": 0.0009887218475341797,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
-    "name": "The Lord of the Chips",
-    "sol": 85.00535905800001,
-    "spaet": false,
-    "symbol": "PRECIOUS",
-    "t": 1797752949.3019698
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1316,6 +1305,28 @@
     "spaet": false,
     "symbol": "2INSTAR",
     "t": 1797756322.1979678
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MtYvgfJjWyvgrAkNXsVRMJgdADpzAkbAUrFfVTYpump",
+    "name": "FCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1797756528.531762
+   },
+   {
+    "dauer": 172.45823884010315,
+    "ersteller_verkauft": true,
+    "kaeufer": 57,
+    "mint": "3wkcJrgZBEvRdWw999E2KJ4G8he5z9xNwYXFfcc8c31s",
+    "name": "Two Instar",
+    "sol": 85.005359165,
+    "spaet": false,
+    "symbol": "2INSTAR",
+    "t": 1797756617.3082576
    }
   ],
   "uebersicht": 1797753331.0768101
