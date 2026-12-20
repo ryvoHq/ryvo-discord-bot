@@ -1069,27 +1069,15 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7155,
+ "laeufe": 7156,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797735667.406934,
    1797736266.4392397,
    1797736266.4392397,
    1797737510.3886209
   ],
   "stunde": [
-   {
-    "dauer": 940.725311756134,
-    "ersteller_verkauft": false,
-    "kaeufer": 805,
-    "mint": "6y32NK4cmg8d8xohypn5uwPco9snuyxkaNhb7ddKpump",
-    "name": "Effective Coin",
-    "sol": 83.44725769799904,
-    "spaet": false,
-    "symbol": "e/coin",
-    "t": 1797735562.4421327
-   },
    {
     "dauer": 1409.275850057602,
     "ersteller_verkauft": false,
@@ -1373,6 +1361,17 @@
     "spaet": false,
     "symbol": "v",
     "t": 1797738841.683592
+   },
+   {
+    "dauer": 43.26328897476196,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "DUqAHCHBXf4svKEpi7ZLdfU9woEPxwb6mGQ5wvDyzD5y",
+    "name": "BREAKING",
+    "sol": 85.00535914900006,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1797739298.7657135
    }
   ],
   "uebersicht": 1797737811.150344
@@ -1404,16 +1403,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797606000000,
-   "zeit": 1797609865.4040706
+   "t": 1797735600000,
+   "zeit": 1797739309.4671152
   },
   "fvg:ETH": {
-   "t": 1797703200000,
-   "zeit": 1797706982.2658799
+   "t": 1797735600000,
+   "zeit": 1797739309.4671152
   },
   "fvg:SOL": {
-   "t": 1797642000000,
-   "zeit": 1797645885.1921241
+   "t": 1797735600000,
+   "zeit": 1797739309.4671152
   },
   "fvg:xyz:GOLD": {
    "t": 1797703200000,
@@ -1428,8 +1427,8 @@
    "zeit": 1797613221.4665468
   },
   "smt:BTC:ETH": {
-   "t": 1797656400000,
-   "zeit": 1797660191.0767007
+   "t": 1797735600000,
+   "zeit": 1797739309.4671152
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797732000000,
