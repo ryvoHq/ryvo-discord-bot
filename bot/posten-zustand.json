@@ -1081,7 +1081,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 7410,
+ "laeufe": 7411,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1091,50 +1091,6 @@
    1797808253.3329375
   ],
   "stunde": [
-   {
-    "dauer": 519.9856343269348,
-    "ersteller_verkauft": true,
-    "kaeufer": 708,
-    "mint": "4YBEpG3sJWSR1KxyLFGpD3Cu8oSYM9s9X9h5cKbcpump",
-    "name": "Pair To Tree",
-    "sol": 93.84078285500007,
-    "spaet": false,
-    "symbol": "TREE",
-    "t": 1797806157.172116
-   },
-   {
-    "dauer": 112.63873529434204,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "3C6xkHmCNBrJm2rdFfX5T3b2oVhNF5ALNnDMPbUrpump",
-    "name": "goat coin",
-    "sol": 0.317554613,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1797806187.9490569
-   },
-   {
-    "dauer": 82.29897356033325,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "BC2wu7LhetAgMoUZZ6whdDaF6Y4rDxpbpJ9eh5gjpump",
-    "name": "Camel Hand",
-    "sol": 0.49007594699999996,
-    "spaet": false,
-    "symbol": "CAMc",
-    "t": 1797806200.0914798
-   },
-   {
-    "dauer": 360.0748841762543,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "F1GWtUmxiTXVBFdD6GCmKxArmGZ1cohKAN6x6WDEpump",
-    "name": "krampus",
-    "sol": 0.09778107699999997,
-    "spaet": false,
-    "symbol": "krampus",
-    "t": 1797806367.041613
-   },
    {
     "dauer": 566.189870595932,
     "ersteller_verkauft": true,
@@ -1589,9 +1545,25 @@
     "mint": "B7dFvvR94jn1DVunAm56bhghnyaTvhWZPrzEiBDppump",
     "spaet": true,
     "t": 1797809739.4909105
+   },
+   {
+    "mint": "4yi4Htm6sNh3GGCuW4e791UPk1SS2VzfcdMHToSXpump",
+    "spaet": true,
+    "t": 1797809988.0885985
+   },
+   {
+    "dauer": 76.69801115989685,
+    "ersteller_verkauft": true,
+    "kaeufer": 629,
+    "mint": "4RJF5URURH4DYfvFreA52VUciK3s9CJhkcGXmzDipump",
+    "name": "Singularity Index 6900",
+    "sol": 85.00536022899999,
+    "spaet": false,
+    "symbol": "SI6900",
+    "t": 1797810013.4902651
    }
   ],
-  "uebersicht": 1797806407.2642758
+  "uebersicht": 1797810054.0256789
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
