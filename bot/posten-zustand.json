@@ -1069,47 +1069,15 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7142,
+ "laeufe": 7143,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797732307.2318835,
-   1797732307.2318835
+   1797732307.2318835,
+   1797735667.406934
   ],
   "stunde": [
-   {
-    "dauer": 36.84845590591431,
-    "ersteller_verkauft": false,
-    "kaeufer": 89,
-    "mint": "AvfLhW96Wwi4i2ackRNon4LEFMrxJyVF4KJmu9Rkpump",
-    "name": "Project Billion",
-    "sol": 85.00535922300003,
-    "spaet": false,
-    "symbol": "BILLION",
-    "t": 1797731853.3901823
-   },
-   {
-    "dauer": 0.6831331253051758,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "5rdeRsBge97LgQRbaoNr8AXrctCarz6Lfrup5jWApump",
-    "name": "こむぎ",
-    "sol": 85.005359066,
-    "spaet": false,
-    "symbol": "KOMUGI",
-    "t": 1797731943.0854998
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8PqRFEKpw5SAJ4CnfWauVxQb3CXFbcMgMSVPz1j7pump",
-    "name": "USQR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797731970.3489568
-   },
    {
     "dauer": 101.25157690048218,
     "ersteller_verkauft": false,
@@ -1497,6 +1465,17 @@
     "spaet": false,
     "symbol": "BPCATE",
     "t": 1797735329.0333316
+   },
+   {
+    "dauer": 940.725311756134,
+    "ersteller_verkauft": false,
+    "kaeufer": 805,
+    "mint": "6y32NK4cmg8d8xohypn5uwPco9snuyxkaNhb7ddKpump",
+    "name": "Effective Coin",
+    "sol": 83.44725769799904,
+    "spaet": false,
+    "symbol": "e/coin",
+    "t": 1797735562.4421327
    }
   ],
   "uebersicht": 1797733507.4960601
@@ -1556,8 +1535,8 @@
    "zeit": 1797660191.0767007
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797685200000,
-   "zeit": 1797688937.5337503
+   "t": 1797732000000,
+   "zeit": 1797735664.9929671
   }
  },
  "status_nachricht": "1575110333385801839",
