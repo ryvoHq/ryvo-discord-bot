@@ -1076,31 +1076,16 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7333,
+ "laeufe": 7334,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797785319.9894192,
    1797787794.4857106,
-   1797788394.4784906
+   1797788394.4784906,
+   1797788694.6517107
   ],
   "stunde": [
-   {
-    "dauer": 177.45489192008972,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "YtBi7SKHFjNNKJVxvNqJWHWja7VNYTifNBbrGYUpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.6630425389999997,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797784910.194693
-   },
-   {
-    "mint": "UR1Lc2UhQ2mtUhLdZFc8fUCQSVsNz441vqFwPYfpump",
-    "spaet": true,
-    "t": 1797784948.1185918
-   },
    {
     "dauer": 1761.0006721019745,
     "ersteller_verkauft": false,
@@ -1524,6 +1509,39 @@
     "spaet": false,
     "symbol": "REINAI",
     "t": 1797788322.8593426
+   },
+   {
+    "dauer": 317.6570625305176,
+    "ersteller_verkauft": true,
+    "kaeufer": 739,
+    "mint": "BeesLsq9uzXACXTrzaVn3UHPmWfYkJPigKMys4fFsaLe",
+    "name": "Human For Sale",
+    "sol": 82.08687488699923,
+    "spaet": false,
+    "symbol": "Human",
+    "t": 1797788602.6144302
+   },
+   {
+    "dauer": 211.09961462020874,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5bXbiw2UAX3HUsxZRmJSmHxmN7nvsxry44z12YCypump",
+    "name": "Naughty Mrs. Claus",
+    "sol": 0.4737712229999996,
+    "spaet": false,
+    "symbol": "MRSCLAUS",
+    "t": 1797788608.1864684
+   },
+   {
+    "dauer": 74.68573141098022,
+    "ersteller_verkauft": true,
+    "kaeufer": 506,
+    "mint": "GJVsntmv8vvGuYphHXH5L7ZXsHetUDXoJdt8HzBopump",
+    "name": "Starship Flight",
+    "sol": 81.37960200599996,
+    "spaet": false,
+    "symbol": "SF16",
+    "t": 1797788619.474559
    }
   ],
   "uebersicht": 1797787194.8810816
