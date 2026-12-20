@@ -1069,13 +1069,14 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7156,
+ "laeufe": 7157,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797736266.4392397,
    1797736266.4392397,
-   1797737510.3886209
+   1797737510.3886209,
+   1797739609.746412
   ],
   "stunde": [
    {
@@ -1372,6 +1373,28 @@
     "spaet": false,
     "symbol": "CNN",
     "t": 1797739298.7657135
+   },
+   {
+    "dauer": 590.4605391025543,
+    "ersteller_verkauft": false,
+    "kaeufer": 655,
+    "mint": "7r7HEbB4QUx6LMdTHnBNYDGc7bU34iyeihrarwvpump",
+    "name": "LUNAR",
+    "sol": 84.15185387399971,
+    "spaet": false,
+    "symbol": "LUNAR",
+    "t": 1797739520.7121763
+   },
+   {
+    "dauer": 263.099645614624,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "C3RnpNEoHXDhAV5LzRVmgubz355xSFJXmHz75Xxdpump",
+    "name": "Tigrocoin",
+    "sol": 1.150769501,
+    "spaet": false,
+    "symbol": "TGR",
+    "t": 1797739537.061069
    }
   ],
   "uebersicht": 1797737811.150344
