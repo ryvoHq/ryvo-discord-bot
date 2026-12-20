@@ -1076,31 +1076,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7325,
+ "laeufe": 7326,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797782556.3458457,
-   1797782556.3458457,
    1797785319.9894192
   ],
   "stunde": [
-   {
-    "dauer": 720.834906578064,
-    "ersteller_verkauft": true,
-    "kaeufer": 518,
-    "mint": "DjT6XNwMF4U8js6N6n8WCw83Kv6Mr46GuX8gAvJpump",
-    "name": "Ho Ho Howl",
-    "sol": 85.00535960000008,
-    "spaet": false,
-    "symbol": "HOHOWL",
-    "t": 1797782434.6513798
-   },
-   {
-    "mint": "EGwRR8W7pWN4yocZ3XZBUaggE1aENuakEchN2jRPpump",
-    "spaet": true,
-    "t": 1797782679.3297787
-   },
    {
     "mint": "DWPtpyQtrvqY9obHwbHSrYLByz6j1QpLeFAnqymHguGm",
     "spaet": true,
@@ -1460,6 +1442,50 @@
     "spaet": false,
     "symbol": "Indexon",
     "t": 1797785968.981392
+   },
+   {
+    "dauer": 73.5164692401886,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "AQ1sHiupfDftFU2K5ZFGUZ6caNtUu3BHTTrLVQRVkDpz",
+    "name": "Happy Penguin",
+    "sol": 0.5954680150000004,
+    "spaet": false,
+    "symbol": "HAPPYPEN",
+    "t": 1797786055.1499066
+   },
+   {
+    "dauer": 151.02314257621765,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "2s9oXaomCFiSUHzisCczpZbDiqdARjPUBchDuc9Vpump",
+    "name": "Davinci Jeremie",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Davincij15",
+    "t": 1797786132.4958465
+   },
+   {
+    "dauer": 68.08161616325378,
+    "ersteller_verkauft": true,
+    "kaeufer": 360,
+    "mint": "9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden",
+    "name": "Aiden Guo",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AIDEN",
+    "t": 1797786132.6197095
+   },
+   {
+    "dauer": 154.39520478248596,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "7yXmut8GTPET2R3mfwqsdaBtoYjYYKCNUkdDxY3rNNq4",
+    "name": "Olive Derpcat",
+    "sol": 0.4308504900000003,
+    "spaet": false,
+    "symbol": "OLVDRP",
+    "t": 1797786198.8051133
    }
   ],
   "uebersicht": 1797783519.9897532
@@ -1519,8 +1545,8 @@
    "zeit": 1797775262.033335
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797757200000,
-   "zeit": 1797760926.2298062
+   "t": 1797782400000,
+   "zeit": 1797786293.8438692
   }
  },
  "status_nachricht": "1575110333385801839",
