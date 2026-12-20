@@ -1076,58 +1076,15 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7311,
+ "laeufe": 7312,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797778910.3222787,
-   1797778910.3222787,
-   1797779210.3017163
+   1797779210.3017163,
+   1797782556.3458457,
+   1797782556.3458457
   ],
   "stunde": [
-   {
-    "mint": "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump",
-    "spaet": true,
-    "t": 1797778736.2615912
-   },
-   {
-    "dauer": 56.27662801742554,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "GLpRSTrPTxCF1iYqTRnKxYv8EUJDXwA7cH1MpRf6pump",
-    "name": "Tripe Doom dragon",
-    "sol": 2.3331177579999998,
-    "spaet": false,
-    "symbol": "Triple ",
-    "t": 1797778754.0714355
-   },
-   {
-    "dauer": 1752.7447483539581,
-    "ersteller_verkauft": true,
-    "kaeufer": 724,
-    "mint": "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby",
-    "name": "Rootbit",
-    "sol": 86.50287756499988,
-    "spaet": false,
-    "symbol": "ROOTBIT",
-    "t": 1797778810.7396696
-   },
-   {
-    "dauer": 662.9857835769653,
-    "ersteller_verkauft": false,
-    "kaeufer": 792,
-    "mint": "DsGsJUis3Zrr88VN6ddQcfxjoYDTDA7RUTCSLDjipump",
-    "name": "BLACK SANTA",
-    "sol": 83.86132340300003,
-    "spaet": false,
-    "symbol": "$BLACK",
-    "t": 1797778883.455584
-   },
-   {
-    "mint": "E4fam2Xe94NhZqn37bNxErcbMHKTubUEo7moRD8apump",
-    "spaet": true,
-    "t": 1797778933.628725
-   },
    {
     "dauer": 197.02688312530518,
     "ersteller_verkauft": false,
@@ -1413,6 +1370,39 @@
     "mint": "4ufPARHMPtmYuxVf53RjLRD55wjgCQVrPz6v8rNvpump",
     "spaet": true,
     "t": 1797782227.538787
+   },
+   {
+    "dauer": 695.7945945262909,
+    "ersteller_verkauft": false,
+    "kaeufer": 749,
+    "mint": "HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump",
+    "name": "Maomi",
+    "sol": 84.99558433799916,
+    "spaet": false,
+    "symbol": "Maomi",
+    "t": 1797782350.781151
+   },
+   {
+    "dauer": 2317.14718914032,
+    "ersteller_verkauft": true,
+    "kaeufer": 46,
+    "mint": "GP9mUTxWaMM7U4hrzi2i1ahCDov6f9HicdjnDVMkecVg",
+    "name": "Hyper Last",
+    "sol": 0.07377706999999978,
+    "spaet": false,
+    "symbol": "HYPERLAS",
+    "t": 1797782389.9736583
+   },
+   {
+    "dauer": 720.834906578064,
+    "ersteller_verkauft": true,
+    "kaeufer": 518,
+    "mint": "DjT6XNwMF4U8js6N6n8WCw83Kv6Mr46GuX8gAvJpump",
+    "name": "Ho Ho Howl",
+    "sol": 85.00535960000008,
+    "spaet": false,
+    "symbol": "HOHOWL",
+    "t": 1797782434.6513798
    }
   ],
   "uebersicht": 1797779210.3017163
@@ -1448,8 +1438,8 @@
    "zeit": 1797739309.4671152
   },
   "fvg:ETH": {
-   "t": 1797735600000,
-   "zeit": 1797739309.4671152
+   "t": 1797778800000,
+   "zeit": 1797782554.289552
   },
   "fvg:SOL": {
    "t": 1797735600000,
