@@ -1071,24 +1071,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7267,
+ "laeufe": 7268,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797768279.4322581
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5Fncb8QQntTP9DrbyFCffbvWyb5iNC4ujAWnaK8Dpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797766686.7394576
-   },
    {
     "dauer": 235.59694123268127,
     "ersteller_verkauft": true,
@@ -1418,6 +1407,39 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1797769966.3185039
+   },
+   {
+    "dauer": 166.09885621070862,
+    "ersteller_verkauft": false,
+    "kaeufer": 80,
+    "mint": "143niRedAVQZ8wyy4v4UU9r9AfGFkoK5Qf8UXv2fpump",
+    "name": "ZOGE",
+    "sol": 85.00535918699998,
+    "spaet": false,
+    "symbol": "ZOGE",
+    "t": 1797770178.0175002
+   },
+   {
+    "dauer": 87.23471307754517,
+    "ersteller_verkauft": false,
+    "kaeufer": 127,
+    "mint": "CYXRRjeMVWUavmeyNdV9LSCe6iAybMp52ZvFbwY2pump",
+    "name": "Inutility",
+    "sol": 85.00535922199994,
+    "spaet": false,
+    "symbol": "INUTILITY",
+    "t": 1797770190.0421906
+   },
+   {
+    "dauer": 205.51079893112183,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "G6G5DS1DTmaHvxqgSsYmK3Xno5DRrc8wLZFZ6yndpump",
+    "name": "repeat",
+    "sol": 0.1268996599999998,
+    "spaet": false,
+    "symbol": "re",
+    "t": 1797770303.1636448
    }
   ],
   "uebersicht": 1797768279.4322581
