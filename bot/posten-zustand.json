@@ -1069,24 +1069,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7172,
+ "laeufe": 7173,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797742356.7552958
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VAd9RQ29ZTHtmW8fMLit5L8jF4eFaszSBy9zyKApump",
-    "name": "GROKHELIX",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Grokhelix",
-    "t": 1797740016.792622
-   },
    {
     "dauer": 50.713971853256226,
     "ersteller_verkauft": false,
@@ -1259,6 +1248,17 @@
     "mint": "FU6DNA1VurqXpVPMPRAawr4N5EJCq2kQLYSSUgfZpump",
     "spaet": true,
     "t": 1797743336.7707353
+   },
+   {
+    "dauer": 125.62449431419373,
+    "ersteller_verkauft": true,
+    "kaeufer": 62,
+    "mint": "7ap1oTvACPE2P2fcd1TeLSaxCQvEgVcPBhA4KG9epump",
+    "name": "A Horse Everyday",
+    "sol": 84.91133448699998,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1797743799.6986306
    }
   ],
   "uebersicht": 1797741456.9893084
