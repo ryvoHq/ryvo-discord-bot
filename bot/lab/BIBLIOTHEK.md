@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 20.12.2026 00:08 UTC · 18 abgeschlossen · 3 Gewinner · Summe -11.37R · 6 offen
+**Stand:** 20.12.2026 00:14 UTC · 21 abgeschlossen · 3 Gewinner · Summe -12.67R · 3 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -13,13 +13,13 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 4 | BTC | short | 2026-12-04T00:14 | 52,683 | 57,912 | 42,226 | zu (target) | 42,056 | +2.02 | Breakout carried to 2R in 2 days. |
 | 5 | XRP | short | 2026-12-04T00:14 | 0.8500 | 0.9311 | 0.6878 | zu (time) | 0.7734 | +0.93 | No follow-through in 15 days (best point +1.9R). |
 | 6 | ETH | short | 2026-12-05T00:13 | 1,400.8 | 1,569.2 | 1,064.0 | zu (stop) | 1,569.2 | -1.01 | Stopped after 14 days; best point was +0.8R. |
-| 7 | SOL | short | 2026-12-05T00:13 | 56.48 | 64.42 | 40.60 | offen | – | – |  |
-| 8 | DOGE | short | 2026-12-05T00:13 | 0.0459 | 0.0522 | 0.0335 | offen | – | – |  |
+| 7 | SOL | short | 2026-12-05T00:13 | 56.48 | 64.42 | 40.60 | zu (time) | 59.97 | -0.45 | No follow-through in 15 days (best point +0.4R). |
+| 8 | DOGE | short | 2026-12-05T00:13 | 0.0459 | 0.0522 | 0.0335 | zu (time) | 0.0500 | -0.66 | No follow-through in 15 days (best point +0.7R). |
 | 9 | PEPE | short | 2026-12-05T00:13 | 0.0027 | 0.0032 | 0.0017 | zu (stop) | 0.0032 | -1.01 | Stopped after 1 days; best point was +0.2R. |
 | 10 | BONK | short | 2026-12-05T00:13 | 0.0017 | 0.0019 | 0.0011 | zu (stop) | 0.0019 | -1.01 | Stopped after 2 days; best point was +0.2R. |
 | 11 | POPCAT | short | 2026-12-05T00:13 | 0.0212 | 0.0249 | 0.0138 | zu (stop) | 0.0250 | -1.02 | Stopped after 4 days; best point was +0.3R. |
 | 12 | FARTCOIN | short | 2026-12-05T00:13 | 0.0573 | 0.0704 | 0.0310 | zu (stop) | 0.0706 | -1.02 | Stopped after 12 days; best point was +0.6R. |
-| 13 | PENGU | short | 2026-12-05T00:13 | 0.0033 | 0.0039 | 0.0021 | offen | – | – |  |
+| 13 | PENGU | short | 2026-12-05T00:13 | 0.0033 | 0.0039 | 0.0021 | zu (time) | 0.0034 | -0.19 | No follow-through in 15 days (best point +0.6R). |
 | 14 | MOODENG | short | 2026-12-05T00:13 | 0.0220 | 0.0261 | 0.0138 | zu (stop) | 0.0261 | -1.02 | Stopped after 2 days; best point was +0.1R. |
 | 15 | BRETT | short | 2026-12-05T00:13 | 0.0025 | 0.0029 | 0.0017 | zu (stop) | 0.0029 | -1.02 | Stopped after 1 days; best point was +0.3R. |
 | 16 | SPX6900 | short | 2026-12-05T00:13 | 0.2179 | 0.2515 | 0.1508 | zu (stop) | 0.2516 | -1.01 | Stopped after 2 days; best point was +0.2R. |

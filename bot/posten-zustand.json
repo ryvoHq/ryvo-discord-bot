@@ -1062,10 +1062,14 @@
  "indizes_tag": "2026-12-19",
  "krypto_tag": "2026-12-19",
  "lab_log_tag": "2026-12-19",
- "lab_scan": "2026-12-19",
- "lab_tageslog": [],
+ "lab_scan": "2026-12-20",
+ "lab_tageslog": [
+  "Short SOL closed, loss -0.45R",
+  "Short DOGE closed, loss -0.66R",
+  "Short PENGU closed, loss -0.19R"
+ ],
  "lab_woche": "2026-W50",
- "laeufe": 7106,
+ "laeufe": 7107,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1073,11 +1077,6 @@
    1797725309.3319223
   ],
   "stunde": [
-   {
-    "mint": "9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump",
-    "spaet": true,
-    "t": 1797721906.1532273
-   },
    {
     "dauer": 42.185290813446045,
     "ersteller_verkauft": false,
@@ -1392,6 +1391,11 @@
     "mint": "4eUVxWHVCp3eXjd4gVNxUcHrpvXcjEWZjSU7nu5Apump",
     "spaet": true,
     "t": 1797725227.2311587
+   },
+   {
+    "mint": "H5FhJfAvB7Ad2uXEDkv847xa6PfdT2Pew3HSzQuTpump",
+    "spaet": true,
+    "t": 1797725367.0694966
    }
   ],
   "uebersicht": 1797722546.8770027
