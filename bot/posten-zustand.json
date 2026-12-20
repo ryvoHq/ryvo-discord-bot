@@ -1069,25 +1069,15 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7177,
+ "laeufe": 7178,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797742356.7552958,
-   1797744802.5270553
+   1797744802.5270553,
+   1797745402.3534963
   ],
   "stunde": [
-   {
-    "dauer": 1644.8163521289825,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "2s9ohsdXwpiYnpzwn4d7peS1bVEWRCXxzREK2gJFpump",
-    "name": "MeowKill",
-    "sol": 0.03284495599999967,
-    "spaet": false,
-    "symbol": "MKILL",
-    "t": 1797741625.2957122
-   },
    {
     "dauer": 36.895302534103394,
     "ersteller_verkauft": true,
@@ -1299,6 +1289,28 @@
     "spaet": false,
     "symbol": "chirp",
     "t": 1797744933.025271
+   },
+   {
+    "dauer": 426.64193534851074,
+    "ersteller_verkauft": true,
+    "kaeufer": 577,
+    "mint": "8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump",
+    "name": "fibonacci",
+    "sol": 85.00536065999994,
+    "spaet": false,
+    "symbol": "fibonacci",
+    "t": 1797745131.6078506
+   },
+   {
+    "dauer": 428.1205906867981,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "HdBavUSgvQvt9eoRum6iaY6y8AnjJPYUkRqm7vdUJm2V",
+    "name": "GremlinUsainbolt",
+    "sol": 0.08362341699999998,
+    "spaet": false,
+    "symbol": "GRM",
+    "t": 1797745292.120869
    }
   ],
   "uebersicht": 1797745102.8601553
