@@ -1069,11 +1069,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7144,
+ "laeufe": 7145,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797735667.406934
+   1797735667.406934,
+   1797736266.4392397,
+   1797736266.4392397
   ],
   "stunde": [
    {
@@ -1381,6 +1383,28 @@
     "spaet": false,
     "symbol": "e/coin",
     "t": 1797735562.4421327
+   },
+   {
+    "dauer": 1409.275850057602,
+    "ersteller_verkauft": false,
+    "kaeufer": 365,
+    "mint": "8LaiRf4mnAKjzySzk1VUqfPxpDT89NTLkVLKVmpWpump",
+    "name": "Rotate",
+    "sol": 99.26265706799971,
+    "spaet": false,
+    "symbol": "ROTATE",
+    "t": 1797736041.7039702
+   },
+   {
+    "dauer": 1272.1600224971771,
+    "ersteller_verkauft": true,
+    "kaeufer": 708,
+    "mint": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
+    "name": "Dogemas",
+    "sol": 83.8107475859998,
+    "spaet": false,
+    "symbol": "DOGEMAS",
+    "t": 1797736261.8792033
    }
   ],
   "uebersicht": 1797733507.4960601
