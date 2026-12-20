@@ -1069,24 +1069,14 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7166,
+ "laeufe": 7167,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797739609.746412
+   1797739609.746412,
+   1797742356.7552958
   ],
   "stunde": [
-   {
-    "dauer": 33.67050623893738,
-    "ersteller_verkauft": true,
-    "kaeufer": 176,
-    "mint": "4N6z2ggFSxWAbxWPXgm7rJNQyT4XLQ929cehPYFdpump",
-    "name": "Nonce",
-    "sol": 85.00535938799996,
-    "spaet": false,
-    "symbol": "Nonce",
-    "t": 1797738581.213337
-   },
    {
     "dauer": 749.321631193161,
     "ersteller_verkauft": true,
@@ -1243,6 +1233,28 @@
     "spaet": false,
     "symbol": "MKILL",
     "t": 1797741625.2957122
+   },
+   {
+    "dauer": 36.895302534103394,
+    "ersteller_verkauft": true,
+    "kaeufer": 50,
+    "mint": "7E1WFB53GmZ222c1HkEdA9tVFLMnENu8VRvUctMeSLJp",
+    "name": "ChatGPT",
+    "sol": 85.00535917699997,
+    "spaet": false,
+    "symbol": "ChatGPT",
+    "t": 1797742068.675036
+   },
+   {
+    "dauer": 1477.3105039596558,
+    "ersteller_verkauft": true,
+    "kaeufer": 749,
+    "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump",
+    "name": "NoSaaS",
+    "sol": 85.59858674899934,
+    "spaet": false,
+    "symbol": "NOSAAS",
+    "t": 1797742167.1028464
    }
   ],
   "uebersicht": 1797741456.9893084
