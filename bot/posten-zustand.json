@@ -1069,7 +1069,7 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7168,
+ "laeufe": 7169,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1077,17 +1077,6 @@
    1797742356.7552958
   ],
   "stunde": [
-   {
-    "dauer": 43.26328897476196,
-    "ersteller_verkauft": true,
-    "kaeufer": 50,
-    "mint": "DUqAHCHBXf4svKEpi7ZLdfU9woEPxwb6mGQ5wvDyzD5y",
-    "name": "BREAKING",
-    "sol": 85.00535914900006,
-    "spaet": false,
-    "symbol": "CNN",
-    "t": 1797739298.7657135
-   },
    {
     "dauer": 590.4605391025543,
     "ersteller_verkauft": false,
@@ -1255,6 +1244,33 @@
     "spaet": false,
     "symbol": "Horse",
     "t": 1797742602.4021003
+   },
+   {
+    "dauer": 197.29154634475708,
+    "ersteller_verkauft": true,
+    "kaeufer": 39,
+    "mint": "7sPMawumrfKdBcABfVoroAeQkxQZbBCPfhSc7ju36bC8",
+    "name": "WHISTLEZ",
+    "sol": 0.08910510600000056,
+    "spaet": false,
+    "symbol": "WHIST",
+    "t": 1797742823.751565
+   },
+   {
+    "dauer": 108.71226406097412,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "B8x3fyxzeMyGbySwGg88nzZFENZFvuRFVnRzyjcMpump",
+    "name": "Dog Think",
+    "sol": 1.363147429,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1797742877.3896065
+   },
+   {
+    "mint": "Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump",
+    "spaet": true,
+    "t": 1797742933.2660475
    }
   ],
   "uebersicht": 1797741456.9893084
@@ -1298,8 +1314,8 @@
    "zeit": 1797739309.4671152
   },
   "fvg:xyz:GOLD": {
-   "t": 1797703200000,
-   "zeit": 1797706982.2658799
+   "t": 1797739200000,
+   "zeit": 1797742956.4739833
   },
   "fvg:xyz:SP500": {
    "t": 1797703200000,
@@ -1322,5 +1338,5 @@
  "swing_tag": "2026-12-19",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-19"
+ "thread_tag": "2026-12-20"
 }
