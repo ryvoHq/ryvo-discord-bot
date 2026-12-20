@@ -1076,22 +1076,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7297,
+ "laeufe": 7298,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797778609.949849
+  ],
   "stunde": [
-   {
-    "dauer": 204.69085907936096,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "8w27oiYssY9NAGPmSo2U5CZPaE33mdeejkTiHCt61LPv",
-    "name": "PULSAR FOX",
-    "sol": 0.23618880399999936,
-    "spaet": false,
-    "symbol": "PULSAR FOX",
-    "t": 1797774820.047945
-   },
    {
     "dauer": 246.5017638206482,
     "ersteller_verkauft": true,
@@ -1529,6 +1520,48 @@
     "spaet": false,
     "symbol": "P2M",
     "t": 1797778182.262903
+   },
+   {
+    "mint": "PmRhiP3wvHe9hD38Wk199xjiE6g82PufCF7vv9Wpump",
+    "spaet": true,
+    "t": 1797778348.0457544
+   },
+   {
+    "mint": "9NQukfGmn4GLGKe1gNkVsgsZSHCfZWejFWWGyb5Bpump",
+    "spaet": true,
+    "t": 1797778354.3404472
+   },
+   {
+    "mint": "46Uidn7p5rcqzcnxiPTjKcwyEpWsJSQQctYxSQCppump",
+    "spaet": true,
+    "t": 1797778481.6959982
+   },
+   {
+    "dauer": 201.80907654762268,
+    "ersteller_verkauft": false,
+    "kaeufer": 138,
+    "mint": "8zN8fUTs3iVBG26uL5FzjNTrmJkQfJWug9SjBCyRpump",
+    "name": "Inutility",
+    "sol": 80.74856918100006,
+    "spaet": false,
+    "symbol": "INUTILITY",
+    "t": 1797778486.4757164
+   },
+   {
+    "dauer": 1447.1809649467468,
+    "ersteller_verkauft": false,
+    "kaeufer": 588,
+    "mint": "294AaYyhSpKDEmxLBWnK7zpvZMoAjS9aeRRg2VTopump",
+    "name": "Shitcoin",
+    "sol": 83.50728566399954,
+    "spaet": false,
+    "symbol": "STC",
+    "t": 1797778538.2560642
+   },
+   {
+    "mint": "CzhVMmsM4otYpRBTdwZDwwLoLAnSGjkoQzz3fBjrpump",
+    "spaet": true,
+    "t": 1797778597.1489966
    }
   ],
   "uebersicht": 1797775561.9829507
@@ -1537,7 +1570,7 @@
   "BRETT": 1796424691.6215265,
   "BTC": 1797605236.7773573,
   "DOGE": 1796424691.6215265,
-  "ETH": 1797605236.7773573,
+  "ETH": 1797778614.9324489,
   "FARTCOIN": 1797506556.8184347,
   "HYPE": 1797358513.9740133,
   "MOODENG": 1796424691.6215265,
