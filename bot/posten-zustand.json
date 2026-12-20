@@ -1071,24 +1071,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7266,
+ "laeufe": 7267,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797768279.4322581
   ],
   "stunde": [
-   {
-    "dauer": 81.1424069404602,
-    "ersteller_verkauft": false,
-    "kaeufer": 77,
-    "mint": "HutxTXszAJxLe8dkYbjA8nQccBx1Byan2zb1aBtApump",
-    "name": "ZOGE",
-    "sol": 85.00535917800002,
-    "spaet": false,
-    "symbol": "ZOGE",
-    "t": 1797766279.2289183
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1391,6 +1380,44 @@
     "spaet": false,
     "symbol": "re",
     "t": 1797769676.0632145
+   },
+   {
+    "dauer": 19.64313507080078,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "42tqSTVDbjM25rRZu6qWr4GKKZA4bQCMSVANk1Bdpump",
+    "name": "POP",
+    "sol": 0.6777825549999998,
+    "spaet": false,
+    "symbol": "P",
+    "t": 1797769789.0729475
+   },
+   {
+    "mint": "GHMRET83mXHZK3ADFUHQbd5hVVTcDB1c74sTou8f2ULR",
+    "spaet": true,
+    "t": 1797769813.242683
+   },
+   {
+    "dauer": 70.71561884880066,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CBdqUVotftDygwr9C264j4kaxneFEDG7hYmNkyhrpump",
+    "name": "ERECT",
+    "sol": 0.37611561399999893,
+    "spaet": false,
+    "symbol": "ERECT",
+    "t": 1797769916.5727253
+   },
+   {
+    "dauer": 10.969166040420532,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BFs18wFrzz2VCpweMykyADTvvJoMjQxtyihQnxUHpump",
+    "name": "BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797769966.3185039
    }
   ],
   "uebersicht": 1797768279.4322581
