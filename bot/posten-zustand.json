@@ -1069,12 +1069,12 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7111,
+ "laeufe": 7112,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797723446.484631,
-   1797725309.3319223
+   1797725309.3319223,
+   1797727108.8096924
   ],
   "stunde": [
    {
@@ -1340,6 +1340,55 @@
     "spaet": false,
     "symbol": "$BWIZ",
     "t": 1797726737.1568193
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6jLjVBi9QBWKaSHXu1xREC5axCheQXzRFMF5q4nhpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797726816.1565795
+   },
+   {
+    "dauer": 218.27794456481934,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "E8gMj98dEesWofUEV64FZGJc5DPh3PMHiPrsTD8Kpump",
+    "name": "AI DRO",
+    "sol": 0.17675249700000045,
+    "spaet": false,
+    "symbol": "LEDGEND",
+    "t": 1797726881.1592436
+   },
+   {
+    "mint": "CUNn5suM1iiigKJ779ACtx2xKhSuszdTMZWytt3apump",
+    "spaet": true,
+    "t": 1797727003.9797404
+   },
+   {
+    "dauer": 133.15928196907043,
+    "ersteller_verkauft": false,
+    "kaeufer": 723,
+    "mint": "Ae9paUAnFPSHo31Q9pqs8dFD9dicDAfujkY1SUBVpump",
+    "name": "Buy and sleep on this",
+    "sol": 85.00536028000013,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1797727020.0336206
+   },
+   {
+    "dauer": 993.8780055046082,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "3pku6G1XDcR3wnDbRGspMPrYAXyAFdorNUaUpRATTLED",
+    "name": "RATTLED",
+    "sol": 85.3750217599997,
+    "spaet": false,
+    "symbol": "RATTLED",
+    "t": 1797727067.3709204
    }
   ],
   "uebersicht": 1797726208.5315263
