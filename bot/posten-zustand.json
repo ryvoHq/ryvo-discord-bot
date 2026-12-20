@@ -1071,31 +1071,16 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7223,
+ "laeufe": 7224,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797756072.44902,
    1797756971.9629908,
-   1797757573.1566699
+   1797757573.1566699,
+   1797758172.8524024
   ],
   "stunde": [
-   {
-    "mint": "HPp5NTY7S2pNwgfAtP74ajR73bQL2K96LX4ho5tPpump",
-    "spaet": true,
-    "t": 1797754281.7706325
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump",
-    "name": "Banthropic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BANTHROPIC",
-    "t": 1797754402.336524
-   },
    {
     "mint": "AJm5vArdhazVVP4fo8fZh9FNR5ofGw84ZCLkgvhrpump",
     "spaet": true,
@@ -1291,6 +1276,28 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1797757861.0344262
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5HpJUMHPQdTHv7mwKtwBtECVVyxvQtE6V4FvHtUWpump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797758048.9148395
+   },
+   {
+    "dauer": 1645.0960681438446,
+    "ersteller_verkauft": false,
+    "kaeufer": 401,
+    "mint": "AgWERpoqnGa2KXpBSPYoZh2zJCUtJeTmPJR1YcLqpump",
+    "name": "The coin",
+    "sol": 87.05033035000024,
+    "spaet": false,
+    "symbol": "coin",
+    "t": 1797758101.017052
    }
   ],
   "uebersicht": 1797756971.9629908
