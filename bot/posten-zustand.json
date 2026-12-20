@@ -1071,46 +1071,14 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7219,
+ "laeufe": 7220,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797756072.44902
+   1797756072.44902,
+   1797756971.9629908
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E7iRdfY3nCZwHFk63iutWtUoJVg3hESAwK255gBNpump",
-    "name": "Declaude",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DECLAUDE",
-    "t": 1797753102.5514598
-   },
-   {
-    "dauer": 11.61356496810913,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "mTYoVUAzNJdCvsDVo2C44iiHwsPapzYgCVDS74bpump",
-    "name": "Newborn Electrician",
-    "sol": 85.00535907900002,
-    "spaet": false,
-    "symbol": "SPARKY",
-    "t": 1797753131.454317
-   },
-   {
-    "dauer": 47.31273412704468,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "FVkRiTsEYkU5hiBGJ4emDxHSsiswxpiVXP6C9tncj2J5",
-    "name": "Zorurash",
-    "sol": 0.245120978,
-    "spaet": false,
-    "symbol": "ZORURASH",
-    "t": 1797753200.3728952
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1327,9 +1295,31 @@
     "spaet": false,
     "symbol": "2INSTAR",
     "t": 1797756617.3082576
+   },
+   {
+    "dauer": 521.7873296737671,
+    "ersteller_verkauft": true,
+    "kaeufer": 557,
+    "mint": "5TzRdukDsnqZGp8EMyLEP5zo7be6bN2ckQpz7DYBpump",
+    "name": "Golem",
+    "sol": 85.25005560199979,
+    "spaet": false,
+    "symbol": "GOLEM",
+    "t": 1797756789.8892088
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ijCDc9cizdHTAL7oJ1xnG64DxNPAt5o5mDz8cLipump",
+    "name": "American Bitcoin Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ABF",
+    "t": 1797756880.073311
    }
   ],
-  "uebersicht": 1797753331.0768101
+  "uebersicht": 1797756971.9629908
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
