@@ -1071,27 +1071,11 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7254,
+ "laeufe": 7255,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 160.12338709831238,
-    "ersteller_verkauft": true,
-    "kaeufer": 381,
-    "mint": "CPDqQ55Fys8xFZ3tug9wDjrbzASrf4N8EZJdK9vnpump",
-    "name": "TopBlastCurver",
-    "sol": 85.00536017399996,
-    "spaet": false,
-    "symbol": "TopBlast",
-    "t": 1797762890.9111602
-   },
-   {
-    "mint": "AtXngh3CbXSbCBMson1GAzj7GyEF8bKDsvJ6JtLSpump",
-    "spaet": true,
-    "t": 1797762990.62566
-   },
    {
     "mint": "7wrRfcsGqpcRiScUPk8WwfthhJ6UbPWUP4CyhM4Ypump",
     "spaet": true,
@@ -1220,6 +1204,17 @@
     "spaet": false,
     "symbol": "ZOGE",
     "t": 1797766279.2289183
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5Fncb8QQntTP9DrbyFCffbvWyb5iNC4ujAWnaK8Dpump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797766686.7394576
    }
   ],
   "uebersicht": 1797764283.0738735
