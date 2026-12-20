@@ -1071,19 +1071,15 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7221,
+ "laeufe": 7222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797756072.44902,
-   1797756971.9629908
+   1797756971.9629908,
+   1797757573.1566699
   ],
   "stunde": [
-   {
-    "mint": "89bVQPQfTsvNKVVdtjHUxw7NhkfdqgSwku5v4jH2pump",
-    "spaet": true,
-    "t": 1797753699.8445427
-   },
    {
     "mint": "3iGNsQBqDqoZkGjWWk46DndsTNTXMoYxZm67vWzDpump",
     "spaet": true,
@@ -1256,6 +1252,39 @@
     "mint": "8fp4huKrYvZ4q7SSRXteKBSLoxrUcU4dBLrrouWjpump",
     "spaet": true,
     "t": 1797757186.9574394
+   },
+   {
+    "dauer": 78.91330003738403,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "3X3HYfjsYzSfm4HYHQmidfqGxxMPqpDcKxV8HD4kpump",
+    "name": "Tetsuo Wave",
+    "sol": 85.00535915399999,
+    "spaet": false,
+    "symbol": "WAVE",
+    "t": 1797757295.4227152
+   },
+   {
+    "dauer": 1085.3482158184052,
+    "ersteller_verkauft": true,
+    "kaeufer": 703,
+    "mint": "95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump",
+    "name": "Work",
+    "sol": 84.50368475899961,
+    "spaet": false,
+    "symbol": "WORK",
+    "t": 1797757299.0801191
+   },
+   {
+    "dauer": 853.8183808326721,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "FVx5ShmzKb1Fu2oaFsUmcbhP8KogZ6cTyGu6uLvxpump",
+    "name": "Doomed Yeti",
+    "sol": 0.030403355000000173,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1797757475.4210238
    }
   ],
   "uebersicht": 1797756971.9629908
@@ -1299,8 +1328,8 @@
    "zeit": 1797739309.4671152
   },
   "fvg:xyz:GOLD": {
-   "t": 1797739200000,
-   "zeit": 1797742956.4739833
+   "t": 1797753600000,
+   "zeit": 1797757571.206896
   },
   "fvg:xyz:SP500": {
    "t": 1797703200000,
