@@ -1065,51 +1065,14 @@
  "lab_scan": "2026-12-19",
  "lab_tageslog": [],
  "lab_woche": "2026-W50",
- "laeufe": 7105,
+ "laeufe": 7106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797723446.484631
+   1797723446.484631,
+   1797725309.3319223
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8Y4y7q9R7KCULnaLFcoyg6SUb2ePKXgcgxC2kT6hpump",
-    "name": " American Bitcoin Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ABF",
-    "t": 1797721524.6991026
-   },
-   {
-    "dauer": 7.771466970443726,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "YgFGcGhA37P5VMyLafMemVcGut4iz3LzopcH4Kkpump",
-    "name": "Santana",
-    "sol": 85.00535906200001,
-    "spaet": false,
-    "symbol": "SANTANA",
-    "t": 1797721558.8725114
-   },
-   {
-    "mint": "2bVtSAnpzitKF6wdXMtcn6Sowuzf7frxHH7xeSRoETCH",
-    "spaet": true,
-    "t": 1797721695.3286197
-   },
-   {
-    "dauer": 59.62419390678406,
-    "ersteller_verkauft": true,
-    "kaeufer": 469,
-    "mint": "33wBVYfX2ECXZV7AfeGwJA9EvDsTvc1n3QT4AY4Rpump",
-    "name": "The Killer Raccoon",
-    "sol": 84.83813757400002,
-    "spaet": false,
-    "symbol": "Meeko",
-    "t": 1797721707.4113436
-   },
    {
     "mint": "9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump",
     "spaet": true,
@@ -1402,6 +1365,33 @@
     "spaet": false,
     "symbol": "FIDO",
     "t": 1797724851.8188224
+   },
+   {
+    "dauer": 227.5105173587799,
+    "ersteller_verkauft": true,
+    "kaeufer": 655,
+    "mint": "HYd8W1qzUohSoZSWzsNrtjDYikcjnjS75M9QHgkrpump",
+    "name": "Escape Velocity",
+    "sol": 82.4032763729999,
+    "spaet": false,
+    "symbol": "ESCAPE",
+    "t": 1797725137.6562564
+   },
+   {
+    "dauer": 205.18093514442444,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "EUVKPBKnHQANDJJ8AqQca1uo6UydD4WCvbt3hb2Ypump",
+    "name": "The Chosen",
+    "sol": 0.4714617590000003,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1797725188.8377979
+   },
+   {
+    "mint": "4eUVxWHVCp3eXjd4gVNxUcHrpvXcjEWZjSU7nu5Apump",
+    "spaet": true,
+    "t": 1797725227.2311587
    }
   ],
   "uebersicht": 1797722546.8770027
