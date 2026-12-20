@@ -1071,16 +1071,13 @@
   "Short PENGU closed, loss -0.19R"
  ],
  "lab_woche": "2026-W50",
- "laeufe": 7216,
+ "laeufe": 7217,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797756072.44902
+  ],
   "stunde": [
-   {
-    "mint": "DjFjcBC7N2xuSAY6j89upZjCD94ZKaQoFxdWKBeapump",
-    "spaet": true,
-    "t": 1797752408.0926924
-   },
    {
     "mint": "Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump",
     "spaet": true,
@@ -1286,6 +1283,17 @@
     "spaet": false,
     "symbol": "Lone",
     "t": 1797755553.0839536
+   },
+   {
+    "dauer": 208.16573977470398,
+    "ersteller_verkauft": true,
+    "kaeufer": 496,
+    "mint": "Dxzg83FJJU6RNcaCrmCWsJGotTZpwMp5JXve6Nfpump",
+    "name": "Holly & Ivy",
+    "sol": 82.99936752100007,
+    "spaet": false,
+    "symbol": "H&I",
+    "t": 1797755777.9860497
    }
   ],
   "uebersicht": 1797753331.0768101
