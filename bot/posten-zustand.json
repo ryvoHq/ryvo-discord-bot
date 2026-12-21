@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7459,
+ "laeufe": 7460,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1091,16 +1091,6 @@
    1797823230.66643
   ],
   "stunde": [
-   {
-    "mint": "8vvFvuiqX35njiGou2x9AtHePtRVbnV7ztMXSj6Ypump",
-    "spaet": true,
-    "t": 1797819793.389476
-   },
-   {
-    "mint": "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump",
-    "spaet": true,
-    "t": 1797819854.8827548
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1333,6 +1323,49 @@
     "spaet": false,
     "symbol": "ABR",
     "t": 1797823221.4172988
+   },
+   {
+    "dauer": 515.5389947891235,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "HQJtct7t9jFvF5knfyUrWCBcNMNgmapSfcyvfPdXpump",
+    "name": "Haaland Hair",
+    "sol": 1.2708334360000004,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1797823265.0159338
+   },
+   {
+    "dauer": 169.99784898757935,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "DdKTYXrWmNDhBPRhoQr6XWgZ87akmhFjUCTH4vEMpump",
+    "name": "ostr",
+    "sol": 0.12488642900000005,
+    "spaet": false,
+    "symbol": "ostr",
+    "t": 1797823307.6206465
+   },
+   {
+    "dauer": 528.9709193706512,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "EW8uLD2sqnV93yWF5bwfu6uAjweDKioYQpfb83L9pump",
+    "name": "Ducky cutie",
+    "sol": 0.4083470570000022,
+    "spaet": false,
+    "symbol": "DC",
+    "t": 1797823364.559538
+   },
+   {
+    "mint": "Vz52z4iSZzhnMDjJusWLYXAAffKLfLLVmUVQSuX2Gza",
+    "spaet": true,
+    "t": 1797823442.5465848
+   },
+   {
+    "mint": "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump",
+    "spaet": true,
+    "t": 1797823494.5916846
    }
   ],
   "uebersicht": 1797821383.23248
