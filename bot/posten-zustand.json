@@ -1096,11 +1096,12 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7507,
+ "laeufe": 7508,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797836010.1203544
+   1797836010.1203544,
+   1797836909.8384807
   ],
   "stunde": [
    {
@@ -1346,9 +1347,53 @@
     "mint": "38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump",
     "spaet": true,
     "t": 1797836547.099437
+   },
+   {
+    "dauer": 945.0947737693787,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "5VNJ5ZPayFfdT1V4o3jarW1EjeJnkBWzDReEsXSXpump",
+    "name": "X-man",
+    "sol": 0.13194170600000008,
+    "spaet": false,
+    "symbol": "X-man",
+    "t": 1797836619.8713539
+   },
+   {
+    "dauer": 51.39005732536316,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CykCayrZbWAeseZrPgTfhtWaZeTmFtc3fqcNYh1Y9ht3",
+    "name": "Quant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Quant",
+    "t": 1797836753.7585478
+   },
+   {
+    "dauer": 346.8002278804779,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "48zYrjGNupjntXiW8ar31iB11imrjuQJ1snmkULapump",
+    "name": "cooked",
+    "sol": 0.08966154,
+    "spaet": false,
+    "symbol": "cooked",
+    "t": 1797836835.8126988
+   },
+   {
+    "dauer": 305.43013644218445,
+    "ersteller_verkauft": true,
+    "kaeufer": 447,
+    "mint": "4qdZEuSmusVDwd4bZ57W7XiH1FMoGKDFERm8SRX2pump",
+    "name": "The AI Whistleblower",
+    "sol": 85.00536054999992,
+    "spaet": false,
+    "symbol": "Timothée",
+    "t": 1797836844.3325531
    }
   ],
-  "uebersicht": 1797833266.5927985
+  "uebersicht": 1797836909.8384807
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
