@@ -1096,24 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7594,
+ "laeufe": 7595,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797857463.0154216
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 410.8529031276703,
-    "ersteller_verkauft": true,
-    "kaeufer": 545,
-    "mint": "54ZSc1Nk5NFoGEZZ7w2cXcqk5UePhez9kDRYH9jSpump",
-    "name": "Patience Pays",
-    "sol": 79.35930875799976,
-    "spaet": false,
-    "symbol": "Patience",
-    "t": 1797857262.015161
-   },
    {
     "dauer": 174.29944109916687,
     "ersteller_verkauft": true,
@@ -1204,6 +1191,17 @@
     "mint": "6VUqHfZfeFt1aTf1neNcstCFktr1XrJG2Scv2AdJpump",
     "spaet": true,
     "t": 1797860639.0022054
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2N3FmtSkEyJKvkhuqnVJwyrDTjZHiThFL46uitgVpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797860961.5803008
    }
   ],
   "uebersicht": 1797859905.8727682
