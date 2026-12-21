@@ -1096,24 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7542,
+ "laeufe": 7543,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797843351.992749
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E3UPtaaUUcZremdtfr5AhwkwWPHtwJkYgXepsYHuqA3",
-    "name": "Botz",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BOTZ",
-    "t": 1797842954.808556
-   },
    {
     "dauer": 79.61322212219238,
     "ersteller_verkauft": false,
@@ -1332,6 +1321,17 @@
     "spaet": false,
     "symbol": "SPIDER",
     "t": 1797846286.8962822
+   },
+   {
+    "dauer": 70.42767810821533,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "8FCvyAEQuHrmVwazahW32rnrDip477ExrhzQ7aEUpump",
+    "name": "SPACE SPIDER",
+    "sol": 0.723152287,
+    "spaet": false,
+    "symbol": "SPIDER",
+    "t": 1797846436.2269614
    }
   ],
   "uebersicht": 1797844896.324053
