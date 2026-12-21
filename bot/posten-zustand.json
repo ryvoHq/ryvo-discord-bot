@@ -1081,52 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7451,
+ "laeufe": 7452,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797817735.9294214,
    1797820482.787434,
    1797821082.9961803
   ],
   "stunde": [
-   {
-    "mint": "3vkx9CKuEWYj3bDvhrexmFFEKwZEDaB83ojpPpc34rQ5",
-    "spaet": true,
-    "t": 1797817490.5661552
-   },
-   {
-    "mint": "Cj3DMHo56qCkfqLxtcG1ctpFcU8ZHigir9CXKdHSpump",
-    "spaet": true,
-    "t": 1797817589.435189
-   },
-   {
-    "dauer": 586.5964624881744,
-    "ersteller_verkauft": true,
-    "kaeufer": 717,
-    "mint": "eap3gDJY1yLMGDYuyWf3cAtgCGYr36UbwrYDc46pump",
-    "name": "humanoid.inc",
-    "sol": 86.88158978500006,
-    "spaet": false,
-    "symbol": "humanoid",
-    "t": 1797817699.5833619
-   },
-   {
-    "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump",
-    "spaet": true,
-    "t": 1797817726.975903
-   },
-   {
-    "dauer": 91.5442943572998,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "oByDcmYZcmc3dVmgsecKzYrkYCcSSsCs9iYECaBv3ft",
-    "name": "Floobador",
-    "sol": 2.082574551999999,
-    "spaet": false,
-    "symbol": "Floo",
-    "t": 1797817782.4010832
-   },
    {
     "dauer": 178.7034854888916,
     "ersteller_verkauft": true,
@@ -1314,9 +1276,25 @@
     "spaet": false,
     "symbol": "Orbit",
     "t": 1797820994.492003
+   },
+   {
+    "mint": "FJ19jyjFdsqf6jbA9r7efWik9DzawSkAUrT5KPrcpump",
+    "spaet": true,
+    "t": 1797821219.4905705
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3dA4SyBTigMAMwLXpTmcorirXrjiKLNht2uEqZU6pump",
+    "name": "NBC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1797821230.050409
    }
   ],
-  "uebersicht": 1797817735.9294214
+  "uebersicht": 1797821383.23248
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
