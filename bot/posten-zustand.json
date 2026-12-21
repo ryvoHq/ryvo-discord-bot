@@ -1106,36 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7629,
+ "laeufe": 7630,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797867235.0178137,
-   1797868135.0699708
+   1797868135.0699708,
+   1797870923.4595158
   ],
   "stunde": [
-   {
-    "dauer": 227.38708186149597,
-    "ersteller_verkauft": true,
-    "kaeufer": 627,
-    "mint": "Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump",
-    "name": "CatCore",
-    "sol": 70.446993846,
-    "spaet": false,
-    "symbol": "CATCORE",
-    "t": 1797867098.239668
-   },
-   {
-    "dauer": 59.937514543533325,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "9ZCPEU1vZPPuATfCz7KxRqPbKxyHkLtPHCj2WVxdpump",
-    "name": "Naughty Mrs. Claus",
-    "sol": 0.343190545,
-    "spaet": false,
-    "symbol": "MRSCLAUS",
-    "t": 1797867247.4025671
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1338,9 +1316,58 @@
     "spaet": false,
     "symbol": "DOOROC",
     "t": 1797870359.420252
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CfnquhnzhPs3CEBEttYTCgTWk9wPYnkvK5aDDZmtpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797870778.6466076
+   },
+   {
+    "dauer": 267.2972152233124,
+    "ersteller_verkauft": true,
+    "kaeufer": 340,
+    "mint": "ATNuBENbKMN4REc3fN6uEXvGc1aRkCCX36WgUqgDpump",
+    "name": "hold & retire",
+    "sol": 84.42923555300003,
+    "spaet": false,
+    "symbol": "530A",
+    "t": 1797870789.5636098
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DiDQcPa98AYUVDuwkAzhKpSeVoRATMMjJDPzyAbcpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797870855.4056845
+   },
+   {
+    "mint": "HCRugzoSQMHpyz9qbF1QckzZUWB986MTZ7nEitfxpump",
+    "spaet": true,
+    "t": 1797870855.6064973
+   },
+   {
+    "dauer": 157.84849643707275,
+    "ersteller_verkauft": true,
+    "kaeufer": 458,
+    "mint": "JA1uNPm5Fc6VDaAaEU8H1Unx8UgaUt6AJJMLku8rB3s6",
+    "name": "The American Dream",
+    "sol": 93.28895546600002,
+    "spaet": false,
+    "symbol": "Dream",
+    "t": 1797870861.9373107
    }
   ],
-  "uebersicht": 1797867235.0178137
+  "uebersicht": 1797870923.4595158
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
