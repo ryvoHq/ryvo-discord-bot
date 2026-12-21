@@ -1106,31 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7655,
+ "laeufe": 7656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797878523.8249815,
    1797879837.0267227,
    1797881036.8825955
   ],
   "stunde": [
-   {
-    "mint": "GMrQ3ZE4citpBrXstKzw7isbd9HRDdsAQSupw5Xbpump",
-    "spaet": true,
-    "t": 1797878502.3483806
-   },
-   {
-    "dauer": 3.5376598834991455,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "23qZakTuNe3cvQg7RL7HkuZYvtggU9PccXAY2aeapump",
-    "name": "Grablab",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GRAB",
-    "t": 1797878646.706826
-   },
    {
     "dauer": 26.595659732818604,
     "ersteller_verkauft": true,
@@ -1328,6 +1311,22 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797881865.3277369
+   },
+   {
+    "mint": "ET8EKFyKwHW62Z7WQ63tt7Wq71yoRzysaeqv45ehpump",
+    "spaet": true,
+    "t": 1797882025.8517063
+   },
+   {
+    "dauer": 179.3812620639801,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "Aqww3692GTRQdeXDzfZTPE4MXn6SfuaaTfij85musMGK",
+    "name": "Mega Capybara",
+    "sol": 0.04496954100000005,
+    "spaet": false,
+    "symbol": "MEGACAPY",
+    "t": 1797882104.2945275
    }
   ],
   "uebersicht": 1797880437.6617756
