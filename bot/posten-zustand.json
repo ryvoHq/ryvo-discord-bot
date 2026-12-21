@@ -1081,25 +1081,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7458,
+ "laeufe": 7459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797820482.787434,
-   1797821082.9961803
+   1797821082.9961803,
+   1797823230.66643,
+   1797823230.66643
   ],
   "stunde": [
-   {
-    "dauer": 216.18006300926208,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "7X7KcFj1hDZs5K3K1cw6zK5QebUmktLd7V5dpFFrpump",
-    "name": "M.U.T.D.",
-    "sol": 7.751851993000001,
-    "spaet": false,
-    "symbol": "REDD3V1LS",
-    "t": 1797819552.0520413
-   },
    {
     "mint": "8vvFvuiqX35njiGou2x9AtHePtRVbnV7ztMXSj6Ypump",
     "spaet": true,
@@ -1265,6 +1256,83 @@
     "mint": "6MxmQFbTkwZGvX1cTVNzfoUAjgbfSeyF4vHvjYqZpump",
     "spaet": true,
     "t": 1797822775.8850613
+   },
+   {
+    "dauer": 184.1369342803955,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "8Vx3yCTzQTrnJuRnsNYs4MqiEAfYR2hZ2okaRoz41MbF",
+    "name": "vortexx",
+    "sol": 0.08977239399999999,
+    "spaet": false,
+    "symbol": "vo64",
+    "t": 1797822972.869629
+   },
+   {
+    "dauer": 63.71626591682434,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "CYrvdxyUtnerUg4yDPDeio65DarcpinJC9u2Eakapump",
+    "name": "beer",
+    "sol": 0.4338454520000002,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1797822991.795663
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BcxzwWRNqBe6nRt25668AMCXVUffqmKcyXRH84cApump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797823025.465573
+   },
+   {
+    "dauer": 445.1877908706665,
+    "ersteller_verkauft": true,
+    "kaeufer": 561,
+    "mint": "5za2Q8f1zgRYJsSyvhUCshPMysrLgW4f7mCWnbFvFeKL",
+    "name": "Artificial Gooner Intelligence",
+    "sol": 84.56220886099973,
+    "spaet": false,
+    "symbol": "AGI",
+    "t": 1797823077.6322782
+   },
+   {
+    "dauer": 647.1903736591339,
+    "ersteller_verkauft": false,
+    "kaeufer": 248,
+    "mint": "84GADr3qD933v2xhDYinVfi5LZtimQStzTvbd6AApump",
+    "name": "SROK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SROK",
+    "t": 1797823116.5831618
+   },
+   {
+    "dauer": 411.0530083179474,
+    "ersteller_verkauft": true,
+    "kaeufer": 360,
+    "mint": "CwxMHzCtcb2jfXNVur8ZWYUcGdW2MMxS8BZr6Zpipump",
+    "name": "Pawse",
+    "sol": 79.24257994400017,
+    "spaet": false,
+    "symbol": "Pawse",
+    "t": 1797823157.2122865
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UzaWUtpyqNMGScZjSnifcPDfcQ4N7UDLMQLToPapump",
+    "name": "American Bitcoin Reserve",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ABR",
+    "t": 1797823221.4172988
    }
   ],
   "uebersicht": 1797821383.23248
