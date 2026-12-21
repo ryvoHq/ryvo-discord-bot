@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7691,
+ "laeufe": 7692,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1122,11 +1122,6 @@
    1797891768.3360224
   ],
   "stunde": [
-   {
-    "mint": "Ema6EgL9mk9rZvnJckZS4iECiSETAo3fkn24CAmooEJF",
-    "spaet": true,
-    "t": 1797888511.5413663
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1357,6 +1352,38 @@
     "spaet": false,
     "symbol": "StonksC",
     "t": 1797891868.2636862
+   },
+   {
+    "dauer": 49.17283606529236,
+    "ersteller_verkauft": true,
+    "kaeufer": 61,
+    "mint": "GD1tAdZqqC27ae4hEFwXeBj47PqgHMkKywgamGg7AtWu",
+    "name": "NVIDIA MEME Token",
+    "sol": 85.09210995800001,
+    "spaet": false,
+    "symbol": "NVIDIA",
+    "t": 1797892188.9165812
+   },
+   {
+    "mint": "FLbAAiqqb7h4mw9N18J6Fu2uXQKWtvRta5rWzuuKpump",
+    "spaet": true,
+    "t": 1797892231.8246477
+   },
+   {
+    "dauer": 204.88381218910217,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "22TXUvaAz5ZdEFKPxD5q2q5pcTNbEm3QpX5jyvNXpump",
+    "name": "keis",
+    "sol": -0.0066040590000005644,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1797892232.5072312
+   },
+   {
+    "mint": "7sL6aWCaZ3EzubjfbnqjV2ezx3dGqsTjygQm5t1Zpump",
+    "spaet": true,
+    "t": 1797892265.069035
    }
   ],
   "uebersicht": 1797891768.3360224
