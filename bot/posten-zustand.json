@@ -1106,40 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7659,
+ "laeufe": 7660,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797879837.0267227,
-   1797881036.8825955
+   1797881036.8825955,
+   1797883485.010003
   ],
   "stunde": [
-   {
-    "mint": "8fDt8CQ4yxizAN5MLnpyd6moexTtMPDUdPEzTFMVNtBe",
-    "spaet": true,
-    "t": 1797879628.3078473
-   },
-   {
-    "dauer": 391.60672426223755,
-    "ersteller_verkauft": true,
-    "kaeufer": 443,
-    "mint": "8fhuhwKZPo5wVy1gQXcU4dHD5RtPqw1meND5P7Zppump",
-    "name": "RoostClaim",
-    "sol": 89.27992669499992,
-    "spaet": false,
-    "symbol": "Roost",
-    "t": 1797879662.782891
-   },
-   {
-    "mint": "ACBbWoLQjVFPcwcSpnUtWFmisx97rqvFBLrSShAUpump",
-    "spaet": true,
-    "t": 1797879829.922574
-   },
-   {
-    "mint": "EMh6uy1dvETkAr5s2YfXARNGH9twV9Lxn9bnTxjCpump",
-    "spaet": true,
-    "t": 1797879871.8100626
-   },
    {
     "dauer": 28.784090518951416,
     "ersteller_verkauft": true,
@@ -1332,6 +1306,28 @@
     "spaet": false,
     "symbol": "ROCKETX",
     "t": 1797883011.4140933
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump",
+    "name": "Pump Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPC",
+    "t": 1797883398.6054904
+   },
+   {
+    "dauer": 652.1004099845886,
+    "ersteller_verkauft": true,
+    "kaeufer": 449,
+    "mint": "AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump",
+    "name": "The Human Record",
+    "sol": 87.16750526699988,
+    "spaet": false,
+    "symbol": "RECORD",
+    "t": 1797883428.5981493
    }
   ],
   "uebersicht": 1797880437.6617756
