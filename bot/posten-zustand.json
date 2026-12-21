@@ -1096,33 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7607,
+ "laeufe": 7608,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2N3FmtSkEyJKvkhuqnVJwyrDTjZHiThFL46uitgVpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797860961.5803008
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JBj9VdemjkVrrifwhFQenv54XSnEf723paAz3zcMpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797861110.448146
-   },
    {
     "dauer": 1273.377890586853,
     "ersteller_verkauft": true,
@@ -1273,6 +1251,39 @@
     "spaet": false,
     "symbol": "Nakamoto",
     "t": 1797864312.5904176
+   },
+   {
+    "dauer": 220.88534569740295,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump",
+    "name": "Classic Toly",
+    "sol": 84.95510961000002,
+    "spaet": false,
+    "symbol": "CTOLY",
+    "t": 1797864547.8846772
+   },
+   {
+    "dauer": 377.9241044521332,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "6BJoEe66Bu8ezqGJZmLj2A3mkCJBoeQPFNJTxerupump",
+    "name": "JSON. in the Club",
+    "sol": 0.632258953,
+    "spaet": false,
+    "symbol": "$JSON.",
+    "t": 1797864652.4939191
+   },
+   {
+    "dauer": 100.91827368736267,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "Ezpi24vcFUusdS9nvnegSdmoESRrAyx95uHpy8jNpump",
+    "name": "Loneliness",
+    "sol": 0.24563717500000004,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1797864681.3763812
    }
   ],
   "uebersicht": 1797863565.0720768
