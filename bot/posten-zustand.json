@@ -1106,24 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7619,
+ "laeufe": 7620,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797867235.0178137
+   1797867235.0178137,
+   1797868135.0699708
   ],
   "stunde": [
-   {
-    "dauer": 227.78612613677979,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "2WVJ6scHn6x558dg7VfFE78DF7uFA7dJBZpMx5VRpump",
-    "name": "Shibetoshi Nakamoto",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Nakamoto",
-    "t": 1797864312.5904176
-   },
    {
     "dauer": 220.88534569740295,
     "ersteller_verkauft": false,
@@ -1258,6 +1248,33 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1797867439.6892064
+   },
+   {
+    "dauer": 281.1641652584076,
+    "ersteller_verkauft": true,
+    "kaeufer": 642,
+    "mint": "5NqYmP9UPPCt69PFL7BG2Lh2FvoMdNBP2ZiRQLMexHd3",
+    "name": "La Vita Nuova",
+    "sol": 89.85511606199992,
+    "spaet": false,
+    "symbol": "LVN",
+    "t": 1797867986.606555
+   },
+   {
+    "dauer": 57.37041425704956,
+    "ersteller_verkauft": false,
+    "kaeufer": 277,
+    "mint": "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
+    "name": "Qbit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QBIT",
+    "t": 1797868004.8100743
+   },
+   {
+    "mint": "8GhiGH5fKTv6xC6raoYyfWDi6GvdeK1XwMm5PP4fpump",
+    "spaet": true,
+    "t": 1797868007.4407005
    }
   ],
   "uebersicht": 1797867235.0178137
