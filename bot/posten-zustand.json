@@ -1106,47 +1106,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7689,
+ "laeufe": 7690,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797888418.8926,
    1797889918.871227,
-   1797890219.1336327
+   1797890219.1336327,
+   1797891768.3360224
   ],
   "stunde": [
-   {
-    "mint": "EkJQP9ZHJUAFbhc4k76eYxdSfATJwQkmV7k1kx5rpump",
-    "spaet": true,
-    "t": 1797887914.6888797
-   },
-   {
-    "dauer": 171.8815860748291,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7WjG8tsFr5M4yiBpbSgGBgaj2jo8jxPBwHfrXvR7pump",
-    "name": "GainBro",
-    "sol": 0.21770136300000012,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1797888106.7372267
-   },
-   {
-    "mint": "CAgdicLmKDAYNRfKCdeeK6mCfKQ8Y3Pc2ktz7WnDpump",
-    "spaet": true,
-    "t": 1797888160.6288161
-   },
-   {
-    "dauer": 193.85647916793823,
-    "ersteller_verkauft": false,
-    "kaeufer": 421,
-    "mint": "DgedbC2om17iLJBgiojPyLr56scpHqSTPEmKWbKBpump",
-    "name": "Ethereum Classic",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ETHC",
-    "t": 1797888164.7941468
-   },
    {
     "dauer": 490.98588347435,
     "ersteller_verkauft": true,
@@ -1355,9 +1324,36 @@
     "spaet": false,
     "symbol": "FELT",
     "t": 1797891322.5010638
+   },
+   {
+    "dauer": 446.7014181613922,
+    "ersteller_verkauft": false,
+    "kaeufer": 337,
+    "mint": "3kPG1iyicruoVHJMBSXtA18oPsJABzgkBvrgToLupump",
+    "name": "Muse Network",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MN",
+    "t": 1797891517.0950668
+   },
+   {
+    "mint": "AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump",
+    "spaet": true,
+    "t": 1797891553.623633
+   },
+   {
+    "dauer": 0.0021038055419921875,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA",
+    "name": "MANEKI Classic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MANEKIc",
+    "t": 1797891593.5582817
    }
   ],
-  "uebersicht": 1797887773.8975713
+  "uebersicht": 1797891768.3360224
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
