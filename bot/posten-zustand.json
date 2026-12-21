@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7709,
+ "laeufe": 7710,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1123,28 +1123,6 @@
    1797896939.6144874
   ],
   "stunde": [
-   {
-    "dauer": 390.56618475914,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "HKK2Jkve2oAcWTwkoKWwB3UG78rkT3BkvBLRkYK6pump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.04683828600000046,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797893537.759656
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
-    "name": "Meme Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MEMEC",
-    "t": 1797893618.7170644
-   },
    {
     "dauer": 437.36964297294617,
     "ersteller_verkauft": true,
@@ -1388,6 +1366,16 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1797896894.450158
+   },
+   {
+    "mint": "BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH",
+    "spaet": true,
+    "t": 1797897046.6701686
+   },
+   {
+    "mint": "CovwksFCGwyaUpnsQbJ52zVShrD7QFF5YCNG7Vnbpump",
+    "spaet": true,
+    "t": 1797897276.3697703
    }
   ],
   "uebersicht": 1797895439.4165432
