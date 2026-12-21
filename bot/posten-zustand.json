@@ -1081,53 +1081,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7428,
+ "laeufe": 7429,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797811898.286845,
    1797812798.672634,
-   1797814663.167514
+   1797814663.167514,
+   1797814963.6574864
   ],
   "stunde": [
-   {
-    "dauer": 724.7071435451508,
-    "ersteller_verkauft": false,
-    "kaeufer": 247,
-    "mint": "PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump",
-    "name": "Pumpai",
-    "sol": 84.92268603100008,
-    "spaet": false,
-    "symbol": "Pumpai",
-    "t": 1797811099.9364316
-   },
-   {
-    "mint": "4iMXRRdf74no4qAamvBPQZ5XqbiC8ooeAoKKG3iKpump",
-    "spaet": true,
-    "t": 1797811193.4815664
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump",
-    "name": "Pump.Mas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPMAS",
-    "t": 1797811325.829354
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fk39SHntPBPE8eDNNMMgDhorcHiBgnRoEJxMe5eepump",
-    "name": "JUMP",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1797811329.5969934
-   },
    {
     "dauer": 89.8541522026062,
     "ersteller_verkauft": true,
@@ -1435,6 +1398,71 @@
     "mint": "2L2H2fAjo5LN6Y2wEUxMyvYbwRN9s29zSzaAQrxXpump",
     "spaet": true,
     "t": 1797814630.7521398
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HNaRDvFzVYua71wj96ma2h8nFqk6Tijg69GxAhewpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797814743.5530105
+   },
+   {
+    "dauer": 80.5946114063263,
+    "ersteller_verkauft": true,
+    "kaeufer": 148,
+    "mint": "4vttdpVKSPhUUVukTXb3oZcdwZVwT3D57hbaEv4jpump",
+    "name": "AI Doomers",
+    "sol": 85.00535928699999,
+    "spaet": false,
+    "symbol": "Doomers",
+    "t": 1797814743.7939005
+   },
+   {
+    "mint": "7tW6zvF7QCiMeF8d8rbQEorqzBNjdn3LNpGKHD4TFcRU",
+    "spaet": true,
+    "t": 1797814748.6500936
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump",
+    "name": "Robo Pad",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ROBO",
+    "t": 1797814872.9219034
+   },
+   {
+    "dauer": 577.4817581176758,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "3Zb5pHuSLphG1BqgD3mciAyocR8S9DkuBuRXixN3pump",
+    "name": "Save Man United",
+    "sol": 0.2901666679999997,
+    "spaet": false,
+    "symbol": "SAVEMANUTD",
+    "t": 1797814874.5783908
+   },
+   {
+    "mint": "HrULJsSVN1stAzrCHBnp6hsSBCYayLyZCscZRqZ6pump",
+    "spaet": true,
+    "t": 1797814921.5342155
+   },
+   {
+    "dauer": 757.541574716568,
+    "ersteller_verkauft": true,
+    "kaeufer": 501,
+    "mint": "AsGboNnJ56b98kBjVTtaQ4LypZ2VPbybRkNggntnpump",
+    "name": "Solana Beach",
+    "sol": 85.9802993429998,
+    "spaet": false,
+    "symbol": "SOLANA",
+    "t": 1797814943.6144466
    }
   ],
   "uebersicht": 1797814063.092641
@@ -1478,8 +1506,8 @@
    "zeit": 1797739309.4671152
   },
   "fvg:xyz:GOLD": {
-   "t": 1797753600000,
-   "zeit": 1797757571.206896
+   "t": 1797811200000,
+   "zeit": 1797814961.6572866
   },
   "fvg:xyz:SP500": {
    "t": 1797703200000,
