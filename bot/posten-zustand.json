@@ -1081,31 +1081,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7431,
+ "laeufe": 7432,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797812798.672634,
    1797814663.167514,
-   1797814963.6574864
+   1797814963.6574864,
+   1797815862.723913
   ],
   "stunde": [
-   {
-    "dauer": 324.1657953262329,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "GiQ5qpQW8Ev4CTqbyBSGV6KWUHYzH9kw5csMjXXLpump",
-    "name": "SAMURAI COIN",
-    "sol": 0.38896605699999987,
-    "spaet": false,
-    "symbol": "SAMU",
-    "t": 1797812111.116319
-   },
-   {
-    "mint": "5ctyfPyobmz9LXKXEW8bFqALpByXQJ7XTnjYykBdpump",
-    "spaet": true,
-    "t": 1797812128.7725813
-   },
    {
     "mint": "7cuVTzQJHum8F3zCVUSX6im93siBqe4VbqZf2EtSpump",
     "spaet": true,
@@ -1483,6 +1468,44 @@
     "spaet": false,
     "symbol": "XEXE",
     "t": 1797815359.9177442
+   },
+   {
+    "dauer": 138.38077020645142,
+    "ersteller_verkauft": false,
+    "kaeufer": 469,
+    "mint": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
+    "name": "ProbeBot",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PROBE",
+    "t": 1797815643.9953094
+   },
+   {
+    "mint": "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump",
+    "spaet": true,
+    "t": 1797815669.7483425
+   },
+   {
+    "dauer": 209.58512091636658,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "4saCzBLMCoJCpiBFyMngoAMjyuRADDVVGXKEvzFZpump",
+    "name": "The Chosen",
+    "sol": 0.29706887100000007,
+    "spaet": false,
+    "symbol": "ComeSee",
+    "t": 1797815738.3645327
+   },
+   {
+    "dauer": 548.5289697647095,
+    "ersteller_verkauft": true,
+    "kaeufer": 292,
+    "mint": "Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump",
+    "name": "OpenFace",
+    "sol": 85.00535992500004,
+    "spaet": false,
+    "symbol": "OPENFACE",
+    "t": 1797815834.3719754
    }
   ],
   "uebersicht": 1797814063.092641
