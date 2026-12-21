@@ -1106,43 +1106,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7672,
+ "laeufe": 7673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797883485.010003,
    1797884085.756165,
    1797884685.1650481,
    1797886873.6728456
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump",
-    "name": "Pump Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPC",
-    "t": 1797883398.6054904
-   },
-   {
-    "dauer": 652.1004099845886,
-    "ersteller_verkauft": true,
-    "kaeufer": 449,
-    "mint": "AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump",
-    "name": "The Human Record",
-    "sol": 87.16750526699988,
-    "spaet": false,
-    "symbol": "RECORD",
-    "t": 1797883428.5981493
-   },
-   {
-    "mint": "HSfDFzkvM7rVRRQU1dmw4FqVVGWUXoxiA98k8KDSpump",
-    "spaet": true,
-    "t": 1797883570.9867384
-   },
    {
     "dauer": 57.85869836807251,
     "ersteller_verkauft": true,
@@ -1389,6 +1361,44 @@
     "spaet": false,
     "symbol": "Cheese",
     "t": 1797886731.9256976
+   },
+   {
+    "mint": "AHuphXsbLaki3h19uTq2rNQVagVRRAnNACWNHkWpTJUE",
+    "spaet": true,
+    "t": 1797886886.6111681
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump",
+    "name": "Pump Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPC",
+    "t": 1797886988.7785811
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BWmE62aj1c5dgZMM1D5zrJgPBbJxicgDVz2DEUTpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1797887128.0603402
+   },
+   {
+    "dauer": 89.38772010803223,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "DzmeNUYHxKxMVpEMLtnr7Hh677CPu5iAHTA3ewnGpump",
+    "name": "car",
+    "sol": 0.2730241869999995,
+    "spaet": false,
+    "symbol": "$тачк",
+    "t": 1797887171.6147704
    }
   ],
   "uebersicht": 1797884085.756165
