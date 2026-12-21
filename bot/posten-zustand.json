@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7454,
+ "laeufe": 7455,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1089,27 +1089,6 @@
    1797821082.9961803
   ],
   "stunde": [
-   {
-    "mint": "CacSKYjF3vLgit66nnsc8XW9GrcHLXC2FbQzo3PLpump",
-    "spaet": true,
-    "t": 1797818434.8041341
-   },
-   {
-    "dauer": 649.4121990203857,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "5iBMQ1aVRjFYa4tuZwS1UzHD1vWS55kcFSpnPBYbpump",
-    "name": "M.U.T.D.",
-    "sol": 0.8654654759999993,
-    "spaet": false,
-    "symbol": "REDD3V1LS",
-    "t": 1797818557.5500853
-   },
-   {
-    "mint": "E3csAu7GbRJzCpXe2SHCBxfaNvTkTJ134y7kJSxKETCH",
-    "spaet": true,
-    "t": 1797818660.9299748
-   },
    {
     "mint": "5TgYHUhokuBDkaX3kV9vgtrDabt9kHkdFNKJzabtpump",
     "spaet": true,
@@ -1237,6 +1216,44 @@
     "mint": "31SqL49Tedy3zGmfP8FgL1ndL3YhU4aXw3P56kMcpump",
     "spaet": true,
     "t": 1797821762.4557917
+   },
+   {
+    "dauer": 1371.4243035316467,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "C18JSigE9PAyTEsPgvEcj9WARihodK2hHp4NRzHGpump",
+    "name": "Nothing",
+    "sol": 2.4666796639999995,
+    "spaet": false,
+    "symbol": "NOTHING",
+    "t": 1797821985.464694
+   },
+   {
+    "mint": "CybS12UQTWm7R8ewAhv3wxzym5kEvevxutYyVwewpump",
+    "spaet": true,
+    "t": 1797822022.5432744
+   },
+   {
+    "dauer": 220.40088605880737,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "28u8tJivwDGKPfgc6XQVGGxPPWN8kUxoYLCVAe1Lpump",
+    "name": "TOMODACHI",
+    "sol": 0.24681591300000005,
+    "spaet": false,
+    "symbol": "TOMODACHI",
+    "t": 1797822101.2395504
+   },
+   {
+    "dauer": 144.8245346546173,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "8pxpHsyEPBFzQpMJkTSJNqBBpwTWgpGRcsT7LXgZBmFw",
+    "name": "Pianoita HAS Risen",
+    "sol": 0.04566392699999994,
+    "spaet": false,
+    "symbol": "pnths",
+    "t": 1797822181.390502
    }
   ],
   "uebersicht": 1797821383.23248
