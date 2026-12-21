@@ -1096,35 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7553,
+ "laeufe": 7554,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797848539.4701076
   ],
   "stunde": [
-   {
-    "dauer": 148.85752606391907,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "EAJD5LDVpNg7ukfxPoEjLxQvf7yC1ripnb9eR9Yeswib",
-    "name": "Tiny Future",
-    "sol": 0.7049285189999998,
-    "spaet": false,
-    "symbol": "FUTURE",
-    "t": 1797845890.753422
-   },
-   {
-    "dauer": 296.33301162719727,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "G4vwUreonUv1bU4G3Ry8zeniFUHehqjKVxLCF1z8pump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.14587561999999998,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797845949.8717198
-   },
    {
     "dauer": 196.23086404800415,
     "ersteller_verkauft": false,
@@ -1250,6 +1228,33 @@
     "spaet": false,
     "symbol": "TLOTNB",
     "t": 1797849395.533803
+   },
+   {
+    "mint": "HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH",
+    "spaet": true,
+    "t": 1797849586.586655
+   },
+   {
+    "dauer": 52.16445779800415,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "FgMGLW1vxNzDkwLPZwLY9ojZJDLpw6G89YhvVVcD2hgx",
+    "name": "Mouse",
+    "sol": 0.6390882809999999,
+    "spaet": false,
+    "symbol": "MOUSE",
+    "t": 1797849599.0261967
+   },
+   {
+    "dauer": 36.432950496673584,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "4L4dL1jaANSGCY9naYU7P4iTLCCSZKu44SjSEy6Lpump",
+    "name": "SNACK NINJA ",
+    "sol": 1.455794659,
+    "spaet": false,
+    "symbol": "$YOINK",
+    "t": 1797849672.6129785
    }
   ],
   "uebersicht": 1797848539.4701076
