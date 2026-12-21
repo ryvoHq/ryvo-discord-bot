@@ -1106,44 +1106,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7614,
+ "laeufe": 7615,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 395.7476456165314,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "UCRXZH65LogyeaexodNRbSF9KVewEmmYFg3REcQpump",
-    "name": "JSON. in the Club",
-    "sol": 0.5034458950000001,
-    "spaet": false,
-    "symbol": "$JSON.",
-    "t": 1797862857.2817576
-   },
-   {
-    "dauer": 25.908021450042725,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "4B49hejJFrsQa4fKCU7dH4QD87oH45UGW48mUyq1pump",
-    "name": "ULTRAPAID",
-    "sol": 0.31064714699999985,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1797862896.4968772
-   },
-   {
-    "dauer": 2.2446258068084717,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FWHjeTi4yjFveLdTRWHcBd3QM7TgyQmc2RsFBz9Wpump",
-    "name": "SOLg",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOLG",
-    "t": 1797862981.3141212
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1283,6 +1250,17 @@
     "mint": "DrsVv6ha7SHbh5cU9dN41CF2YX9FwBtkzZomGkm6yGwW",
     "spaet": true,
     "t": 1797866211.6396658
+   },
+   {
+    "dauer": 198.41281366348267,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "DZjGNdZYc1Mm7wHsjR8cDgoA72Ues41D1bFAAQfPpump",
+    "name": "GPT-ADA",
+    "sol": 0.04001348400000019,
+    "spaet": false,
+    "symbol": "Gpt",
+    "t": 1797866426.7800894
    }
   ],
   "uebersicht": 1797863565.0720768
