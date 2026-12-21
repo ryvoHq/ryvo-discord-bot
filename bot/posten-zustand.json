@@ -1081,49 +1081,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7430,
+ "laeufe": 7431,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797811898.286845,
    1797812798.672634,
    1797814663.167514,
    1797814963.6574864
   ],
   "stunde": [
-   {
-    "dauer": 868.0955774784088,
-    "ersteller_verkauft": true,
-    "kaeufer": 891,
-    "mint": "GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump",
-    "name": "Monchy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Monchy",
-    "t": 1797811712.8712432
-   },
-   {
-    "dauer": 119.85392093658447,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "3SQxFh896nP7PxQVPfR9iygJTadzDEvB8H7imrYipump",
-    "name": "SmokeyG",
-    "sol": 0.7260961939999997,
-    "spaet": false,
-    "symbol": "NUTZ",
-    "t": 1797811800.4889061
-   },
-   {
-    "dauer": 263.20409893989563,
-    "ersteller_verkauft": true,
-    "kaeufer": 210,
-    "mint": "Bb9VBqT5gqkUqeezjM2zFCwY7eCJGZScXgZEqVMXpump",
-    "name": "Tuftians⁠",
-    "sol": 85.00535942600003,
-    "spaet": false,
-    "symbol": "TUFTIANS",
-    "t": 1797811939.616451
-   },
    {
     "dauer": 324.1657953262329,
     "ersteller_verkauft": true,
@@ -1496,6 +1462,27 @@
     "spaet": false,
     "symbol": "Tree",
     "t": 1797815244.570292
+   },
+   {
+    "mint": "3BUKvyMfqiVkn6t161phz8xXiFEVoigsZbbZZvLFpump",
+    "spaet": true,
+    "t": 1797815268.2012117
+   },
+   {
+    "mint": "C71A29a62sjmNQWoqNNGts2mahf59RD9tutgzThGpump",
+    "spaet": true,
+    "t": 1797815294.4576476
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump",
+    "name": "Xmas Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XEXE",
+    "t": 1797815359.9177442
    }
   ],
   "uebersicht": 1797814063.092641
