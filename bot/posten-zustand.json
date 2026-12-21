@@ -1106,18 +1106,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7617,
+ "laeufe": 7618,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797867235.0178137
   ],
   "stunde": [
-   {
-    "mint": "3Ka5FCFRNBpNdVZKVqZ3927kaS3Skg9zvTjd2EUQKi1j",
-    "spaet": true,
-    "t": 1797863669.4345639
-   },
    {
     "dauer": 722.9939630031586,
     "ersteller_verkauft": true,
@@ -1252,6 +1247,28 @@
     "spaet": false,
     "symbol": "CATCORE",
     "t": 1797867098.239668
+   },
+   {
+    "dauer": 59.937514543533325,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "9ZCPEU1vZPPuATfCz7KxRqPbKxyHkLtPHCj2WVxdpump",
+    "name": "Naughty Mrs. Claus",
+    "sol": 0.343190545,
+    "spaet": false,
+    "symbol": "MRSCLAUS",
+    "t": 1797867247.4025671
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CUAVRPhMQNS8GZtYFXnp4nw2neuSaSPtnGhDbQHfpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797867439.6892064
    }
   ],
   "uebersicht": 1797867235.0178137
