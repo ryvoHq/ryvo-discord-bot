@@ -1081,13 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7480,
+ "laeufe": 7481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797826280.5640469,
    1797826280.5640469,
-   1797827180.2520316
+   1797827180.2520316,
+   1797829324.8067346
   ],
   "stunde": [
    {
@@ -1306,6 +1307,39 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1797828865.2828026
+   },
+   {
+    "dauer": 35.20647311210632,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FUuYwM6BqLPS3HCXwEGyRpzdjFG14Cyto8HUAwQhpump",
+    "name": "GIGACOIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GIGACHAD",
+    "t": 1797829066.3158576
+   },
+   {
+    "dauer": 393.7488055229187,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "6hpCiQ4qPDyuw6JcZa5UQMhNSbQ1PHDgXjzyMu2Bpump",
+    "name": "CardPokes ",
+    "sol": 0.10701516100000001,
+    "spaet": false,
+    "symbol": "Air Drop",
+    "t": 1797829221.8825855
+   },
+   {
+    "dauer": 470.8211290836334,
+    "ersteller_verkauft": true,
+    "kaeufer": 437,
+    "mint": "GPUrizozr6RPSDc1vBH2nt1StTUYgfu4B9k29uMspump",
+    "name": "neuronCL1",
+    "sol": 85.00536064799985,
+    "spaet": false,
+    "symbol": "neuron",
+    "t": 1797829234.3353333
    }
   ],
   "uebersicht": 1797825031.1687906
@@ -1373,5 +1407,5 @@
  "swing_tag": "2026-12-20",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-20"
+ "thread_tag": "2026-12-21"
 }
