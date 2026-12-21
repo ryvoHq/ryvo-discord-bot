@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7700,
+ "laeufe": 7701,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1123,17 +1123,6 @@
    1797893868.063047
   ],
   "stunde": [
-   {
-    "dauer": 13.324461460113525,
-    "ersteller_verkauft": true,
-    "kaeufer": 246,
-    "mint": "Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH",
-    "name": "The Bitcoin Mascot",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITTY",
-    "t": 1797891117.4289787
-   },
    {
     "dauer": 34.760451793670654,
     "ersteller_verkauft": false,
@@ -1399,6 +1388,22 @@
     "mint": "FwjTPKwojdv8ceEHfTXoWTJPmuFNs2Q4XhyeYtBUCijV",
     "spaet": true,
     "t": 1797893966.638907
+   },
+   {
+    "dauer": 116.30699372291565,
+    "ersteller_verkauft": false,
+    "kaeufer": 534,
+    "mint": "8YxfBWNaEYxw2NboqJHu92FoHwLdwx2i47gXBFfhpump",
+    "name": "Friedrich Nietzsche",
+    "sol": 85.39238328800002,
+    "spaet": false,
+    "symbol": "Nietzsche",
+    "t": 1797894639.2915332
+   },
+   {
+    "mint": "9ZdH8qY3CGUCQkSFB4WbceSvmW29GRydV9CNYLKNpump",
+    "spaet": true,
+    "t": 1797894662.5111923
    }
   ],
   "uebersicht": 1797891768.3360224
