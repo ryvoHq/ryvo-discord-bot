@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-20",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-20",
+ "chart_tag": "2026-12-21",
  "ebenen_krypto": "2026-12-21",
  "ebenen_trad": "2026-12-20",
  "ezb_tag": "2026-12-18",
@@ -1091,40 +1091,18 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-20",
- "krypto_tag": "2026-12-20",
+ "krypto_tag": "2026-12-21",
  "lab_log_tag": "2026-12-20",
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7506,
+ "laeufe": 7507,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797836010.1203544
   ],
   "stunde": [
-   {
-    "dauer": 179.72164154052734,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "B6rkTLYUYYK6eEFRGHmcTYmFoZkd67YbttJv3jfhpump",
-    "name": "unity",
-    "sol": 0.42629515700000054,
-    "spaet": false,
-    "symbol": "Unity",
-    "t": 1797832881.5324743
-   },
-   {
-    "dauer": 48.024662733078,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "91EM2rUHWYq1k3ai2TgfwsErfwGnpwuhouZkzvXP7m2E",
-    "name": "Little Unit",
-    "sol": 0.12916786500000002,
-    "spaet": false,
-    "symbol": "UNIT",
-    "t": 1797832922.8416562
-   },
    {
     "dauer": 465.3840112686157,
     "ersteller_verkauft": true,
@@ -1352,6 +1330,22 @@
     "spaet": false,
     "symbol": "Quant",
     "t": 1797835991.2048295
+   },
+   {
+    "dauer": 412.5772478580475,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7fjxefiDXzD3cHmChpym9oMFesVMQTcXBFhVb3ZJpump",
+    "name": "YOU",
+    "sol": 0.11554136300000009,
+    "spaet": false,
+    "symbol": "YOU",
+    "t": 1797836502.9588268
+   },
+   {
+    "mint": "38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump",
+    "spaet": true,
+    "t": 1797836547.099437
    }
   ],
   "uebersicht": 1797833266.5927985
