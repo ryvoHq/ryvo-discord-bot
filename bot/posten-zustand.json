@@ -1081,46 +1081,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7472,
+ "laeufe": 7473,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797826280.5640469,
-   1797826280.5640469
+   1797826280.5640469,
+   1797827180.2520316
   ],
   "stunde": [
-   {
-    "dauer": 169.99784898757935,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "DdKTYXrWmNDhBPRhoQr6XWgZ87akmhFjUCTH4vEMpump",
-    "name": "ostr",
-    "sol": 0.12488642900000005,
-    "spaet": false,
-    "symbol": "ostr",
-    "t": 1797823307.6206465
-   },
-   {
-    "dauer": 528.9709193706512,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "EW8uLD2sqnV93yWF5bwfu6uAjweDKioYQpfb83L9pump",
-    "name": "Ducky cutie",
-    "sol": 0.4083470570000022,
-    "spaet": false,
-    "symbol": "DC",
-    "t": 1797823364.559538
-   },
-   {
-    "mint": "Vz52z4iSZzhnMDjJusWLYXAAffKLfLLVmUVQSuX2Gza",
-    "spaet": true,
-    "t": 1797823442.5465848
-   },
-   {
-    "mint": "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump",
-    "spaet": true,
-    "t": 1797823494.5916846
-   },
    {
     "dauer": 139.1362795829773,
     "ersteller_verkauft": true,
@@ -1339,6 +1308,33 @@
     "spaet": false,
     "symbol": "Tucker28",
     "t": 1797826872.9818625
+   },
+   {
+    "dauer": 426.007474899292,
+    "ersteller_verkauft": false,
+    "kaeufer": 504,
+    "mint": "rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump",
+    "name": "bork computer",
+    "sol": 85.00536076999984,
+    "spaet": false,
+    "symbol": "bork",
+    "t": 1797827062.580055
+   },
+   {
+    "dauer": 140.9888424873352,
+    "ersteller_verkauft": false,
+    "kaeufer": 90,
+    "mint": "81v6i7teX5FekR2jhpvpGpprsNFqK3E1Jfr87drBpump",
+    "name": "Dogemas",
+    "sol": 81.89523578599997,
+    "spaet": false,
+    "symbol": "DOGEMAS",
+    "t": 1797827114.8134627
+   },
+   {
+    "mint": "EC9YNThfS4M8fKobrk1Xr8xR53c3diQkxibRqWUrzdCE",
+    "spaet": true,
+    "t": 1797827175.4690316
    }
   ],
   "uebersicht": 1797825031.1687906
