@@ -1081,91 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7441,
+ "laeufe": 7442,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797814963.6574864,
    1797815862.723913,
    1797817735.9294214
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HNaRDvFzVYua71wj96ma2h8nFqk6Tijg69GxAhewpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797814743.5530105
-   },
-   {
-    "dauer": 80.5946114063263,
-    "ersteller_verkauft": true,
-    "kaeufer": 148,
-    "mint": "4vttdpVKSPhUUVukTXb3oZcdwZVwT3D57hbaEv4jpump",
-    "name": "AI Doomers",
-    "sol": 85.00535928699999,
-    "spaet": false,
-    "symbol": "Doomers",
-    "t": 1797814743.7939005
-   },
-   {
-    "mint": "7tW6zvF7QCiMeF8d8rbQEorqzBNjdn3LNpGKHD4TFcRU",
-    "spaet": true,
-    "t": 1797814748.6500936
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump",
-    "name": "Robo Pad",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ROBO",
-    "t": 1797814872.9219034
-   },
-   {
-    "dauer": 577.4817581176758,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "3Zb5pHuSLphG1BqgD3mciAyocR8S9DkuBuRXixN3pump",
-    "name": "Save Man United",
-    "sol": 0.2901666679999997,
-    "spaet": false,
-    "symbol": "SAVEMANUTD",
-    "t": 1797814874.5783908
-   },
-   {
-    "mint": "HrULJsSVN1stAzrCHBnp6hsSBCYayLyZCscZRqZ6pump",
-    "spaet": true,
-    "t": 1797814921.5342155
-   },
-   {
-    "dauer": 757.541574716568,
-    "ersteller_verkauft": true,
-    "kaeufer": 501,
-    "mint": "AsGboNnJ56b98kBjVTtaQ4LypZ2VPbybRkNggntnpump",
-    "name": "Solana Beach",
-    "sol": 85.9802993429998,
-    "spaet": false,
-    "symbol": "SOLANA",
-    "t": 1797814943.6144466
-   },
-   {
-    "dauer": 161.33975267410278,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "CR7xaGXbXKHrsgkDDFsz2kibHSEbhAkC29PsQTi7pump",
-    "name": "34percent",
-    "sol": 0.14323918099999997,
-    "spaet": false,
-    "symbol": "34%",
-    "t": 1797814988.038096
-   },
    {
     "dauer": 63.17354393005371,
     "ersteller_verkauft": true,
@@ -1507,6 +1430,22 @@
     "spaet": false,
     "symbol": "slingoor",
     "t": 1797818254.2012165
+   },
+   {
+    "mint": "CacSKYjF3vLgit66nnsc8XW9GrcHLXC2FbQzo3PLpump",
+    "spaet": true,
+    "t": 1797818434.8041341
+   },
+   {
+    "dauer": 649.4121990203857,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "5iBMQ1aVRjFYa4tuZwS1UzHD1vWS55kcFSpnPBYbpump",
+    "name": "M.U.T.D.",
+    "sol": 0.8654654759999993,
+    "spaet": false,
+    "symbol": "REDD3V1LS",
+    "t": 1797818557.5500853
    }
   ],
   "uebersicht": 1797817735.9294214
@@ -1562,8 +1501,8 @@
    "zeit": 1797764629.5546114
   },
   "smt:BTC:ETH": {
-   "t": 1797771600000,
-   "zeit": 1797775262.033335
+   "t": 1797814800000,
+   "zeit": 1797818634.4834743
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797807600000,
