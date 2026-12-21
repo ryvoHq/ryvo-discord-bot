@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7687,
+ "laeufe": 7688,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1115,28 +1115,6 @@
    1797890219.1336327
   ],
   "stunde": [
-   {
-    "dauer": 0.003416299819946289,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump",
-    "name": "Lampos",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LAMPOS",
-    "t": 1797887314.0073285
-   },
-   {
-    "dauer": 138.93479657173157,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "23mu9EN6yGBHw8JbDWTbioRwYbAoJjrZc5vWCZTApump",
-    "name": "Solana Classic",
-    "sol": 84.89671728899992,
-    "spaet": false,
-    "symbol": "SOLC",
-    "t": 1797887367.696544
-   },
    {
     "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH",
     "spaet": true,
@@ -1410,6 +1388,17 @@
     "mint": "AXrL3s3jQH7qRjdTMUVyboM9gANtDJAsju7Ai2gLpump",
     "spaet": true,
     "t": 1797890805.0352488
+   },
+   {
+    "dauer": 13.324461460113525,
+    "ersteller_verkauft": true,
+    "kaeufer": 246,
+    "mint": "Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH",
+    "name": "The Bitcoin Mascot",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITTY",
+    "t": 1797891117.4289787
    }
   ],
   "uebersicht": 1797887773.8975713
