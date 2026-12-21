@@ -1106,47 +1106,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7646,
+ "laeufe": 7647,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797878224.2205153,
-   1797878523.8249815
+   1797878523.8249815,
+   1797879837.0267227
   ],
   "stunde": [
-   {
-    "dauer": 5.496738433837891,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "4z1bQjznxD9CHuwSGGToShiYdzSUtwQZJQwYdbjhSMvX",
-    "name": "Mochi",
-    "sol": 46.286064016999944,
-    "spaet": false,
-    "symbol": "MOCHI",
-    "t": 1797876023.0809505
-   },
-   {
-    "dauer": 492.9205422401428,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "DppAn65j1ea8VrcM2jYMT1kSSVpjtgGBHk5LFpEgjAyM",
-    "name": "HOODIEZ",
-    "sol": 0.18867989300000024,
-    "spaet": false,
-    "symbol": "$HOODI",
-    "t": 1797876045.843768
-   },
-   {
-    "dauer": 292.6738622188568,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "AUbuEqE6RkyRpwBpzrVfL98HDcDozB6RrfXngrakpump",
-    "name": "Money Maker",
-    "sol": -0.0833573330000006,
-    "spaet": false,
-    "symbol": "$mnky!",
-    "t": 1797876174.5009475
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1290,6 +1258,54 @@
     "mint": "6wtZZVhMhMShivyFD1BibXCZAX69jR4CiiJDe2ESpump",
     "spaet": true,
     "t": 1797879108.7439775
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5XKuCAXHtrfPQSGEoEWy9VXnSmmcpYJK7zLi9FGRpump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797879553.0771422
+   },
+   {
+    "mint": "BTae3FKCSYaRBgSkCtsgZ3GJDWUGrzBwfVz1ih1epump",
+    "spaet": true,
+    "t": 1797879565.2825036
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
+    "name": "Pumpillions",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPILLIONS",
+    "t": 1797879568.4513216
+   },
+   {
+    "mint": "8fDt8CQ4yxizAN5MLnpyd6moexTtMPDUdPEzTFMVNtBe",
+    "spaet": true,
+    "t": 1797879628.3078473
+   },
+   {
+    "dauer": 391.60672426223755,
+    "ersteller_verkauft": true,
+    "kaeufer": 443,
+    "mint": "8fhuhwKZPo5wVy1gQXcU4dHD5RtPqw1meND5P7Zppump",
+    "name": "RoostClaim",
+    "sol": 89.27992669499992,
+    "spaet": false,
+    "symbol": "Roost",
+    "t": 1797879662.782891
+   },
+   {
+    "mint": "ACBbWoLQjVFPcwcSpnUtWFmisx97rqvFBLrSShAUpump",
+    "spaet": true,
+    "t": 1797879829.922574
    }
   ],
   "uebersicht": 1797876723.6044183
