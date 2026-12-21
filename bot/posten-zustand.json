@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7500,
+ "laeufe": 7501,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1104,17 +1104,6 @@
    1797832365.9177763
   ],
   "stunde": [
-   {
-    "dauer": 554.586986541748,
-    "ersteller_verkauft": false,
-    "kaeufer": 75,
-    "mint": "FpcSCvU76yvMZb8sKfyneLaWzJpuSx6BQr2A9nBhpump",
-    "name": "Dogemas",
-    "sol": 85.005359213,
-    "spaet": false,
-    "symbol": "DOGEMAS",
-    "t": 1797831110.943793
-   },
    {
     "dauer": 26.317768573760986,
     "ersteller_verkauft": false,
@@ -1360,6 +1349,33 @@
     "spaet": false,
     "symbol": "ROYALUNI",
     "t": 1797834383.7647028
+   },
+   {
+    "mint": "3Vs7gFTgvhva6JQThQD9oWfTkviVtzDJ2EFXmdWypump",
+    "spaet": true,
+    "t": 1797834601.0977569
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UNpErjALb2KZ1eFmihZ9ps7BejTuCqATuBKg6LEpump",
+    "name": "SPCX11G",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SPCX11G🎁",
+    "t": 1797834639.257298
+   },
+   {
+    "dauer": 163.0417561531067,
+    "ersteller_verkauft": false,
+    "kaeufer": 219,
+    "mint": "AHm7r5Q6zmgCremA4gmUAgdVjfTnrAPvXnpWQSt7NUsz",
+    "name": "Google Cat",
+    "sol": 85.00535968699998,
+    "spaet": false,
+    "symbol": "GCAT",
+    "t": 1797834755.9867425
    }
   ],
   "uebersicht": 1797833266.5927985
