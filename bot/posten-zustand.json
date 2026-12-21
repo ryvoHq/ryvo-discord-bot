@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7647,
+ "laeufe": 7648,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1115,17 +1115,6 @@
    1797879837.0267227
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump",
-    "name": "Santa Cheese",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SANTACHEESE",
-    "t": 1797876474.3189368
-   },
    {
     "dauer": 110.10126280784607,
     "ersteller_verkauft": false,
@@ -1306,6 +1295,33 @@
     "mint": "ACBbWoLQjVFPcwcSpnUtWFmisx97rqvFBLrSShAUpump",
     "spaet": true,
     "t": 1797879829.922574
+   },
+   {
+    "mint": "EMh6uy1dvETkAr5s2YfXARNGH9twV9Lxn9bnTxjCpump",
+    "spaet": true,
+    "t": 1797879871.8100626
+   },
+   {
+    "dauer": 28.784090518951416,
+    "ersteller_verkauft": true,
+    "kaeufer": 45,
+    "mint": "B6UPxommPfiMW4jSPFg1rDFXL58mthfzCRbLGdFTuQXb",
+    "name": "Pepe's Christmas",
+    "sol": 85.20365084600002,
+    "spaet": false,
+    "symbol": "PEPEMAS",
+    "t": 1797879947.9666085
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump",
+    "name": "Pump Classic",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "PUMPC",
+    "t": 1797880089.7666526
    }
   ],
   "uebersicht": 1797876723.6044183
