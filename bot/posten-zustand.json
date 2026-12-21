@@ -1106,26 +1106,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7683,
+ "laeufe": 7684,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797886873.6728456,
    1797888418.8926,
-   1797889918.871227
+   1797889918.871227,
+   1797890219.1336327
   ],
   "stunde": [
-   {
-    "dauer": 924.3224062919617,
-    "ersteller_verkauft": true,
-    "kaeufer": 631,
-    "mint": "CUzyWWeTJpRTLXZnwpfgKy5gXKDyB3Yw79WdSxzi7D2T",
-    "name": "Bitcoin Classic",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BTCC",
-    "t": 1797886588.2568367
-   },
    {
     "dauer": 100.2899432182312,
     "ersteller_verkauft": true,
@@ -1397,6 +1387,39 @@
     "spaet": false,
     "symbol": "MANEKIC",
     "t": 1797889648.3366597
+   },
+   {
+    "dauer": 34.23406434059143,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "6qENC4G8mwBdGbKcmDvbg7tZ9Qo5unfVtbAS4xeopump",
+    "name": "LIA",
+    "sol": 0.02694376299999999,
+    "spaet": false,
+    "symbol": "LIA",
+    "t": 1797889966.3488638
+   },
+   {
+    "dauer": 295.9836003780365,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "CQirN4QPxVsChBJmSKQVEQki8zpjGD3ZQnE2i245pump",
+    "name": "Christmas Santa Claus",
+    "sol": 29.050521350000018,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797890001.778421
+   },
+   {
+    "dauer": 1446.8391399383545,
+    "ersteller_verkauft": true,
+    "kaeufer": 661,
+    "mint": "EwTENZQTt3DUqBUFPsu6pnbc2nUmLD1EV5tZrfFspump",
+    "name": "Felt",
+    "sol": 88.4476470239998,
+    "spaet": false,
+    "symbol": "Felt",
+    "t": 1797890028.4878259
    }
   ],
   "uebersicht": 1797887773.8975713
