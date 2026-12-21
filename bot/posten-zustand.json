@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7667,
+ "laeufe": 7668,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1115,32 +1115,6 @@
    1797884685.1650481
   ],
   "stunde": [
-   {
-    "mint": "ENfhE81ANRYJiSQmpy3Uk9wiN3aHsVWsAW9Ypg2dpump",
-    "spaet": true,
-    "t": 1797881814.513323
-   },
-   {
-    "mint": "CwNZAjTqtDTPEVWkKfpHdM5BEmV7ppPxKHc674A9pump",
-    "spaet": true,
-    "t": 1797881853.4952254
-   },
-   {
-    "dauer": 50.81307315826416,
-    "ersteller_verkauft": true,
-    "kaeufer": 57,
-    "mint": "EB6CMtVSoNcNb4TDSUJRWd6XEVY21Pv8FyWyjfAEo1oN",
-    "name": "Anthropic | Official Team",
-    "sol": 87.66245107200001,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797881865.3277369
-   },
-   {
-    "mint": "ET8EKFyKwHW62Z7WQ63tt7Wq71yoRzysaeqv45ehpump",
-    "spaet": true,
-    "t": 1797882025.8517063
-   },
    {
     "dauer": 179.3812620639801,
     "ersteller_verkauft": true,
@@ -1397,6 +1371,33 @@
     "spaet": false,
     "symbol": "BTCC",
     "t": 1797885319.7275271
+   },
+   {
+    "dauer": 320.92412757873535,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EjGZWwpYmZng4WhdggPtQvyibYUgDYm4EkFD1ZxYpump",
+    "name": "Normies",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NORMIES",
+    "t": 1797885392.2142055
+   },
+   {
+    "mint": "C6vEPRyevfibhXf8p2x9T3LnMkvwP2NxFaCT7zw3pump",
+    "spaet": true,
+    "t": 1797885587.9879122
+   },
+   {
+    "dauer": 62.96076488494873,
+    "ersteller_verkauft": false,
+    "kaeufer": 235,
+    "mint": "9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump",
+    "name": "Loom Protocol",
+    "sol": 85.00535966899983,
+    "spaet": false,
+    "symbol": "LOOM",
+    "t": 1797885611.5476294
    }
   ],
   "uebersicht": 1797884085.756165
