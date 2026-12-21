@@ -1096,47 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7540,
+ "laeufe": 7541,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797842451.2341337,
    1797843351.992749
   ],
   "stunde": [
-   {
-    "dauer": 100.4401183128357,
-    "ersteller_verkauft": false,
-    "kaeufer": 142,
-    "mint": "fvcdP523kvyLhcJcsWWJRtnxgF9vbiKnG8ACRfSpump",
-    "name": "Fini the Finish Line",
-    "sol": 85.00535915799999,
-    "spaet": false,
-    "symbol": "FINI",
-    "t": 1797842369.1363745
-   },
-   {
-    "dauer": 1184.3988952636719,
-    "ersteller_verkauft": false,
-    "kaeufer": 785,
-    "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-    "name": "Mirincoin",
-    "sol": 85.78554397799957,
-    "spaet": false,
-    "symbol": "MIRIN",
-    "t": 1797842397.9613607
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ApGnHVNe97PHufCLThwi8EFuVkBYWPqyW2ehffRmSj7",
-    "name": "Botz",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BOTZ",
-    "t": 1797842463.9921513
-   },
    {
     "mint": "4y8CMsvj23Ky8HXc4Z2rrPgwtLuiiRa9GxxwZMFHpump",
     "spaet": true,
@@ -1327,6 +1293,28 @@
     "spaet": false,
     "symbol": " $CAPTAIN",
     "t": 1797845767.864735
+   },
+   {
+    "dauer": 148.85752606391907,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "EAJD5LDVpNg7ukfxPoEjLxQvf7yC1ripnb9eR9Yeswib",
+    "name": "Tiny Future",
+    "sol": 0.7049285189999998,
+    "spaet": false,
+    "symbol": "FUTURE",
+    "t": 1797845890.753422
+   },
+   {
+    "dauer": 296.33301162719727,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "G4vwUreonUv1bU4G3Ry8zeniFUHehqjKVxLCF1z8pump",
+    "name": "OTTERPRENEUR",
+    "sol": 0.14587561999999998,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1797845949.8717198
    }
   ],
   "uebersicht": 1797844896.324053
@@ -1351,7 +1339,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797000441.6198072,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1797550664.554757,
+  "xyz:NVDA": 1797846096.0824335,
   "xyz:SILVER": 1797346333.4272158,
   "xyz:TSLA": 1797604636.2191691,
   "xyz:XYZ100": 1796913647.9270172
