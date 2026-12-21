@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7513,
+ "laeufe": 7514,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1106,33 +1106,6 @@
    1797837510.6750576
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "UNpErjALb2KZ1eFmihZ9ps7BejTuCqATuBKg6LEpump",
-    "name": "SPCX11G",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SPCX11G🎁",
-    "t": 1797834639.257298
-   },
-   {
-    "dauer": 163.0417561531067,
-    "ersteller_verkauft": false,
-    "kaeufer": 219,
-    "mint": "AHm7r5Q6zmgCremA4gmUAgdVjfTnrAPvXnpWQSt7NUsz",
-    "name": "Google Cat",
-    "sol": 85.00535968699998,
-    "spaet": false,
-    "symbol": "GCAT",
-    "t": 1797834755.9867425
-   },
-   {
-    "mint": "6Y7UtEZoCbEySF2YQbkQC7hbHBFo5YCiiorKcRD5pump",
-    "spaet": true,
-    "t": 1797834848.6381464
-   },
    {
     "mint": "6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump",
     "spaet": true,
@@ -1382,6 +1355,17 @@
     "mint": "AeoUv5CV6adhyGAubXx2J5nozFtsfE8Knps322HXMNG3",
     "spaet": true,
     "t": 1797838107.2944994
+   },
+   {
+    "dauer": 205.2034592628479,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "7PRjewZ8We9gyeVkz6LUFknrbiLrzDpGMZszcwnDGUzq",
+    "name": "PROTONON",
+    "sol": 0.0174235820000001,
+    "spaet": false,
+    "symbol": "PROTONON",
+    "t": 1797838357.8058891
    }
   ],
   "uebersicht": 1797836909.8384807
