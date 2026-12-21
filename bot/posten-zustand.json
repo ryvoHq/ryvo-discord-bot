@@ -1106,39 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7677,
+ "laeufe": 7678,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797884685.1650481,
-   1797886873.6728456
+   1797886873.6728456,
+   1797888418.8926
   ],
   "stunde": [
-   {
-    "mint": "G87g1e85PFnrHDm94yNYsCazZGq93d9BBebNY5xepump",
-    "spaet": true,
-    "t": 1797884550.7391858
-   },
-   {
-    "mint": "PdLWWoGtoATNptyjCKuWn38PByaaJPvZ3pzx8aZpump",
-    "spaet": true,
-    "t": 1797884600.9822009
-   },
-   {
-    "mint": "7MRT2uAA9KmsmXLrnmWTTXfnn6GuG5EfL2zGfxeEUdjV",
-    "spaet": true,
-    "t": 1797884633.244004
-   },
-   {
-    "mint": "3RTBhs6nKaGKG5DfCY4uvppMMG5iM8PGcG7hqTNormie",
-    "spaet": true,
-    "t": 1797884796.8294551
-   },
-   {
-    "mint": "CRujCya6jvWrgQ9EXkSMjYnsEmqXVjK7htygSMmvpump",
-    "spaet": true,
-    "t": 1797884798.040714
-   },
    {
     "dauer": 52.53079390525818,
     "ersteller_verkauft": true,
@@ -1426,6 +1401,33 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1797888106.7372267
+   },
+   {
+    "mint": "CAgdicLmKDAYNRfKCdeeK6mCfKQ8Y3Pc2ktz7WnDpump",
+    "spaet": true,
+    "t": 1797888160.6288161
+   },
+   {
+    "dauer": 193.85647916793823,
+    "ersteller_verkauft": false,
+    "kaeufer": 421,
+    "mint": "DgedbC2om17iLJBgiojPyLr56scpHqSTPEmKWbKBpump",
+    "name": "Ethereum Classic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ETHC",
+    "t": 1797888164.7941468
+   },
+   {
+    "dauer": 490.98588347435,
+    "ersteller_verkauft": true,
+    "kaeufer": 70,
+    "mint": "GTPPWNMC9fSu4pYdzKnS1xSbUiFCkmg9TkjNmxXFbdCg",
+    "name": "Solana Classic",
+    "sol": 85.01061278500003,
+    "spaet": false,
+    "symbol": "SOLC",
+    "t": 1797888365.8395088
    }
   ],
   "uebersicht": 1797887773.8975713
