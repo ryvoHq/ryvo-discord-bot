@@ -1113,32 +1113,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7702,
+ "laeufe": 7703,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797891768.3360224,
    1797892668.0923483,
    1797893868.063047,
    1797893868.063047
   ],
   "stunde": [
-   {
-    "mint": "AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump",
-    "spaet": true,
-    "t": 1797891553.623633
-   },
-   {
-    "dauer": 0.0021038055419921875,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA",
-    "name": "MANEKI Classic",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MANEKIc",
-    "t": 1797891593.5582817
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1393,9 +1376,36 @@
     "spaet": false,
     "symbol": "CLANKER",
     "t": 1797894868.1923056
+   },
+   {
+    "dauer": 502.3325297832489,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "EW4UfskdwTnFndjzTnVthsSpUDSkZAzdw9sjycQRpump",
+    "name": "keis",
+    "sol": 0.2814500339999999,
+    "spaet": false,
+    "symbol": "KEIS",
+    "t": 1797895204.9155746
+   },
+   {
+    "mint": "5wTkp9Rh9fvdjy7u2eEQWrxXHKQYLK7zndaGKUwbpump",
+    "spaet": true,
+    "t": 1797895294.2943075
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
+    "name": "Clanker",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLANKER",
+    "t": 1797895376.4859622
    }
   ],
-  "uebersicht": 1797891768.3360224
+  "uebersicht": 1797895439.4165432
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
