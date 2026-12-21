@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7498,
+ "laeufe": 7499,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1104,22 +1104,6 @@
    1797832365.9177763
   ],
   "stunde": [
-   {
-    "dauer": 156.9139769077301,
-    "ersteller_verkauft": false,
-    "kaeufer": 66,
-    "mint": "6AqAEgGPEGrmfm7XNCRcs8WQFGsujSGCVEuDC3hcpump",
-    "name": "fobodotfun",
-    "sol": 85.00535917200001,
-    "spaet": false,
-    "symbol": "FOBO",
-    "t": 1797830616.5664113
-   },
-   {
-    "mint": "HU8ZQZoSjsBoJTRpu223bMEXwUzBZS3TZAkH6uZYBper",
-    "spaet": true,
-    "t": 1797830630.1026402
-   },
    {
     "mint": "J8xr9ERzVJP53AH72mmQTeLPJ51B7F8CcxJcESsqpump",
     "spaet": true,
@@ -1370,6 +1354,17 @@
     "spaet": false,
     "symbol": "SPCX11G",
     "t": 1797833981.4074202
+   },
+   {
+    "dauer": 85.19186782836914,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "F7zFx2vhmVZBsgGJiBy1jM9MDnHb4FJ7UkaSy8cMGWw7",
+    "name": "Royal Unicorn",
+    "sol": 0.16643265100000001,
+    "spaet": false,
+    "symbol": "ROYALUNI",
+    "t": 1797834383.7647028
    }
   ],
   "uebersicht": 1797833266.5927985
