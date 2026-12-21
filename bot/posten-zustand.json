@@ -1096,16 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7570,
+ "laeufe": 7571,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH",
-    "spaet": true,
-    "t": 1797850641.2020223
-   },
    {
     "dauer": 138.69884061813354,
     "ersteller_verkauft": true,
@@ -1262,6 +1257,17 @@
     "spaet": false,
     "symbol": "MEERKATT",
     "t": 1797853969.7340052
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3TSt38xXbc53taNoUP62a2fUtZBkwL41EoVtx8ZAWviP",
+    "name": "Aipad",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AIPAD",
+    "t": 1797854277.67507
    }
   ],
   "uebersicht": 1797852219.5534978
