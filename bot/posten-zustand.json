@@ -1113,42 +1113,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7692,
+ "laeufe": 7693,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797889918.871227,
    1797890219.1336327,
-   1797891768.3360224
+   1797891768.3360224,
+   1797892668.0923483
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump",
-    "name": "dogwifhat classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WIFC",
-    "t": 1797888933.8153152
-   },
-   {
-    "mint": "Cju9zP35H2vLLWePkCthyZY6bzXThMYRT8geZY9dpump",
-    "spaet": true,
-    "t": 1797888982.6459818
-   },
-   {
-    "dauer": 151.43042087554932,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "4Fyo7kW629b8hasNppfGDTKssSAUoXCBbeHiZdt5pump",
-    "name": "GOLDSTACK",
-    "sol": 0.09220316399999973,
-    "spaet": false,
-    "symbol": "$GSTK",
-    "t": 1797889066.163785
-   },
    {
     "dauer": 789.069032907486,
     "ersteller_verkauft": true,
@@ -1384,6 +1358,44 @@
     "mint": "7sL6aWCaZ3EzubjfbnqjV2ezx3dGqsTjygQm5t1Zpump",
     "spaet": true,
     "t": 1797892265.069035
+   },
+   {
+    "dauer": 630.2170588970184,
+    "ersteller_verkauft": false,
+    "kaeufer": 408,
+    "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+    "name": "Oblit",
+    "sol": 91.88332655599999,
+    "spaet": false,
+    "symbol": "OBLIT",
+    "t": 1797892508.3730555
+   },
+   {
+    "mint": "35gUoRLoLAW5qQdcK38FtQe84sW2x7hM42ANeaaMpump",
+    "spaet": true,
+    "t": 1797892536.7075143
+   },
+   {
+    "dauer": 82.97449946403503,
+    "ersteller_verkauft": false,
+    "kaeufer": 36,
+    "mint": "EhTAaeFUmKWJBmeHLvHvZpvF6Z5To6TUd1WWV7Uipump",
+    "name": "laptop",
+    "sol": 0.06174171799999992,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1797892551.7944915
+   },
+   {
+    "dauer": 1474.9036881923676,
+    "ersteller_verkauft": false,
+    "kaeufer": 346,
+    "mint": "5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC",
+    "name": "Solana Lean Classic",
+    "sol": 78.36138456799986,
+    "spaet": false,
+    "symbol": "SOLLC",
+    "t": 1797892553.662869
    }
   ],
   "uebersicht": 1797891768.3360224
