@@ -1081,60 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7482,
+ "laeufe": 7483,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797826280.5640469,
-   1797826280.5640469,
    1797827180.2520316,
    1797829324.8067346
   ],
   "stunde": [
-   {
-    "dauer": 583.3489830493927,
-    "ersteller_verkauft": false,
-    "kaeufer": 542,
-    "mint": "5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u",
-    "name": "Classic Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CCAT",
-    "t": 1797826065.6922312
-   },
-   {
-    "dauer": 332.9463441371918,
-    "ersteller_verkauft": false,
-    "kaeufer": 105,
-    "mint": "E39ZLYWUn5uM61daJ8PGgntWN4xhR4pnXW622jyE9eqA",
-    "name": "Kim Mani",
-    "sol": 85.00535968300001,
-    "spaet": false,
-    "symbol": "김마니",
-    "t": 1797826082.7452738
-   },
-   {
-    "dauer": 450.5288224220276,
-    "ersteller_verkauft": true,
-    "kaeufer": 400,
-    "mint": "75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump",
-    "name": "neuron",
-    "sol": 84.58008873200006,
-    "spaet": false,
-    "symbol": "neuron",
-    "t": 1797826207.6316686
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dgzk4v7M3g7FdpYWR6AVuevD26wqhFka3NXDnMHHpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797826214.6111088
-   },
    {
     "dauer": 1054.6904468536377,
     "ersteller_verkauft": true,
@@ -1350,6 +1304,49 @@
     "mint": "7DUie2sqyf1gU5mKdF5yWQuacBFMQP67vvXA1dP1pump",
     "spaet": true,
     "t": 1797829581.160965
+   },
+   {
+    "dauer": 370.5833811759949,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "7N7QuMh4yXbLnQsh7cr61H2DBJVLn63HW1xHQ8Ldpump",
+    "name": "Tigrocoin",
+    "sol": 0.5168066269999996,
+    "spaet": false,
+    "symbol": "TGR",
+    "t": 1797829642.9019606
+   },
+   {
+    "mint": "84hRNBkoXUE2cBnLfGqNwjS6g21uCb3vKM4ypX48h67y",
+    "spaet": true,
+    "t": 1797829656.4934087
+   },
+   {
+    "dauer": 356.2303457260132,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "SD7uf7AKGyttEQ49RJxGxHs1VnLd59gYQ8NPePxpump",
+    "name": "YOU",
+    "sol": 0.07697781300000017,
+    "spaet": false,
+    "symbol": "YOU",
+    "t": 1797829769.750468
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1797829839.0267513
+   },
+   {
+    "mint": "EjBwRx7e4EPR2G4aTUGceqKFxgn3NhHQr55xH9UPpump",
+    "spaet": true,
+    "t": 1797829853.4268777
    }
   ],
   "uebersicht": 1797829625.0842159
