@@ -1106,19 +1106,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7682,
+ "laeufe": 7683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797886873.6728456,
-   1797888418.8926
+   1797888418.8926,
+   1797889918.871227
   ],
   "stunde": [
-   {
-    "mint": "92CBkYvignzwCX4fzY6jQ88XRaLhQAMEdLjsLgs3pump",
-    "spaet": true,
-    "t": 1797886236.0481105
-   },
    {
     "dauer": 924.3224062919617,
     "ersteller_verkauft": true,
@@ -1390,6 +1386,17 @@
     "spaet": false,
     "symbol": "OTTER",
     "t": 1797889414.62111
+   },
+   {
+    "dauer": 414.78697991371155,
+    "ersteller_verkauft": true,
+    "kaeufer": 358,
+    "mint": "Fjbr578iWcheUnNJdGbrCCCNnt8SVXEMGDpdeFrwpump",
+    "name": "Maneki Classic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MANEKIC",
+    "t": 1797889648.3366597
    }
   ],
   "uebersicht": 1797887773.8975713
