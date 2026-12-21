@@ -1106,42 +1106,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7674,
+ "laeufe": 7675,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797884085.756165,
    1797884685.1650481,
    1797886873.6728456
   ],
   "stunde": [
-   {
-    "mint": "8Kir6Cmt1yX3r2uvzxAWRTvHthvCgR5DUNg6VxJDpump",
-    "spaet": true,
-    "t": 1797883874.2485273
-   },
-   {
-    "dauer": 213.668142080307,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "HMPHMJVYkzZYCb7TRjGBiZCvERV8nqaVCLaDCqxdpump",
-    "name": "Suits",
-    "sol": 0.10886905400000002,
-    "spaet": false,
-    "symbol": "SOOTS",
-    "t": 1797883963.706044
-   },
-   {
-    "dauer": 57.11963081359863,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "9565PF3yYieUE58XVbFGQfH5xi5RRY7DqBbK4hjapump",
-    "name": "Dog Think",
-    "sol": 0.542285213,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1797884092.229307
-   },
    {
     "dauer": 307.9585762023926,
     "ersteller_verkauft": true,
@@ -1405,9 +1377,19 @@
     "spaet": false,
     "symbol": "SOLC",
     "t": 1797887367.696544
+   },
+   {
+    "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH",
+    "spaet": true,
+    "t": 1797887630.735595
+   },
+   {
+    "mint": "3ST5bfi6zJe22YeLJHXfcFbkMDoQ4pMW7g4gTSWC2cqL",
+    "spaet": true,
+    "t": 1797887667.877214
    }
   ],
-  "uebersicht": 1797884085.756165
+  "uebersicht": 1797887773.8975713
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
