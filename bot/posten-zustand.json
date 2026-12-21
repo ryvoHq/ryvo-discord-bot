@@ -1081,38 +1081,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7434,
+ "laeufe": 7435,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797812798.672634,
    1797814663.167514,
    1797814963.6574864,
    1797815862.723913
   ],
   "stunde": [
-   {
-    "dauer": 30.550087690353394,
-    "ersteller_verkauft": false,
-    "kaeufer": 71,
-    "mint": "7i2SFbDM1R7LpB5WNfCvYpARYYog312GKtWaDC5pump",
-    "name": "Pepe's Christmas",
-    "sol": 84.51153203399997,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1797812710.8409436
-   },
-   {
-    "dauer": 140.06815338134766,
-    "ersteller_verkauft": false,
-    "kaeufer": 450,
-    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-    "name": "Solana Classic",
-    "sol": 85.00536030599989,
-    "spaet": false,
-    "symbol": "SOLC",
-    "t": 1797812908.536589
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1468,6 +1445,22 @@
     "spaet": false,
     "symbol": "HIBIDI",
     "t": 1797816094.890031
+   },
+   {
+    "mint": "Bn6rqsSQYwzccQP3VR86yFbj6DEPuHXXhXYnnXPBpump",
+    "spaet": true,
+    "t": 1797816304.9357028
+   },
+   {
+    "dauer": 127.03579807281494,
+    "ersteller_verkauft": true,
+    "kaeufer": 274,
+    "mint": "66bG4sW4njm5X7r1n8pHZD6uLs2dCBBTQNA3He5Fpump",
+    "name": "USS SOLANA⁠",
+    "sol": 85.00536056999994,
+    "spaet": false,
+    "symbol": "SOLANA",
+    "t": 1797816482.8960485
    }
   ],
   "uebersicht": 1797814063.092641
