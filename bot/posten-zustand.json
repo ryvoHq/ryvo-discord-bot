@@ -1081,31 +1081,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7438,
+ "laeufe": 7439,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797814663.167514,
    1797814963.6574864,
-   1797815862.723913
+   1797815862.723913,
+   1797817735.9294214
   ],
   "stunde": [
-   {
-    "mint": "2iuu7vHWyYCcDnr2vUTgSfnrScMfsgRk8QN4c7um7WoR",
-    "spaet": true,
-    "t": 1797813876.219184
-   },
-   {
-    "dauer": 139.66655683517456,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "CkmR7WL9Re27NtUWRfo9nkMMHWVRaEk9UZv4xsKmgu7j",
-    "name": "RUKOMP",
-    "sol": 1.8236824359999997,
-    "spaet": false,
-    "symbol": "RUKOMP",
-    "t": 1797814056.7384107
-   },
    {
     "mint": "9rHZmzFtgm4UiA3A9Kbu5vZM3F7RXcsjyspqvNtBpump",
     "spaet": true,
@@ -1463,9 +1448,46 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1797817395.6676917
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump",
+    "name": "Butthole Coin",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "BUTTHOLE",
+    "t": 1797817447.8899133
+   },
+   {
+    "mint": "3vkx9CKuEWYj3bDvhrexmFFEKwZEDaB83ojpPpc34rQ5",
+    "spaet": true,
+    "t": 1797817490.5661552
+   },
+   {
+    "mint": "Cj3DMHo56qCkfqLxtcG1ctpFcU8ZHigir9CXKdHSpump",
+    "spaet": true,
+    "t": 1797817589.435189
+   },
+   {
+    "dauer": 586.5964624881744,
+    "ersteller_verkauft": true,
+    "kaeufer": 717,
+    "mint": "eap3gDJY1yLMGDYuyWf3cAtgCGYr36UbwrYDc46pump",
+    "name": "humanoid.inc",
+    "sol": 86.88158978500006,
+    "spaet": false,
+    "symbol": "humanoid",
+    "t": 1797817699.5833619
+   },
+   {
+    "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump",
+    "spaet": true,
+    "t": 1797817726.975903
    }
   ],
-  "uebersicht": 1797814063.092641
+  "uebersicht": 1797817735.9294214
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
