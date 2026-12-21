@@ -1096,16 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7601,
+ "laeufe": 7602,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "3nygvmSVa9VgPMSGezets7RseN4CJT6QfnqvHXizpump",
-    "spaet": true,
-    "t": 1797859103.39308
-   },
    {
     "mint": "8m6yxEtMGVEnPLmDkFSozjz9Sk1Z3HPFD85RCdtpump",
     "spaet": true,
@@ -1222,6 +1217,28 @@
     "mint": "8asWV8ys12VXvSWVeT6oUhbTVVfFki3isbXQXzKspump",
     "spaet": true,
     "t": 1797862642.848277
+   },
+   {
+    "dauer": 395.7476456165314,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "UCRXZH65LogyeaexodNRbSF9KVewEmmYFg3REcQpump",
+    "name": "JSON. in the Club",
+    "sol": 0.5034458950000001,
+    "spaet": false,
+    "symbol": "$JSON.",
+    "t": 1797862857.2817576
+   },
+   {
+    "dauer": 25.908021450042725,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "4B49hejJFrsQa4fKCU7dH4QD87oH45UGW48mUyq1pump",
+    "name": "ULTRAPAID",
+    "sol": 0.31064714699999985,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797862896.4968772
    }
   ],
   "uebersicht": 1797859905.8727682
