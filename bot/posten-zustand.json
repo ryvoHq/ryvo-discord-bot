@@ -1081,46 +1081,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7469,
+ "laeufe": 7470,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797823230.66643,
-   1797823230.66643
+   1797823230.66643,
+   1797826280.5640469,
+   1797826280.5640469
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump",
-    "name": "Itsudatte My Santa!",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MYSANTA",
-    "t": 1797822386.4281864
-   },
-   {
-    "mint": "Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump",
-    "spaet": true,
-    "t": 1797822432.1932504
-   },
-   {
-    "mint": "2cNtNMnxeqigrBLdiuLdRJnFr5TbC5Q2WRoLfVwJpump",
-    "spaet": true,
-    "t": 1797822514.782215
-   },
-   {
-    "dauer": 84.01859879493713,
-    "ersteller_verkauft": false,
-    "kaeufer": 104,
-    "mint": "KvMrFYLtmrzkr1QcJS78QKDe3xzvTbnCKGVjynhDQnm",
-    "name": "Just A Tomato",
-    "sol": 85.00535950200008,
-    "spaet": false,
-    "symbol": "TOMATO",
-    "t": 1797822564.9579802
-   },
    {
     "mint": "6MxmQFbTkwZGvX1cTVNzfoUAjgbfSeyF4vHvjYqZpump",
     "spaet": true,
@@ -1387,6 +1357,50 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1797825743.6906602
+   },
+   {
+    "dauer": 583.3489830493927,
+    "ersteller_verkauft": false,
+    "kaeufer": 542,
+    "mint": "5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u",
+    "name": "Classic Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CCAT",
+    "t": 1797826065.6922312
+   },
+   {
+    "dauer": 332.9463441371918,
+    "ersteller_verkauft": false,
+    "kaeufer": 105,
+    "mint": "E39ZLYWUn5uM61daJ8PGgntWN4xhR4pnXW622jyE9eqA",
+    "name": "Kim Mani",
+    "sol": 85.00535968300001,
+    "spaet": false,
+    "symbol": "김마니",
+    "t": 1797826082.7452738
+   },
+   {
+    "dauer": 450.5288224220276,
+    "ersteller_verkauft": true,
+    "kaeufer": 400,
+    "mint": "75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump",
+    "name": "neuron",
+    "sol": 84.58008873200006,
+    "spaet": false,
+    "symbol": "neuron",
+    "t": 1797826207.6316686
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dgzk4v7M3g7FdpYWR6AVuevD26wqhFka3NXDnMHHpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797826214.6111088
    }
   ],
   "uebersicht": 1797825031.1687906
