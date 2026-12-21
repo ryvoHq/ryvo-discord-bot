@@ -1106,19 +1106,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7661,
+ "laeufe": 7662,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797881036.8825955,
-   1797883485.010003
+   1797883485.010003,
+   1797884085.756165
   ],
   "stunde": [
-   {
-    "mint": "27zrfxdumCT4F92a8NEdt91PuQSb8LJokqVVYZVNpump",
-    "spaet": true,
-    "t": 1797880340.883857
-   },
    {
     "mint": "v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump",
     "spaet": true,
@@ -1322,9 +1318,41 @@
     "spaet": false,
     "symbol": "PVE",
     "t": 1797883713.794232
+   },
+   {
+    "dauer": 1716.381979227066,
+    "ersteller_verkauft": false,
+    "kaeufer": 635,
+    "mint": "4XJ8GABHZyjaBBZZat5cEKRH17jB85V8UtGJAwu7pump",
+    "name": "Whiteboard",
+    "sol": 83.33801711499984,
+    "spaet": false,
+    "symbol": "BOARD",
+    "t": 1797883786.8144922
+   },
+   {
+    "mint": "ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump",
+    "spaet": true,
+    "t": 1797883789.3909938
+   },
+   {
+    "mint": "8Kir6Cmt1yX3r2uvzxAWRTvHthvCgR5DUNg6VxJDpump",
+    "spaet": true,
+    "t": 1797883874.2485273
+   },
+   {
+    "dauer": 213.668142080307,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "HMPHMJVYkzZYCb7TRjGBiZCvERV8nqaVCLaDCqxdpump",
+    "name": "Suits",
+    "sol": 0.10886905400000002,
+    "spaet": false,
+    "symbol": "SOOTS",
+    "t": 1797883963.706044
    }
   ],
-  "uebersicht": 1797880437.6617756
+  "uebersicht": 1797884085.756165
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
