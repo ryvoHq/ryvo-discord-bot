@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7512,
+ "laeufe": 7513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1106,22 +1106,6 @@
    1797837510.6750576
   ],
   "stunde": [
-   {
-    "dauer": 85.19186782836914,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "F7zFx2vhmVZBsgGJiBy1jM9MDnHb4FJ7UkaSy8cMGWw7",
-    "name": "Royal Unicorn",
-    "sol": 0.16643265100000001,
-    "spaet": false,
-    "symbol": "ROYALUNI",
-    "t": 1797834383.7647028
-   },
-   {
-    "mint": "3Vs7gFTgvhva6JQThQD9oWfTkviVtzDJ2EFXmdWypump",
-    "spaet": true,
-    "t": 1797834601.0977569
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1382,6 +1366,22 @@
     "spaet": false,
     "symbol": "SAMU",
     "t": 1797837824.2831202
+   },
+   {
+    "dauer": 114.6589937210083,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "8VCHWBYHUvyVDmnd88kJQRaqktX3vAJKXhdBnebtpump",
+    "name": "SAMURAI COIN",
+    "sol": 0.4199370040000006,
+    "spaet": false,
+    "symbol": "SAMU",
+    "t": 1797837982.8475316
+   },
+   {
+    "mint": "AeoUv5CV6adhyGAubXx2J5nozFtsfE8Knps322HXMNG3",
+    "spaet": true,
+    "t": 1797838107.2944994
    }
   ],
   "uebersicht": 1797836909.8384807
