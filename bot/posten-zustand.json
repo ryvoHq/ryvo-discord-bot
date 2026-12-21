@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7429,
+ "laeufe": 7430,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1091,22 +1091,6 @@
    1797814963.6574864
   ],
   "stunde": [
-   {
-    "dauer": 89.8541522026062,
-    "ersteller_verkauft": true,
-    "kaeufer": 628,
-    "mint": "7dzE7ScWiyrWjN4cLooU7q8kUdT2LbfHJcWd1mbvpump",
-    "name": "digital dollars",
-    "sol": 85.05474295899991,
-    "spaet": false,
-    "symbol": "DD",
-    "t": 1797811432.1322103
-   },
-   {
-    "mint": "CpBjCCYcZxJGwZsWMTHa4GwSX2jphN7d81nDasHbpump",
-    "spaet": true,
-    "t": 1797811591.079055
-   },
    {
     "dauer": 868.0955774784088,
     "ersteller_verkauft": true,
@@ -1463,6 +1447,55 @@
     "spaet": false,
     "symbol": "SOLANA",
     "t": 1797814943.6144466
+   },
+   {
+    "dauer": 161.33975267410278,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "CR7xaGXbXKHrsgkDDFsz2kibHSEbhAkC29PsQTi7pump",
+    "name": "34percent",
+    "sol": 0.14323918099999997,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1797814988.038096
+   },
+   {
+    "dauer": 63.17354393005371,
+    "ersteller_verkauft": true,
+    "kaeufer": 612,
+    "mint": "5WHsZrS1KnmPUoud99bWAyCYkt1AdaMx95aCcgMRpump",
+    "name": "Cash Pepe",
+    "sol": 85.00536018099997,
+    "spaet": false,
+    "symbol": "CashPepe",
+    "t": 1797815077.4789102
+   },
+   {
+    "dauer": 160.44901633262634,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2YHwfHQX26zS8EXZ4N6qrrKHfDCbivK5CheFbWJEpump",
+    "name": "BUY MAN UNITED",
+    "sol": 0.30608597,
+    "spaet": false,
+    "symbol": "MANU",
+    "t": 1797815108.9737608
+   },
+   {
+    "mint": "EYZSTR5RqJNSiARcBxdBAnr3xrws1PTwSypt3jDVpwSo",
+    "spaet": true,
+    "t": 1797815138.1272116
+   },
+   {
+    "dauer": 43.447877407073975,
+    "ersteller_verkauft": false,
+    "kaeufer": 242,
+    "mint": "ECVhNaCPWGdQe2DFYDMjGgm641yE3rcgSvuNPrzspump",
+    "name": "The Willow tree",
+    "sol": 82.91243315599992,
+    "spaet": false,
+    "symbol": "Tree",
+    "t": 1797815244.570292
    }
   ],
   "uebersicht": 1797814063.092641
