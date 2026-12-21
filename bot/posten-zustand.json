@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7456,
+ "laeufe": 7457,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1089,27 +1089,6 @@
    1797821082.9961803
   ],
   "stunde": [
-   {
-    "mint": "5TgYHUhokuBDkaX3kV9vgtrDabt9kHkdFNKJzabtpump",
-    "spaet": true,
-    "t": 1797818763.8052344
-   },
-   {
-    "mint": "DqUeebKxJ1VhXRQxTQFM7HDXFaGYvU6nSm83Vqvvpump",
-    "spaet": true,
-    "t": 1797818807.6245422
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vHBC1Eup7xY29TaVyKxLfJFtoDUFJhXPCw6jfnTpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1797818954.5426865
-   },
    {
     "mint": "EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q",
     "spaet": true,
@@ -1254,6 +1233,43 @@
     "spaet": false,
     "symbol": "pnths",
     "t": 1797822181.390502
+   },
+   {
+    "mint": "7tLuZkbBb62SMuioMhwiBydJ7QA4yrYfxCiDftvmpump",
+    "spaet": true,
+    "t": 1797822332.1202786
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump",
+    "name": "Itsudatte My Santa!",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MYSANTA",
+    "t": 1797822386.4281864
+   },
+   {
+    "mint": "Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump",
+    "spaet": true,
+    "t": 1797822432.1932504
+   },
+   {
+    "mint": "2cNtNMnxeqigrBLdiuLdRJnFr5TbC5Q2WRoLfVwJpump",
+    "spaet": true,
+    "t": 1797822514.782215
+   },
+   {
+    "dauer": 84.01859879493713,
+    "ersteller_verkauft": false,
+    "kaeufer": 104,
+    "mint": "KvMrFYLtmrzkr1QcJS78QKDe3xzvTbnCKGVjynhDQnm",
+    "name": "Just A Tomato",
+    "sol": 85.00535950200008,
+    "spaet": false,
+    "symbol": "TOMATO",
+    "t": 1797822564.9579802
    }
   ],
   "uebersicht": 1797821383.23248
