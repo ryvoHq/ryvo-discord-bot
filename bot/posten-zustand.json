@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7627,
+ "laeufe": 7628,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1114,17 +1114,6 @@
    1797868135.0699708
   ],
   "stunde": [
-   {
-    "dauer": 198.41281366348267,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "DZjGNdZYc1Mm7wHsjR8cDgoA72Ues41D1bFAAQfPpump",
-    "name": "GPT-ADA",
-    "sol": 0.04001348400000019,
-    "spaet": false,
-    "symbol": "Gpt",
-    "t": 1797866426.7800894
-   },
    {
     "dauer": 142.8528118133545,
     "ersteller_verkauft": false,
@@ -1344,6 +1333,11 @@
     "spaet": false,
     "symbol": "QEPE",
     "t": 1797869971.592011
+   },
+   {
+    "mint": "HSYEy8T3zf1qJ4QtbTXDfd3jtz1anv5DDjFxpEB9pump",
+    "spaet": true,
+    "t": 1797870099.2691133
    }
   ],
   "uebersicht": 1797867235.0178137
