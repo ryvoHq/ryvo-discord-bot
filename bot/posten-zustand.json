@@ -1106,10 +1106,12 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7640,
+ "laeufe": 7641,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797878224.2205153
+  ],
   "stunde": [
    {
     "dauer": 76.6655523777008,
@@ -1213,6 +1215,43 @@
     "mint": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
     "spaet": true,
     "t": 1797877913.5453725
+   },
+   {
+    "dauer": 435.5695300102234,
+    "ersteller_verkauft": false,
+    "kaeufer": 659,
+    "mint": "9KjPcNDZK5FWxxThuUSAfG2vav9fFNDnNVWYRcoXpump",
+    "name": "PUMP Classic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PUMPC",
+    "t": 1797877939.5012093
+   },
+   {
+    "mint": "26QehLqaR4KSGpNHHRiqXSRLjRn5gUx6f8hGEerZ412c",
+    "spaet": true,
+    "t": 1797877953.3458095
+   },
+   {
+    "dauer": 1433.106798171997,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "GJ8mNHV6ZatvtjUKSR2mALpMtUoHzXNmnVgqAqESpump",
+    "name": "Savage Piranha",
+    "sol": 0.07843433000000012,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1797878141.188989
+   },
+   {
+    "mint": "HAwvrxPiDemTFuRW1xJoBQbVL1g3TqHa9iCzTcYpump",
+    "spaet": true,
+    "t": 1797878202.630982
+   },
+   {
+    "mint": "29GBobEoLFRnAvuyDtRadojwmB8DhZpsDw8vPzXSpump",
+    "spaet": true,
+    "t": 1797878215.9276814
    }
   ],
   "uebersicht": 1797876723.6044183
