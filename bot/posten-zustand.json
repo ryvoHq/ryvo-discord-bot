@@ -1096,22 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7549,
+ "laeufe": 7550,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797848539.4701076
+  ],
   "stunde": [
-   {
-    "dauer": 47.137237787246704,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "5a3HNzqJhaY28QZHQ2fxFNADfpir4sX8YHCKQQi7pump",
-    "name": "NO COMMENT ",
-    "sol": 3.908194659999999,
-    "spaet": false,
-    "symbol": " $ALIBI",
-    "t": 1797844927.6288133
-   },
    {
     "dauer": 129.73592352867126,
     "ersteller_verkauft": false,
@@ -1292,9 +1283,36 @@
     "spaet": false,
     "symbol": "T-800",
     "t": 1797848223.8928876
+   },
+   {
+    "dauer": 615.0724580287933,
+    "ersteller_verkauft": true,
+    "kaeufer": 533,
+    "mint": "7cFgsfXhv8mnehCykCfMHcRPqFkVNyKc444ivu5pump",
+    "name": "Instar",
+    "sol": 83.75032965299994,
+    "spaet": false,
+    "symbol": "INSTAR",
+    "t": 1797848264.802719
+   },
+   {
+    "mint": "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump",
+    "spaet": true,
+    "t": 1797848443.0912073
+   },
+   {
+    "dauer": 198.22002792358398,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "BbGndM9ACxobq17DNvpNCZTewnyGja2SPa5pFsKvmroK",
+    "name": "Floosh Imp Town",
+    "sol": 0.12479457700000006,
+    "spaet": false,
+    "symbol": "FLOOSH",
+    "t": 1797848514.51766
    }
   ],
-  "uebersicht": 1797844896.324053
+  "uebersicht": 1797848539.4701076
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
