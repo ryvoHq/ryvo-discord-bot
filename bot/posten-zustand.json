@@ -1096,27 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7596,
+ "laeufe": 7597,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 1685.0743353366852,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "67RiviLQuSrBfNUP8zmHaSh9BE6DAPcVrKNMt1kFpump",
-    "name": "Alphio santa",
-    "sol": 85.00535913699994,
-    "spaet": false,
-    "symbol": "Alphio",
-    "t": 1797857906.8852296
-   },
-   {
-    "mint": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
-    "spaet": true,
-    "t": 1797857976.4885197
-   },
    {
     "mint": "3nygvmSVa9VgPMSGezets7RseN4CJT6QfnqvHXizpump",
     "spaet": true,
@@ -1202,6 +1186,16 @@
     "spaet": false,
     "symbol": "ARCUS",
     "t": 1797861240.5304413
+   },
+   {
+    "mint": "3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump",
+    "spaet": true,
+    "t": 1797861451.7805161
+   },
+   {
+    "mint": "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump",
+    "spaet": true,
+    "t": 1797861600.865091
    }
   ],
   "uebersicht": 1797859905.8727682
@@ -1261,8 +1255,8 @@
    "zeit": 1797851018.372758
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797836400000,
-   "zeit": 1797840000.3559563
+   "t": 1797858000000,
+   "zeit": 1797861704.8072126
   }
  },
  "status_nachricht": "1575110333385801839",
