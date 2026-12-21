@@ -1096,16 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7603,
+ "laeufe": 7604,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "GVvS5rm2ukHUHXZMUNKNBk1Ygsvx5xm3xqV2m8gWpump",
-    "spaet": true,
-    "t": 1797859837.3052864
-   },
    {
     "dauer": 85.87024736404419,
     "ersteller_verkauft": false,
@@ -1267,9 +1262,20 @@
     "spaet": false,
     "symbol": "FOXV",
     "t": 1797863095.2876642
+   },
+   {
+    "dauer": 205.54883122444153,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "AC8aQiUTG6TEBUkSXkiwHLCNK9iAQpXEfq6hdfyzpump",
+    "name": "jack",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "jack",
+    "t": 1797863562.6189647
    }
   ],
-  "uebersicht": 1797859905.8727682
+  "uebersicht": 1797863565.0720768
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
