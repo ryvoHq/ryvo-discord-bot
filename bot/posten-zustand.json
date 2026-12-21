@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7529,
+ "laeufe": 7530,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1105,28 +1105,6 @@
    1797842451.2341337
   ],
   "stunde": [
-   {
-    "dauer": 1343.715990781784,
-    "ersteller_verkauft": false,
-    "kaeufer": 476,
-    "mint": "9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump",
-    "name": "Compute Stranger ",
-    "sol": 85.00536112199995,
-    "spaet": false,
-    "symbol": "compute",
-    "t": 1797839318.3112335
-   },
-   {
-    "dauer": 1556.4125957489014,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "658v17E9sUnKGr1uamcVeFYaTvWGSyyXJyJtdDM3pump",
-    "name": "Missy",
-    "sol": 0.07205547999999992,
-    "spaet": false,
-    "symbol": "Frog",
-    "t": 1797839345.950918
-   },
    {
     "dauer": 375.4208552837372,
     "ersteller_verkauft": false,
@@ -1272,6 +1250,17 @@
     "mint": "4y8CMsvj23Ky8HXc4Z2rrPgwtLuiiRa9GxxwZMFHpump",
     "spaet": true,
     "t": 1797842531.791146
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E3UPtaaUUcZremdtfr5AhwkwWPHtwJkYgXepsYHuqA3",
+    "name": "Botz",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BOTZ",
+    "t": 1797842954.808556
    }
   ],
   "uebersicht": 1797840601.8465977
