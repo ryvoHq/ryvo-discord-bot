@@ -1096,24 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7558,
+ "laeufe": 7559,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797848539.4701076
   ],
   "stunde": [
-   {
-    "dauer": 127.11943626403809,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "BS7aDgZXDr1g6tAkTVc2z2LYSoSzanuVaYJLbxetpump",
-    "name": "Mike Dyson",
-    "sol": 1.1590568559999985,
-    "spaet": false,
-    "symbol": "Myson",
-    "t": 1797847163.0472758
-   },
    {
     "dauer": 147.478093624115,
     "ersteller_verkauft": false,
@@ -1243,6 +1232,17 @@
     "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH",
     "spaet": true,
     "t": 1797850641.2020223
+   },
+   {
+    "dauer": 138.69884061813354,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "EgMLrYLJJZ5fzKuDDK8EKVDmbkEUPf8E4hkgBn2ipump",
+    "name": "Doomed Rocket",
+    "sol": 0.38184067499999974,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1797850882.4511228
    }
   ],
   "uebersicht": 1797848539.4701076
@@ -1298,8 +1298,8 @@
    "zeit": 1797825679.7238054
   },
   "smt:BTC:ETH": {
-   "t": 1797814800000,
-   "zeit": 1797818634.4834743
+   "t": 1797847200000,
+   "zeit": 1797851018.372758
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797836400000,
