@@ -1113,48 +1113,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7696,
+ "laeufe": 7697,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797890219.1336327,
    1797891768.3360224,
-   1797892668.0923483
+   1797892668.0923483,
+   1797893868.063047,
+   1797893868.063047
   ],
   "stunde": [
-   {
-    "dauer": 295.9836003780365,
-    "ersteller_verkauft": true,
-    "kaeufer": 44,
-    "mint": "CQirN4QPxVsChBJmSKQVEQki8zpjGD3ZQnE2i245pump",
-    "name": "Christmas Santa Claus",
-    "sol": 29.050521350000018,
-    "spaet": false,
-    "symbol": "SANTA",
-    "t": 1797890001.778421
-   },
-   {
-    "dauer": 1446.8391399383545,
-    "ersteller_verkauft": true,
-    "kaeufer": 661,
-    "mint": "EwTENZQTt3DUqBUFPsu6pnbc2nUmLD1EV5tZrfFspump",
-    "name": "Felt",
-    "sol": 88.4476470239998,
-    "spaet": false,
-    "symbol": "Felt",
-    "t": 1797890028.4878259
-   },
-   {
-    "dauer": 107.25731372833252,
-    "ersteller_verkauft": false,
-    "kaeufer": 272,
-    "mint": "FCzY6mAoxPcyXh5e92KBDVRoBzWoQGvoxpWj3tTgpump",
-    "name": "Nanosat",
-    "sol": 85.00535968899983,
-    "spaet": false,
-    "symbol": "NANOSAT",
-    "t": 1797890226.9691143
-   },
    {
     "mint": "7mY7bqjfE2RmPuNvqbpgSjft7h8ZjpoUry4y138fpump",
     "spaet": true,
@@ -1433,6 +1401,50 @@
     "spaet": false,
     "symbol": "OTTER",
     "t": 1797893537.759656
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
+    "name": "Meme Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MEMEC",
+    "t": 1797893618.7170644
+   },
+   {
+    "dauer": 437.36964297294617,
+    "ersteller_verkauft": true,
+    "kaeufer": 477,
+    "mint": "5uWKn6wA5tZrB2fSsiZFeC3mHw9iJtJuGJY6W2dtpump",
+    "name": "Decentralized Accelerationism",
+    "sol": 82.90924019200006,
+    "spaet": false,
+    "symbol": "d/acc",
+    "t": 1797893698.383801
+   },
+   {
+    "dauer": 915.9012005329132,
+    "ersteller_verkauft": false,
+    "kaeufer": 322,
+    "mint": "CkheYokoyw2wjqqWof92VxKmamYrDeLBKHy7op6Lvd49",
+    "name": "Singularity church ",
+    "sol": 81.73571056499978,
+    "spaet": false,
+    "symbol": "Curve ",
+    "t": 1797893756.5819924
+   },
+   {
+    "dauer": 764.7404761314392,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "6NZpwHvzVWCs3M1NcYJdemTspxv71tPtF5FE581opump",
+    "name": "BOXER",
+    "sol": 16.441353119999995,
+    "spaet": false,
+    "symbol": "$BXR",
+    "t": 1797893774.17928
    }
   ],
   "uebersicht": 1797891768.3360224
