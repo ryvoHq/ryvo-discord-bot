@@ -1096,22 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7569,
+ "laeufe": 7570,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 193.01345419883728,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "B9E2FfeKMiqx6G87s4wCwj1CnJYQ3qdkFeFZG3pspump",
-    "name": "1000 roses",
-    "sol": 1.0508148530000003,
-    "spaet": false,
-    "symbol": "1000roses",
-    "t": 1797850212.5733085
-   },
    {
     "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH",
     "spaet": true,
@@ -1257,6 +1246,22 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1797853781.173217
+   },
+   {
+    "mint": "4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump",
+    "spaet": true,
+    "t": 1797853808.2866359
+   },
+   {
+    "dauer": 26.555683851242065,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "C2bfxBypcLmRZzxkM5D3GW6axkuR7LA2iJEG6Co95YSc",
+    "name": "Meerkat Time",
+    "sol": 3.3405615309999996,
+    "spaet": false,
+    "symbol": "MEERKATT",
+    "t": 1797853969.7340052
    }
   ],
   "uebersicht": 1797852219.5534978
