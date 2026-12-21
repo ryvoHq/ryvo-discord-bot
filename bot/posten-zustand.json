@@ -1106,35 +1106,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7633,
+ "laeufe": 7634,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797870923.4595158
   ],
   "stunde": [
-   {
-    "dauer": 250.60759282112122,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "HQvnTDtGJzke4pGvTEs6VHi6HPTd8LDrdSkSJHV5pump",
-    "name": "Lady Duck",
-    "sol": 0.17022242900000006,
-    "spaet": false,
-    "symbol": "LADUCK",
-    "t": 1797869557.6428158
-   },
-   {
-    "dauer": 101.46733236312866,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "8NsHaGy7mf8PkSntR41Ybu3YsYQHuQZ6Nh3aHTL7JdPy",
-    "name": "Hatium",
-    "sol": 0.04024279299999992,
-    "spaet": false,
-    "symbol": "Hatium",
-    "t": 1797869675.5895665
-   },
    {
     "mint": "BiAkrkWwB5YFnBCBiymBQhta2vLUVjpW9bBJKUKsgiUY",
     "spaet": true,
@@ -1253,6 +1231,33 @@
     "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump",
     "spaet": true,
     "t": 1797872982.9055011
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "13kjTZyEz57PAhzseVhWuuaLGPNB9rMX5MzWsQXupump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1797873173.249413
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "iQWwF32U11voB5XZdYJYoiky7g6hgzxaxiUP5pZpump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797873359.5870476
+   },
+   {
+    "mint": "HbuHaTavgP8uyJ1fgCGGqGZj5p1wEMLQaD8TJgrKpump",
+    "spaet": true,
+    "t": 1797873405.3252354
    }
   ],
   "uebersicht": 1797870923.4595158
