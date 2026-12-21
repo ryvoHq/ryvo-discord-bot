@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7703,
+ "laeufe": 7704,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1122,17 +1122,6 @@
    1797893868.063047
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump",
-    "name": "Stonks Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "StonksC",
-    "t": 1797891868.2636862
-   },
    {
     "dauer": 49.17283606529236,
     "ersteller_verkauft": true,
@@ -1403,6 +1392,11 @@
     "spaet": false,
     "symbol": "CLANKER",
     "t": 1797895376.4859622
+   },
+   {
+    "mint": "GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi",
+    "spaet": true,
+    "t": 1797895501.7849038
    }
   ],
   "uebersicht": 1797895439.4165432
