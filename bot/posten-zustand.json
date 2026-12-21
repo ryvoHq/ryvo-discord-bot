@@ -1106,11 +1106,12 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7641,
+ "laeufe": 7642,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797878224.2205153
+   1797878224.2205153,
+   1797878523.8249815
   ],
   "stunde": [
    {
@@ -1252,6 +1253,33 @@
     "mint": "29GBobEoLFRnAvuyDtRadojwmB8DhZpsDw8vPzXSpump",
     "spaet": true,
     "t": 1797878215.9276814
+   },
+   {
+    "dauer": 595.8172914981842,
+    "ersteller_verkauft": false,
+    "kaeufer": 982,
+    "mint": "2yoVGrUKVPrkZ33XSc2meK3XWM5PQPwnkmSChVYZpump",
+    "name": "My Secret Friend Hechi",
+    "sol": 87.3652239499996,
+    "spaet": false,
+    "symbol": "해치",
+    "t": 1797878304.1989214
+   },
+   {
+    "dauer": 415.19126653671265,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "DRcComdm48pKPjADmMvP25iAWY5bx6AtWMknTbCTSV4K",
+    "name": "Santa Optimus",
+    "sol": 84.63988151400004,
+    "spaet": false,
+    "symbol": "SANTAMUS",
+    "t": 1797878325.0288765
+   },
+   {
+    "mint": "GMrQ3ZE4citpBrXstKzw7isbd9HRDdsAQSupw5Xbpump",
+    "spaet": true,
+    "t": 1797878502.3483806
    }
   ],
   "uebersicht": 1797876723.6044183
