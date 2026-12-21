@@ -1096,38 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7545,
+ "laeufe": 7546,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 271.4606227874756,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "6fSf73cSLjkV3zM6oBEur322VYAd3nwMAyR5t33Cpump",
-    "name": "MUSE",
-    "sol": 0.042270101000000136,
-    "spaet": false,
-    "symbol": "MUSE",
-    "t": 1797843510.4001875
-   },
-   {
-    "dauer": 115.73065042495728,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "HYCtHjbmrab77k7jJ5zMiNNMUciUhRuLZmEQ4qYFpump",
-    "name": "Gizmo Coin ",
-    "sol": 0.28440155899999975,
-    "spaet": false,
-    "symbol": "$Gizmoooo",
-    "t": 1797843601.5646474
-   },
-   {
-    "mint": "5jC1ALpUDKvQpSBUPS273v3YdSsGzduc8Fw3xjYUpump",
-    "spaet": true,
-    "t": 1797843611.1549976
-   },
    {
     "dauer": 107.40004825592041,
     "ersteller_verkauft": true,
@@ -1297,6 +1270,17 @@
     "spaet": false,
     "symbol": "SPIDER",
     "t": 1797846436.2269614
+   },
+   {
+    "dauer": 127.11943626403809,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "BS7aDgZXDr1g6tAkTVc2z2LYSoSzanuVaYJLbxetpump",
+    "name": "Mike Dyson",
+    "sol": 1.1590568559999985,
+    "spaet": false,
+    "symbol": "Myson",
+    "t": 1797847163.0472758
    }
   ],
   "uebersicht": 1797844896.324053
@@ -1328,16 +1312,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797786000000,
-   "zeit": 1797789671.234413
+   "t": 1797843600000,
+   "zeit": 1797847338.3195326
   },
   "fvg:ETH": {
-   "t": 1797778800000,
-   "zeit": 1797782554.289552
+   "t": 1797843600000,
+   "zeit": 1797847338.3195326
   },
   "fvg:SOL": {
-   "t": 1797735600000,
-   "zeit": 1797739309.4671152
+   "t": 1797843600000,
+   "zeit": 1797847338.3195326
   },
   "fvg:xyz:GOLD": {
    "t": 1797811200000,
