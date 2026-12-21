@@ -1081,24 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7487,
+ "laeufe": 7488,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797829324.8067346
+   1797829324.8067346,
+   1797831425.0002856
   ],
   "stunde": [
-   {
-    "dauer": 364.46878385543823,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "ACZPpQLoRmhsJXEXzcdniNdARAULSSwHSVwDhmoNpump",
-    "name": "SKYNET",
-    "sol": 1.20477036,
-    "spaet": false,
-    "symbol": "AIMEE",
-    "t": 1797827717.6271453
-   },
    {
     "mint": "CvLg2LymrsXJANGVxTJniUN6fijs2WVjf34G6S3gpump",
     "spaet": true,
@@ -1339,6 +1329,39 @@
     "spaet": false,
     "symbol": "DOGEMAS",
     "t": 1797831110.943793
+   },
+   {
+    "dauer": 26.317768573760986,
+    "ersteller_verkauft": false,
+    "kaeufer": 96,
+    "mint": "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump",
+    "name": "neuron cl1",
+    "sol": 85.00535928400004,
+    "spaet": false,
+    "symbol": "neuron",
+    "t": 1797831228.3622096
+   },
+   {
+    "dauer": 1323.024574995041,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "2gRAt2nWRWs5VxzoEaCZVKtAAmnC97Jr4fn8XaJwpump",
+    "name": "EVILcoin",
+    "sol": 0.06529272200000034,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1797831372.6939085
+   },
+   {
+    "dauer": 591.7441716194153,
+    "ersteller_verkauft": true,
+    "kaeufer": 675,
+    "mint": "3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump",
+    "name": "The Grinch",
+    "sol": 85.96013006399912,
+    "spaet": false,
+    "symbol": "Grinch",
+    "t": 1797831396.725997
    }
   ],
   "uebersicht": 1797829625.0842159
