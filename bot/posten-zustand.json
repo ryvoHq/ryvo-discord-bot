@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7426,
+ "laeufe": 7427,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1089,22 +1089,6 @@
    1797812798.672634
   ],
   "stunde": [
-   {
-    "mint": "9Aj4fKWC3x9wKzHgQTFgJKSGi77AXZwVcTG9yv9Rpump",
-    "spaet": true,
-    "t": 1797810477.7425857
-   },
-   {
-    "dauer": 550.4698524475098,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "4g7J6koakAt7hpHd3bXsFsWzSutLr9j8hzv7TqNHpump",
-    "name": "Possible",
-    "sol": 0.006583709000000047,
-    "spaet": false,
-    "symbol": "PSB",
-    "t": 1797810686.8359668
-   },
    {
     "mint": "Hcgp3wHE5d3rSkg3dBAtAbRwPn91QSf2DVoSUvmWpump",
     "spaet": true,
@@ -1423,6 +1407,33 @@
     "spaet": false,
     "symbol": "RUKOMP",
     "t": 1797814056.7384107
+   },
+   {
+    "mint": "9rHZmzFtgm4UiA3A9Kbu5vZM3F7RXcsjyspqvNtBpump",
+    "spaet": true,
+    "t": 1797814182.8587883
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ht3YqZhp3X8HvpWHRWLRKubQhTwEpsM3cGzQDAepump",
+    "name": "World Energy Crisis",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WEC",
+    "t": 1797814284.9427412
+   },
+   {
+    "dauer": 99.46914649009705,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "3essQtCATGgq2MKTsk8PEVie73DvnLdeELxpwSZYpump",
+    "name": "Magic Christmas Tree",
+    "sol": 85.00535910899994,
+    "spaet": false,
+    "symbol": "XMASTREE",
+    "t": 1797814293.7965813
    }
   ],
   "uebersicht": 1797814063.092641
