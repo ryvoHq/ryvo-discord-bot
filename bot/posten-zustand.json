@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7628,
+ "laeufe": 7629,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1114,17 +1114,6 @@
    1797868135.0699708
   ],
   "stunde": [
-   {
-    "dauer": 142.8528118133545,
-    "ersteller_verkauft": false,
-    "kaeufer": 458,
-    "mint": "3FhbkkAP7BWmxniSTuNmaknQcsRS4rShhuywrqjupump",
-    "name": "Private Solana Classic",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PSC",
-    "t": 1797866913.1524608
-   },
    {
     "dauer": 227.38708186149597,
     "ersteller_verkauft": true,
@@ -1338,6 +1327,17 @@
     "mint": "HSYEy8T3zf1qJ4QtbTXDfd3jtz1anv5DDjFxpEB9pump",
     "spaet": true,
     "t": 1797870099.2691133
+   },
+   {
+    "dauer": 954.9702441692352,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "5cmDgrCx1a3CoxFPvxV7HPcyuqU6NWE8mtk6azX5pump",
+    "name": "Doomed Rocket",
+    "sol": 0.06065202399999971,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1797870359.420252
    }
   ],
   "uebersicht": 1797867235.0178137
