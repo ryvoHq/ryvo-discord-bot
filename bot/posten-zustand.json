@@ -1106,22 +1106,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7612,
+ "laeufe": 7613,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 84.34304928779602,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "BuFuf6vchFzzCVGdtqQ5V52zR519fJFxN9kCq3RUpump",
-    "name": "USELESS COIN",
-    "sol": 80.748569131,
-    "spaet": false,
-    "symbol": "USELESS",
-    "t": 1797862425.9277766
-   },
    {
     "mint": "FjEiQfmWJDEk77mp84GK2sn8Cy6M8RdE4FgmL4STpump",
     "spaet": true,
@@ -1293,6 +1282,17 @@
     "mint": "2jSbhyDY6igTQgYv4bjJKjkcmmUBFDtpyW1vCWi7pump",
     "spaet": true,
     "t": 1797865484.5370846
+   },
+   {
+    "dauer": 538.542177438736,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "Ay3njjioyQNbJXMeyYySXqr9CFREv4LTCYd5S6swpump",
+    "name": "Ethereum Classic",
+    "sol": 0.1328212379999999,
+    "spaet": false,
+    "symbol": "ETHCC",
+    "t": 1797865952.2856658
    }
   ],
   "uebersicht": 1797863565.0720768
