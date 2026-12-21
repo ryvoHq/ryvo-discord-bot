@@ -1096,16 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7602,
+ "laeufe": 7603,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8m6yxEtMGVEnPLmDkFSozjz9Sk1Z3HPFD85RCdtpump",
-    "spaet": true,
-    "t": 1797859555.3678942
-   },
    {
     "mint": "GVvS5rm2ukHUHXZMUNKNBk1Ygsvx5xm3xqV2m8gWpump",
     "spaet": true,
@@ -1239,6 +1234,39 @@
     "spaet": false,
     "symbol": "ULTRA",
     "t": 1797862896.4968772
+   },
+   {
+    "dauer": 2.2446258068084717,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FWHjeTi4yjFveLdTRWHcBd3QM7TgyQmc2RsFBz9Wpump",
+    "name": "SOLg",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOLG",
+    "t": 1797862981.3141212
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4i9icYkcWjqjuBCMJhRdHuwHw3AFiMXfnxCwv9er8448",
+    "name": "Orbit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Orbit",
+    "t": 1797863047.2949405
+   },
+   {
+    "dauer": 38.580833435058594,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "7ChMug27QWB5fCYgSYyE5QS8Uisy6v5dKV6BZ9QF7pBf",
+    "name": "FoxV",
+    "sol": 2.807592895,
+    "spaet": false,
+    "symbol": "FOXV",
+    "t": 1797863095.2876642
    }
   ],
   "uebersicht": 1797859905.8727682
