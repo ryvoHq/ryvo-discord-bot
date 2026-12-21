@@ -1106,22 +1106,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7616,
+ "laeufe": 7617,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797867235.0178137
+  ],
   "stunde": [
-   {
-    "dauer": 205.54883122444153,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "AC8aQiUTG6TEBUkSXkiwHLCNK9iAQpXEfq6hdfyzpump",
-    "name": "jack",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "jack",
-    "t": 1797863562.6189647
-   },
    {
     "mint": "3Ka5FCFRNBpNdVZKVqZ3927kaS3Skg9zvTjd2EUQKi1j",
     "spaet": true,
@@ -1250,9 +1241,20 @@
     "spaet": false,
     "symbol": "PSC",
     "t": 1797866913.1524608
+   },
+   {
+    "dauer": 227.38708186149597,
+    "ersteller_verkauft": true,
+    "kaeufer": 627,
+    "mint": "Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump",
+    "name": "CatCore",
+    "sol": 70.446993846,
+    "spaet": false,
+    "symbol": "CATCORE",
+    "t": 1797867098.239668
    }
   ],
-  "uebersicht": 1797863565.0720768
+  "uebersicht": 1797867235.0178137
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
