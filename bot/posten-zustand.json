@@ -1096,16 +1096,11 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7606,
+ "laeufe": 7607,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6VUqHfZfeFt1aTf1neNcstCFktr1XrJG2Scv2AdJpump",
-    "spaet": true,
-    "t": 1797860639.0022054
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1267,6 +1262,17 @@
     "spaet": false,
     "symbol": "pump",
     "t": 1797863978.7360344
+   },
+   {
+    "dauer": 227.78612613677979,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "2WVJ6scHn6x558dg7VfFE78DF7uFA7dJBZpMx5VRpump",
+    "name": "Shibetoshi Nakamoto",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Nakamoto",
+    "t": 1797864312.5904176
    }
   ],
   "uebersicht": 1797863565.0720768
