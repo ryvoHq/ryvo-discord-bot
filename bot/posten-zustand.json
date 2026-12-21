@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-20",
+ "aktien_tag": "2026-12-21",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-21",
  "ebenen_krypto": "2026-12-21",
@@ -1106,26 +1106,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7671,
+ "laeufe": 7672,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797883485.010003,
    1797884085.756165,
-   1797884685.1650481
+   1797884685.1650481,
+   1797886873.6728456
   ],
   "stunde": [
-   {
-    "dauer": 443.0940878391266,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "Ha7MRyPYzZktSUJwHugqb5QP3djw5FaGaajKU2DqRFnn",
-    "name": "ROCKETX",
-    "sol": 0.6213934649999986,
-    "spaet": false,
-    "symbol": "ROCKETX",
-    "t": 1797883011.4140933
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1366,6 +1356,39 @@
     "mint": "92CBkYvignzwCX4fzY6jQ88XRaLhQAMEdLjsLgs3pump",
     "spaet": true,
     "t": 1797886236.0481105
+   },
+   {
+    "dauer": 924.3224062919617,
+    "ersteller_verkauft": true,
+    "kaeufer": 631,
+    "mint": "CUzyWWeTJpRTLXZnwpfgKy5gXKDyB3Yw79WdSxzi7D2T",
+    "name": "Bitcoin Classic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BTCC",
+    "t": 1797886588.2568367
+   },
+   {
+    "dauer": 100.2899432182312,
+    "ersteller_verkauft": true,
+    "kaeufer": 128,
+    "mint": "4RLMtkHrJvRmmZpocfvYnjbJu2FmaByqJNBd6esApump",
+    "name": "Loom",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Loom",
+    "t": 1797886706.404441
+   },
+   {
+    "dauer": 129.53239250183105,
+    "ersteller_verkauft": true,
+    "kaeufer": 72,
+    "mint": "3DMo72cjbzUe1vw3kxEb7KU2DQU3EnyUdbbiefXRs9JT",
+    "name": "치즈호랑이",
+    "sol": 85.99301356700003,
+    "spaet": false,
+    "symbol": "Cheese",
+    "t": 1797886731.9256976
    }
   ],
   "uebersicht": 1797884085.756165
