@@ -1096,7 +1096,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7528,
+ "laeufe": 7529,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1105,39 +1105,6 @@
    1797842451.2341337
   ],
   "stunde": [
-   {
-    "dauer": 172.53028512001038,
-    "ersteller_verkauft": true,
-    "kaeufer": 39,
-    "mint": "27j7sD99TQmbh83WFYDeqdjQMM8WDmLsYhVjoqtamFF1",
-    "name": "LASERIX",
-    "sol": 0.07299850400000096,
-    "spaet": false,
-    "symbol": "LA41",
-    "t": 1797838945.0676737
-   },
-   {
-    "dauer": 1146.108383655548,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "C6PojpcRumtrxShYJeZUeWN7dz22V7N7RANNmeVafp8G",
-    "name": "dank wrappedape labs",
-    "sol": 0.19141437700000002,
-    "spaet": false,
-    "symbol": "Dwl",
-    "t": 1797838976.4833367
-   },
-   {
-    "dauer": 77.604647397995,
-    "ersteller_verkauft": false,
-    "kaeufer": 72,
-    "mint": "8dSCD9MzNdWyDx1N7mVYNPPFkH99oZEJ9wvB6KXapump",
-    "name": "치즈호랑이",
-    "sol": 85.00535916399998,
-    "spaet": false,
-    "symbol": "Cheese",
-    "t": 1797839018.6705725
-   },
    {
     "dauer": 1343.715990781784,
     "ersteller_verkauft": false,
@@ -1289,6 +1256,22 @@
     "spaet": false,
     "symbol": "MIRIN",
     "t": 1797842397.9613607
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ApGnHVNe97PHufCLThwi8EFuVkBYWPqyW2ehffRmSj7",
+    "name": "Botz",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BOTZ",
+    "t": 1797842463.9921513
+   },
+   {
+    "mint": "4y8CMsvj23Ky8HXc4Z2rrPgwtLuiiRa9GxxwZMFHpump",
+    "spaet": true,
+    "t": 1797842531.791146
    }
   ],
   "uebersicht": 1797840601.8465977
