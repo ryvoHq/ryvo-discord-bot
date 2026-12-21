@@ -1096,49 +1096,16 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7520,
+ "laeufe": 7521,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797836909.8384807,
    1797837510.6750576,
    1797837510.6750576,
-   1797839701.4800513
+   1797839701.4800513,
+   1797840601.8465977
   ],
   "stunde": [
-   {
-    "dauer": 51.39005732536316,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CykCayrZbWAeseZrPgTfhtWaZeTmFtc3fqcNYh1Y9ht3",
-    "name": "Quant",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Quant",
-    "t": 1797836753.7585478
-   },
-   {
-    "dauer": 346.8002278804779,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "48zYrjGNupjntXiW8ar31iB11imrjuQJ1snmkULapump",
-    "name": "cooked",
-    "sol": 0.08966154,
-    "spaet": false,
-    "symbol": "cooked",
-    "t": 1797836835.8126988
-   },
-   {
-    "dauer": 305.43013644218445,
-    "ersteller_verkauft": true,
-    "kaeufer": 447,
-    "mint": "4qdZEuSmusVDwd4bZ57W7XiH1FMoGKDFERm8SRX2pump",
-    "name": "The AI Whistleblower",
-    "sol": 85.00536054999992,
-    "spaet": false,
-    "symbol": "Timothée",
-    "t": 1797836844.3325531
-   },
    {
     "dauer": 178.28977417945862,
     "ersteller_verkauft": false,
@@ -1346,9 +1313,36 @@
     "spaet": false,
     "symbol": "ULTRA",
     "t": 1797840107.0403235
+   },
+   {
+    "dauer": 2247.8341257572174,
+    "ersteller_verkauft": false,
+    "kaeufer": 576,
+    "mint": "BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump",
+    "name": "So-kun",
+    "sol": 84.45060136799985,
+    "spaet": false,
+    "symbol": "SO",
+    "t": 1797840413.3192468
+   },
+   {
+    "dauer": 24.631787538528442,
+    "ersteller_verkauft": false,
+    "kaeufer": 85,
+    "mint": "DKbjCxa6c7ewRVzapxFW2cdUtb67Ziwma3pSRgp9pump",
+    "name": "THORChain",
+    "sol": 85.00535918500007,
+    "spaet": false,
+    "symbol": "THOR",
+    "t": 1797840438.3546417
+   },
+   {
+    "mint": "GNMHNQ76giqu1QaTNWPiZzYJjq92MCXFzap99ozUpump",
+    "spaet": true,
+    "t": 1797840552.092729
    }
   ],
-  "uebersicht": 1797836909.8384807
+  "uebersicht": 1797840601.8465977
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
