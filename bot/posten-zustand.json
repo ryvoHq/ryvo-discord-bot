@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7701,
+ "laeufe": 7702,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1123,28 +1123,6 @@
    1797893868.063047
   ],
   "stunde": [
-   {
-    "dauer": 34.760451793670654,
-    "ersteller_verkauft": false,
-    "kaeufer": 194,
-    "mint": "4CVNR36VdB4SFB29s7rocFbEt9zYGvzYdAazMuQtpump",
-    "name": "Felt",
-    "sol": 85.99301388599983,
-    "spaet": false,
-    "symbol": "FELT",
-    "t": 1797891322.5010638
-   },
-   {
-    "dauer": 446.7014181613922,
-    "ersteller_verkauft": false,
-    "kaeufer": 337,
-    "mint": "3kPG1iyicruoVHJMBSXtA18oPsJABzgkBvrgToLupump",
-    "name": "Muse Network",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MN",
-    "t": 1797891517.0950668
-   },
    {
     "mint": "AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump",
     "spaet": true,
@@ -1404,6 +1382,17 @@
     "mint": "9ZdH8qY3CGUCQkSFB4WbceSvmW29GRydV9CNYLKNpump",
     "spaet": true,
     "t": 1797894662.5111923
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5T8FwxQHBDZemozC14219LWBSsbZdA1nCi49HYNepump",
+    "name": "Clanker",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLANKER",
+    "t": 1797894868.1923056
    }
   ],
   "uebersicht": 1797891768.3360224
