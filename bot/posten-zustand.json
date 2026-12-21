@@ -1096,26 +1096,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7530,
+ "laeufe": 7531,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797839701.4800513,
    1797840601.8465977,
-   1797842451.2341337
+   1797842451.2341337,
+   1797843351.992749
   ],
   "stunde": [
-   {
-    "dauer": 375.4208552837372,
-    "ersteller_verkauft": false,
-    "kaeufer": 490,
-    "mint": "Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump",
-    "name": "updog",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "updog",
-    "t": 1797839622.5745113
-   },
    {
     "dauer": 193.6176631450653,
     "ersteller_verkauft": true,
@@ -1261,6 +1250,28 @@
     "spaet": false,
     "symbol": "BOTZ",
     "t": 1797842954.808556
+   },
+   {
+    "dauer": 79.61322212219238,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "3Pxk3B4s1jB5pACdnFu4yTnsuruPgF1Bvg5CLeVKpump",
+    "name": "UNSUPERVISED",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "$FERAL",
+    "t": 1797843239.753544
+   },
+   {
+    "dauer": 1664.9532146453857,
+    "ersteller_verkauft": true,
+    "kaeufer": 421,
+    "mint": "8wa5BsHSFYR8rKG9UftBdUL2XxgNJzXPeoTHnVXPWmnE",
+    "name": "Huckleberry Intelligence",
+    "sol": 84.97123762199975,
+    "spaet": false,
+    "symbol": "HI",
+    "t": 1797843345.369056
    }
   ],
   "uebersicht": 1797840601.8465977
