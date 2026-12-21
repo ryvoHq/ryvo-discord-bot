@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-21",
  "ebenen_krypto": "2026-12-21",
- "ebenen_trad": "2026-12-20",
+ "ebenen_trad": "2026-12-21",
  "ezb_tag": "2026-12-18",
  "gesehen": [
   "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-at-rs-1-25-lakh-silver-gains-rs-2300/kg-as-traders-eye-us-inflation-data-this-week-key-levels-to-track/articleshow/136910904.cms",
@@ -1096,38 +1096,13 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7571,
+ "laeufe": 7572,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797854694.303151
+  ],
   "stunde": [
-   {
-    "dauer": 138.69884061813354,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "EgMLrYLJJZ5fzKuDDK8EKVDmbkEUPf8E4hkgBn2ipump",
-    "name": "Doomed Rocket",
-    "sol": 0.38184067499999974,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1797850882.4511228
-   },
-   {
-    "dauer": 121.12089776992798,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "HpMd6pXimu8ZrxpesKPke1C7TZ84HhVcdgoJYJmaqB9n",
-    "name": "Tricycle CAP",
-    "sol": 0.05772817300000018,
-    "spaet": false,
-    "symbol": "trcyclcp",
-    "t": 1797851042.019995
-   },
-   {
-    "mint": "8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump",
-    "spaet": true,
-    "t": 1797851048.708142
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1268,6 +1243,33 @@
     "spaet": false,
     "symbol": "AIPAD",
     "t": 1797854277.67507
+   },
+   {
+    "dauer": 1059.2808470726013,
+    "ersteller_verkauft": false,
+    "kaeufer": 285,
+    "mint": "5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump",
+    "name": "WoW Token",
+    "sol": 85.00535990500002,
+    "spaet": false,
+    "symbol": "WoW",
+    "t": 1797854452.2590997
+   },
+   {
+    "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z",
+    "spaet": true,
+    "t": 1797854457.9450402
+   },
+   {
+    "dauer": 139.86705231666565,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "FVkvnvRRbodVPnPjHmHZFLhCXFJyvrrx6BUSgPKTpump",
+    "name": "Mike Dyson",
+    "sol": 1.4433076610000013,
+    "spaet": false,
+    "symbol": "Myson",
+    "t": 1797854565.769884
    }
   ],
   "uebersicht": 1797852219.5534978
