@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7630,
+ "laeufe": 7631,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1114,17 +1114,6 @@
    1797870923.4595158
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CUAVRPhMQNS8GZtYFXnp4nw2neuSaSPtnGhDbQHfpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1797867439.6892064
-   },
    {
     "dauer": 281.1641652584076,
     "ersteller_verkauft": true,
@@ -1365,6 +1354,39 @@
     "spaet": false,
     "symbol": "Dream",
     "t": 1797870861.9373107
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "jTe19zSKEaAKkLVp3XTPVCnVksMyLk3Nnu4t1KSpump",
+    "name": "DOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797870963.8754728
+   },
+   {
+    "dauer": 33.55216932296753,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "DUaYp5XnfScZopGFe682NyMR4abPdCtkeecofd6gupg8",
+    "name": "Wobrus Wyvern",
+    "sol": 0.14000081899999986,
+    "spaet": false,
+    "symbol": "WBRSWY",
+    "t": 1797871013.5854566
+   },
+   {
+    "dauer": 214.60835790634155,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "2TdjF88bWjVR2ouoGkAUxRcY7eZR6p2rgwLS1YNqpump",
+    "name": "HAPPY-2027-$",
+    "sol": 0.27120545600000023,
+    "spaet": false,
+    "symbol": "HAPPY2027",
+    "t": 1797871093.1842368
    }
   ],
   "uebersicht": 1797870923.4595158
