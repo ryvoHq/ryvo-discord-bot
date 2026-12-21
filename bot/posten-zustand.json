@@ -1106,43 +1106,15 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7684,
+ "laeufe": 7685,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797886873.6728456,
    1797888418.8926,
    1797889918.871227,
    1797890219.1336327
   ],
   "stunde": [
-   {
-    "dauer": 100.2899432182312,
-    "ersteller_verkauft": true,
-    "kaeufer": 128,
-    "mint": "4RLMtkHrJvRmmZpocfvYnjbJu2FmaByqJNBd6esApump",
-    "name": "Loom",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Loom",
-    "t": 1797886706.404441
-   },
-   {
-    "dauer": 129.53239250183105,
-    "ersteller_verkauft": true,
-    "kaeufer": 72,
-    "mint": "3DMo72cjbzUe1vw3kxEb7KU2DQU3EnyUdbbiefXRs9JT",
-    "name": "치즈호랑이",
-    "sol": 85.99301356700003,
-    "spaet": false,
-    "symbol": "Cheese",
-    "t": 1797886731.9256976
-   },
-   {
-    "mint": "AHuphXsbLaki3h19uTq2rNQVagVRRAnNACWNHkWpTJUE",
-    "spaet": true,
-    "t": 1797886886.6111681
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1420,6 +1392,22 @@
     "spaet": false,
     "symbol": "Felt",
     "t": 1797890028.4878259
+   },
+   {
+    "dauer": 107.25731372833252,
+    "ersteller_verkauft": false,
+    "kaeufer": 272,
+    "mint": "FCzY6mAoxPcyXh5e92KBDVRoBzWoQGvoxpWj3tTgpump",
+    "name": "Nanosat",
+    "sol": 85.00535968899983,
+    "spaet": false,
+    "symbol": "NANOSAT",
+    "t": 1797890226.9691143
+   },
+   {
+    "mint": "7mY7bqjfE2RmPuNvqbpgSjft7h8ZjpoUry4y138fpump",
+    "spaet": true,
+    "t": 1797890465.0452795
    }
   ],
   "uebersicht": 1797887773.8975713
@@ -1484,7 +1472,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-20",
+ "swing_tag": "2026-12-21",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-21"
