@@ -1081,7 +1081,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7460,
+ "laeufe": 7461,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1091,28 +1091,6 @@
    1797823230.66643
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "T9UMzDijiXQPXWQve3A6VskU2dUWiobSn5ToHFKpump",
-    "name": "Pepe's Christmas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1797820201.4670413
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dh7CL1Uqorm4bpdJJ5NfzqjczgTCNR85CcGLWCtpump",
-    "name": "USQR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797820228.5455391
-   },
    {
     "dauer": 536.3567011356354,
     "ersteller_verkauft": true,
@@ -1366,6 +1344,28 @@
     "mint": "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump",
     "spaet": true,
     "t": 1797823494.5916846
+   },
+   {
+    "dauer": 139.1362795829773,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "7JGiXUxjBeXCSTPqfH9yXoYCSBEo2oZiB8Yv64qsLxBn",
+    "name": "seltt",
+    "sol": 1.2754041930000017,
+    "spaet": false,
+    "symbol": "seltt",
+    "t": 1797823602.50443
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9d3LpeJxs5rPkCYN1PoMPtCcpyKqvahd6ZmXETpFpump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1797823741.2739809
    }
   ],
   "uebersicht": 1797821383.23248
