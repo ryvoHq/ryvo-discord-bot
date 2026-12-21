@@ -1081,46 +1081,14 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7448,
+ "laeufe": 7449,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797817735.9294214
+   1797817735.9294214,
+   1797820482.787434
   ],
   "stunde": [
-   {
-    "dauer": 184.54657888412476,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "9B7g2c6ezJDcYTb26N9hQYwjCDJJGzfTzmWrsB3srZM4",
-    "name": "BEACONEX",
-    "sol": 0.07245569699999976,
-    "spaet": false,
-    "symbol": "BE39",
-    "t": 1797816601.3062258
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "S2yShFuyvbV3KVKkFkFfgSJkvg2rSKTVbGuRRaopump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1797816770.6454444
-   },
-   {
-    "dauer": 42.86032485961914,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "CJ3KzrCuqdTemAfa6K38FQ2sAXEKT2t9AyaHJYWppump",
-    "name": "QR Language Model",
-    "sol": 85.00535922699999,
-    "spaet": false,
-    "symbol": "QLM",
-    "t": 1797816836.04549
-   },
    {
     "dauer": 124.22828030586243,
     "ersteller_verkauft": true,
@@ -1378,6 +1346,50 @@
     "mint": "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump",
     "spaet": true,
     "t": 1797819854.8827548
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "T9UMzDijiXQPXWQve3A6VskU2dUWiobSn5ToHFKpump",
+    "name": "Pepe's Christmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PEPEMAS",
+    "t": 1797820201.4670413
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dh7CL1Uqorm4bpdJJ5NfzqjczgTCNR85CcGLWCtpump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797820228.5455391
+   },
+   {
+    "dauer": 536.3567011356354,
+    "ersteller_verkauft": true,
+    "kaeufer": 419,
+    "mint": "5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump",
+    "name": "Make Memes Great Again",
+    "sol": 82.05605966699984,
+    "spaet": false,
+    "symbol": "MMGA",
+    "t": 1797820266.7721143
+   },
+   {
+    "dauer": 369.8470368385315,
+    "ersteller_verkauft": false,
+    "kaeufer": 160,
+    "mint": "5Mb8t1ATqvBoysg6uUUeruAfXDAswQ3Vdt7CB5sopump",
+    "name": "A Horse Everyday",
+    "sol": 84.68407192500003,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1797820390.5962355
    }
   ],
   "uebersicht": 1797817735.9294214
