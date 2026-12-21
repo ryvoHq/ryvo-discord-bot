@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7625,
+ "laeufe": 7626,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1114,17 +1114,6 @@
    1797868135.0699708
   ],
   "stunde": [
-   {
-    "dauer": 538.542177438736,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "Ay3njjioyQNbJXMeyYySXqr9CFREv4LTCYd5S6swpump",
-    "name": "Ethereum Classic",
-    "sol": 0.1328212379999999,
-    "spaet": false,
-    "symbol": "ETHCC",
-    "t": 1797865952.2856658
-   },
    {
     "mint": "DrsVv6ha7SHbh5cU9dN41CF2YX9FwBtkzZomGkm6yGwW",
     "spaet": true,
@@ -1306,6 +1295,44 @@
     "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump",
     "spaet": true,
     "t": 1797869274.70977
+   },
+   {
+    "dauer": 520.5941245555878,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "9GhQEczNYo9Fy2ZSboVon8siLve6uiS11qVzJmMdpump",
+    "name": "La Misery",
+    "sol": 0.12915487800000014,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1797869457.728016
+   },
+   {
+    "mint": "B4xA3goqzrVoqPXoKsEQLimqpCfgdct9aS7J7hgbpump",
+    "spaet": true,
+    "t": 1797869463.2689674
+   },
+   {
+    "dauer": 250.60759282112122,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "HQvnTDtGJzke4pGvTEs6VHi6HPTd8LDrdSkSJHV5pump",
+    "name": "Lady Duck",
+    "sol": 0.17022242900000006,
+    "spaet": false,
+    "symbol": "LADUCK",
+    "t": 1797869557.6428158
+   },
+   {
+    "dauer": 101.46733236312866,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "8NsHaGy7mf8PkSntR41Ybu3YsYQHuQZ6Nh3aHTL7JdPy",
+    "name": "Hatium",
+    "sol": 0.04024279299999992,
+    "spaet": false,
+    "symbol": "Hatium",
+    "t": 1797869675.5895665
    }
   ],
   "uebersicht": 1797867235.0178137
