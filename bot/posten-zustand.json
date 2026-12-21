@@ -1106,7 +1106,7 @@
  "lab_scan": "2026-12-21",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7666,
+ "laeufe": 7667,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1115,17 +1115,6 @@
    1797884685.1650481
   ],
   "stunde": [
-   {
-    "dauer": 418.47841572761536,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "3iuFE6NCVB6giMYdxzdMS12eteVP2DUardh2Bv84pump",
-    "name": "The Toad Cat",
-    "sol": 0.1684760889999941,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1797881509.243566
-   },
    {
     "mint": "ENfhE81ANRYJiSQmpy3Uk9wiN3aHsVWsAW9Ypg2dpump",
     "spaet": true,
@@ -1381,6 +1370,33 @@
     "spaet": false,
     "symbol": "CATEMAS",
     "t": 1797885049.3154466
+   },
+   {
+    "mint": "F6YQ512hkhWAnzeBGoR2G3UTaN1VaEN7UiEVTZj6pump",
+    "spaet": true,
+    "t": 1797885229.8118625
+   },
+   {
+    "dauer": 220.0393669605255,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7NbN7qa4g7TnnyWTSCu8jj1BMrUSBgJK5733sdLvpump",
+    "name": "Normies",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NORMIES",
+    "t": 1797885289.147371
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump",
+    "name": "Bitcoin Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTCC",
+    "t": 1797885319.7275271
    }
   ],
   "uebersicht": 1797884085.756165
