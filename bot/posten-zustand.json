@@ -1124,24 +1124,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7854,
+ "laeufe": 7855,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797935460.8325846
   ],
   "stunde": [
-   {
-    "dauer": 135.3764135837555,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "Cu5AJfzcajNb3hFUmdAZsSGmxzNLsPJ2M6YgbHxbpump",
-    "name": "You guys are getting paid?",
-    "sol": 0.29196854899999997,
-    "spaet": false,
-    "symbol": "GETPAID",
-    "t": 1797934017.6518562
-   },
    {
     "mint": "GmYCyCnGCyW1cPewt7UPdqsV9ByxcgA49JXYxCEFpump",
     "spaet": true,
@@ -1243,9 +1232,25 @@
     "mint": "AHinfaoYR7nqnFRHWBkU9Byzu557kmLvMg3JdguApump",
     "spaet": true,
     "t": 1797936744.069148
+   },
+   {
+    "dauer": 87.36509156227112,
+    "ersteller_verkauft": true,
+    "kaeufer": 48,
+    "mint": "H85FQvk68xshHSJkgupw41kp3Gy85pykFepV8owGec5w",
+    "name": "X Payments",
+    "sol": 85.00535915600001,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797937388.34349
+   },
+   {
+    "mint": "68HRmFCRLcAWe8J1MVri2xE7cFRKZb5rLGSrttS7pump",
+    "spaet": true,
+    "t": 1797937524.403634
    }
   ],
-  "uebersicht": 1797933308.280055
+  "uebersicht": 1797937634.432916
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
