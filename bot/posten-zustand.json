@@ -1124,31 +1124,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7869,
+ "laeufe": 7870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797938234.4672759,
    1797939734.5148396,
    1797940986.9351006
   ],
   "stunde": [
-   {
-    "dauer": 206.90719389915466,
-    "ersteller_verkauft": false,
-    "kaeufer": 421,
-    "mint": "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump",
-    "name": "Bunkercoin",
-    "sol": 85.00536018799997,
-    "spaet": false,
-    "symbol": "BUNK",
-    "t": 1797937991.1279655
-   },
-   {
-    "mint": "DxZTdokTR6yHaC55B4RXkAFFSuuGTW6Xtfr9roM7pump",
-    "spaet": true,
-    "t": 1797938027.304857
-   },
    {
     "dauer": 16.78887677192688,
     "ersteller_verkauft": false,
@@ -1284,6 +1267,17 @@
     "spaet": false,
     "symbol": "PSA",
     "t": 1797941248.651851
+   },
+   {
+    "dauer": 0.0003345012664794922,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "FRmwTQUpFpT4Ltm2Vvjh1S2TLHwx3YcjkXRTeBoggAxp",
+    "name": "GoPro Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GCAT",
+    "t": 1797941865.7091172
    }
   ],
   "uebersicht": 1797941283.7438838
