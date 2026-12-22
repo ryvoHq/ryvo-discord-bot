@@ -1118,42 +1118,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7781,
+ "laeufe": 7782,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797913791.3384752,
    1797914991.1686466,
    1797916539.2377744
   ],
   "stunde": [
-   {
-    "dauer": 660.5949161052704,
-    "ersteller_verkauft": false,
-    "kaeufer": 660,
-    "mint": "mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump",
-    "name": "fuck you higher",
-    "sol": 83.23982105900014,
-    "spaet": false,
-    "symbol": "fyh",
-    "t": 1797913565.6377263
-   },
-   {
-    "mint": "GxVDW5ghtET2Yhik7bR7ggfuEVMMwYgd8DVzZQT2pump",
-    "spaet": true,
-    "t": 1797913653.7217784
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9V6eCSk8SY51aAkNMfkbPD7sYfhuAChjJ7LW5qJPpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797913760.678329
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1321,6 +1293,17 @@
     "spaet": false,
     "symbol": "Anthropic",
     "t": 1797916807.238452
+   },
+   {
+    "dauer": 24.084694147109985,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "Fk9kYPzLdM55QUgWdj7SV3tN8bwu2mF7V3FiijvVSb59",
+    "name": "Jump LADDER",
+    "sol": 0.518616297,
+    "spaet": false,
+    "symbol": "Jum",
+    "t": 1797917352.950993
    }
   ],
   "uebersicht": 1797914691.5683515
