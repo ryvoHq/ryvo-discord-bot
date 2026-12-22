@@ -1118,35 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7844,
+ "laeufe": 7845,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797933308.280055
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8aKo64i3AVjSYNQBHAxYX3dXCDpZt1gzKgU98RQYpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797930967.8022835
-   },
-   {
-    "dauer": 124.67834043502808,
-    "ersteller_verkauft": true,
-    "kaeufer": 37,
-    "mint": "DzUX3PDhourkWsJP7dKVXDqdv3qyoSVx8PKRqhrnpump",
-    "name": "Saddle",
-    "sol": 0.22153724200000038,
-    "spaet": false,
-    "symbol": "SADDLE",
-    "t": 1797931033.4770844
-   },
    {
     "mint": "DRbuaZmPzqH5f9CQqbg6j4dhKRA4b4FZ8te2DywM9PK4",
     "spaet": true,
@@ -1241,6 +1219,22 @@
     "spaet": false,
     "symbol": "FIGHT",
     "t": 1797934488.404786
+   },
+   {
+    "mint": "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump",
+    "spaet": true,
+    "t": 1797934625.0472355
+   },
+   {
+    "dauer": 531.3774740695953,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "4aQh44TVETqcLKkewPzqfF8ndr1ZoTA3Le4XshUbpump",
+    "name": "Lollipop Gang",
+    "sol": 0.15578067600000006,
+    "spaet": false,
+    "symbol": "$Lolg!",
+    "t": 1797934681.3998725
    }
   ],
   "uebersicht": 1797933308.280055
