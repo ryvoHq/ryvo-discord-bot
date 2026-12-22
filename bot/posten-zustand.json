@@ -1131,37 +1131,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7959,
+ "laeufe": 7960,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797964421.1367722,
    1797964720.2009726,
    1797965020.9003956
   ],
   "stunde": [
-   {
-    "dauer": 49.53097605705261,
-    "ersteller_verkauft": false,
-    "kaeufer": 51,
-    "mint": "ARzu6h3VjFGHTPMty3PttJoFCqUZDSw6QMFpBcb9LSyn",
-    "name": "Anthropic AI",
-    "sol": 84.93735918,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1797964249.398059
-   },
-   {
-    "dauer": 1648.6816952228546,
-    "ersteller_verkauft": false,
-    "kaeufer": 798,
-    "mint": "BtRVahvdLYJsTGAVUo7RS2VKeka3GQAaeQqE5kPrpump",
-    "name": "Murley",
-    "sol": 98.00107874999924,
-    "spaet": false,
-    "symbol": "Murley",
-    "t": 1797964287.3584223
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1442,9 +1419,19 @@
     "spaet": false,
     "symbol": "REENTRY",
     "t": 1797967747.8406148
+   },
+   {
+    "mint": "B1GSiMUTyQkgismYfjb3KgZs47gHDZjeZe1FKpwspump",
+    "spaet": true,
+    "t": 1797967812.7856848
+   },
+   {
+    "mint": "CRUtJBG3Vx2RHUNGLUJGzNWxYYwwuuSr5S3xjKAwpump",
+    "spaet": true,
+    "t": 1797967861.9878001
    }
   ],
-  "uebersicht": 1797964421.1367722
+  "uebersicht": 1797968106.2505434
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
