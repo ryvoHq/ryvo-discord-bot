@@ -1124,53 +1124,16 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7910,
+ "laeufe": 7911,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797950196.004669,
    1797951396.1082008,
-   1797951696.8444397
+   1797951696.8444397,
+   1797953267.9591742
   ],
   "stunde": [
-   {
-    "dauer": 30.10304069519043,
-    "ersteller_verkauft": false,
-    "kaeufer": 51,
-    "mint": "pXUCsx92iEv4QA81KTRqwR8faqaQNd3zvqX56t4pump",
-    "name": "STRATO",
-    "sol": 85.005359129,
-    "spaet": false,
-    "symbol": "STRATO",
-    "t": 1797949394.4715183
-   },
-   {
-    "mint": "DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump",
-    "spaet": true,
-    "t": 1797949454.7738223
-   },
-   {
-    "dauer": 173.84237337112427,
-    "ersteller_verkauft": true,
-    "kaeufer": 572,
-    "mint": "CDgjGWMZXpoCgNr2DF6Et3RdfqkoRD3eT3J2YZMbpump",
-    "name": "CHIZL",
-    "sol": 85.00536082599962,
-    "spaet": false,
-    "symbol": "CHIZL",
-    "t": 1797949568.7371023
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797949642.1581259
-   },
    {
     "mint": "8a8at13X1UDAnaZxaqd2eFFJapyuN6CtH4qqEW3cpump",
     "spaet": true,
@@ -1355,9 +1318,47 @@
     "mint": "2FnP23F5EQsHFMAZMNp5xK7CMnqT1yF471knA42LZDVc",
     "spaet": true,
     "t": 1797952597.9287834
+   },
+   {
+    "dauer": 61.14848351478577,
+    "ersteller_verkauft": false,
+    "kaeufer": 455,
+    "mint": "3MNBmS7AoQRddFGKGbLf61UNK726Cf2H6BAS5n7Apump",
+    "name": "MrBeast Coin",
+    "sol": 75.74117583599978,
+    "spaet": false,
+    "symbol": "MRBEAST",
+    "t": 1797953019.6799192
+   },
+   {
+    "dauer": 186.14469647407532,
+    "ersteller_verkauft": true,
+    "kaeufer": 437,
+    "mint": "3qTQont8ta3dZdLSGSx1RPYGhiwqLyk4eDDc6F5fpump",
+    "name": "Apu Meme Template",
+    "sol": 84.71319407800001,
+    "spaet": false,
+    "symbol": "AMT",
+    "t": 1797953160.6320863
+   },
+   {
+    "dauer": 318.77005410194397,
+    "ersteller_verkauft": true,
+    "kaeufer": 392,
+    "mint": "Ct42iqioHxfWhKptLo2vNNKLpfUUK1bKD613HmkZpump",
+    "name": "buy now, pay later",
+    "sol": 75.24892869800003,
+    "spaet": false,
+    "symbol": "BNPL",
+    "t": 1797953244.6221387
+   },
+   {
+    "mint": "AYtS63F9KD6Va2m5upWjjzriyNzZfgkdZMQH7XoZpump",
+    "spaet": true,
+    "t": 1797953256.4793663
    }
   ],
-  "uebersicht": 1797948614.074641
+  "uebersicht": 1797953267.9591742
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
