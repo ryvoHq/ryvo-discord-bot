@@ -1131,35 +1131,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7985,
+ "laeufe": 7986,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797974517.2586112
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4G2ypaSzt9AJezYDfWqCgSkRfwLFaDYuVMYXQZ47uHiT",
-    "name": "Zasty",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Zasty",
-    "t": 1797971324.7039196
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2Cefeh5b3MmvbiTWSsdNEdPXvwaW9TNv2MpCZJ1wpump",
-    "name": "Pingo Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PINGO",
-    "t": 1797971454.6332154
-   },
    {
     "mint": "DDqLWsGovrcfMaVaWKCAS83s29i3vkvyZCb1Rv6Rpump",
     "spaet": true,
@@ -1700,6 +1678,49 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1797974718.299963
+   },
+   {
+    "mint": "Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W",
+    "spaet": true,
+    "t": 1797974908.7418716
+   },
+   {
+    "mint": "DcvpucfYPWewox58BKJ1xH5syVA58DfKd6Pq85Qjpump",
+    "spaet": true,
+    "t": 1797974956.6907873
+   },
+   {
+    "dauer": 67.72921633720398,
+    "ersteller_verkauft": true,
+    "kaeufer": 632,
+    "mint": "374JBsRTJNZnwGcvyCwZQx1X1jAWrmaeavUkzYNTpump",
+    "name": "Sophisticated cat",
+    "sol": 85.005360104,
+    "spaet": false,
+    "symbol": "scat",
+    "t": 1797975089.9032006
+   },
+   {
+    "dauer": 4.113372802734375,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "LPpWrxa5WosNXoe7sbNTyijABgf7zZSMPacf7E4pump",
+    "name": "Classic Stablecoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Worthless",
+    "t": 1797975101.012871
+   },
+   {
+    "dauer": 17.175334453582764,
+    "ersteller_verkauft": false,
+    "kaeufer": 89,
+    "mint": "UucJnrKTAZu9gVbLsowcAk8a9XzwSa4WkJcf7LMpump",
+    "name": "Shoe Tape Wall",
+    "sol": 85.0053593159999,
+    "spaet": false,
+    "symbol": "STW",
+    "t": 1797975111.4551222
    }
   ],
   "uebersicht": 1797972717.566568
