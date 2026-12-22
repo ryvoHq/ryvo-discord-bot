@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7790,
+ "laeufe": 7791,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1127,11 +1127,6 @@
    1797919585.8758714
   ],
   "stunde": [
-   {
-    "mint": "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump",
-    "spaet": true,
-    "t": 1797916042.6299791
-   },
    {
     "dauer": 266.72549843788147,
     "ersteller_verkauft": false,
@@ -1292,6 +1287,28 @@
     "spaet": false,
     "symbol": "EARTH",
     "t": 1797919441.412674
+   },
+   {
+    "dauer": 304.4887101650238,
+    "ersteller_verkauft": false,
+    "kaeufer": 236,
+    "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+    "name": "RYOSHI ",
+    "sol": 85.00535969700006,
+    "spaet": false,
+    "symbol": "RYOSHI ",
+    "t": 1797919789.6498597
+   },
+   {
+    "dauer": 73.5277214050293,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "EF8o4W59a8xGPTPpy5NymPBK7P4vAT3DCnVDVce9MLfp",
+    "name": "Christmas Asset",
+    "sol": 85.00535916499997,
+    "spaet": false,
+    "symbol": "CA",
+    "t": 1797919832.9506512
    }
   ],
   "uebersicht": 1797918340.367871
