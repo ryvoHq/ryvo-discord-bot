@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7980,
+ "laeufe": 7981,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1139,22 +1139,6 @@
    1797971167.5801435
   ],
   "stunde": [
-   {
-    "mint": "2c8wT5f6vqWErrgitkJFyTwS6r1pgn56WjGkuw22pump",
-    "spaet": true,
-    "t": 1797970114.4207504
-   },
-   {
-    "dauer": 82.33911275863647,
-    "ersteller_verkauft": true,
-    "kaeufer": 407,
-    "mint": "4BVdYyQ6k1iAwMaadBRPU6WXWcKWmXjMFhg6oiT1pump",
-    "name": "Bruce",
-    "sol": 72.52582792100007,
-    "spaet": false,
-    "symbol": "Bruce",
-    "t": 1797970183.6786978
-   },
    {
     "mint": "58xGaoYKJcDCgkygsn6k7M8gdnBKKHnhLoqJjyYiJjhV",
     "spaet": true,
@@ -1606,6 +1590,28 @@
     "mint": "GtkbhEZYsPkvor2B1i1NeesMGTAV5uWNVG7yEtfdpump",
     "spaet": true,
     "t": 1797973617.4377735
+   },
+   {
+    "dauer": 514.0990362167358,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7CnTgZgUyjS2ecRrMwNUf6S7yqEEXtsnq3aCxiE1pump",
+    "name": "Anonymous Ant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ANONYMOUSANT",
+    "t": 1797973675.8755877
+   },
+   {
+    "dauer": 1370.0880889892578,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "CvsEBmZPETCEwvnNGqVrE6ufYC2DxbvGU2nFtvqtpump",
+    "name": "Dog Think",
+    "sol": -0.28532068700000063,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1797973853.8470485
    }
   ],
   "uebersicht": 1797972717.566568
