@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7887,
+ "laeufe": 7888,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,43 +1132,6 @@
    1797944629.1133323
   ],
   "stunde": [
-   {
-    "mint": "EtPoLHbkmoFEXv967c2jCc5cccR7aYdJCoqH3dPWc6gQ",
-    "spaet": true,
-    "t": 1797943089.578674
-   },
-   {
-    "dauer": 7.867142915725708,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "9NB6wygLh2kYJEzwSJjp921QyT9ceBQBujaLTAcspump",
-    "name": "DeepSeek",
-    "sol": 84.51153198100002,
-    "spaet": false,
-    "symbol": "DeepSeek",
-    "t": 1797943148.0260541
-   },
-   {
-    "mint": "67R74rhHyEgCwU28rg6zTUnHTNcLEDDhZbVUUZXpump",
-    "spaet": true,
-    "t": 1797943180.852156
-   },
-   {
-    "mint": "6MBuFtpToNN4fyvjWjj2YLUAC9W7FUYWWDDw8yXMpump",
-    "spaet": true,
-    "t": 1797943180.852156
-   },
-   {
-    "dauer": 175.677072763443,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "34za2P4XM96C9kxh1Sd67FsT7eyjwgUYdDeMoV8Dpump",
-    "name": "VENOM",
-    "sol": 1.4173569240000004,
-    "spaet": false,
-    "symbol": "VENOM",
-    "t": 1797943187.558354
-   },
    {
     "mint": "5RG1QUmkJmMu4mMzs8PAqfGcFbn96ZMnVKY4SByMpump",
     "spaet": true,
@@ -1386,6 +1349,17 @@
     "spaet": false,
     "symbol": "Gigachad",
     "t": 1797946453.9645853
+   },
+   {
+    "dauer": 132.72935819625854,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "4vjkBWz3gcJZevYg8ykvEhTXfz2EPVXngDKkjg4Epump",
+    "name": "beer",
+    "sol": 0.4714309780000002,
+    "spaet": false,
+    "symbol": "beer",
+    "t": 1797946760.43363
    }
   ],
   "uebersicht": 1797944927.7211175
