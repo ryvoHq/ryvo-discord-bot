@@ -1118,22 +1118,11 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7813,
+ "laeufe": 7814,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8woShHSMmsoCJDB4BmkRU1Uyrgk6Boy3tBnLmg2Kpump",
-    "name": "CashmereLabs",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CSM",
-    "t": 1797922393.6185844
-   },
    {
     "mint": "3YTNZaLu8Tdtu3m7dsDJf5PSzCVetRVabReynz3usdok",
     "spaet": true,
@@ -1313,6 +1302,22 @@
     "mint": "B8vacAQd9ciC9pq6YDiRmo8Yqtnk3bdR4EmS7o9Qpump",
     "spaet": true,
     "t": 1797925801.600204
+   },
+   {
+    "mint": "77fwaGXLC6U2kZcZZgSk8tVozakzUfpomzntic9Mpump",
+    "spaet": true,
+    "t": 1797926068.9923382
+   },
+   {
+    "dauer": 189.71922612190247,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "3N4PWtjKL2dafYTtwnWReCQgA38NFrVwPfGuaaSppump",
+    "name": "VENOM",
+    "sol": 0.9812657309999994,
+    "spaet": false,
+    "symbol": "VENOM",
+    "t": 1797926243.345171
    }
   ],
   "uebersicht": 1797925981.9660628
