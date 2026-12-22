@@ -1131,29 +1131,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7997,
+ "laeufe": 7998,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797977267.5192132
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8mwuP6C23xcgYzW4XXaMwSq6hAdRN4xxYMiGcMgWpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797974718.299963
-   },
-   {
-    "mint": "Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W",
-    "spaet": true,
-    "t": 1797974908.7418716
-   },
    {
     "mint": "DcvpucfYPWewox58BKJ1xH5syVA58DfKd6Pq85Qjpump",
     "spaet": true,
@@ -1544,6 +1528,22 @@
     "spaet": false,
     "symbol": "ZEBU",
     "t": 1797978092.3495579
+   },
+   {
+    "mint": "GbsUxTLEXsQSHjvQjEwjorcr2SPkCqKqc9zk1zbcpump",
+    "spaet": true,
+    "t": 1797978468.9884355
+   },
+   {
+    "dauer": 58.65439987182617,
+    "ersteller_verkauft": true,
+    "kaeufer": 209,
+    "mint": "Cs4coPZEsBpPenVPo5QiWtmPjD8RqNvx8RqFFCQnpump",
+    "name": "ZOLANA",
+    "sol": 85.00535948099994,
+    "spaet": false,
+    "symbol": "ZOL",
+    "t": 1797978482.997211
    }
   ],
   "uebersicht": 1797976368.2868657
