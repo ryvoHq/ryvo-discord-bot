@@ -1134,42 +1134,16 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8013,
+ "laeufe": 8014,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797980323.7586043,
    1797981273.122015,
-   1797982173.2104666
+   1797982173.2104666,
+   1797983074.4435508
   ],
   "stunde": [
-   {
-    "mint": "DMEbiqZmHLdoESuLtFfa9E914Rg7RVKcBkBmMTfNpump",
-    "spaet": true,
-    "t": 1797979192.70139
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A8FjgfwKrcHpQ35WG3BstKYSrFSwoVNubnyFVmMKpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1797979283.8721282
-   },
-   {
-    "dauer": 135.32764983177185,
-    "ersteller_verkauft": true,
-    "kaeufer": 400,
-    "mint": "58AdwUfExvwTJPEHLr1YnhcQq9SSNSHhhjk6xpBSpump",
-    "name": "NEVER QUIT EVER",
-    "sol": 76.36881735100003,
-    "spaet": false,
-    "symbol": "NEVER",
-    "t": 1797979312.4413106
-   },
    {
     "dauer": 9.149949550628662,
     "ersteller_verkauft": false,
@@ -1502,6 +1476,55 @@
     "spaet": false,
     "symbol": "OLS",
     "t": 1797982675.630476
+   },
+   {
+    "dauer": 1091.678073644638,
+    "ersteller_verkauft": false,
+    "kaeufer": 500,
+    "mint": "wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump",
+    "name": "disastra",
+    "sol": 97.31367187499988,
+    "spaet": false,
+    "symbol": "disastra",
+    "t": 1797982791.2245884
+   },
+   {
+    "mint": "31w43VauYfrp8dsDWyd3UPqwj6p1Tob4z9fQiF8XvQYM",
+    "spaet": true,
+    "t": 1797982814.7766871
+   },
+   {
+    "dauer": 255.6184902191162,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "dPhLjTN6eT4Sjw8Hk3iudjS6CrYRibysgkVPcpGYFC5",
+    "name": "Selok Gnome",
+    "sol": 0.3844147520000004,
+    "spaet": false,
+    "symbol": "SELOK",
+    "t": 1797982835.1909518
+   },
+   {
+    "dauer": 122.69714593887329,
+    "ersteller_verkauft": true,
+    "kaeufer": 392,
+    "mint": "DUuhnXwFZaXJ5FtafvUeUUSbZUg8Pcy2QPpQeiBJpump",
+    "name": "Crypto Final Boss",
+    "sol": 81.71015823499994,
+    "spaet": false,
+    "symbol": "BOSS",
+    "t": 1797982855.4502096
+   },
+   {
+    "dauer": 45.113808393478394,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "42hey7MNUYHS6sbGECUvjK8qUiCTU8FkLUxS1SkLpump",
+    "name": "XMAS SOLANA ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XMASOL V2",
+    "t": 1797982940.002855
    }
   ],
   "uebersicht": 1797980023.8282607
