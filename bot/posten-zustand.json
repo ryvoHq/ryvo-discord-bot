@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7762,
+ "laeufe": 7763,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1126,48 +1126,6 @@
    1797911035.882966
   ],
   "stunde": [
-   {
-    "mint": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump",
-    "spaet": true,
-    "t": 1797908423.8663998
-   },
-   {
-    "dauer": 180.9818150997162,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "53ZqtDpXJyUsRdnFj8PPpfiUJ796BAaaoCwZ6Vo7LPZH",
-    "name": "Official Team",
-    "sol": 85.005359142,
-    "spaet": false,
-    "symbol": "X",
-    "t": 1797908512.480777
-   },
-   {
-    "mint": "CK87evu8PCM6VmKwJxEtedDqCvXFyrKFvMQCRG6K79JL",
-    "spaet": true,
-    "t": 1797908526.308873
-   },
-   {
-    "mint": "CK87evu8PCM6VmKwJxEtedDqCvXFyrKFvMQCRG6K79JL",
-    "spaet": true,
-    "t": 1797908541.0945733
-   },
-   {
-    "mint": "CK87evu8PCM6VmKwJxEtedDqCvXFyrKFvMQCRG6K79JL",
-    "spaet": true,
-    "t": 1797908542.532744
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
-    "name": "All Day Ass",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ADA",
-    "t": 1797908595.4763823
-   },
    {
     "mint": "JfdsSF5rfyjLB1ikGAFbJb7oh6Ny4mPmTPLrXqzpump",
     "spaet": true,
@@ -1400,6 +1358,33 @@
     "spaet": false,
     "symbol": "🚀",
     "t": 1797911857.9851904
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7LsdmHaDukkQzYT9GrzGS2RmJEVdNGRqgErbCFVDpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797912008.886446
+   },
+   {
+    "mint": "DfVjbVzYerro8yt3GbYqt1V85QpYPL1zcwonS1eypump",
+    "spaet": true,
+    "t": 1797912222.3169117
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "uze6WXWtSJsZeE19AcNkeG9tXi83JNctEecAwSxpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1797912227.1187599
    }
   ],
   "uebersicht": 1797911035.882966
@@ -1431,12 +1416,12 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797843600000,
-   "zeit": 1797847338.3195326
+   "t": 1797908400000,
+   "zeit": 1797912234.575136
   },
   "fvg:ETH": {
-   "t": 1797843600000,
-   "zeit": 1797847338.3195326
+   "t": 1797908400000,
+   "zeit": 1797912234.575136
   },
   "fvg:SOL": {
    "t": 1797890400000,
