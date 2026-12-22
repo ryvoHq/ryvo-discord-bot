@@ -1118,70 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7771,
+ "laeufe": 7772,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797911035.882966,
-   1797911035.882966,
    1797913791.3384752
   ],
   "stunde": [
-   {
-    "dauer": 983.4443700313568,
-    "ersteller_verkauft": true,
-    "kaeufer": 547,
-    "mint": "5xx2XugGQeiyaQb52yuP7Z22SdEXte9hAVxEAVT2pump",
-    "name": "Mimic",
-    "sol": 78.63464253400001,
-    "spaet": false,
-    "symbol": "MIMIC",
-    "t": 1797910795.7528245
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ADXEwLGH6P84hZ7xV4D1pwyvPVkkr4PHL3iRHX1zpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1797910902.3571165
-   },
-   {
-    "dauer": 66.24700665473938,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "Av5NPn5ZBAZxRrWhL5qVCFxWsoJPoHwRgjKEJcHwBrfy",
-    "name": "FRFROO",
-    "sol": 1.2349451969999996,
-    "spaet": false,
-    "symbol": "FRFROO",
-    "t": 1797910928.8666637
-   },
-   {
-    "dauer": 567.7737503051758,
-    "ersteller_verkauft": false,
-    "kaeufer": 193,
-    "mint": "5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump",
-    "name": "ligma",
-    "sol": 85.00535998500001,
-    "spaet": false,
-    "symbol": "Ligma",
-    "t": 1797910954.0385902
-   },
-   {
-    "dauer": 190.16427755355835,
-    "ersteller_verkauft": false,
-    "kaeufer": 374,
-    "mint": "4kmCA2yL9nq3CrGN3kouTZV25ewP97MRiuJXMuowpump",
-    "name": "Raydium Cat",
-    "sol": 83.08474098600007,
-    "spaet": false,
-    "symbol": "RAYCAT",
-    "t": 1797910966.3026824
-   },
    {
     "dauer": 22.279622316360474,
     "ersteller_verkauft": true,
@@ -1314,9 +1257,53 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1797913760.678329
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "26D1uFmZhEQayrkgMst4BCJ4KAS9LesUMAZRBLYvpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797914558.8219116
+   },
+   {
+    "dauer": 217.8648338317871,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "7oJ61iuoPUN7eKyXhAbheTqtxEyiUYQbsC2xajnD9FVs",
+    "name": "Moon Panda",
+    "sol": 0.02538693899999993,
+    "spaet": false,
+    "symbol": "PANDA",
+    "t": 1797914620.524999
+   },
+   {
+    "dauer": 532.2719299793243,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "4FC93TZ7AjDTrniTyZHEFAFQm62mSVpZAkucA12KFHh7",
+    "name": "Santa Rally",
+    "sol": 85.00535924499998,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797914669.8234944
+   },
+   {
+    "dauer": 36.07852101325989,
+    "ersteller_verkauft": true,
+    "kaeufer": 296,
+    "mint": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
+    "name": "Loom",
+    "sol": 85.00535978099992,
+    "spaet": false,
+    "symbol": "Loom",
+    "t": 1797914690.3863204
    }
   ],
-  "uebersicht": 1797911035.882966
+  "uebersicht": 1797914691.5683515
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
