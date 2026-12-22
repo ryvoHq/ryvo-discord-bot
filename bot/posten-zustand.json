@@ -1134,42 +1134,16 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8010,
+ "laeufe": 8011,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797979123.5531762,
    1797980323.7586043,
-   1797981273.122015
+   1797981273.122015,
+   1797982173.2104666
   ],
   "stunde": [
-   {
-    "mint": "GbsUxTLEXsQSHjvQjEwjorcr2SPkCqKqc9zk1zbcpump",
-    "spaet": true,
-    "t": 1797978468.9884355
-   },
-   {
-    "dauer": 58.65439987182617,
-    "ersteller_verkauft": true,
-    "kaeufer": 209,
-    "mint": "Cs4coPZEsBpPenVPo5QiWtmPjD8RqNvx8RqFFCQnpump",
-    "name": "ZOLANA",
-    "sol": 85.00535948099994,
-    "spaet": false,
-    "symbol": "ZOL",
-    "t": 1797978482.997211
-   },
-   {
-    "dauer": 35.87765169143677,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "Eb99VUFNE9fEvrj6c4vsXAPovoBsGmZjMcKrAWnBpump",
-    "name": "Wall Kissers",
-    "sol": 85.005359102,
-    "spaet": false,
-    "symbol": "KISSERS",
-    "t": 1797978541.7371476
-   },
    {
     "mint": "F2zw7MFChQWiZTCqrvHQmvXjfnDEjpAjP7MtQaQspump",
     "spaet": true,
@@ -1458,6 +1432,49 @@
     "mint": "3i5a6nqD4Eyf6xYjHsKxR19o6qZoeR6gEVFKRWvJSHjW",
     "spaet": true,
     "t": 1797981791.0865836
+   },
+   {
+    "mint": "uTHbGX2Z91nNaYsDEFAYsoPAsQHjamQxAN7Nxnbpump",
+    "spaet": true,
+    "t": 1797981873.6718588
+   },
+   {
+    "dauer": 371.94063234329224,
+    "ersteller_verkauft": false,
+    "kaeufer": 622,
+    "mint": "4X73kMMzMwJpB7PGxswgAwp3tFAvYvgfCjC7MFecpump",
+    "name": "SLOTE",
+    "sol": 64.19313190099969,
+    "spaet": false,
+    "symbol": "SLOTE",
+    "t": 1797981905.472003
+   },
+   {
+    "mint": "7o5YjUZ8JVnRatJutvXbXtL61PeyT4kJLRdKhuXjpump",
+    "spaet": true,
+    "t": 1797981956.036869
+   },
+   {
+    "dauer": 116.29114317893982,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2oA9bZGhfQCoGwJ8mmNQgDQA1hjFfqwxtECQ9ThGpump",
+    "name": "LMAO",
+    "sol": 1.382239413999998,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797982062.9139802
+   },
+   {
+    "dauer": 108.81022095680237,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "8MXtB5fZp88Zb8ToJobarjMpa49yvtTsxtuVg9agpump",
+    "name": "Mayhem Rocket",
+    "sol": 0.04106420600000021,
+    "spaet": false,
+    "symbol": "Mayhem R",
+    "t": 1797982147.2299964
    }
   ],
   "uebersicht": 1797980023.8282607
