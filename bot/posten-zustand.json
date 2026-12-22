@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7784,
+ "laeufe": 7785,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1127,50 +1127,6 @@
    1797918039.4133484
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "26D1uFmZhEQayrkgMst4BCJ4KAS9LesUMAZRBLYvpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797914558.8219116
-   },
-   {
-    "dauer": 217.8648338317871,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "7oJ61iuoPUN7eKyXhAbheTqtxEyiUYQbsC2xajnD9FVs",
-    "name": "Moon Panda",
-    "sol": 0.02538693899999993,
-    "spaet": false,
-    "symbol": "PANDA",
-    "t": 1797914620.524999
-   },
-   {
-    "dauer": 532.2719299793243,
-    "ersteller_verkauft": true,
-    "kaeufer": 65,
-    "mint": "4FC93TZ7AjDTrniTyZHEFAFQm62mSVpZAkucA12KFHh7",
-    "name": "Santa Rally",
-    "sol": 85.00535924499998,
-    "spaet": false,
-    "symbol": "SANTA",
-    "t": 1797914669.8234944
-   },
-   {
-    "dauer": 36.07852101325989,
-    "ersteller_verkauft": true,
-    "kaeufer": 296,
-    "mint": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
-    "name": "Loom",
-    "sol": 85.00535978099992,
-    "spaet": false,
-    "symbol": "Loom",
-    "t": 1797914690.3863204
-   },
    {
     "dauer": 1364.6588304042816,
     "ersteller_verkauft": false,
@@ -1331,9 +1287,20 @@
     "mint": "fscHCRU2a16exLBZFja4QrASwaJzAa8BSAeTBqEpump",
     "spaet": true,
     "t": 1797918017.5128186
+   },
+   {
+    "dauer": 803.4027726650238,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Ec2VbAAy564mBsxdhnfb2xVowmENu2uQ7KQGHfKppump",
+    "name": "ULTRAPAID",
+    "sol": 0.36881104599999964,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1797918216.847797
    }
   ],
-  "uebersicht": 1797914691.5683515
+  "uebersicht": 1797918340.367871
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
