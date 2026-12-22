@@ -1113,24 +1113,11 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7750,
+ "laeufe": 7751,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1797905221.4717104
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 830.8549008369446,
-    "ersteller_verkauft": true,
-    "kaeufer": 592,
-    "mint": "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump",
-    "name": "Printer",
-    "sol": 82.90050458899971,
-    "spaet": false,
-    "symbol": "PRINTER",
-    "t": 1797905047.394106
-   },
    {
     "dauer": 64.28639316558838,
     "ersteller_verkauft": true,
@@ -1509,6 +1496,22 @@
     "mint": "CK87evu8PCM6VmKwJxEtedDqCvXFyrKFvMQCRG6K79JL",
     "spaet": true,
     "t": 1797908542.532744
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+    "name": "All Day Ass",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ADA",
+    "t": 1797908595.4763823
+   },
+   {
+    "mint": "JfdsSF5rfyjLB1ikGAFbJb7oh6Ny4mPmTPLrXqzpump",
+    "spaet": true,
+    "t": 1797908770.1517725
    }
   ],
   "uebersicht": 1797907377.6963162
