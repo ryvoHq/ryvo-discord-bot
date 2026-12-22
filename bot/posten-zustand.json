@@ -1113,41 +1113,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7721,
+ "laeufe": 7722,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797896939.6144874,
    1797898196.226728
   ],
   "stunde": [
-   {
-    "dauer": 370.7774384021759,
-    "ersteller_verkauft": true,
-    "kaeufer": 427,
-    "mint": "4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump",
-    "name": "Solana Prime",
-    "sol": 84.63370077500005,
-    "spaet": false,
-    "symbol": "SOLP",
-    "t": 1797896889.2235239
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DHebQLv3YZ6YFBp7wSEXor4GnYz6tc416YBUpoFXpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797896894.450158
-   },
-   {
-    "mint": "BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH",
-    "spaet": true,
-    "t": 1797897046.6701686
-   },
    {
     "mint": "CovwksFCGwyaUpnsQbJ52zVShrD7QFF5YCNG7Vnbpump",
     "spaet": true,
@@ -1297,6 +1269,11 @@
     "mint": "4s1bBQvhoijHctsGtor4Sp3LhwTBX1TQSwcY9yJCU8qi",
     "spaet": true,
     "t": 1797900285.1032073
+   },
+   {
+    "mint": "BVh5DwrXMn6jz5fV1HUbfYjhx3WyEK82qekUYgJDpump",
+    "spaet": true,
+    "t": 1797900548.5318298
    }
   ],
   "uebersicht": 1797899096.1534667
