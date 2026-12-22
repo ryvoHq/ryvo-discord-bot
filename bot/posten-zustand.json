@@ -1113,24 +1113,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7748,
+ "laeufe": 7749,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797905221.4717104
   ],
   "stunde": [
-   {
-    "dauer": 52.17213320732117,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "FuaU3ghTmrWug4h9FMjW6iE84Tj7w4qqo4xddniApump",
-    "name": "The Toad Cat",
-    "sol": 0.06597900800000027,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1797904566.3689444
-   },
    {
     "dauer": 537.0711014270782,
     "ersteller_verkauft": true,
@@ -1495,6 +1484,33 @@
     "spaet": false,
     "symbol": "FOMOCAT",
     "t": 1797907787.321066
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+    "name": "SANTA SWEENY",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SWEENY",
+    "t": 1797907982.209443
+   },
+   {
+    "mint": "J2Cd3CdMmzoXtaWxkDmvXA5nWdVVQKeJwEoMhHnVpump",
+    "spaet": true,
+    "t": 1797908227.8849905
+   },
+   {
+    "dauer": 56.7724506855011,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5enp5CbSawvqnKfGEdv9FdyC4Y4Kq5gtxQP6BNEhPiJE",
+    "name": "Wild Turtle",
+    "sol": 0.306082968,
+    "spaet": false,
+    "symbol": "TURTLE",
+    "t": 1797908262.9929352
    }
   ],
   "uebersicht": 1797907377.6963162
