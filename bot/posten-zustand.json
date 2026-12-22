@@ -1118,18 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7825,
+ "laeufe": 7826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797926582.0941875
   ],
   "stunde": [
-   {
-    "mint": "B8vacAQd9ciC9pq6YDiRmo8Yqtnk3bdR4EmS7o9Qpump",
-    "spaet": true,
-    "t": 1797925801.600204
-   },
    {
     "mint": "77fwaGXLC6U2kZcZZgSk8tVozakzUfpomzntic9Mpump",
     "spaet": true,
@@ -1336,9 +1331,31 @@
     "spaet": false,
     "symbol": "AURACAT",
     "t": 1797928942.2511292
+   },
+   {
+    "dauer": 921.0083713531494,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "2R11FhKnG94fcukNbpR1tQMsSvt2zHPCi9zoyGYTpump",
+    "name": "Pump It",
+    "sol": 0.14377128899999975,
+    "spaet": false,
+    "symbol": "PIT",
+    "t": 1797929357.599765
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dm66G5NmkRhhqtYFngxhhWRZVSauU6ypQB1qpuupump",
+    "name": "Strategic Oil American Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOAR",
+    "t": 1797929408.9151125
    }
   ],
-  "uebersicht": 1797925981.9660628
+  "uebersicht": 1797929631.4487123
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
