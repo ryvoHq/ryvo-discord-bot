@@ -1118,45 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7822,
+ "laeufe": 7823,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797926582.0941875
   ],
   "stunde": [
-   {
-    "dauer": 18.73506259918213,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "ECE5NPWUgSJikEowZUdz2DGE1NPDazrPcSrhRHehpump",
-    "name": "SOLSAVER | Solana Recovery",
-    "sol": 85.005359129,
-    "spaet": false,
-    "symbol": "SOLSAVER",
-    "t": 1797924866.10599
-   },
-   {
-    "dauer": 293.89622807502747,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "GCwdMUNrXEnhYcE2JvEdhGpyUBYjN4cKx8mS78D76Uom",
-    "name": "X Payments",
-    "sol": 85.005359167,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797924893.1019485
-   },
-   {
-    "mint": "9eVfXuNEKT3mdVX7X4EUcZvHWs6G2EjjKKwm2uYvb5Yr",
-    "spaet": true,
-    "t": 1797925019.2407146
-   },
-   {
-    "mint": "4Jc4jnKRHJwUBnWsqV7GtxBJMkaLqgJQe3C9oSWjpump",
-    "spaet": true,
-    "t": 1797925020.170254
-   },
    {
     "mint": "EY1THnGjorPAf8pZRZKWoZff9sV7hhkWX9dcazsYpump",
     "spaet": true,
@@ -1329,6 +1297,17 @@
     "spaet": false,
     "symbol": "AURACAT",
     "t": 1797928260.326499
+   },
+   {
+    "dauer": 841.977174282074,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "4puWSVLmoy1Btqm37eywApeMF6fqqwnvGMeyo2Topump",
+    "name": "auracat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AURACAT",
+    "t": 1797928631.2626393
    }
   ],
   "uebersicht": 1797925981.9660628
