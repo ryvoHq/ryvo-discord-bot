@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7713,
+ "laeufe": 7714,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1122,33 +1122,6 @@
    1797898196.226728
   ],
   "stunde": [
-   {
-    "dauer": 116.30699372291565,
-    "ersteller_verkauft": false,
-    "kaeufer": 534,
-    "mint": "8YxfBWNaEYxw2NboqJHu92FoHwLdwx2i47gXBFfhpump",
-    "name": "Friedrich Nietzsche",
-    "sol": 85.39238328800002,
-    "spaet": false,
-    "symbol": "Nietzsche",
-    "t": 1797894639.2915332
-   },
-   {
-    "mint": "9ZdH8qY3CGUCQkSFB4WbceSvmW29GRydV9CNYLKNpump",
-    "spaet": true,
-    "t": 1797894662.5111923
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5T8FwxQHBDZemozC14219LWBSsbZdA1nCi49HYNepump",
-    "name": "Clanker",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CLANKER",
-    "t": 1797894868.1923056
-   },
    {
     "dauer": 502.3325297832489,
     "ersteller_verkauft": true,
@@ -1374,6 +1347,22 @@
     "spaet": false,
     "symbol": "KreechuresC",
     "t": 1797898060.8997436
+   },
+   {
+    "dauer": 46.96609163284302,
+    "ersteller_verkauft": true,
+    "kaeufer": 52,
+    "mint": "2QTMXfyYdbvUX16AEgwEPMuWGXn8FCDw3TRWUCo4xYTp",
+    "name": "Santa Rally",
+    "sol": 85.00535916300005,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1797898242.9037602
+   },
+   {
+    "mint": "HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba",
+    "spaet": true,
+    "t": 1797898435.3212209
    }
   ],
   "uebersicht": 1797895439.4165432
