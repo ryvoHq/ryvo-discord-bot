@@ -1113,42 +1113,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7745,
+ "laeufe": 7746,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797903721.2297976,
    1797904321.5865402,
    1797905221.4717104
   ],
   "stunde": [
-   {
-    "dauer": 51.81348633766174,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "BRYgqn2uz67EyRgFUxtL41WAn3Wn7JjKNwhpLuTapump",
-    "name": "$SMUGCAT",
-    "sol": 0.4120235819999997,
-    "spaet": false,
-    "symbol": "$SMUG",
-    "t": 1797903508.1294415
-   },
-   {
-    "mint": "Bx7LuFhxS6XAU1NcERzmJnB4Wyivz5Q36hXh5Gjxpump",
-    "spaet": true,
-    "t": 1797903623.8723266
-   },
-   {
-    "dauer": 306.6453275680542,
-    "ersteller_verkauft": true,
-    "kaeufer": 513,
-    "mint": "FPfJCpWN7nNmrw6gMX1jUGwKjbj1KcnUDiPDNLbgpump",
-    "name": "coldapproach.co",
-    "sol": 12.339247446000016,
-    "spaet": false,
-    "symbol": "APPROACH",
-    "t": 1797903695.6209347
-   },
    {
     "dauer": 201.27106881141663,
     "ersteller_verkauft": true,
@@ -1521,9 +1493,20 @@
     "spaet": false,
     "symbol": "DOTRADAR",
     "t": 1797907063.6017568
+   },
+   {
+    "dauer": 74.26293992996216,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "CUT5USaKiaJQEow2a1ebePL4HrQArpuAHAHSHTV5pump",
+    "name": "BRICK",
+    "sol": 17.157261748999993,
+    "spaet": false,
+    "symbol": "$BRICK",
+    "t": 1797907246.7289426
    }
   ],
-  "uebersicht": 1797902752.7987397
+  "uebersicht": 1797907377.6963162
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
