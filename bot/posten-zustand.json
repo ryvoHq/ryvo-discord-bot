@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7956,
+ "laeufe": 7957,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1140,28 +1140,6 @@
    1797965020.9003956
   ],
   "stunde": [
-   {
-    "dauer": 51.523996114730835,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump",
-    "name": "FARTCAKE",
-    "sol": 83.96646665399999,
-    "spaet": false,
-    "symbol": "FARTCAKE",
-    "t": 1797963374.4990969
-   },
-   {
-    "dauer": 644.8732004165649,
-    "ersteller_verkauft": false,
-    "kaeufer": 236,
-    "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
-    "name": "Munara",
-    "sol": 59.860048842000026,
-    "spaet": false,
-    "symbol": "MUNARA",
-    "t": 1797963390.4685602
-   },
    {
     "dauer": 156.1206977367401,
     "ersteller_verkauft": true,
@@ -1406,6 +1384,27 @@
     "spaet": false,
     "symbol": "BLINDSIGHT",
     "t": 1797966623.4025042
+   },
+   {
+    "mint": "J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump",
+    "spaet": true,
+    "t": 1797967016.0476017
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7rduEptwNfpG7ygJF51Jym2WakYjyeeFQU1nP6iKzkLw",
+    "name": "BlockX",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Blockx",
+    "t": 1797967105.396508
+   },
+   {
+    "mint": "HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump",
+    "spaet": true,
+    "t": 1797967116.8373067
    }
   ],
   "uebersicht": 1797964421.1367722
