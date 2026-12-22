@@ -1124,40 +1124,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7920,
+ "laeufe": 7921,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797953267.9591742
   ],
   "stunde": [
-   {
-    "dauer": 6.629294157028198,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dt4S3QVqNthVd81y63KZFExnfhNxzL6z5xj9CdzBtWLH",
-    "name": "nut",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "nut",
-    "t": 1797952541.5717812
-   },
-   {
-    "dauer": 3.484445810317993,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6TCCHCk6XfLxdAxSqXgPnXPtpWjPvy3nZ5vohnS8ihcm",
-    "name": "Kabocoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KABO",
-    "t": 1797952571.854417
-   },
-   {
-    "mint": "2FnP23F5EQsHFMAZMNp5xK7CMnqT1yF471knA42LZDVc",
-    "spaet": true,
-    "t": 1797952597.9287834
-   },
    {
     "dauer": 61.14848351478577,
     "ersteller_verkauft": false,
@@ -1407,6 +1380,17 @@
     "spaet": false,
     "symbol": "$PHIL",
     "t": 1797956001.724473
+   },
+   {
+    "dauer": 397.6832938194275,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "4SKoiS6BS2nVPj7z614HQXMviTHw9SPeMKt8SA3apump",
+    "name": "CHRISTMAS FUN",
+    "sol": 0.05020969899999996,
+    "spaet": false,
+    "symbol": "PUMP",
+    "t": 1797956339.77726
    }
   ],
   "uebersicht": 1797953267.9591742
