@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-22",
  "ebenen_krypto": "2026-12-22",
- "ebenen_trad": "2026-12-21",
+ "ebenen_trad": "2026-12-22",
  "ezb_tag": "2026-12-21",
  "gesehen": [
   "https://www.morningstar.com/news/dow-jones/20261222874/dow-jones-top-energy-headlines-at-4-am-et-oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-americas",
@@ -1124,12 +1124,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7866,
+ "laeufe": 7867,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797938234.4672759,
-   1797939734.5148396
+   1797939734.5148396,
+   1797940986.9351006
   ],
   "stunde": [
    {
@@ -1272,6 +1273,28 @@
     "spaet": false,
     "symbol": "TOLY",
     "t": 1797940615.3107846
+   },
+   {
+    "dauer": 644.752361536026,
+    "ersteller_verkauft": false,
+    "kaeufer": 556,
+    "mint": "GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump",
+    "name": "LLM Bay",
+    "sol": 84.10166698700002,
+    "spaet": false,
+    "symbol": "LLMBAY",
+    "t": 1797940859.9716153
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UoM9FhWid27R9faVzmjmYmeAUVRr5DYpa4z9KXtpump",
+    "name": "Editor Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "EDITOR",
+    "t": 1797940922.8181684
    }
   ],
   "uebersicht": 1797937634.432916
