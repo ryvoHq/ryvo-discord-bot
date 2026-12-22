@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7941,
+ "laeufe": 7942,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1139,17 +1139,6 @@
    1797960979.1693256
   ],
   "stunde": [
-   {
-    "dauer": 153.14158654212952,
-    "ersteller_verkauft": true,
-    "kaeufer": 407,
-    "mint": "EGhTfAebQp6sx8BoTkDopJ11UW7t2TLWosUKpX1ipump",
-    "name": "Baby Coin",
-    "sol": 96.33778055199984,
-    "spaet": false,
-    "symbol": "BABY",
-    "t": 1797959263.0863094
-   },
    {
     "dauer": 428.6082103252411,
     "ersteller_verkauft": true,
@@ -1318,6 +1307,11 @@
     "spaet": false,
     "symbol": "RUDY",
     "t": 1797962569.1840558
+   },
+   {
+    "mint": "J3U8hN3w8oKSdrat632o2ZVEcmoyPYpqFxcAnC59pump",
+    "spaet": true,
+    "t": 1797962790.354053
    }
   ],
   "uebersicht": 1797960679.0910165
