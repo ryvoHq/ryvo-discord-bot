@@ -1131,32 +1131,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7974,
+ "laeufe": 7975,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797968406.1558354,
    1797969068.1151047,
    1797971167.5801435,
    1797971167.5801435
   ],
   "stunde": [
-   {
-    "dauer": 17.722280263900757,
-    "ersteller_verkauft": true,
-    "kaeufer": 234,
-    "mint": "2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump",
-    "name": "Mona",
-    "sol": 85.00535959400005,
-    "spaet": false,
-    "symbol": "MONA",
-    "t": 1797968221.4822555
-   },
-   {
-    "mint": "DTeFJZHpLgjYfogNociNKY42JqqU9GxKmV5BsNK5pump",
-    "spaet": true,
-    "t": 1797968472.2294745
-   },
    {
     "mint": "8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump",
     "spaet": true,
@@ -1406,21 +1389,59 @@
     "spaet": false,
     "symbol": "zANT",
     "t": 1797971772.2258155
+   },
+   {
+    "dauer": 112.26882219314575,
+    "ersteller_verkauft": true,
+    "kaeufer": 313,
+    "mint": "G6Vh221Q9bpBBSjSU8aa9rRUTCGWh72CPeRyGwULpump",
+    "name": "AI cure cancer",
+    "sol": 66.85296231999999,
+    "spaet": false,
+    "symbol": "AIDOCTOR",
+    "t": 1797971898.75516
+   },
+   {
+    "dauer": 80.0373682975769,
+    "ersteller_verkauft": true,
+    "kaeufer": 609,
+    "mint": "Dub1mqcvwcV5B5dNve5pKBwgPaXJdas1nfkuQYy4pump",
+    "name": "Catch as catch can",
+    "sol": 85.00536012699997,
+    "spaet": false,
+    "symbol": "CACC",
+    "t": 1797972097.194064
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump",
+    "name": "TrenchMas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TRENCHMAS",
+    "t": 1797972102.0930533
+   },
+   {
+    "mint": "GA6EJcV67FCLSq1wjur5tu1py7R3Zuatkrt5viBVpump",
+    "spaet": true,
+    "t": 1797972106.40197
    }
   ],
   "uebersicht": 1797968106.2505434
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1797605236.7773573,
+  "BTC": 1797972127.6159823,
   "DOGE": 1796424691.6215265,
-  "ETH": 1797778614.9324489,
+  "ETH": 1797972127.6159823,
   "FARTCOIN": 1797506556.8184347,
-  "HYPE": 1797358513.9740133,
+  "HYPE": 1797972127.6159823,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
-  "SOL": 1797640697.5938747,
+  "SOL": 1797972127.6159823,
   "SPX": 1796424393.6692154,
   "TRUMP": 1796424691.6215265,
   "WIF": 1796475338.0823486,
