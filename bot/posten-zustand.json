@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7929,
+ "laeufe": 7930,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1133,17 +1133,6 @@
    1797958520.2289586
   ],
   "stunde": [
-   {
-    "dauer": 4.392711400985718,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7c5L5PCFuyLyxPJeRa9ASnAFX4d8EJcHFGLrgE6d51R9",
-    "name": "cap",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "cap",
-    "t": 1797955010.8325741
-   },
    {
     "mint": "69gddro2vNjccCiY98SdYxW9EoyUczdCozbayfTRpump",
     "spaet": true,
@@ -1420,6 +1409,32 @@
     "spaet": false,
     "symbol": "GETPAID",
     "t": 1797958388.8506315
+   },
+   {
+    "mint": "NJh9VFfkVabK1FQxi7cCHtydfgJaZtwUe6yVf3Apump",
+    "spaet": true,
+    "t": 1797958583.4989488
+   },
+   {
+    "mint": "6hBaHz1MRa3h5cv5WVdhNvKfMFTSkn1zspUKQ1UZpump",
+    "spaet": true,
+    "t": 1797958664.0401545
+   },
+   {
+    "dauer": 84.77522373199463,
+    "ersteller_verkauft": true,
+    "kaeufer": 279,
+    "mint": "AzrRYio6yXQtq2UxoWAPhiFayGWqLZJPiktHRuT3pump",
+    "name": "Builder Trump",
+    "sol": 75.68627771999999,
+    "spaet": false,
+    "symbol": "Builder",
+    "t": 1797958722.527678
+   },
+   {
+    "mint": "BsuYoe1TL1BJ44PoKXAQsoFbZCWofcV8V2HbGxvfpump",
+    "spaet": true,
+    "t": 1797958823.5888386
    }
   ],
   "uebersicht": 1797957019.8099937
