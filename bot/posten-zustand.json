@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7850,
+ "laeufe": 7851,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,22 +1132,6 @@
    1797935460.8325846
   ],
   "stunde": [
-   {
-    "dauer": 883.047217130661,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "HX44wNHUADiXienCCijvuHJsYdD1StRiU5Z4QVbiqUBW",
-    "name": "Man",
-    "sol": 0.057753123000000295,
-    "spaet": false,
-    "symbol": "MAN",
-    "t": 1797932796.4311132
-   },
-   {
-    "mint": "29QCvdBESZPLzYhNpEuht7351k9M6PjXFQf23YMapump",
-    "spaet": true,
-    "t": 1797932911.9172702
-   },
    {
     "dauer": 824.3972961902618,
     "ersteller_verkauft": false,
@@ -1244,6 +1228,28 @@
     "spaet": false,
     "symbol": "Cristiano",
     "t": 1797936280.7307093
+   },
+   {
+    "dauer": 2227.051924943924,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "GK82wkoQfkNcDK6E4vut3q9DnpWXhBR758bAXw3Bpump",
+    "name": "🚀",
+    "sol": 0.042785308000000195,
+    "spaet": false,
+    "symbol": "🚀",
+    "t": 1797936535.9341874
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "38BgR4BqLN6x8Q5Uwn8RPzuBNHjavUUS4JNguWT7NTJT",
+    "name": "Retropump",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RETRO",
+    "t": 1797936626.766845
    }
   ],
   "uebersicht": 1797933308.280055
