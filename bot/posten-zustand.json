@@ -1131,41 +1131,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7946,
+ "laeufe": 7947,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797960979.1693256,
-   1797963220.723697
+   1797963220.723697,
+   1797964421.1367722
   ],
   "stunde": [
-   {
-    "dauer": 287.8621461391449,
-    "ersteller_verkauft": true,
-    "kaeufer": 508,
-    "mint": "AgBgYBajX5wJFAdVQi5SoXj3UASvyNpRKnEUiZhApump",
-    "name": "Crypto",
-    "sol": 75.7211129529999,
-    "spaet": false,
-    "symbol": "CRYPTO",
-    "t": 1797960729.9470844
-   },
-   {
-    "dauer": 11.57084035873413,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "9TQ3BWvjtK6JPMvLSpLqWttQUz5sU31B2LwAkrixpump",
-    "name": "Classic Sol mascot",
-    "sol": 0.537883549,
-    "spaet": false,
-    "symbol": "Sage",
-    "t": 1797960765.1301517
-   },
-   {
-    "mint": "2oa2EXzs48qeuYM94BZH57ZWXtaiPqoEkFKEyGDzpump",
-    "spaet": true,
-    "t": 1797960777.5960543
-   },
    {
     "dauer": 32.411728382110596,
     "ersteller_verkauft": true,
@@ -1356,9 +1330,42 @@
     "spaet": false,
     "symbol": "Galois",
     "t": 1797964082.9788375
+   },
+   {
+    "dauer": 376.1541962623596,
+    "ersteller_verkauft": true,
+    "kaeufer": 131,
+    "mint": "9eYDyechVNnyjrEiBpB63JmM6jNfjhrNfJsPCPakpump",
+    "name": "Santa Claus",
+    "sol": 85.00535925099997,
+    "spaet": false,
+    "symbol": "Santa",
+    "t": 1797964191.9101007
+   },
+   {
+    "dauer": 49.53097605705261,
+    "ersteller_verkauft": false,
+    "kaeufer": 51,
+    "mint": "ARzu6h3VjFGHTPMty3PttJoFCqUZDSw6QMFpBcb9LSyn",
+    "name": "Anthropic AI",
+    "sol": 84.93735918,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797964249.398059
+   },
+   {
+    "dauer": 1648.6816952228546,
+    "ersteller_verkauft": false,
+    "kaeufer": 798,
+    "mint": "BtRVahvdLYJsTGAVUo7RS2VKeka3GQAaeQqE5kPrpump",
+    "name": "Murley",
+    "sol": 98.00107874999924,
+    "spaet": false,
+    "symbol": "Murley",
+    "t": 1797964287.3584223
    }
   ],
-  "uebersicht": 1797960679.0910165
+  "uebersicht": 1797964421.1367722
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
