@@ -1118,43 +1118,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7758,
+ "laeufe": 7759,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797911035.882966,
+   1797911035.882966
+  ],
   "stunde": [
-   {
-    "dauer": 74.26293992996216,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "CUT5USaKiaJQEow2a1ebePL4HrQArpuAHAHSHTV5pump",
-    "name": "BRICK",
-    "sol": 17.157261748999993,
-    "spaet": false,
-    "symbol": "$BRICK",
-    "t": 1797907246.7289426
-   },
-   {
-    "mint": "Huv9WKj7QjCtwHnbWV1Lw5xRpWw8n5qB7uxE3Pspump",
-    "spaet": true,
-    "t": 1797907379.8079379
-   },
-   {
-    "mint": "HLyWsQABd4RXqmsK4TH6sqQxxg8LxjxTp72WG5eMpump",
-    "spaet": true,
-    "t": 1797907396.4508274
-   },
-   {
-    "dauer": 97.99549293518066,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "tjjQ7GKGChyeFeD8Se45touPg5ruU7DTz6JxLcbpump",
-    "name": "Satoshi Silver🥈",
-    "sol": 0.5265539439999999,
-    "spaet": false,
-    "symbol": "SAVER",
-    "t": 1797907435.0358374
-   },
    {
     "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
     "spaet": true,
@@ -1410,9 +1381,64 @@
     "mint": "HdNp4RT6dBg6xdtr5ucpEtCGFfqJyAShve1iEsvdpump",
     "spaet": true,
     "t": 1797910646.570434
+   },
+   {
+    "dauer": 983.4443700313568,
+    "ersteller_verkauft": true,
+    "kaeufer": 547,
+    "mint": "5xx2XugGQeiyaQb52yuP7Z22SdEXte9hAVxEAVT2pump",
+    "name": "Mimic",
+    "sol": 78.63464253400001,
+    "spaet": false,
+    "symbol": "MIMIC",
+    "t": 1797910795.7528245
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ADXEwLGH6P84hZ7xV4D1pwyvPVkkr4PHL3iRHX1zpump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1797910902.3571165
+   },
+   {
+    "dauer": 66.24700665473938,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "Av5NPn5ZBAZxRrWhL5qVCFxWsoJPoHwRgjKEJcHwBrfy",
+    "name": "FRFROO",
+    "sol": 1.2349451969999996,
+    "spaet": false,
+    "symbol": "FRFROO",
+    "t": 1797910928.8666637
+   },
+   {
+    "dauer": 567.7737503051758,
+    "ersteller_verkauft": false,
+    "kaeufer": 193,
+    "mint": "5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump",
+    "name": "ligma",
+    "sol": 85.00535998500001,
+    "spaet": false,
+    "symbol": "Ligma",
+    "t": 1797910954.0385902
+   },
+   {
+    "dauer": 190.16427755355835,
+    "ersteller_verkauft": false,
+    "kaeufer": 374,
+    "mint": "4kmCA2yL9nq3CrGN3kouTZV25ewP97MRiuJXMuowpump",
+    "name": "Raydium Cat",
+    "sol": 83.08474098600007,
+    "spaet": false,
+    "symbol": "RAYCAT",
+    "t": 1797910966.3026824
    }
   ],
-  "uebersicht": 1797907377.6963162
+  "uebersicht": 1797911035.882966
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
