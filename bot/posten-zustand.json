@@ -1124,11 +1124,12 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7876,
+ "laeufe": 7877,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797940986.9351006
+   1797940986.9351006,
+   1797943727.50452
   ],
   "stunde": [
    {
@@ -1291,6 +1292,28 @@
     "mint": "5RG1QUmkJmMu4mMzs8PAqfGcFbn96ZMnVKY4SByMpump",
     "spaet": true,
     "t": 1797943339.365501
+   },
+   {
+    "dauer": 574.2697196006775,
+    "ersteller_verkauft": true,
+    "kaeufer": 584,
+    "mint": "5HWj14vpq1TfEUvEj55xKtStwzK47asBZ6XjSVZnpump",
+    "name": "GiftCoin",
+    "sol": 84.96281427299965,
+    "spaet": false,
+    "symbol": "GFT",
+    "t": 1797943461.1675715
+   },
+   {
+    "dauer": 8.857829809188843,
+    "ersteller_verkauft": false,
+    "kaeufer": 50,
+    "mint": "8MCz7YrBq1h8UmBdm1S2Zh3NJXx8BLzDmqHPbYfNpump",
+    "name": "DeepSeek",
+    "sol": 85.00535913799999,
+    "spaet": false,
+    "symbol": "DeepSeek",
+    "t": 1797943722.344935
    }
   ],
   "uebersicht": 1797941283.7438838
