@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7779,
+ "laeufe": 7780,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1127,16 +1127,6 @@
    1797916539.2377744
   ],
   "stunde": [
-   {
-    "mint": "Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump",
-    "spaet": true,
-    "t": 1797913005.144688
-   },
-   {
-    "mint": "c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump",
-    "spaet": true,
-    "t": 1797913182.8440006
-   },
    {
     "dauer": 68.14081120491028,
     "ersteller_verkauft": true,
@@ -1304,6 +1294,44 @@
     "spaet": false,
     "symbol": "MOOVEON",
     "t": 1797916535.2699497
+   },
+   {
+    "dauer": 294.62984681129456,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8PThQ7YTD1R1wQEPze59xZW3SE2Pmejb5FDedXC6pump",
+    "name": "BaByGuRlZ",
+    "sol": 0.06115644499999997,
+    "spaet": false,
+    "symbol": "BBGRZ",
+    "t": 1797916646.6111677
+   },
+   {
+    "mint": "F3gJrykJJESwWFA4yexfTj16PV7RcRQR8dqbvmYypump",
+    "spaet": true,
+    "t": 1797916701.0243568
+   },
+   {
+    "dauer": 1259.740014076233,
+    "ersteller_verkauft": true,
+    "kaeufer": 94,
+    "mint": "BneowNBCjcLSakXeJCvQZua8fXUmPsHgXofkVo5nJvhD",
+    "name": "CNN Cat",
+    "sol": 84.98504189700003,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1797916745.2035952
+   },
+   {
+    "dauer": 91.39170861244202,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "63zVVKbd2Yzv3kvjHW6CnBJ8BUjAeWRmCHdUuMVPN8RR",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535911899999,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1797916807.238452
    }
   ],
   "uebersicht": 1797914691.5683515
