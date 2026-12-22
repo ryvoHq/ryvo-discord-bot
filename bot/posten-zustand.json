@@ -1131,29 +1131,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7986,
+ "laeufe": 7987,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797974517.2586112
   ],
   "stunde": [
-   {
-    "mint": "DDqLWsGovrcfMaVaWKCAS83s29i3vkvyZCb1Rv6Rpump",
-    "spaet": true,
-    "t": 1797971620.4523106
-   },
-   {
-    "dauer": 76.58416843414307,
-    "ersteller_verkauft": true,
-    "kaeufer": 226,
-    "mint": "5bBebRHJqJSd8VJTMPt69gxpovR98etBaqpXoEufpump",
-    "name": "Anonymous Ant",
-    "sol": 79.00780127899992,
-    "spaet": false,
-    "symbol": "zANT",
-    "t": 1797971772.2258155
-   },
    {
     "dauer": 112.26882219314575,
     "ersteller_verkauft": true,
@@ -1721,6 +1705,33 @@
     "spaet": false,
     "symbol": "STW",
     "t": 1797975111.4551222
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CbWTnFSXb3fqarvkhyxUoxNVieD86e4ekykBXABSpump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797975177.6760166
+   },
+   {
+    "mint": "HYsfRfWXufHEBEbwRxS1tX9oi8q1qFUvBDh9iHhXpump",
+    "spaet": true,
+    "t": 1797975317.391787
+   },
+   {
+    "dauer": 65.73679113388062,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "HhfU7dtBGZaeWDxJvMH9QgqVAYHkfh1zE4oHE5qXpump",
+    "name": "BetOnBlack",
+    "sol": 0.686300607999999,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1797975412.690346
    }
   ],
   "uebersicht": 1797972717.566568
