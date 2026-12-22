@@ -1124,65 +1124,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7935,
+ "laeufe": 7936,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797957019.8099937,
    1797958219.6397107,
    1797958520.2289586,
    1797960078.3636122
   ],
   "stunde": [
-   {
-    "mint": "BRRPQeHy5dAniAopmtrgu7R9nGrPQ74KiiJ93nDxpump",
-    "spaet": true,
-    "t": 1797956778.6053624
-   },
-   {
-    "dauer": 452.8884038925171,
-    "ersteller_verkauft": true,
-    "kaeufer": 507,
-    "mint": "6wPh6Kkw4mPFAonYvBT9wTTnvzbztYBcY8uDsRZZ438v",
-    "name": "EPOQUE",
-    "sol": 84.2924690279998,
-    "spaet": false,
-    "symbol": "EPOQUE",
-    "t": 1797956797.3738618
-   },
-   {
-    "dauer": 566.6754987239838,
-    "ersteller_verkauft": true,
-    "kaeufer": 45,
-    "mint": "82QPvCdjcgx1e4NvqiPhvNKw6JXTbWcY8PmYXBdqpump",
-    "name": "Trump Santa Jet",
-    "sol": 85.00535913000003,
-    "spaet": false,
-    "symbol": "SANTA FORCE",
-    "t": 1797956853.140605
-   },
-   {
-    "dauer": 21.025059938430786,
-    "ersteller_verkauft": false,
-    "kaeufer": 104,
-    "mint": "5UUmkQam9q7pkKPCS1fm8YRqrcxvt2kV2daoNAUepump",
-    "name": "Dogwithajoint",
-    "sol": 85.00535930100006,
-    "spaet": false,
-    "symbol": "WITH",
-    "t": 1797956992.4859867
-   },
-   {
-    "dauer": 147.51932978630066,
-    "ersteller_verkauft": true,
-    "kaeufer": 325,
-    "mint": "VhHTSdeJ6jT3kSb1ZbpDVSrkUbqTa3PMuQiGLKZpump",
-    "name": "Baby Trader",
-    "sol": 38.86549882000003,
-    "spaet": false,
-    "symbol": "bTrader",
-    "t": 1797957078.3787532
-   },
    {
     "dauer": 3.010831594467163,
     "ersteller_verkauft": false,
@@ -1452,9 +1402,25 @@
     "spaet": false,
     "symbol": "Pumpfun",
     "t": 1797960181.0835176
+   },
+   {
+    "mint": "7KHKZyDLm4aB7LU6AiN8XLsWNgugFmSfZMxSvivepump",
+    "spaet": true,
+    "t": 1797960412.5620952
+   },
+   {
+    "dauer": 457.01080226898193,
+    "ersteller_verkauft": false,
+    "kaeufer": 189,
+    "mint": "EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump",
+    "name": "Kinetic",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KIN",
+    "t": 1797960431.5500922
    }
   ],
-  "uebersicht": 1797957019.8099937
+  "uebersicht": 1797960679.0910165
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
