@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7971,
+ "laeufe": 7972,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1141,27 +1141,6 @@
    1797971167.5801435
   ],
   "stunde": [
-   {
-    "dauer": 66.44990658760071,
-    "ersteller_verkauft": true,
-    "kaeufer": 226,
-    "mint": "9v6MWYRssK5WngpVLG71f9P8F9qFLWt6v8CEFAt3pump",
-    "name": "Starship Reentry",
-    "sol": 85.005359691,
-    "spaet": false,
-    "symbol": "REENTRY",
-    "t": 1797967747.8406148
-   },
-   {
-    "mint": "B1GSiMUTyQkgismYfjb3KgZs47gHDZjeZe1FKpwspump",
-    "spaet": true,
-    "t": 1797967812.7856848
-   },
-   {
-    "mint": "CRUtJBG3Vx2RHUNGLUJGzNWxYYwwuuSr5S3xjKAwpump",
-    "spaet": true,
-    "t": 1797967861.9878001
-   },
    {
     "mint": "F6LB3aTfySzkeRhWyuUL2AP3imEQnzg2ZvBhYr6Zpump",
     "spaet": true,
@@ -1400,6 +1379,33 @@
     "spaet": false,
     "symbol": "ASTRA",
     "t": 1797971140.5978508
+   },
+   {
+    "mint": "4bgz4Vp5ep8s9hCm8Wt6XQrbq5mQjMdWVAwAHKAtpump",
+    "spaet": true,
+    "t": 1797971241.198987
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4G2ypaSzt9AJezYDfWqCgSkRfwLFaDYuVMYXQZ47uHiT",
+    "name": "Zasty",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Zasty",
+    "t": 1797971324.7039196
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2Cefeh5b3MmvbiTWSsdNEdPXvwaW9TNv2MpCZJ1wpump",
+    "name": "Pingo Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PINGO",
+    "t": 1797971454.6332154
    }
   ],
   "uebersicht": 1797968106.2505434
