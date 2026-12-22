@@ -1134,7 +1134,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8002,
+ "laeufe": 8003,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1142,88 +1142,6 @@
    1797979123.5531762
   ],
   "stunde": [
-   {
-    "dauer": 31.15662670135498,
-    "ersteller_verkauft": true,
-    "kaeufer": 50,
-    "mint": "ss7a9MsSJg3vDL1sbzZeHEPWz3v4jiiYkT8qZy7pump",
-    "name": "Public Cat",
-    "sol": 85.005359125,
-    "spaet": false,
-    "symbol": "pCAT",
-    "t": 1797976160.349334
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
-    "name": "PillMas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PILLMAS",
-    "t": 1797976244.5261996
-   },
-   {
-    "mint": "3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump",
-    "spaet": true,
-    "t": 1797976338.2408435
-   },
-   {
-    "dauer": 14.999154806137085,
-    "ersteller_verkauft": true,
-    "kaeufer": 187,
-    "mint": "BxNcnDdXDxB385hR55AzsvTFdF1bMMqT9u4vx51DYjDB",
-    "name": "Notecoin",
-    "sol": 85.00535944200001,
-    "spaet": false,
-    "symbol": "Note",
-    "t": 1797976340.1312017
-   },
-   {
-    "dauer": 95.03563070297241,
-    "ersteller_verkauft": true,
-    "kaeufer": 302,
-    "mint": "FjZGk16rGfGWgqhrY6iaV1zAvgbQcBrrn5xYJQJ4pump",
-    "name": "Zcashmas",
-    "sol": 74.98601857299994,
-    "spaet": false,
-    "symbol": "ZECMAS",
-    "t": 1797976364.7090242
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7EGtMnH3hXLcE3onBjGLRLLjREXrD53rn5XRjZ4dNi7k",
-    "name": "SCAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SCAT",
-    "t": 1797976377.0061824
-   },
-   {
-    "dauer": 55.56916928291321,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "CpScFFu4mbidbhpUj7a9JU5Mcuf65BgfCiAeUTY7pump",
-    "name": "meteor marsx",
-    "sol": -0.2788228610000001,
-    "spaet": false,
-    "symbol": "marsx",
-    "t": 1797976415.6211798
-   },
-   {
-    "dauer": 112.1625702381134,
-    "ersteller_verkauft": true,
-    "kaeufer": 539,
-    "mint": "7crQfx8QoF9XMCf6QVdznGW9mwARn31uf1kTZRvqpump",
-    "name": "secret inu",
-    "sol": 74.43324394199988,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1797976422.2032526
-   },
    {
     "dauer": 856.7941901683807,
     "ersteller_verkauft": true,
@@ -1488,9 +1406,36 @@
     "spaet": false,
     "symbol": "MADPAN",
     "t": 1797979590.6028345
+   },
+   {
+    "mint": "EMtDdCFwEz6AAfZxiYiJwe4cGmKF2CmZFht5oMn3pump",
+    "spaet": true,
+    "t": 1797979800.3590174
+   },
+   {
+    "dauer": 79.47829675674438,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "BiLQCvwY4YhBekNHvyqV1yrFhWxxu2YKm6LL5NBxpump",
+    "name": "mighty beans",
+    "sol": 0.7571608010000003,
+    "spaet": false,
+    "symbol": "beans",
+    "t": 1797979917.9746213
+   },
+   {
+    "dauer": 149.76061081886292,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "DA9UYFbPdqd7pp7g8EtoRHdWwP6aTUAGs1CsoFzNpump",
+    "name": "TUNGTUNG SAHUR XMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TUNGMAS",
+    "t": 1797979948.851914
    }
   ],
-  "uebersicht": 1797976368.2868657
+  "uebersicht": 1797980023.8282607
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
