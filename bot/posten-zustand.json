@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7744,
+ "laeufe": 7745,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1122,17 +1122,6 @@
    1797905221.4717104
   ],
   "stunde": [
-   {
-    "dauer": 46.04602003097534,
-    "ersteller_verkauft": false,
-    "kaeufer": 283,
-    "mint": "913UxRy5TxWwHX5t3BkC3beWP3LtXhb2ygvcSc8opump",
-    "name": "Jorking it",
-    "sol": 79.33298800699994,
-    "spaet": false,
-    "symbol": "Jorking",
-    "t": 1797903266.2504148
-   },
    {
     "dauer": 51.81348633766174,
     "ersteller_verkauft": false,
@@ -1500,6 +1489,38 @@
     "spaet": false,
     "symbol": "MUSKX",
     "t": 1797906734.4210522
+   },
+   {
+    "mint": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
+    "spaet": true,
+    "t": 1797906832.4393308
+   },
+   {
+    "mint": "EN3fXrY5aa2wKuuotedAgdLajyr3CqgsajLLyUVApump",
+    "spaet": true,
+    "t": 1797906832.4393308
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Af3S8JB3879je3KzJdpMr4nKRqJSmQ4wpMbGiVQTpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1797906961.8975189
+   },
+   {
+    "dauer": 60.78643846511841,
+    "ersteller_verkauft": false,
+    "kaeufer": 53,
+    "mint": "DUjjtfzFNSU6TLzA3U6yeFDJ7hMhtbTAKeLUUiFvpump",
+    "name": "DOTRADAR",
+    "sol": 85.0053591469999,
+    "spaet": false,
+    "symbol": "DOTRADAR",
+    "t": 1797907063.6017568
    }
   ],
   "uebersicht": 1797902752.7987397
