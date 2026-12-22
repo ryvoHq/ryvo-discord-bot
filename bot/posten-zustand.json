@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-22",
  "ebenen_krypto": "2026-12-22",
  "ebenen_trad": "2026-12-22",
- "ezb_tag": "2026-12-21",
+ "ezb_tag": "2026-12-22",
  "gesehen": [
   "https://www.morningstar.com/news/dow-jones/20261222874/dow-jones-top-energy-headlines-at-4-am-et-oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-americas",
   "https://www.moneycontrol.com/news/business/markets/asian-paints-indigo-fall-up-to-2-4-as-crude-oil-holds-above-90-paint-tyre-and-aviation-stocks-slide-14109281.html",
@@ -1124,25 +1124,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7904,
+ "laeufe": 7905,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797950196.004669,
-   1797951396.1082008
+   1797951396.1082008,
+   1797951696.8444397
   ],
   "stunde": [
-   {
-    "dauer": 51.857093334198,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "GMtpFkcMas55jGDQSFRYqadCUMvtMyaew8JL3AZDpump",
-    "name": "Autism Capital",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Autism ",
-    "t": 1797947897.8880565
-   },
    {
     "mint": "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump",
     "spaet": true,
@@ -1417,6 +1407,39 @@
     "spaet": false,
     "symbol": "COKC",
     "t": 1797951318.5895562
+   },
+   {
+    "dauer": 898.5103600025177,
+    "ersteller_verkauft": false,
+    "kaeufer": 545,
+    "mint": "3LxEzobUAm3dEW3SS9p8q3XgZUMFEBLYhiq1W79dpump",
+    "name": "Papercoin",
+    "sol": 84.75739573199988,
+    "spaet": false,
+    "symbol": "PAPER",
+    "t": 1797951412.3812826
+   },
+   {
+    "dauer": 41.941673278808594,
+    "ersteller_verkauft": false,
+    "kaeufer": 99,
+    "mint": "LJzKrWNPshV7LjWcaFD8BbktztMaXs5PE4ggbNYpump",
+    "name": "BitcoinDNS",
+    "sol": 85.00535925499999,
+    "spaet": false,
+    "symbol": "BDNS",
+    "t": 1797951516.0159612
+   },
+   {
+    "dauer": 25.761808395385742,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "HGEMUGZxsU3c4dP9Yn9kn4wCgfJpEYMZ7k5zqLcb2GFa",
+    "name": "Don",
+    "sol": 0.22653580699999995,
+    "spaet": false,
+    "symbol": "DON",
+    "t": 1797951540.5699751
    }
   ],
   "uebersicht": 1797948614.074641
@@ -1476,8 +1499,8 @@
    "zeit": 1797919284.9153016
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797922800000,
-   "zeit": 1797926580.3870182
+   "t": 1797948000000,
+   "zeit": 1797951694.9722838
   }
  },
  "status_nachricht": "1575110333385801839",
