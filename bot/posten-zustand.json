@@ -1118,24 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7837,
+ "laeufe": 7838,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797929931.5527964
   ],
   "stunde": [
-   {
-    "dauer": 921.0083713531494,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "2R11FhKnG94fcukNbpR1tQMsSvt2zHPCi9zoyGYTpump",
-    "name": "Pump It",
-    "sol": 0.14377128899999975,
-    "spaet": false,
-    "symbol": "PIT",
-    "t": 1797929357.599765
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1296,6 +1285,22 @@
     "mint": "39qyqDj9gikHdjLX1EZ2D7jNjyPgQ9A9yH2vEE9Apump",
     "spaet": true,
     "t": 1797932603.3267915
+   },
+   {
+    "dauer": 883.047217130661,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "HX44wNHUADiXienCCijvuHJsYdD1StRiU5Z4QVbiqUBW",
+    "name": "Man",
+    "sol": 0.057753123000000295,
+    "spaet": false,
+    "symbol": "MAN",
+    "t": 1797932796.4311132
+   },
+   {
+    "mint": "29QCvdBESZPLzYhNpEuht7351k9M6PjXFQf23YMapump",
+    "spaet": true,
+    "t": 1797932911.9172702
    }
   ],
   "uebersicht": 1797929631.4487123
