@@ -1118,46 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7843,
+ "laeufe": 7844,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797933308.280055
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FZzgfgH6XCtRgc5GcwKW3T3zHJEBBMjNHKaHgFetpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1797930758.3366702
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3ssoG4Uk8YGbAVCUiGZUWZbU7fSkvLuzLXRvmbVrpump",
-    "name": "CashmereLabs",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CSM",
-    "t": 1797930848.64459
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BrenHUwUQUsygonUfqBZ2v7GLBE2LGqkeV5RYA9pump",
-    "name": "HumanityOS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "HOS",
-    "t": 1797930861.7702458
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1263,6 +1230,17 @@
     "mint": "GmYCyCnGCyW1cPewt7UPdqsV9ByxcgA49JXYxCEFpump",
     "spaet": true,
     "t": 1797934167.0087197
+   },
+   {
+    "dauer": 14.445327043533325,
+    "ersteller_verkauft": false,
+    "kaeufer": 50,
+    "mint": "HpUKdQ29QQGKmynay8LjT6mfjUrxyuB3MGPoUNLNpump",
+    "name": "Fight.ID",
+    "sol": 84.51153199800001,
+    "spaet": false,
+    "symbol": "FIGHT",
+    "t": 1797934488.404786
    }
   ],
   "uebersicht": 1797933308.280055
