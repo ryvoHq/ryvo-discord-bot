@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7930,
+ "laeufe": 7931,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1133,11 +1133,6 @@
    1797958520.2289586
   ],
   "stunde": [
-   {
-    "mint": "69gddro2vNjccCiY98SdYxW9EoyUczdCozbayfTRpump",
-    "spaet": true,
-    "t": 1797955537.2126296
-   },
    {
     "dauer": 72.08174109458923,
     "ersteller_verkauft": true,
@@ -1435,6 +1430,44 @@
     "mint": "BsuYoe1TL1BJ44PoKXAQsoFbZCWofcV8V2HbGxvfpump",
     "spaet": true,
     "t": 1797958823.5888386
+   },
+   {
+    "dauer": 150.7211880683899,
+    "ersteller_verkauft": true,
+    "kaeufer": 624,
+    "mint": "6DbfsvtxesnhhbjwQn2a638N8CrH1dUEuET7my2Vpump",
+    "name": "Christmas Shopping Torture",
+    "sol": 84.56605474900005,
+    "spaet": false,
+    "symbol": "XMASTORT",
+    "t": 1797958886.200112
+   },
+   {
+    "dauer": 23.14353895187378,
+    "ersteller_verkauft": true,
+    "kaeufer": 64,
+    "mint": "Gr3TyFAy46sFqKFzd6pBHZ7HXqahjzYgF3KenFazpump",
+    "name": "CopyCat",
+    "sol": 80.23305989799996,
+    "spaet": false,
+    "symbol": "CC",
+    "t": 1797958907.38641
+   },
+   {
+    "mint": "Gn89JCTQcoCnwGQPcUNL4HrF7EFB7vS9DTxXvCepump",
+    "spaet": true,
+    "t": 1797958979.506035
+   },
+   {
+    "dauer": 0.053435325622558594,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump",
+    "name": "Artist Inu",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AI",
+    "t": 1797958988.0231047
    }
   ],
   "uebersicht": 1797957019.8099937
