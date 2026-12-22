@@ -1124,46 +1124,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7894,
+ "laeufe": 7895,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797947114.9538324
   ],
   "stunde": [
-   {
-    "dauer": 201.58903098106384,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "971QZ4YE1UEARSrwKHKGpxpw9TRYMfDLuFSMMopGpump",
-    "name": "Satoshi is Back",
-    "sol": 0.3255046159999997,
-    "spaet": false,
-    "symbol": "SIB",
-    "t": 1797945020.9939837
-   },
-   {
-    "dauer": 247.7119722366333,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "29T6GKiEC8eY3Tca2VbttB3rWVWMSBh5mLeDqwvNpump",
-    "name": "beer",
-    "sol": 0.052574651000000014,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1797945060.7405002
-   },
-   {
-    "dauer": 7.985204696655273,
-    "ersteller_verkauft": false,
-    "kaeufer": 87,
-    "mint": "J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump",
-    "name": "Tesera Lab",
-    "sol": 85.00535918199999,
-    "spaet": false,
-    "symbol": "Tesera",
-    "t": 1797945197.154139
-   },
    {
     "mint": "AW82ARQAShCVBvnpuvCEyLz3ZmanZtfn4XJ1yU5Lpump",
     "spaet": true,
@@ -1416,6 +1383,55 @@
     "mint": "FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump",
     "spaet": true,
     "t": 1797948482.64098
+   },
+   {
+    "dauer": 34.9322555065155,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "AXWAiUsAV26cMTmrPbbFBye6KHpN366mutv8i1rGpump",
+    "name": "red",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "red",
+    "t": 1797948624.2438288
+   },
+   {
+    "mint": "E8A1bum14yfvGfvfGCnZBwQQkqfM9gk6h5jqQPBxpump",
+    "spaet": true,
+    "t": 1797948686.452232
+   },
+   {
+    "dauer": 25.252813816070557,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B2P1WtSY5VN5DMP6rjnVKnihJMzxpAnaWxib4pjapump",
+    "name": "red",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "red",
+    "t": 1797948712.958666
+   },
+   {
+    "dauer": 80.66580939292908,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "ibWJcL4r8pfdPo3YP3QzSo3abUGKpHdZjuVDQUupump",
+    "name": "AST SpaceMobile",
+    "sol": 85.00535912400001,
+    "spaet": false,
+    "symbol": "ASTS",
+    "t": 1797948715.2109733
+   },
+   {
+    "dauer": 118.23624920845032,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "5xP4dUHDmJzcwQEZEVdd6Kcpyg1RqpsM93zEDbRFpump",
+    "name": "I swear I wont sell until 1M",
+    "sol": 3.135837413999997,
+    "spaet": false,
+    "symbol": "SWEAR",
+    "t": 1797948879.0488565
    }
   ],
   "uebersicht": 1797948614.074641
