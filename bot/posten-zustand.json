@@ -1134,7 +1134,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8014,
+ "laeufe": 8015,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1144,39 +1144,6 @@
    1797983074.4435508
   ],
   "stunde": [
-   {
-    "dauer": 9.149949550628662,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "HeFTA58RU9osxv1rBZmjVj5eyLbgP87VQHpBs1rUpump",
-    "name": "t",
-    "sol": 4.545236643999999,
-    "spaet": false,
-    "symbol": "t",
-    "t": 1797979476.665135
-   },
-   {
-    "dauer": 9.369556188583374,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "4NZF1KDFv6Dv3Z9ZsQJ5y28NqWLAQNgvQtiDyjYGpump",
-    "name": "POst quantum dog",
-    "sol": 85.00535907199999,
-    "spaet": false,
-    "symbol": "PQD",
-    "t": 1797979565.0983436
-   },
-   {
-    "dauer": 265.8381698131561,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "HWyEmjYBqjNzCmuP3aKk9DTgPXzKBiEFxui771q2pump",
-    "name": "MAD PANDA",
-    "sol": 0.17312304400000042,
-    "spaet": false,
-    "symbol": "MADPAN",
-    "t": 1797979590.6028345
-   },
    {
     "mint": "EMtDdCFwEz6AAfZxiYiJwe4cGmKF2CmZFht5oMn3pump",
     "spaet": true,
@@ -1525,6 +1492,44 @@
     "spaet": false,
     "symbol": "XMASOL V2",
     "t": 1797982940.002855
+   },
+   {
+    "dauer": 67.13224720954895,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "FyTRp7AqemGhunEq5s54MPR2UZkGKp77bNdzVxzopump",
+    "name": "XMAS SOLANA V2",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XMASOL V2",
+    "t": 1797983102.9271955
+   },
+   {
+    "dauer": 59.80257868766785,
+    "ersteller_verkauft": true,
+    "kaeufer": 399,
+    "mint": "HQRYQzyus8VSEqkjzdfgfctWTbta855C9UM2fPFepump",
+    "name": "WE ARE SO BACK",
+    "sol": 83.37350374899987,
+    "spaet": false,
+    "symbol": "WASB",
+    "t": 1797983176.3560767
+   },
+   {
+    "mint": "AsV2pPQtHRf2sZERubcwPPoxEPpT68MErV87wSVBpump",
+    "spaet": true,
+    "t": 1797983291.629315
+   },
+   {
+    "dauer": 1102.4834349155426,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "8D4TMzPN1PwopnUt4iJc7oQwAoTTJyrKKUihcZmZpump",
+    "name": "AI Genesis",
+    "sol": 0.0026402430000000286,
+    "spaet": false,
+    "symbol": "AIG",
+    "t": 1797983372.1292052
    }
   ],
   "uebersicht": 1797980023.8282607
