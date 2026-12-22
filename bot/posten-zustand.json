@@ -1124,47 +1124,16 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7936,
+ "laeufe": 7937,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797958219.6397107,
    1797958520.2289586,
-   1797960078.3636122
+   1797960078.3636122,
+   1797960979.1693256
   ],
   "stunde": [
-   {
-    "dauer": 3.010831594467163,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Bi2zezZvv8p4z3rnA55qP8mxqp6UWjJR9cBkfz4yyx7E",
-    "name": "cap",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "cap",
-    "t": 1797957130.3019097
-   },
-   {
-    "mint": "fdaJBA8gQaBtXPyiXqvf1iwv9muWncWuS9ZoWfPpump",
-    "spaet": true,
-    "t": 1797957187.3145845
-   },
-   {
-    "dauer": 4.855420351028442,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HY7FHVvkzm2q81VtQYom7vCX1f2XGXnDBJWd2MtMw4kV",
-    "name": "cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "cat",
-    "t": 1797957272.8704975
-   },
-   {
-    "mint": "5pxt6pEDNPuDEYVUzQfV3NkZ4rKaDfJ9Mm38VXsDETCH",
-    "spaet": true,
-    "t": 1797957375.368851
-   },
    {
     "dauer": 736.1463327407837,
     "ersteller_verkauft": false,
@@ -1418,6 +1387,44 @@
     "spaet": false,
     "symbol": "KIN",
     "t": 1797960431.5500922
+   },
+   {
+    "dauer": 287.8621461391449,
+    "ersteller_verkauft": true,
+    "kaeufer": 508,
+    "mint": "AgBgYBajX5wJFAdVQi5SoXj3UASvyNpRKnEUiZhApump",
+    "name": "Crypto",
+    "sol": 75.7211129529999,
+    "spaet": false,
+    "symbol": "CRYPTO",
+    "t": 1797960729.9470844
+   },
+   {
+    "dauer": 11.57084035873413,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9TQ3BWvjtK6JPMvLSpLqWttQUz5sU31B2LwAkrixpump",
+    "name": "Classic Sol mascot",
+    "sol": 0.537883549,
+    "spaet": false,
+    "symbol": "Sage",
+    "t": 1797960765.1301517
+   },
+   {
+    "mint": "2oa2EXzs48qeuYM94BZH57ZWXtaiPqoEkFKEyGDzpump",
+    "spaet": true,
+    "t": 1797960777.5960543
+   },
+   {
+    "dauer": 32.411728382110596,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "GjBujp15npreWXjEVE7RDxFKjvczpjvDYxv7oHCqpump",
+    "name": "Dariowa⁠",
+    "sol": 85.00535908300002,
+    "spaet": false,
+    "symbol": "Dariowa",
+    "t": 1797960972.1653
    }
   ],
   "uebersicht": 1797960679.0910165
