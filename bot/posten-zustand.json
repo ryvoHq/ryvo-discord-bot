@@ -1118,106 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7814,
+ "laeufe": 7815,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1797926582.0941875
+  ],
   "stunde": [
-   {
-    "mint": "3YTNZaLu8Tdtu3m7dsDJf5PSzCVetRVabReynz3usdok",
-    "spaet": true,
-    "t": 1797922812.0926266
-   },
-   {
-    "mint": "4CAoBEXetfq1VCA6GpNabM38aoGkpGvaRk8ZdsVKarT9",
-    "spaet": true,
-    "t": 1797922852.1054995
-   },
-   {
-    "mint": "CVmsry6LnVXtBD5Y2bfuySdgRqE1nTWcDKdV19zdiWHg",
-    "spaet": true,
-    "t": 1797922859.2973094
-   },
-   {
-    "mint": "DTbvF95A6Z1nTLN61aQY1SLy7watKfRgRww1NNTppump",
-    "spaet": true,
-    "t": 1797922864.7588632
-   },
-   {
-    "mint": "9ppwdtB1nhoRHYU2CQuj1UiUeR8xQQhf7gREuF3Lpump",
-    "spaet": true,
-    "t": 1797922869.65771
-   },
-   {
-    "mint": "Hc6sZ2Xd7AcuX9WJV8aCoQBKHPyiCfTXGdfT7Bsjpump",
-    "spaet": true,
-    "t": 1797922878.2799063
-   },
-   {
-    "mint": "DUKFyszsq8udhbuN3SWdeZyQ4ZEBVeDFyyPzkxSspump",
-    "spaet": true,
-    "t": 1797922886.5840042
-   },
-   {
-    "mint": "DiNgqro2sFi6U31ActogcWDAEBpoHq1kkMA4b8e8pump",
-    "spaet": true,
-    "t": 1797922892.5047243
-   },
-   {
-    "mint": "6oHkKrasJ4ufiZuXm1CsY3VVh6UnCsx4iUWRorrEpump",
-    "spaet": true,
-    "t": 1797922899.5825539
-   },
-   {
-    "mint": "ArHh7ESUW87GaW4dnfUCweGd7xMZNMoX8msnRvLtfnwT",
-    "spaet": true,
-    "t": 1797922905.843517
-   },
-   {
-    "mint": "5ZFyJT2qbfoad1ToPLfeq3642e28pUrZtEzTzSr4mvrQ",
-    "spaet": true,
-    "t": 1797922912.7538655
-   },
-   {
-    "mint": "41Efizjrjbo4ZtzHBfHXWGcFbnGRFhkjdDr5X2xryh9d",
-    "spaet": true,
-    "t": 1797922916.9374135
-   },
-   {
-    "mint": "8TgA9BLpegqbPsJABTF5eHTdDnGYrcX1tFWEBy4Nnzeo",
-    "spaet": true,
-    "t": 1797922921.4716635
-   },
-   {
-    "mint": "2MAYoUMKWxmE1unS6MWHjJqKUoqp259RZRgaALTWHQiw",
-    "spaet": true,
-    "t": 1797922927.7147882
-   },
-   {
-    "mint": "CQtxeptZ5y7rMynh3DZtSLWMP89ZnjLcRgxv7vSBzrnx",
-    "spaet": true,
-    "t": 1797922932.7622259
-   },
-   {
-    "mint": "Gh48kCbHokvJYsQqJwpAgirmZkX4pHBNYsfDpr4wpump",
-    "spaet": true,
-    "t": 1797922937.4441402
-   },
-   {
-    "mint": "Fx7fJm4tbXYo6YKjqSNFXoAE3zi7byrHrAJtFyYfpump",
-    "spaet": true,
-    "t": 1797922942.4586306
-   },
-   {
-    "mint": "6Q9nK6pqX9Ew9kDZkWJwWiW2VMZGwB3mDnQByP4Rpump",
-    "spaet": true,
-    "t": 1797922947.537166
-   },
-   {
-    "mint": "BgPJwN1BSwn4Di11Q5Sot935QArPgZjvnrZFMTAJUbvw",
-    "spaet": true,
-    "t": 1797922954.4865785
-   },
    {
     "mint": "HUH17Kafo9MQwW2HsSZZUUQmEN57rbuzpTj3t4M7pump",
     "spaet": true,
@@ -1318,6 +1225,28 @@
     "spaet": false,
     "symbol": "VENOM",
     "t": 1797926243.345171
+   },
+   {
+    "dauer": 239.5755112171173,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "HKpktR6468pLSuv2VXFsKWCYJaJeVpfw7qJKd6mFpump",
+    "name": "INSTA GRAM",
+    "sol": 0.05557100000000009,
+    "spaet": false,
+    "symbol": "INTHEGRAM",
+    "t": 1797926367.1915135
+   },
+   {
+    "dauer": 1489.5205075740814,
+    "ersteller_verkauft": false,
+    "kaeufer": 334,
+    "mint": "GUWo6uZpYZjY8UgT2JY8EgCpCLV6rJMZVn8qE7KKpump",
+    "name": "Pve",
+    "sol": 88.64558330800007,
+    "spaet": false,
+    "symbol": "PVE",
+    "t": 1797926491.3720562
    }
   ],
   "uebersicht": 1797925981.9660628
@@ -1377,8 +1306,8 @@
    "zeit": 1797919284.9153016
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1797858000000,
-   "zeit": 1797861704.8072126
+   "t": 1797922800000,
+   "zeit": 1797926580.3870182
   }
  },
  "status_nachricht": "1575110333385801839",
