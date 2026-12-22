@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7965,
+ "laeufe": 7966,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1139,44 +1139,6 @@
    1797969068.1151047
   ],
   "stunde": [
-   {
-    "dauer": 37.66155242919922,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "BUSycnHrfEQXetbH2MYbPwvKfnqoxuN7TJWn7h4rpump",
-    "name": "Dogecoin⁠",
-    "sol": 85.00535913300003,
-    "spaet": false,
-    "symbol": "DOGE",
-    "t": 1797965837.4221919
-   },
-   {
-    "dauer": 181.59828972816467,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "F4zDkgRifoiVoom3AvGFnwVyXxDH8XG3ggf4aADBpump",
-    "name": "Santa Claus",
-    "sol": 85.005359152,
-    "spaet": false,
-    "symbol": "Santa",
-    "t": 1797965863.7842333
-   },
-   {
-    "mint": "Fjf732cWZqnqkcwiKjoCEDrAWqqTWhEC6YVgaWBwpump",
-    "spaet": true,
-    "t": 1797965939.3905768
-   },
-   {
-    "dauer": 363.06706500053406,
-    "ersteller_verkauft": true,
-    "kaeufer": 554,
-    "mint": "3bPbaQyFQd5uXhbGQFuBDLEr2KFUx8Q9q6hu9AJmpump",
-    "name": "Mona",
-    "sol": 85.50027428099982,
-    "spaet": false,
-    "symbol": "Mona",
-    "t": 1797965966.6624107
-   },
    {
     "dauer": 86.97340250015259,
     "ersteller_verkauft": true,
@@ -1427,6 +1389,27 @@
     "spaet": false,
     "symbol": "GollumRing",
     "t": 1797969071.4587886
+   },
+   {
+    "mint": "5bpK4YV9UGEvrGErChpYLBh4c7sdjkCUBSEC7VbCqt46",
+    "spaet": true,
+    "t": 1797969381.1630979
+   },
+   {
+    "mint": "3XoJoTcVsgsKfgXqeokxzkrdZqtpG6g8tXXNA5Grpump",
+    "spaet": true,
+    "t": 1797969427.28773
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump",
+    "name": "Bitcoin Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTCC",
+    "t": 1797969606.6179447
    }
   ],
   "uebersicht": 1797968106.2505434
