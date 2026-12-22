@@ -1118,29 +1118,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7838,
+ "laeufe": 7839,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797929931.5527964
+   1797929931.5527964,
+   1797933308.280055
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dm66G5NmkRhhqtYFngxhhWRZVSauU6ypQB1qpuupump",
-    "name": "Strategic Oil American Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOAR",
-    "t": 1797929408.9151125
-   },
-   {
-    "mint": "4uuXhUdZY45k2hEesMMyrM5enzsqipJ1knXRN2irpump",
-    "spaet": true,
-    "t": 1797929686.015549
-   },
    {
     "dauer": 1302.7482419013977,
     "ersteller_verkauft": false,
@@ -1301,9 +1286,20 @@
     "mint": "29QCvdBESZPLzYhNpEuht7351k9M6PjXFQf23YMapump",
     "spaet": true,
     "t": 1797932911.9172702
+   },
+   {
+    "dauer": 824.3972961902618,
+    "ersteller_verkauft": false,
+    "kaeufer": 693,
+    "mint": "7Ww9EmK2G3mAgmhSHALK2Gj5Fk7H5bcySQCvpV9fQxEL",
+    "name": "밈코인",
+    "sol": 85.00536236299985,
+    "spaet": false,
+    "symbol": "밈코인",
+    "t": 1797933102.0796432
    }
   ],
-  "uebersicht": 1797929631.4487123
+  "uebersicht": 1797933308.280055
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
