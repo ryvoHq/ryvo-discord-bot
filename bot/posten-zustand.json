@@ -1113,7 +1113,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7740,
+ "laeufe": 7741,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1123,22 +1123,6 @@
    1797905221.4717104
   ],
   "stunde": [
-   {
-    "mint": "HgfpLUxsQ5VzhG3tQtDH977hvcmbxVDa6iV4Aghppump",
-    "spaet": true,
-    "t": 1797902490.5448837
-   },
-   {
-    "dauer": 65.31856393814087,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "2PEz42Jszema1rkv1c2KiVqFZYGVcR6RDu7r3fB4pump",
-    "name": "Energy Substantiation",
-    "sol": 84.46777731499999,
-    "spaet": false,
-    "symbol": "WTIC",
-    "t": 1797902507.0979922
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1465,6 +1449,55 @@
     "mint": "9G3YivG1HLCHLgRJqHw4h6epAxco6v4eZ372Q1Q7pump",
     "spaet": true,
     "t": 1797905799.9601533
+   },
+   {
+    "dauer": 44.19906044006348,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "6VGEM5fBNWHLXyu7yodgrfeBS2ndzMDUFN3vjH55pump",
+    "name": "VRL",
+    "sol": 0.49106803199999965,
+    "spaet": false,
+    "symbol": "vrl",
+    "t": 1797905893.6030653
+   },
+   {
+    "dauer": 36.98370432853699,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "35GrajpZZ5KtUaDcbqQTEFuei6cGjA56bxPA4TL6pump",
+    "name": "Spanish Bull",
+    "sol": 19.68571290299999,
+    "spaet": false,
+    "symbol": "Bull",
+    "t": 1797905920.4424825
+   },
+   {
+    "mint": "E7Cbu2j1FpPu4apc6jVEvuDsjM4Tq3QP4CCTNWR1R8X6",
+    "spaet": true,
+    "t": 1797905970.6924775
+   },
+   {
+    "dauer": 1464.3906738758087,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BPB3fPRKUNT2WnrBx9zJPFd8mHvd6wTss2ZibFJF8LY7",
+    "name": "Cupsey",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Cupsey",
+    "t": 1797905971.3414733
+   },
+   {
+    "dauer": 17.665318965911865,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "AtGYgwXAghz4hLsJ7aXc7VZqoi9thZddVAWEVqEWB9tU",
+    "name": "Cedepo Team",
+    "sol": 0.857065072,
+    "spaet": false,
+    "symbol": "CEDEPO",
+    "t": 1797906074.7941532
    }
   ],
   "uebersicht": 1797902752.7987397
