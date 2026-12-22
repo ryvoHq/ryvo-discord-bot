@@ -1118,29 +1118,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7826,
+ "laeufe": 7827,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797926582.0941875
+   1797926582.0941875,
+   1797929931.5527964
   ],
   "stunde": [
-   {
-    "mint": "77fwaGXLC6U2kZcZZgSk8tVozakzUfpomzntic9Mpump",
-    "spaet": true,
-    "t": 1797926068.9923382
-   },
-   {
-    "dauer": 189.71922612190247,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "3N4PWtjKL2dafYTtwnWReCQgA38NFrVwPfGuaaSppump",
-    "name": "VENOM",
-    "sol": 0.9812657309999994,
-    "spaet": false,
-    "symbol": "VENOM",
-    "t": 1797926243.345171
-   },
    {
     "dauer": 239.5755112171173,
     "ersteller_verkauft": false,
@@ -1353,6 +1338,33 @@
     "spaet": false,
     "symbol": "SOAR",
     "t": 1797929408.9151125
+   },
+   {
+    "mint": "4uuXhUdZY45k2hEesMMyrM5enzsqipJ1knXRN2irpump",
+    "spaet": true,
+    "t": 1797929686.015549
+   },
+   {
+    "dauer": 1302.7482419013977,
+    "ersteller_verkauft": false,
+    "kaeufer": 582,
+    "mint": "64PENK27Zj1R8HzZKCbyRSd7UG7teB4THaUvmdzpump",
+    "name": "Doomscrolling",
+    "sol": 85.0053625069998,
+    "spaet": false,
+    "symbol": "Doomscrolling",
+    "t": 1797929760.8893719
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3yDzHXAqvvPszoovwJdVUeTM3SzYhdj8fKPWP2Dhpump",
+    "name": "NVDAUSDC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NVDA",
+    "t": 1797929924.7298598
    }
   ],
   "uebersicht": 1797929631.4487123
