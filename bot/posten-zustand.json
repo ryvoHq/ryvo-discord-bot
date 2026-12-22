@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7900,
+ "laeufe": 7901,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,17 +1132,6 @@
    1797950196.004669
   ],
   "stunde": [
-   {
-    "dauer": 132.72935819625854,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "4vjkBWz3gcJZevYg8ykvEhTXfz2EPVXngDKkjg4Epump",
-    "name": "beer",
-    "sol": 0.4714309780000002,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1797946760.43363
-   },
    {
     "dauer": 0.017078876495361328,
     "ersteller_verkauft": false,
@@ -1439,6 +1428,33 @@
     "spaet": false,
     "symbol": "Homie",
     "t": 1797950099.2866356
+   },
+   {
+    "dauer": 44.78222966194153,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "BHiReaeYhVFFcpA7aqcXKLefRDTjX6pZ37eX1P48GugL",
+    "name": "Lose",
+    "sol": 0.789894125,
+    "spaet": false,
+    "symbol": "LOSE",
+    "t": 1797950196.5062768
+   },
+   {
+    "mint": "ySGB82N6xB9XgwU36DC4C6UjzQMRrET1gQbi8zbpump",
+    "spaet": true,
+    "t": 1797950209.4328923
+   },
+   {
+    "dauer": 222.24406576156616,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "Dj6te63VxMdNccowfnUY6CCq3NxmEEyBLEoYvkT3DkWm",
+    "name": "YARKIN",
+    "sol": 0.03248673899999999,
+    "spaet": false,
+    "symbol": "YARKIN",
+    "t": 1797950211.991418
    }
   ],
   "uebersicht": 1797948614.074641
