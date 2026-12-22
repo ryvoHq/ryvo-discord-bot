@@ -1134,25 +1134,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8007,
+ "laeufe": 8008,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797979123.5531762,
-   1797980323.7586043
+   1797980323.7586043,
+   1797981273.122015
   ],
   "stunde": [
-   {
-    "dauer": 130.85412979125977,
-    "ersteller_verkauft": true,
-    "kaeufer": 396,
-    "mint": "HEz5iEB2DJcnp3V4tzBTV77kr17SPYU5BXTWrSQ8pump",
-    "name": "Venezuela Free",
-    "sol": 84.94659386500001,
-    "spaet": false,
-    "symbol": "Venezuela",
-    "t": 1797977520.3160195
-   },
    {
     "mint": "AViNQ8CGNHQYv9mcGkNmtURVGnWGgwMtG2fMQZbRUY47",
     "spaet": true,
@@ -1442,6 +1432,49 @@
     "mint": "HcpvoDwnDMScuZKNcv4VJfGAvr5LFcEGDzafCnRZpump",
     "spaet": true,
     "t": 1797980937.8156598
+   },
+   {
+    "dauer": 197.52790117263794,
+    "ersteller_verkauft": true,
+    "kaeufer": 434,
+    "mint": "A8vqprtGngCYBtGqmYS8CaRuBwnmcGERgmcHS1K8pump",
+    "name": "Skating claude",
+    "sol": 51.26636120399991,
+    "spaet": false,
+    "symbol": "ISKATE",
+    "t": 1797981008.9673605
+   },
+   {
+    "dauer": 237.73924231529236,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "9Ab52LM1w35WrviiD2zdhR9rVRd6vZx8q5TNgoFfpump",
+    "name": "DICE",
+    "sol": 0.9336531759999994,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1797981013.3552315
+   },
+   {
+    "mint": "BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump",
+    "spaet": true,
+    "t": 1797981085.0410104
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+    "name": "Fraude",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FRAUDE",
+    "t": 1797981137.5720232
+   },
+   {
+    "mint": "6NPmTyoEqYcbCtCTEyjhtRHhVtmb7NNzQdCmFoSnpump",
+    "spaet": true,
+    "t": 1797981223.8244252
    }
   ],
   "uebersicht": 1797980023.8282607
