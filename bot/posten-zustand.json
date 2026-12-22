@@ -1131,42 +1131,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7976,
+ "laeufe": 7977,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797969068.1151047,
    1797971167.5801435,
    1797971167.5801435
   ],
   "stunde": [
-   {
-    "dauer": 438.6585397720337,
-    "ersteller_verkauft": true,
-    "kaeufer": 352,
-    "mint": "AsLRivTXabYgPnr7BJ4Qf91ds3cmYP5NfeM21Urmpump",
-    "name": "EATCOIN",
-    "sol": 80.370900387,
-    "spaet": false,
-    "symbol": "EATCOIN",
-    "t": 1797968917.875426
-   },
-   {
-    "mint": "4JLieueaRDRoNLj1zxFzgonjN2g3wUBesaibxhdNN8QL",
-    "spaet": true,
-    "t": 1797968971.534689
-   },
-   {
-    "dauer": 520.9976313114166,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "6Yc3RtZq5dqj7YyKiEWMCeCHMqyCQPk3tHcbwGvbpump",
-    "name": "CardPokes ",
-    "sol": 0.14093849800000008,
-    "spaet": false,
-    "symbol": "GollumRing",
-    "t": 1797969071.4587886
-   },
    {
     "mint": "5bpK4YV9UGEvrGErChpYLBh4c7sdjkCUBSEC7VbCqt46",
     "spaet": true,
@@ -1418,9 +1390,91 @@
     "spaet": false,
     "symbol": "SEAN",
     "t": 1797972237.1366868
+   },
+   {
+    "dauer": 12.2355375289917,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "314ZJ9sHtdZ2JQQaQc4XWdCM5SjHjNwmUUJYG6tupump",
+    "name": "Anonymous Ant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ANONYMOUSANT",
+    "t": 1797972516.6954763
+   },
+   {
+    "dauer": 60.82983207702637,
+    "ersteller_verkauft": false,
+    "kaeufer": 59,
+    "mint": "GokHqGr4ocsNZKizQo2eaKzq2VadgZNrM7tWCuaTHdM3",
+    "name": "The Swiftie Era",
+    "sol": 84.95447857000002,
+    "spaet": false,
+    "symbol": "Taylor",
+    "t": 1797972573.5941033
+   },
+   {
+    "mint": "qB8jRJJifZGGbo5ZStTSYJnqusfP2AoRwr7gBfPpump",
+    "spaet": true,
+    "t": 1797972574.1610675
+   },
+   {
+    "dauer": 96.82253241539001,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3k1BjVSbZNJqgqWpP6EfX6XQUBskDi6f26fc41aspump",
+    "name": "Anonymous Ant",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ANONYMOUSANT",
+    "t": 1797972600.9086304
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DWTCvbgocRDXnTT2TuaB9cimpc8nF2fXmGm729yTFzxC",
+    "name": "BTC",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BTC",
+    "t": 1797972602.489833
+   },
+   {
+    "dauer": 43.43709850311279,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "9r1ZaxDwqEFGqZy3vsu5Tj7BwXz5xSxqVoW7hqFypump",
+    "name": "BLUE BALLS",
+    "sol": 0.641752088,
+    "spaet": false,
+    "symbol": "BLUE",
+    "t": 1797972618.9813757
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6n65p7Uad2xh2wLFCMegEYBhag8k67GfCsVNJTyDVvhJ",
+    "name": "botbook",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "botbook",
+    "t": 1797972665.8762562
+   },
+   {
+    "dauer": 237.83108592033386,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "7C4JSemreybqc969dxVma9t628PRLSxfvTWg9u5pLXDa",
+    "name": "tibbo syrup misery bear",
+    "sol": 1.045879794999999,
+    "spaet": false,
+    "symbol": "tbb",
+    "t": 1797972705.097953
    }
   ],
-  "uebersicht": 1797968106.2505434
+  "uebersicht": 1797972717.566568
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1436,7 +1490,7 @@
   "SPX": 1796424393.6692154,
   "TRUMP": 1796424691.6215265,
   "WIF": 1796475338.0823486,
-  "XRP": 1796844972.9766037,
+  "XRP": 1797972722.2488754,
   "kBONK": 1796424691.6215265,
   "kPEPE": 1797641593.0449376,
   "kSHIB": 1796424691.6215265,
