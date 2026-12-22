@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7800,
+ "laeufe": 7801,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1126,11 +1126,6 @@
    1797920186.199088
   ],
   "stunde": [
-   {
-    "mint": "GoYi1fuiftUNTRXX9GwsR9BdjvwVBX79zAYdsUDxpump",
-    "spaet": true,
-    "t": 1797918808.0990522
-   },
    {
     "dauer": 271.2687313556671,
     "ersteller_verkauft": false,
@@ -1275,6 +1270,17 @@
     "mint": "4TVvo2pcAWu7JV3ugt7oEyGDudHXeYFyZNNyHbCxpump",
     "spaet": true,
     "t": 1797922288.747982
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8woShHSMmsoCJDB4BmkRU1Uyrgk6Boy3tBnLmg2Kpump",
+    "name": "CashmereLabs",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CSM",
+    "t": 1797922393.6185844
    }
   ],
   "uebersicht": 1797922336.6473186
