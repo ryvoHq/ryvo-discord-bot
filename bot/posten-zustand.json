@@ -1113,23 +1113,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7729,
+ "laeufe": 7730,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797901553.631718
+   1797901553.631718,
+   1797903052.642893
   ],
   "stunde": [
-   {
-    "mint": "AcwSjJSVbCHaVfVxxkmBNFseE7dcg7jWQzxU7d3wpump",
-    "spaet": true,
-    "t": 1797899232.216882
-   },
-   {
-    "mint": "A1pKC5NWtVd38W34zPGHXaNRCpvh16M7Tj986KsPWgbw",
-    "spaet": true,
-    "t": 1797899385.0437725
-   },
    {
     "dauer": 34.206748485565186,
     "ersteller_verkauft": true,
@@ -1432,6 +1423,50 @@
     "spaet": false,
     "symbol": "DESIGNGA",
     "t": 1797902728.7428446
+   },
+   {
+    "dauer": 1171.7795391082764,
+    "ersteller_verkauft": false,
+    "kaeufer": 157,
+    "mint": "3nAB7pzJKWFbCdftayLFhyQK5ibb6CVG6cLzxgD5SixM",
+    "name": "DaCity",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DCTY",
+    "t": 1797902843.5214183
+   },
+   {
+    "dauer": 58.08242416381836,
+    "ersteller_verkauft": false,
+    "kaeufer": 314,
+    "mint": "2PiVLyXi3rFVYMCC5BCZZ7Df4shoFFHSPwYH4R1spump",
+    "name": "かぼちゃん",
+    "sol": 85.005359691,
+    "spaet": false,
+    "symbol": "Kabochan",
+    "t": 1797902959.907942
+   },
+   {
+    "dauer": 674.2959678173065,
+    "ersteller_verkauft": true,
+    "kaeufer": 336,
+    "mint": "HNSaw8zfn8K66GQHB92MauhNe7Ths6cy4DnUzUH6pump",
+    "name": "Slotflow",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SLOTFLOW",
+    "t": 1797902962.6465394
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
+    "name": "Full of milk organ",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1797903036.5177808
    }
   ],
   "uebersicht": 1797902752.7987397
