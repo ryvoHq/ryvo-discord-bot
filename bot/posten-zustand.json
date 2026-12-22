@@ -1118,27 +1118,11 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7809,
+ "laeufe": 7810,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
-    "spaet": true,
-    "t": 1797921204.1115174
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DWrDhjY9ybS9rhNhbvjZSF4joGwnfdu3nGdu483ipump",
-    "name": "CashmereLabs",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CSM",
-    "t": 1797921287.7565637
-   },
    {
     "mint": "7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump",
     "spaet": true,
@@ -1297,6 +1281,38 @@
     "spaet": false,
     "symbol": "Reel in",
     "t": 1797924427.5705032
+   },
+   {
+    "dauer": 18.73506259918213,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "ECE5NPWUgSJikEowZUdz2DGE1NPDazrPcSrhRHehpump",
+    "name": "SOLSAVER | Solana Recovery",
+    "sol": 85.005359129,
+    "spaet": false,
+    "symbol": "SOLSAVER",
+    "t": 1797924866.10599
+   },
+   {
+    "dauer": 293.89622807502747,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "GCwdMUNrXEnhYcE2JvEdhGpyUBYjN4cKx8mS78D76Uom",
+    "name": "X Payments",
+    "sol": 85.005359167,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797924893.1019485
+   },
+   {
+    "mint": "9eVfXuNEKT3mdVX7X4EUcZvHWs6G2EjjKKwm2uYvb5Yr",
+    "spaet": true,
+    "t": 1797925019.2407146
+   },
+   {
+    "mint": "4Jc4jnKRHJwUBnWsqV7GtxBJMkaLqgJQe3C9oSWjpump",
+    "spaet": true,
+    "t": 1797925020.170254
    }
   ],
   "uebersicht": 1797922336.6473186
