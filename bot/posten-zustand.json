@@ -1118,24 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7834,
+ "laeufe": 7835,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797929931.5527964
   ],
   "stunde": [
-   {
-    "dauer": 467.00305914878845,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4bSEgtxyurHPdSBwd7Vnh9nbBXrHbnQQ9pD8VRcspump",
-    "name": "auracat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AURACAT",
-    "t": 1797928260.326499
-   },
    {
     "dauer": 841.977174282074,
     "ersteller_verkauft": false,
@@ -1336,6 +1325,11 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1797931780.7485445
+   },
+   {
+    "mint": "C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump",
+    "spaet": true,
+    "t": 1797931995.2691925
    }
   ],
   "uebersicht": 1797929631.4487123
