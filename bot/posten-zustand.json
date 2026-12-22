@@ -1118,23 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7815,
+ "laeufe": 7816,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797926582.0941875
   ],
   "stunde": [
-   {
-    "mint": "HUH17Kafo9MQwW2HsSZZUUQmEN57rbuzpTj3t4M7pump",
-    "spaet": true,
-    "t": 1797923119.5934522
-   },
-   {
-    "mint": "DdCE7xVMNJ6e3rRZ3AL91eLq2zmiD3fy2gnWATUgpump",
-    "spaet": true,
-    "t": 1797923124.4031682
-   },
    {
     "dauer": 233.3890118598938,
     "ersteller_verkauft": true,
@@ -1247,6 +1237,39 @@
     "spaet": false,
     "symbol": "PVE",
     "t": 1797926491.3720562
+   },
+   {
+    "dauer": 1269.163762331009,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "Btb74RNnY4pYe8RhhrdzEecrK4Y3q5Qh5sxEa1RPCQuJ",
+    "name": "pvecat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "pvecat",
+    "t": 1797926815.6607165
+   },
+   {
+    "dauer": 1275.3542382717133,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "vSZrpRNJ28Lf6JbRZ81HdHMgW7bi8WV2r1pnGw78JUt",
+    "name": "catarmy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "catarmy",
+    "t": 1797926822.7973332
+   },
+   {
+    "dauer": 416.1021685600281,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "8BDsuT5iPtmJ3xhxphnEyBMEQkGGEnQgoguuREtkpump",
+    "name": "VENOM",
+    "sol": 1.1103662300000006,
+    "spaet": false,
+    "symbol": "VENOM",
+    "t": 1797926827.3998623
    }
   ],
   "uebersicht": 1797925981.9660628
