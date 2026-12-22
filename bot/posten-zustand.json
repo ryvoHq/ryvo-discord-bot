@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-21",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-21",
- "ebenen_krypto": "2026-12-21",
+ "ebenen_krypto": "2026-12-22",
  "ebenen_trad": "2026-12-21",
  "ezb_tag": "2026-12-21",
  "gesehen": [
@@ -1118,7 +1118,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7788,
+ "laeufe": 7789,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1269,6 +1269,17 @@
     "mint": "GoYi1fuiftUNTRXX9GwsR9BdjvwVBX79zAYdsUDxpump",
     "spaet": true,
     "t": 1797918808.0990522
+   },
+   {
+    "dauer": 271.2687313556671,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "98UhE12T1eayBToeS9T2uGUFLLMcL6tAPsQb1tbBpump",
+    "name": "Bilge Rat 2.0",
+    "sol": 0.5436131919999998,
+    "spaet": false,
+    "symbol": "BILGE",
+    "t": 1797919255.184648
    }
   ],
   "uebersicht": 1797918340.367871
@@ -1324,8 +1335,8 @@
    "zeit": 1797825679.7238054
   },
   "smt:BTC:ETH": {
-   "t": 1797847200000,
-   "zeit": 1797851018.372758
+   "t": 1797915600000,
+   "zeit": 1797919284.9153016
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1797858000000,
