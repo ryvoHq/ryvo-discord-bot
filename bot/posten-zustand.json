@@ -1130,11 +1130,11 @@
  ],
  "indizes_tag": "2026-12-22",
  "krypto_tag": "2026-12-22",
- "lab_log_tag": "2026-12-21",
+ "lab_log_tag": "2026-12-22",
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8015,
+ "laeufe": 8016,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1144,33 +1144,6 @@
    1797983074.4435508
   ],
   "stunde": [
-   {
-    "mint": "EMtDdCFwEz6AAfZxiYiJwe4cGmKF2CmZFht5oMn3pump",
-    "spaet": true,
-    "t": 1797979800.3590174
-   },
-   {
-    "dauer": 79.47829675674438,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "BiLQCvwY4YhBekNHvyqV1yrFhWxxu2YKm6LL5NBxpump",
-    "name": "mighty beans",
-    "sol": 0.7571608010000003,
-    "spaet": false,
-    "symbol": "beans",
-    "t": 1797979917.9746213
-   },
-   {
-    "dauer": 149.76061081886292,
-    "ersteller_verkauft": true,
-    "kaeufer": 3,
-    "mint": "DA9UYFbPdqd7pp7g8EtoRHdWwP6aTUAGs1CsoFzNpump",
-    "name": "TUNGTUNG SAHUR XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TUNGMAS",
-    "t": 1797979948.851914
-   },
    {
     "dauer": 933.2522275447845,
     "ersteller_verkauft": true,
@@ -1530,9 +1503,36 @@
     "spaet": false,
     "symbol": "AIG",
     "t": 1797983372.1292052
+   },
+   {
+    "mint": "EtpwAHUc72ekBrKnYb2hMNEKkAF5wUdNUtp16dZfn1pz",
+    "spaet": true,
+    "t": 1797983484.4603238
+   },
+   {
+    "dauer": 314.84581780433655,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "8yuUbhMLR6czQ8HAiPA93yrFaPR53Ww9JJ4XRE7Tpump",
+    "name": "🐈‍⬛ Fomo Cat 🐈‍⬛",
+    "sol": -0.13926736999999823,
+    "spaet": false,
+    "symbol": "FOMOCAT",
+    "t": 1797983501.341798
+   },
+   {
+    "dauer": 99.13144755363464,
+    "ersteller_verkauft": true,
+    "kaeufer": 327,
+    "mint": "Ccy3mmLfiAj92cAdaTtEbJjuFxwAgvCn9mHLGDCWpump",
+    "name": "makes Solana stronger",
+    "sol": 85.00535966000005,
+    "spaet": false,
+    "symbol": "MSS",
+    "t": 1797983593.028402
    }
   ],
-  "uebersicht": 1797980023.8282607
+  "uebersicht": 1797983673.6888916
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
