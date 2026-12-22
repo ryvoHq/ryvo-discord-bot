@@ -1124,24 +1124,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7893,
+ "laeufe": 7894,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797947114.9538324
   ],
   "stunde": [
-   {
-    "dauer": 277.13494205474854,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "E6LFrQiGVRhD9yhyiKB9DeMLWMzyHBUTqgu1HBAWpump",
-    "name": "DOGE PAID",
-    "sol": 0.17581119299999995,
-    "spaet": false,
-    "symbol": "DOGE PAID",
-    "t": 1797944989.4634511
-   },
    {
     "dauer": 201.58903098106384,
     "ersteller_verkauft": false,
@@ -1396,9 +1385,40 @@
     "mint": "97RrqpxfWqGg9xx2oqkW1LjAWnhat1UVFZr4BT7epump",
     "spaet": true,
     "t": 1797948246.1811259
+   },
+   {
+    "mint": "rAinhUs5HKAbULDaVhgeCGu2ybs5YD4fhkor5ckpump",
+    "spaet": true,
+    "t": 1797948333.433022
+   },
+   {
+    "mint": "ueyui5DGnVkauQ84Fgkwe6hefd6cDP3EgCAz3Eypump",
+    "spaet": true,
+    "t": 1797948406.9754372
+   },
+   {
+    "dauer": 1326.9223177433014,
+    "ersteller_verkauft": true,
+    "kaeufer": 71,
+    "mint": "G1Uaz7LsFUm3bE4tAaWzHoQknNvTB4VVoxczp1xvpump",
+    "name": "1SHARE",
+    "sol": 85.005359254,
+    "spaet": false,
+    "symbol": "1SHARE",
+    "t": 1797948428.1643047
+   },
+   {
+    "mint": "4aeZAPZpYxpvGCy1rNHZnv2YcMN1hYxeFrVFoWyXpu8J",
+    "spaet": true,
+    "t": 1797948450.1605504
+   },
+   {
+    "mint": "FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump",
+    "spaet": true,
+    "t": 1797948482.64098
    }
   ],
-  "uebersicht": 1797944927.7211175
+  "uebersicht": 1797948614.074641
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
