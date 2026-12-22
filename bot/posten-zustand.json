@@ -1118,36 +1118,13 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7827,
+ "laeufe": 7828,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797926582.0941875,
    1797929931.5527964
   ],
   "stunde": [
-   {
-    "dauer": 239.5755112171173,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "HKpktR6468pLSuv2VXFsKWCYJaJeVpfw7qJKd6mFpump",
-    "name": "INSTA GRAM",
-    "sol": 0.05557100000000009,
-    "spaet": false,
-    "symbol": "INTHEGRAM",
-    "t": 1797926367.1915135
-   },
-   {
-    "dauer": 1489.5205075740814,
-    "ersteller_verkauft": false,
-    "kaeufer": 334,
-    "mint": "GUWo6uZpYZjY8UgT2JY8EgCpCLV6rJMZVn8qE7KKpump",
-    "name": "Pve",
-    "sol": 88.64558330800007,
-    "spaet": false,
-    "symbol": "PVE",
-    "t": 1797926491.3720562
-   },
    {
     "dauer": 1269.163762331009,
     "ersteller_verkauft": false,
@@ -1365,6 +1342,17 @@
     "spaet": false,
     "symbol": "NVDA",
     "t": 1797929924.7298598
+   },
+   {
+    "dauer": 103.74813723564148,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "6uZECbMxphVZkeqrVeFsX16WkViiPszoPFcGoU4Spump",
+    "name": "VENOM",
+    "sol": 0.28364647899999995,
+    "spaet": false,
+    "symbol": "VENOM",
+    "t": 1797929942.459709
    }
   ],
   "uebersicht": 1797929631.4487123
