@@ -1124,90 +1124,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7927,
+ "laeufe": 7928,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797957019.8099937,
-   1797958219.6397107
+   1797958219.6397107,
+   1797958520.2289586
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump",
-    "name": "Santa Grinch",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SGRINCH",
-    "t": 1797954621.1869047
-   },
-   {
-    "dauer": 1139.7789099216461,
-    "ersteller_verkauft": false,
-    "kaeufer": 213,
-    "mint": "Bhq7Zjp8CKe5TNG8ocMxafmCBdd9geQKCS2ePCwNpump",
-    "name": "Umay Robot",
-    "sol": 43.41505517900001,
-    "spaet": false,
-    "symbol": "UMAY",
-    "t": 1797954676.8847342
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vUPTX3M6BrTcmAifsLPd84t84VnUC7U44WuutFPpump",
-    "name": "GTFS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797954686.732844
-   },
-   {
-    "mint": "2uj5pgjFrC5mXENzwzakD9xidTfF2c7JDSAGqYdqpump",
-    "spaet": true,
-    "t": 1797954755.1464956
-   },
-   {
-    "dauer": 3.6468136310577393,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GH5K5NJFKTyHKzFttjuRK6UPiafDJazBoVmmnNa7evbi",
-    "name": "Goy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOY",
-    "t": 1797954775.8783147
-   },
-   {
-    "mint": "9u5dXNqEVomcU63Z2oaBaKy6foBt3EuSxQjGpaeYpump",
-    "spaet": true,
-    "t": 1797954843.5586305
-   },
-   {
-    "dauer": 93.23589563369751,
-    "ersteller_verkauft": true,
-    "kaeufer": 553,
-    "mint": "EcNzfwMHGx2R61xVXTPDJXrU3uhBtsLFERDr3kkXpump",
-    "name": "Singularity Index 6900",
-    "sol": 80.53263056099999,
-    "spaet": false,
-    "symbol": "SI6900",
-    "t": 1797954861.1333988
-   },
-   {
-    "dauer": 109.29587888717651,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "7mJp8H8Ptqa4GgDt6YUYMfiTDiWdy8YRatbKQRhypump",
-    "name": "Kettle Dih",
-    "sol": 1.0054985740000004,
-    "spaet": false,
-    "symbol": "KD",
-    "t": 1797954910.6353703
-   },
    {
     "dauer": 98.39107847213745,
     "ersteller_verkauft": true,
@@ -1484,6 +1409,28 @@
     "spaet": false,
     "symbol": "FreeMoney",
     "t": 1797958152.3952317
+   },
+   {
+    "dauer": 268.3835368156433,
+    "ersteller_verkauft": true,
+    "kaeufer": 584,
+    "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
+    "name": "USERZERO",
+    "sol": 85.09184760500004,
+    "spaet": false,
+    "symbol": "USERZERO",
+    "t": 1797958325.56683
+   },
+   {
+    "dauer": 104.21431708335876,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "6iPGUpPftXQPTb3m24skdfqmqJgVfUrXotV5GToSpump",
+    "name": "You guys are getting paid?",
+    "sol": 0.02787075499999969,
+    "spaet": false,
+    "symbol": "GETPAID",
+    "t": 1797958388.8506315
    }
   ],
   "uebersicht": 1797957019.8099937
