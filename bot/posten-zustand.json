@@ -1131,7 +1131,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7945,
+ "laeufe": 7946,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1139,22 +1139,6 @@
    1797963220.723697
   ],
   "stunde": [
-   {
-    "mint": "7KHKZyDLm4aB7LU6AiN8XLsWNgugFmSfZMxSvivepump",
-    "spaet": true,
-    "t": 1797960412.5620952
-   },
-   {
-    "dauer": 457.01080226898193,
-    "ersteller_verkauft": false,
-    "kaeufer": 189,
-    "mint": "EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump",
-    "name": "Kinetic",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "KIN",
-    "t": 1797960431.5500922
-   },
    {
     "dauer": 287.8621461391449,
     "ersteller_verkauft": true,
@@ -1361,6 +1345,17 @@
     "spaet": false,
     "symbol": "MUNARA",
     "t": 1797963390.4685602
+   },
+   {
+    "dauer": 156.1206977367401,
+    "ersteller_verkauft": true,
+    "kaeufer": 500,
+    "mint": "9biM348uMA9Yat4o4D62Q4XwrapmRDqpSot95iqCpump",
+    "name": "Galois",
+    "sol": 76.99006361600007,
+    "spaet": false,
+    "symbol": "Galois",
+    "t": 1797964082.9788375
    }
   ],
   "uebersicht": 1797960679.0910165
