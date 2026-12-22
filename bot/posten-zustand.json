@@ -1131,40 +1131,14 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7963,
+ "laeufe": 7964,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797968406.1558354
+   1797968406.1558354,
+   1797969068.1151047
   ],
   "stunde": [
-   {
-    "mint": "HVXT8ptHKieKtDzfTZZGJ4QLjPZvMFwR3sj77Hznpump",
-    "spaet": true,
-    "t": 1797965199.9115813
-   },
-   {
-    "dauer": 50.12226223945618,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "7hu4921Xm3ubV5RHHougt41bSVxJMQGVZbhiPWJqpump",
-    "name": "wrapped orange",
-    "sol": 0.536948476,
-    "spaet": false,
-    "symbol": "oranges",
-    "t": 1797965201.3211205
-   },
-   {
-    "dauer": 69.87409901618958,
-    "ersteller_verkauft": true,
-    "kaeufer": 88,
-    "mint": "64dXpNuXTd67jDZptnSEPukJcCe6fGycLsUESiLbpump",
-    "name": "SPACEX SHARE",
-    "sol": 84.62714378500003,
-    "spaet": false,
-    "symbol": "SHARE",
-    "t": 1797965224.9752517
-   },
    {
     "mint": "GBE86LckYz9QM6sCvfCdUUFgpWzK7xro9xi3wXmPpump",
     "spaet": true,
@@ -1425,6 +1399,33 @@
     "spaet": false,
     "symbol": "34%",
     "t": 1797968696.6047888
+   },
+   {
+    "dauer": 129.4102325439453,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "9LVhGVTPNeSfaCHTAY1YHHERncG5WaRv6XfZYWYMpump",
+    "name": "Santa Claus",
+    "sol": 85.00535914900001,
+    "spaet": false,
+    "symbol": "Santa",
+    "t": 1797968801.6442637
+   },
+   {
+    "dauer": 438.6585397720337,
+    "ersteller_verkauft": true,
+    "kaeufer": 352,
+    "mint": "AsLRivTXabYgPnr7BJ4Qf91ds3cmYP5NfeM21Urmpump",
+    "name": "EATCOIN",
+    "sol": 80.370900387,
+    "spaet": false,
+    "symbol": "EATCOIN",
+    "t": 1797968917.875426
+   },
+   {
+    "mint": "4JLieueaRDRoNLj1zxFzgonjN2g3wUBesaibxhdNN8QL",
+    "spaet": true,
+    "t": 1797968971.534689
    }
   ],
   "uebersicht": 1797968106.2505434
