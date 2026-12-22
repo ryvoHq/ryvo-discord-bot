@@ -1124,7 +1124,7 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7882,
+ "laeufe": 7883,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1132,17 +1132,6 @@
    1797944629.1133323
   ],
   "stunde": [
-   {
-    "dauer": 0.0003345012664794922,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "FRmwTQUpFpT4Ltm2Vvjh1S2TLHwx3YcjkXRTeBoggAxp",
-    "name": "GoPro Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GCAT",
-    "t": 1797941865.7091172
-   },
    {
     "mint": "DmCVE6jRfggU8Lad7pg9qsDBSPjNEmtLc5NGHVqrpump",
     "spaet": true,
@@ -1364,6 +1353,22 @@
     "spaet": false,
     "symbol": "Tesera",
     "t": 1797945197.154139
+   },
+   {
+    "mint": "AW82ARQAShCVBvnpuvCEyLz3ZmanZtfn4XJ1yU5Lpump",
+    "spaet": true,
+    "t": 1797945323.2233362
+   },
+   {
+    "dauer": 6.5186614990234375,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "AfWx3GK5sHQp19nBcFPwRrrMakr7tJuJragauzej7MtL",
+    "name": "Nvidia Chip Lock",
+    "sol": 85.00535908,
+    "spaet": false,
+    "symbol": "CHIP LOCK",
+    "t": 1797945499.59994
    }
   ],
   "uebersicht": 1797944927.7211175
