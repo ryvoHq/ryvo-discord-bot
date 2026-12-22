@@ -1131,26 +1131,15 @@
  "lab_scan": "2026-12-22",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 7947,
+ "laeufe": 7948,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797960979.1693256,
    1797963220.723697,
-   1797964421.1367722
+   1797964421.1367722,
+   1797964720.2009726
   ],
   "stunde": [
-   {
-    "dauer": 32.411728382110596,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "GjBujp15npreWXjEVE7RDxFKjvczpjvDYxv7oHCqpump",
-    "name": "Dariowa⁠",
-    "sol": 85.00535908300002,
-    "spaet": false,
-    "symbol": "Dariowa",
-    "t": 1797960972.1653
-   },
    {
     "dauer": 162.29948925971985,
     "ersteller_verkauft": true,
@@ -1363,6 +1352,50 @@
     "spaet": false,
     "symbol": "Murley",
     "t": 1797964287.3584223
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump",
+    "name": "Pump Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPC",
+    "t": 1797964508.1451032
+   },
+   {
+    "dauer": 95.68467259407043,
+    "ersteller_verkauft": true,
+    "kaeufer": 634,
+    "mint": "BbriErQsCRvahugdtqejmmZVNUnXTzGnGhqxfAe8pump",
+    "name": "Junipercoin",
+    "sol": 85.00536014499993,
+    "spaet": false,
+    "symbol": "JUNIPER",
+    "t": 1797964512.4038675
+   },
+   {
+    "dauer": 565.7391345500946,
+    "ersteller_verkauft": true,
+    "kaeufer": 480,
+    "mint": "FzeFWDN6BgjBMhDuq7cfNwqFvp9s6eACBdpKAhGnpump",
+    "name": "Mona",
+    "sol": 79.65518088599985,
+    "spaet": false,
+    "symbol": "MONA",
+    "t": 1797964551.095135
+   },
+   {
+    "dauer": 336.250280380249,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "7TZWL3gKQZ1RjwM3RaVH9nCT449hK5birSEoMGUE3dr6",
+    "name": "Sensei BALUMIVY 842",
+    "sol": 0.3453268939999999,
+    "spaet": false,
+    "symbol": "SNSBLM",
+    "t": 1797964631.0931356
    }
   ],
   "uebersicht": 1797964421.1367722
