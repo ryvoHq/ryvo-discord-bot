@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8289,
+ "laeufe": 8290,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,33 +1182,6 @@
    1798059714.0544355
   ],
   "stunde": [
-   {
-    "dauer": 293.5069284439087,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "ZBuy4fmK45piJL194r1TrDFrrW2WeMMwZPSYVi9pump",
-    "name": "Kekius Prime",
-    "sol": 0.1459029419999999,
-    "spaet": false,
-    "symbol": "KEKPRIME",
-    "t": 1798056141.2150245
-   },
-   {
-    "mint": "CWFtf7Kq86JoDn6FrTnd82wyakquDKN743vkuNGapump",
-    "spaet": true,
-    "t": 1798056344.8280299
-   },
-   {
-    "dauer": 94.71619367599487,
-    "ersteller_verkauft": true,
-    "kaeufer": 429,
-    "mint": "32WsuTFczhUKatdb6aWKQxu6npYzJaLsHoVm2bg9pump",
-    "name": "car turttle",
-    "sol": 84.906368303,
-    "spaet": false,
-    "symbol": "TURTTLE",
-    "t": 1798056357.3465092
-   },
    {
     "dauer": 346.00804376602173,
     "ersteller_verkauft": false,
@@ -1583,9 +1556,69 @@
     "spaet": false,
     "symbol": "Yeti Yeti",
     "t": 1798059701.5824194
+   },
+   {
+    "mint": "F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump",
+    "spaet": true,
+    "t": 1798059714.8609564
+   },
+   {
+    "dauer": 568.2040500640869,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6stsY4s3EaNLkXwvNxX3KxxV3tDbsRVUJbvcxG5tpump",
+    "name": "Gopro",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOPRO",
+    "t": 1798059726.2120895
+   },
+   {
+    "dauer": 681.3510141372681,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7bSozS26hw8ssCzBsFVvWMLjT8BWhTWEakEqBwC4pump",
+    "name": "Gopro",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOPRO",
+    "t": 1798059839.6043158
+   },
+   {
+    "dauer": 792.5844357013702,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5MYLDa7fdw7y3imNjYB3aKsiCL84crvTuxKLFcwRpump",
+    "name": "Gopro",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOPRO",
+    "t": 1798059951.013307
+   },
+   {
+    "dauer": 140.7270565032959,
+    "ersteller_verkauft": true,
+    "kaeufer": 465,
+    "mint": "AhDMjtRbMPzzhCAz7ZX3bV6uZdDTvUc5vroJhC2Apump",
+    "name": "Smart Inu",
+    "sol": 85.00536001800002,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798059984.8503003
+   },
+   {
+    "dauer": 2014.37735247612,
+    "ersteller_verkauft": false,
+    "kaeufer": 550,
+    "mint": "BfaFcjYHjhWZjbSdQ9AXQgJGK1DgfHQzV3WpWmq5pump",
+    "name": "GoPro Cat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GPC",
+    "t": 1798059997.3784776
    }
   ],
-  "uebersicht": 1798056351.4757917
+  "uebersicht": 1798060014.5934622
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
