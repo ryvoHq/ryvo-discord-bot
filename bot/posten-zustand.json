@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8287,
+ "laeufe": 8288,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,28 +1182,6 @@
    1798058213.9615529
   ],
   "stunde": [
-   {
-    "dauer": 31.7035653591156,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "DYRoEVmp1Yidr2VNS9zbtfjms4HkvjB3tXjpmHYpump",
-    "name": "wtf",
-    "sol": 0.7419377549999997,
-    "spaet": false,
-    "symbol": "wtf",
-    "t": 1798055676.3966997
-   },
-   {
-    "dauer": 128.2727530002594,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "9UTtdHdTKMNHkTtyV6AVLQ6mHcXUcseNHpAavEivpump",
-    "name": "Kekius Prime",
-    "sol": 0.9502800539999996,
-    "spaet": false,
-    "symbol": "KEKPRIME",
-    "t": 1798055813.9671068
-   },
    {
     "dauer": 664.1106512546539,
     "ersteller_verkauft": true,
@@ -1539,6 +1517,39 @@
     "spaet": false,
     "symbol": "LION",
     "t": 1798058862.2444623
+   },
+   {
+    "dauer": 89.01142859458923,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HXa1eYc1AGvRmJZrSATiMgjifJMBUyQHRDqkF6Wzpump",
+    "name": "Gopro",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOPRO",
+    "t": 1798059246.2285419
+   },
+   {
+    "dauer": 0.0004153251647949219,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump",
+    "name": "ReadMyWallet",
+    "sol": 85.005359063,
+    "spaet": false,
+    "symbol": "READ",
+    "t": 1798059270.4147217
+   },
+   {
+    "dauer": 610.5551316738129,
+    "ersteller_verkauft": false,
+    "kaeufer": 429,
+    "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
+    "name": "GPRO",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GPRO",
+    "t": 1798059395.1476529
    }
   ],
   "uebersicht": 1798056351.4757917
