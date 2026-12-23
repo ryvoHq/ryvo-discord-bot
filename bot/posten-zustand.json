@@ -1136,26 +1136,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8029,
+ "laeufe": 8030,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797984642.2603047,
    1797986742.1331232,
-   1797986742.1331232
+   1797986742.1331232,
+   1797987417.3982713
   ],
   "stunde": [
-   {
-    "dauer": 99.13144755363464,
-    "ersteller_verkauft": true,
-    "kaeufer": 327,
-    "mint": "Ccy3mmLfiAj92cAdaTtEbJjuFxwAgvCn9mHLGDCWpump",
-    "name": "makes Solana stronger",
-    "sol": 85.00535966000005,
-    "spaet": false,
-    "symbol": "MSS",
-    "t": 1797983593.028402
-   },
    {
     "mint": "FkA7yjkDJdDSKzCMQV1zro9HmXf3A56h2zSS1DGvjDHN",
     "spaet": true,
@@ -1493,6 +1483,27 @@
     "spaet": false,
     "symbol": "FORTMAS",
     "t": 1797986988.1976743
+   },
+   {
+    "mint": "FJtB3taAntQphZDzFcmRdu7yPa4qXW1BbzK5H45Lpump",
+    "spaet": true,
+    "t": 1797987129.9794405
+   },
+   {
+    "mint": "Cg67tW5UKHjzeCqBeUUxHkvRRPtoW6Z18ggCKWt1pump",
+    "spaet": true,
+    "t": 1797987134.642111
+   },
+   {
+    "dauer": 566.9036109447479,
+    "ersteller_verkauft": true,
+    "kaeufer": 804,
+    "mint": "6HWxQETat4DJwHewmfPvWs5vEGcYvQGFvFWFMUmxpump",
+    "name": "Shield.fun",
+    "sol": 81.84486825699963,
+    "spaet": false,
+    "symbol": "SHIELD",
+    "t": 1797987416.5554075
    }
   ],
   "uebersicht": 1797983673.6888916
