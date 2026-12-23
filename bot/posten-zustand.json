@@ -1184,7 +1184,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8307,
+ "laeufe": 8308,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,16 +1192,6 @@
    1798062462.8302605
   ],
   "stunde": [
-   {
-    "mint": "3wPXnKQVPaixTbzNkd2JiwgB8fvoAAkVrDsZ7AfFpump",
-    "spaet": true,
-    "t": 1798061088.481837
-   },
-   {
-    "mint": "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump",
-    "spaet": true,
-    "t": 1798061304.9123402
-   },
    {
     "dauer": 961.9908125400543,
     "ersteller_verkauft": true,
@@ -1620,6 +1610,33 @@
     "spaet": false,
     "symbol": "PLEDGY",
     "t": 1798064608.2280645
+   },
+   {
+    "dauer": 220.10763382911682,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9sRYPCpxHheBnbcRfGZU5yutL5Cab7bznJaUVV8Spump",
+    "name": "Pledgy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PLEDGY",
+    "t": 1798064698.7753568
+   },
+   {
+    "mint": "EKePoCEY1LfQyZPEPpQLaShU2SfhzsnbE2rofV4pump",
+    "spaet": true,
+    "t": 1798064741.3220916
+   },
+   {
+    "dauer": 279.9545283317566,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ge6A4fkY2g76CEDxM9VPNYCNhWWQ2wcCWswgJbrdpump",
+    "name": "Pledgy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PLEDGY",
+    "t": 1798064758.930578
    }
   ],
   "uebersicht": 1798064322.9669335
