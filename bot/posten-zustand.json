@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8105,
+ "laeufe": 8106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1156,50 +1156,6 @@
    1798007354.3308687
   ],
   "stunde": [
-   {
-    "dauer": 75.56782746315002,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "HAb38zdMkn7k4pundHcQiGp73X7PbgyjqfK17tZzzvLx",
-    "name": "Spawn Protocol",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SPAWN",
-    "t": 1798004774.7346816
-   },
-   {
-    "dauer": 117.59474587440491,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "8ZgcQocDzpdMChkDX6DezqcJLtt3yLMxDiwAwniQbCAK",
-    "name": "MagicBean",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BEAN",
-    "t": 1798004827.0813003
-   },
-   {
-    "dauer": 15.629912853240967,
-    "ersteller_verkauft": false,
-    "kaeufer": 53,
-    "mint": "8hHzDdY7H6mzjjqQ99qF4c2yioJcH3R6bZMxdNMipump",
-    "name": "GORECATS",
-    "sol": 84.017704842,
-    "spaet": false,
-    "symbol": "GCATS",
-    "t": 1798004879.6194298
-   },
-   {
-    "dauer": 176.17877078056335,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "4SXkCRjk98vjohhTBs2mfk9UnFE5ZFWnuCr7rRSuUurS",
-    "name": "can't afford food",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FOOD",
-    "t": 1798004895.759755
-   },
    {
     "dauer": 399.2699131965637,
     "ersteller_verkauft": true,
@@ -1608,6 +1564,44 @@
     "spaet": false,
     "symbol": "HEGO",
     "t": 1798008252.0255468
+   },
+   {
+    "mint": "9CyLYwBh1SSH5MivzWHMcxUQrf9HpxMjj7j2WPywpump",
+    "spaet": true,
+    "t": 1798008409.55631
+   },
+   {
+    "dauer": 158.4071228504181,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "6SNBUfjugLH8MqcCsG8UnoiDq6h7e6b2jDjwp3LuMXe2",
+    "name": "Happy Cow",
+    "sol": 0.060228607,
+    "spaet": false,
+    "symbol": "COW",
+    "t": 1798008536.706673
+   },
+   {
+    "dauer": 68.99724102020264,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "7CNsop8zZ2XSEhrgzsbhtFdKirCS2EUjswR52pwB13tz",
+    "name": "PURRYANI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PURRYANI",
+    "t": 1798008547.7815235
+   },
+   {
+    "dauer": 135.32019519805908,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "ibkFQKTRyxmi3Vsdk7Fr77dvYAEHXyTzaKMk7rFRJRo",
+    "name": "flipdotmoney",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FLIP",
+    "t": 1798008626.1861382
    }
   ],
   "uebersicht": 1798006754.3761842
