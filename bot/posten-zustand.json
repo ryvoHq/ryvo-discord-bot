@@ -1147,32 +1147,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8131,
+ "laeufe": 8132,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798012283.8946176,
    1798013783.7845204,
    1798014083.476295,
    1798014383.7421129
   ],
   "stunde": [
-   {
-    "mint": "2dZbs4rYxWuL2XTf1kVoQskkhMbVCtG4HGS5o8VpmANK",
-    "spaet": true,
-    "t": 1798012145.1075044
-   },
-   {
-    "dauer": 557.3006348609924,
-    "ersteller_verkauft": true,
-    "kaeufer": 771,
-    "mint": "BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump",
-    "name": "BLOOD",
-    "sol": 85.20883565399977,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798012190.0045786
-   },
    {
     "dauer": 44.20705032348633,
     "ersteller_verkauft": false,
@@ -1413,6 +1396,28 @@
     "spaet": false,
     "symbol": "zChat",
     "t": 1798015602.8152719
+   },
+   {
+    "dauer": 43.78255558013916,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DYbhhjw9JABc15YW2xenKPebEFMAMKQeHcnJtJgvpump",
+    "name": "The Walking Crane",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TWC",
+    "t": 1798015738.2077177
+   },
+   {
+    "dauer": 46.35828685760498,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HhWzjCLpbbUe3eLh8eoR5rAvB4PSRLfrDXMczkA1pump",
+    "name": "The Walking Crane",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TWC",
+    "t": 1798015742.0743597
    }
   ],
   "uebersicht": 1798014083.476295
