@@ -1147,35 +1147,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8076,
+ "laeufe": 8077,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797998426.6998217
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump",
-    "name": "ZCash Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZEPE",
-    "t": 1797996797.0169802
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
-    "name": "Bitcoin Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BTCC",
-    "t": 1797996800.7789543
-   },
    {
     "dauer": 37.66724491119385,
     "ersteller_verkauft": true,
@@ -1556,6 +1534,22 @@
     "spaet": false,
     "symbol": "ZEPE",
     "t": 1798000177.5760064
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump",
+    "name": "Zolana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ZOLC",
+    "t": 1798000484.2012725
+   },
+   {
+    "mint": "DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump",
+    "spaet": true,
+    "t": 1798000533.9779913
    }
   ],
   "uebersicht": 1797999026.98166
