@@ -1172,36 +1172,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8283,
+ "laeufe": 8284,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798056052.2447193,
    1798056651.562378,
-   1798057914.244564
+   1798057914.244564,
+   1798058213.9615529
   ],
   "stunde": [
-   {
-    "mint": "6A9DpiuVvhd2u9HdnJS3US8X9FrUnd9q8A5U2oVfpump",
-    "spaet": true,
-    "t": 1798054408.1517103
-   },
-   {
-    "dauer": 25.541295766830444,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "CzmJfjEyc1xq4qzCjCk2SDs5R1EnE6P5QB6goow78Ahk",
-    "name": "Fox",
-    "sol": 1.1221918979999999,
-    "spaet": false,
-    "symbol": "FOX",
-    "t": 1798054454.4472141
-   },
-   {
-    "mint": "ErhpNbcrgivM26c9dXhnqVRLMPxJfkDfp93hYyd9pump",
-    "spaet": true,
-    "t": 1798054477.9897325
-   },
    {
     "dauer": 59.965362787246704,
     "ersteller_verkauft": false,
@@ -1497,6 +1477,39 @@
     "spaet": false,
     "symbol": "MM",
     "t": 1798057912.0114794
+   },
+   {
+    "dauer": 477.6952965259552,
+    "ersteller_verkauft": false,
+    "kaeufer": 336,
+    "mint": "Fqk1HUjchkWv3xUNZZLj8yoLS8KkN4LHWhFUoywZpump",
+    "name": "ARC8",
+    "sol": 73.01668271999998,
+    "spaet": false,
+    "symbol": "ARC8",
+    "t": 1798058012.0915587
+   },
+   {
+    "dauer": 30.393723249435425,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "4Sx1ZHck9mseTa1vbMdHCwuYxGYJHTvPk17uy4bnpump",
+    "name": "BetOnBlack",
+    "sol": 0.4428419599999999,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1798058081.6384194
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C4xHc8v3bBXqrUGmccfkbhJKtnFc6ocdf845d6mBpump",
+    "name": "Global Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOF",
+    "t": 1798058175.6932514
    }
   ],
   "uebersicht": 1798056351.4757917
