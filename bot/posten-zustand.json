@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8051,
+ "laeufe": 8052,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1144,33 +1144,6 @@
    1797991375.3726118
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9ffa3cxcaEd7VFfY65FeBSr4U7WCqAy73eNKUJ1Hpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1797989800.9218717
-   },
-   {
-    "mint": "9xWgCAxAJeWsBgNFRyuP7PZvSYGBbCVrf8UjWqmGpump",
-    "spaet": true,
-    "t": 1797989878.4781866
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump",
-    "name": "Pumpillions",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPILLIONS",
-    "t": 1797989892.8309739
-   },
    {
     "mint": "Er3pqgZBNkMb1vwtqxLPZzGdXK2dJaNznEtRc15Qpump",
     "spaet": true,
@@ -1551,6 +1524,27 @@
     "mint": "AAjfgQJoR3uAzdWWRvmEfXSrQjyQVqV9gmsZ2Qpw1YB3",
     "spaet": true,
     "t": 1797993127.257588
+   },
+   {
+    "mint": "HhCe6rqZCK7jXJyABVvDJyqYerwDxRPyzY9VH8jhpump",
+    "spaet": true,
+    "t": 1797993442.0636008
+   },
+   {
+    "mint": "DwbVvKfpwFK9Td5Jav1tkJyfwqpF6iCvgo4crx1DHRVf",
+    "spaet": true,
+    "t": 1797993542.4079413
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AJZgBsA5Niz1BcjxhyLKwdSuVyExTSPAKMKHSZyppump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1797993569.7462173
    }
   ],
   "uebersicht": 1797991671.3457067
