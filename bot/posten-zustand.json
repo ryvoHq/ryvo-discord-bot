@@ -1147,27 +1147,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8089,
+ "laeufe": 8090,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump",
-    "name": "Zolana Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZOLC",
-    "t": 1798000484.2012725
-   },
-   {
-    "mint": "DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump",
-    "spaet": true,
-    "t": 1798000533.9779913
-   },
    {
     "dauer": 403.61651945114136,
     "ersteller_verkauft": true,
@@ -1357,6 +1341,17 @@
     "mint": "2VH7Ux2LZaUDNb4HVbxhjeHSVvDNxrrb8ks4jXhDpump",
     "spaet": true,
     "t": 1798003948.9479203
+   },
+   {
+    "dauer": 42.45043921470642,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "HC4VpLJphaPqDXYo8KxGxrgPDrHzVQ5LCTqA1Xpupump",
+    "name": "ZCash Pepe",
+    "sol": 85.993013488,
+    "spaet": false,
+    "symbol": "ZEPE",
+    "t": 1798004242.3651092
    }
   ],
   "uebersicht": 1798003072.5188646
