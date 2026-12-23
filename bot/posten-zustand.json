@@ -1184,7 +1184,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8305,
+ "laeufe": 8306,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,61 +1192,6 @@
    1798062462.8302605
   ],
   "stunde": [
-   {
-    "dauer": 18.05190134048462,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E3QqRBTABtb8Duw9CHEauu3gNBdpQL359oCbHxb9pump",
-    "name": "GoPro Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPROCAT",
-    "t": 1798060520.429326
-   },
-   {
-    "dauer": 157.23187160491943,
-    "ersteller_verkauft": true,
-    "kaeufer": 427,
-    "mint": "FqDEJXYX89u6zL48rWw7TgGStPXzJmH3sUfSCP3epump",
-    "name": "Trench Santa",
-    "sol": 82.42784356199988,
-    "spaet": false,
-    "symbol": "TSANTA",
-    "t": 1798060562.1146173
-   },
-   {
-    "dauer": 66.5706136226654,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "299FzMYoeQWpMKQttzd4gpqLJj9gYorepG9vvJoupump",
-    "name": "Control The Future",
-    "sol": 0.6397406050000002,
-    "spaet": false,
-    "symbol": "FUTURE",
-    "t": 1798060602.7846465
-   },
-   {
-    "dauer": 139.4262194633484,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6Xr8yBuTGfGhQjF9mCLrpRaxBz7Ljc7xuKoPaisppump",
-    "name": "GoPro Cat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPROCAT",
-    "t": 1798060642.199949
-   },
-   {
-    "dauer": 208.88807082176208,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "3JDUCZAhsKY58TDEHFCEtBxy6mrmxaUYdAPxpFz2pump",
-    "name": "In This Town",
-    "sol": 0.11871887799999994,
-    "spaet": false,
-    "symbol": "ITT",
-    "t": 1798060648.7273452
-   },
    {
     "dauer": 27.47819709777832,
     "ersteller_verkauft": true,
@@ -1659,9 +1604,14 @@
     "spaet": false,
     "symbol": "tempo",
     "t": 1798063879.989982
+   },
+   {
+    "mint": "28L75NfgJACDvEfML7wnVywwbrbQ3ffJaVVfTo2Rpump",
+    "spaet": true,
+    "t": 1798064213.7749262
    }
   ],
-  "uebersicht": 1798060014.5934622
+  "uebersicht": 1798064322.9669335
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
