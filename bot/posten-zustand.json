@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8031,
+ "laeufe": 8032,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1146,38 +1146,6 @@
    1797987417.3982713
   ],
   "stunde": [
-   {
-    "mint": "37TwmgEZZG2e22sKm5V226xunsFjY2aNFnuRneivUE1f",
-    "spaet": true,
-    "t": 1797984139.852877
-   },
-   {
-    "mint": "7Ha1YRDEfUUPYN4LMUn4ASLizU9p1GpQurokibVapump",
-    "spaet": true,
-    "t": 1797984275.1834824
-   },
-   {
-    "dauer": 89.15215063095093,
-    "ersteller_verkauft": true,
-    "kaeufer": 626,
-    "mint": "GmHWjN38XCkLTahSpnL8B4A1GavudCgBzVbQsNBdpump",
-    "name": "Garbanzo",
-    "sol": 85.05474292899996,
-    "spaet": false,
-    "symbol": "GARBANZO",
-    "t": 1797984283.6960974
-   },
-   {
-    "dauer": 3.590421438217163,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "4w6P1k7w4Hqf7JSeQvRnarMZu9YVJxKW1hERS9kFpump",
-    "name": "NEW BITCOIN",
-    "sol": 85.717339112,
-    "spaet": false,
-    "symbol": "NBTC",
-    "t": 1797984393.388412
-   },
    {
     "dauer": 1.0518293380737305,
     "ersteller_verkauft": false,
@@ -1485,9 +1453,20 @@
     "spaet": false,
     "symbol": "Tripledemic",
     "t": 1797987696.2126684
+   },
+   {
+    "dauer": 190.2984812259674,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "DzaHmxwT94UcSc8N12Rsm34hay22gBf362pLK3pdpump",
+    "name": "GOD IS GOOD",
+    "sol": 85.005359133,
+    "spaet": false,
+    "symbol": "GOD IS GOOD",
+    "t": 1797987916.6444368
    }
   ],
-  "uebersicht": 1797983673.6888916
+  "uebersicht": 1797988017.3407216
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
