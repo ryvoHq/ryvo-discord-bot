@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8039,
+ "laeufe": 8040,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1146,50 +1146,6 @@
    1797989218.2468257
   ],
   "stunde": [
-   {
-    "dauer": 158.4692325592041,
-    "ersteller_verkauft": false,
-    "kaeufer": 551,
-    "mint": "4bHqRWEG3U6gqvyPYSTZXrr3MF92NduWdbCd2r6Gpump",
-    "name": "Degencat",
-    "sol": 81.34061392099996,
-    "spaet": false,
-    "symbol": "Degencat",
-    "t": 1797986272.6338391
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump",
-    "name": "Zolana classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZOLC",
-    "t": 1797986330.2122843
-   },
-   {
-    "dauer": 328.99354815483093,
-    "ersteller_verkauft": false,
-    "kaeufer": 357,
-    "mint": "5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump",
-    "name": "santahat reserve",
-    "sol": 85.94403315399998,
-    "spaet": false,
-    "symbol": "santahat",
-    "t": 1797986525.9110258
-   },
-   {
-    "dauer": 53.93091106414795,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "EbZi12bvQMMwWXYiRBG8SdWxeJeP6HjjZEto5ffkpump",
-    "name": "GIGACHAD XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "XMASCHAD",
-    "t": 1797986553.311749
-   },
    {
     "dauer": 607.7405726909637,
     "ersteller_verkauft": true,
@@ -1431,6 +1387,32 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1797989800.9218717
+   },
+   {
+    "mint": "9xWgCAxAJeWsBgNFRyuP7PZvSYGBbCVrf8UjWqmGpump",
+    "spaet": true,
+    "t": 1797989878.4781866
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump",
+    "name": "Pumpillions",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PUMPILLIONS",
+    "t": 1797989892.8309739
+   },
+   {
+    "mint": "Er3pqgZBNkMb1vwtqxLPZzGdXK2dJaNznEtRc15Qpump",
+    "spaet": true,
+    "t": 1797990008.348345
+   },
+   {
+    "mint": "3TJdHNhVViW4Wg4Y1ggx4Ykr6jCHA6nF3NNUabA5pump",
+    "spaet": true,
+    "t": 1797990070.204869
    }
   ],
   "uebersicht": 1797988017.3407216
