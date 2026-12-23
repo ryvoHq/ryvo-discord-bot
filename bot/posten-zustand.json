@@ -1172,65 +1172,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8240,
+ "laeufe": 8241,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798042574.884743,
    1798043773.7072232,
    1798044674.1448612,
    1798044974.2739923
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump",
-    "name": "USFF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1798042411.844067
-   },
-   {
-    "dauer": 223.27390599250793,
-    "ersteller_verkauft": true,
-    "kaeufer": 476,
-    "mint": "FdwrDhK3NkLbxxrp4h7NZ7uTbwH9ojabgutN9sKgpump",
-    "name": "Ink",
-    "sol": 83.44758972299998,
-    "spaet": false,
-    "symbol": "INK",
-    "t": 1798042555.253835
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
-    "name": "FCR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798042607.224535
-   },
-   {
-    "dauer": 88.93361854553223,
-    "ersteller_verkauft": true,
-    "kaeufer": 563,
-    "mint": "6MUwdXpP3jCYC2G6qLLZksCXG284GHVC2UcCc3t5pump",
-    "name": "moonshot",
-    "sol": 81.48726007099998,
-    "spaet": false,
-    "symbol": "MOONSHOT",
-    "t": 1798042614.9646463
-   },
-   {
-    "mint": "7bBye8fmb2DmRQERqdpCJkq1h6TdSxXwcyohE5tppump",
-    "spaet": true,
-    "t": 1798042624.219489
-   },
    {
     "dauer": 144.96143889427185,
     "ersteller_verkauft": true,
@@ -1601,6 +1551,33 @@
     "spaet": false,
     "symbol": "CHIMP",
     "t": 1798045961.2176316
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FZ56CLL2dhpcxvBnzKsJpyzqX32zZWi4jn56sXxYpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798046069.5393229
+   },
+   {
+    "mint": "Dy7tAeF4Up5nUGRbJDt1CYsgDbiHdyZgkKntD6CBpump",
+    "spaet": true,
+    "t": 1798046127.3465297
+   },
+   {
+    "dauer": 114.43199133872986,
+    "ersteller_verkauft": true,
+    "kaeufer": 563,
+    "mint": "9SBhGsQX8SMyQtYToJionu6zy9A3uFphxQy2LF2cpump",
+    "name": "Clawd",
+    "sol": 79.2212234029999,
+    "spaet": false,
+    "symbol": "Clawd",
+    "t": 1798046148.3572671
    }
   ],
   "uebersicht": 1798044974.2739923
