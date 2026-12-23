@@ -1157,62 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8209,
+ "laeufe": 8210,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798034581.6868234
   ],
   "stunde": [
-   {
-    "dauer": 616.691547870636,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "H9Bn2mSCTgUWMqTL8GVMDNTdr3syKK1xd1VQX5AjMjnz",
-    "name": "MaestroHuxbo",
-    "sol": -1.8368322039999998,
-    "spaet": false,
-    "symbol": "MAEST",
-    "t": 1798033866.7473948
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Da6HzwS9N2UoDkXZ5esT9G4VSueJTsqaYeJ16FGUd8xB",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798033922.113171
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4J1GojioAgRJ75vFpbSzxP4aSjYwFmc5Qy2VhToiXzr6",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798033934.8108203
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3ah8N8tWFVGxMkWpBS7UwLUtiNxjtdKVJfDJtTkf4wuw",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798033987.282864
-   },
-   {
-    "mint": "4YGVprmGCiPkoSbX5Vg55doi95ohQJuJARNCMHmQpump",
-    "spaet": true,
-    "t": 1798033998.8057625
-   },
    {
     "mint": "9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump",
     "spaet": true,
@@ -1540,9 +1491,36 @@
     "spaet": false,
     "symbol": "Pmarca",
     "t": 1798037285.6073909
+   },
+   {
+    "mint": "HuqYFEManPUPQYXRmYrdg4pmnBQhXp4KQJCDd6Nkpump",
+    "spaet": true,
+    "t": 1798037432.1516457
+   },
+   {
+    "dauer": 347.3439464569092,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "Dd6ZXNvvKjjoiXANVfAvjwqxFWHFXyTNNtZHQ8KKyUKs",
+    "name": "GAINBRO WEIRD RAVEN",
+    "sol": 0.11575726899999991,
+    "spaet": false,
+    "symbol": "GWR",
+    "t": 1798037521.312578
+   },
+   {
+    "dauer": 113.15446853637695,
+    "ersteller_verkauft": true,
+    "kaeufer": 583,
+    "mint": "HTMBcUGWvtJQZqmzoGCSKzjuWSYq8Y5Mmy7znjJwpump",
+    "name": "foodcoin",
+    "sol": 81.0955784199999,
+    "spaet": false,
+    "symbol": "foodcoin",
+    "t": 1798037593.8521543
    }
   ],
-  "uebersicht": 1798033980.9352298
+  "uebersicht": 1798037631.6028001
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
