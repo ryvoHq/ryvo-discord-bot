@@ -1157,24 +1157,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8191,
+ "laeufe": 8192,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798029072.1392822
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 262.36931586265564,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "9JnMiW1DKDt4FzPoGoXMrYMGEaXXGq2LTsssNuyapump",
-    "name": "SOLG",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOLG",
-    "t": 1798028932.5079103
-   },
    {
     "dauer": 134.3712089061737,
     "ersteller_verkauft": true,
@@ -1527,6 +1514,22 @@
     "spaet": false,
     "symbol": "FORTMAS",
     "t": 1798032398.894409
+   },
+   {
+    "dauer": 113.36289715766907,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "2Ny3Wu97L2HvezjU7MnFq1GxRYLbCvdPvJ3yJUyRTg86",
+    "name": "grunariwex",
+    "sol": 0.055426916000000104,
+    "spaet": false,
+    "symbol": "grunar",
+    "t": 1798032495.0221207
+   },
+   {
+    "mint": "7FRxb3YNdrnvvT2wEj1cwRbKpHqVKHP1pZQoULsopump",
+    "spaet": true,
+    "t": 1798032700.6583767
    }
   ],
   "uebersicht": 1798029372.1082547
