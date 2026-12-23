@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-23",
  "ebenen_krypto": "2026-12-23",
  "ebenen_trad": "2026-12-23",
- "ezb_tag": "2026-12-22",
+ "ezb_tag": "2026-12-23",
  "gesehen": [
   "https://www.moneycontrol.com/city/delhi-s-20-circle-rate-hike-after-12-years-is-too-little-too-late-article-14110091.html",
   "https://www.moneycontrol.com/news/business/markets/india-inc-raises-rs-3-1-lakh-crore-in-bonds-this-quarter-as-firms-brace-for-more-rbi-rate-hikes-14110074.html",
@@ -1157,35 +1157,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8212,
+ "laeufe": 8213,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798037930.4505348
+   1798037930.4505348,
+   1798038530.6285405,
+   1798038530.6285405
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4fLbhRMKUkXxEK7VAKES5QvaVnPHaVeS7SJrvLTHcqj4",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798034854.1331315
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "F6x94GV4h2xYwW1Waga6RLMKZ2Dirmf9sUtyCNkH4P54",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798034885.178154
-   },
    {
     "dauer": 91.78510332107544,
     "ersteller_verkauft": true,
@@ -1518,6 +1498,61 @@
     "mint": "5QxgPLEGbFK3zpbgFH47VzjQdCRpkU4FrziqKUNypump",
     "spaet": true,
     "t": 1798038207.51755
+   },
+   {
+    "dauer": 138.33566999435425,
+    "ersteller_verkauft": true,
+    "kaeufer": 8,
+    "mint": "J4DsGB7TU6kXMJqzNPmMXbnJWxuYPnJEvEiNWeKepump",
+    "name": "GainBro",
+    "sol": 1.3197303110000003,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1798038380.5342371
+   },
+   {
+    "dauer": 2275.321747779846,
+    "ersteller_verkauft": false,
+    "kaeufer": 676,
+    "mint": "4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump",
+    "name": "The doomscroller",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DOOMSCROLLER",
+    "t": 1798038414.5669007
+   },
+   {
+    "dauer": 142.52237963676453,
+    "ersteller_verkauft": true,
+    "kaeufer": 182,
+    "mint": "2a8ybF4cYh2RQJn6gvPxsQEDJph4dfMWiycJxNDGpump",
+    "name": "For You Pill",
+    "sol": 85.00535956899999,
+    "spaet": false,
+    "symbol": "FYP",
+    "t": 1798038473.213072
+   },
+   {
+    "dauer": 597.8107101917267,
+    "ersteller_verkauft": false,
+    "kaeufer": 107,
+    "mint": "62A5xUjsQ4zMNvAkg3z2WFECVRGi9uDcn6kQvwjEpump",
+    "name": "A Horse Everyday",
+    "sol": 88.57181993400008,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1798038481.9804401
+   },
+   {
+    "dauer": 578.4689409732819,
+    "ersteller_verkauft": false,
+    "kaeufer": 880,
+    "mint": "A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump",
+    "name": "The Pumpscroller",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Pumpscroller",
+    "t": 1798038509.179719
    }
   ],
   "uebersicht": 1798037631.6028001
