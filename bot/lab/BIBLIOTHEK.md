@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 23.12.2026 00:05 UTC · 21 abgeschlossen · 3 Gewinner · Summe -12.67R · 3 offen
+**Stand:** 23.12.2026 00:11 UTC · 21 abgeschlossen · 3 Gewinner · Summe -12.67R · 4 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -31,3 +31,4 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 22 | EUR/USD | short | 2026-12-17T00:11 | 1.0680 | 1.0787 | 1.0467 | offen | – | – |  |
 | 23 | PEPE | long | 2026-12-19T00:12 | 0.0040 | 0.0036 | 0.0048 | offen | – | – |  |
 | 24 | Nasdaq 100 | long | 2026-12-19T00:12 | 27,860 | 26,844 | 29,891 | offen | – | – |  |
+| 25 | HYPE | long | 2026-12-23T00:11 | 67.93 | 61.84 | 80.11 | offen | – | – |  |
