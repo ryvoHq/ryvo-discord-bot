@@ -1147,31 +1147,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8106,
+ "laeufe": 8107,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798006154.4321573,
    1798007054.063051,
-   1798007354.3308687
+   1798007354.3308687,
+   1798008930.5199468
   ],
   "stunde": [
-   {
-    "dauer": 399.2699131965637,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "8MMqZcxfSFGwj9tFEHyhuYHKjhD452BA824TXHyyEbNz",
-    "name": "19",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "19",
-    "t": 1798005129.0448675
-   },
-   {
-    "mint": "Evpm9i8fnvWt6KrvdJcfqVZbBfTxVi82eCp5EGk3pump",
-    "spaet": true,
-    "t": 1798005296.854415
-   },
    {
     "mint": "9vnJKkif6nLb5XSy3JNngktDLLqBTcVC3eXTZo6PrA3z",
     "spaet": true,
@@ -1602,6 +1587,50 @@
     "spaet": false,
     "symbol": "FLIP",
     "t": 1798008626.1861382
+   },
+   {
+    "dauer": 147.0705316066742,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "Bw8hmE6MpCVp3UMW3RGFdUhS85kdYTEZ1kFjQNRRPFKA",
+    "name": "The Billion Experiment",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BILLION",
+    "t": 1798008647.161145
+   },
+   {
+    "dauer": 154.2341821193695,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "56R2LzFxDw2WeHD1MJgVHYJEbzb4W1Yhmy7XNQzpunLw",
+    "name": "Foodcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FOOD",
+    "t": 1798008660.1317074
+   },
+   {
+    "dauer": 150.7729892730713,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "GhLSSRdbxNJ6nGxT7c6tyFnxUXrtDVrWVD9SVBpmUJ8o",
+    "name": "19",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "19",
+    "t": 1798008671.23258
+   },
+   {
+    "dauer": 264.1591548919678,
+    "ersteller_verkauft": true,
+    "kaeufer": 402,
+    "mint": "3CTgzeL3tDXLCwp4sLw73KZrhcKFvDaTPcorgp4jpump",
+    "name": "Monke",
+    "sol": 80.06708864199965,
+    "spaet": false,
+    "symbol": "Monke",
+    "t": 1798008773.9596677
    }
   ],
   "uebersicht": 1798006754.3761842
