@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8066,
+ "laeufe": 8067,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1157,43 +1157,6 @@
    1797995675.6691995
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "rAqPVtEXFu8nvjYZceMBSeKFhxnnVgxZGB635Hhpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1797993966.666946
-   },
-   {
-    "mint": "2CRShqHsp5jmKtweAiekDFzpLGH96fnyEjEPjR8Fpump",
-    "spaet": true,
-    "t": 1797993998.415371
-   },
-   {
-    "dauer": 509.0329170227051,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "DWAwwt9Ww1hziYaKPCbMrV4xiRDFTodPf5T6BMRApump",
-    "name": "MoonChacha",
-    "sol": 0.23858044100000025,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1797994059.3740396
-   },
-   {
-    "mint": "N7GkjSAT9NmLUXZgNt65goYWDaTodZ6pwPTEMLKpump",
-    "spaet": true,
-    "t": 1797994144.3241386
-   },
-   {
-    "mint": "BpEH15EDJMQw22PbR6F7rru5TXVuXvrcpRxCDUMTpump",
-    "spaet": true,
-    "t": 1797994154.2383606
-   },
    {
     "mint": "FPAHM6MoLeuFZ8DcpQvrmHdwNBW4T9VWX8WNXFoCpump",
     "spaet": true,
@@ -1591,6 +1554,44 @@
     "spaet": false,
     "symbol": "sol",
     "t": 1797997511.722827
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
+    "name": "No Claude",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOCLAUDE",
+    "t": 1797997576.3838553
+   },
+   {
+    "dauer": 53.905524015426636,
+    "ersteller_verkauft": false,
+    "kaeufer": 136,
+    "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+    "name": "Shibmas",
+    "sol": 85.00535928599996,
+    "spaet": false,
+    "symbol": "SHIBMAS",
+    "t": 1797997597.691298
+   },
+   {
+    "mint": "DgwgCoSM7PdPZj6b2zNcsFTNYevQc1m3XRf8ex7cpump",
+    "spaet": true,
+    "t": 1797997702.4329922
+   },
+   {
+    "dauer": 78.17434096336365,
+    "ersteller_verkauft": false,
+    "kaeufer": 325,
+    "mint": "3KHHP43q4iHuQPe52tSLnywZeyEmqpqjpk1v9DxHpump",
+    "name": "HeyPCB",
+    "sol": 86.54834061499992,
+    "spaet": false,
+    "symbol": "HEYPCB",
+    "t": 1797997784.4747212
    }
   ],
   "uebersicht": 1797995375.5638962
