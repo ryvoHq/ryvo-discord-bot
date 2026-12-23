@@ -1157,27 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8194,
+ "laeufe": 8195,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798033380.9710605
+  ],
   "stunde": [
-   {
-    "dauer": 55.20710015296936,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "J2QW4pcGGozAZafWZ9GY6VcMG69Kk4oKhECb6Q4bpump",
-    "name": "TRUMP IS ALIVE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ALIVE",
-    "t": 1798029505.9322205
-   },
-   {
-    "mint": "D8mFHVGoxdfZEmCHgMPa1shxsLyXZhp7PoFyfgpApump",
-    "spaet": true,
-    "t": 1798029727.907419
-   },
    {
     "mint": "4Ev8Gt7ht9R87wsZUnUj4gHtvkCTMsQYcUfL5rPbpump",
     "spaet": true,
@@ -1552,6 +1538,28 @@
     "spaet": false,
     "symbol": "GTA6",
     "t": 1798032994.648104
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7oAfs9qvj2cvU3Tgi3FQQLBWKogWWhsDKuy32ZZ4hNF6",
+    "name": "LBase",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LBase",
+    "t": 1798033341.053793
+   },
+   {
+    "dauer": 419.23302030563354,
+    "ersteller_verkauft": true,
+    "kaeufer": 645,
+    "mint": "B3ihBuf9BQFjjp6Y3rFEjZSgVcnUYGuW6dpnqa6Upump",
+    "name": "The Commons",
+    "sol": 78.87925342499939,
+    "spaet": false,
+    "symbol": "Commons",
+    "t": 1798033371.606124
    }
   ],
   "uebersicht": 1798029372.1082547
