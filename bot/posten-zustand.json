@@ -1184,81 +1184,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8301,
+ "laeufe": 8302,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798059714.0544355,
    1798060314.6460748,
    1798062162.5735986,
    1798062462.8302605
   ],
   "stunde": [
-   {
-    "dauer": 316.8198778629303,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7LuPudyiXESdQGNiDmKyuj4MmAg791pr6jhvXtV2pump",
-    "name": "Gopro",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPRO",
-    "t": 1798059474.2450979
-   },
-   {
-    "dauer": 170.9503788948059,
-    "ersteller_verkauft": true,
-    "kaeufer": 471,
-    "mint": "De6f5U4QMwzkSwgeM6qToAZqiFVXwrQj8p9fLfBnpump",
-    "name": "Health is Wealth⁠",
-    "sol": 85.00535981699998,
-    "spaet": false,
-    "symbol": "HEALTH",
-    "t": 1798059476.820744
-   },
-   {
-    "dauer": 444.4397313594818,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2u58N6MgkcdobB2HSMhrSzfwSSuZZMAFfAnTRk2jpump",
-    "name": "Gopro",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPRO",
-    "t": 1798059601.8464863
-   },
-   {
-    "mint": "FHB1dNFbYc8VozQnCGigvnDUCeiU9wq1NvA2rGUsKNYr",
-    "spaet": true,
-    "t": 1798059627.18871
-   },
-   {
-    "dauer": 909.0722651481628,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "9HuboMjCgsWttPY7mmYqopL6ZA4FHthSfVukDFXDpump",
-    "name": "YETi",
-    "sol": 0.43799569600000055,
-    "spaet": false,
-    "symbol": "Yeti Yeti",
-    "t": 1798059701.5824194
-   },
-   {
-    "mint": "F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump",
-    "spaet": true,
-    "t": 1798059714.8609564
-   },
-   {
-    "dauer": 568.2040500640869,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6stsY4s3EaNLkXwvNxX3KxxV3tDbsRVUJbvcxG5tpump",
-    "name": "Gopro",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPRO",
-    "t": 1798059726.2120895
-   },
    {
     "dauer": 681.3510141372681,
     "ersteller_verkauft": false,
@@ -1737,6 +1671,33 @@
     "spaet": false,
     "symbol": "QBTC",
     "t": 1798062981.149641
+   },
+   {
+    "mint": "j4h7V7XkLw2BmMmxSMMfgiGTQyKY6eJPC1C4ktepump",
+    "spaet": true,
+    "t": 1798063134.4773507
+   },
+   {
+    "dauer": 117.27614092826843,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5jsNpBpLkVV9iSnJS6VxHgU95cvgt8rVvY9n8LCgpump",
+    "name": "freg",
+    "sol": 1.4305403649999993,
+    "spaet": false,
+    "symbol": "freg",
+    "t": 1798063144.7403562
+   },
+   {
+    "dauer": 127.97633361816406,
+    "ersteller_verkauft": true,
+    "kaeufer": 557,
+    "mint": "EGqZPMmGc3q5ccAMv2ugBMzZYs2LP6Doom5doPiepump",
+    "name": "Raposa",
+    "sol": 84.72625992500024,
+    "spaet": false,
+    "symbol": "RAPOSA",
+    "t": 1798063168.0109596
    }
   ],
   "uebersicht": 1798060014.5934622
@@ -1784,12 +1745,12 @@
    "zeit": 1798052695.8073552
   },
   "fvg:xyz:SP500": {
-   "t": 1798012800000,
-   "zeit": 1798016532.9038994
+   "t": 1798059600000,
+   "zeit": 1798063361.454483
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798012800000,
-   "zeit": 1798016532.9038994
+   "t": 1798059600000,
+   "zeit": 1798063361.454483
   },
   "smt:BTC:ETH": {
    "t": 1797915600000,
@@ -1801,7 +1762,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-22",
+ "swing_tag": "2026-12-23",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-23"
