@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8050,
+ "laeufe": 8051,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1144,22 +1144,6 @@
    1797991375.3726118
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "P4UMjKDSoiDYUSTvWjUVcBxz4mHEDhnkjKpbvngpump",
-    "name": "Santa Claus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Santa",
-    "t": 1797989457.6145303
-   },
-   {
-    "mint": "EXsWSyrDRN4tJfTcPVWjRcuFQBsmieUt1ZoCjtfepump",
-    "spaet": true,
-    "t": 1797989539.8418338
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1557,6 +1541,16 @@
     "spaet": false,
     "symbol": "RESONODE",
     "t": 1797992662.6168597
+   },
+   {
+    "mint": "4Atx2CiGegQ53HNHqtvQkjeeVNgtZmaRERzRygswpump",
+    "spaet": true,
+    "t": 1797992985.9540448
+   },
+   {
+    "mint": "AAjfgQJoR3uAzdWWRvmEfXSrQjyQVqV9gmsZ2Qpw1YB3",
+    "spaet": true,
+    "t": 1797993127.257588
    }
   ],
   "uebersicht": 1797991671.3457067
