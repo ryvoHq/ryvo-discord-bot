@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8285,
+ "laeufe": 8286,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,26 +1182,6 @@
    1798058213.9615529
   ],
   "stunde": [
-   {
-    "mint": "86WHD6JmZ5khp1ur4Ws6u7QuZ1hF8sUHCqyLor6mpump",
-    "spaet": true,
-    "t": 1798054941.0697944
-   },
-   {
-    "mint": "GR5n8e7X4Yitcujo5ZBfpnRv3KFC7nTuswugfc8dpump",
-    "spaet": true,
-    "t": 1798054992.271652
-   },
-   {
-    "mint": "7kJSXCvzSSK8yJTGhB7QNEe4z3x1LY1TL8fmrrmYCRmZ",
-    "spaet": true,
-    "t": 1798055082.7823665
-   },
-   {
-    "mint": "D6jnkwcyGur21zXFHBY2wTbnAhi6pvBr8tjEGNRKpump",
-    "spaet": true,
-    "t": 1798055166.2965457
-   },
    {
     "dauer": 358.4335379600525,
     "ersteller_verkauft": true,
@@ -1510,6 +1490,44 @@
     "spaet": false,
     "symbol": "SOLB",
     "t": 1798058473.640285
+   },
+   {
+    "dauer": 80.96965956687927,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "H6Mq7DQqjwsdLE5r4VyP5qLEviuTZoNYeEWdEYZdwHEP",
+    "name": "Jensen Huang",
+    "sol": 0.10709263199999995,
+    "spaet": false,
+    "symbol": "HUANG",
+    "t": 1798058536.094112
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "z5T7DCsAuJKpjWqcykRgsStpyiefgL99tM7PTajpump",
+    "name": "Loadout",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LOAD",
+    "t": 1798058717.957991
+   },
+   {
+    "dauer": 778.6979148387909,
+    "ersteller_verkauft": false,
+    "kaeufer": 277,
+    "mint": "CrzAz5cE9kc8ZnvnVkjdALgmUGzky3XiJj62SPUb1ood",
+    "name": "Blood Pad",
+    "sol": 79.75532495299998,
+    "spaet": false,
+    "symbol": "BloodPad",
+    "t": 1798058765.8660989
+   },
+   {
+    "mint": "9DpGqZk9jJCgaHXNHPM5nrTf7D6vUYFLbx1mJEiRpump",
+    "spaet": true,
+    "t": 1798058795.0799994
    }
   ],
   "uebersicht": 1798056351.4757917
