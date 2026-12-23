@@ -1157,47 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8146,
+ "laeufe": 8147,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798016538.4553578,
    1798019583.6097558
   ],
   "stunde": [
-   {
-    "dauer": 601.8201887607574,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8Lb2NznDYVWKkhbTCLbaf89kZH4meWKXkti5pipApump",
-    "name": "The Walking Crane",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TWC",
-    "t": 1798016296.5035455
-   },
-   {
-    "dauer": 407.38797068595886,
-    "ersteller_verkauft": false,
-    "kaeufer": 523,
-    "mint": "EbF5NSP8sFwDbq3tNrAEK8YRtSeuYnssCMBwBLs7pump",
-    "name": "乙寶",
-    "sol": 85.00536081299988,
-    "spaet": false,
-    "symbol": "Yibao",
-    "t": 1798016440.2622902
-   },
-   {
-    "dauer": 110.23499798774719,
-    "ersteller_verkauft": false,
-    "kaeufer": 148,
-    "mint": "5cmpTfiNseG5qqLP4S4RWyLG9hp3MKHSPofs5RSTpump",
-    "name": "Trumpmas",
-    "sol": 85.00535920999998,
-    "spaet": false,
-    "symbol": "TRUMPMAS",
-    "t": 1798016441.7656713
-   },
    {
     "mint": "AwkNZyiCXDt1eWuD2BRHEp8bNF6ZAnf5QXQapX18pump",
     "spaet": true,
@@ -1523,6 +1489,17 @@
     "spaet": false,
     "symbol": "INUX",
     "t": 1798019874.139255
+   },
+   {
+    "dauer": 193.6466555595398,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "6hrNpvsuQMSrfj9GgnG6tbkwhCHjDcqW2C8KBSPdpump",
+    "name": "DICE",
+    "sol": -0.0457373340000001,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798019966.4825256
    }
   ],
   "uebersicht": 1798018383.6366918
