@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8201,
+ "laeufe": 8202,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,28 +1165,6 @@
    1798034581.6868234
   ],
   "stunde": [
-   {
-    "dauer": 306.619416475296,
-    "ersteller_verkauft": true,
-    "kaeufer": 67,
-    "mint": "FnjRCjNhiXr1TrpaLYutZrALJ3mQ1ZJKL2Q9zQuQpump",
-    "name": "ChimpMas",
-    "sol": 85.00535919699999,
-    "spaet": false,
-    "symbol": "ChimpMas",
-    "t": 1798031795.1835082
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3WzcUxDdeYdNUuhmz16z8L1TwLMXZsJ3oX7oJssjoTbV",
-    "name": "Shoot",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Shoot",
-    "t": 1798031876.8379455
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1552,6 +1530,22 @@
     "spaet": false,
     "symbol": "pepin",
     "t": 1798035107.9141748
+   },
+   {
+    "mint": "CLWT27jMG8swFfzD7KyECfXngreVMpbByhtHHBBXpump",
+    "spaet": true,
+    "t": 1798035187.59955
+   },
+   {
+    "dauer": 40.95509433746338,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "CN4XD8mjPDvEqpZUQWc2aRXmegPVugvu9Fwdixdepump",
+    "name": "Shoggoth",
+    "sol": 85.00535907899999,
+    "spaet": false,
+    "symbol": "Shoggoth",
+    "t": 1798035266.9476683
    }
   ],
   "uebersicht": 1798033980.9352298
