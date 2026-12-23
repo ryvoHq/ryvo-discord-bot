@@ -1157,29 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8149,
+ "laeufe": 8150,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798019583.6097558
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2wWesVzCW6vQ74LVFiwxsY5aaME9oarK4ARVuVqjpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798016991.232918
-   },
-   {
-    "mint": "813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump",
-    "spaet": true,
-    "t": 1798017088.1101549
-   },
    {
     "dauer": 138.49231386184692,
     "ersteller_verkauft": false,
@@ -1484,6 +1468,28 @@
     "spaet": false,
     "symbol": "DICE",
     "t": 1798019966.4825256
+   },
+   {
+    "dauer": 82.40320420265198,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2h5QarxQ3cGnA6Tum1es3ooGYZXM3wkojwxPEK5kjQYL",
+    "name": "Sir Zimemo",
+    "sol": 2.9475816900000003,
+    "spaet": false,
+    "symbol": "Sir",
+    "t": 1798020668.7794123
+   },
+   {
+    "dauer": 155.40029668807983,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "36TyaTsHjXULb4wSnhv4xJVHfDDxp16CjEsP2UThpump",
+    "name": "Miu Mochi",
+    "sol": 0.22848546799999997,
+    "spaet": false,
+    "symbol": "$MIUMO",
+    "t": 1798020799.400997
    }
   ],
   "uebersicht": 1798018383.6366918
