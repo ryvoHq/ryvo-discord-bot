@@ -1172,47 +1172,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8282,
+ "laeufe": 8283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798056052.2447193,
-   1798056651.562378
+   1798056651.562378,
+   1798057914.244564
   ],
   "stunde": [
-   {
-    "dauer": 48.02870440483093,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "46sBVwguSb18cPPu9YK4tbEP2Xw83T4Y3erhyBBApump",
-    "name": "Model 7",
-    "sol": 85.005359069,
-    "spaet": false,
-    "symbol": "7",
-    "t": 1798054085.4260054
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump",
-    "name": "Kekius Maximus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "KM",
-    "t": 1798054151.5823195
-   },
-   {
-    "dauer": 172.58673548698425,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "76cp63GdVQCXA5F2jJ6SxCvTq6f4TU8USMjF4zKLpump",
-    "name": "nuncat",
-    "sol": 0.13828148699999987,
-    "spaet": false,
-    "symbol": "nuncat",
-    "t": 1798054189.9910939
-   },
    {
     "mint": "6A9DpiuVvhd2u9HdnJS3US8X9FrUnd9q8A5U2oVfpump",
     "spaet": true,
@@ -1486,6 +1454,49 @@
     "mint": "9xwgwRvSatmXzfeWNyYi37pBaWSfiKLsDWq4ErMBpump",
     "spaet": true,
     "t": 1798057542.5220757
+   },
+   {
+    "mint": "BgzsyrtKLn5GSHiztbYHY6GuXSw9FD6L3iEVcfYFpump",
+    "spaet": true,
+    "t": 1798057656.391563
+   },
+   {
+    "mint": "41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump",
+    "spaet": true,
+    "t": 1798057657.724915
+   },
+   {
+    "dauer": 337.42638969421387,
+    "ersteller_verkauft": true,
+    "kaeufer": 520,
+    "mint": "3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump",
+    "name": "Violetcoin",
+    "sol": 85.83910747299991,
+    "spaet": false,
+    "symbol": "VIOLET",
+    "t": 1798057887.7327724
+   },
+   {
+    "dauer": 33.47970223426819,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "8iqY7Zj1uRM7P4RvqP3uRR4i6Aq4mPH4yBdJxnz9pump",
+    "name": "To Da MOOOOON",
+    "sol": 37.418789774,
+    "spaet": false,
+    "symbol": "TOGI",
+    "t": 1798057911.8157709
+   },
+   {
+    "dauer": 19.04440402984619,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "2UZBTHH35fTHd6TgunVb3gMNGtEieK2WtLcrJm3opump",
+    "name": "Mayhem Mania",
+    "sol": 0.6190616399999999,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1798057912.0114794
    }
   ],
   "uebersicht": 1798056351.4757917
