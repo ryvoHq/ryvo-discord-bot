@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8022,
+ "laeufe": 8023,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1145,27 +1145,6 @@
    1797984642.2603047
   ],
   "stunde": [
-   {
-    "mint": "3i5a6nqD4Eyf6xYjHsKxR19o6qZoeR6gEVFKRWvJSHjW",
-    "spaet": true,
-    "t": 1797981791.0865836
-   },
-   {
-    "mint": "uTHbGX2Z91nNaYsDEFAYsoPAsQHjamQxAN7Nxnbpump",
-    "spaet": true,
-    "t": 1797981873.6718588
-   },
-   {
-    "dauer": 371.94063234329224,
-    "ersteller_verkauft": false,
-    "kaeufer": 622,
-    "mint": "4X73kMMzMwJpB7PGxswgAwp3tFAvYvgfCjC7MFecpump",
-    "name": "SLOTE",
-    "sol": 64.19313190099969,
-    "spaet": false,
-    "symbol": "SLOTE",
-    "t": 1797981905.472003
-   },
    {
     "mint": "7o5YjUZ8JVnRatJutvXbXtL61PeyT4kJLRdKhuXjpump",
     "spaet": true,
@@ -1536,6 +1515,39 @@
     "spaet": false,
     "symbol": "WEBACK",
     "t": 1797985135.478135
+   },
+   {
+    "dauer": 38.19720387458801,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "DbYxm3HBDq9LJAWDhvVVhWYkHk54favh8MfiF6ddpump",
+    "name": "FORTNITE XMAS COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FORTMAS",
+    "t": 1797985257.291977
+   },
+   {
+    "dauer": 111.90428137779236,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "CnAaxztFV5DxGUMStrpZGYoJupzaLCQqzDMFLmiHpump",
+    "name": "SATOSHI BIRD",
+    "sol": 0.10773599700000006,
+    "spaet": false,
+    "symbol": "$SBIRD",
+    "t": 1797985355.3780591
+   },
+   {
+    "dauer": 280.5988097190857,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7Q7qUWRtkJbvei2sdjEPTyPSZ1K3xF5ueJk5PC5Ppump",
+    "name": "goku coin",
+    "sol": 0.2241815499999998,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1797985507.3132215
    }
   ],
   "uebersicht": 1797983673.6888916
