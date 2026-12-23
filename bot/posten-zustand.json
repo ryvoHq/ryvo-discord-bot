@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8200,
+ "laeufe": 8201,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,38 +1165,6 @@
    1798034581.6868234
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HNQGhTK9R2LyRpxvcEDsP1nh9mL34F5ADvpCJvJVGBrM",
-    "name": "eye",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "eye",
-    "t": 1798031309.0812984
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AHpg8RAm3yUwdEv55vBJoAuffk7stfCqwiZ4CPMK2mET",
-    "name": "eye",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "eye",
-    "t": 1798031344.7937653
-   },
-   {
-    "mint": "BdATFWYwY3K4cRbrtPX5FnLTowRJcBFzzUgWg1Qkpump",
-    "spaet": true,
-    "t": 1798031446.2293925
-   },
-   {
-    "mint": "8gGKPXjBXxUpAicDyaBr5dRiiqZ1zUg8CKMBXHnQavvi",
-    "spaet": true,
-    "t": 1798031503.0819016
-   },
    {
     "dauer": 306.619416475296,
     "ersteller_verkauft": true,
@@ -1551,6 +1519,39 @@
     "spaet": false,
     "symbol": "LET",
     "t": 1798034854.1331315
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "F6x94GV4h2xYwW1Waga6RLMKZ2Dirmf9sUtyCNkH4P54",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798034885.178154
+   },
+   {
+    "dauer": 91.78510332107544,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "DcGZBDMVAU9Nbv6tc5gUuYQcXBYXtppVDs2ZP2R4pump",
+    "name": "Mas Firr",
+    "sol": 1.4576863870000014,
+    "spaet": false,
+    "symbol": "FIRR",
+    "t": 1798034988.1449869
+   },
+   {
+    "dauer": 127.398366689682,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "4LLMrMhdmgmV74pSwBmQXv5xUTGryCLe7Lw8QUc5pump",
+    "name": "pepin",
+    "sol": 0.13404247100000014,
+    "spaet": false,
+    "symbol": "pepin",
+    "t": 1798035107.9141748
    }
   ],
   "uebersicht": 1798033980.9352298
