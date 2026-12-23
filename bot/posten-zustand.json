@@ -1184,7 +1184,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8300,
+ "laeufe": 8301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,72 +1194,6 @@
    1798062462.8302605
   ],
   "stunde": [
-   {
-    "dauer": 89.01142859458923,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HXa1eYc1AGvRmJZrSATiMgjifJMBUyQHRDqkF6Wzpump",
-    "name": "Gopro",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPRO",
-    "t": 1798059246.2285419
-   },
-   {
-    "dauer": 0.0004153251647949219,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump",
-    "name": "ReadMyWallet",
-    "sol": 85.005359063,
-    "spaet": false,
-    "symbol": "READ",
-    "t": 1798059270.4147217
-   },
-   {
-    "dauer": 610.5551316738129,
-    "ersteller_verkauft": false,
-    "kaeufer": 429,
-    "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
-    "name": "GPRO",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GPRO",
-    "t": 1798059395.1476529
-   },
-   {
-    "dauer": 116.15566158294678,
-    "ersteller_verkauft": true,
-    "kaeufer": 176,
-    "mint": "829MExYVqaKzb6AjNiUAkpZwykHEkkReGwsu7Tv9pump",
-    "name": "Doomscrolling Monkey",
-    "sol": 83.42511244200007,
-    "spaet": false,
-    "symbol": "Doomscroll",
-    "t": 1798059422.0321016
-   },
-   {
-    "dauer": 264.01428294181824,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EQzQK2HavNvBTwoHi6cEkmJAPfaBKf31Lz7ozuGjpump",
-    "name": "Gopro",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOPRO",
-    "t": 1798059422.9831705
-   },
-   {
-    "dauer": 223.15952897071838,
-    "ersteller_verkauft": true,
-    "kaeufer": 603,
-    "mint": "GXeYmpFMnaZ4emZc64Te8MSe4CVZWTNzLWizHLWFpump",
-    "name": "GoPro Inc",
-    "sol": 85.00536051599981,
-    "spaet": false,
-    "symbol": "GPRO",
-    "t": 1798059445.001482
-   },
    {
     "dauer": 316.8198778629303,
     "ersteller_verkauft": false,
@@ -1765,6 +1699,44 @@
     "spaet": false,
     "symbol": "PITBULL",
     "t": 1798062691.8879905
+   },
+   {
+    "mint": "AjDibUH4NJxdhVvcxRU3dd1TBPcJksq4yJQVTTcvpump",
+    "spaet": true,
+    "t": 1798062829.9966989
+   },
+   {
+    "dauer": 801.184873342514,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "47Sj18LjCne8Nu6ZjfcMgVqZ5728Qtc39RXYzSkpdWUJ",
+    "name": "Super Octopus",
+    "sol": 1.0692273370000003,
+    "spaet": false,
+    "symbol": "OCTOPUS",
+    "t": 1798062885.6276143
+   },
+   {
+    "dauer": 74.48764276504517,
+    "ersteller_verkauft": true,
+    "kaeufer": 221,
+    "mint": "B5A7EGuZWpb2ytnXE9v1jMmgd1Z8fDQRadYRpUMApump",
+    "name": "Department of SEAFOOD",
+    "sol": 74.47262039199995,
+    "spaet": false,
+    "symbol": "SEAFOOD",
+    "t": 1798062962.7527227
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7uMVCvfisMtrEaZAhWeZrZBWANiUAzVMU9PJMFUrpump",
+    "name": "Quantum Proof Bitcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QBTC",
+    "t": 1798062981.149641
    }
   ],
   "uebersicht": 1798060014.5934622
