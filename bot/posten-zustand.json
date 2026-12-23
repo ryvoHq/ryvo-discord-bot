@@ -1157,81 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8226,
+ "laeufe": 8227,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798038530.6285405,
-   1798038530.6285405,
    1798040382.571993
   ],
   "stunde": [
-   {
-    "dauer": 138.33566999435425,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "J4DsGB7TU6kXMJqzNPmMXbnJWxuYPnJEvEiNWeKepump",
-    "name": "GainBro",
-    "sol": 1.3197303110000003,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1798038380.5342371
-   },
-   {
-    "dauer": 2275.321747779846,
-    "ersteller_verkauft": false,
-    "kaeufer": 676,
-    "mint": "4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump",
-    "name": "The doomscroller",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DOOMSCROLLER",
-    "t": 1798038414.5669007
-   },
-   {
-    "dauer": 142.52237963676453,
-    "ersteller_verkauft": true,
-    "kaeufer": 182,
-    "mint": "2a8ybF4cYh2RQJn6gvPxsQEDJph4dfMWiycJxNDGpump",
-    "name": "For You Pill",
-    "sol": 85.00535956899999,
-    "spaet": false,
-    "symbol": "FYP",
-    "t": 1798038473.213072
-   },
-   {
-    "dauer": 597.8107101917267,
-    "ersteller_verkauft": false,
-    "kaeufer": 107,
-    "mint": "62A5xUjsQ4zMNvAkg3z2WFECVRGi9uDcn6kQvwjEpump",
-    "name": "A Horse Everyday",
-    "sol": 88.57181993400008,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1798038481.9804401
-   },
-   {
-    "dauer": 578.4689409732819,
-    "ersteller_verkauft": false,
-    "kaeufer": 880,
-    "mint": "A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump",
-    "name": "The Pumpscroller",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Pumpscroller",
-    "t": 1798038509.179719
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EwCNC4vSeKR8cvUcPg7iJ3c2z74Ayu54uwZFNuC2pump",
-    "name": "67MAS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "67MAS",
-    "t": 1798038560.849784
-   },
    {
     "dauer": 4.435460567474365,
     "ersteller_verkauft": false,
@@ -1580,6 +1512,44 @@
     "spaet": false,
     "symbol": "SANTARALLY",
     "t": 1798041787.0793953
+   },
+   {
+    "mint": "GMcjrwLRrbTNj1QbReJyqfEWDqAqH7AaqsZATpaEpump",
+    "spaet": true,
+    "t": 1798042043.2960646
+   },
+   {
+    "dauer": 1.955106258392334,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fu9FxmSc5sxBjL6RkufyRN6KiQ3V67iMRXd4uCgJ6bXu",
+    "name": "bob",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1798042064.1677794
+   },
+   {
+    "dauer": 2.705029010772705,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9sVzDJgzw8aArMvxaUaGN6NwH7L2wFSWbCk8QCzKPh4b",
+    "name": "Chud",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CHUD",
+    "t": 1798042080.6385436
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MNMVawr8ugFzGY4rQhHLmrpL3fswZRDB7bvDx6tpump",
+    "name": "FCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798042251.1236827
    }
   ],
   "uebersicht": 1798041282.1146793
