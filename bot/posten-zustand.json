@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8183,
+ "laeufe": 8184,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,38 +1165,6 @@
    1798029072.1392822
   ],
   "stunde": [
-   {
-    "dauer": 154.83103251457214,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "3hbTcNpt6A2pzFFjTa8bAjJtpDipcKaD9UAzRKVCkHHp",
-    "name": "Toucan",
-    "sol": 0.09202306699999951,
-    "spaet": false,
-    "symbol": "TOUCAN",
-    "t": 1798026463.2002058
-   },
-   {
-    "dauer": 55.25722312927246,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "BoM2DJyMmYZsT5XAdpJstjLpkeV5hQXRAPugJhZepump",
-    "name": "Black Pepe",
-    "sol": 0.09501308200000087,
-    "spaet": false,
-    "symbol": "BPEPE",
-    "t": 1798026503.2158787
-   },
-   {
-    "mint": "9duEiybhp5UN53HC19TquuWxaCQnUrzBP7RaDM8vpump",
-    "spaet": true,
-    "t": 1798026551.9404302
-   },
-   {
-    "mint": "9JaZk7NDtLRb6eKMKQVpX92ZKVASqnaLmhitqXW1pump",
-    "spaet": true,
-    "t": 1798026694.5670726
-   },
    {
     "dauer": 17.337486743927002,
     "ersteller_verkauft": true,
@@ -1412,6 +1380,28 @@
     "mint": "4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump",
     "spaet": true,
     "t": 1798029997.5545697
+   },
+   {
+    "dauer": 1.0429489612579346,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "HDcdqviXstiMub48tagz38GkvfR9iep1Sszfui4npump",
+    "name": "WHITE COIN",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WHITECOIN",
+    "t": 1798030233.7364028
+   },
+   {
+    "dauer": 118.3662211894989,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "EeYG8HerY816aZPXxXMxMhZGfK3acWRuTyALAqRVa1Ks",
+    "name": "FOXITA",
+    "sol": 0.09596403899999995,
+    "spaet": false,
+    "symbol": "FOXITA",
+    "t": 1798030236.3344505
    }
   ],
   "uebersicht": 1798029372.1082547
