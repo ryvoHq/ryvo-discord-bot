@@ -1147,60 +1147,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8086,
+ "laeufe": 8087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 36.91277241706848,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "DBN5pPk2mmNHzfxFAmwaXczME8H8YVudEo346ff5pump",
-    "name": "🐸 Moon Frog",
-    "sol": 0.8429120170000001,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1797999503.0366828
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CoZ5LhsRhbHNhowsKytwmWV4Sd2qsy7wbHV5xtJWpump",
-    "name": "Zolana Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZOLC",
-    "t": 1797999514.2418575
-   },
-   {
-    "dauer": 27.939104080200195,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "66znmBSA5HKBpgwvpHs3iV5b8HgiSa1kHC3hdFQy6MML",
-    "name": "Dough",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DOUGH",
-    "t": 1797999582.8342292
-   },
-   {
-    "mint": "8UGeSb29didW7AgRVZaWYyZ87EoN8PszJCMReeVepump",
-    "spaet": true,
-    "t": 1797999634.160969
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1797999639.859527
-   },
    {
     "mint": "8YEQAbm2n5aGWGckHbT91oJ23wxPnuqt5Xzrgfxapump",
     "spaet": true,
@@ -1400,6 +1351,39 @@
     "spaet": false,
     "symbol": "CRYST",
     "t": 1798002832.8744557
+   },
+   {
+    "dauer": 201.29696011543274,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "BdefBqU8BKpkqxBZF9FpBto9f41cxzvZiDofySSXpump",
+    "name": "EVILcoin",
+    "sol": 1.4289625999999997,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1798003077.500044
+   },
+   {
+    "dauer": 92.18642401695251,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "2SesxsEivDo35PQy7sL9X1YGSmYiELg3CFgCX9qn6EDp",
+    "name": "reactor",
+    "sol": 0.1816089419999994,
+    "spaet": false,
+    "symbol": "re27",
+    "t": 1798003112.5029829
+   },
+   {
+    "dauer": 356.04320096969604,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "CUNpNEi2gCJc4HHFUxbbgnFfz7xx1bdJLZW7QCVxNRQw",
+    "name": "Tiny Hippo",
+    "sol": 0.05556150600000024,
+    "spaet": false,
+    "symbol": "HIPPO",
+    "t": 1798003204.2627282
    }
   ],
   "uebersicht": 1798003072.5188646
