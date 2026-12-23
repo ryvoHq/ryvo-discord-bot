@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-23",
  "ebenen_krypto": "2026-12-23",
- "ebenen_trad": "2026-12-22",
+ "ebenen_trad": "2026-12-23",
  "ezb_tag": "2026-12-22",
  "gesehen": [
   "https://www.moneycontrol.com/city/delhi-s-20-circle-rate-hike-after-12-years-is-too-little-too-late-article-14110091.html",
@@ -1157,16 +1157,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8172,
+ "laeufe": 8173,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "Hf75kM52yAt94gjWKUQQMnHkC2JMMXiuPBYrp1khpump",
-    "spaet": true,
-    "t": 1798023656.4596353
-   },
    {
     "mint": "5KbnvZmPc1mst5GkuQ4gwmsBKnw8UJ6s2nZVYopWpump",
     "spaet": true,
@@ -1477,6 +1472,38 @@
     "spaet": false,
     "symbol": "WITHOUT",
     "t": 1798026841.818217
+   },
+   {
+    "dauer": 206.35521793365479,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "7meKpptE984NUXkhuCj87fpVFjBh5hrrksFGBqAPEdVK",
+    "name": "MORANAVY",
+    "sol": 0.06976363299999774,
+    "spaet": false,
+    "symbol": "MRNVY",
+    "t": 1798027001.7547684
+   },
+   {
+    "mint": "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump",
+    "spaet": true,
+    "t": 1798027083.5167675
+   },
+   {
+    "dauer": 39.20420813560486,
+    "ersteller_verkauft": false,
+    "kaeufer": 55,
+    "mint": "FfbY96gYt2oSor4j5xTP6ACULmkod7VcT1Fj8ijYpump",
+    "name": "flipdotmoney",
+    "sol": 85.005359137,
+    "spaet": false,
+    "symbol": "FLIP",
+    "t": 1798027174.495427
+   },
+   {
+    "mint": "9aYhsGARGoQhMjfVoPa1i6RE8VzoCvqviDyKvruDpump",
+    "spaet": true,
+    "t": 1798027271.806011
    }
   ],
   "uebersicht": 1798025714.2480154
