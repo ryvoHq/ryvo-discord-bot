@@ -1157,35 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8196,
+ "laeufe": 8197,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798033380.9710605
   ],
   "stunde": [
-   {
-    "dauer": 1.0429489612579346,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HDcdqviXstiMub48tagz38GkvfR9iep1Sszfui4npump",
-    "name": "WHITE COIN",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WHITECOIN",
-    "t": 1798030233.7364028
-   },
-   {
-    "dauer": 118.3662211894989,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "EeYG8HerY816aZPXxXMxMhZGfK3acWRuTyALAqRVa1Ks",
-    "name": "FOXITA",
-    "sol": 0.09596403899999995,
-    "spaet": false,
-    "symbol": "FOXITA",
-    "t": 1798030236.3344505
-   },
    {
     "dauer": 274.85771799087524,
     "ersteller_verkauft": false,
@@ -1556,9 +1534,53 @@
     "spaet": false,
     "symbol": "LBase",
     "t": 1798033386.7951486
+   },
+   {
+    "dauer": 75.38977479934692,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "EcvP6A8sexhpwzAbsd4tAWiMJdqx4A9NYpvEA2npump",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535915699997,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1798033723.1587493
+   },
+   {
+    "dauer": 616.691547870636,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "H9Bn2mSCTgUWMqTL8GVMDNTdr3syKK1xd1VQX5AjMjnz",
+    "name": "MaestroHuxbo",
+    "sol": -1.8368322039999998,
+    "spaet": false,
+    "symbol": "MAEST",
+    "t": 1798033866.7473948
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Da6HzwS9N2UoDkXZ5esT9G4VSueJTsqaYeJ16FGUd8xB",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798033922.113171
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4J1GojioAgRJ75vFpbSzxP4aSjYwFmc5Qy2VhToiXzr6",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798033934.8108203
    }
   ],
-  "uebersicht": 1798029372.1082547
+  "uebersicht": 1798033980.9352298
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
