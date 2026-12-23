@@ -1136,37 +1136,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8035,
+ "laeufe": 8036,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797986742.1331232,
    1797986742.1331232,
-   1797987417.3982713
+   1797987417.3982713,
+   1797989218.2468257
   ],
   "stunde": [
-   {
-    "dauer": 111.90428137779236,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "CnAaxztFV5DxGUMStrpZGYoJupzaLCQqzDMFLmiHpump",
-    "name": "SATOSHI BIRD",
-    "sol": 0.10773599700000006,
-    "spaet": false,
-    "symbol": "$SBIRD",
-    "t": 1797985355.3780591
-   },
-   {
-    "dauer": 280.5988097190857,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "7Q7qUWRtkJbvei2sdjEPTyPSZ1K3xF5ueJk5PC5Ppump",
-    "name": "goku coin",
-    "sol": 0.2241815499999998,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1797985507.3132215
-   },
    {
     "dauer": 219.66104698181152,
     "ersteller_verkauft": false,
@@ -1435,6 +1414,28 @@
     "mint": "2rDWbPHY7CcvPY56CpRm1owv1mgVFh8WyiDkrkCMpump",
     "spaet": true,
     "t": 1797988901.8996856
+   },
+   {
+    "dauer": 1416.5863428115845,
+    "ersteller_verkauft": false,
+    "kaeufer": 947,
+    "mint": "9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump",
+    "name": "Yellow Pepe",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "YELPE",
+    "t": 1797988971.6342962
+   },
+   {
+    "dauer": 77.80309295654297,
+    "ersteller_verkauft": true,
+    "kaeufer": 61,
+    "mint": "2iJpt66awBL85UKw64DoN6zLpSb9qJNLfXonJaUiSSeA",
+    "name": "X Payments",
+    "sol": 85.005359196,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1797989092.5005667
    }
   ],
   "uebersicht": 1797988017.3407216
