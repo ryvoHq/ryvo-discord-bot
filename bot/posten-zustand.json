@@ -1147,38 +1147,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8119,
+ "laeufe": 8120,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798008930.5199468,
    1798009831.3297145,
    1798010730.9241128,
    1798012283.8946176
   ],
   "stunde": [
-   {
-    "dauer": 264.1591548919678,
-    "ersteller_verkauft": true,
-    "kaeufer": 402,
-    "mint": "3CTgzeL3tDXLCwp4sLw73KZrhcKFvDaTPcorgp4jpump",
-    "name": "Monke",
-    "sol": 80.06708864199965,
-    "spaet": false,
-    "symbol": "Monke",
-    "t": 1798008773.9596677
-   },
-   {
-    "dauer": 41.38137769699097,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "2fKvAsBkeQh6BPQv7hb1dWbbAc9FQZLJnoyh1StwfYbt",
-    "name": "Monke",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Monke",
-    "t": 1798008959.2715676
-   },
    {
     "dauer": 107.61916661262512,
     "ersteller_verkauft": true,
@@ -1389,6 +1366,39 @@
     "spaet": false,
     "symbol": "BLOOD",
     "t": 1798012190.0045786
+   },
+   {
+    "dauer": 44.20705032348633,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CCwjhh7QcYxJxW3RyyG1WczeYDs8iriGuxvRUYudpump",
+    "name": "BLOOD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798012487.1014516
+   },
+   {
+    "dauer": 36.37531757354736,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "GkWk2bCv5TZFAfM8ectSryJhpwfZEWztvhzAeMyGrH3i",
+    "name": "IShowSpeed",
+    "sol": 85.00535913899996,
+    "spaet": false,
+    "symbol": "Speed",
+    "t": 1798012574.8612444
+   },
+   {
+    "dauer": 137.58242511749268,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "Eq8wzvWg8KWxChGdwvGjms489CXuKzJGtVBenvffpump",
+    "name": "BLOOD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798012582.944525
    }
   ],
   "uebersicht": 1798010431.397119
@@ -1413,7 +1423,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797944938.5883942,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1797914421.8893685,
+  "xyz:NVDA": 1798012591.3690953,
   "xyz:SILVER": 1797950826.876657,
   "xyz:TSLA": 1797604636.2191691,
   "xyz:XYZ100": 1796913647.9270172
