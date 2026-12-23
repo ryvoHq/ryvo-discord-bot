@@ -1172,60 +1172,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8270,
+ "laeufe": 8271,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798050854.5803275,
-   1798050854.5803275,
    1798051153.7529888,
    1798053597.232749
   ],
   "stunde": [
-   {
-    "dauer": 315.1642551422119,
-    "ersteller_verkauft": true,
-    "kaeufer": 596,
-    "mint": "7rLP8TLyUv3zbF7JnEXDcM1kdQYXSfJzfwC4WZZJpump",
-    "name": "Samuel⁠",
-    "sol": 80.75366434299998,
-    "spaet": false,
-    "symbol": "SAMUEL",
-    "t": 1798050699.310967
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FJm9pMmLLXLfQ9MB6bQGvZzmUYi7tuTocXvGAxzMPbEx",
-    "name": "defne",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "fezf",
-    "t": 1798050773.2384682
-   },
-   {
-    "dauer": 933.1055073738098,
-    "ersteller_verkauft": false,
-    "kaeufer": 577,
-    "mint": "2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump",
-    "name": "Elapix",
-    "sol": 95.08089381099995,
-    "spaet": false,
-    "symbol": "ELAPI",
-    "t": 1798050896.4890094
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AcZCW5fnBd877WBJYtHcS7AgVbWi56NDZJd2jAtUW4gF",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798050932.7343998
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1686,6 +1640,27 @@
     "spaet": false,
     "symbol": "nuncat",
     "t": 1798054189.9910939
+   },
+   {
+    "mint": "6A9DpiuVvhd2u9HdnJS3US8X9FrUnd9q8A5U2oVfpump",
+    "spaet": true,
+    "t": 1798054408.1517103
+   },
+   {
+    "dauer": 25.541295766830444,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "CzmJfjEyc1xq4qzCjCk2SDs5R1EnE6P5QB6goow78Ahk",
+    "name": "Fox",
+    "sol": 1.1221918979999999,
+    "spaet": false,
+    "symbol": "FOX",
+    "t": 1798054454.4472141
+   },
+   {
+    "mint": "ErhpNbcrgivM26c9dXhnqVRLMPxJfkDfp93hYyd9pump",
+    "spaet": true,
+    "t": 1798054477.9897325
    }
   ],
   "uebersicht": 1798052698.243964
