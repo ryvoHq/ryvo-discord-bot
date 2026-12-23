@@ -1147,43 +1147,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8069,
+ "laeufe": 8070,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797995077.3349247,
-   1797995077.3349247,
    1797995675.6691995,
    1797998426.6998217
   ],
   "stunde": [
-   {
-    "dauer": 211.9293246269226,
-    "ersteller_verkauft": false,
-    "kaeufer": 461,
-    "mint": "HLzYXzox5od2DqB77p4QRq6vPDbzef4sb3qAyJnopump",
-    "name": "Genesis Dog",
-    "sol": 85.00535995500005,
-    "spaet": false,
-    "symbol": "GDOG",
-    "t": 1797994941.579411
-   },
-   {
-    "mint": "3fHp9voN7EvJm4x8GjrSLHf8qhDKAYy8usTH1Rf2pump",
-    "spaet": true,
-    "t": 1797994994.6298053
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "w3zKXMMmJRwc2AX6WPruvUE2oYDpweaRPpmDLtBpump",
-    "name": "GORF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GORF",
-    "t": 1797995126.2600594
-   },
    {
     "dauer": 52.4304313659668,
     "ersteller_verkauft": true,
@@ -1537,6 +1508,50 @@
     "spaet": false,
     "symbol": "SOLIS",
     "t": 1797998419.3552153
+   },
+   {
+    "dauer": 332.53723549842834,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "59BYciZveY3a9vbXTpiTgtDmHVCQ5Yyma7E9r8Xxpump",
+    "name": "GOLDEN APE",
+    "sol": 8.44146888000001,
+    "spaet": false,
+    "symbol": "GOLDY",
+    "t": 1797998606.2981942
+   },
+   {
+    "dauer": 147.22068572044373,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "BNNMwjLxTEfTYhm2hxuQYWQodTBXG9gsxSjVvpB2pump",
+    "name": "Unknown Inu",
+    "sol": 85.005359223,
+    "spaet": false,
+    "symbol": "UNKNOWNINU",
+    "t": 1797998656.546408
+   },
+   {
+    "dauer": 109.37802863121033,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "ANyJY4zPewzQr7bYxuQJXrZ621zJVwCdFyNp2xy8pump",
+    "name": "STENKS",
+    "sol": 0.08102180199999996,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1797998702.5860715
+   },
+   {
+    "dauer": 290.1697111129761,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "Dhb9oaaEEUzzgXJj2uvnZD1nbS6csLbMXPdiGwYYxCBS",
+    "name": "mibx imp",
+    "sol": 0.039300444000000795,
+    "spaet": false,
+    "symbol": "mibx imp",
+    "t": 1797998722.5373774
    }
   ],
   "uebersicht": 1797995375.5638962
