@@ -1157,29 +1157,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8210,
+ "laeufe": 8211,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798034581.6868234
+   1798034581.6868234,
+   1798037930.4505348
   ],
   "stunde": [
-   {
-    "mint": "9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump",
-    "spaet": true,
-    "t": 1798034049.6037772
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "F37PtxCaRdPdcWetVNpiv2twRuxp7mc184FBpcYUpvxe",
-    "name": "L2Pad",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "L2pad",
-    "t": 1798034167.0046835
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1518,6 +1503,61 @@
     "spaet": false,
     "symbol": "foodcoin",
     "t": 1798037593.8521543
+   },
+   {
+    "dauer": 256.80154061317444,
+    "ersteller_verkauft": true,
+    "kaeufer": 645,
+    "mint": "HfXGDdiuHcNBcVmUv5thEG5MjFfazEaibUafPZpHpump",
+    "name": "Fought",
+    "sol": 80.71312700399993,
+    "spaet": false,
+    "symbol": "Fought",
+    "t": 1798037667.0168555
+   },
+   {
+    "dauer": 22.49292302131653,
+    "ersteller_verkauft": true,
+    "kaeufer": 52,
+    "mint": "gSxwKKAY5RLhK61v8CxfAwwkyxWghrrpznPmKEpR1bg",
+    "name": "foodcoin",
+    "sol": 85.00535916899996,
+    "spaet": false,
+    "symbol": "foodcoin",
+    "t": 1798037724.9461987
+   },
+   {
+    "dauer": 252.44066524505615,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "q1xGscyJ34WvuuCsQRdhXdmaQNeXr7VcPkZBZEhpump",
+    "name": "dogge",
+    "sol": -0.7183151729999989,
+    "spaet": false,
+    "symbol": "dogge",
+    "t": 1798037773.714189
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BGyeTJpbJG22WyQV9LP16svL2FXQ7cjdcYHai73SGyg9",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798037875.6485717
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2iUcsqwdJbuB6gCEb9N7TQSX8KQgVytyUSHPGSFUTNSX",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798037889.5230289
    }
   ],
   "uebersicht": 1798037631.6028001
