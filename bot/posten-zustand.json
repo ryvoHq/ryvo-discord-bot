@@ -1184,10 +1184,12 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8315,
+ "laeufe": 8316,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798067068.9063113
+  ],
   "stunde": [
    {
     "mint": "GPrEiH9fKk7xYqN4Qsa6peFijEceQ1SRyvy3autupump",
@@ -1603,6 +1605,66 @@
     "spaet": false,
     "symbol": "TRUMPFARM",
     "t": 1798066747.3402822
+   },
+   {
+    "dauer": 289.69177055358887,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "2pgf5kkHjPxJNTfrX9qo6bq9fCsAZbX2X4jYTsnP41px",
+    "name": "Tiny Mushroom",
+    "sol": 0.03132607699999994,
+    "spaet": false,
+    "symbol": "TINYMUSH",
+    "t": 1798066857.0419886
+   },
+   {
+    "dauer": 367.3889157772064,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "2xGdTSbUN7QpLvUATGKdyRDCwt2uAu4AjztSNuJDpump",
+    "name": "Justice For Elijah",
+    "sol": 0.022695598999999064,
+    "spaet": false,
+    "symbol": "Elijah",
+    "t": 1798066860.665319
+   },
+   {
+    "mint": "BsQ3xuEzcztsAPkkr9PsRzVgxn9jXBfYgMAMoiR2KrZ3",
+    "spaet": true,
+    "t": 1798066934.1597605
+   },
+   {
+    "dauer": 277.16363978385925,
+    "ersteller_verkauft": true,
+    "kaeufer": 968,
+    "mint": "9FEXSdBiwgkXu3j9GAd489pGaPSMdpijp1gqvPmUpump",
+    "name": "Justice For Elijah",
+    "sol": 77.17723581099986,
+    "spaet": false,
+    "symbol": "Elijah",
+    "t": 1798066948.3409176
+   },
+   {
+    "dauer": 82.42913269996643,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "843rWGih9FSRG7ywEpR3DL2kNPrzYNSvNQ63Aao4pump",
+    "name": "SpaceX Shares",
+    "sol": 0.5817781620000002,
+    "spaet": false,
+    "symbol": "$x",
+    "t": 1798066994.1930528
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump",
+    "name": "Santa Claude",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SC",
+    "t": 1798067046.1935608
    }
   ],
   "uebersicht": 1798064322.9669335
