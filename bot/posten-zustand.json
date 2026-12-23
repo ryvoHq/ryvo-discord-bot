@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8262,
+ "laeufe": 8263,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1181,28 +1181,6 @@
    1798051153.7529888
   ],
   "stunde": [
-   {
-    "dauer": 59.765509366989136,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "Vt665j4NQKzBNDTYdN3ibSfDZRmbeGsVsk7qqzYpump",
-    "name": "100x",
-    "sol": -0.213420995,
-    "spaet": false,
-    "symbol": "100x",
-    "t": 1798048543.505067
-   },
-   {
-    "dauer": 134.9480848312378,
-    "ersteller_verkauft": true,
-    "kaeufer": 326,
-    "mint": "D1bN3AnAsH5hmke3Wvm9rQNmTZFa4Y2Z78PKzGMkpump",
-    "name": "Digital Super Inu",
-    "sol": 86.7204077519999,
-    "spaet": false,
-    "symbol": "DSI",
-    "t": 1798048660.5884998
-   },
    {
     "mint": "3LEw2zPkYs7MFaThJf2tG1n74WJNWtTzHBW4gM1kyMz9",
     "spaet": true,
@@ -1601,6 +1579,27 @@
     "spaet": false,
     "symbol": "mert",
     "t": 1798052086.3063774
+   },
+   {
+    "mint": "2pdKLN7PUPaYpk6YVp9VGr4a84Lnt7tke1JocNAGpump",
+    "spaet": true,
+    "t": 1798052125.4698255
+   },
+   {
+    "dauer": 477.50285840034485,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "5km11Nd4aBtrUSwynBhGTPBb7hpHC1yMVrG8i16cpump",
+    "name": "Rooster Express",
+    "sol": 0.12449537699999978,
+    "spaet": false,
+    "symbol": "ROO",
+    "t": 1798052232.3565874
+   },
+   {
+    "mint": "J9X5cufgseBxWvf7azNF6nPxiJNggeWtTvcywjY7pump",
+    "spaet": true,
+    "t": 1798052257.1995857
    }
   ],
   "uebersicht": 1798049054.4497578
