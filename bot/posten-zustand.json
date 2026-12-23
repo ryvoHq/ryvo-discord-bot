@@ -1136,48 +1136,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8048,
+ "laeufe": 8049,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797989218.2468257,
    1797990470.9660225,
    1797991375.3726118
   ],
   "stunde": [
-   {
-    "dauer": 1416.5863428115845,
-    "ersteller_verkauft": false,
-    "kaeufer": 947,
-    "mint": "9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump",
-    "name": "Yellow Pepe",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "YELPE",
-    "t": 1797988971.6342962
-   },
-   {
-    "dauer": 77.80309295654297,
-    "ersteller_verkauft": true,
-    "kaeufer": 61,
-    "mint": "2iJpt66awBL85UKw64DoN6zLpSb9qJNLfXonJaUiSSeA",
-    "name": "X Payments",
-    "sol": 85.005359196,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797989092.5005667
-   },
-   {
-    "dauer": 509.76277565956116,
-    "ersteller_verkauft": false,
-    "kaeufer": 518,
-    "mint": "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump",
-    "name": "ZOEL - The ZEC Pepe",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ZOEL",
-    "t": 1797989257.9551725
-   },
    {
     "dauer": 828.4270033836365,
     "ersteller_verkauft": false,
@@ -1575,6 +1541,44 @@
     "spaet": false,
     "symbol": "QI",
     "t": 1797992494.6916397
+   },
+   {
+    "dauer": 45.87296414375305,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "2sxu2HVT8xRN8kXiYE6cVHzGMz22ZhoHYctZvdrdpump",
+    "name": "TRIZINI SOL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Trizini",
+    "t": 1797992576.7710676
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yrRUhzyyP7M23veGzmNmSMW9zHoiDkpywarnmFQpump",
+    "name": "FCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1797992583.3813457
+   },
+   {
+    "mint": "HNKaetaRyeCWZCgQaRx323doaLCS1yRrjTyXiwMWpump",
+    "spaet": true,
+    "t": 1797992584.8465738
+   },
+   {
+    "dauer": 66.48137474060059,
+    "ersteller_verkauft": false,
+    "kaeufer": 55,
+    "mint": "E4pbiq2Gm5Q1msDqEnxLVwfMVuFJD4xikWR5YURMpump",
+    "name": "RESONODE",
+    "sol": 85.00535915100001,
+    "spaet": false,
+    "symbol": "RESONODE",
+    "t": 1797992662.6168597
    }
   ],
   "uebersicht": 1797991671.3457067
