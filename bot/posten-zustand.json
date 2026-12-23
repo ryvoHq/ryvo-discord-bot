@@ -1157,28 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8195,
+ "laeufe": 8196,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798033380.9710605
   ],
   "stunde": [
-   {
-    "mint": "4Ev8Gt7ht9R87wsZUnUj4gHtvkCTMsQYcUfL5rPbpump",
-    "spaet": true,
-    "t": 1798029943.1148436
-   },
-   {
-    "mint": "8144XBai5SgKiVZb5ap7d8CQvWFUKvYsmjs3pgsqpump",
-    "spaet": true,
-    "t": 1798029984.0482957
-   },
-   {
-    "mint": "4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump",
-    "spaet": true,
-    "t": 1798029997.5545697
-   },
    {
     "dauer": 1.0429489612579346,
     "ersteller_verkauft": false,
@@ -1560,6 +1545,17 @@
     "spaet": false,
     "symbol": "Commons",
     "t": 1798033371.606124
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "x7b8Uo2WU8PH8mFUf1FPsdaPV3Bq2Hw5JNfS84wMA7M",
+    "name": "LBase",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LBase",
+    "t": 1798033386.7951486
    }
   ],
   "uebersicht": 1798029372.1082547
