@@ -1147,22 +1147,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8085,
+ "laeufe": 8086,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AxvDWTh5MCHGKdcLWrNio1Xi13TG3RFM7hbM8Jgpump",
-    "name": "DOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1797999324.921466
-   },
    {
     "dauer": 36.91277241706848,
     "ersteller_verkauft": false,
@@ -1400,9 +1389,20 @@
     "mint": "HRifYQ19224juysyQoMmAGVzu7aeFP7T1wEoXgfvpump",
     "spaet": true,
     "t": 1798002721.6271815
+   },
+   {
+    "dauer": 205.60223698616028,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "3rKuKC8im7qtYzR9V43KKx5YoXz7TTRFS2XB4MEehRH9",
+    "name": "CRYSTALON",
+    "sol": 0.13589086500000008,
+    "spaet": false,
+    "symbol": "CRYST",
+    "t": 1798002832.8744557
    }
   ],
-  "uebersicht": 1797999026.98166
+  "uebersicht": 1798003072.5188646
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
