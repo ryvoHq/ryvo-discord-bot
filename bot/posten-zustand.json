@@ -1184,7 +1184,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8319,
+ "laeufe": 8320,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,44 +1192,6 @@
    1798067368.3615947
   ],
   "stunde": [
-   {
-    "mint": "3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump",
-    "spaet": true,
-    "t": 1798064399.0625339
-   },
-   {
-    "dauer": 57.56396508216858,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GXwtzz46p57YgDH7KooKrBGKgvuzm8KTfhor9Ndnpump",
-    "name": "Pledgy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PLEDGY",
-    "t": 1798064535.4251676
-   },
-   {
-    "dauer": 99.24786496162415,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "725jAdEvXwYQsv6j22nnRmnsXLN183B4qdWBDWEzpump",
-    "name": "Pledgy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PLEDGY",
-    "t": 1798064577.4197001
-   },
-   {
-    "dauer": 129.559232711792,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "6b8B79xpz1VRrnGBy1WwAAoGuqMWzEyQkT8uip6kpump",
-    "name": "Pledgy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PLEDGY",
-    "t": 1798064608.2280645
-   },
    {
     "dauer": 220.10763382911682,
     "ersteller_verkauft": false,
@@ -1665,6 +1627,33 @@
     "mint": "8UJCD5g1oMN6ZZaxQNUVnVuoPPgKoFfmFeC51ZB2pump",
     "spaet": true,
     "t": 1798067869.1517117
+   },
+   {
+    "dauer": 72.01373529434204,
+    "ersteller_verkauft": true,
+    "kaeufer": 532,
+    "mint": "6HSneE7hwSnS9J2mgTkHkhdPEjpKPbhj1WB2ZzPvpump",
+    "name": "Doge Accelerationism",
+    "sol": 85.00535981599998,
+    "spaet": false,
+    "symbol": "d/acc",
+    "t": 1798067998.6907496
+   },
+   {
+    "mint": "GZRTZK1K4jX65ReoQ3mrLvh4sE5SbuoRREL3gKvUpump",
+    "spaet": true,
+    "t": 1798068012.46784
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump",
+    "name": "Bitcoin Kekius",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BTCKEK",
+    "t": 1798068189.022945
    }
   ],
   "uebersicht": 1798067967.7900085
