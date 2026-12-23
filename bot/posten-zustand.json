@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8243,
+ "laeufe": 8244,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,28 +1182,6 @@
    1798046871.311322
   ],
   "stunde": [
-   {
-    "dauer": 511.39019894599915,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "3pCFbNhyCspvXBR3RAiEs4hJbhKxNpAS3b1Nbeh9pump",
-    "name": "JUMP COIN",
-    "sol": 0.3586575630000002,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1798043347.4451747
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "i83o95BNbjCjLUhYhi5ZQfvrU4PxFhuishkaJvzpump",
-    "name": "XRP CLASSIC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XRPC",
-    "t": 1798043484.058763
-   },
    {
     "dauer": 262.7427604198456,
     "ersteller_verkauft": true,
@@ -1550,6 +1528,55 @@
     "spaet": false,
     "symbol": "TaxElon",
     "t": 1798046750.7421355
+   },
+   {
+    "dauer": 251.2687644958496,
+    "ersteller_verkauft": true,
+    "kaeufer": 591,
+    "mint": "Fs9grJ9Vt6zP9aiuhXoEsi5zhaJKnK7X36ZkYJTjpump",
+    "name": "LUNGCOIN",
+    "sol": 76.22274966600015,
+    "spaet": false,
+    "symbol": "LUNG",
+    "t": 1798046938.7803962
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6Pn8nRodzAAVWozHRdiaxCsu1sQ8bakY4HtMhVB6pump",
+    "name": "XRP CLASSIC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XRPC",
+    "t": 1798047021.3735054
+   },
+   {
+    "mint": "AvDDW3RWfktW5UaW2Xnb6KaE3EZcExNZWVXqHkxnpump",
+    "spaet": true,
+    "t": 1798047030.9626641
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dSTMoXv5JcxZaUGfz1LTuHhnavw7Knaw1afL1RQpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798047084.0915508
+   },
+   {
+    "dauer": 99.71812462806702,
+    "ersteller_verkauft": false,
+    "kaeufer": 327,
+    "mint": "FBQdgTnxh5NpfCa9jm4FhTX4zujAGTVftAHcxtKfpump",
+    "name": "human social",
+    "sol": 82.03560671999989,
+    "spaet": false,
+    "symbol": "HUMAN",
+    "t": 1798047155.9671342
    }
   ],
   "uebersicht": 1798044974.2739923
