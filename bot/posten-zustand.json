@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8121,
+ "laeufe": 8122,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1156,11 +1156,6 @@
    1798012283.8946176
   ],
   "stunde": [
-   {
-    "mint": "8qpMJRgUymoYeidS2gDSNpHnhPxiFEpfRf5qyBm5kCSo",
-    "spaet": true,
-    "t": 1798009573.5164175
-   },
    {
     "dauer": 206.98793125152588,
     "ersteller_verkauft": true,
@@ -1411,6 +1406,44 @@
     "spaet": false,
     "symbol": "FPUMP",
     "t": 1798012826.8817987
+   },
+   {
+    "mint": "YDeMPEApCWD8AXkxxPt4TqFXTSo1MVSCuoa8kkxpump",
+    "spaet": true,
+    "t": 1798012933.3343885
+   },
+   {
+    "dauer": 573.9722545146942,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4PA8Jyaj4UXzexSzV3rSdxN6YoEPoGhf5fdYqHLVpump",
+    "name": "BLOOD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798013017.4985712
+   },
+   {
+    "dauer": 602.2938632965088,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5zXDiHkgUU791NsMJ1MZ5e2Ps2tEWETu2yBdQMYHpump",
+    "name": "BLOOD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798013047.3749177
+   },
+   {
+    "dauer": 618.2578420639038,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8oKugMnaFMvSKSLTpY2W4V91KbXPmUT5deAd12QNpump",
+    "name": "BLOOD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798013061.766236
    }
   ],
   "uebersicht": 1798010431.397119
