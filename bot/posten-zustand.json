@@ -1147,33 +1147,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8094,
+ "laeufe": 8095,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 168.36718559265137,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "EU2MbS4ZwLxkKpFeSvLEnTJvT72AUXrRo2MyC4GMpump",
-    "name": "GainBro",
-    "sol": 0.23289486600000164,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1798001778.190656
-   },
-   {
-    "dauer": 32.39097046852112,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "HhSxfmCWTqWGbbMAhVfoDuQVYE1AV1KYsVDEoSr2gmxF",
-    "name": "Sleepy WolfV",
-    "sol": 0.15631378199999998,
-    "spaet": false,
-    "symbol": "WOLFV",
-    "t": 1798001925.9714408
-   },
    {
     "dauer": 425.14311599731445,
     "ersteller_verkauft": false,
@@ -1380,6 +1358,27 @@
     "spaet": false,
     "symbol": "19",
     "t": 1798005129.0448675
+   },
+   {
+    "mint": "Evpm9i8fnvWt6KrvdJcfqVZbBfTxVi82eCp5EGk3pump",
+    "spaet": true,
+    "t": 1798005296.854415
+   },
+   {
+    "mint": "9vnJKkif6nLb5XSy3JNngktDLLqBTcVC3eXTZo6PrA3z",
+    "spaet": true,
+    "t": 1798005410.3161328
+   },
+   {
+    "dauer": 128.91835951805115,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "BRkJM1UVf28eADZGXbdhyv1BpKDdHXEtAknwjNxipump",
+    "name": "buddy the elf",
+    "sol": 0.7058879750000001,
+    "spaet": false,
+    "symbol": "ELF",
+    "t": 1798005501.9936464
    }
   ],
   "uebersicht": 1798003072.5188646
