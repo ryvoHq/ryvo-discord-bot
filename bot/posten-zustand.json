@@ -1157,24 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8208,
+ "laeufe": 8209,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798034581.6868234
   ],
   "stunde": [
-   {
-    "dauer": 75.38977479934692,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "EcvP6A8sexhpwzAbsd4tAWiMJdqx4A9NYpvEA2npump",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535915699997,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1798033723.1587493
-   },
    {
     "dauer": 616.691547870636,
     "ersteller_verkauft": false,
@@ -1518,6 +1507,39 @@
     "spaet": false,
     "symbol": "EAT",
     "t": 1798036957.1778069
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9xqZ5MkAHQcvRvr6zEcSNzuyFoJNLWw85VChLeNTeH7P",
+    "name": "LET",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LET",
+    "t": 1798037081.8041112
+   },
+   {
+    "dauer": 76.8499436378479,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "AJYdzUGmYhWxA69eVAovLbvrKoxBWqQcSG5JUJ1Cpump",
+    "name": "launchoor mayhem",
+    "sol": 0.44308752799999984,
+    "spaet": false,
+    "symbol": "mayhm",
+    "t": 1798037247.553381
+   },
+   {
+    "dauer": 84.4396915435791,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "VopJ1i3aZaXv9XfsUBzPQtERiUwWsNcMtt5r69Lpump",
+    "name": "Pmarca",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Pmarca",
+    "t": 1798037285.6073909
    }
   ],
   "uebersicht": 1798033980.9352298
@@ -1542,7 +1564,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797944938.5883942,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1798012591.3690953,
+  "xyz:NVDA": 1798037333.4478734,
   "xyz:SILVER": 1797950826.876657,
   "xyz:TSLA": 1797604636.2191691,
   "xyz:XYZ100": 1796913647.9270172
