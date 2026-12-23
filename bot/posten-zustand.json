@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8202,
+ "laeufe": 8203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,39 +1165,6 @@
    1798034581.6868234
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AUrbK7Nt13GFf437wLPMH2CVDwpeLGXqoPm7B6GYi9qX",
-    "name": "TRY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TRY",
-    "t": 1798031992.876344
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3L9iRDQZtERrg8gXr4zZPfzzwuAU8oLrTizgS3eKMgdS",
-    "name": "LUNAHC",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LUNAHC",
-    "t": 1798032018.435086
-   },
-   {
-    "dauer": 258.69402837753296,
-    "ersteller_verkauft": true,
-    "kaeufer": 49,
-    "mint": "u8DFAmu3UkHrVLzQKxpemmjjDzq5aKBcXD32sbnpump",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535917000002,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1798032092.7781382
-   },
    {
     "dauer": 1.384575605392456,
     "ersteller_verkauft": false,
@@ -1546,6 +1513,28 @@
     "spaet": false,
     "symbol": "Shoggoth",
     "t": 1798035266.9476683
+   },
+   {
+    "dauer": 214.23809027671814,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "GUUnFufDaUNHHDcrUDitkgw1RDPcrRKyiPRn9Zfopump",
+    "name": "MoonGoat",
+    "sol": 0.35330187300000016,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1798035637.4689627
+   },
+   {
+    "dauer": 73.72081685066223,
+    "ersteller_verkauft": false,
+    "kaeufer": 73,
+    "mint": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump",
+    "name": "ICEFROG",
+    "sol": 85.00535924500004,
+    "spaet": false,
+    "symbol": "ICEFROG",
+    "t": 1798035710.7428045
    }
   ],
   "uebersicht": 1798033980.9352298
