@@ -1147,60 +1147,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8113,
+ "laeufe": 8114,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798007354.3308687,
    1798008930.5199468,
    1798009831.3297145,
    1798010730.9241128
   ],
   "stunde": [
-   {
-    "dauer": 241.492036819458,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "Fcsbm19tBcAFhxVg8tNsDjzQ9RVdq8JkvGZNJesZpump",
-    "name": "buddy the elf",
-    "sol": 0.3744392380000007,
-    "spaet": false,
-    "symbol": "ELF",
-    "t": 1798007169.198374
-   },
-   {
-    "dauer": 455.99164366722107,
-    "ersteller_verkauft": false,
-    "kaeufer": 486,
-    "mint": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
-    "name": "Aura Final Boss",
-    "sol": 84.80393220000006,
-    "spaet": false,
-    "symbol": "DOOM",
-    "t": 1798007275.5231519
-   },
-   {
-    "dauer": 75.59533071517944,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "5EzfQQEKzadJJLaJ6yAXCiTmodTTE12pcoFWnDrhpump",
-    "name": "buddy the elf",
-    "sol": 0.47402680900000005,
-    "spaet": false,
-    "symbol": "ELF",
-    "t": 1798007281.1825984
-   },
-   {
-    "dauer": 395.2727565765381,
-    "ersteller_verkauft": true,
-    "kaeufer": 80,
-    "mint": "ChsfbmmqbBgdsPpRAzhqEeBkuwqTHxKXMpUauvdRiwe5",
-    "name": "Shibmas",
-    "sol": 85.10001064200006,
-    "spaet": false,
-    "symbol": "SHIBMAS",
-    "t": 1798007384.7079053
-   },
    {
     "dauer": 138.05450463294983,
     "ersteller_verkauft": true,
@@ -1577,6 +1532,33 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798010714.9792612
+   },
+   {
+    "dauer": 55.88633441925049,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "ApSFEauBXJSRHHPzJaXcyb8ioMPi3n3RUyy2pGCZpump",
+    "name": "wrappedape",
+    "sol": 0.032972662000000166,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1798010802.346981
+   },
+   {
+    "dauer": 131.52957820892334,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "DCak8U6csGBGEL5nR5LsxbhWNebXNtgGJHeE8Ay6pump",
+    "name": "goku coin",
+    "sol": 4.008886934000001,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1798010818.5488513
+   },
+   {
+    "mint": "NQWKDeD1HbtCjrwdYJn2G23urDVTg772fAQXoUfpump",
+    "spaet": true,
+    "t": 1798010922.145493
    }
   ],
   "uebersicht": 1798010431.397119
