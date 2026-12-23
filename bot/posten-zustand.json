@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8114,
+ "laeufe": 8115,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1156,99 +1156,6 @@
    1798010730.9241128
   ],
   "stunde": [
-   {
-    "dauer": 138.05450463294983,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "EZ8BAM9bnzJX9tKtfY9sf39kLapRJ6uoT5rz3pFRism7",
-    "name": "ACCELERATE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ACCELERATE",
-    "t": 1798007476.8249702
-   },
-   {
-    "dauer": 177.8803482055664,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "At6gJ1wzDKbnvningiG5i5eoVM5enZ3JyBS4UHJwS5Mo",
-    "name": "Hegochat",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HEGO",
-    "t": 1798007527.023185
-   },
-   {
-    "dauer": 202.26631450653076,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "EzXVzNjZutrxa1U9iU6n2zs4WDi4WxXQ45d1JVu32de3",
-    "name": "Wicked",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WICK",
-    "t": 1798007561.8159115
-   },
-   {
-    "mint": "5Mzs6P3XKyduWPQU8ovwpMXawzQxYQEeLccmC29Zpump",
-    "spaet": true,
-    "t": 1798007562.9971478
-   },
-   {
-    "dauer": 227.18051624298096,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "5dXejKW8KdbFUMDjbPHZGbnQANR6Snijv592p3kP7jc3",
-    "name": "The Billion Experiment",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BILLION",
-    "t": 1798007596.655831
-   },
-   {
-    "dauer": 251.64173984527588,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "22JFT8YchPBFmNntgXvKqwijveTkC2d4wqJpmdcxAuBD",
-    "name": "Foodcoin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FOOD",
-    "t": 1798007631.4724178
-   },
-   {
-    "dauer": 277.52552795410156,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "Gr6pCdkGXnPCKUo6smyXnCPWziwEudgkco5cRGmAQGH5",
-    "name": "Aura Final Boss",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "DOOM",
-    "t": 1798007667.727956
-   },
-   {
-    "dauer": 281.3113076686859,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "GHNtBbZTV4dVzqQEhTu6cMzxo6gMPAGFvWAT6czNmrjX",
-    "name": "GORECATS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GCATS",
-    "t": 1798007681.407322
-   },
-   {
-    "dauer": 301.40221905708313,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "2V8NqgLREPnQw1DSG8X6X57sqx6VVqNM2Fdd6zi8dikB",
-    "name": "Spawn Protocol",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SPAWN",
-    "t": 1798007712.2237198
-   },
    {
     "dauer": 315.58546686172485,
     "ersteller_verkauft": true,
@@ -1559,6 +1466,39 @@
     "mint": "NQWKDeD1HbtCjrwdYJn2G23urDVTg772fAQXoUfpump",
     "spaet": true,
     "t": 1798010922.145493
+   },
+   {
+    "dauer": 359.1448197364807,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "BXxHGnsdWfHgdfjCF3GgbLzMuFNHdN9JPicqDoSMpump",
+    "name": "ALORZ",
+    "sol": 85.00535911600001,
+    "spaet": false,
+    "symbol": "ALZ",
+    "t": 1798011138.361051
+   },
+   {
+    "dauer": 1790.4355354309082,
+    "ersteller_verkauft": true,
+    "kaeufer": 75,
+    "mint": "5wsmcfAusSDVXjUvdPj1oPukzKi6FcSg34FDDwFDnWcv",
+    "name": "Dog On Burger",
+    "sol": 85.00535922299999,
+    "spaet": false,
+    "symbol": "DOB",
+    "t": 1798011153.0383034
+   },
+   {
+    "dauer": 702.1861343383789,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CdCzT9AuSiJXw8TBeFHk9uwjnSwdmRgqGvTrcaUFpump",
+    "name": "Porsche",
+    "sol": 0.03820092999999952,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1798011300.6916292
    }
   ],
   "uebersicht": 1798010431.397119
