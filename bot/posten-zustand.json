@@ -1136,30 +1136,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8043,
+ "laeufe": 8044,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1797989218.2468257,
-   1797990470.9660225
+   1797990470.9660225,
+   1797991375.3726118
   ],
   "stunde": [
-   {
-    "mint": "7ghymmd7ZMiNmoKqD6tJ3iawRh5eYBz5LFWNf5WCpump",
-    "spaet": true,
-    "t": 1797987630.3021498
-   },
-   {
-    "dauer": 24.580143928527832,
-    "ersteller_verkauft": false,
-    "kaeufer": 241,
-    "mint": "DY3qzeTQu1t1EagkXR7UgGwAMNYcKYu24uM71y4fpump",
-    "name": "Tripledemic",
-    "sol": 78.84399036799988,
-    "spaet": false,
-    "symbol": "Tripledemic",
-    "t": 1797987696.2126684
-   },
    {
     "dauer": 190.2984812259674,
     "ersteller_verkauft": false,
@@ -1546,6 +1531,33 @@
     "spaet": false,
     "symbol": "STRATO",
     "t": 1797991020.9576888
+   },
+   {
+    "dauer": 367.3419940471649,
+    "ersteller_verkauft": false,
+    "kaeufer": 457,
+    "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+    "name": "Solana Genesis",
+    "sol": 85.18088421599973,
+    "spaet": false,
+    "symbol": "SOLG",
+    "t": 1797991174.6491253
+   },
+   {
+    "mint": "D4oiC9SLsqhBNdisF6qyi4bKK5jT2q5s6rw9iyG4pump",
+    "spaet": true,
+    "t": 1797991225.6476533
+   },
+   {
+    "dauer": 186.23308300971985,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "5NhnAtF1taj3EmYxQRXT6q5Sj6bMzbaCBEKYzvjMpump",
+    "name": "Aurum +",
+    "sol": 0.06562783700000013,
+    "spaet": false,
+    "symbol": "Aurum+",
+    "t": 1797991277.5513766
    }
   ],
   "uebersicht": 1797988017.3407216
@@ -1581,12 +1593,12 @@
    "zeit": 1797976966.8095498
   },
   "fvg:ETH": {
-   "t": 1797973200000,
-   "zeit": 1797976966.8095498
+   "t": 1797987600000,
+   "zeit": 1797991369.9164019
   },
   "fvg:SOL": {
-   "t": 1797973200000,
-   "zeit": 1797976966.8095498
+   "t": 1797987600000,
+   "zeit": 1797991369.9164019
   },
   "fvg:xyz:GOLD": {
    "t": 1797951600000,
