@@ -1147,13 +1147,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8124,
+ "laeufe": 8125,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798010730.9241128,
    1798012283.8946176,
-   1798013783.7845204
+   1798013783.7845204,
+   1798014083.476295
   ],
   "stunde": [
    {
@@ -1433,9 +1434,31 @@
     "spaet": false,
     "symbol": "Treeman",
     "t": 1798013737.5234044
+   },
+   {
+    "dauer": 568.713357925415,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "CHuQkXraoRc6BPt8v9tz34zP7HTFeEyHAtLkQ14ZMzHA",
+    "name": "ExperimentLmao",
+    "sol": 0.03092217600000011,
+    "spaet": false,
+    "symbol": "Ex88",
+    "t": 1798013816.7234535
+   },
+   {
+    "dauer": 401.29677987098694,
+    "ersteller_verkauft": true,
+    "kaeufer": 649,
+    "mint": "2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump",
+    "name": "The Anti-AI Ape",
+    "sol": 86.29586300799963,
+    "spaet": false,
+    "symbol": "Nakima",
+    "t": 1798013922.2025218
    }
   ],
-  "uebersicht": 1798010431.397119
+  "uebersicht": 1798014083.476295
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
