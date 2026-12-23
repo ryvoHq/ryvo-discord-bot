@@ -1157,16 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8174,
+ "laeufe": 8175,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798027872.34717
+  ],
   "stunde": [
-   {
-    "mint": "7J48NQr5Ery3CX8Gf11yTRa9tsBzcrEhhyCMSESdpump",
-    "spaet": true,
-    "t": 1798024152.3118966
-   },
    {
     "mint": "32xwe7CZNfewoeu2ci7Kkpa7uCux5Qgj3poLiJUKpump",
     "spaet": true,
@@ -1515,6 +1512,28 @@
     "spaet": false,
     "symbol": "Life",
     "t": 1798027437.9800477
+   },
+   {
+    "dauer": 1.0216665267944336,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BbCJicfQJ49i2bJa7y8pdLyZZp6SZxJbPW8Pxy2jpump",
+    "name": "TROLLFACE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TROLLFACE",
+    "t": 1798027819.5256488
+   },
+   {
+    "dauer": 498.8004002571106,
+    "ersteller_verkauft": true,
+    "kaeufer": 669,
+    "mint": "3N7fsxZA6PbtM1Y454XPQaAP4MdKpTVUpBpb7GQapump",
+    "name": "HIDN",
+    "sol": 85.00536159099981,
+    "spaet": false,
+    "symbol": "HIDN",
+    "t": 1798027840.6834896
    }
   ],
   "uebersicht": 1798025714.2480154
