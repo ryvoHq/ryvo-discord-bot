@@ -1147,16 +1147,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8096,
+ "laeufe": 8097,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798006154.4321573
+  ],
   "stunde": [
-   {
-    "mint": "EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump",
-    "spaet": true,
-    "t": 1798002410.3464072
-   },
    {
     "dauer": 36.23515439033508,
     "ersteller_verkauft": false,
@@ -1368,6 +1365,44 @@
     "mint": "5yxRyVNkL3s4GYZXqgkTjcmftuvbKoZwQAqXEd2oFRUz",
     "spaet": true,
     "t": 1798005712.5373223
+   },
+   {
+    "dauer": 55.72378373146057,
+    "ersteller_verkauft": false,
+    "kaeufer": 94,
+    "mint": "nppxMEVzT4a2Y4WDy7E1ux6GLWuciYDfjgKSdeapump",
+    "name": "Trump Santa Jet",
+    "sol": 87.50122290300006,
+    "spaet": false,
+    "symbol": "SANTA FORCE",
+    "t": 1798005874.3561318
+   },
+   {
+    "dauer": 9.863101482391357,
+    "ersteller_verkauft": false,
+    "kaeufer": 59,
+    "mint": "6Mm74Nt8cuZCD3wwndhdm9tAbodwN2mQvg5EkcNepump",
+    "name": "flipdotmoney",
+    "sol": 85.00535915500001,
+    "spaet": false,
+    "symbol": "FLIP",
+    "t": 1798006052.3361213
+   },
+   {
+    "dauer": 202.114426612854,
+    "ersteller_verkauft": false,
+    "kaeufer": 493,
+    "mint": "7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump",
+    "name": " The Billion Experiment",
+    "sol": 85.00536032899977,
+    "spaet": false,
+    "symbol": "BILLION",
+    "t": 1798006079.7537093
+   },
+   {
+    "mint": "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump",
+    "spaet": true,
+    "t": 1798006124.7421386
    }
   ],
   "uebersicht": 1798003072.5188646
