@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8264,
+ "laeufe": 8265,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1181,44 +1181,6 @@
    1798051153.7529888
   ],
   "stunde": [
-   {
-    "dauer": 405.33560729026794,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "2ELCDsU7eej6AWqi9gtLbNzrPQbALVT28v4AXhZFpump",
-    "name": "makemerich",
-    "sol": 0.26835898099999994,
-    "spaet": false,
-    "symbol": "mmrich",
-    "t": 1798049255.5533526
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4rZNuZPY9i7dXo2jVGvWgQjSUywJMpafYM7NsFPLpump",
-    "name": "Era",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ERA",
-    "t": 1798049269.4161777
-   },
-   {
-    "dauer": 3.7233829498291016,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "9Vx2WUMD5uV452FUFNvpJ4HepoVRULro34RFV5hRpump",
-    "name": "Kekius Maximus",
-    "sol": 34.814884615000004,
-    "spaet": false,
-    "symbol": "KM",
-    "t": 1798049290.8818195
-   },
-   {
-    "mint": "ALzjZ9By8GVytyEAoC95mSu14vCzjoE2NTRWAadKpump",
-    "spaet": true,
-    "t": 1798049290.8865051
-   },
    {
     "mint": "24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump",
     "spaet": true,
@@ -1632,6 +1594,55 @@
     "mint": "9GMBwg1EoDPRu7YmNWHFWrMdz7HsE9CrqUXmNWYVpump",
     "spaet": true,
     "t": 1798052647.8417857
+   },
+   {
+    "dauer": 24.293057203292847,
+    "ersteller_verkauft": true,
+    "kaeufer": 113,
+    "mint": "GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump",
+    "name": "The American Dream",
+    "sol": 85.00535933799998,
+    "spaet": false,
+    "symbol": "DREAM",
+    "t": 1798052715.1588385
+   },
+   {
+    "dauer": 412.8906440734863,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "7FFP5giyHPT9uRaJ1RqJyyVBeTrnBYsYDTnTsQaSpump",
+    "name": "C",
+    "sol": 0.17799745300000003,
+    "spaet": false,
+    "symbol": "$",
+    "t": 1798052781.937407
+   },
+   {
+    "mint": "HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump",
+    "spaet": true,
+    "t": 1798052828.1757498
+   },
+   {
+    "dauer": 450.7374985218048,
+    "ersteller_verkauft": false,
+    "kaeufer": 134,
+    "mint": "8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump",
+    "name": "boids",
+    "sol": 84.886962821,
+    "spaet": false,
+    "symbol": "boids",
+    "t": 1798052871.4807193
+   },
+   {
+    "dauer": 118.76697301864624,
+    "ersteller_verkauft": false,
+    "kaeufer": 85,
+    "mint": "HtXChCitXEZSZvWFG5bfk1LqCC1bChzvPiobpfvUpump",
+    "name": "PiggyBank",
+    "sol": 38.911376423,
+    "spaet": false,
+    "symbol": "PiggyBank",
+    "t": 1798052972.8351865
    }
   ],
   "uebersicht": 1798052698.243964
