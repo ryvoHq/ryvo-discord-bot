@@ -1147,53 +1147,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8133,
+ "laeufe": 8134,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798013783.7845204,
    1798014083.476295,
-   1798014383.7421129
+   1798014383.7421129,
+   1798016538.4553578
   ],
   "stunde": [
-   {
-    "dauer": 275.76802229881287,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "FQPajMTEe7NphKyMiu5fCETyFsNRbqwdWWwSxeLNpump",
-    "name": "ZEC",
-    "sol": 0.2269269609999998,
-    "spaet": false,
-    "symbol": "ZEC",
-    "t": 1798012684.462281
-   },
-   {
-    "dauer": 288.5019693374634,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "33wqNrQaRHKZtF1jKohhmjA5Vcy29ESnbMCgfsdwpump",
-    "name": "BLOOD",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798012733.5641553
-   },
-   {
-    "dauer": 778.4329211711884,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "AsjTmyXwghAC5tVP2hVuDA2YxfnVDPKAK2zcHGK1pump",
-    "name": "fuck pumpfun",
-    "sol": 2.3315102709999995,
-    "spaet": false,
-    "symbol": "FPUMP",
-    "t": 1798012826.8817987
-   },
-   {
-    "mint": "YDeMPEApCWD8AXkxxPt4TqFXTSo1MVSCuoa8kkxpump",
-    "spaet": true,
-    "t": 1798012933.3343885
-   },
    {
     "dauer": 573.9722545146942,
     "ersteller_verkauft": false,
@@ -1396,6 +1359,50 @@
     "spaet": false,
     "symbol": "PIXELBEA",
     "t": 1798016111.4075372
+   },
+   {
+    "dauer": 571.5205981731415,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7vb7ybYqeubNBSGArxs6BDaiShJbH9a4pETDuX3Gpump",
+    "name": "The Walking Crane",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TWC",
+    "t": 1798016267.7822356
+   },
+   {
+    "dauer": 601.8201887607574,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8Lb2NznDYVWKkhbTCLbaf89kZH4meWKXkti5pipApump",
+    "name": "The Walking Crane",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TWC",
+    "t": 1798016296.5035455
+   },
+   {
+    "dauer": 407.38797068595886,
+    "ersteller_verkauft": false,
+    "kaeufer": 523,
+    "mint": "EbF5NSP8sFwDbq3tNrAEK8YRtSeuYnssCMBwBLs7pump",
+    "name": "乙寶",
+    "sol": 85.00536081299988,
+    "spaet": false,
+    "symbol": "Yibao",
+    "t": 1798016440.2622902
+   },
+   {
+    "dauer": 110.23499798774719,
+    "ersteller_verkauft": false,
+    "kaeufer": 148,
+    "mint": "5cmpTfiNseG5qqLP4S4RWyLG9hp3MKHSPofs5RSTpump",
+    "name": "Trumpmas",
+    "sol": 85.00535920999998,
+    "spaet": false,
+    "symbol": "TRUMPMAS",
+    "t": 1798016441.7656713
    }
   ],
   "uebersicht": 1798014083.476295
@@ -1439,16 +1446,16 @@
    "zeit": 1797991369.9164019
   },
   "fvg:xyz:GOLD": {
-   "t": 1797951600000,
-   "zeit": 1797955518.6928654
+   "t": 1798012800000,
+   "zeit": 1798016532.9038994
   },
   "fvg:xyz:SP500": {
-   "t": 1797991200000,
-   "zeit": 1797995075.0980918
+   "t": 1798012800000,
+   "zeit": 1798016532.9038994
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797991200000,
-   "zeit": 1797995075.0980918
+   "t": 1798012800000,
+   "zeit": 1798016532.9038994
   },
   "smt:BTC:ETH": {
    "t": 1797915600000,
