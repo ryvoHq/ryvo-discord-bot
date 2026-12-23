@@ -1147,25 +1147,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8072,
+ "laeufe": 8073,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797995675.6691995,
    1797998426.6998217
   ],
   "stunde": [
-   {
-    "dauer": 1437.0758039951324,
-    "ersteller_verkauft": true,
-    "kaeufer": 58,
-    "mint": "BdgyvfPJsCkvsXCTF45K8iHFZ3rNX3mKJvGarVM9S1Vb",
-    "name": "Nvidia Chip Lock",
-    "sol": 85.005359216,
-    "spaet": false,
-    "symbol": "CHIP LOCK",
-    "t": 1797995708.3984783
-   },
    {
     "dauer": 312.39555048942566,
     "ersteller_verkauft": false,
@@ -1558,6 +1546,33 @@
     "spaet": false,
     "symbol": "WBR",
     "t": 1797999021.2437315
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EQDbSkoX4vm6Qh3zvpCUsnxmNGjaDocTrLzixHrGpump",
+    "name": "Zolana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ZOLC",
+    "t": 1797999097.6733317
+   },
+   {
+    "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+    "spaet": true,
+    "t": 1797999166.2258863
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AxvDWTh5MCHGKdcLWrNio1Xi13TG3RFM7hbM8Jgpump",
+    "name": "DOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1797999324.921466
    }
   ],
   "uebersicht": 1797999026.98166
