@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8230,
+ "laeufe": 8231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,17 +1165,6 @@
    1798042574.884743
   ],
   "stunde": [
-   {
-    "dauer": 97.1688175201416,
-    "ersteller_verkauft": true,
-    "kaeufer": 190,
-    "mint": "4mKYLZ85AE1BhEDxy3DDWjrBwBERL5XxUS6DU1Vfpump",
-    "name": "Ghost",
-    "sol": 85.00535946699992,
-    "spaet": false,
-    "symbol": "GHOST",
-    "t": 1798039655.9283226
-   },
    {
     "dauer": 450.47781229019165,
     "ersteller_verkauft": true,
@@ -1552,6 +1541,28 @@
     "spaet": false,
     "symbol": "MEME",
     "t": 1798043106.757003
+   },
+   {
+    "dauer": 0.00011515617370605469,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump",
+    "name": "Gnome Kirk",
+    "sol": 48.45293805200001,
+    "spaet": false,
+    "symbol": "GIRK",
+    "t": 1798043185.2212048
+   },
+   {
+    "dauer": 511.39019894599915,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "3pCFbNhyCspvXBR3RAiEs4hJbhKxNpAS3b1Nbeh9pump",
+    "name": "JUMP COIN",
+    "sol": 0.3586575630000002,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1798043347.4451747
    }
   ],
   "uebersicht": 1798041282.1146793
