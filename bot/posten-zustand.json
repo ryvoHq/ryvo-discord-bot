@@ -1184,51 +1184,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8316,
+ "laeufe": 8317,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798067068.9063113
+   1798067068.9063113,
+   1798067368.3615947
   ],
   "stunde": [
-   {
-    "mint": "GPrEiH9fKk7xYqN4Qsa6peFijEceQ1SRyvy3autupump",
-    "spaet": true,
-    "t": 1798063536.2435305
-   },
-   {
-    "dauer": 109.3314220905304,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "FJBqAWSosaesdGncUTZTBveseLMRkMgoxthRpe9pump",
-    "name": "freg",
-    "sol": 0.5836208700000007,
-    "spaet": false,
-    "symbol": "freg",
-    "t": 1798063572.1578376
-   },
-   {
-    "dauer": 12.64994502067566,
-    "ersteller_verkauft": true,
-    "kaeufer": 67,
-    "mint": "7SQNZqtaaaFBAD1UwvEueykEN4Ne2YJfzbVXGnAuR7Ce",
-    "name": "Solana",
-    "sol": 85.00535932499994,
-    "spaet": false,
-    "symbol": "SOLANA",
-    "t": 1798063677.4150078
-   },
-   {
-    "dauer": 74.73562002182007,
-    "ersteller_verkauft": true,
-    "kaeufer": 244,
-    "mint": "9Ai6dotmAMrrTsweS9b2Mwg9EPKva2mf9sWv8yEZpump",
-    "name": "SOLANA DOG",
-    "sol": 84.19400274499998,
-    "spaet": false,
-    "symbol": "SOLANA",
-    "t": 1798063750.5534844
-   },
    {
     "dauer": 31.9815194606781,
     "ersteller_verkauft": true,
@@ -1665,6 +1628,49 @@
     "spaet": false,
     "symbol": "SC",
     "t": 1798067046.1935608
+   },
+   {
+    "dauer": 186.10710740089417,
+    "ersteller_verkauft": true,
+    "kaeufer": 442,
+    "mint": "97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump",
+    "name": "BuyBack",
+    "sol": 81.67192285099988,
+    "spaet": false,
+    "symbol": "BuyBack",
+    "t": 1798067091.4072282
+   },
+   {
+    "mint": "3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS",
+    "spaet": true,
+    "t": 1798067186.7705615
+   },
+   {
+    "dauer": 150.58700156211853,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "Hq7swB8W4jAW1pR4hzbxRqsQuYGA8Y9W15spXVwepump",
+    "name": "SpaceX Shares",
+    "sol": 8.617751291999998,
+    "spaet": false,
+    "symbol": "$x",
+    "t": 1798067188.317145
+   },
+   {
+    "mint": "Ev1wSYvjB42ZS7g7cb3cjXJ2FoGnnVehv9DbJWzbpump",
+    "spaet": true,
+    "t": 1798067217.8900638
+   },
+   {
+    "dauer": 11.118048429489136,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "BhPD4qi9TrXi9YbooESUyXeJn5p6d1doWtbrc64bpump",
+    "name": "Slow Inu",
+    "sol": 85.005359113,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798067316.7749634
    }
   ],
   "uebersicht": 1798064322.9669335
