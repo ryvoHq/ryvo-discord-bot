@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8021,
+ "laeufe": 8022,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1145,22 +1145,6 @@
    1797984642.2603047
   ],
   "stunde": [
-   {
-    "mint": "HoHZijegrhLwPSr8UhXyofRDqByZthLazFZ6QDNFGDwJ",
-    "spaet": true,
-    "t": 1797981416.2954216
-   },
-   {
-    "dauer": 139.26096868515015,
-    "ersteller_verkauft": true,
-    "kaeufer": 2,
-    "mint": "RTSoWkCMxvzbw4WKwYQ3btUU1NYEUfEXj7Nfg2xpump",
-    "name": "Washington XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WASHXMAS",
-    "t": 1797981549.0559192
-   },
    {
     "mint": "3i5a6nqD4Eyf6xYjHsKxR19o6qZoeR6gEVFKRWvJSHjW",
     "spaet": true,
@@ -1530,6 +1514,28 @@
     "mint": "EFSRqo8rRqCiHe7RiJ6q4WxrznD6TGuDETwbH9Kppump",
     "spaet": true,
     "t": 1797984680.0346124
+   },
+   {
+    "dauer": 38.2729115486145,
+    "ersteller_verkauft": false,
+    "kaeufer": 331,
+    "mint": "4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump",
+    "name": "Leaven",
+    "sol": 85.00535978200013,
+    "spaet": false,
+    "symbol": "LEAVEN",
+    "t": 1797985019.0214753
+   },
+   {
+    "dauer": 61.76105213165283,
+    "ersteller_verkauft": true,
+    "kaeufer": 575,
+    "mint": "ANNtg6W2GTMr9DqDb2SsYTE4J2WpSMbf5fDhWcSSpump",
+    "name": "WE BACK",
+    "sol": 85.00536023700009,
+    "spaet": false,
+    "symbol": "WEBACK",
+    "t": 1797985135.478135
    }
   ],
   "uebersicht": 1797983673.6888916
