@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8251,
+ "laeufe": 8252,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1180,60 +1180,6 @@
    1798047471.381327
   ],
   "stunde": [
-   {
-    "dauer": 77.59937334060669,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "8TkDuu7D3NVWhGFHyDmRnr3B43Zfwu3aJSgkexCBpump",
-    "name": "Loneliness",
-    "sol": 0.06867574800000012,
-    "spaet": false,
-    "symbol": "Lone",
-    "t": 1798045550.2102048
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ze8GUUB3hW9xN5NzYTNwDz44Q4E58BGXvHBQjoWpump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1798045550.410759
-   },
-   {
-    "mint": "6JU5rucYVHXqr3fpu5Vj9dx6FZ3aYgaXAoG9RZMXpump",
-    "spaet": true,
-    "t": 1798045576.664029
-   },
-   {
-    "dauer": 150.17501401901245,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "3BzSLS8VY2P92tj9hmybyzwbuBVxo9kt8jT9TQM5pump",
-    "name": "Looksmax CATE",
-    "sol": 2.8075917400000017,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1798045705.7740538
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
-    "name": "Federal Crypto Reserve ",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798045732.1318054
-   },
-   {
-    "mint": "3MA5XMEtUwYURYh4LA8y9GHS3DQjKterDUun6vEEpump",
-    "spaet": true,
-    "t": 1798045752.1217968
-   },
    {
     "mint": "9N1g1MiWDuutpcN2Rgq3cW9VMcpZnVYs73HE6ZZVGRs7",
     "spaet": true,
@@ -1559,6 +1505,44 @@
     "mint": "3LEw2zPkYs7MFaThJf2tG1n74WJNWtTzHBW4gM1kyMz9",
     "spaet": true,
     "t": 1798049007.3772695
+   },
+   {
+    "dauer": 405.33560729026794,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "2ELCDsU7eej6AWqi9gtLbNzrPQbALVT28v4AXhZFpump",
+    "name": "makemerich",
+    "sol": 0.26835898099999994,
+    "spaet": false,
+    "symbol": "mmrich",
+    "t": 1798049255.5533526
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4rZNuZPY9i7dXo2jVGvWgQjSUywJMpafYM7NsFPLpump",
+    "name": "Era",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ERA",
+    "t": 1798049269.4161777
+   },
+   {
+    "dauer": 3.7233829498291016,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "9Vx2WUMD5uV452FUFNvpJ4HepoVRULro34RFV5hRpump",
+    "name": "Kekius Maximus",
+    "sol": 34.814884615000004,
+    "spaet": false,
+    "symbol": "KM",
+    "t": 1798049290.8818195
+   },
+   {
+    "mint": "ALzjZ9By8GVytyEAoC95mSu14vCzjoE2NTRWAadKpump",
+    "spaet": true,
+    "t": 1798049290.8865051
    }
   ],
   "uebersicht": 1798049054.4497578
