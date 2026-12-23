@@ -1157,29 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8167,
+ "laeufe": 8168,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798022934.580463
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E89zYXKf4GxVevyTG1J6RFipUZB2t4LmRTHuG9ppump",
-    "name": "GORF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GORF",
-    "t": 1798022175.7149184
-   },
-   {
-    "mint": "7NQGA5HirdnTyKnZb7g8eo3fVWkWsVn8Tz48BYzdpump",
-    "spaet": true,
-    "t": 1798022218.0835135
-   },
    {
     "dauer": 274.3895559310913,
     "ersteller_verkauft": true,
@@ -1430,6 +1414,17 @@
     "spaet": false,
     "symbol": "BWORLD",
     "t": 1798025664.2158065
+   },
+   {
+    "dauer": 319.76023507118225,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "GP86ocsq3Unhb6sHZMzBidczwB3wuafvTY43ybnuUPbk",
+    "name": "Moon Duck",
+    "sol": 0.08946557800000013,
+    "spaet": false,
+    "symbol": "MOONDUCK",
+    "t": 1798025980.8287559
    }
   ],
   "uebersicht": 1798025714.2480154
