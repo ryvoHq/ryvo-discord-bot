@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8180,
+ "laeufe": 8181,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1165,17 +1165,6 @@
    1798029072.1392822
   ],
   "stunde": [
-   {
-    "dauer": 319.76023507118225,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "GP86ocsq3Unhb6sHZMzBidczwB3wuafvTY43ybnuUPbk",
-    "name": "Moon Duck",
-    "sol": 0.08946557800000013,
-    "spaet": false,
-    "symbol": "MOONDUCK",
-    "t": 1798025980.8287559
-   },
    {
     "dauer": 162.13256072998047,
     "ersteller_verkauft": true,
@@ -1447,6 +1436,17 @@
     "spaet": false,
     "symbol": "TRUMP DIED",
     "t": 1798029144.9810326
+   },
+   {
+    "dauer": 55.20710015296936,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "J2QW4pcGGozAZafWZ9GY6VcMG69Kk4oKhECb6Q4bpump",
+    "name": "TRUMP IS ALIVE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ALIVE",
+    "t": 1798029505.9322205
    }
   ],
   "uebersicht": 1798029372.1082547
