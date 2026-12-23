@@ -1157,57 +1157,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8153,
+ "laeufe": 8154,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798019583.6097558
   ],
   "stunde": [
-   {
-    "dauer": 21.712780714035034,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5NMs9ucbJQLgrAUHWVvHMbHzYnd4VUcRzu9mcfXppump",
-    "name": "Alon Aura",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Alon Aura",
-    "t": 1798018173.2133536
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3TtnHuXStBxvKKA4FGdfHQo5N7kJYVwt6y16JRzSpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798018223.0227158
-   },
-   {
-    "dauer": 36.332298278808594,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GXqnH6BzeRfLYdKSBjRnRb4H8T4XEcFWJ8gUTYfSpump",
-    "name": "CHIRPTOCURRENCY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CHIRPTOCURREN",
-    "t": 1798018418.4419727
-   },
-   {
-    "dauer": 46.18337273597717,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2K7KkDnF8ikcMzmN9A21zCAhG3siJEuX6PQwT1depump",
-    "name": "CHIRPTOCURRENCY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CHIRPTOCURREN",
-    "t": 1798018428.806748
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1490,9 +1446,36 @@
     "mint": "6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump",
     "spaet": true,
     "t": 1798021404.8029058
+   },
+   {
+    "mint": "E6CPTAm4tgUkiaDBzkPgukoLt5nyNQEc91mBtUbYpump",
+    "spaet": true,
+    "t": 1798021811.8324516
+   },
+   {
+    "dauer": 819.8901562690735,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "7PkX4mUhZP3t6w2t13dnz75QTbLFP4ZsMHV392tHpump",
+    "name": "HackLLM",
+    "sol": 0.0470776279999998,
+    "spaet": false,
+    "symbol": "HackLLM",
+    "t": 1798021823.1554494
+   },
+   {
+    "dauer": 54.87024974822998,
+    "ersteller_verkauft": false,
+    "kaeufer": 79,
+    "mint": "H1q1P49fttGPRVd1WzGNc1aKCrZWjQyDUwrZYGFCpump",
+    "name": "The Official 67 Coin",
+    "sol": 85.00535919700002,
+    "spaet": false,
+    "symbol": "67",
+    "t": 1798021989.5805814
    }
   ],
-  "uebersicht": 1798018383.6366918
+  "uebersicht": 1798022034.032051
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
