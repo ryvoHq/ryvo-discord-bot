@@ -1147,52 +1147,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8056,
+ "laeufe": 8057,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1797991375.3726118,
-   1797994475.893762
+   1797994475.893762,
+   1797995077.3349247,
+   1797995077.3349247
   ],
   "stunde": [
-   {
-    "mint": "D4oiC9SLsqhBNdisF6qyi4bKK5jT2q5s6rw9iyG4pump",
-    "spaet": true,
-    "t": 1797991225.6476533
-   },
-   {
-    "dauer": 186.23308300971985,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "5NhnAtF1taj3EmYxQRXT6q5Sj6bMzbaCBEKYzvjMpump",
-    "name": "Aurum +",
-    "sol": 0.06562783700000013,
-    "spaet": false,
-    "symbol": "Aurum+",
-    "t": 1797991277.5513766
-   },
-   {
-    "dauer": 182.5156433582306,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AK7RKUdrm4817aqvYHvKaj1y6HvySnmQGUR8hUevpump",
-    "name": "McDonalds XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "McDnldsMAS",
-    "t": 1797991408.380844
-   },
-   {
-    "dauer": 302.62315225601196,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "7qBLkBoFAd9eAMSUuDN866CzhmrNQkniq9Kbj9sGpump",
-    "name": "LMAO",
-    "sol": 0.9696640670000014,
-    "spaet": false,
-    "symbol": "LMAO",
-    "t": 1797991446.7885127
-   },
    {
     "dauer": 372.2892107963562,
     "ersteller_verkauft": true,
@@ -1515,6 +1478,33 @@
     "mint": "AL6twRxFGBSqc5Uy84fvchTb8nX1Kq7sVeLc9dnLgQEm",
     "spaet": true,
     "t": 1797994719.1507142
+   },
+   {
+    "dauer": 348.04355096817017,
+    "ersteller_verkauft": false,
+    "kaeufer": 413,
+    "mint": "zRpMnJSZaeHkwGtzm7HDKgfzrBayMxxpGwGXWpPpump",
+    "name": "Vibe Pad",
+    "sol": 93.1341925900001,
+    "spaet": false,
+    "symbol": "VibePad",
+    "t": 1797994784.1309688
+   },
+   {
+    "dauer": 211.9293246269226,
+    "ersteller_verkauft": false,
+    "kaeufer": 461,
+    "mint": "HLzYXzox5od2DqB77p4QRq6vPDbzef4sb3qAyJnopump",
+    "name": "Genesis Dog",
+    "sol": 85.00535995500005,
+    "spaet": false,
+    "symbol": "GDOG",
+    "t": 1797994941.579411
+   },
+   {
+    "mint": "3fHp9voN7EvJm4x8GjrSLHf8qhDKAYy8usTH1Rf2pump",
+    "spaet": true,
+    "t": 1797994994.6298053
    }
   ],
   "uebersicht": 1797991671.3457067
@@ -1562,12 +1552,12 @@
    "zeit": 1797955518.6928654
   },
   "fvg:xyz:SP500": {
-   "t": 1797703200000,
-   "zeit": 1797706982.2658799
+   "t": 1797991200000,
+   "zeit": 1797995075.0980918
   },
   "fvg:xyz:XYZ100": {
-   "t": 1797822000000,
-   "zeit": 1797825679.7238054
+   "t": 1797991200000,
+   "zeit": 1797995075.0980918
   },
   "smt:BTC:ETH": {
    "t": 1797915600000,
