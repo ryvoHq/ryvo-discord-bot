@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8045,
+ "laeufe": 8046,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1145,44 +1145,6 @@
    1797991375.3726118
   ],
   "stunde": [
-   {
-    "dauer": 209.46567630767822,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "9VfRWSoq4VjHxtMvA8oi8V3hcskryK6HQhivZGbnpump",
-    "name": "JUMP COIN",
-    "sol": 0.7777681649999993,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1797988166.7413704
-   },
-   {
-    "dauer": 52.81109547615051,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "BCTLCi3y9zf4Dbsp9zHLpHo6RB6KefV8tfKkAPazpump",
-    "name": "Megan Fox",
-    "sol": 2.830325814,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1797988274.7348783
-   },
-   {
-    "dauer": 667.4555127620697,
-    "ersteller_verkauft": true,
-    "kaeufer": 56,
-    "mint": "5YMoQDNP5Sc7iA7DEoWrKob2wgBjFbovkYVJKJPKqeQq",
-    "name": "X Payments",
-    "sol": 85.00535914600002,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1797988302.8132432
-   },
-   {
-    "mint": "9MU9ghXZRETRqqD9wBpTbhDBoA3npbHkkRgYfsBipump",
-    "spaet": true,
-    "t": 1797988311.1091478
-   },
    {
     "dauer": 123.69386196136475,
     "ersteller_verkauft": false,
@@ -1580,6 +1542,44 @@
     "spaet": false,
     "symbol": "QMQ",
     "t": 1797991616.7816796
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump",
+    "name": "Zanthropic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "zANT",
+    "t": 1797991829.0074975
+   },
+   {
+    "dauer": 678.1681222915649,
+    "ersteller_verkauft": true,
+    "kaeufer": 91,
+    "mint": "BmBCe9TvPrxed3dvfG1fYBt8Fya7sADuaVAiyAHGnubn",
+    "name": "CNN Cat",
+    "sol": 85.00535967600007,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1797991850.1834269
+   },
+   {
+    "dauer": 186.54860472679138,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "DNzdjBNHfM4g85gg6xGxV1pradUPcNCbabPydQEhpump",
+    "name": "LMAO",
+    "sol": 0.3364326860000002,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1797991935.2313864
+   },
+   {
+    "mint": "HLe1cuirK2Au4aFnayH5T5fqhiM3D5h4zTJ6isRiKtmr",
+    "spaet": true,
+    "t": 1797991956.4292216
    }
   ],
   "uebersicht": 1797991671.3457067
