@@ -1136,7 +1136,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8037,
+ "laeufe": 8038,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1146,44 +1146,6 @@
    1797989218.2468257
   ],
   "stunde": [
-   {
-    "dauer": 146.83071732521057,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "CKSwYEUytBu7tPHfkcXd72oYU3rMa66J4T8CQzQapump",
-    "name": "Megan Fox",
-    "sol": 0.9900525459999996,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1797986002.429469
-   },
-   {
-    "mint": "9yAT4JT7Bwgj845E3wsfBwby6NnbNLW1AGyeNCAAeMYg",
-    "spaet": true,
-    "t": 1797986175.0481696
-   },
-   {
-    "dauer": 662.04709815979,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "E2W1MK8BZwFNankgocSAwat7CmNrFEAoRFiQ6bSCpump",
-    "name": "OTTERPRENEUR",
-    "sol": 21.553628299000007,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1797986210.2121964
-   },
-   {
-    "dauer": 160.61636352539062,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "G7AqmkQXeapx4LxjPmXtCFE4bXgSSUwCieFZE935pump",
-    "name": "Megan Fox",
-    "sol": 2.0068634130000005,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1797986212.598658
-   },
    {
     "dauer": 158.4692325592041,
     "ersteller_verkauft": false,
@@ -1453,6 +1415,22 @@
     "spaet": false,
     "symbol": "Santa",
     "t": 1797989457.6145303
+   },
+   {
+    "mint": "EXsWSyrDRN4tJfTcPVWjRcuFQBsmieUt1ZoCjtfepump",
+    "spaet": true,
+    "t": 1797989539.8418338
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9ffa3cxcaEd7VFfY65FeBSr4U7WCqAy73eNKUJ1Hpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1797989800.9218717
    }
   ],
   "uebersicht": 1797988017.3407216
