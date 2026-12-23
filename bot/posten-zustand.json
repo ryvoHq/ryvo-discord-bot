@@ -1147,35 +1147,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8098,
+ "laeufe": 8099,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798006154.4321573
   ],
   "stunde": [
-   {
-    "dauer": 201.29696011543274,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "BdefBqU8BKpkqxBZF9FpBto9f41cxzvZiDofySSXpump",
-    "name": "EVILcoin",
-    "sol": 1.4289625999999997,
-    "spaet": false,
-    "symbol": "EVIL",
-    "t": 1798003077.500044
-   },
-   {
-    "dauer": 92.18642401695251,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "2SesxsEivDo35PQy7sL9X1YGSmYiELg3CFgCX9qn6EDp",
-    "name": "reactor",
-    "sol": 0.1816089419999994,
-    "spaet": false,
-    "symbol": "re27",
-    "t": 1798003112.5029829
-   },
    {
     "dauer": 356.04320096969604,
     "ersteller_verkauft": true,
@@ -1392,9 +1370,47 @@
     "spaet": false,
     "symbol": "Flipto",
     "t": 1798006328.399776
+   },
+   {
+    "mint": "Bazu5kVjM8ZZnLP2CnaGoGsok97igxwffDXDbHAsiHVC",
+    "spaet": true,
+    "t": 1798006553.6833594
+   },
+   {
+    "dauer": 668.2223136425018,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "8G1RRcKDG181LREvmNczw9JKMnW8xA8tqw6RVDUVpump",
+    "name": "cat",
+    "sol": 0.43897835400000007,
+    "spaet": false,
+    "symbol": "$vasya",
+    "t": 1798006554.9225433
+   },
+   {
+    "dauer": 678.6275472640991,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "CfrUiAA1pzcBspFeGt5RVf1AoSSPorfKWETS4WfVpump",
+    "name": "Mister Pringle",
+    "sol": 0.08582729299999996,
+    "spaet": false,
+    "symbol": "PRINGLE",
+    "t": 1798006633.6700752
+   },
+   {
+    "dauer": 682.8732662200928,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "HgvoUYGk4UJNas7okFaaBLRHgoQkSbeszHn2wXX4GGeo",
+    "name": "Baron Orbeux",
+    "sol": 0.02622133800000008,
+    "spaet": false,
+    "symbol": "Baron",
+    "t": 1798006690.6504362
    }
   ],
-  "uebersicht": 1798003072.5188646
+  "uebersicht": 1798006754.3761842
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
