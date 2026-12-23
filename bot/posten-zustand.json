@@ -1157,35 +1157,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8144,
+ "laeufe": 8145,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798016538.4553578
+   1798016538.4553578,
+   1798019583.6097558
   ],
   "stunde": [
-   {
-    "dauer": 43.78255558013916,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DYbhhjw9JABc15YW2xenKPebEFMAMKQeHcnJtJgvpump",
-    "name": "The Walking Crane",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TWC",
-    "t": 1798015738.2077177
-   },
-   {
-    "dauer": 46.35828685760498,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HhWzjCLpbbUe3eLh8eoR5rAvB4PSRLfrDXMczkA1pump",
-    "name": "The Walking Crane",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TWC",
-    "t": 1798015742.0743597
-   },
    {
     "dauer": 336.20401191711426,
     "ersteller_verkauft": false,
@@ -1506,6 +1485,55 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1798019189.7038305
+   },
+   {
+    "dauer": 34.09547185897827,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8mdzkDnmL1csMdDDr3NhpFYmKzCDNpQJeTDN9y8vE9NN",
+    "name": "Sunny Supernatural",
+    "sol": 1.1268869060000006,
+    "spaet": false,
+    "symbol": "SUNNYSUP",
+    "t": 1798019290.3132083
+   },
+   {
+    "dauer": 339.30182933807373,
+    "ersteller_verkauft": false,
+    "kaeufer": 362,
+    "mint": "5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump",
+    "name": "zLaunch",
+    "sol": 85.00336609800016,
+    "spaet": false,
+    "symbol": "zLaunch",
+    "t": 1798019325.2160406
+   },
+   {
+    "mint": "4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump",
+    "spaet": true,
+    "t": 1798019347.2626102
+   },
+   {
+    "dauer": 156.91209602355957,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "DVZbue46EcU6nyxd9RB8ETTLUgTUbaTqeaNZdPZdpump",
+    "name": "BetOnBlack",
+    "sol": 0.8006925320000017,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1798019473.0826228
+   },
+   {
+    "dauer": 21.87580108642578,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "CWL1n5xshoypEyZY2J7MajEGQA6MEwtRc9g4u2VvSEar",
+    "name": "sonaron moongoat",
+    "sol": 1.7777586809999997,
+    "spaet": false,
+    "symbol": "so23",
+    "t": 1798019496.9640758
    }
   ],
   "uebersicht": 1798018383.6366918
