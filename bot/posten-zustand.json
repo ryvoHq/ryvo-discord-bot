@@ -1147,12 +1147,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8100,
+ "laeufe": 8101,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798006154.4321573,
-   1798007054.063051
+   1798007054.063051,
+   1798007354.3308687
   ],
   "stunde": [
    {
@@ -1442,6 +1443,39 @@
     "spaet": false,
     "symbol": "ALIEN",
     "t": 1798007006.880481
+   },
+   {
+    "dauer": 241.492036819458,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "Fcsbm19tBcAFhxVg8tNsDjzQ9RVdq8JkvGZNJesZpump",
+    "name": "buddy the elf",
+    "sol": 0.3744392380000007,
+    "spaet": false,
+    "symbol": "ELF",
+    "t": 1798007169.198374
+   },
+   {
+    "dauer": 455.99164366722107,
+    "ersteller_verkauft": false,
+    "kaeufer": 486,
+    "mint": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
+    "name": "Aura Final Boss",
+    "sol": 84.80393220000006,
+    "spaet": false,
+    "symbol": "DOOM",
+    "t": 1798007275.5231519
+   },
+   {
+    "dauer": 75.59533071517944,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "5EzfQQEKzadJJLaJ6yAXCiTmodTTE12pcoFWnDrhpump",
+    "name": "buddy the elf",
+    "sol": 0.47402680900000005,
+    "spaet": false,
+    "symbol": "ELF",
+    "t": 1798007281.1825984
    }
   ],
   "uebersicht": 1798006754.3761842
