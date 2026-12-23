@@ -1172,52 +1172,13 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8255,
+ "laeufe": 8256,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798046871.311322,
    1798047471.381327
   ],
   "stunde": [
-   {
-    "dauer": 55.51004767417908,
-    "ersteller_verkauft": true,
-    "kaeufer": 91,
-    "mint": "grdFjreKM7MFRmLFspV8HjvC385b7YyvKnLUqfySPRn",
-    "name": "LUNGCOIN",
-    "sol": 66.58867749599995,
-    "spaet": false,
-    "symbol": "LUNG",
-    "t": 1798046696.645453
-   },
-   {
-    "mint": "4oTyt6fqbc55Qs4DFvQ7LRowxjGHzegMMrh7VXbJpump",
-    "spaet": true,
-    "t": 1798046727.8089213
-   },
-   {
-    "dauer": 213.06707215309143,
-    "ersteller_verkauft": true,
-    "kaeufer": 426,
-    "mint": "Ex3Dnoeg99mStDGLqbXhmqWQaHu3ZmK2qurvYAWHpump",
-    "name": "TaxElon",
-    "sol": 54.867102073,
-    "spaet": false,
-    "symbol": "TaxElon",
-    "t": 1798046750.7421355
-   },
-   {
-    "dauer": 251.2687644958496,
-    "ersteller_verkauft": true,
-    "kaeufer": 591,
-    "mint": "Fs9grJ9Vt6zP9aiuhXoEsi5zhaJKnK7X36ZkYJTjpump",
-    "name": "LUNGCOIN",
-    "sol": 76.22274966600015,
-    "spaet": false,
-    "symbol": "LUNG",
-    "t": 1798046938.7803962
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1569,6 +1530,33 @@
     "mint": "8Ah7JKBBU7LDPGfXTRXgjKuGx9uzqT65X8rfQ23jpump",
     "spaet": true,
     "t": 1798050155.2364526
+   },
+   {
+    "dauer": 85.83352279663086,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "8Kb9GchjUMPY1VEupdbvh3gh5WJ3BwrsE7ZFnKBdpump",
+    "name": "blind date",
+    "sol": 4.488036704,
+    "spaet": false,
+    "symbol": "date",
+    "t": 1798050278.365893
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4yvcHJjXLaswtqhQsh1vySwKfpecA5MakGwMLMqapump",
+    "name": "Santa 67",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Santa67",
+    "t": 1798050314.8437376
+   },
+   {
+    "mint": "9gZw8AF9xWVJ34kfkjgrXqc7hSu4Kj6qKLKyDGjBCDgz",
+    "spaet": true,
+    "t": 1798050417.092305
    }
   ],
   "uebersicht": 1798049054.4497578
