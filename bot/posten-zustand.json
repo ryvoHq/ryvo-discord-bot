@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8238,
+ "laeufe": 8239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,33 +1182,6 @@
    1798044974.2739923
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump",
-    "name": "Santa Claus Rally",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SANTARALLY",
-    "t": 1798041787.0793953
-   },
-   {
-    "mint": "GMcjrwLRrbTNj1QbReJyqfEWDqAqH7AaqsZATpaEpump",
-    "spaet": true,
-    "t": 1798042043.2960646
-   },
-   {
-    "dauer": 1.955106258392334,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fu9FxmSc5sxBjL6RkufyRN6KiQ3V67iMRXd4uCgJ6bXu",
-    "name": "bob",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "bob",
-    "t": 1798042064.1677794
-   },
    {
     "dauer": 2.705029010772705,
     "ersteller_verkauft": false,
@@ -1569,6 +1542,33 @@
     "mint": "8dY8mK8PnMGW6j8ypptTNSdsmxd1mwg3AcLsSXCZpump",
     "spaet": true,
     "t": 1798045344.0377195
+   },
+   {
+    "dauer": 77.59937334060669,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "8TkDuu7D3NVWhGFHyDmRnr3B43Zfwu3aJSgkexCBpump",
+    "name": "Loneliness",
+    "sol": 0.06867574800000012,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1798045550.2102048
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ze8GUUB3hW9xN5NzYTNwDz44Q4E58BGXvHBQjoWpump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1798045550.410759
+   },
+   {
+    "mint": "6JU5rucYVHXqr3fpu5Vj9dx6FZ3aYgaXAoG9RZMXpump",
+    "spaet": true,
+    "t": 1798045576.664029
    }
   ],
   "uebersicht": 1798044974.2739923
