@@ -1147,22 +1147,11 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8088,
+ "laeufe": 8089,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 84.11206674575806,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "Ay8WvwhFmkA2nsQeMD2BtLbhiKtMZ2QktCHYhS11pump",
-    "name": "ZCash Pepe",
-    "sol": 83.405359191,
-    "spaet": false,
-    "symbol": "ZEPE",
-    "t": 1798000177.5760064
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1352,6 +1341,22 @@
     "spaet": false,
     "symbol": "HIPPO",
     "t": 1798003204.2627282
+   },
+   {
+    "dauer": 407.5713574886322,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "55pDnCaVDURTYjePEPvC63S2L629UH2dAZkJv2CWpump",
+    "name": "FUCK PUMP",
+    "sol": 0.03309219399999995,
+    "spaet": false,
+    "symbol": "fuck pump",
+    "t": 1798003775.9983766
+   },
+   {
+    "mint": "2VH7Ux2LZaUDNb4HVbxhjeHSVvDNxrrb8ks4jXhDpump",
+    "spaet": true,
+    "t": 1798003948.9479203
    }
   ],
   "uebersicht": 1798003072.5188646
