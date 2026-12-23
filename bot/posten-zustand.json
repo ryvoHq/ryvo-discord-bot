@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8254,
+ "laeufe": 8255,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1180,16 +1180,6 @@
    1798047471.381327
   ],
   "stunde": [
-   {
-    "mint": "3BfBRBHUm7HMBTsH7oJWMYR9KHXMCbkUYbVBCx92pump",
-    "spaet": true,
-    "t": 1798046354.3749318
-   },
-   {
-    "mint": "8hYmM4a3qtaKeNCaVB5QzHuxQfkghXwKucGoxoT7pump",
-    "spaet": true,
-    "t": 1798046422.5896494
-   },
    {
     "dauer": 55.51004767417908,
     "ersteller_verkauft": true,
@@ -1542,6 +1532,43 @@
     "spaet": false,
     "symbol": "KEKIUS",
     "t": 1798049943.299365
+   },
+   {
+    "dauer": 98.47517013549805,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HR9DWXjm2bwazqQ7wSxN5LZVVyYyDoXwMzhpSNCnpump",
+    "name": "Chaotic Rocket",
+    "sol": -0.49301107800000016,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1798049966.0247188
+   },
+   {
+    "mint": "ABMRL8DsXzZj1Tp63tuegZ4LUc52gHo6xNXQLogspump",
+    "spaet": true,
+    "t": 1798050010.7630756
+   },
+   {
+    "mint": "CUsuqF2WdvGjzQzBVfpq5XFbyrrSzpVwyPvsw6mgpump",
+    "spaet": true,
+    "t": 1798050039.4094503
+   },
+   {
+    "dauer": 103.34292507171631,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "GpwtE6chyapGV3uvzhiApuGTJKj3skYxGVLU1XKpump",
+    "name": "Feral Specter",
+    "sol": 0.07980356999999998,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1798050040.0124948
+   },
+   {
+    "mint": "8Ah7JKBBU7LDPGfXTRXgjKuGx9uzqT65X8rfQ23jpump",
+    "spaet": true,
+    "t": 1798050155.2364526
    }
   ],
   "uebersicht": 1798049054.4497578
