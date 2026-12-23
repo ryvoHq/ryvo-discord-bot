@@ -1157,71 +1157,15 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8223,
+ "laeufe": 8224,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798037930.4505348,
    1798038530.6285405,
    1798038530.6285405,
    1798040382.571993
   ],
   "stunde": [
-   {
-    "dauer": 22.49292302131653,
-    "ersteller_verkauft": true,
-    "kaeufer": 52,
-    "mint": "gSxwKKAY5RLhK61v8CxfAwwkyxWghrrpznPmKEpR1bg",
-    "name": "foodcoin",
-    "sol": 85.00535916899996,
-    "spaet": false,
-    "symbol": "foodcoin",
-    "t": 1798037724.9461987
-   },
-   {
-    "dauer": 252.44066524505615,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "q1xGscyJ34WvuuCsQRdhXdmaQNeXr7VcPkZBZEhpump",
-    "name": "dogge",
-    "sol": -0.7183151729999989,
-    "spaet": false,
-    "symbol": "dogge",
-    "t": 1798037773.714189
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BGyeTJpbJG22WyQV9LP16svL2FXQ7cjdcYHai73SGyg9",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798037875.6485717
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2iUcsqwdJbuB6gCEb9N7TQSX8KQgVytyUSHPGSFUTNSX",
-    "name": "LET",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LET",
-    "t": 1798037889.5230289
-   },
-   {
-    "dauer": 281.92447304725647,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "9z5ndPcDjRv9unox4xFJGyx4rcYmW1g3EFWKoozupump",
-    "name": "Screaming Vandal",
-    "sol": 0.2781941730000001,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1798037942.5018876
-   },
    {
     "dauer": 41.54610300064087,
     "ersteller_verkauft": false,
@@ -1592,6 +1536,55 @@
     "spaet": false,
     "symbol": "ROBO",
     "t": 1798041190.5834544
+   },
+   {
+    "dauer": 0.0001823902130126953,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump",
+    "name": "Quantum Solana",
+    "sol": 85.005359061,
+    "spaet": false,
+    "symbol": "SOLQ",
+    "t": 1798041306.2791402
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump",
+    "name": "Quantum Zolana",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Qzol",
+    "t": 1798041312.2859929
+   },
+   {
+    "mint": "CG34QfRmeGJCjc4syiBhA6x32BqUhdGa5gwZ5enzpump",
+    "spaet": true,
+    "t": 1798041410.7929654
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "vs6oXt5oubN9RUXMLQE4GLjxLBnhjP5Jb4sSfxgpump",
+    "name": "XRP CLASSIC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XRPC",
+    "t": 1798041466.3774204
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump",
+    "name": "Zolana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ZOLC",
+    "t": 1798041552.8170657
    }
   ],
   "uebersicht": 1798041282.1146793
