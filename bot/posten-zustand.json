@@ -1184,7 +1184,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8320,
+ "laeufe": 8321,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,33 +1192,6 @@
    1798067368.3615947
   ],
   "stunde": [
-   {
-    "dauer": 220.10763382911682,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9sRYPCpxHheBnbcRfGZU5yutL5Cab7bznJaUVV8Spump",
-    "name": "Pledgy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PLEDGY",
-    "t": 1798064698.7753568
-   },
-   {
-    "mint": "EKePoCEY1LfQyZPEPpQLaShU2SfhzsnbE2rofV4pump",
-    "spaet": true,
-    "t": 1798064741.3220916
-   },
-   {
-    "dauer": 279.9545283317566,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Ge6A4fkY2g76CEDxM9VPNYCNhWWQ2wcCWswgJbrdpump",
-    "name": "Pledgy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PLEDGY",
-    "t": 1798064758.930578
-   },
    {
     "dauer": 64.55019330978394,
     "ersteller_verkauft": true,
@@ -1654,6 +1627,50 @@
     "spaet": false,
     "symbol": "BTCKEK",
     "t": 1798068189.022945
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump",
+    "name": "Givemas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GIVEMAS",
+    "t": 1798068288.1721628
+   },
+   {
+    "dauer": 324.08788323402405,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "C5WVENNFgHEUjVrznG11ANLKYrbZwHJqtfd9FXaAG3tQ",
+    "name": "Brave Crab",
+    "sol": 0.049110440000000304,
+    "spaet": false,
+    "symbol": "BRAVECRA",
+    "t": 1798068348.5142965
+   },
+   {
+    "dauer": 70.18469858169556,
+    "ersteller_verkauft": true,
+    "kaeufer": 308,
+    "mint": "G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump",
+    "name": "fug",
+    "sol": 89.52001646000002,
+    "spaet": false,
+    "symbol": "fug",
+    "t": 1798068458.4864004
+   },
+   {
+    "dauer": 113.55687379837036,
+    "ersteller_verkauft": true,
+    "kaeufer": 608,
+    "mint": "6nsowAAAdtyYtEcPEFRfL938sFMEM2i699cVUripump",
+    "name": "mcdoge",
+    "sol": 84.81940200799997,
+    "spaet": false,
+    "symbol": "MCDOGE",
+    "t": 1798068563.4918406
    }
   ],
   "uebersicht": 1798067967.7900085
