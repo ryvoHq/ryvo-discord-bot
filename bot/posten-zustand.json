@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8253,
+ "laeufe": 8254,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1180,44 +1180,6 @@
    1798047471.381327
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FZ56CLL2dhpcxvBnzKsJpyzqX32zZWi4jn56sXxYpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1798046069.5393229
-   },
-   {
-    "mint": "Dy7tAeF4Up5nUGRbJDt1CYsgDbiHdyZgkKntD6CBpump",
-    "spaet": true,
-    "t": 1798046127.3465297
-   },
-   {
-    "dauer": 114.43199133872986,
-    "ersteller_verkauft": true,
-    "kaeufer": 563,
-    "mint": "9SBhGsQX8SMyQtYToJionu6zy9A3uFphxQy2LF2cpump",
-    "name": "Clawd",
-    "sol": 79.2212234029999,
-    "spaet": false,
-    "symbol": "Clawd",
-    "t": 1798046148.3572671
-   },
-   {
-    "dauer": 47.49560809135437,
-    "ersteller_verkauft": false,
-    "kaeufer": 94,
-    "mint": "27K9uztPWjd7eeh5yrwypcozHyHgcxJVvt947QBWpump",
-    "name": "The Ethereum Bull",
-    "sol": 85.00535920700001,
-    "spaet": false,
-    "symbol": "AE13",
-    "t": 1798046275.5258405
-   },
    {
     "mint": "3BfBRBHUm7HMBTsH7oJWMYR9KHXMCbkUYbVBCx92pump",
     "spaet": true,
@@ -1542,6 +1504,44 @@
     "spaet": false,
     "symbol": "KEKIUS",
     "t": 1798049444.170153
+   },
+   {
+    "dauer": 80.78771543502808,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "Bhm4HhQFd9dLN9NmA6xBk4wJ9A86ChVTZapzUEonpump",
+    "name": "PEPTIRE",
+    "sol": 0.15991495699999977,
+    "spaet": false,
+    "symbol": "PEPTIRE",
+    "t": 1798049676.2209635
+   },
+   {
+    "dauer": 89.10683584213257,
+    "ersteller_verkauft": false,
+    "kaeufer": 356,
+    "mint": "CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump",
+    "name": "Tom The Lizard",
+    "sol": 85.00535997899998,
+    "spaet": false,
+    "symbol": "TOM",
+    "t": 1798049835.4059224
+   },
+   {
+    "mint": "78fofJ7r5QbnCYpgPRwms68BqAxSNpTFcNPN3yWgpump",
+    "spaet": true,
+    "t": 1798049901.6970298
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump",
+    "name": "Kekius Maximus Persona",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "KEKIUS",
+    "t": 1798049943.299365
    }
   ],
   "uebersicht": 1798049054.4497578
