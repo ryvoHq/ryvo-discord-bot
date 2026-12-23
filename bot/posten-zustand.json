@@ -1172,92 +1172,16 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8235,
+ "laeufe": 8236,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798042574.884743,
    1798043773.7072232,
-   1798044674.1448612
+   1798044674.1448612,
+   1798044974.2739923
   ],
   "stunde": [
-   {
-    "dauer": 61.932714223861694,
-    "ersteller_verkauft": true,
-    "kaeufer": 121,
-    "mint": "FqtSv7fRMkc1URqhJ5wdTvicrzHecBrcnMFad5rpump",
-    "name": "Grok Bot Plushie",
-    "sol": 85.005359377,
-    "spaet": false,
-    "symbol": "Orbitron",
-    "t": 1798041085.621212
-   },
-   {
-    "dauer": 425.12798523902893,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "7ouQ1cQ4gd3xqj5jayB4k5Pg5dDTw4zdvo17W3NHpump",
-    "name": "attention",
-    "sol": 0.06464087700000073,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1798041113.9797823
-   },
-   {
-    "dauer": 299.5821523666382,
-    "ersteller_verkauft": true,
-    "kaeufer": 73,
-    "mint": "J4VxhSbaGm5aoFT9mAqmQjGzvomx5nthjoJ23QocnMET",
-    "name": "Christmas Ass Token",
-    "sol": 85.005359292,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1798041116.881765
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "F9LTX7zc9V1Hek9hqEYrMq6BgbQ7PDLVGst2vt1Ppump",
-    "name": "Solana Lean Classic",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SOLLC",
-    "t": 1798041130.4240847
-   },
-   {
-    "dauer": 70.3479962348938,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "7iuNWnxoT2T19opoiPPUweAG48RKgCruaa5zWj2zzupG",
-    "name": "Robo Pad",
-    "sol": 85.00535910600001,
-    "spaet": false,
-    "symbol": "ROBO",
-    "t": 1798041190.5834544
-   },
-   {
-    "dauer": 0.0001823902130126953,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump",
-    "name": "Quantum Solana",
-    "sol": 85.005359061,
-    "spaet": false,
-    "symbol": "SOLQ",
-    "t": 1798041306.2791402
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump",
-    "name": "Quantum Zolana",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Qzol",
-    "t": 1798041312.2859929
-   },
    {
     "mint": "CG34QfRmeGJCjc4syiBhA6x32BqUhdGa5gwZ5enzpump",
     "spaet": true,
@@ -1613,9 +1537,53 @@
     "spaet": false,
     "symbol": "CHROME",
     "t": 1798044655.2906215
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Bg8CJgNSvc1JXoxcw577AbiNCeUz5U9VFL3AwobMpump",
+    "name": "Federal Crypto Reserve ",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798044713.2780318
+   },
+   {
+    "dauer": 192.5758171081543,
+    "ersteller_verkauft": true,
+    "kaeufer": 603,
+    "mint": "AnzR12W9E66kRFnhqHtR8zVRwLornCicYUANaLSipump",
+    "name": "Chrome Rex",
+    "sol": 86.65070147100006,
+    "spaet": false,
+    "symbol": "DINO",
+    "t": 1798044771.8706923
+   },
+   {
+    "dauer": 250.96522331237793,
+    "ersteller_verkauft": false,
+    "kaeufer": 302,
+    "mint": "s8Vnf8vrUyHWrcWUJ8hYfQ9WbBdzZhu1FctP1qNpump",
+    "name": "Chrome Rex",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DINO",
+    "t": 1798044896.1520033
+   },
+   {
+    "dauer": 144.31358575820923,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "GngoWyZBgJ6XUHvtQGSeKXWRU685w1pKfnUC8DpPAegF",
+    "name": "Royal Duck",
+    "sol": 1.1204447870000003,
+    "spaet": false,
+    "symbol": "DUCK",
+    "t": 1798044900.8489935
    }
   ],
-  "uebersicht": 1798041282.1146793
+  "uebersicht": 1798044974.2739923
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
