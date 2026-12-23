@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8130,
+ "laeufe": 8131,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1157,17 +1157,6 @@
    1798014383.7421129
   ],
   "stunde": [
-   {
-    "dauer": 605.8359224796295,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "C8o7R8MJSH3w4JTh8hHJUWGfgdqphHTcGi4rPk4sdodS",
-    "name": "blackex",
-    "sol": 0.10192182500000019,
-    "spaet": false,
-    "symbol": "blackex",
-    "t": 1798012005.1974802
-   },
    {
     "mint": "2dZbs4rYxWuL2XTf1kVoQskkhMbVCtG4HGS5o8VpmANK",
     "spaet": true,
@@ -1408,6 +1397,22 @@
     "spaet": false,
     "symbol": "$vasya",
     "t": 1798015251.303444
+   },
+   {
+    "mint": "T4pdf7j1Vf4S9U1XNPB6mnApKVExXQur8BZvTNWpump",
+    "spaet": true,
+    "t": 1798015369.5564663
+   },
+   {
+    "dauer": 913.4748644828796,
+    "ersteller_verkauft": false,
+    "kaeufer": 350,
+    "mint": "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump",
+    "name": "zChat",
+    "sol": 84.9676673339999,
+    "spaet": false,
+    "symbol": "zChat",
+    "t": 1798015602.8152719
    }
   ],
   "uebersicht": 1798014083.476295
