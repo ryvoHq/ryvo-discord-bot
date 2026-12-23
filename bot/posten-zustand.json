@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8224,
+ "laeufe": 8225,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1166,33 +1166,6 @@
    1798040382.571993
   ],
   "stunde": [
-   {
-    "dauer": 41.54610300064087,
-    "ersteller_verkauft": false,
-    "kaeufer": 210,
-    "mint": "5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump",
-    "name": "TimeGPT",
-    "sol": 84.54589743100001,
-    "spaet": false,
-    "symbol": "TIMEGPT",
-    "t": 1798038092.8780222
-   },
-   {
-    "dauer": 151.73671293258667,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "9VmGJjppH9Vvp8iPbLiSJBtFEdJdAm3y7c2Q63jXpump",
-    "name": "Feral Specter",
-    "sol": 0.4214086289999999,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1798038136.4924016
-   },
-   {
-    "mint": "5QxgPLEGbFK3zpbgFH47VzjQdCRpkU4FrziqKUNypump",
-    "spaet": true,
-    "t": 1798038207.51755
-   },
    {
     "dauer": 138.33566999435425,
     "ersteller_verkauft": true,
@@ -1585,6 +1558,28 @@
     "spaet": false,
     "symbol": "ZOLC",
     "t": 1798041552.8170657
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "WNPG8Pjp93y5iV1sMEYp2LFCFk6FhiSc9y5Fwtzpump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1798041675.0072985
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump",
+    "name": "Santa Claus Rally",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTARALLY",
+    "t": 1798041787.0793953
    }
   ],
   "uebersicht": 1798041282.1146793
