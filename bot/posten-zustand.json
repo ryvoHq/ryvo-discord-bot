@@ -1147,7 +1147,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8134,
+ "laeufe": 8135,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1157,39 +1157,6 @@
    1798016538.4553578
   ],
   "stunde": [
-   {
-    "dauer": 573.9722545146942,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4PA8Jyaj4UXzexSzV3rSdxN6YoEPoGhf5fdYqHLVpump",
-    "name": "BLOOD",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798013017.4985712
-   },
-   {
-    "dauer": 602.2938632965088,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5zXDiHkgUU791NsMJ1MZ5e2Ps2tEWETu2yBdQMYHpump",
-    "name": "BLOOD",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798013047.3749177
-   },
-   {
-    "dauer": 618.2578420639038,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8oKugMnaFMvSKSLTpY2W4V91KbXPmUT5deAd12QNpump",
-    "name": "BLOOD",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798013061.766236
-   },
    {
     "dauer": 666.9045855998993,
     "ersteller_verkauft": false,
@@ -1403,6 +1370,22 @@
     "spaet": false,
     "symbol": "TRUMPMAS",
     "t": 1798016441.7656713
+   },
+   {
+    "mint": "AwkNZyiCXDt1eWuD2BRHEp8bNF6ZAnf5QXQapX18pump",
+    "spaet": true,
+    "t": 1798016624.1492972
+   },
+   {
+    "dauer": 207.01256275177002,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5ZwjGNxLeByLevDCfsYv5b168t5hinHWeWacJjCYpump",
+    "name": "GOOP HEAD",
+    "sol": 1.2823340120000004,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1798016748.6110091
    }
   ],
   "uebersicht": 1798014083.476295
