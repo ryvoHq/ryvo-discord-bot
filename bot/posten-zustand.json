@@ -1172,29 +1172,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8275,
+ "laeufe": 8276,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798053597.232749
+   1798053597.232749,
+   1798056052.2447193
   ],
   "stunde": [
-   {
-    "dauer": 477.50285840034485,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "5km11Nd4aBtrUSwynBhGTPBb7hpHC1yMVrG8i16cpump",
-    "name": "Rooster Express",
-    "sol": 0.12449537699999978,
-    "spaet": false,
-    "symbol": "ROO",
-    "t": 1798052232.3565874
-   },
-   {
-    "mint": "J9X5cufgseBxWvf7azNF6nPxiJNggeWtTvcywjY7pump",
-    "spaet": true,
-    "t": 1798052257.1995857
-   },
    {
     "dauer": 806.6941628456116,
     "ersteller_verkauft": true,
@@ -1551,6 +1536,61 @@
     "spaet": false,
     "symbol": "wtf",
     "t": 1798055676.3966997
+   },
+   {
+    "dauer": 128.2727530002594,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "9UTtdHdTKMNHkTtyV6AVLQ6mHcXUcseNHpAavEivpump",
+    "name": "Kekius Prime",
+    "sol": 0.9502800539999996,
+    "spaet": false,
+    "symbol": "KEKPRIME",
+    "t": 1798055813.9671068
+   },
+   {
+    "dauer": 664.1106512546539,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "DcTUsaBYaA8VHC6w9S4cBfk6KqDMWV9XDypbW5sPpump",
+    "name": "MOON BUCK$",
+    "sol": 2.3449376820000025,
+    "spaet": false,
+    "symbol": "🌙 BUCK",
+    "t": 1798055815.242388
+   },
+   {
+    "dauer": 14.52834153175354,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "Bc9Zw865JiC5D9cCxYPb5Aru5hJQQM4hV6VK6S4Spump",
+    "name": "Elon's New Dog",
+    "sol": 84.983136912,
+    "spaet": false,
+    "symbol": "PEARL",
+    "t": 1798055824.6089919
+   },
+   {
+    "dauer": 241.23697876930237,
+    "ersteller_verkauft": true,
+    "kaeufer": 86,
+    "mint": "H6zpMjhqvR881cn9Z1eUBrDTiZjRrqVGzgPtHXBgh6tk",
+    "name": "Santa Optimus",
+    "sol": 85.00535924400002,
+    "spaet": false,
+    "symbol": "SANTAMUS",
+    "t": 1798055884.6116338
+   },
+   {
+    "dauer": 688.4442021846771,
+    "ersteller_verkauft": false,
+    "kaeufer": 767,
+    "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+    "name": "Ladder",
+    "sol": 93.77254971399978,
+    "spaet": false,
+    "symbol": "Ladder",
+    "t": 1798055929.8417275
    }
   ],
   "uebersicht": 1798052698.243964
@@ -1610,8 +1650,8 @@
    "zeit": 1797919284.9153016
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798027200000,
-   "zeit": 1798030923.9692442
+   "t": 1798052400000,
+   "zeit": 1798056049.717175
   }
  },
  "status_nachricht": "1575110333385801839",
