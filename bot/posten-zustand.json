@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8239,
+ "laeufe": 8240,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1182,28 +1182,6 @@
    1798044974.2739923
   ],
   "stunde": [
-   {
-    "dauer": 2.705029010772705,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9sVzDJgzw8aArMvxaUaGN6NwH7L2wFSWbCk8QCzKPh4b",
-    "name": "Chud",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CHUD",
-    "t": 1798042080.6385436
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MNMVawr8ugFzGY4rQhHLmrpL3fswZRDB7bvDx6tpump",
-    "name": "FCR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798042251.1236827
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1569,6 +1547,60 @@
     "mint": "6JU5rucYVHXqr3fpu5Vj9dx6FZ3aYgaXAoG9RZMXpump",
     "spaet": true,
     "t": 1798045576.664029
+   },
+   {
+    "dauer": 150.17501401901245,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "3BzSLS8VY2P92tj9hmybyzwbuBVxo9kt8jT9TQM5pump",
+    "name": "Looksmax CATE",
+    "sol": 2.8075917400000017,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1798045705.7740538
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+    "name": "Federal Crypto Reserve ",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798045732.1318054
+   },
+   {
+    "mint": "3MA5XMEtUwYURYh4LA8y9GHS3DQjKterDUun6vEEpump",
+    "spaet": true,
+    "t": 1798045752.1217968
+   },
+   {
+    "mint": "9N1g1MiWDuutpcN2Rgq3cW9VMcpZnVYs73HE6ZZVGRs7",
+    "spaet": true,
+    "t": 1798045763.1576183
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A8URU1VzfAuTxUjAHqJ95p7QwMKFsW74yQ5Xvz2QACG2",
+    "name": "TX",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TX",
+    "t": 1798045845.3106053
+   },
+   {
+    "dauer": 73.86475419998169,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "2iuTpGN7B8wVuN7JEDUxny2XvkFarnR4CbXJddRHpump",
+    "name": "$CHIMPSHOT",
+    "sol": 0.5430003489999999,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1798045961.2176316
    }
   ],
   "uebersicht": 1798044974.2739923
