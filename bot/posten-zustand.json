@@ -1157,7 +1157,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8217,
+ "laeufe": 8218,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1166,22 +1166,6 @@
    1798038530.6285405
   ],
   "stunde": [
-   {
-    "mint": "APZ2C58uWYFtMs7buZq9Z2wStkXQR1NKfXED6ZRfpump",
-    "spaet": true,
-    "t": 1798035919.8681867
-   },
-   {
-    "dauer": 35.87747859954834,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump",
-    "name": "Shoggoth",
-    "sol": 85.005359073,
-    "spaet": false,
-    "symbol": "Shoggoth",
-    "t": 1798036142.633629
-   },
    {
     "mint": "F1u9Viqdvm4XzaGfQ8YSCcTLYZZGTNeKNZR75MSEpump",
     "spaet": true,
@@ -1596,6 +1580,39 @@
     "mint": "EsDLsHUi4VUJGkzzrimfssADMDZQ6n1ELHhSCk8upump",
     "spaet": true,
     "t": 1798039404.221755
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump",
+    "name": "67MAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "67MAS",
+    "t": 1798039489.0827143
+   },
+   {
+    "dauer": 241.2250621318817,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "8thTW9p47BeLKXCK2Lmk3YLwM3pzyYRNNjjeLfuapump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.06764030400000018,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1798039546.170589
+   },
+   {
+    "dauer": 97.1688175201416,
+    "ersteller_verkauft": true,
+    "kaeufer": 190,
+    "mint": "4mKYLZ85AE1BhEDxy3DDWjrBwBERL5XxUS6DU1Vfpump",
+    "name": "Ghost",
+    "sol": 85.00535946699992,
+    "spaet": false,
+    "symbol": "GHOST",
+    "t": 1798039655.9283226
    }
   ],
   "uebersicht": 1798037631.6028001
