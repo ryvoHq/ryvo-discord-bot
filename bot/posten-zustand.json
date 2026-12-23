@@ -1157,24 +1157,14 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8227,
+ "laeufe": 8228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798040382.571993
+   1798040382.571993,
+   1798042574.884743
   ],
   "stunde": [
-   {
-    "dauer": 4.435460567474365,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "CpG7V2XgvitDnf41R4ynyGgY5cV34hSq6jzeYoGwpump",
-    "name": "PROSPERITYDAO",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PROSPERITYDAO",
-    "t": 1798038706.5847857
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1550,6 +1540,28 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798042251.1236827
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump",
+    "name": "USFF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798042411.844067
+   },
+   {
+    "dauer": 223.27390599250793,
+    "ersteller_verkauft": true,
+    "kaeufer": 476,
+    "mint": "FdwrDhK3NkLbxxrp4h7NZ7uTbwH9ojabgutN9sKgpump",
+    "name": "Ink",
+    "sol": 83.44758972299998,
+    "spaet": false,
+    "symbol": "INK",
+    "t": 1798042555.253835
    }
   ],
   "uebersicht": 1798041282.1146793
