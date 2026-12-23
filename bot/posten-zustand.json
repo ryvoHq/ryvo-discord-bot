@@ -1172,7 +1172,7 @@
   "Long HYPE 00:11 UTC, open at 67.93"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8241,
+ "laeufe": 8242,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1181,39 +1181,6 @@
    1798044974.2739923
   ],
   "stunde": [
-   {
-    "dauer": 144.96143889427185,
-    "ersteller_verkauft": true,
-    "kaeufer": 439,
-    "mint": "4hpb8mFj6jS3z7U2QweoRNdzMg4zDEwGAyW7aboVpump",
-    "name": "Meimei",
-    "sol": 88.29335093100005,
-    "spaet": false,
-    "symbol": "Meimei",
-    "t": 1798042734.3924668
-   },
-   {
-    "dauer": 221.85200095176697,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "4KTXnLLbmts7oapqKu2gnJpptHyymy4ZCvVmYEs3nL4S",
-    "name": "Intelligence Cat",
-    "sol": 0.09541746199999979,
-    "spaet": false,
-    "symbol": "INTE94",
-    "t": 1798042788.5092678
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "JoSx58HW29aN4fpGKit2vZYSsZn8hEzNtai1shSpump",
-    "name": "XRP CLASSIC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XRPC",
-    "t": 1798042873.3180187
-   },
    {
     "dauer": 408.0614261627197,
     "ersteller_verkauft": true,
@@ -1578,6 +1545,27 @@
     "spaet": false,
     "symbol": "Clawd",
     "t": 1798046148.3572671
+   },
+   {
+    "dauer": 47.49560809135437,
+    "ersteller_verkauft": false,
+    "kaeufer": 94,
+    "mint": "27K9uztPWjd7eeh5yrwypcozHyHgcxJVvt947QBWpump",
+    "name": "The Ethereum Bull",
+    "sol": 85.00535920700001,
+    "spaet": false,
+    "symbol": "AE13",
+    "t": 1798046275.5258405
+   },
+   {
+    "mint": "3BfBRBHUm7HMBTsH7oJWMYR9KHXMCbkUYbVBCx92pump",
+    "spaet": true,
+    "t": 1798046354.3749318
+   },
+   {
+    "mint": "8hYmM4a3qtaKeNCaVB5QzHuxQfkghXwKucGoxoT7pump",
+    "spaet": true,
+    "t": 1798046422.5896494
    }
   ],
   "uebersicht": 1798044974.2739923
