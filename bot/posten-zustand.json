@@ -1200,7 +1200,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8624,
+ "laeufe": 8625,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1208,22 +1208,6 @@
    1798152251.4514377
   ],
   "stunde": [
-   {
-    "dauer": 101.38375616073608,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "CZRfEUyDZRypt4eBRixZWzii83ez9NmxaCvovhvQpump",
-    "name": "Doomed Yeti",
-    "sol": 3.2760374899999967,
-    "spaet": false,
-    "symbol": "DOOYET",
-    "t": 1798150459.7008567
-   },
-   {
-    "mint": "CPojt16HfdDz9TF4JTAqJYf1X4z9bX8h9JUyyYSAknie",
-    "spaet": true,
-    "t": 1798150490.357088
-   },
    {
     "dauer": 61.25202798843384,
     "ersteller_verkauft": true,
@@ -1485,6 +1469,17 @@
     "spaet": false,
     "symbol": "TRUMP",
     "t": 1798153972.0743153
+   },
+   {
+    "dauer": 394.42674827575684,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "BGSMhCKqVF9dz323GKf679GdSPNihD5WwBmW1BJfpump",
+    "name": "TRUMP",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1798154102.196827
    }
   ],
   "uebersicht": 1798151951.4123468
