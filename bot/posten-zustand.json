@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8404,
+ "laeufe": 8405,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,11 +1194,6 @@
    1798089655.6599722
   ],
   "stunde": [
-   {
-    "mint": "Bc22ZAVTYUgkWPexCCAwq5cG4vAYWCR68pfpxmzepump",
-    "spaet": true,
-    "t": 1798088121.9803972
-   },
    {
     "dauer": 148.75269746780396,
     "ersteller_verkauft": true,
@@ -1355,6 +1350,17 @@
     "spaet": false,
     "symbol": "QRL",
     "t": 1798091337.231251
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "fDTCMBFW9KRCRQb1bEFqkQntcPqnSwEC8CPznAmpump",
+    "name": "Solana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOLC",
+    "t": 1798091597.4143994
    }
   ],
   "uebersicht": 1798090555.219107
