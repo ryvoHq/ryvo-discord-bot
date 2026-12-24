@@ -1193,24 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8462,
+ "laeufe": 8463,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798105838.6381474
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
-    "name": "Kekius Maximus Persona",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "KEKIUS",
-    "t": 1798104351.5281255
-   },
    {
     "dauer": 731.0303802490234,
     "ersteller_verkauft": true,
@@ -1361,6 +1350,11 @@
     "spaet": false,
     "symbol": "SHARK",
     "t": 1798107653.0203083
+   },
+   {
+    "mint": "38UNr5aXkvtWt5BnCkZPytCwA6vKEwb2oxuAxQ87pump",
+    "spaet": true,
+    "t": 1798107716.5102987
    }
   ],
   "uebersicht": 1798105838.6381474
