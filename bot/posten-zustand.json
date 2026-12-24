@@ -1200,7 +1200,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8607,
+ "laeufe": 8608,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,44 +1210,6 @@
    1798148281.9132612
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3DKuRyUXxaBT7ieQ4bcMgKKqRjYbxCFQRJrX7edfpump",
-    "name": "Super Ant",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SA",
-    "t": 1798144929.0636485
-   },
-   {
-    "mint": "F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump",
-    "spaet": true,
-    "t": 1798144939.1087756
-   },
-   {
-    "dauer": 56.828741788864136,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "8LNZwS3r5oznb5YCn5XrrYSKSErM6eWUMTDqMiTCcyxN",
-    "name": "Brave Tarsier",
-    "sol": 0.031007766999999853,
-    "spaet": false,
-    "symbol": "TARSIER",
-    "t": 1798144939.9549434
-   },
-   {
-    "dauer": 1653.9835119247437,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "AoULi6B1w77VrWSVdciEtZefPz3vESPSVtrGZ2wVxkT",
-    "name": "Unicorn",
-    "sol": 0.021667502000000272,
-    "spaet": false,
-    "symbol": "UNICORN",
-    "t": 1798144942.837888
-   },
    {
     "dauer": 37.95387816429138,
     "ersteller_verkauft": false,
@@ -1590,6 +1552,44 @@
     "spaet": false,
     "symbol": "Desk",
     "t": 1798148269.3747869
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump",
+    "name": "Santa Skynet",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTANET",
+    "t": 1798148347.1526535
+   },
+   {
+    "dauer": 63.07047772407532,
+    "ersteller_verkauft": true,
+    "kaeufer": 251,
+    "mint": "5vvjoMtd6erXYfUh3mopaGygHNQ3aW9gmfCf9Fqcpump",
+    "name": "Saint Nick",
+    "sol": 85.00535953299996,
+    "spaet": false,
+    "symbol": "Nick",
+    "t": 1798148358.6964924
+   },
+   {
+    "mint": "9FTLDMj44zBWmKFLDpSsvnTGrFjmADXirXaiSQPnpump",
+    "spaet": true,
+    "t": 1798148382.642167
+   },
+   {
+    "dauer": 101.24778652191162,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "DZtY3QpMXdkpQwvyvLG2neimyDut7tvFx13EWPyUpump",
+    "name": "SexySanta",
+    "sol": 4.252127772000001,
+    "spaet": false,
+    "symbol": "SexyS",
+    "t": 1798148421.021779
    }
   ],
   "uebersicht": 1798148281.9132612
