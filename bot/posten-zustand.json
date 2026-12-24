@@ -1200,7 +1200,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8613,
+ "laeufe": 8614,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,60 +1210,6 @@
    1798148281.9132612
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HGZb2aaJ2u4jCBn8nRsBTGhMycYh18hkN5ZwiFRbpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798146298.8805044
-   },
-   {
-    "mint": "3RBFitGAKnhHCmKiVpA9KKqfnR8WdEiUCywAMTHTpump",
-    "spaet": true,
-    "t": 1798146333.3489308
-   },
-   {
-    "dauer": 60.202390909194946,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "CKcJVB2DHCz74Yhj771SHq9AEUAbRtLC1hqV3wRupump",
-    "name": "Sonny",
-    "sol": 85.00535908799992,
-    "spaet": false,
-    "symbol": "Sonny",
-    "t": 1798146399.9964983
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
-    "name": "OnlyPump",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ONLYPUMP",
-    "t": 1798146477.1651251
-   },
-   {
-    "mint": "CBzeZn6b2SBnvdVmdtR9x3MWq2LtqPZyzH7gjoCRpump",
-    "spaet": true,
-    "t": 1798146519.8837776
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
-    "name": "Santa Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798146532.7773795
-   },
    {
     "dauer": 165.83191537857056,
     "ersteller_verkauft": true,
@@ -1606,6 +1552,32 @@
     "spaet": false,
     "symbol": "att",
     "t": 1798149830.8001432
+   },
+   {
+    "mint": "AyVYcrcySPfo4cdR3WPbkvWjDXE3wsxtcmNb88Popump",
+    "spaet": true,
+    "t": 1798149908.9782965
+   },
+   {
+    "mint": "49FVUtcF4c3sL9nfMwW8EwGxj6n3JCSPeTbLCL6tpump",
+    "spaet": true,
+    "t": 1798149911.9346623
+   },
+   {
+    "dauer": 109.03213262557983,
+    "ersteller_verkauft": true,
+    "kaeufer": 538,
+    "mint": "DgtEb9qHakEMopBZkK2vTBEnLraBmDbBxKEtQ6uqpump",
+    "name": "Doxxed Cat",
+    "sol": 70.76727355899997,
+    "spaet": false,
+    "symbol": "DCAT",
+    "t": 1798150021.2308383
+   },
+   {
+    "mint": "HtJieVsz2CL5jYDn38f5xBjw25kzrmepFM2zwFMXpump",
+    "spaet": true,
+    "t": 1798150104.751112
    }
   ],
   "uebersicht": 1798148281.9132612
