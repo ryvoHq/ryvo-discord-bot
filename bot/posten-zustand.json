@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8402,
+ "laeufe": 8403,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,17 +1194,6 @@
    1798089655.6599722
   ],
   "stunde": [
-   {
-    "dauer": 387.9226143360138,
-    "ersteller_verkauft": true,
-    "kaeufer": 82,
-    "mint": "46SBuJAg3XVnwfF42MBy44fmESMdBA8vVwjJhhm8FnKD",
-    "name": "Santa Haaland",
-    "sol": 85.49937214800006,
-    "spaet": false,
-    "symbol": "Haaland",
-    "t": 1798087433.7368963
-   },
    {
     "dauer": 89.89715576171875,
     "ersteller_verkauft": true,
@@ -1350,6 +1339,22 @@
     "spaet": false,
     "symbol": "yolozz",
     "t": 1798090816.5638793
+   },
+   {
+    "mint": "Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump",
+    "spaet": true,
+    "t": 1798091009.7728739
+   },
+   {
+    "dauer": 243.22213864326477,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "FenVjaah9Sb5gApHD1LVZALHZtVn2gQCSfseS78ypump",
+    "name": "purple",
+    "sol": 0.15361670800000005,
+    "spaet": false,
+    "symbol": "pruple",
+    "t": 1798091188.5234618
    }
   ],
   "uebersicht": 1798090555.219107
