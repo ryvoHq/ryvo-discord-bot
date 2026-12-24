@@ -1186,29 +1186,14 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8426,
+ "laeufe": 8427,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798096688.4950793
+   1798096688.4950793,
+   1798097943.175098
   ],
   "stunde": [
-   {
-    "mint": "HdCVMeLsLrzATA6KaadBZ8tiaocJWfRKZ4fQoUDopump",
-    "spaet": true,
-    "t": 1798094136.9757476
-   },
-   {
-    "dauer": 173.6375994682312,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "Evd5AaJauq6mCfJFDD3exixbuBKEu7ikPujNNWEVE8SQ",
-    "name": "Lucky Giraffe",
-    "sol": 0.06178017099999991,
-    "spaet": false,
-    "symbol": "GIRAFFE",
-    "t": 1798094163.0899518
-   },
    {
     "dauer": 69.61823391914368,
     "ersteller_verkauft": true,
@@ -1395,6 +1380,44 @@
     "mint": "J2LgpVWNvKXQjhWNzXZZ31Mdx2STS2LScfdyS3btpump",
     "spaet": true,
     "t": 1798097577.4603138
+   },
+   {
+    "dauer": 38.40719437599182,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "HLT8cSsDg6bbFtnkJpTsnyaNr3EnnSGYgaYcJtzoMjAP",
+    "name": "CRYSTAL TEST",
+    "sol": 0.17821796599999992,
+    "spaet": false,
+    "symbol": "CRY77",
+    "t": 1798097780.9713945
+   },
+   {
+    "dauer": 0.0004870891571044922,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "SfboZJy1LPBejVVUDmgjjgLFVS1HcfQufAjFiq2pump",
+    "name": "Yesterday's Moon",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "YESTY",
+    "t": 1798097810.5719168
+   },
+   {
+    "mint": "2qknEFSiT3QnxvVX8Uc3JDMK2RNSWHeeacxNqadRpump",
+    "spaet": true,
+    "t": 1798097890.232023
+   },
+   {
+    "dauer": 597.4891104698181,
+    "ersteller_verkauft": false,
+    "kaeufer": 610,
+    "mint": "G5fjfjv45beGyFVwYV8KvFVSsgCfTA5J5RY5Hc8Apump",
+    "name": "The Vamper",
+    "sol": 91.19581971499987,
+    "spaet": false,
+    "symbol": "GRINCH",
+    "t": 1798097904.7884705
    }
   ],
   "uebersicht": 1798094888.631846
