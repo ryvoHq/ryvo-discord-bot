@@ -1193,69 +1193,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8512,
+ "laeufe": 8513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798119688.2174835,
-   1798121488.5814908
+   1798121488.5814908,
+   1798121843.4174545
   ],
   "stunde": [
-   {
-    "dauer": 130.93193435668945,
-    "ersteller_verkauft": false,
-    "kaeufer": 96,
-    "mint": "QAHKjtz1rhJ1gc9AGSAytKB7LcCzDe52nrutQzYpump",
-    "name": "OpenAI PreStocks",
-    "sol": 85.00535918899998,
-    "spaet": false,
-    "symbol": "OPENAI",
-    "t": 1798117947.0110986
-   },
-   {
-    "dauer": 227.15689897537231,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "6dRXQsDpeMhsoHvLzHkzP6or6tiDdwyAkReAyrLrpump",
-    "name": "LETS DESTROY THE CHALLENGE",
-    "sol": 4.207635576000002,
-    "spaet": false,
-    "symbol": "$TOP1",
-    "t": 1798117970.3709528
-   },
-   {
-    "dauer": 80.34157109260559,
-    "ersteller_verkauft": true,
-    "kaeufer": 65,
-    "mint": "ABFjXcHygFo8waLvEMJmW9N2VdES6uMABbvvs44or17h",
-    "name": "Pepe's Christmas",
-    "sol": 85.00535933900007,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1798118079.4658883
-   },
-   {
-    "dauer": 370.48266553878784,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "7zBKG6NDfJNunL6t8a4eSGFVyAiVV5gbP4c3zbFhpump",
-    "name": "LADDER",
-    "sol": 0.006958916999999967,
-    "spaet": false,
-    "symbol": "LADDER",
-    "t": 1798118122.70827
-   },
-   {
-    "dauer": 154.32587337493896,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "EvidjbKCFy2kq92qXjPRL64Hp3H4FdMhutwaVUhupump",
-    "name": "FIRE GOAT 2027",
-    "sol": 0.29849754100000003,
-    "spaet": false,
-    "symbol": "FIREGOAT",
-    "t": 1798118188.2060323
-   },
    {
     "mint": "8Mj78rHoJvoWF8Z97Ug1BwKqunZq6ySvxn6LgsEGpump",
     "spaet": true,
@@ -1417,6 +1363,114 @@
     "spaet": false,
     "symbol": "BIRD",
     "t": 1798121471.8829353
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FuUJ8oPo1H3VWrjgXJhSPTYLCqr51FECQezuJoE5pump",
+    "name": "Effective Optimism",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "e/opt",
+    "t": 1798121549.066777
+   },
+   {
+    "mint": "9XVFRwhWUoLUzScSyDc4jH81wotcwnUSaR4Du8iypump",
+    "spaet": true,
+    "t": 1798121630.7559097
+   },
+   {
+    "dauer": 0.006091594696044922,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "fRyt3sNpq3woXn6MMXGFJWHxKMismPGfJXXXaGvpump",
+    "name": "No iDeer",
+    "sol": 39.876906459,
+    "spaet": false,
+    "symbol": "NOIDEER",
+    "t": 1798121670.7171273
+   },
+   {
+    "mint": "4SGVjjNSfJHdpxVipAHxtLDtvEPLax1KjrEPBUyupump",
+    "spaet": true,
+    "t": 1798121726.0359678
+   },
+   {
+    "dauer": 61.744996070861816,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "C6BTPfBjf9YsPdivFRdJDyB2ZSiM7EHBeKBcJnxnSGG3",
+    "name": "Christ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Christ",
+    "t": 1798121743.080645
+   },
+   {
+    "dauer": 60.79290795326233,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "3NmEZwiDhHv2R93nF8XRS9Vtw3J9HHmB5CXH7PyCuTNw",
+    "name": "Merry Knitmas",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KNITMAS",
+    "t": 1798121752.435359
+   },
+   {
+    "dauer": 65.96821713447571,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "GiPiPUjDCNPRRpoUEpHkUobRgKr6aGvqY7DQyFwZgGeM",
+    "name": "Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Coin",
+    "t": 1798121767.8223557
+   },
+   {
+    "mint": "Ew8YhAtLN1wZu7kqpoKVfYTDJqteBmwWbURFLKQJpump",
+    "spaet": true,
+    "t": 1798121775.7054577
+   },
+   {
+    "dauer": 195.99807977676392,
+    "ersteller_verkauft": false,
+    "kaeufer": 599,
+    "mint": "Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump",
+    "name": "Rudolph the Reindeer",
+    "sol": 85.054743585,
+    "spaet": false,
+    "symbol": "RUDOLPH",
+    "t": 1798121802.7245302
+   },
+   {
+    "mint": "33oM3j7sc1A4Vis4oWhWE4TGbwauK58Ah6ph5EBFpump",
+    "spaet": true,
+    "t": 1798121809.931604
+   },
+   {
+    "dauer": 91.62680125236511,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "Ek8QmaxXJpYZjYjjpjtbxViijHm4d9zdpHoCyMjypump",
+    "name": "ZIGNALX",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZIGNALX",
+    "t": 1798121822.1210387
+   },
+   {
+    "dauer": 139.1548330783844,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "6TrzZooVdDqu6Ksa8cfJMes7SqSEmxYjUi85mipepump",
+    "name": "STENKS",
+    "sol": 0.20974807800000037,
+    "spaet": false,
+    "symbol": "STENKS",
+    "t": 1798121836.0817163
    }
   ],
   "uebersicht": 1798121188.2804618
