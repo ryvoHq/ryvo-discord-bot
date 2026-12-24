@@ -1186,47 +1186,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8364,
+ "laeufe": 8365,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798078054.5680737,
-   1798079601.8427877
+   1798079601.8427877,
+   1798080801.70978,
+   1798080801.70978
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AFVZvYYkiFjY8NnRZNww9Exw5GoghUwEhtUADFDppump",
-    "name": "United Oil Exchange",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOX",
-    "t": 1798076969.5853772
-   },
-   {
-    "dauer": 253.17511105537415,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "EZQqtegLnNthJCcPJnJd6Lh7Mt1sjFKaAXFQwgfWpump",
-    "name": "Porsche",
-    "sol": 0.6035343529999998,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1798076980.9928596
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "914Tr1q8QYfYdbFTfKUJDciQDgJ8NrXmdNHrdqFapump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798077128.0836601
-   },
    {
     "dauer": 816.1141810417175,
     "ersteller_verkauft": true,
@@ -1503,6 +1472,61 @@
     "spaet": false,
     "symbol": "FROSTYBA",
     "t": 1798080382.0280771
+   },
+   {
+    "dauer": 1785.8342998027802,
+    "ersteller_verkauft": false,
+    "kaeufer": 466,
+    "mint": "BwKo7GHdzyCBTeMTtjgKVKywESWcnmedHj3k5hn7pump",
+    "name": "Learcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "L",
+    "t": 1798080661.9752035
+   },
+   {
+    "dauer": 1186.0416178703308,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "37zrTFLanRx9Ww2Ur7Jmnj1VrBqukG5NX411js2Bpump",
+    "name": "1DOLLARDUCK",
+    "sol": 0.09547173300000014,
+    "spaet": false,
+    "symbol": "$1DUCK",
+    "t": 1798080712.682532
+   },
+   {
+    "dauer": 572.7214195728302,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8UKUydaKY9DuogNnH5WduNpFaqozTxVj4YMb7WScpump",
+    "name": "$CHIMPSHOT",
+    "sol": 0.2967102540000012,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1798080759.9803135
+   },
+   {
+    "dauer": 1174.025182723999,
+    "ersteller_verkauft": false,
+    "kaeufer": 376,
+    "mint": "Z6QhFEWJ16erjdTJDLBboYDd6uzqRMg8CJFnzy4pump",
+    "name": "Lear",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "L",
+    "t": 1798080786.366704
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JE2uX9E14ZkyWKLRThKjDdRdi76jKw5C5t9s7QFSpump",
+    "name": "Lear",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LEAR",
+    "t": 1798080798.5146108
    }
   ],
   "uebersicht": 1798079601.8427877
