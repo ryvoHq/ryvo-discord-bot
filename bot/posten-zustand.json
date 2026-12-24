@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8372,
+ "laeufe": 8373,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1196,11 +1196,6 @@
    1798081701.3601062
   ],
   "stunde": [
-   {
-    "mint": "2UX7EGbdY1YReKuL9UZHnCDmW8g712ugKwiPN5sipump",
-    "spaet": true,
-    "t": 1798079188.7728198
-   },
    {
     "dauer": 335.10378241539,
     "ersteller_verkauft": false,
@@ -1495,6 +1490,33 @@
     "spaet": false,
     "symbol": "nobubo",
     "t": 1798082602.588885
+   },
+   {
+    "dauer": 68.85379648208618,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "BmdUKjXAFnnV5FL1fi4rJiWKSXM1DdKGd9EW8FSTpump",
+    "name": "Copernicus",
+    "sol": 4.556817288999999,
+    "spaet": false,
+    "symbol": "COPERNICUS",
+    "t": 1798082687.4142582
+   },
+   {
+    "mint": "Ecd2vfbJ4E2KaVuDdcHR6kXmdpWNMxderMCokjCtpump",
+    "spaet": true,
+    "t": 1798082856.6515484
+   },
+   {
+    "dauer": 29.080845594406128,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "DiR1hTyXJ4Ss2B2dmHWVwKugHb3xHPaobgi9nSuoUCoN",
+    "name": "Super Referee",
+    "sol": 0.1797327210000001,
+    "spaet": false,
+    "symbol": "REFEREE",
+    "t": 1798082901.5697374
    }
   ],
   "uebersicht": 1798079601.8427877
