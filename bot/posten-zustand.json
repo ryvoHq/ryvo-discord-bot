@@ -1193,20 +1193,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8515,
+ "laeufe": 8516,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798119688.2174835,
    1798121488.5814908,
-   1798121843.4174545
+   1798121843.4174545,
+   1798122743.395205
   ],
   "stunde": [
-   {
-    "mint": "5aQwsiNUEYei6QkoFjtWjPpfFUWz1JAuEbzCSmppump",
-    "spaet": true,
-    "t": 1798119007.6885753
-   },
    {
     "mint": "APhoqK3fsfckU3YjjUBbjNuuAU6XhXrMTpgqrgSCpump",
     "spaet": true,
@@ -1455,6 +1451,28 @@
     "mint": "DmhzUEsgZF6smH9RBSc182eS5sUhaYXeJvT37EQCpump",
     "spaet": true,
     "t": 1798122216.360524
+   },
+   {
+    "dauer": 45.173726081848145,
+    "ersteller_verkauft": true,
+    "kaeufer": 2,
+    "mint": "3VWM96TnphtykAjCNJ3QYCCjVjyR9YiFEYvDVu7N1y1A",
+    "name": "ZIGNALX",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZIGNALX",
+    "t": 1798122469.1782935
+   },
+   {
+    "dauer": 1083.1691575050354,
+    "ersteller_verkauft": true,
+    "kaeufer": 281,
+    "mint": "CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump",
+    "name": "FAT KID FATTER STACKS",
+    "sol": 60.17715452699996,
+    "spaet": false,
+    "symbol": "FKFS",
+    "t": 1798122628.4964514
    }
   ],
   "uebersicht": 1798121188.2804618
