@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8518,
+ "laeufe": 8519,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1202,28 +1202,6 @@
    1798122743.395205
   ],
   "stunde": [
-   {
-    "dauer": 85.73038101196289,
-    "ersteller_verkauft": true,
-    "kaeufer": 71,
-    "mint": "G534Z6qbVvExc4MEh7d4EhgBRVyjBQbRum9FYoBipump",
-    "name": "OpenAI PreStocks",
-    "sol": 84.73079130599999,
-    "spaet": false,
-    "symbol": "OPENAI",
-    "t": 1798119806.248644
-   },
-   {
-    "dauer": 158.66399598121643,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "CbT1k4zTyhUndGBn6CFTTbNrEFxLQM7LUbvq2uzppump",
-    "name": "The Amazon Monkey",
-    "sol": 0.231982311,
-    "spaet": false,
-    "symbol": "ELIZABETH",
-    "t": 1798119812.9339986
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1521,6 +1499,39 @@
     "spaet": false,
     "symbol": "NBC",
     "t": 1798123264.5260825
+   },
+   {
+    "dauer": 289.5327031612396,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "E9hAuuN3aCQpFSSv3AAQR3ca2VZQBprvZ9wt2d3Vpump",
+    "name": "AI- CHAT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CAT",
+    "t": 1798123389.8760054
+   },
+   {
+    "dauer": 122.28701639175415,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "ELrUCG7jp53j2ZaR1N6WrvKwx1eQoCncZvsLXu7wtBns",
+    "name": "Vugu Duck",
+    "sol": 0.38161295200000067,
+    "spaet": false,
+    "symbol": "VUGU",
+    "t": 1798123414.6412282
+   },
+   {
+    "dauer": 657.9061329364777,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "CZdBEh5ZDAGvSUc789QiWgHt4SkDJrWLMtQ3DtwFpump",
+    "name": "On God no sell until listed ",
+    "sol": -1.997073594999997,
+    "spaet": false,
+    "symbol": "$ISWEAR",
+    "t": 1798123618.983579
    }
   ],
   "uebersicht": 1798121188.2804618
@@ -1545,7 +1556,7 @@
   "kSHIB": 1796424691.6215265,
   "xyz:CL": 1797944938.5883942,
   "xyz:GOLD": 1796867243.2429347,
-  "xyz:NVDA": 1798048157.2121565,
+  "xyz:NVDA": 1798123648.282577,
   "xyz:SILVER": 1797950826.876657,
   "xyz:TSLA": 1797604636.2191691,
   "xyz:XYZ100": 1796913647.9270172
