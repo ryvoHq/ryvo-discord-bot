@@ -1199,35 +1199,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8537,
+ "laeufe": 8538,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798127034.6234279
   ],
   "stunde": [
-   {
-    "dauer": 0.0030956268310546875,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump",
-    "name": "PUDGE",
-    "sol": 85.005359064,
-    "spaet": false,
-    "symbol": "PUDGE",
-    "t": 1798125129.853466
-   },
-   {
-    "dauer": 57.41165208816528,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump",
-    "name": "Cosmic Christmas Tree",
-    "sol": 84.98330013400002,
-    "spaet": false,
-    "symbol": "TREE",
-    "t": 1798125184.3161178
-   },
    {
     "mint": "HSPZBncGNA3ZBWyfvNRGSvUn9jj5XZnRQAKhyWCfpump",
     "spaet": true,
@@ -1454,6 +1432,17 @@
     "spaet": false,
     "symbol": "XMASMOON",
     "t": 1798128264.4426882
+   },
+   {
+    "dauer": 45.81164908409119,
+    "ersteller_verkauft": true,
+    "kaeufer": 114,
+    "mint": "5gpcA692kCJppCJRqdj5ixakLjF8AoWG3H371oYfpump",
+    "name": "degenerate cat",
+    "sol": 85.00535920399993,
+    "spaet": false,
+    "symbol": "degen",
+    "t": 1798128719.5330706
    }
   ],
   "uebersicht": 1798125834.6575892
