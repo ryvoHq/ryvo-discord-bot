@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8579,
+ "laeufe": 8580,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1209,38 +1209,6 @@
    1798139927.4421535
   ],
   "stunde": [
-   {
-    "mint": "GjpysLN3HRho9bw6VcKpW2X5pZqDeNPGbTGckPFvpump",
-    "spaet": true,
-    "t": 1798136714.2143168
-   },
-   {
-    "dauer": 86.41259837150574,
-    "ersteller_verkauft": false,
-    "kaeufer": 271,
-    "mint": "C5pNdLTiWANL4BXxHa43Pwf9msD6CoAcVtKfDA2pSoLC",
-    "name": "Solana Classic Strategy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SCS",
-    "t": 1798136758.0738156
-   },
-   {
-    "dauer": 27.490206718444824,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "HroW1zHfBphnxRyFFZoKFYozUfSw4RhxDwK5c56xpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1798136804.790667
-   },
-   {
-    "mint": "5Bcm6FYZB9py9Mb5nc98EEaT4ougXwhrGwxU6EPppump",
-    "spaet": true,
-    "t": 1798136937.692863
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1668,6 +1636,61 @@
     "mint": "CV3nTpncKEBrEdUwyCvg3k8LUw9sJU7UWTQfgXE3pump",
     "spaet": true,
     "t": 1798140109.400629
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "zNXPigX8qea8bGPaQjCAdpxw96QXtLeLsEcwJ59pump",
+    "name": "DOF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1798140321.8970828
+   },
+   {
+    "dauer": 67.72379755973816,
+    "ersteller_verkauft": true,
+    "kaeufer": 368,
+    "mint": "9eQP8aQFc9MR3sYxx5jgxsJoa7JsWzq2DVwKnNYvpump",
+    "name": "catastrophically stupid",
+    "sol": 84.92409224999996,
+    "spaet": false,
+    "symbol": "STUPID",
+    "t": 1798140421.4066567
+   },
+   {
+    "dauer": 72.26090002059937,
+    "ersteller_verkauft": true,
+    "kaeufer": 101,
+    "mint": "2PE3DuKXj7YruP3VnkEx6x3f35wvjzHBrSra1CCtpump",
+    "name": "Knitmas",
+    "sol": 85.00535921100001,
+    "spaet": false,
+    "symbol": "Knitmas",
+    "t": 1798140469.8285654
+   },
+   {
+    "dauer": 182.00612425804138,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "BSFRbfD8pdo1bkyrkWjZ8ZqM2r76TuQ56dmgN8W4pump",
+    "name": "Santa Claude",
+    "sol": 0.377512173,
+    "spaet": false,
+    "symbol": "SCC",
+    "t": 1798140494.3867898
+   },
+   {
+    "dauer": 186.88832116127014,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5V4wgrexSwzUE1w5VqVWqAtmAz4S1AogiXmS6XZspump",
+    "name": "freshnet",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FRESHNET",
+    "t": 1798140495.9946966
    }
   ],
   "uebersicht": 1798136849.40004
