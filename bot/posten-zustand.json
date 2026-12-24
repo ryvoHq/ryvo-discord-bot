@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8431,
+ "laeufe": 8432,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1375,6 +1375,17 @@
     "mint": "rr8y7p1cEP3bZekTnTW1kU7uzZedxB2w3YSb8qipump",
     "spaet": true,
     "t": 1798099051.281804
+   },
+   {
+    "dauer": 29.16750741004944,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "GQB5cWXiQm4N5fEdPriAdNQeb5XLPPR86kZ3CCLMTdhn",
+    "name": "Panda",
+    "sol": 0.3472310519999999,
+    "spaet": false,
+    "symbol": "PANDA",
+    "t": 1798099220.4612443
    }
   ],
   "uebersicht": 1798098543.441416
@@ -1430,8 +1441,8 @@
    "zeit": 1798063361.454483
   },
   "smt:BTC:ETH": {
-   "t": 1797915600000,
-   "zeit": 1797919284.9153016
+   "t": 1798095600000,
+   "zeit": 1798099441.990741
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798052400000,
