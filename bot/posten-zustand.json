@@ -6,6 +6,7 @@
  "ebenen_trad": "2026-12-24",
  "ezb_tag": "2026-12-24",
  "gesehen": [
+  "https://www.hindustantimes.com/world-news/us-news/nearly-half-of-us-gift-givers-cutting-back-on-christmas-presents-due-to-inflation-report-101798140366936.html",
   "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
   "https://www.moneycontrol.com/news/business/banks/rbi-says-falling-money-velocity-explains-why-rising-money-supply-is-not-fuelling-inflation-14111102.html",
   "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
@@ -24,6 +25,8 @@
   "https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
   "https://www.businesstimes.com.sg/international/us75-billion-crypto-etf-boom-risks-trail-zombie-funds",
   "https://www.arabnews.com/saudi-arabia/saudi-deputy-fm-highlights-opec-collaboration-at-moscow-conference-3017584",
+  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
   "https://www.n-tv.de/politik/Trump-und-Familie-erhielten-Hunderte-Millionen-Dollar-per-Kryptokonten-id31676610.html",
   "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
@@ -36,8 +39,6 @@
   "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-emirate-ziehen-sich-aus-trumps-krypto-firma-zurueck/100280046.html",
   "https://www.bnnbloomberg.ca/markets/oil/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
   "https://www.moneycontrol.com/news/business/markets/wall-street-dollar-higher-after-us-inflation-report-as-ai-doubts-linger-14110382.html",
-  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
   "https://wtop.com/national/2026/12/feds-favored-inflation-gauge-showed-prices-rose-3-8-last-month-from-a-year-earlier-above-the-central-banks-2-target/",
   "https://abcnews.com/Business/wireStory/inflation-consumers-feel-economy-remain-big-focus-week-139056949",
@@ -1199,48 +1200,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8600,
+ "laeufe": 8601,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798142695.925271,
    1798143939.2144108,
    1798143939.2144108,
    1798144239.2637634
   ],
   "stunde": [
-   {
-    "mint": "EsFuB6i8qzMeJFYGQri8SrFK9HqUsjRXXJ9QEnZnRHuy",
-    "spaet": true,
-    "t": 1798142645.898709
-   },
-   {
-    "dauer": 109.76591300964355,
-    "ersteller_verkauft": true,
-    "kaeufer": 440,
-    "mint": "2t8jZrrFAYDES91vp2fS57TmHQTEe4Nxz71jdEpCpump",
-    "name": "Clover⁠",
-    "sol": 80.69617805900009,
-    "spaet": false,
-    "symbol": "CLOVER",
-    "t": 1798142661.5019221
-   },
-   {
-    "dauer": 87.24013614654541,
-    "ersteller_verkauft": true,
-    "kaeufer": 186,
-    "mint": "A4HzDcVYVyBuurszE9qXcmVmzju1QdjYrQC6TwyZpump",
-    "name": "just a rock",
-    "sol": 84.97991947700001,
-    "spaet": false,
-    "symbol": "rock",
-    "t": 1798142679.230378
-   },
-   {
-    "mint": "7dDnR136jiK3UDi7FpdRVueerDz8tvo1YgEEuvVHpump",
-    "spaet": true,
-    "t": 1798142791.3460836
-   },
    {
     "dauer": 124.89408230781555,
     "ersteller_verkauft": false,
@@ -1647,6 +1615,49 @@
     "spaet": false,
     "symbol": "Rot",
     "t": 1798146032.563766
+   },
+   {
+    "mint": "e8NqT36fzZ4XETVyVN78cZLM8tHCgEswPKMUbTmpump",
+    "spaet": true,
+    "t": 1798146214.057962
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HGZb2aaJ2u4jCBn8nRsBTGhMycYh18hkN5ZwiFRbpump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1798146298.8805044
+   },
+   {
+    "mint": "3RBFitGAKnhHCmKiVpA9KKqfnR8WdEiUCywAMTHTpump",
+    "spaet": true,
+    "t": 1798146333.3489308
+   },
+   {
+    "dauer": 60.202390909194946,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "CKcJVB2DHCz74Yhj771SHq9AEUAbRtLC1hqV3wRupump",
+    "name": "Sonny",
+    "sol": 85.00535908799992,
+    "spaet": false,
+    "symbol": "Sonny",
+    "t": 1798146399.9964983
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
+    "name": "OnlyPump",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ONLYPUMP",
+    "t": 1798146477.1651251
    }
   ],
   "uebersicht": 1798144539.326718
