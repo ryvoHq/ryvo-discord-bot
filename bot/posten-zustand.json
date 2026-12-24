@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8585,
+ "laeufe": 8586,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1208,43 +1208,6 @@
    1798139927.4421535
   ],
   "stunde": [
-   {
-    "mint": "DB3AvAKCUmkWpZyw2NHyoeLDcwf7Mp9sxQVY6MYkMpPt",
-    "spaet": true,
-    "t": 1798138555.4781504
-   },
-   {
-    "mint": "FvZXxGurJ1tpsSk9nn4QZCMVWiD2dQNKirgMX49epump",
-    "spaet": true,
-    "t": 1798138562.084579
-   },
-   {
-    "dauer": 602.5730211734772,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3doifhXKYc6yZrZtFCCzkN9UvjRqw9HFksF68dxgpump",
-    "name": "Cater Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATER",
-    "t": 1798138581.0368054
-   },
-   {
-    "mint": "FH6jUPmSa1wqFztZfbRAJAajftfSRsR9GtwBwiJKpump",
-    "spaet": true,
-    "t": 1798138664.2594223
-   },
-   {
-    "dauer": 468.9447572231293,
-    "ersteller_verkauft": true,
-    "kaeufer": 605,
-    "mint": "7ThJ42DyGqELpyzeGWy2NBqZJ59zShubrJ6zdXDypump",
-    "name": "Sculta",
-    "sol": 83.51738754099982,
-    "spaet": false,
-    "symbol": "SCULTA",
-    "t": 1798138751.7694192
-   },
    {
     "dauer": 82.16412878036499,
     "ersteller_verkauft": true,
@@ -1664,6 +1627,28 @@
     "spaet": false,
     "symbol": "LLF",
     "t": 1798141921.553718
+   },
+   {
+    "dauer": 70.1278748512268,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "3ai1LZmwRrDrKH2upyj2r48iNZxgsPxZHtHX2CZhpump",
+    "name": "all-uncensored-ai",
+    "sol": 84.988848643,
+    "spaet": false,
+    "symbol": "UNCENSORED",
+    "t": 1798142271.9730608
+   },
+   {
+    "dauer": 77.35154008865356,
+    "ersteller_verkauft": false,
+    "kaeufer": 76,
+    "mint": "24TXx64zkL2YZW4Aud5UwjU8q8EV2YGpxumSwpsmpump",
+    "name": "Quantum Solana Classic",
+    "sol": 88.10651767800006,
+    "spaet": false,
+    "symbol": "QSOLC",
+    "t": 1798142302.6630952
    }
   ],
   "uebersicht": 1798140891.5364664
