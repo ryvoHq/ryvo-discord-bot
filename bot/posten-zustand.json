@@ -1186,43 +1186,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8367,
+ "laeufe": 8368,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798078054.5680737,
    1798079601.8427877,
    1798080801.70978,
-   1798080801.70978
+   1798080801.70978,
+   1798081701.3601062
   ],
   "stunde": [
-   {
-    "dauer": 1562.6915068626404,
-    "ersteller_verkauft": false,
-    "kaeufer": 1134,
-    "mint": "5j3kk2oRrtHC2DYYEPBbYZBh2imwGU2Kdei62b48pump",
-    "name": "Pet Rock",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROCK",
-    "t": 1798077852.4805918
-   },
-   {
-    "mint": "CzigRCnLsqA1hy2wNbZA7kiz42LTvN3Kwbs5dVLLRFYe",
-    "spaet": true,
-    "t": 1798077860.6487818
-   },
-   {
-    "dauer": 140.39298605918884,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "7XeMdKBzXDf9pF1b23ych68Ue7FTS6vnGRcsuR7Jpump",
-    "name": "CALYPSO | Quantum Scanner",
-    "sol": 0.11361896700000025,
-    "spaet": false,
-    "symbol": "$CALYPSO",
-    "t": 1798077971.4913952
-   },
    {
     "dauer": 356.93975257873535,
     "ersteller_verkauft": false,
@@ -1467,6 +1440,39 @@
     "spaet": false,
     "symbol": "LEAR",
     "t": 1798081333.4872386
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
+    "name": "JUNE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JUNE",
+    "t": 1798081430.2584894
+   },
+   {
+    "dauer": 1663.7704741954803,
+    "ersteller_verkauft": true,
+    "kaeufer": 988,
+    "mint": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump",
+    "name": "Christmas",
+    "sol": 85.16398394299976,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798081435.0995069
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump",
+    "name": "Lear Doge",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LDOGE",
+    "t": 1798081640.4957542
    }
   ],
   "uebersicht": 1798079601.8427877
