@@ -1199,35 +1199,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8535,
+ "laeufe": 8536,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798127034.6234279
   ],
   "stunde": [
-   {
-    "dauer": 0.07035374641418457,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "A5BjA3zsDFLyCmd9MMV4UnXUr4rDFvxAAptEpgUpump",
-    "name": "The Great Peel-Off",
-    "sol": 43.824260124999995,
-    "spaet": false,
-    "symbol": "PEELOUT",
-    "t": 1798124406.9981024
-   },
-   {
-    "dauer": 168.25399565696716,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "J3ha1RejF2ZPooxJ57JVQP9mJqScLaAnRRjw14iJpump",
-    "name": "Hologram Rizz",
-    "sol": 0.14677946100000047,
-    "spaet": false,
-    "symbol": "HOLO60",
-    "t": 1798124523.3552015
-   },
    {
     "mint": "GFG1ZoUDqZmRsQQ2SmvaZ2JRCHYMmGApuEqLVtYypump",
     "spaet": true,
@@ -1470,6 +1448,33 @@
     "spaet": false,
     "symbol": "$JOR",
     "t": 1798127961.7065125
+   },
+   {
+    "mint": "2PWgs4nwhCdp3M6oJCCLoHqWq3L53ibkKJTBChD4pump",
+    "spaet": true,
+    "t": 1798128117.6377199
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3eRmcj7DbYwvzXMXKRGBzmrrMiDLLf3TX1U5D3uQpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798128146.8240535
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump",
+    "name": "Christmas Supermoon",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XMASMOON",
+    "t": 1798128264.4426882
    }
   ],
   "uebersicht": 1798125834.6575892
@@ -1501,8 +1506,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798092000000,
-   "zeit": 1798095787.3767705
+   "t": 1798124400000,
+   "zeit": 1798128287.6206226
   },
   "fvg:ETH": {
    "t": 1798102800000,
@@ -1517,12 +1522,12 @@
    "zeit": 1798052695.8073552
   },
   "fvg:xyz:SP500": {
-   "t": 1798059600000,
-   "zeit": 1798063361.454483
+   "t": 1798124400000,
+   "zeit": 1798128287.6206226
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798059600000,
-   "zeit": 1798063361.454483
+   "t": 1798124400000,
+   "zeit": 1798128287.6206226
   },
   "smt:BTC:ETH": {
    "t": 1798095600000,
