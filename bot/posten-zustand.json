@@ -1199,46 +1199,14 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8539,
+ "laeufe": 8540,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798127034.6234279
+   1798127034.6234279,
+   1798129488.9339254
   ],
   "stunde": [
-   {
-    "dauer": 0.007281064987182617,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "fFKj6txYztF2eXYH2Nx5UbnNjstUW89Nb34HPoppump",
-    "name": "No iDeer",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NOIDEER",
-    "t": 1798125625.6608977
-   },
-   {
-    "dauer": 66.77548933029175,
-    "ersteller_verkauft": true,
-    "kaeufer": 207,
-    "mint": "Bto9BdrjcgmxEXdNuqBiizgfNZcH9JiWh4eSFDxWpump",
-    "name": "Poppy brother",
-    "sol": 85.00535945999997,
-    "spaet": false,
-    "symbol": "LITTLEGUY",
-    "t": 1798125780.3650706
-   },
-   {
-    "dauer": 615.8387486934662,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "4riFoppDhhM6vjQES9gw1UzWqPutHrv4qjFgDX3WCwGF",
-    "name": "Man World",
-    "sol": 0.10866114399999834,
-    "spaet": false,
-    "symbol": "MANWORLD",
-    "t": 1798125854.6781487
-   },
    {
     "dauer": 61.76295304298401,
     "ersteller_verkauft": false,
@@ -1466,9 +1434,36 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798129171.271995
+   },
+   {
+    "dauer": 55.841747522354126,
+    "ersteller_verkauft": true,
+    "kaeufer": 606,
+    "mint": "BHeVgRB1eqoP4SPhj9Di4qcX7C3DW6HPrQy6RHY5pump",
+    "name": "Ultra Based",
+    "sol": 85.00535997000003,
+    "spaet": false,
+    "symbol": "BASED",
+    "t": 1798129236.8089519
+   },
+   {
+    "dauer": 406.28612780570984,
+    "ersteller_verkauft": true,
+    "kaeufer": 674,
+    "mint": "9waxLsdN1aZAxHPdkY2cw25KPNR3qWWSvdsw4G16pump",
+    "name": "Justice For Denis",
+    "sol": 86.13361411099989,
+    "spaet": false,
+    "symbol": "DENIS",
+    "t": 1798129278.2274644
+   },
+   {
+    "mint": "xxkffcGrRTWTvqebb5dVpSsnsmzPNMuPzYpTNpFpump",
+    "spaet": true,
+    "t": 1798129317.9650004
    }
   ],
-  "uebersicht": 1798125834.6575892
+  "uebersicht": 1798129488.9339254
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
