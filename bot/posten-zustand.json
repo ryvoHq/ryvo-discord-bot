@@ -1199,21 +1199,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8552,
+ "laeufe": 8553,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798129488.9339254,
    1798130689.402687,
    1798131999.3257341,
-   1798132299.508531
+   1798132299.508531,
+   1798133199.5461924
   ],
   "stunde": [
-   {
-    "mint": "xxkffcGrRTWTvqebb5dVpSsnsmzPNMuPzYpTNpFpump",
-    "spaet": true,
-    "t": 1798129317.9650004
-   },
    {
     "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
     "spaet": true,
@@ -1662,9 +1657,91 @@
     "spaet": false,
     "symbol": "JESUSCHRIST",
     "t": 1798132740.0375726
+   },
+   {
+    "mint": "DNMZrYNooHFYAyB3T4xgDkWT3WiXNnYWZJzZgeaqpump",
+    "spaet": true,
+    "t": 1798132909.0606806
+   },
+   {
+    "dauer": 1173.6797440052032,
+    "ersteller_verkauft": true,
+    "kaeufer": 436,
+    "mint": "4tbTBcZ8SW2SdhhSjK2L7tL6MkdpWXLTjp8f6HC5pump",
+    "name": "Alilo",
+    "sol": 85.79396226299987,
+    "spaet": false,
+    "symbol": "Alilo",
+    "t": 1798132926.1139016
+   },
+   {
+    "dauer": 367.27249574661255,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "Cgz2vaT2wCmCebNdpSzLDPWfGhoMtdf1bTmUMNv8pump",
+    "name": "La Misery",
+    "sol": 3.933323256999995,
+    "spaet": false,
+    "symbol": "LaMisery",
+    "t": 1798132976.0783908
+   },
+   {
+    "dauer": 4.395457029342651,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5YYKpCQ8zfpjj5pbH5Am43c89kJ5au4ReLB1NFfiPE4G",
+    "name": "nun",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "nun",
+    "t": 1798133082.120006
+   },
+   {
+    "dauer": 396.4014482498169,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7DbAD55XKD1teCrkvwuYkPfGGzDpp4HWUN5Fc6vypump",
+    "name": "Jesus Christ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JESUSCHRIST",
+    "t": 1798133087.371529
+   },
+   {
+    "dauer": 2.881570339202881,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G4FquyK6WdpNkKUJ1KuLKKUKaQfwbn6mrsR8PFknrfKr",
+    "name": "nun",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "nun",
+    "t": 1798133090.7498388
+   },
+   {
+    "dauer": 263.25245428085327,
+    "ersteller_verkauft": true,
+    "kaeufer": 642,
+    "mint": "FXfp6obPpnBRVkXegdqByPBtpKSwxZmpiXWMo8v9pump",
+    "name": "ACADEMIC DOG",
+    "sol": 78.64979713100008,
+    "spaet": false,
+    "symbol": "ACADDOG",
+    "t": 1798133118.5105145
+   },
+   {
+    "dauer": 474.33987283706665,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CJH23Q9mbmnJbnejNoMvX7ioBELak9iKN1Vhufrzpump",
+    "name": "Jesus Christ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JESUSCHRIST",
+    "t": 1798133165.5157053
    }
   ],
-  "uebersicht": 1798129488.9339254
+  "uebersicht": 1798133199.5461924
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
