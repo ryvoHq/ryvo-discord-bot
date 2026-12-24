@@ -1199,59 +1199,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8586,
+ "laeufe": 8587,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798139027.602617,
    1798139927.4421535,
-   1798139927.4421535
+   1798139927.4421535,
+   1798142695.925271
   ],
   "stunde": [
-   {
-    "dauer": 82.16412878036499,
-    "ersteller_verkauft": true,
-    "kaeufer": 104,
-    "mint": "9ukHNXG9KhRB81kWs4VXDoqw2GpkupAHabVAXBq6pump",
-    "name": "Nerdlon",
-    "sol": 85.00535929300007,
-    "spaet": false,
-    "symbol": "NERDLON",
-    "t": 1798138987.934717
-   },
-   {
-    "dauer": 1023.4482989311218,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Quh53EvsDevUkdGfwGUnJpVG1UZcdiF8TxUDrTopump",
-    "name": "Cater Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATER",
-    "t": 1798139002.2072446
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump",
-    "name": "Full Kek Mode",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "KEKMODE",
-    "t": 1798139054.0358276
-   },
-   {
-    "dauer": 1081.9204633235931,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2CDZcf7FCEfwRaFHditUAPZvbXRDtaaGRofWRBqzpump",
-    "name": "Cater Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATER",
-    "t": 1798139061.777865
-   },
    {
     "dauer": 114.09401488304138,
     "ersteller_verkauft": true,
@@ -1649,6 +1605,66 @@
     "spaet": false,
     "symbol": "QSOLC",
     "t": 1798142302.6630952
+   },
+   {
+    "dauer": 568.2745790481567,
+    "ersteller_verkauft": false,
+    "kaeufer": 382,
+    "mint": "GxzizrhBjwiryXEBm7jcy42T7PnUdrX2KniAmj1Qpump",
+    "name": "Gwiber",
+    "sol": 58.30806326199996,
+    "spaet": false,
+    "symbol": "GWBR",
+    "t": 1798142412.9071746
+   },
+   {
+    "dauer": 103.4090428352356,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "8vD9P6KowxRt6vxpqEjeMkm1B4edxQVyPkdztCnwT7dN",
+    "name": "Frog King",
+    "sol": 0.04825744000000007,
+    "spaet": false,
+    "symbol": "FROGKING",
+    "t": 1798142460.4051316
+   },
+   {
+    "dauer": 80.3641037940979,
+    "ersteller_verkauft": true,
+    "kaeufer": 610,
+    "mint": "59sQU1PYtubQCjRGyiyefyrC247Hm5JmJgkXrqjJpump",
+    "name": "coalmas",
+    "sol": 83.44176782900007,
+    "spaet": false,
+    "symbol": "COALMAS",
+    "t": 1798142492.2441044
+   },
+   {
+    "mint": "EsFuB6i8qzMeJFYGQri8SrFK9HqUsjRXXJ9QEnZnRHuy",
+    "spaet": true,
+    "t": 1798142645.898709
+   },
+   {
+    "dauer": 109.76591300964355,
+    "ersteller_verkauft": true,
+    "kaeufer": 440,
+    "mint": "2t8jZrrFAYDES91vp2fS57TmHQTEe4Nxz71jdEpCpump",
+    "name": "Clover⁠",
+    "sol": 80.69617805900009,
+    "spaet": false,
+    "symbol": "CLOVER",
+    "t": 1798142661.5019221
+   },
+   {
+    "dauer": 87.24013614654541,
+    "ersteller_verkauft": true,
+    "kaeufer": 186,
+    "mint": "A4HzDcVYVyBuurszE9qXcmVmzju1QdjYrQC6TwyZpump",
+    "name": "just a rock",
+    "sol": 84.97991947700001,
+    "spaet": false,
+    "symbol": "rock",
+    "t": 1798142679.230378
    }
   ],
   "uebersicht": 1798140891.5364664
@@ -1680,16 +1696,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798124400000,
-   "zeit": 1798128287.6206226
+   "t": 1798138800000,
+   "zeit": 1798142690.407994
   },
   "fvg:ETH": {
-   "t": 1798102800000,
-   "zeit": 1798106496.2653184
+   "t": 1798138800000,
+   "zeit": 1798142690.407994
   },
   "fvg:SOL": {
-   "t": 1797987600000,
-   "zeit": 1797991369.9164019
+   "t": 1798138800000,
+   "zeit": 1798142690.407994
   },
   "fvg:xyz:GOLD": {
    "t": 1798048800000,
