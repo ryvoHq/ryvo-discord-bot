@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8406,
+ "laeufe": 8407,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,17 +1194,6 @@
    1798089655.6599722
   ],
   "stunde": [
-   {
-    "dauer": 28.411922454833984,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "FmJ9kdikX5jAQgGV3VDieuyN8T6phgHk6L3b4LrR8CZp",
-    "name": "Zwoovik Cat",
-    "sol": 1.3033830630000003,
-    "spaet": false,
-    "symbol": "ZWOOVIK",
-    "t": 1798088516.9180565
-   },
    {
     "dauer": 459.7345244884491,
     "ersteller_verkauft": true,
@@ -1394,6 +1383,33 @@
     "spaet": false,
     "symbol": "YODA",
     "t": 1798092108.7907572
+   },
+   {
+    "dauer": 19.29196548461914,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "C9sKudrjtRYKFjaJLB1AGuSj5sKPWpcpRfubDNfUpump",
+    "name": "The Quantum Resistant Ledger",
+    "sol": 85.005359141,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1798092273.6643724
+   },
+   {
+    "dauer": 66.76485896110535,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "DGNW9JHWyRrSnxMfpV6FBGekBJbSZZ5u4BfzenW4pump",
+    "name": "HANUKORN",
+    "sol": 0.13582022199999993,
+    "spaet": false,
+    "symbol": "dredl",
+    "t": 1798092303.490601
+   },
+   {
+    "mint": "93u7Gh8P4AduKc7V6Dtgte2W9auQ2vQJAHry9keTpump",
+    "spaet": true,
+    "t": 1798092387.3858805
    }
   ],
   "uebersicht": 1798090555.219107
