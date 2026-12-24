@@ -1182,7 +1182,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8352,
+ "laeufe": 8353,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1191,16 +1191,6 @@
    1798075308.771642
   ],
   "stunde": [
-   {
-    "mint": "CVs9wB2Vn6My2s1gG6THdfb8hMY9xWucjYn2PvvzKvCX",
-    "spaet": true,
-    "t": 1798073613.572241
-   },
-   {
-    "mint": "2KyhvWThvE9CmATbVmKecf5BLMdQGhKNXhmwTKJ1iEoa",
-    "spaet": true,
-    "t": 1798073781.4314651
-   },
    {
     "dauer": 85.85283350944519,
     "ersteller_verkauft": false,
@@ -1493,6 +1483,66 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798077128.0836601
+   },
+   {
+    "dauer": 816.1141810417175,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "DR4YHAEkijGKtHzcGvZZs9BKGhi2gge27vauhMdrgtvw",
+    "name": "Tiny Giga",
+    "sol": 0.09999224499999972,
+    "spaet": false,
+    "symbol": "GIGA",
+    "t": 1798077243.8865178
+   },
+   {
+    "dauer": 177.74737191200256,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "4XiAFGKeiMnWTg1vUZrio11woY2Rr2HeBKBswRBUpump",
+    "name": "HANS",
+    "sol": 0.007567185999999783,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1798077260.3086345
+   },
+   {
+    "mint": "38cipNzv25V2rpaL4pzrXcPRgKAxpJEhndXwGQ46pump",
+    "spaet": true,
+    "t": 1798077263.8185232
+   },
+   {
+    "dauer": 922.6848950386047,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "8QJo7L2a2Qx2oBoPvuVpLuBjqRbm33a9mFY6mbKuhvG5",
+    "name": "ightita",
+    "sol": 0.03119936400000003,
+    "spaet": false,
+    "symbol": "ig",
+    "t": 1798077294.806025
+   },
+   {
+    "dauer": 332.47438168525696,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "DY7BFAeqyqeD8bBrWPAxbVMZMdNsGGUwE295PS1Upump",
+    "name": "The Chosen",
+    "sol": 0.2140288280000003,
+    "spaet": false,
+    "symbol": "Comeandsee",
+    "t": 1798077310.6798077
+   },
+   {
+    "dauer": 400.90513372421265,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "5raCi2zZyGnFoNqtj2QVnBn24gM5gpnnbybz3pPDpump",
+    "name": "MoonGoat",
+    "sol": 3.6318364040000013,
+    "spaet": false,
+    "symbol": "MGOAT",
+    "t": 1798077375.0184028
    }
   ],
   "uebersicht": 1798075308.771642
