@@ -1182,7 +1182,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8332,
+ "laeufe": 8333,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,28 +1192,6 @@
    1798071020.7004623
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump",
-    "name": "Bitcoin Kekius",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BTCKEK",
-    "t": 1798068189.022945
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump",
-    "name": "Givemas",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GIVEMAS",
-    "t": 1798068288.1721628
-   },
    {
     "dauer": 324.08788323402405,
     "ersteller_verkauft": true,
@@ -1434,6 +1412,59 @@
     "mint": "DXBRRC4NPehFn3tGhJqpsnYYy4LTGpbyVyu2dak9pump",
     "spaet": true,
     "t": 1798071435.2412233
+   },
+   {
+    "mint": "CYn6x9YTxdvvJftjxSdsow1LuXhSzGd1cpe4GK6Jpump",
+    "spaet": true,
+    "t": 1798071624.512381
+   },
+   {
+    "dauer": 542.7929365634918,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "EHfsn1X6jjaA692rJmrpSqC9A1gRpWikouFHnHejpump",
+    "name": "SECOND",
+    "sol": -0.16666630499999988,
+    "spaet": false,
+    "symbol": "SECOND",
+    "t": 1798071639.9135985
+   },
+   {
+    "mint": "h7yoaEdob5Jemsonsedofwn9JgHiKqeVP4oxgdhpump",
+    "spaet": true,
+    "t": 1798071769.1035748
+   },
+   {
+    "dauer": 218.3136396408081,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "CeTEh8iwvuvETFymUXn2aWaACQHPB5bJdpP3HH1rpump",
+    "name": "Rudolph",
+    "sol": 0.14013163099999998,
+    "spaet": false,
+    "symbol": "RUDOLPH",
+    "t": 1798071825.510925
+   },
+   {
+    "mint": "AQBBjqPyvXsyShZ5g6VjVzSNE8vnqFrTGaHbT1Dpump",
+    "spaet": true,
+    "t": 1798071831.2902994
+   },
+   {
+    "dauer": 335.5009009838104,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "GcwyRBgjgFxoyXggkVUDVnFqMfsuy5PFaL2xvFDNpump",
+    "name": "The Amazon Monkey",
+    "sol": 0.297003218000002,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1798071884.1419928
+   },
+   {
+    "mint": "CXvpcDbsbCb8fLqKLtyJrUjyazjLyGeo3JGy4ERopump",
+    "spaet": true,
+    "t": 1798071909.5992045
    }
   ],
   "uebersicht": 1798071621.4139268
