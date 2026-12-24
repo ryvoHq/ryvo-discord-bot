@@ -1193,36 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8505,
+ "laeufe": 8506,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798116292.9936283,
    1798119688.2174835
   ],
   "stunde": [
-   {
-    "dauer": 470.6283230781555,
-    "ersteller_verkauft": false,
-    "kaeufer": 457,
-    "mint": "EBkEJCyJU4Nsqik3gfTjxoERnAnyB1xZTB98Avappump",
-    "name": "Housecoin",
-    "sol": 85.02581105699976,
-    "spaet": false,
-    "symbol": "Housecoin",
-    "t": 1798116136.7365854
-   },
-   {
-    "dauer": 4.9503679275512695,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "HwNnSgjHkE7JLJkp9xnYsyXbgKzgSvs5DKE7iyTALCKN",
-    "name": "lock in",
-    "sol": 85.00535911700007,
-    "spaet": false,
-    "symbol": "lock",
-    "t": 1798116300.7425976
-   },
    {
     "dauer": 65.67569375038147,
     "ersteller_verkauft": true,
@@ -1406,6 +1383,28 @@
     "spaet": false,
     "symbol": "Christ",
     "t": 1798119650.341788
+   },
+   {
+    "dauer": 85.73038101196289,
+    "ersteller_verkauft": true,
+    "kaeufer": 71,
+    "mint": "G534Z6qbVvExc4MEh7d4EhgBRVyjBQbRum9FYoBipump",
+    "name": "OpenAI PreStocks",
+    "sol": 84.73079130599999,
+    "spaet": false,
+    "symbol": "OPENAI",
+    "t": 1798119806.248644
+   },
+   {
+    "dauer": 158.66399598121643,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "CbT1k4zTyhUndGBn6CFTTbNrEFxLQM7LUbvq2uzppump",
+    "name": "The Amazon Monkey",
+    "sol": 0.231982311,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1798119812.9339986
    }
   ],
   "uebersicht": 1798117492.940732
