@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8392,
+ "laeufe": 8393,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,22 +1194,6 @@
    1798087198.1463249
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B1JREjPYcpY7JyzPvh88uSnwKgvZorGtjugkR2BSpump",
-    "name": "Quantum Solana Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QSOLC",
-    "t": 1798084561.269583
-   },
-   {
-    "mint": "7kmhUBdBxfwzYkpAdheVYUreVFGXi7nFkZAwSMBDpump",
-    "spaet": true,
-    "t": 1798084820.3988512
-   },
    {
     "mint": "GqKFdgVYNdZWFbwZF6taeYuLMu93pC3szahqHRmApump",
     "spaet": true,
@@ -1524,6 +1508,17 @@
     "mint": "Bc22ZAVTYUgkWPexCCAwq5cG4vAYWCR68pfpxmzepump",
     "spaet": true,
     "t": 1798088121.9803972
+   },
+   {
+    "dauer": 148.75269746780396,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "4175CurWodDQsCA5NsXcrWJRLiTucTC145RqPjQ9pump",
+    "name": "花兒 Daughter",
+    "sol": 0.029437417999999996,
+    "spaet": false,
+    "symbol": "花兒",
+    "t": 1798088300.6699464
    }
   ],
   "uebersicht": 1798086898.3436975
@@ -1591,5 +1586,5 @@
  "swing_tag": "2026-12-23",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-23"
+ "thread_tag": "2026-12-24"
 }
