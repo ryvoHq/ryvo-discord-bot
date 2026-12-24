@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8415,
+ "laeufe": 8416,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,33 +1195,6 @@
    1798093010.5830212
   ],
   "stunde": [
-   {
-    "mint": "Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump",
-    "spaet": true,
-    "t": 1798091009.7728739
-   },
-   {
-    "dauer": 243.22213864326477,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "FenVjaah9Sb5gApHD1LVZALHZtVn2gQCSfseS78ypump",
-    "name": "purple",
-    "sol": 0.15361670800000005,
-    "spaet": false,
-    "symbol": "pruple",
-    "t": 1798091188.5234618
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3HULN9rWnnidmGy5GYcVH338Ui8jKfGG5FviSShWpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798091229.4773045
-   },
    {
     "dauer": 54.0447039604187,
     "ersteller_verkauft": false,
@@ -1510,9 +1483,20 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1798094564.0973244
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "fhcqrdnej5nv6KHgdEytKjfPsGm4kwXVMhp9Lhipump",
+    "name": "Grokonyx",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GROKONYX",
+    "t": 1798094729.6772087
    }
   ],
-  "uebersicht": 1798090555.219107
+  "uebersicht": 1798094888.631846
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
