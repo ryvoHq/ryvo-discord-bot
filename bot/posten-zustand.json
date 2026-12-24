@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8376,
+ "laeufe": 8377,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1196,28 +1196,6 @@
    1798083550.8042393
   ],
   "stunde": [
-   {
-    "dauer": 274.5811948776245,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "BEusqiEwCQe3KvqFS7pdLTiUBtf4DCDcmo9SDVEhpump",
-    "name": "the white buffalo white whale",
-    "sol": 0.132780941,
-    "spaet": false,
-    "symbol": "WHUFFALO",
-    "t": 1798080254.9491765
-   },
-   {
-    "dauer": 1207.7200500965118,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "3AcnLuJYstLhtnhNKUgkjMVhZWr9wBwVERdUbvh73LM3",
-    "name": "Frosty Banana",
-    "sol": 0.08455141799999999,
-    "spaet": false,
-    "symbol": "FROSTYBA",
-    "t": 1798080382.0280771
-   },
    {
     "dauer": 1785.8342998027802,
     "ersteller_verkauft": false,
@@ -1555,6 +1533,33 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1798083556.0482397
+   },
+   {
+    "mint": "DoBWiJywoFR4Czo4JuRHjNF9dtpuxmfYXBn17acvpump",
+    "spaet": true,
+    "t": 1798083858.0411737
+   },
+   {
+    "dauer": 789.756712436676,
+    "ersteller_verkauft": false,
+    "kaeufer": 92,
+    "mint": "63fNj95pQFuPu4TLsS1inY7L2Zrqb5ZHX8LyN92ppump",
+    "name": "zpad",
+    "sol": 85.00535922200007,
+    "spaet": false,
+    "symbol": "ZPAD",
+    "t": 1798083873.2792842
+   },
+   {
+    "dauer": 450.0809543132782,
+    "ersteller_verkauft": false,
+    "kaeufer": 491,
+    "mint": "6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho",
+    "name": "Echo",
+    "sol": 84.33946769899994,
+    "spaet": false,
+    "symbol": "ECHO",
+    "t": 1798083878.640207
    }
   ],
   "uebersicht": 1798083251.3054905
