@@ -1200,35 +1200,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8619,
+ "laeufe": 8620,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798148281.9132612
+   1798151951.4123468
   ],
   "stunde": [
-   {
-    "dauer": 249.05331993103027,
-    "ersteller_verkauft": false,
-    "kaeufer": 688,
-    "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
-    "name": "Desk",
-    "sol": 85.78960680600011,
-    "spaet": false,
-    "symbol": "Desk",
-    "t": 1798148269.3747869
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump",
-    "name": "Santa Skynet",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SANTANET",
-    "t": 1798148347.1526535
-   },
    {
     "dauer": 63.07047772407532,
     "ersteller_verkauft": true,
@@ -1498,9 +1476,85 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798151557.4651213
+   },
+   {
+    "dauer": 199.10811519622803,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "HqhtXbimTAp7vydR2i5psQLqeJwFNeqoxdAJ26WEpump",
+    "name": "chair",
+    "sol": 0.09635522199999998,
+    "spaet": false,
+    "symbol": "ch",
+    "t": 1798151669.0809011
+   },
+   {
+    "dauer": 30.246253967285156,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "C8k5qNKwnDRHqrTvt6ThJMRT8dLxzs2ZZzmURKGapump",
+    "name": "e Vice President JD Vance",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JD Vance",
+    "t": 1798151688.7762592
+   },
+   {
+    "dauer": 37.72155809402466,
+    "ersteller_verkauft": true,
+    "kaeufer": 41,
+    "mint": "6Zjfm3vL4CViTfT5mmNHnZdSJkaHtbsP1vrUJXC6pump",
+    "name": "xmas",
+    "sol": 85.88282111500001,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1798151708.621894
+   },
+   {
+    "mint": "5icvX86NNh7LSLf7eFjmocRRRzE36WQEjECDnAibpump",
+    "spaet": true,
+    "t": 1798151708.83962
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4rkQN4BLr2foXxDfBmbDwcrzTJDhwNbH7oRFbEqnpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798151730.5491214
+   },
+   {
+    "mint": "GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump",
+    "spaet": true,
+    "t": 1798151753.4765587
+   },
+   {
+    "dauer": 229.92303586006165,
+    "ersteller_verkauft": true,
+    "kaeufer": 596,
+    "mint": "8abkE18aE7mFnWgng9tsvz5FBvFV9fK7enLb3yqppump",
+    "name": "Merry Christmas",
+    "sol": 85.94547698299996,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798151832.5300572
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump",
+    "name": "Elon XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ELONMAS",
+    "t": 1798151841.7722602
    }
   ],
-  "uebersicht": 1798148281.9132612
+  "uebersicht": 1798151951.4123468
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
