@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8386,
+ "laeufe": 8387,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,33 +1195,6 @@
    1798085398.5309827
   ],
   "stunde": [
-   {
-    "mint": "47oaaRGHe48EEofTeXNJNHgmoWEdYHu72K1t1Ywgpump",
-    "spaet": true,
-    "t": 1798083002.4552152
-   },
-   {
-    "dauer": 108.21467757225037,
-    "ersteller_verkauft": false,
-    "kaeufer": 438,
-    "mint": "fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump",
-    "name": "Botfeed",
-    "sol": 85.0248234639998,
-    "spaet": false,
-    "symbol": "Botfeed",
-    "t": 1798083272.5845413
-   },
-   {
-    "dauer": 0.0015633106231689453,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump",
-    "name": "Solana Genesis OS",
-    "sol": 85.00535907700001,
-    "spaet": false,
-    "symbol": "SOLGOS",
-    "t": 1798083287.8587232
-   },
    {
     "dauer": 337.7759771347046,
     "ersteller_verkauft": true,
@@ -1541,9 +1514,36 @@
     "spaet": false,
     "symbol": "USMS",
     "t": 1798086511.5966694
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8JcMHtTuK6TbnDduKMqcyoStJKzmZXeX25odWWrjpump",
+    "name": "Kekius Maximus Persona",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "KEKIUS",
+    "t": 1798086634.4062808
+   },
+   {
+    "dauer": 175.62730193138123,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "95jZwzN71xL9d5k54PZpqcqbzwXCrLfqvzWxcdUMpump",
+    "name": "DERPCAT",
+    "sol": 0.1295190360000001,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1798086643.2877293
+   },
+   {
+    "mint": "EAyQKK8yjxpx7BgDx75qwAawwyXa7BkScdH8zkiopump",
+    "spaet": true,
+    "t": 1798086897.1054864
    }
   ],
-  "uebersicht": 1798083251.3054905
+  "uebersicht": 1798086898.3436975
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
