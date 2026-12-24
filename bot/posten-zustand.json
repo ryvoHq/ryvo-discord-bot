@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8523,
+ "laeufe": 8524,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1203,17 +1203,6 @@
    1798124243.4249709
   ],
   "stunde": [
-   {
-    "dauer": 1343.528653383255,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "c6wqNMhktaqe15AKjrvz6sMNhK9a9oUnNEjxdU9pump",
-    "name": "The Psychology of Money",
-    "sol": -0.12496456299999985,
-    "spaet": false,
-    "symbol": "FOMO",
-    "t": 1798121165.6023438
-   },
    {
     "dauer": 2377.0690729618073,
     "ersteller_verkauft": false,
@@ -1566,6 +1555,22 @@
     "spaet": false,
     "symbol": "HOLO60",
     "t": 1798124523.3552015
+   },
+   {
+    "mint": "GFG1ZoUDqZmRsQQ2SmvaZ2JRCHYMmGApuEqLVtYypump",
+    "spaet": true,
+    "t": 1798124744.9358656
+   },
+   {
+    "dauer": 154.48988366127014,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "4cUfbZJ75WVBBT4KR1KpEivKkJGg5BnqF3NSG25upump",
+    "name": "🐸 Moon Frog",
+    "sol": 0.5619743380000002,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1798124839.925027
    }
   ],
   "uebersicht": 1798121188.2804618
