@@ -1193,30 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8458,
+ "laeufe": 8459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798103093.1175187,
    1798105838.6381474
   ],
   "stunde": [
-   {
-    "dauer": 664.2222084999084,
-    "ersteller_verkauft": true,
-    "kaeufer": 458,
-    "mint": "23oiKePzWWaTyQbUCWGNoMfR4bQTfHtzeREAfqKKpump",
-    "name": "FoodCoin",
-    "sol": 84.40891665499979,
-    "spaet": false,
-    "symbol": "FoodCoin",
-    "t": 1798103047.801325
-   },
-   {
-    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-    "spaet": true,
-    "t": 1798103177.4808278
-   },
    {
     "mint": "47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump",
     "spaet": true,
@@ -1383,6 +1366,17 @@
     "spaet": false,
     "symbol": "JUNE",
     "t": 1798106498.318899
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4tMMN3NanY9T1weoUfdf5xNXaPYUwBK3CM5a8FPupump",
+    "name": "FCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798106536.8404574
    }
   ],
   "uebersicht": 1798105838.6381474
