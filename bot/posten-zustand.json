@@ -1186,24 +1186,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8359,
+ "laeufe": 8360,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798078054.5680737
   ],
   "stunde": [
-   {
-    "dauer": 595.888708114624,
-    "ersteller_verkauft": true,
-    "kaeufer": 668,
-    "mint": "Fzf2DLfGWMW4agByVhH7gjDhZAKHWdRoZ1bm9P6Kpump",
-    "name": "Antitype",
-    "sol": 85.69794941400004,
-    "spaet": false,
-    "symbol": "Antitype",
-    "t": 1798075500.9696543
-   },
    {
     "dauer": 88.45792150497437,
     "ersteller_verkauft": false,
@@ -1545,6 +1534,16 @@
     "spaet": false,
     "symbol": "LEAR",
     "t": 1798078919.1384597
+   },
+   {
+    "mint": "GQThRPGckoG1G4sDyNCR55Z5QpcK6LLksVBpXGq6pump",
+    "spaet": true,
+    "t": 1798079005.5958915
+   },
+   {
+    "mint": "2UX7EGbdY1YReKuL9UZHnCDmW8g712ugKwiPN5sipump",
+    "spaet": true,
+    "t": 1798079188.7728198
    }
   ],
   "uebersicht": 1798075308.771642
