@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8450,
+ "laeufe": 8451,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1201,33 +1201,6 @@
    1798103093.1175187
   ],
   "stunde": [
-   {
-    "mint": "EPfa8PHVPt99RMUsFy543qyqyqeuNzgxtxSP9NgYpump",
-    "spaet": true,
-    "t": 1798100744.5789876
-   },
-   {
-    "dauer": 255.27604794502258,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "DwRsE65pmiwyzgM6Gw95AgkE6s87t7iBSPkZyQSBgMH7",
-    "name": "Pepe's Christmas",
-    "sol": 85.00535927800007,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1798100772.9411457
-   },
-   {
-    "dauer": 38.523885011672974,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "32L6SC5TcQ9shAsNVsVjvCpfGtHrMtCATuXTop9Apump",
-    "name": "Greatest Of All Tokens",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GREATESTOFALL",
-    "t": 1798101015.4710872
-   },
    {
     "dauer": 114.66093111038208,
     "ersteller_verkauft": false,
@@ -1401,6 +1374,28 @@
     "spaet": false,
     "symbol": "KIN",
     "t": 1798104012.1483994
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
+    "name": "Kekius Maximus Persona",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "KEKIUS",
+    "t": 1798104351.5281255
+   },
+   {
+    "dauer": 731.0303802490234,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "5dgwhjzyEeQbsZqCpJd7MJC5A77vXMwjnA2BZNTPpump",
+    "name": "xmastogi",
+    "sol": 0.09846044500000062,
+    "spaet": false,
+    "symbol": "xmastogi",
+    "t": 1798104581.5887396
    }
   ],
   "uebersicht": 1798102193.3301153
