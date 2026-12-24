@@ -1182,12 +1182,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8338,
+ "laeufe": 8339,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798071020.7004623,
-   1798071020.7004623
+   1798071020.7004623,
+   1798073508.9997847
   ],
   "stunde": [
    {
@@ -1478,6 +1479,17 @@
     "mint": "7gJTSXpxrkjNsKhcfDrwQLC69DF4QnHQvfcV55wKpump",
     "spaet": true,
     "t": 1798073001.1275415
+   },
+   {
+    "dauer": 467.4726138114929,
+    "ersteller_verkauft": false,
+    "kaeufer": 481,
+    "mint": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump",
+    "name": "Reactive Onchain Liquidity Loop",
+    "sol": 85.00536079499977,
+    "spaet": false,
+    "symbol": "ROLL",
+    "t": 1798073350.2709837
    }
   ],
   "uebersicht": 1798071621.4139268
