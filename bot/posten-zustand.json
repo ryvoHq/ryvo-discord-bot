@@ -1193,36 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8440,
+ "laeufe": 8441,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798098243.4560354,
    1798101593.2837105
   ],
   "stunde": [
-   {
-    "dauer": 471.2704453468323,
-    "ersteller_verkauft": true,
-    "kaeufer": 606,
-    "mint": "8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump",
-    "name": "curveball",
-    "sol": 82.95998015499984,
-    "spaet": false,
-    "symbol": "curveball",
-    "t": 1798098040.1900094
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump",
-    "name": "Kekius Maximus Persona",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "KEKIUS",
-    "t": 1798098260.2731252
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1432,6 +1409,11 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1798101389.5032556
+   },
+   {
+    "mint": "4Qa3VGn5Wpz7c5VZ5azbycX7JWvUkyZJWBL2wvTDpump",
+    "spaet": true,
+    "t": 1798101751.870197
    }
   ],
   "uebersicht": 1798098543.441416
