@@ -1193,54 +1193,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8524,
+ "laeufe": 8525,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798121488.5814908,
    1798121843.4174545,
    1798122743.395205,
    1798124243.4249709
   ],
   "stunde": [
-   {
-    "dauer": 2377.0690729618073,
-    "ersteller_verkauft": false,
-    "kaeufer": 568,
-    "mint": "GHQoRZtZqffZ5xeH1tbBu9t4mayAPns4tQoQxVJHpump",
-    "name": "Giant Pussycat T-Rex ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GPT",
-    "t": 1798121417.6252625
-   },
-   {
-    "dauer": 2190.332531452179,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CkjagP8hV7a8khepMwyCYS5z8qCt4asfKbWSNzebzD6U",
-    "name": "Bird",
-    "sol": 0.06090058700000025,
-    "spaet": false,
-    "symbol": "BIRD",
-    "t": 1798121471.8829353
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FuUJ8oPo1H3VWrjgXJhSPTYLCqr51FECQezuJoE5pump",
-    "name": "Effective Optimism",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "e/opt",
-    "t": 1798121549.066777
-   },
-   {
-    "mint": "9XVFRwhWUoLUzScSyDc4jH81wotcwnUSaR4Du8iypump",
-    "spaet": true,
-    "t": 1798121630.7559097
-   },
    {
     "dauer": 0.006091594696044922,
     "ersteller_verkauft": false,
@@ -1571,6 +1532,33 @@
     "spaet": false,
     "symbol": "$MFRG",
     "t": 1798124839.925027
+   },
+   {
+    "mint": "6NpYgKcP1qR3JnC8p8Km4Udz7V2S6tP1kpSr2oTtpump",
+    "spaet": true,
+    "t": 1798124936.377129
+   },
+   {
+    "dauer": 0.0030956268310546875,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump",
+    "name": "PUDGE",
+    "sol": 85.005359064,
+    "spaet": false,
+    "symbol": "PUDGE",
+    "t": 1798125129.853466
+   },
+   {
+    "dauer": 57.41165208816528,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump",
+    "name": "Cosmic Christmas Tree",
+    "sol": 84.98330013400002,
+    "spaet": false,
+    "symbol": "TREE",
+    "t": 1798125184.3161178
    }
   ],
   "uebersicht": 1798121188.2804618
