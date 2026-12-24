@@ -1182,7 +1182,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8343,
+ "laeufe": 8344,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1190,16 +1190,6 @@
    1798074408.7207904
   ],
   "stunde": [
-   {
-    "mint": "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump",
-    "spaet": true,
-    "t": 1798071256.591473
-   },
-   {
-    "mint": "EkCAjYyWENfua6QJVb92bJ6KtePyctEPE97hSdsipump",
-    "spaet": true,
-    "t": 1798071274.9607146
-   },
    {
     "mint": "DXBRRC4NPehFn3tGhJqpsnYYy4LTGpbyVyu2dak9pump",
     "spaet": true,
@@ -1488,6 +1478,55 @@
     "spaet": false,
     "symbol": "alPacinu",
     "t": 1798074565.724718
+   },
+   {
+    "mint": "32tfdvMU7HLAo4L4YPpwjYW7SakkGzdw4ixb9kZzpump",
+    "spaet": true,
+    "t": 1798074762.033713
+   },
+   {
+    "dauer": 84.74683213233948,
+    "ersteller_verkauft": false,
+    "kaeufer": 391,
+    "mint": "EJQoJBQBezwAq98VozrnwSATfWU4ssFHRMLeGm6Hpump",
+    "name": "マメシバ",
+    "sol": 82.55532231300006,
+    "spaet": false,
+    "symbol": "Mameshiba",
+    "t": 1798074846.1543515
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9AA8f3zDDz6TkeTYr9J6Rcj1t5FLwtDLR1GyAAK5pump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798074958.719555
+   },
+   {
+    "dauer": 266.54564785957336,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "APtj26a3Umomrvwa7s6kxtUGCyyoAKwQKkVCUokepump",
+    "name": "HOMEALONE",
+    "sol": -0.882524146,
+    "spaet": false,
+    "symbol": "$ALONE",
+    "t": 1798074959.5625105
+   },
+   {
+    "dauer": 788.0825777053833,
+    "ersteller_verkauft": false,
+    "kaeufer": 51,
+    "mint": "C4Cji5Pq3pgGsfesJXDkSdXVdXpfbCdH2KBo751xpump",
+    "name": "GOD IS GOOD",
+    "sol": 85.00535915500001,
+    "spaet": false,
+    "symbol": "GOD IS GOOD",
+    "t": 1798074982.894196
    }
   ],
   "uebersicht": 1798071621.4139268
