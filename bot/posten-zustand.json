@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8457,
+ "laeufe": 8458,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1362,6 +1362,27 @@
     "spaet": false,
     "symbol": "CEPE",
     "t": 1798105811.7481992
+   },
+   {
+    "mint": "ESfQgnG7HdV46iLPZzeVga3p7TatqNkfWXnTxtRxpump",
+    "spaet": true,
+    "t": 1798106334.5802872
+   },
+   {
+    "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
+    "spaet": true,
+    "t": 1798106335.5550673
+   },
+   {
+    "dauer": 28.71229124069214,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "EgfHyAp3WEHUuJ5hccCmZXUKpbGHegNmCedaq6drpump",
+    "name": "JUNE",
+    "sol": 84.51153197699999,
+    "spaet": false,
+    "symbol": "JUNE",
+    "t": 1798106498.318899
    }
   ],
   "uebersicht": 1798105838.6381474
@@ -1397,8 +1418,8 @@
    "zeit": 1798095787.3767705
   },
   "fvg:ETH": {
-   "t": 1797987600000,
-   "zeit": 1797991369.9164019
+   "t": 1798102800000,
+   "zeit": 1798106496.2653184
   },
   "fvg:SOL": {
    "t": 1797987600000,
