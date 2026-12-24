@@ -1186,19 +1186,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8408,
+ "laeufe": 8409,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798089655.6599722,
-   1798092710.322251
+   1798092710.322251,
+   1798093010.5830212,
+   1798093010.5830212
   ],
   "stunde": [
-   {
-    "mint": "EcD8EL2a3yXt6H7tnyiWzchQgB5eSrey2EijNKfGpump",
-    "spaet": true,
-    "t": 1798089381.2405348
-   },
    {
     "dauer": 386.2357528209686,
     "ersteller_verkauft": false,
@@ -1416,6 +1413,44 @@
     "spaet": false,
     "symbol": "MARKETS",
     "t": 1798092699.4297817
+   },
+   {
+    "dauer": 187.87237286567688,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "8462q7DFjCBxd4gzXPBpfbWihvsYWhiqLddHDvTmpump",
+    "name": "Haaland Hair",
+    "sol": 0.8523641939999999,
+    "spaet": false,
+    "symbol": "HALH",
+    "t": 1798092768.2761364
+   },
+   {
+    "mint": "76YTr9eaYjQVEtW2tpESbPzPfDHgX8AerXvHDkQzmQgM",
+    "spaet": true,
+    "t": 1798092803.7761655
+   },
+   {
+    "dauer": 1210.94087100029,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "Gy2iyXYE8PfNLAF2T5kciwtbJf7MAndjEGnTyLPUpump",
+    "name": "BILL TO A BILL",
+    "sol": 85.00536155300006,
+    "spaet": false,
+    "symbol": "BILL",
+    "t": 1798092838.685707
+   },
+   {
+    "dauer": 763.8732149600983,
+    "ersteller_verkauft": true,
+    "kaeufer": 532,
+    "mint": "G1i1etcYipf4LJH9iwmTvb1Br8UyC4gfhcesuf4ppump",
+    "name": "Padoru",
+    "sol": 84.66776581000019,
+    "spaet": false,
+    "symbol": "パドル",
+    "t": 1798092904.770841
    }
   ],
   "uebersicht": 1798090555.219107
