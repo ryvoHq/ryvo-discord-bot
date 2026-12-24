@@ -1199,23 +1199,14 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8573,
+ "laeufe": 8574,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798138127.0873616
+   1798138127.0873616,
+   1798139027.602617
   ],
   "stunde": [
-   {
-    "mint": "91BS79xZ1VFrXNVJa5k1EhemDESeLDrzLca5woZm43mL",
-    "spaet": true,
-    "t": 1798135128.4116595
-   },
-   {
-    "mint": "8CjK2s6Enb6cJHRq1yvEpPUYdzVEtXFhf5bXkXmySTHQ",
-    "spaet": true,
-    "t": 1798135202.700686
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1647,6 +1638,39 @@
     "mint": "FH6jUPmSa1wqFztZfbRAJAajftfSRsR9GtwBwiJKpump",
     "spaet": true,
     "t": 1798138664.2594223
+   },
+   {
+    "dauer": 468.9447572231293,
+    "ersteller_verkauft": true,
+    "kaeufer": 605,
+    "mint": "7ThJ42DyGqELpyzeGWy2NBqZJ59zShubrJ6zdXDypump",
+    "name": "Sculta",
+    "sol": 83.51738754099982,
+    "spaet": false,
+    "symbol": "SCULTA",
+    "t": 1798138751.7694192
+   },
+   {
+    "dauer": 82.16412878036499,
+    "ersteller_verkauft": true,
+    "kaeufer": 104,
+    "mint": "9ukHNXG9KhRB81kWs4VXDoqw2GpkupAHabVAXBq6pump",
+    "name": "Nerdlon",
+    "sol": 85.00535929300007,
+    "spaet": false,
+    "symbol": "NERDLON",
+    "t": 1798138987.934717
+   },
+   {
+    "dauer": 1023.4482989311218,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Quh53EvsDevUkdGfwGUnJpVG1UZcdiF8TxUDrTopump",
+    "name": "Cater Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CATER",
+    "t": 1798139002.2072446
    }
   ],
   "uebersicht": 1798136849.40004
