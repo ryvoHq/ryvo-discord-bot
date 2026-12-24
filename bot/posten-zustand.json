@@ -1199,85 +1199,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8576,
+ "laeufe": 8577,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798138127.0873616,
-   1798139027.602617
+   1798139027.602617,
+   1798139927.4421535,
+   1798139927.4421535
   ],
   "stunde": [
-   {
-    "dauer": 95.2553608417511,
-    "ersteller_verkauft": false,
-    "kaeufer": 10,
-    "mint": "7owjVGKZnKYNmoB1w4XQETe56rqQ7MmRehBoddMLpump",
-    "name": "Welp",
-    "sol": 47.134150827,
-    "spaet": false,
-    "symbol": "WELP",
-    "t": 1798136090.630391
-   },
-   {
-    "dauer": 1289.6660046577454,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7hrSoGPsKsM2RsSr4VapfUnNgsaCrXKFbWkwBfZwPX31",
-    "name": "Super Axolotl",
-    "sol": 0.02665347499999977,
-    "spaet": false,
-    "symbol": "SUPERAXO",
-    "t": 1798136130.001034
-   },
-   {
-    "dauer": 118.03189849853516,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "5gQ2ASNFTETBJCdzuVMr761Zs2XT9pqnRDxyo7CfYtvB",
-    "name": "Chicken",
-    "sol": 0.34824629299999904,
-    "spaet": false,
-    "symbol": "CHICKEN",
-    "t": 1798136198.7136798
-   },
-   {
-    "mint": "ENebLhfjqZRCa3ZL9iwUK8cFotDJzxB9WngzWBygpump",
-    "spaet": true,
-    "t": 1798136200.338985
-   },
-   {
-    "dauer": 78.83982038497925,
-    "ersteller_verkauft": true,
-    "kaeufer": 362,
-    "mint": "3s8nUpGzmu2Kubh4banHG4ypVBZzhJScQKH7CZs5pump",
-    "name": "Voyager",
-    "sol": 85.00535968799993,
-    "spaet": false,
-    "symbol": "VOYAGER",
-    "t": 1798136252.0480545
-   },
-   {
-    "dauer": 168.33548712730408,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump",
-    "name": "Christmas Inu",
-    "sol": 85.005359063,
-    "spaet": false,
-    "symbol": "CI",
-    "t": 1798136315.6968982
-   },
-   {
-    "dauer": 72.69861340522766,
-    "ersteller_verkauft": true,
-    "kaeufer": 419,
-    "mint": "FED9TRfiB8U7t7e37BzT72UBFuLYRf2Vk1SgB2Rxpump",
-    "name": "Willa",
-    "sol": 85.00536007800014,
-    "spaet": false,
-    "symbol": "Willa",
-    "t": 1798136320.8712497
-   },
    {
     "mint": "EhvAURms1qYvmv2rS5VzNGpjhipvhAN4kPKmftBmpump",
     "spaet": true,
@@ -1694,6 +1625,49 @@
     "spaet": false,
     "symbol": "CATER",
     "t": 1798139376.9191866
+   },
+   {
+    "dauer": 1655.765658378601,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HRtyVFP9RvqvxLwpg9gLzDjeXppSvXzAZMLDwQ1wpump",
+    "name": "Cater Coin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CATER",
+    "t": 1798139633.5996666
+   },
+   {
+    "dauer": 403.8106622695923,
+    "ersteller_verkauft": true,
+    "kaeufer": 685,
+    "mint": "JWD8B7B8dV9NjRKRwK8JTrAQUgxvqVGJhURm4sDpump",
+    "name": "freshnet",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "freshnet",
+    "t": 1798139668.6202393
+   },
+   {
+    "mint": "97omWSW6F6q8HdXYP39KjgPwt6VMwxfChARokZFUpump",
+    "spaet": true,
+    "t": 1798139788.8706095
+   },
+   {
+    "dauer": 499.30629301071167,
+    "ersteller_verkauft": false,
+    "kaeufer": 458,
+    "mint": "4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump",
+    "name": "Apewire",
+    "sol": 85.00536008499995,
+    "spaet": false,
+    "symbol": "APEWIRE",
+    "t": 1798139897.3388112
+   },
+   {
+    "mint": "ELbUrU7NXpiiRQBUNcgYYyRp9nJwvAHnbLS9968eBoX2",
+    "spaet": true,
+    "t": 1798139918.4182835
    }
   ],
   "uebersicht": 1798136849.40004
