@@ -1200,42 +1200,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8606,
+ "laeufe": 8607,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798146782.3131292,
    1798147681.9329035,
-   1798147982.145154
+   1798147982.145154,
+   1798148281.9132612
   ],
   "stunde": [
-   {
-    "dauer": 65.78981614112854,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "GqPMsEVLMacKAdwF3TDpqmbbcrkhducPZ4m5t9Mepump",
-    "name": "just a rock",
-    "sol": 85.00535908099994,
-    "spaet": false,
-    "symbol": "rock",
-    "t": 1798144442.462373
-   },
-   {
-    "mint": "G35Z2mzESyBeVBxvVAVYoHsa4BxtRtVbgoM3YCpkpump",
-    "spaet": true,
-    "t": 1798144452.8999166
-   },
-   {
-    "dauer": 99.18636083602905,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "7QrGcFUgLpsoaoi1pBBQbPmy47VLwkDHr6XD4ETDpump",
-    "name": "SexySanta",
-    "sol": 0.06087085099999981,
-    "spaet": false,
-    "symbol": "SexyS",
-    "t": 1798144583.2135875
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1594,9 +1568,31 @@
     "spaet": false,
     "symbol": "log(x)ball",
     "t": 1798147949.1547647
+   },
+   {
+    "dauer": 108.78349900245667,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump",
+    "name": "Lucy",
+    "sol": 85.00535990400006,
+    "spaet": false,
+    "symbol": "Lucy",
+    "t": 1798147982.8489192
+   },
+   {
+    "dauer": 249.05331993103027,
+    "ersteller_verkauft": false,
+    "kaeufer": 688,
+    "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
+    "name": "Desk",
+    "sol": 85.78960680600011,
+    "spaet": false,
+    "symbol": "Desk",
+    "t": 1798148269.3747869
    }
   ],
-  "uebersicht": 1798144539.326718
+  "uebersicht": 1798148281.9132612
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
