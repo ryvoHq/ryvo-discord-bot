@@ -1186,26 +1186,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8374,
+ "laeufe": 8375,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798080801.70978,
    1798080801.70978,
-   1798081701.3601062
+   1798081701.3601062,
+   1798083550.8042393
   ],
   "stunde": [
-   {
-    "dauer": 198.0892915725708,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "77FjNGXHXNuRxtx2X3dwoRkXu2aia5w3zKoL14peJpW5",
-    "name": "atton",
-    "sol": 0.06932626700000011,
-    "spaet": false,
-    "symbol": "atton",
-    "t": 1798079677.9553707
-   },
    {
     "dauer": 490.7836790084839,
     "ersteller_verkauft": true,
@@ -1510,6 +1500,61 @@
     "mint": "47oaaRGHe48EEofTeXNJNHgmoWEdYHu72K1t1Ywgpump",
     "spaet": true,
     "t": 1798083002.4552152
+   },
+   {
+    "dauer": 108.21467757225037,
+    "ersteller_verkauft": false,
+    "kaeufer": 438,
+    "mint": "fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump",
+    "name": "Botfeed",
+    "sol": 85.0248234639998,
+    "spaet": false,
+    "symbol": "Botfeed",
+    "t": 1798083272.5845413
+   },
+   {
+    "dauer": 0.0015633106231689453,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump",
+    "name": "Solana Genesis OS",
+    "sol": 85.00535907700001,
+    "spaet": false,
+    "symbol": "SOLGOS",
+    "t": 1798083287.8587232
+   },
+   {
+    "dauer": 337.7759771347046,
+    "ersteller_verkauft": true,
+    "kaeufer": 58,
+    "mint": "E97yQa4q7LUzzE5hQreZxBygaeeRVA4dKa8qjoukiwjd",
+    "name": "Big Titty Coin",
+    "sol": 85.00535918400004,
+    "spaet": false,
+    "symbol": "BTC",
+    "t": 1798083393.0774925
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J8U6kgbADpuQdJbX7J9awxRYCs9NGaSbdUJJHQV8pump",
+    "name": "steve coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "STEVE",
+    "t": 1798083487.0716934
+   },
+   {
+    "dauer": 452.86866521835327,
+    "ersteller_verkauft": false,
+    "kaeufer": 396,
+    "mint": "4tpGAU14fk8Ezopx5NgKmiEWWSE5DY6RBHxirxX3pump",
+    "name": "Santa Claus",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Santa",
+    "t": 1798083541.2045524
    }
   ],
   "uebersicht": 1798083251.3054905
