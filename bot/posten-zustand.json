@@ -1199,63 +1199,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8534,
+ "laeufe": 8535,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798124243.4249709,
    1798127034.6234279
   ],
   "stunde": [
-   {
-    "dauer": 237.5908489227295,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "Bzgn2SrKdtBhrjXBRgJjw3Jmfft2wnG8EP8ssp9hpump",
-    "name": "Cosmic Christmas Tree",
-    "sol": 85.00535910599999,
-    "spaet": false,
-    "symbol": "TREE",
-    "t": 1798124109.3165684
-   },
-   {
-    "mint": "Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump",
-    "spaet": true,
-    "t": 1798124186.2284594
-   },
-   {
-    "dauer": 18.688506603240967,
-    "ersteller_verkauft": true,
-    "kaeufer": 1,
-    "mint": "2gT6uvCm2aCNVvan8syS9h3RrSV6FXz1nX7M3ACQCfnQ",
-    "name": "Rudolph the Reindeer",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "RUDOLPH",
-    "t": 1798124205.510725
-   },
-   {
-    "dauer": 205.704421043396,
-    "ersteller_verkauft": true,
-    "kaeufer": 662,
-    "mint": "CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump",
-    "name": "The bagworker",
-    "sol": 87.24947749499943,
-    "spaet": false,
-    "symbol": "ELF",
-    "t": 1798124216.6336782
-   },
-   {
-    "dauer": 140.7480764389038,
-    "ersteller_verkauft": true,
-    "kaeufer": 441,
-    "mint": "S1rYnSFz41AM9JhLNqGAQ6qPKHQUAqNMLnC7Vaypump",
-    "name": "Greenmas",
-    "sol": 80.00157835500006,
-    "spaet": false,
-    "symbol": "GREENMAS",
-    "t": 1798124230.9717765
-   },
    {
     "dauer": 0.07035374641418457,
     "ersteller_verkauft": false,
@@ -1493,6 +1443,33 @@
     "spaet": false,
     "symbol": "Santa",
     "t": 1798127548.3284411
+   },
+   {
+    "mint": "AvX7xKjcw3zP3YbsB4S9EXpb8saMa8rXrCsfBwMdpump",
+    "spaet": true,
+    "t": 1798127773.312413
+   },
+   {
+    "dauer": 0.20490574836730957,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "EfiynvUnMfuMe8HqzQ67dryDR2Koxc9hNQTbhpcPnpvp",
+    "name": "We Pay Losers",
+    "sol": 85.00535908,
+    "spaet": false,
+    "symbol": "LOSER",
+    "t": 1798127871.7703807
+   },
+   {
+    "dauer": 18.422882556915283,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "5oD4TNCut6yGQymaNCJxm8gZSqoUEw3bx9XakECx6JpT",
+    "name": "JORILIPO",
+    "sol": 0.36826813499999983,
+    "spaet": false,
+    "symbol": "$JOR",
+    "t": 1798127961.7065125
    }
   ],
   "uebersicht": 1798125834.6575892
