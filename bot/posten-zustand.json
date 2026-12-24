@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8382,
+ "laeufe": 8383,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,22 +1195,6 @@
    1798085398.5309827
   ],
   "stunde": [
-   {
-    "mint": "5zUNFQ4L6qnP7dCHfEp7bathFvbYzAaEGvjrCFY5pump",
-    "spaet": true,
-    "t": 1798082044.5115194
-   },
-   {
-    "dauer": 94.47758460044861,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "3uSQX9wX2UkRd2KR8V1FiZMy8Hw9RXq6gimLpqawpump",
-    "name": "bunny",
-    "sol": 1.7241570539999997,
-    "spaet": false,
-    "symbol": "funny",
-    "t": 1798082050.5311947
-   },
    {
     "mint": "29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb",
     "spaet": true,
@@ -1530,6 +1514,33 @@
     "mint": "DJMtw3btYvr7oGTLAiWTuaZW1c58J4NYZLXkREnUpump",
     "spaet": true,
     "t": 1798085279.4078677
+   },
+   {
+    "mint": "Dt6ou2GVQGZKjUbjgi9CL4AN22NGpQMvEN3RXbFapump",
+    "spaet": true,
+    "t": 1798085490.4214294
+   },
+   {
+    "dauer": 29.2516028881073,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "ANHPruSsZMiYhigh7PceB2BhvxJ5oLjawxvmcavtGbUD",
+    "name": "Yoyo Rich",
+    "sol": 4.259910867,
+    "spaet": false,
+    "symbol": "YYRC",
+    "t": 1798085526.5703077
+   },
+   {
+    "dauer": 0.0008208751678466797,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
+    "name": "Golden Retriephant",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "GOLDPHANT",
+    "t": 1798085698.160234
    }
   ],
   "uebersicht": 1798083251.3054905
