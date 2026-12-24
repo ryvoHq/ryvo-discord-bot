@@ -1193,26 +1193,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8492,
+ "laeufe": 8493,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798113811.6136837,
    1798114408.7557693,
-   1798115308.8267975
+   1798115308.8267975,
+   1798116292.9936283
   ],
   "stunde": [
-   {
-    "dauer": 83.30400896072388,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "F7Bq3v53JvB2t4jsuLpqXvrKWButRmaimfykBMZ5NMnU",
-    "name": "Quelanamo Dwarf",
-    "sol": 0.22331097100000016,
-    "spaet": false,
-    "symbol": "QLNMDW",
-    "t": 1798112527.459664
-   },
    {
     "dauer": 41.11651825904846,
     "ersteller_verkauft": true,
@@ -1511,6 +1501,22 @@
     "mint": "DZJp6xmsZ4YHWsaXHfcMJ4s3VKaMJNLWsqW7xjfNpump",
     "spaet": true,
     "t": 1798115969.4114044
+   },
+   {
+    "mint": "vbJUAsfyYZRsR8aSZh6NF7MQLZnnuYprtZpS7kQXWpH",
+    "spaet": true,
+    "t": 1798116067.4903152
+   },
+   {
+    "dauer": 470.6283230781555,
+    "ersteller_verkauft": false,
+    "kaeufer": 457,
+    "mint": "EBkEJCyJU4Nsqik3gfTjxoERnAnyB1xZTB98Avappump",
+    "name": "Housecoin",
+    "sol": 85.02581105699976,
+    "spaet": false,
+    "symbol": "Housecoin",
+    "t": 1798116136.7365854
    }
   ],
   "uebersicht": 1798113811.6136837
