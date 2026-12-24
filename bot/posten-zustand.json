@@ -1196,15 +1196,16 @@
  ],
  "indizes_tag": "2026-12-24",
  "krypto_tag": "2026-12-24",
- "lab_log_tag": "2026-12-23",
+ "lab_log_tag": "2026-12-24",
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8631,
+ "laeufe": 8632,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798156077.0267415
+   1798156077.0267415,
+   1798156376.7019005
   ],
   "stunde": [
    {
@@ -1446,6 +1447,39 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798155938.5630357
+   },
+   {
+    "dauer": 272.5652937889099,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "8cD74xtrtCFpQTLZMspKCF952KTYmtoXqcGnt2KEpump",
+    "name": "CHInGA MINGA",
+    "sol": 2.6329592419999996,
+    "spaet": false,
+    "symbol": "CM",
+    "t": 1798156124.892883
+   },
+   {
+    "dauer": 80.26489567756653,
+    "ersteller_verkauft": false,
+    "kaeufer": 404,
+    "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
+    "name": "Project bob",
+    "sol": 85.00535988299988,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1798156179.9924326
+   },
+   {
+    "dauer": 284.0959918498993,
+    "ersteller_verkauft": true,
+    "kaeufer": 637,
+    "mint": "FSQsjTNxGeqojGbUuFfZKtUFnUWteJwzYQZ1LJZ1pump",
+    "name": "superintelligent genie",
+    "sol": 85.00536036600013,
+    "spaet": false,
+    "symbol": "SG",
+    "t": 1798156210.7863457
    }
   ],
   "uebersicht": 1798155776.970586
