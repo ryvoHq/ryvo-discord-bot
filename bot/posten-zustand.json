@@ -1186,36 +1186,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8381,
+ "laeufe": 8382,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798081701.3601062,
    1798083550.8042393,
-   1798084451.1991115
+   1798084451.1991115,
+   1798085398.5309827
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump",
-    "name": "Lear Doge",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "LDOGE",
-    "t": 1798081640.4957542
-   },
-   {
-    "mint": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump",
-    "spaet": true,
-    "t": 1798081766.9636965
-   },
-   {
-    "mint": "DG4e4BZW6A2HwG9pCR6P1pWe7bwbakjXBvKvFG8Lpump",
-    "spaet": true,
-    "t": 1798081772.8534627
-   },
    {
     "mint": "5zUNFQ4L6qnP7dCHfEp7bathFvbYzAaEGvjrCFY5pump",
     "spaet": true,
@@ -1502,6 +1481,55 @@
     "spaet": false,
     "symbol": "$porsche",
     "t": 1798085070.7262154
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+    "name": "Quantum Solana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QSOLC",
+    "t": 1798085141.7089305
+   },
+   {
+    "dauer": 202.3789360523224,
+    "ersteller_verkauft": true,
+    "kaeufer": 592,
+    "mint": "6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump",
+    "name": " Twitchmas",
+    "sol": 86.18524270899977,
+    "spaet": false,
+    "symbol": "TWITCHMAS",
+    "t": 1798085167.0931454
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump",
+    "name": "Anime Jesus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JESUS",
+    "t": 1798085177.8188927
+   },
+   {
+    "dauer": 0.0023250579833984375,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "MJzc6183JcP1nazaQ2JyPVZ2bGyVCSxsgEoj4Hdpump",
+    "name": "Golden Retriephant",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "GOLDPHANT",
+    "t": 1798085257.1180549
+   },
+   {
+    "mint": "DJMtw3btYvr7oGTLAiWTuaZW1c58J4NYZLXkREnUpump",
+    "spaet": true,
+    "t": 1798085279.4078677
    }
   ],
   "uebersicht": 1798083251.3054905
