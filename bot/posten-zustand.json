@@ -1193,24 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8507,
+ "laeufe": 8508,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798119688.2174835
   ],
   "stunde": [
-   {
-    "dauer": 350.7131521701813,
-    "ersteller_verkauft": false,
-    "kaeufer": 569,
-    "mint": "2BEoKML4qyhZun4fKHmsvgeBmk3kLkqzwqscMabLpump",
-    "name": "Real Estate Coin",
-    "sol": 86.16764518499994,
-    "spaet": false,
-    "symbol": "REC",
-    "t": 1798116833.7072723
-   },
    {
     "dauer": 214.88964533805847,
     "ersteller_verkauft": false,
@@ -1405,6 +1394,17 @@
     "spaet": false,
     "symbol": "TOAD",
     "t": 1798120220.8331625
+   },
+   {
+    "dauer": 190.09353733062744,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "Hz4mBGpdqRwSrF8VffYnmujP5YpxEhnHAecdPJTSpump",
+    "name": "wrappedape",
+    "sol": 0.11184500600000039,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1798120331.1684334
    }
   ],
   "uebersicht": 1798117492.940732
