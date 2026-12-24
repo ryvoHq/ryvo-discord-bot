@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8595,
+ "laeufe": 8596,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1209,28 +1209,6 @@
    1798144239.2637634
   ],
   "stunde": [
-   {
-    "dauer": 45.95360255241394,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "F5ny5uA5pyegCb2rHH4DDhJErbwV6rWmij9MAHSbpump",
-    "name": "Santa Claus",
-    "sol": 84.79329078700003,
-    "spaet": false,
-    "symbol": "Santa",
-    "t": 1798141416.5522113
-   },
-   {
-    "dauer": 69.8504581451416,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "Fqy1ps8t5TTfgApU6paJ8m1rBVD4FP4Fm5XaprcXpump",
-    "name": "Quantum Solana Classic",
-    "sol": 22.708497595000004,
-    "spaet": false,
-    "symbol": "QSOLC",
-    "t": 1798141420.9202516
-   },
    {
     "dauer": 324.7510333061218,
     "ersteller_verkauft": false,
@@ -1604,6 +1582,44 @@
     "spaet": false,
     "symbol": "SexyS",
     "t": 1798144583.2135875
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3DKuRyUXxaBT7ieQ4bcMgKKqRjYbxCFQRJrX7edfpump",
+    "name": "Super Ant",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SA",
+    "t": 1798144929.0636485
+   },
+   {
+    "mint": "F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump",
+    "spaet": true,
+    "t": 1798144939.1087756
+   },
+   {
+    "dauer": 56.828741788864136,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "8LNZwS3r5oznb5YCn5XrrYSKSErM6eWUMTDqMiTCcyxN",
+    "name": "Brave Tarsier",
+    "sol": 0.031007766999999853,
+    "spaet": false,
+    "symbol": "TARSIER",
+    "t": 1798144939.9549434
+   },
+   {
+    "dauer": 1653.9835119247437,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "AoULi6B1w77VrWSVdciEtZefPz3vESPSVtrGZ2wVxkT",
+    "name": "Unicorn",
+    "sol": 0.021667502000000272,
+    "spaet": false,
+    "symbol": "UNICORN",
+    "t": 1798144942.837888
    }
   ],
   "uebersicht": 1798144539.326718
