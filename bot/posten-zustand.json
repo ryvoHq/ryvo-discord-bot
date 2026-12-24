@@ -1186,42 +1186,14 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8391,
+ "laeufe": 8392,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798084451.1991115,
    1798085398.5309827,
    1798087198.1463249
   ],
   "stunde": [
-   {
-    "dauer": 823.0350210666656,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "FrDgs8MGQpSrP15fHx88iKs31yignjdL1F8BDiEPpump",
-    "name": "Regift",
-    "sol": 0.8322324169999998,
-    "spaet": false,
-    "symbol": "REGIFTED",
-    "t": 1798084390.358456
-   },
-   {
-    "dauer": 282.4988486766815,
-    "ersteller_verkauft": false,
-    "kaeufer": 476,
-    "mint": "3eYiarFFaGEWcScatcGeaMvnmB72Ap6mTaQCZLfjpump",
-    "name": "Shakeout",
-    "sol": 84.4011695790001,
-    "spaet": false,
-    "symbol": "SHAKEOUT",
-    "t": 1798084439.2541683
-   },
-   {
-    "mint": "FehY8GyeHxqreqsHuKPzzTR6srFbj9X7EnQ9wWFSpump",
-    "spaet": true,
-    "t": 1798084469.3857946
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1547,6 +1519,11 @@
     "spaet": false,
     "symbol": "TEC",
     "t": 1798087773.9910955
+   },
+   {
+    "mint": "Bc22ZAVTYUgkWPexCCAwq5cG4vAYWCR68pfpxmzepump",
+    "spaet": true,
+    "t": 1798088121.9803972
    }
   ],
   "uebersicht": 1798086898.3436975
