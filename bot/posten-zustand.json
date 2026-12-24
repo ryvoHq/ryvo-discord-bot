@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8542,
+ "laeufe": 8543,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1207,39 +1207,6 @@
    1798129488.9339254
   ],
   "stunde": [
-   {
-    "dauer": 48.05407929420471,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "F2gifvH9JXBiBWpzzrMBvPXUG1qnGmgpVNiM8Htpump",
-    "name": "AI- MOTORS",
-    "sol": 10.488131444,
-    "spaet": false,
-    "symbol": "AI",
-    "t": 1798126592.932699
-   },
-   {
-    "dauer": 74.0799880027771,
-    "ersteller_verkauft": true,
-    "kaeufer": 258,
-    "mint": "7QGC2j4HTMro647qbiZsLc7vM5TBLiXskHXUqEimpump",
-    "name": "gFomo",
-    "sol": 85.005359613,
-    "spaet": false,
-    "symbol": "GFOMO",
-    "t": 1798126659.9986389
-   },
-   {
-    "dauer": 57.45900273323059,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "6eZMR3zzuo3jP9iViodqmoXb71dduEWmeL1KQ9J9pump",
-    "name": "CRAFT-AI",
-    "sol": 17.178011131000005,
-    "spaet": false,
-    "symbol": "CRAFT",
-    "t": 1798126707.6669977
-   },
    {
     "dauer": 298.49112486839294,
     "ersteller_verkauft": true,
@@ -1498,6 +1465,28 @@
     "spaet": false,
     "symbol": "KEKIUS",
     "t": 1798129996.772283
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "bd1sHcVWmdsQi7dz5DxwQnLobm4DLw39rrxHYiWpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1798130125.4763813
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
+    "name": "Federal Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798130314.1306748
    }
   ],
   "uebersicht": 1798129488.9339254
