@@ -1186,58 +1186,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8396,
+ "laeufe": 8397,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798087198.1463249,
-   1798089055.5430079
+   1798089055.5430079,
+   1798089655.6599722
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump",
-    "name": "Bitcoin Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BTCC",
-    "t": 1798085782.7496533
-   },
-   {
-    "dauer": 182.53001260757446,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "49RRVitdkM6xKBfVPbkUj7mKSHQUAowMjF7QRvGFY1nY",
-    "name": "NeonDog",
-    "sol": 0.14167477600000053,
-    "spaet": false,
-    "symbol": "NND",
-    "t": 1798085853.0511913
-   },
-   {
-    "dauer": 158.34671664237976,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "487jEyzUzcr3VrRhCVn6ac8CNC3tFyXsUng8kh7ppump",
-    "name": "Haaland Hair",
-    "sol": 0.20419319700000027,
-    "spaet": false,
-    "symbol": "HALH",
-    "t": 1798086024.5030713
-   },
-   {
-    "dauer": 712.1699492931366,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "tQSphK6K9qdTcd2gpwM2cyg33dxHw6oZEndPhfgSQFP",
-    "name": "Lobster",
-    "sol": 0.16376282200000009,
-    "spaet": false,
-    "symbol": "LOBSTER",
-    "t": 1798086026.9542072
-   },
    {
     "dauer": 13.636300086975098,
     "ersteller_verkauft": false,
@@ -1471,6 +1428,33 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798088903.0448172
+   },
+   {
+    "mint": "EcD8EL2a3yXt6H7tnyiWzchQgB5eSrey2EijNKfGpump",
+    "spaet": true,
+    "t": 1798089381.2405348
+   },
+   {
+    "dauer": 386.2357528209686,
+    "ersteller_verkauft": false,
+    "kaeufer": 585,
+    "mint": "D2QjKTFUsVMLDx8XDPMyDLcDC8fp3QCrgoEqcmUXpump",
+    "name": "Idiot Coin",
+    "sol": 75.75199941699933,
+    "spaet": false,
+    "symbol": "Idiot",
+    "t": 1798089412.1867292
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "H8t7BN1W6kx9fdUQGQqHmQajBWsJsVmL6y1vWSqzpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798089466.3662612
    }
   ],
   "uebersicht": 1798086898.3436975
