@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8584,
+ "laeufe": 8585,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1208,33 +1208,6 @@
    1798139927.4421535
   ],
   "stunde": [
-   {
-    "dauer": 216.52974009513855,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FqtSAWyZeEz9xgk4dP7wmNR8dFSHGASVBodyBeH5pump",
-    "name": "Cater Coin",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATER",
-    "t": 1798138194.363842
-   },
-   {
-    "dauer": 231.06637382507324,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "J38sXv7nBxoaTa7hfCKA9EKxqpVWdc6852wHXvJMsnQb",
-    "name": "Quantum Resistant Ledger",
-    "sol": 85.005359194,
-    "spaet": false,
-    "symbol": "QRL",
-    "t": 1798138318.676
-   },
-   {
-    "mint": "F74yi531WonDFQRHHBkQbEYvP1MpuvYM8hKVb9CFpump",
-    "spaet": true,
-    "t": 1798138470.5593724
-   },
    {
     "mint": "DB3AvAKCUmkWpZyw2NHyoeLDcwf7Mp9sxQVY6MYkMpPt",
     "spaet": true,
@@ -1669,6 +1642,28 @@
     "spaet": false,
     "symbol": "Lone",
     "t": 1798141591.0571492
+   },
+   {
+    "dauer": 105.74383783340454,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "2JepqAPDFjQCEAukzYAAGkjFSt152LJdDnuixubTVcRT",
+    "name": "Insect",
+    "sol": 0.06566436300000018,
+    "spaet": false,
+    "symbol": "INSECT",
+    "t": 1798141888.5709798
+   },
+   {
+    "dauer": 71.41160130500793,
+    "ersteller_verkauft": true,
+    "kaeufer": 306,
+    "mint": "4PuH7d4UffqPmrmSsz4tnxeSKLCVva3K8S2M4dgPpump",
+    "name": "La Luna Fría⁠",
+    "sol": 86.50283796099997,
+    "spaet": false,
+    "symbol": "LLF",
+    "t": 1798141921.553718
    }
   ],
   "uebersicht": 1798140891.5364664
