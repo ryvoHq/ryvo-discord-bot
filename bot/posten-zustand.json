@@ -1193,43 +1193,11 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8470,
+ "laeufe": 8471,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "ESfQgnG7HdV46iLPZzeVga3p7TatqNkfWXnTxtRxpump",
-    "spaet": true,
-    "t": 1798106334.5802872
-   },
-   {
-    "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
-    "spaet": true,
-    "t": 1798106335.5550673
-   },
-   {
-    "dauer": 28.71229124069214,
-    "ersteller_verkauft": false,
-    "kaeufer": 47,
-    "mint": "EgfHyAp3WEHUuJ5hccCmZXUKpbGHegNmCedaq6drpump",
-    "name": "JUNE",
-    "sol": 84.51153197699999,
-    "spaet": false,
-    "symbol": "JUNE",
-    "t": 1798106498.318899
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4tMMN3NanY9T1weoUfdf5xNXaPYUwBK3CM5a8FPupump",
-    "name": "FCR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798106536.8404574
-   },
    {
     "dauer": 361.2075238227844,
     "ersteller_verkauft": true,
@@ -1316,9 +1284,14 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798109265.189096
+   },
+   {
+    "mint": "EueKxNHZdgPvqmBiJHLwk8GJVQ9hkjsyFhR86fUopump",
+    "spaet": true,
+    "t": 1798109890.4110637
    }
   ],
-  "uebersicht": 1798105838.6381474
+  "uebersicht": 1798110147.3024356
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
