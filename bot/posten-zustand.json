@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8403,
+ "laeufe": 8404,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,28 +1194,6 @@
    1798089655.6599722
   ],
   "stunde": [
-   {
-    "dauer": 89.89715576171875,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "AbobFyC63UyniLVNdGpMwn2PN1XfuUdZkvZ9LXbPpump",
-    "name": "imkillinmyselfsoon",
-    "sol": 0.052989920999999995,
-    "spaet": false,
-    "symbol": "🤐🔫",
-    "t": 1798087763.206218
-   },
-   {
-    "dauer": 102.09941744804382,
-    "ersteller_verkauft": false,
-    "kaeufer": 305,
-    "mint": "J7xGC3XVmhkXGiuKniBHRtjMAkmHpYznhyLb2E4vpump",
-    "name": "Trump Error Coin",
-    "sol": 85.0053599769999,
-    "spaet": false,
-    "symbol": "TEC",
-    "t": 1798087773.9910955
-   },
    {
     "mint": "Bc22ZAVTYUgkWPexCCAwq5cG4vAYWCR68pfpxmzepump",
     "spaet": true,
@@ -1355,6 +1333,28 @@
     "spaet": false,
     "symbol": "pruple",
     "t": 1798091188.5234618
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3HULN9rWnnidmGy5GYcVH338Ui8jKfGG5FviSShWpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798091229.4773045
+   },
+   {
+    "dauer": 54.0447039604187,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "G5AP33X4qodGP3Prh3UrKyDsECVSfHH8SkLqABiLpump",
+    "name": "The Quantum Resistant Ledger",
+    "sol": 84.51153198,
+    "spaet": false,
+    "symbol": "QRL",
+    "t": 1798091337.231251
    }
   ],
   "uebersicht": 1798090555.219107
