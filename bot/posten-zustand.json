@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8560,
+ "laeufe": 8561,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1208,17 +1208,6 @@
    1798133199.5461924
   ],
   "stunde": [
-   {
-    "dauer": 85.16691422462463,
-    "ersteller_verkauft": true,
-    "kaeufer": 4,
-    "mint": "6pnaWfjV2oW9gweCGgEsisGHbhTBwL2XemNx74expump",
-    "name": "Bold",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Bold",
-    "t": 1798131629.402058
-   },
    {
     "dauer": 205.66381764411926,
     "ersteller_verkauft": true,
@@ -1777,6 +1766,16 @@
     "spaet": false,
     "symbol": "TR",
     "t": 1798135038.1795175
+   },
+   {
+    "mint": "91BS79xZ1VFrXNVJa5k1EhemDESeLDrzLca5woZm43mL",
+    "spaet": true,
+    "t": 1798135128.4116595
+   },
+   {
+    "mint": "8CjK2s6Enb6cJHRq1yvEpPUYdzVEtXFhf5bXkXmySTHQ",
+    "spaet": true,
+    "t": 1798135202.700686
    }
   ],
   "uebersicht": 1798133199.5461924
@@ -1836,8 +1835,8 @@
    "zeit": 1798131697.8851244
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798052400000,
-   "zeit": 1798056049.717175
+   "t": 1798131600000,
+   "zeit": 1798135350.2500043
   }
  },
  "status_nachricht": "1575110333385801839",
