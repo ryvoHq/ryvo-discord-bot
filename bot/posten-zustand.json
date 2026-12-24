@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8521,
+ "laeufe": 8522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1203,28 +1203,6 @@
    1798124243.4249709
   ],
   "stunde": [
-   {
-    "dauer": 48.09662485122681,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "AcCHEWMxtc9R6pyJGEG1bbEvEF5nmkNQmArDCqMBpump",
-    "name": "CHILLFROG",
-    "sol": 0.12147974199999986,
-    "spaet": false,
-    "symbol": "chill frog",
-    "t": 1798120647.5940607
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9bGr55DDdAfE6SdUNQqsmoiLwNUiqw1Khv3dTC1Gpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798120820.7327125
-   },
    {
     "mint": "9q3j9dkpoiHwaAS6BdadQqWtfyGNqnwfVHxwRDeHpump",
     "spaet": true,
@@ -1571,6 +1549,28 @@
     "spaet": false,
     "symbol": "GREENMAS",
     "t": 1798124230.9717765
+   },
+   {
+    "dauer": 0.07035374641418457,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "A5BjA3zsDFLyCmd9MMV4UnXUr4rDFvxAAptEpgUpump",
+    "name": "The Great Peel-Off",
+    "sol": 43.824260124999995,
+    "spaet": false,
+    "symbol": "PEELOUT",
+    "t": 1798124406.9981024
+   },
+   {
+    "dauer": 168.25399565696716,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "J3ha1RejF2ZPooxJ57JVQP9mJqScLaAnRRjw14iJpump",
+    "name": "Hologram Rizz",
+    "sol": 0.14677946100000047,
+    "spaet": false,
+    "symbol": "HOLO60",
+    "t": 1798124523.3552015
    }
   ],
   "uebersicht": 1798121188.2804618
