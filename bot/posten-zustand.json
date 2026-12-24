@@ -1193,35 +1193,11 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8468,
+ "laeufe": 8469,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798105838.6381474
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 363.6266248226166,
-    "ersteller_verkauft": true,
-    "kaeufer": 495,
-    "mint": "943zqQcGNNrq5KytYKhgkBsvufdCjoFc5Ws6ESvPpump",
-    "name": "Heart of the Lake",
-    "sol": 86.50330814199984,
-    "spaet": false,
-    "symbol": "湖心",
-    "t": 1798105714.8836348
-   },
-   {
-    "dauer": 101.70798921585083,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "4cuDvzmU9YFmmCqHYqiQ5Dzc1V5MaNa8fWvirp1npump",
-    "name": "CHRISTMAS PEPE",
-    "sol": 0.10852674399999984,
-    "spaet": false,
-    "symbol": "CEPE",
-    "t": 1798105811.7481992
-   },
    {
     "mint": "ESfQgnG7HdV46iLPZzeVga3p7TatqNkfWXnTxtRxpump",
     "spaet": true,
@@ -1329,6 +1305,17 @@
     "spaet": false,
     "symbol": "$ALONE",
     "t": 1798108903.9354296
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AmmAEMwjfQDcYBK1PkVmmeJMrmdaUmKT68hC7FeTpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798109265.189096
    }
   ],
   "uebersicht": 1798105838.6381474
