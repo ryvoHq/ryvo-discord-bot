@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8540,
+ "laeufe": 8541,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1207,17 +1207,6 @@
    1798129488.9339254
   ],
   "stunde": [
-   {
-    "dauer": 61.76295304298401,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "DJH53Zg8zu9fBCTZEb14ZTgFTgxXHdbZqhUHTj9ypump",
-    "name": "DICE",
-    "sol": 19.610194732999997,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1798125936.89625
-   },
    {
     "mint": "CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump",
     "spaet": true,
@@ -1461,6 +1450,49 @@
     "mint": "xxkffcGrRTWTvqebb5dVpSsnsmzPNMuPzYpTNpFpump",
     "spaet": true,
     "t": 1798129317.9650004
+   },
+   {
+    "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
+    "spaet": true,
+    "t": 1798129679.9026027
+   },
+   {
+    "dauer": 2.1776044368743896,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5Xc19dEKjGCsEJhKsf4aZPg4Mgbx5aZV4cyJPiAjpump",
+    "name": "Ansemmas",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ANSEMMAS",
+    "t": 1798129682.2419162
+   },
+   {
+    "mint": "Buwi6SXkKALsnypdYdaPk5YaoLcCwzzGK7RQzdCipump",
+    "spaet": true,
+    "t": 1798129696.046866
+   },
+   {
+    "dauer": 83.56511425971985,
+    "ersteller_verkauft": true,
+    "kaeufer": 621,
+    "mint": "DvtN8cYGV4KZGD6yBAYEu1J19sQqyLo9eexsV7TCpump",
+    "name": "The Bloated Miller",
+    "sol": 85.0053600639999,
+    "spaet": false,
+    "symbol": "ElonKiller",
+    "t": 1798129720.8559067
+   },
+   {
+    "dauer": 66.32807159423828,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "Ao7CrKFweoCDbo4ULyvcge3TVxJBkghmdow5vzowpump",
+    "name": "ADS ON AXIOM",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ADXIOM",
+    "t": 1798129760.6470973
    }
   ],
   "uebersicht": 1798129488.9339254
