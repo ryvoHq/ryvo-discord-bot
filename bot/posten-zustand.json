@@ -1182,32 +1182,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8351,
+ "laeufe": 8352,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798073508.9997847,
    1798074408.7207904,
    1798075308.771642,
    1798075308.771642
   ],
   "stunde": [
-   {
-    "dauer": 467.4726138114929,
-    "ersteller_verkauft": false,
-    "kaeufer": 481,
-    "mint": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump",
-    "name": "Reactive Onchain Liquidity Loop",
-    "sol": 85.00536079499977,
-    "spaet": false,
-    "symbol": "ROLL",
-    "t": 1798073350.2709837
-   },
-   {
-    "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH",
-    "spaet": true,
-    "t": 1798073513.6840966
-   },
    {
     "mint": "CVs9wB2Vn6My2s1gG6THdfb8hMY9xWucjYn2PvvzKvCX",
     "spaet": true,
@@ -1477,6 +1460,39 @@
     "spaet": false,
     "symbol": "$JOJO",
     "t": 1798076848.5623243
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AFVZvYYkiFjY8NnRZNww9Exw5GoghUwEhtUADFDppump",
+    "name": "United Oil Exchange",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOX",
+    "t": 1798076969.5853772
+   },
+   {
+    "dauer": 253.17511105537415,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "EZQqtegLnNthJCcPJnJd6Lh7Mt1sjFKaAXFQwgfWpump",
+    "name": "Porsche",
+    "sol": 0.6035343529999998,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1798076980.9928596
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "914Tr1q8QYfYdbFTfKUJDciQDgJ8NrXmdNHrdqFapump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798077128.0836601
    }
   ],
   "uebersicht": 1798075308.771642
