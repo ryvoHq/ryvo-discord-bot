@@ -1182,35 +1182,16 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8344,
+ "laeufe": 8345,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798073508.9997847,
-   1798074408.7207904
+   1798074408.7207904,
+   1798075308.771642,
+   1798075308.771642
   ],
   "stunde": [
-   {
-    "mint": "DXBRRC4NPehFn3tGhJqpsnYYy4LTGpbyVyu2dak9pump",
-    "spaet": true,
-    "t": 1798071435.2412233
-   },
-   {
-    "mint": "CYn6x9YTxdvvJftjxSdsow1LuXhSzGd1cpe4GK6Jpump",
-    "spaet": true,
-    "t": 1798071624.512381
-   },
-   {
-    "dauer": 542.7929365634918,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "EHfsn1X6jjaA692rJmrpSqC9A1gRpWikouFHnHejpump",
-    "name": "SECOND",
-    "sol": -0.16666630499999988,
-    "spaet": false,
-    "symbol": "SECOND",
-    "t": 1798071639.9135985
-   },
    {
     "mint": "h7yoaEdob5Jemsonsedofwn9JgHiKqeVP4oxgdhpump",
     "spaet": true,
@@ -1527,9 +1508,36 @@
     "spaet": false,
     "symbol": "GOD IS GOOD",
     "t": 1798074982.894196
+   },
+   {
+    "mint": "2sZ4LEJikkAKwWcEzdNVTw3nYxK8t7KJaVTyYesbPx71",
+    "spaet": true,
+    "t": 1798075030.1818256
+   },
+   {
+    "dauer": 357.4469316005707,
+    "ersteller_verkauft": false,
+    "kaeufer": 428,
+    "mint": "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump",
+    "name": "マメシバ",
+    "sol": 80.12157991299989,
+    "spaet": false,
+    "symbol": "Mameshiba",
+    "t": 1798075048.178956
+   },
+   {
+    "dauer": 486.59923243522644,
+    "ersteller_verkauft": false,
+    "kaeufer": 535,
+    "mint": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump",
+    "name": "マメシバ",
+    "sol": 85.17648812499998,
+    "spaet": false,
+    "symbol": "Mameshiba",
+    "t": 1798075193.027043
    }
   ],
-  "uebersicht": 1798071621.4139268
+  "uebersicht": 1798075308.771642
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
