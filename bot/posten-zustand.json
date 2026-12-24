@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8547,
+ "laeufe": 8548,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1207,28 +1207,6 @@
    1798130689.402687
   ],
   "stunde": [
-   {
-    "dauer": 0.20490574836730957,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "EfiynvUnMfuMe8HqzQ67dryDR2Koxc9hNQTbhpcPnpvp",
-    "name": "We Pay Losers",
-    "sol": 85.00535908,
-    "spaet": false,
-    "symbol": "LOSER",
-    "t": 1798127871.7703807
-   },
-   {
-    "dauer": 18.422882556915283,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "5oD4TNCut6yGQymaNCJxm8gZSqoUEw3bx9XakECx6JpT",
-    "name": "JORILIPO",
-    "sol": 0.36826813499999983,
-    "spaet": false,
-    "symbol": "$JOR",
-    "t": 1798127961.7065125
-   },
    {
     "mint": "2PWgs4nwhCdp3M6oJCCLoHqWq3L53ibkKJTBChD4pump",
     "spaet": true,
@@ -1633,6 +1611,17 @@
     "spaet": false,
     "symbol": "ape",
     "t": 1798131366.3381944
+   },
+   {
+    "dauer": 85.16691422462463,
+    "ersteller_verkauft": true,
+    "kaeufer": 4,
+    "mint": "6pnaWfjV2oW9gweCGgEsisGHbhTBwL2XemNx74expump",
+    "name": "Bold",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Bold",
+    "t": 1798131629.402058
    }
   ],
   "uebersicht": 1798129488.9339254
@@ -1688,8 +1677,8 @@
    "zeit": 1798128287.6206226
   },
   "smt:BTC:ETH": {
-   "t": 1798095600000,
-   "zeit": 1798099441.990741
+   "t": 1798128000000,
+   "zeit": 1798131697.8851244
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798052400000,
