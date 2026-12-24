@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8432,
+ "laeufe": 8433,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,16 +1195,6 @@
    1798098243.4560354
   ],
   "stunde": [
-   {
-    "mint": "9mLsqiSZNVoFZuMsjXHr1RWhdo83NF7sFYrBNHz9pump",
-    "spaet": true,
-    "t": 1798096065.9560559
-   },
-   {
-    "mint": "9ivtjhW5v91RjSQXidbUUcjqNxSibiYNQoqEFEwTpump",
-    "spaet": true,
-    "t": 1798096091.6334267
-   },
    {
     "dauer": 48.62085318565369,
     "ersteller_verkauft": true,
@@ -1386,6 +1376,33 @@
     "spaet": false,
     "symbol": "PANDA",
     "t": 1798099220.4612443
+   },
+   {
+    "mint": "S4SrgM8TFpEchUCcDDQ6Qf69pjqxmernW1HJLg2pump",
+    "spaet": true,
+    "t": 1798099486.3654249
+   },
+   {
+    "dauer": 129.54481315612793,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "CYqsJ3WtxHnjPEr5r2tt4AG71gPsJtPu2DoNBy9D4yts",
+    "name": "Tooth",
+    "sol": 0.23209353499999988,
+    "spaet": false,
+    "symbol": "TOOTH",
+    "t": 1798099613.5606802
+   },
+   {
+    "dauer": 82.6372320652008,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4buZgqcgj6F3JrJ2W4br4tmG5s5jMz8zX55Sc6dQpump",
+    "name": "NEKO",
+    "sol": 0.22341054999999996,
+    "spaet": false,
+    "symbol": "NEKO",
+    "t": 1798099629.3429956
    }
   ],
   "uebersicht": 1798098543.441416
