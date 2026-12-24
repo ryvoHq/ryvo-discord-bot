@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8361,
+ "laeufe": 8362,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1194,17 +1194,6 @@
    1798079601.8427877
   ],
   "stunde": [
-   {
-    "dauer": 45.68800067901611,
-    "ersteller_verkauft": false,
-    "kaeufer": 237,
-    "mint": "DESKu8yY8L6G1zRpwTNJdJ9ruWqHyptA6YriYV2cpump",
-    "name": "tandro",
-    "sol": 85.00535951000006,
-    "spaet": false,
-    "symbol": "tandro",
-    "t": 1798076067.0676959
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1545,6 +1534,17 @@
     "spaet": false,
     "symbol": "LEAR",
     "t": 1798079400.0609257
+   },
+   {
+    "dauer": 198.0892915725708,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "77FjNGXHXNuRxtx2X3dwoRkXu2aia5w3zKoL14peJpW5",
+    "name": "atton",
+    "sol": 0.06932626700000011,
+    "spaet": false,
+    "symbol": "atton",
+    "t": 1798079677.9553707
    }
   ],
   "uebersicht": 1798079601.8427877
