@@ -1200,20 +1200,14 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8617,
+ "laeufe": 8618,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798147681.9329035,
    1798147982.145154,
    1798148281.9132612
   ],
   "stunde": [
-   {
-    "mint": "fQ8enm2j7Dt26kzYjGxsuH2kyyRzFvEhBMYj4fopump",
-    "spaet": true,
-    "t": 1798147652.9826467
-   },
    {
     "dauer": 92.60349249839783,
     "ersteller_verkauft": true,
@@ -1495,6 +1489,33 @@
     "spaet": false,
     "symbol": "PUMPMAS",
     "t": 1798150995.2302299
+   },
+   {
+    "mint": "7c6eFgWp9cyHn6TWFfc4R8RxWoNPBnwwsq2ZwQPasNCW",
+    "spaet": true,
+    "t": 1798151149.7280023
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ac9B4VxsmoZ9TBykoJBJQbPWPPLSFdFmBLdgvxMgpump",
+    "name": "Elon XMAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ELONMAS",
+    "t": 1798151262.7922916
+   },
+   {
+    "dauer": 58.30827569961548,
+    "ersteller_verkauft": true,
+    "kaeufer": 276,
+    "mint": "2inxD9zYxDV13k6ruHQTbAFHGn2XF3ST6s83rxvspump",
+    "name": "GLASSES CAT",
+    "sol": 83.336655567,
+    "spaet": false,
+    "symbol": "GCAT",
+    "t": 1798151320.6129334
    }
   ],
   "uebersicht": 1798148281.9132612
