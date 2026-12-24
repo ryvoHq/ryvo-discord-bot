@@ -1199,29 +1199,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8591,
+ "laeufe": 8592,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798142695.925271
+   1798142695.925271,
+   1798143939.2144108,
+   1798143939.2144108
   ],
   "stunde": [
-   {
-    "mint": "CV3nTpncKEBrEdUwyCvg3k8LUw9sJU7UWTQfgXE3pump",
-    "spaet": true,
-    "t": 1798140109.400629
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "zNXPigX8qea8bGPaQjCAdpxw96QXtLeLsEcwJ59pump",
-    "name": "DOF",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1798140321.8970828
-   },
    {
     "dauer": 67.72379755973816,
     "ersteller_verkauft": true,
@@ -1624,6 +1610,66 @@
     "spaet": false,
     "symbol": "GATTO",
     "t": 1798143611.5208259
+   },
+   {
+    "dauer": 202.83116960525513,
+    "ersteller_verkauft": true,
+    "kaeufer": 605,
+    "mint": "HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump",
+    "name": "exponential ball",
+    "sol": 82.38315452999977,
+    "spaet": false,
+    "symbol": "eˣball",
+    "t": 1798143653.6834857
+   },
+   {
+    "mint": "95avVrRvF6a6zq8F6M4nZByywsoykgkh6eMgYNimpump",
+    "spaet": true,
+    "t": 1798143689.1647222
+   },
+   {
+    "dauer": 45.16043257713318,
+    "ersteller_verkauft": true,
+    "kaeufer": 184,
+    "mint": "7BbfZXEQdy3a7FFwLFcCxDCkSD6qLaVpUv6mjuwtpump",
+    "name": "Christmas Miracle",
+    "sol": 71.4549121599999,
+    "spaet": false,
+    "symbol": "Miracle",
+    "t": 1798143694.839785
+   },
+   {
+    "dauer": 29.633479118347168,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "36qtrQ1jUi7quQvXfTYZiF1g28a3PoUreE2JqUP9pump",
+    "name": "World Leader",
+    "sol": 85.03023469199996,
+    "spaet": false,
+    "symbol": "LEADER",
+    "t": 1798143730.7681024
+   },
+   {
+    "dauer": 342.56113719940186,
+    "ersteller_verkauft": true,
+    "kaeufer": 346,
+    "mint": "8njoDzWsp7Z1MnCXpaU5RD3XGxkj3mpVYLqUbbjwpump",
+    "name": "degenerate cat",
+    "sol": 72.47870890499999,
+    "spaet": false,
+    "symbol": "degen",
+    "t": 1798143798.8827338
+   },
+   {
+    "dauer": 378.78560733795166,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "6zJHYH2XpR4WG62Wcbb365RdHik1bJM6kFaZg4C1pump",
+    "name": "Megan Fox",
+    "sol": 0.4189753549999999,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1798143852.083172
    }
   ],
   "uebersicht": 1798140891.5364664
