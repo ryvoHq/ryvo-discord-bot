@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8428,
+ "laeufe": 8429,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,17 +1195,6 @@
    1798098243.4560354
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "fhcqrdnej5nv6KHgdEytKjfPsGm4kwXVMhp9Lhipump",
-    "name": "Grokonyx",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GROKONYX",
-    "t": 1798094729.6772087
-   },
    {
     "dauer": 54.94105410575867,
     "ersteller_verkauft": true,
@@ -1414,9 +1403,31 @@
     "spaet": false,
     "symbol": "curveball",
     "t": 1798098040.1900094
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump",
+    "name": "Kekius Maximus Persona",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "KEKIUS",
+    "t": 1798098260.2731252
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7HjqxRwAx9noxWrjustvTsNAqT8Tm79PMkDjgin1pump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798098492.0124333
    }
   ],
-  "uebersicht": 1798094888.631846
+  "uebersicht": 1798098543.441416
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
