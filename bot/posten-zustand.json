@@ -1182,7 +1182,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8339,
+ "laeufe": 8340,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1191,17 +1191,6 @@
    1798073508.9997847
   ],
   "stunde": [
-   {
-    "dauer": 330.30432748794556,
-    "ersteller_verkauft": false,
-    "kaeufer": 410,
-    "mint": "21dsjBi5vYRYNiJDAvVHf82j7JGK8QmuppvdqCqWpump",
-    "name": "ZBALL",
-    "sol": 66.29949124699972,
-    "spaet": false,
-    "symbol": "ZBALL",
-    "t": 1798069912.843815
-   },
    {
     "dauer": 43.48525619506836,
     "ersteller_verkauft": true,
@@ -1490,6 +1479,21 @@
     "spaet": false,
     "symbol": "ROLL",
     "t": 1798073350.2709837
+   },
+   {
+    "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH",
+    "spaet": true,
+    "t": 1798073513.6840966
+   },
+   {
+    "mint": "CVs9wB2Vn6My2s1gG6THdfb8hMY9xWucjYn2PvvzKvCX",
+    "spaet": true,
+    "t": 1798073613.572241
+   },
+   {
+    "mint": "2KyhvWThvE9CmATbVmKecf5BLMdQGhKNXhmwTKJ1iEoa",
+    "spaet": true,
+    "t": 1798073781.4314651
    }
   ],
   "uebersicht": 1798071621.4139268
