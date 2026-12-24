@@ -1193,10 +1193,12 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8476,
+ "laeufe": 8477,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798111947.6836855
+  ],
   "stunde": [
    {
     "dauer": 57.9545214176178,
@@ -1381,6 +1383,50 @@
     "spaet": false,
     "symbol": "needed",
     "t": 1798111525.5892124
+   },
+   {
+    "dauer": 396.24051451683044,
+    "ersteller_verkauft": true,
+    "kaeufer": 596,
+    "mint": "ECCWG2iYB9T3BS9h5UxwbG1aXswKx54T285myMR5pump",
+    "name": "Giftmas",
+    "sol": 85.00536108599955,
+    "spaet": false,
+    "symbol": "Giftmas",
+    "t": 1798111775.5192947
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "kxNQUdcZvwoEVqr3DKyBjTrS6PKWw4bWANgDxo8pump",
+    "name": "Strategic Oil American Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOAR",
+    "t": 1798111797.0233555
+   },
+   {
+    "dauer": 375.84749841690063,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "FjWuGsykjA8TBMCtPrfMm2EUi5bxtgXQ2VFZxqhXpump",
+    "name": "blind date",
+    "sol": 2.2149958810000006,
+    "spaet": false,
+    "symbol": "date",
+    "t": 1798111879.3957317
+   },
+   {
+    "dauer": 67.26711869239807,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "6XkCbBj5Ta9QmGTL4x7vEU2dAR38C1bEy7XSmjy7xo51",
+    "name": "Elephant",
+    "sol": 0.06285972599999995,
+    "spaet": false,
+    "symbol": "ELEPHANT",
+    "t": 1798111934.8458788
    }
   ],
   "uebersicht": 1798110147.3024356
