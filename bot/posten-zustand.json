@@ -1200,7 +1200,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8603,
+ "laeufe": 8604,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,66 +1210,6 @@
    1798146782.3131292
   ],
   "stunde": [
-   {
-    "dauer": 101.7483274936676,
-    "ersteller_verkauft": true,
-    "kaeufer": 614,
-    "mint": "9DXUtpuCg1E7XqF8xPXN7YZZExthSfPP55fGCsJnpump",
-    "name": "SpineWalk",
-    "sol": 85.05865416100005,
-    "spaet": false,
-    "symbol": "SPINE",
-    "t": 1798143571.2531624
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EaoVGhKpABjV4dyfe8PLtmzfYRhvTkuNcYvVjb5uQqqp",
-    "name": "T-X",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GATTO",
-    "t": 1798143611.5208259
-   },
-   {
-    "dauer": 202.83116960525513,
-    "ersteller_verkauft": true,
-    "kaeufer": 605,
-    "mint": "HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump",
-    "name": "exponential ball",
-    "sol": 82.38315452999977,
-    "spaet": false,
-    "symbol": "eˣball",
-    "t": 1798143653.6834857
-   },
-   {
-    "mint": "95avVrRvF6a6zq8F6M4nZByywsoykgkh6eMgYNimpump",
-    "spaet": true,
-    "t": 1798143689.1647222
-   },
-   {
-    "dauer": 45.16043257713318,
-    "ersteller_verkauft": true,
-    "kaeufer": 184,
-    "mint": "7BbfZXEQdy3a7FFwLFcCxDCkSD6qLaVpUv6mjuwtpump",
-    "name": "Christmas Miracle",
-    "sol": 71.4549121599999,
-    "spaet": false,
-    "symbol": "Miracle",
-    "t": 1798143694.839785
-   },
-   {
-    "dauer": 29.633479118347168,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "36qtrQ1jUi7quQvXfTYZiF1g28a3PoUreE2JqUP9pump",
-    "name": "World Leader",
-    "sol": 85.03023469199996,
-    "spaet": false,
-    "symbol": "LEADER",
-    "t": 1798143730.7681024
-   },
    {
     "dauer": 342.56113719940186,
     "ersteller_verkauft": true,
@@ -1659,6 +1599,55 @@
     "spaet": false,
     "symbol": "JENNA",
     "t": 1798146966.605793
+   },
+   {
+    "dauer": 70.1898922920227,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "2i6XexjQ5zKEnba1xTV6xXi4SxHG2i4Bf7xYd2ZLpump",
+    "name": "Quarantine Inu",
+    "sol": 85.00535910399994,
+    "spaet": false,
+    "symbol": "QI",
+    "t": 1798147087.4931374
+   },
+   {
+    "dauer": 27.760797023773193,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "BG1jo9hRZqEL6ipD7TBgfNbxcJQw1mCDHQBxpzfXpump",
+    "name": "cat with a krakmask",
+    "sol": 85.00535907699991,
+    "spaet": false,
+    "symbol": "WIF",
+    "t": 1798147127.5839245
+   },
+   {
+    "dauer": 599.9964895248413,
+    "ersteller_verkauft": true,
+    "kaeufer": 905,
+    "mint": "Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump",
+    "name": "Christmas",
+    "sol": 81.19106045699948,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798147194.4029522
+   },
+   {
+    "dauer": 160.07818150520325,
+    "ersteller_verkauft": true,
+    "kaeufer": 475,
+    "mint": "HxaFjsVVM6Gt3oat12QjY2GSA1B7g8LbwFwRpq5gpump",
+    "name": "Jenna Thompson",
+    "sol": 82.63580397100003,
+    "spaet": false,
+    "symbol": "Thompson",
+    "t": 1798147209.4827065
+   },
+   {
+    "mint": "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump",
+    "spaet": true,
+    "t": 1798147325.3869271
    }
   ],
   "uebersicht": 1798144539.326718
