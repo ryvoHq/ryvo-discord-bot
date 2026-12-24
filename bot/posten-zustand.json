@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-24",
  "ebenen_krypto": "2026-12-24",
- "ebenen_trad": "2026-12-23",
+ "ebenen_trad": "2026-12-24",
  "ezb_tag": "2026-12-23",
  "gesehen": [
   "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
@@ -1193,11 +1193,12 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8483,
+ "laeufe": 8484,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798111947.6836855
+   1798111947.6836855,
+   1798113811.6136837
   ],
   "stunde": [
    {
@@ -1394,9 +1395,47 @@
     "mint": "DE85W3WWe7KgnE8K3xDxM4YFDD3A1gaw332pEkqnBP2w",
     "spaet": true,
     "t": 1798113391.168646
+   },
+   {
+    "dauer": 61.767189741134644,
+    "ersteller_verkauft": true,
+    "kaeufer": 36,
+    "mint": "62rP9v2XNeA8jSxa8y2vTipgZe89gUcNmZ4LKSjXEo1p",
+    "name": "SIR QUINLY",
+    "sol": 0.07087866699999983,
+    "spaet": false,
+    "symbol": "SRQNL",
+    "t": 1798113537.5954134
+   },
+   {
+    "dauer": 585.4655442237854,
+    "ersteller_verkauft": true,
+    "kaeufer": 383,
+    "mint": "3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump",
+    "name": "Honke",
+    "sol": 84.95696552199988,
+    "spaet": false,
+    "symbol": "Honke",
+    "t": 1798113580.4104211
+   },
+   {
+    "mint": "GFm1sHd5nrZ8y5GrCf3KxxchxH1FTpFgVRzUD143pump",
+    "spaet": true,
+    "t": 1798113675.2269206
+   },
+   {
+    "dauer": 604.0137605667114,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Gf1bdxHzr6XP9ceZnchbWxoAT8F6MRFjR4NTwtjepump",
+    "name": "im bored nigga",
+    "sol": 2.1627391340000006,
+    "spaet": false,
+    "symbol": "bored",
+    "t": 1798113702.6642962
    }
   ],
-  "uebersicht": 1798110147.3024356
+  "uebersicht": 1798113811.6136837
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
