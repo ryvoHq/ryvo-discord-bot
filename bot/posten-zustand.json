@@ -1200,7 +1200,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8623,
+ "laeufe": 8624,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1208,11 +1208,6 @@
    1798152251.4514377
   ],
   "stunde": [
-   {
-    "mint": "HtJieVsz2CL5jYDn38f5xBjw25kzrmepFM2zwFMXpump",
-    "spaet": true,
-    "t": 1798150104.751112
-   },
    {
     "dauer": 101.38375616073608,
     "ersteller_verkauft": false,
@@ -1468,6 +1463,28 @@
     "spaet": false,
     "symbol": "Lumous bro",
     "t": 1798153646.9314852
+   },
+   {
+    "dauer": 155.1001913547516,
+    "ersteller_verkauft": true,
+    "kaeufer": 213,
+    "mint": "DBup1nZtJdohoT4PAzFHz3G6R44WrYjQa8APhuzdpump",
+    "name": "The Tesla Story",
+    "sol": 81.06461873100002,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1798153970.5278227
+   },
+   {
+    "dauer": 41.70407962799072,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "WqPKKuFmua9nofVNonF71oggJ3D5iSktujzYRK3pump",
+    "name": "TRUMP",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1798153972.0743153
    }
   ],
   "uebersicht": 1798151951.4123468
