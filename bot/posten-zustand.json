@@ -1199,41 +1199,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8548,
+ "laeufe": 8549,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798129488.9339254,
-   1798130689.402687
+   1798130689.402687,
+   1798131999.3257341
   ],
   "stunde": [
-   {
-    "mint": "2PWgs4nwhCdp3M6oJCCLoHqWq3L53ibkKJTBChD4pump",
-    "spaet": true,
-    "t": 1798128117.6377199
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3eRmcj7DbYwvzXMXKRGBzmrrMiDLLf3TX1U5D3uQpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1798128146.8240535
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump",
-    "name": "Christmas Supermoon",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XMASMOON",
-    "t": 1798128264.4426882
-   },
    {
     "dauer": 45.81164908409119,
     "ersteller_verkauft": true,
@@ -1622,6 +1596,66 @@
     "spaet": false,
     "symbol": "Bold",
     "t": 1798131629.402058
+   },
+   {
+    "dauer": 205.66381764411926,
+    "ersteller_verkauft": true,
+    "kaeufer": 525,
+    "mint": "BVCnWL7NCtLRjsFC3o2DGPpcgpM4qek6uaqvnBUvpump",
+    "name": "Christmas Gifts",
+    "sol": 92.25187448499987,
+    "spaet": false,
+    "symbol": "Gifts",
+    "t": 1798131778.325919
+   },
+   {
+    "mint": "F6AjVLKiDwt8i9A3QEgJM83rVXpLkq5rskc7XuqSpump",
+    "spaet": true,
+    "t": 1798131798.222539
+   },
+   {
+    "dauer": 68.66436457633972,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "4vdE8sAkMxUaTSEU6ajEjKGHT5U17piQ4z7GStC4pump",
+    "name": "bannie",
+    "sol": 1.1964465320000002,
+    "spaet": false,
+    "symbol": "bannie",
+    "t": 1798131863.8186939
+   },
+   {
+    "dauer": 80.40549516677856,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "CHoNsRAQ3KdTduYDed3X1FCQTvo8q4StyznXAv9npump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1798131879.2194111
+   },
+   {
+    "dauer": 108.52095246315002,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "4zYp7tXuc5bKp93cVTTva754i8gfeH6C1934Nrc4pump",
+    "name": "PERFECT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "coin",
+    "t": 1798131902.053331
+   },
+   {
+    "dauer": 51.13984823226929,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "GbaHbcMXWq89NiYe5WN5QkbeXBtQC576W9oQqphMDTDw",
+    "name": "quelink",
+    "sol": -1.1735972940000001,
+    "spaet": false,
+    "symbol": "quelink",
+    "t": 1798131983.451469
    }
   ],
   "uebersicht": 1798129488.9339254
