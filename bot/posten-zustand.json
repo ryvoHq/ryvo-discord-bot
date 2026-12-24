@@ -1193,24 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8509,
+ "laeufe": 8510,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798119688.2174835
   ],
   "stunde": [
-   {
-    "dauer": 325.1453766822815,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "HdsCJVKP8jwcismUZ6XYyJD295uWVTsmCNt4hM3Ypump",
-    "name": "Kekius Prime",
-    "sol": 0.11624687099999892,
-    "spaet": false,
-    "symbol": "KEKPRIME",
-    "t": 1798117538.9534569
-   },
    {
     "mint": "H7RsiVAAKRtgK14qiTdWjUfPJCWQBAKhjuVWbSQ1pump",
     "spaet": true,
@@ -1416,9 +1405,25 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798120820.7327125
+   },
+   {
+    "mint": "9q3j9dkpoiHwaAS6BdadQqWtfyGNqnwfVHxwRDeHpump",
+    "spaet": true,
+    "t": 1798120991.0067902
+   },
+   {
+    "dauer": 1343.528653383255,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "c6wqNMhktaqe15AKjrvz6sMNhK9a9oUnNEjxdU9pump",
+    "name": "The Psychology of Money",
+    "sol": -0.12496456299999985,
+    "spaet": false,
+    "symbol": "FOMO",
+    "t": 1798121165.6023438
    }
   ],
-  "uebersicht": 1798117492.940732
+  "uebersicht": 1798121188.2804618
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
