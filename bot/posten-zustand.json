@@ -1199,23 +1199,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8538,
+ "laeufe": 8539,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798127034.6234279
   ],
   "stunde": [
-   {
-    "mint": "HSPZBncGNA3ZBWyfvNRGSvUn9jj5XZnRQAKhyWCfpump",
-    "spaet": true,
-    "t": 1798125381.4463718
-   },
-   {
-    "mint": "3K1wV4Ay4kTEgm2V3XHB136g9MUYPKXsxQmHR5Zspump",
-    "spaet": true,
-    "t": 1798125400.991242
-   },
    {
     "dauer": 0.007281064987182617,
     "ersteller_verkauft": false,
@@ -1443,6 +1433,39 @@
     "spaet": false,
     "symbol": "degen",
     "t": 1798128719.5330706
+   },
+   {
+    "dauer": 41.791796922683716,
+    "ersteller_verkauft": true,
+    "kaeufer": 230,
+    "mint": "GKLyEWnvk9RBVAVqTgHuzCAQmUQk5YiaZPk1pNLtpump",
+    "name": "Official Vladimir Putin⁠",
+    "sol": 84.33980469100007,
+    "spaet": false,
+    "symbol": "PUTIN",
+    "t": 1798129060.9422922
+   },
+   {
+    "dauer": 84.04586338996887,
+    "ersteller_verkauft": false,
+    "kaeufer": 50,
+    "mint": "GMypaxDNdGyZwAUgW9rA3cuk7AGGWUZtrEahg2qksMNC",
+    "name": "Pepe's Christmas",
+    "sol": 84.93635916800002,
+    "spaet": false,
+    "symbol": "PEPEMAS",
+    "t": 1798129108.0903382
+   },
+   {
+    "dauer": 46.84236240386963,
+    "ersteller_verkauft": true,
+    "kaeufer": 82,
+    "mint": "A4rYkVrNsL8yuC7BYABwo39v1E7kpepAmGYfoXBrpump",
+    "name": "Santa Inu",
+    "sol": 82.24980367699999,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798129171.271995
    }
   ],
   "uebersicht": 1798125834.6575892
