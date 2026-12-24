@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8385,
+ "laeufe": 8386,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,22 +1195,6 @@
    1798085398.5309827
   ],
   "stunde": [
-   {
-    "mint": "Ecd2vfbJ4E2KaVuDdcHR6kXmdpWNMxderMCokjCtpump",
-    "spaet": true,
-    "t": 1798082856.6515484
-   },
-   {
-    "dauer": 29.080845594406128,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "DiR1hTyXJ4Ss2B2dmHWVwKugHb3xHPaobgi9nSuoUCoN",
-    "name": "Super Referee",
-    "sol": 0.1797327210000001,
-    "spaet": false,
-    "symbol": "REFEREE",
-    "t": 1798082901.5697374
-   },
    {
     "mint": "47oaaRGHe48EEofTeXNJNHgmoWEdYHu72K1t1Ywgpump",
     "spaet": true,
@@ -1535,6 +1519,28 @@
     "spaet": false,
     "symbol": "HALH",
     "t": 1798086270.0670595
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "34W13BB2UeweRCdPRr7zZPx9wCKhNZyDs5eQsdmFpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798086472.8019984
+   },
+   {
+    "dauer": 55.84908986091614,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "4nPeaUV2Y9juFshkt14WGLTWnkYz1fdm3rNzxFBypump",
+    "name": "USMS",
+    "sol": 0.3186600839999999,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1798086511.5966694
    }
   ],
   "uebersicht": 1798083251.3054905
