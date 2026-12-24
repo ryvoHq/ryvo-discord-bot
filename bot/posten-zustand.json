@@ -1186,38 +1186,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8409,
+ "laeufe": 8410,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798089655.6599722,
    1798092710.322251,
    1798093010.5830212,
    1798093010.5830212
   ],
   "stunde": [
-   {
-    "dauer": 386.2357528209686,
-    "ersteller_verkauft": false,
-    "kaeufer": 585,
-    "mint": "D2QjKTFUsVMLDx8XDPMyDLcDC8fp3QCrgoEqcmUXpump",
-    "name": "Idiot Coin",
-    "sol": 75.75199941699933,
-    "spaet": false,
-    "symbol": "Idiot",
-    "t": 1798089412.1867292
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "H8t7BN1W6kx9fdUQGQqHmQajBWsJsVmL6y1vWSqzpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798089466.3662612
-   },
    {
     "mint": "FbVwc8v59MGZv6XRZcTbvYFwkR9t3gEGX4HMzJWYpump",
     "spaet": true,
@@ -1451,6 +1428,22 @@
     "spaet": false,
     "symbol": "パドル",
     "t": 1798092904.770841
+   },
+   {
+    "dauer": 277.64374899864197,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "HyCZJDY1zBuGa9XBypvwi8Fx6ApTS8gZTB3XJzQinypT",
+    "name": "Rocket Cactus",
+    "sol": 0.35047459900000016,
+    "spaet": false,
+    "symbol": "CACTUS",
+    "t": 1798093196.0835197
+   },
+   {
+    "mint": "9M2RuzMzWvJReKQtnkCj3LSvJ8eCe1DvNdcSwkuJpump",
+    "spaet": true,
+    "t": 1798093203.7392073
    }
   ],
   "uebersicht": 1798090555.219107
