@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8378,
+ "laeufe": 8379,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,17 +1195,6 @@
    1798084451.1991115
   ],
   "stunde": [
-   {
-    "dauer": 75.90311551094055,
-    "ersteller_verkauft": false,
-    "kaeufer": 66,
-    "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump",
-    "name": "thitcho",
-    "sol": 85.00535921399997,
-    "spaet": false,
-    "symbol": "thitcho",
-    "t": 1798081026.5605655
-   },
    {
     "dauer": 189.46012568473816,
     "ersteller_verkauft": true,
@@ -1515,6 +1504,22 @@
     "spaet": false,
     "symbol": "SHAKEOUT",
     "t": 1798084439.2541683
+   },
+   {
+    "mint": "FehY8GyeHxqreqsHuKPzzTR6srFbj9X7EnQ9wWFSpump",
+    "spaet": true,
+    "t": 1798084469.3857946
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B1JREjPYcpY7JyzPvh88uSnwKgvZorGtjugkR2BSpump",
+    "name": "Quantum Solana Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QSOLC",
+    "t": 1798084561.269583
    }
   ],
   "uebersicht": 1798083251.3054905
