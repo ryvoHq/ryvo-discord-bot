@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8501,
+ "laeufe": 8502,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1201,50 +1201,6 @@
    1798116292.9936283
   ],
   "stunde": [
-   {
-    "dauer": 1372.9530937671661,
-    "ersteller_verkauft": true,
-    "kaeufer": 569,
-    "mint": "AMniGMTpqxFn7yXjr7ssCvVq3rMzUsj2v7rHvNHFpump",
-    "name": "Merry Knitmas",
-    "sol": 83.38763629699989,
-    "spaet": false,
-    "symbol": "KNITMAS",
-    "t": 1798115031.9363737
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "TzWvcLLWhaX8N6i6FfwJe5MXoXwdDKZngFcPB7ppump",
-    "name": "Playmint",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PLAY",
-    "t": 1798115051.6369941
-   },
-   {
-    "dauer": 123.53566932678223,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Dn9eqNUuYC9EiU47g7PqRxKWGJERhBZJDDpdouEQpump",
-    "name": "EUROCOIN",
-    "sol": 1.4006753200000002,
-    "spaet": false,
-    "symbol": "$EUR",
-    "t": 1798115053.4066317
-   },
-   {
-    "dauer": 70.0124762058258,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "H473bLvxVeotkQFEeqwb7qFmAue77ftAQ5rimvsvpump",
-    "name": "Doomed Yeti",
-    "sol": 0.32135815200000023,
-    "spaet": false,
-    "symbol": "DOOYET",
-    "t": 1798115076.8926585
-   },
    {
     "dauer": 287.1269383430481,
     "ersteller_verkauft": true,
@@ -1488,6 +1444,32 @@
     "spaet": false,
     "symbol": "FIREGOAT",
     "t": 1798118188.2060323
+   },
+   {
+    "mint": "8Mj78rHoJvoWF8Z97Ug1BwKqunZq6ySvxn6LgsEGpump",
+    "spaet": true,
+    "t": 1798118497.466267
+   },
+   {
+    "mint": "GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump",
+    "spaet": true,
+    "t": 1798118607.8144467
+   },
+   {
+    "mint": "4ZvprT4xi9A6sKXcHzyHQR7nGQ7HvCKBhxa3etWupump",
+    "spaet": true,
+    "t": 1798118619.365124
+   },
+   {
+    "dauer": 122.86564517021179,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "4zCaX1WwN2JVSCr71PtXjtYau74SBKghChiYeULhpump",
+    "name": "DIDDY OIL",
+    "sol": 1.5577157869999956,
+    "spaet": false,
+    "symbol": "@OIL",
+    "t": 1798118652.3909357
    }
   ],
   "uebersicht": 1798117492.940732
