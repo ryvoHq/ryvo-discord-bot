@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8526,
+ "laeufe": 8527,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1201,16 +1201,6 @@
    1798124243.4249709
   ],
   "stunde": [
-   {
-    "mint": "L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump",
-    "spaet": true,
-    "t": 1798122067.4422827
-   },
-   {
-    "mint": "DmhzUEsgZF6smH9RBSc182eS5sUhaYXeJvT37EQCpump",
-    "spaet": true,
-    "t": 1798122216.360524
-   },
    {
     "dauer": 45.173726081848145,
     "ersteller_verkauft": true,
@@ -1476,9 +1466,31 @@
     "mint": "3K1wV4Ay4kTEgm2V3XHB136g9MUYPKXsxQmHR5Zspump",
     "spaet": true,
     "t": 1798125400.991242
+   },
+   {
+    "dauer": 0.007281064987182617,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "fFKj6txYztF2eXYH2Nx5UbnNjstUW89Nb34HPoppump",
+    "name": "No iDeer",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NOIDEER",
+    "t": 1798125625.6608977
+   },
+   {
+    "dauer": 66.77548933029175,
+    "ersteller_verkauft": true,
+    "kaeufer": 207,
+    "mint": "Bto9BdrjcgmxEXdNuqBiizgfNZcH9JiWh4eSFDxWpump",
+    "name": "Poppy brother",
+    "sol": 85.00535945999997,
+    "spaet": false,
+    "symbol": "LITTLEGUY",
+    "t": 1798125780.3650706
    }
   ],
-  "uebersicht": 1798121188.2804618
+  "uebersicht": 1798125834.6575892
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
