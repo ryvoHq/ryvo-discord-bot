@@ -1199,47 +1199,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8590,
+ "laeufe": 8591,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798139927.4421535,
-   1798139927.4421535,
    1798142695.925271
   ],
   "stunde": [
-   {
-    "mint": "97omWSW6F6q8HdXYP39KjgPwt6VMwxfChARokZFUpump",
-    "spaet": true,
-    "t": 1798139788.8706095
-   },
-   {
-    "dauer": 499.30629301071167,
-    "ersteller_verkauft": false,
-    "kaeufer": 458,
-    "mint": "4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump",
-    "name": "Apewire",
-    "sol": 85.00536008499995,
-    "spaet": false,
-    "symbol": "APEWIRE",
-    "t": 1798139897.3388112
-   },
-   {
-    "mint": "ELbUrU7NXpiiRQBUNcgYYyRp9nJwvAHnbLS9968eBoX2",
-    "spaet": true,
-    "t": 1798139918.4182835
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ED9bYQBxsBJgBfdcpehdW1doMCrMVmxThkNBshyXpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798139997.1471226
-   },
    {
     "mint": "CV3nTpncKEBrEdUwyCvg3k8LUw9sJU7UWTQfgXE3pump",
     "spaet": true,
@@ -1625,6 +1591,39 @@
     "spaet": false,
     "symbol": "SA",
     "t": 1798143247.1713746
+   },
+   {
+    "dauer": 59.51987600326538,
+    "ersteller_verkauft": false,
+    "kaeufer": 104,
+    "mint": "ApPSSeg3U8k23aM8N57RMTwzEpdb1mQvVgbtwErMpump",
+    "name": "Pepe's Christmas",
+    "sol": 80.70116167599998,
+    "spaet": false,
+    "symbol": "PEPEMAS",
+    "t": 1798143398.8619173
+   },
+   {
+    "dauer": 101.7483274936676,
+    "ersteller_verkauft": true,
+    "kaeufer": 614,
+    "mint": "9DXUtpuCg1E7XqF8xPXN7YZZExthSfPP55fGCsJnpump",
+    "name": "SpineWalk",
+    "sol": 85.05865416100005,
+    "spaet": false,
+    "symbol": "SPINE",
+    "t": 1798143571.2531624
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EaoVGhKpABjV4dyfe8PLtmzfYRhvTkuNcYvVjb5uQqqp",
+    "name": "T-X",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GATTO",
+    "t": 1798143611.5208259
    }
   ],
   "uebersicht": 1798140891.5364664
