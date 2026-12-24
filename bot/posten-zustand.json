@@ -1193,35 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8506,
+ "laeufe": 8507,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798119688.2174835
   ],
   "stunde": [
-   {
-    "dauer": 65.67569375038147,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "8QyrKpKCaxnWkdGfE7kmi5ufMRcFiuwomk6D1Pwcpump",
-    "name": "Tucker2028",
-    "sol": 0.030077487999999958,
-    "spaet": false,
-    "symbol": "Tucker28",
-    "t": 1798116636.18783
-   },
-   {
-    "dauer": 52.81458854675293,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "6Ps3AcWpUCrtWQW6uxSdDg8NjdTY74JX3vQ6dnh7pump",
-    "name": "CATECOIN",
-    "sol": 0.0792962069999999,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798116681.6260948
-   },
    {
     "dauer": 350.7131521701813,
     "ersteller_verkauft": false,
@@ -1405,6 +1383,28 @@
     "spaet": false,
     "symbol": "ELIZABETH",
     "t": 1798119812.9339986
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ZQfQzebFEyPW4CnqsjhjZ8ojtuK8GzHzwv9qE4spump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1798120047.336728
+   },
+   {
+    "dauer": 316.7832667827606,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "26X2VmSmJwR3i4rHYH8tujKX52otNJT9E7c2mV2opump",
+    "name": "The Toad Cat",
+    "sol": -0.2692950870000004,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1798120220.8331625
    }
   ],
   "uebersicht": 1798117492.940732
