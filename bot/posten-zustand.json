@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2026-12-23",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2026-12-23",
+ "chart_tag": "2026-12-24",
  "ebenen_krypto": "2026-12-24",
  "ebenen_trad": "2026-12-23",
  "ezb_tag": "2026-12-23",
@@ -1181,12 +1181,12 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2026-12-23",
- "krypto_tag": "2026-12-23",
+ "krypto_tag": "2026-12-24",
  "lab_log_tag": "2026-12-23",
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8418,
+ "laeufe": 8419,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,39 +1195,6 @@
    1798093010.5830212
   ],
   "stunde": [
-   {
-    "dauer": 81.721599817276,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "AJfg9pq6aDZmvbdcYhzsPvUssFp9FSQdMhzmKmpvQZ7e",
-    "name": "ChefGlimobax",
-    "sol": 0.02611430499999986,
-    "spaet": false,
-    "symbol": "Chfglmbx",
-    "t": 1798092024.991706
-   },
-   {
-    "dauer": 194.3610236644745,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "Hb5oAyRyoRy5r5rEXwNG9CKUtxkeAVNJ8FNBXu1zpump",
-    "name": "Soljack",
-    "sol": 0.04445900800000001,
-    "spaet": false,
-    "symbol": "$SLJK",
-    "t": 1798092073.1887827
-   },
-   {
-    "dauer": 156.1248950958252,
-    "ersteller_verkauft": true,
-    "kaeufer": 32,
-    "mint": "6uSTiknPxMbXN733n5ZucAwqrSvVfgaeasUhrYWDjJtt",
-    "name": "Yoda",
-    "sol": 0.065453237,
-    "spaet": false,
-    "symbol": "YODA",
-    "t": 1798092108.7907572
-   },
    {
     "dauer": 19.29196548461914,
     "ersteller_verkauft": false,
@@ -1516,6 +1483,11 @@
     "spaet": false,
     "symbol": "BABY",
     "t": 1798095460.3431487
+   },
+   {
+    "mint": "BASK5QxdX1KR3NecVWLrzpjuresRAU3RQgfJ4bUNpump",
+    "spaet": true,
+    "t": 1798095530.4037304
    }
   ],
   "uebersicht": 1798094888.631846
@@ -1547,8 +1519,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1797973200000,
-   "zeit": 1797976966.8095498
+   "t": 1798092000000,
+   "zeit": 1798095787.3767705
   },
   "fvg:ETH": {
    "t": 1797987600000,
