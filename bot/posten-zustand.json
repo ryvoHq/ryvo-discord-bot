@@ -1182,7 +1182,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8350,
+ "laeufe": 8351,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1192,11 +1192,6 @@
    1798075308.771642
   ],
   "stunde": [
-   {
-    "mint": "7gJTSXpxrkjNsKhcfDrwQLC69DF4QnHQvfcV55wKpump",
-    "spaet": true,
-    "t": 1798073001.1275415
-   },
    {
     "dauer": 467.4726138114929,
     "ersteller_verkauft": false,
@@ -1433,6 +1428,55 @@
     "mint": "7gEDWVEaXFi9AtSeG7hZyUgESYG1DJXXtqJAFf4tpump",
     "spaet": true,
     "t": 1798076553.120454
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DRvmxhMiPbeSZNktPjf7HiUgSrBnmd2Eggd4KnAApump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1798076553.391437
+   },
+   {
+    "dauer": 99.21850562095642,
+    "ersteller_verkauft": true,
+    "kaeufer": 59,
+    "mint": "8XMW7LFygn5yWdcMtVDZbDNq8vEKxcK91SohcUodpump",
+    "name": "Christmas Is Coming",
+    "sol": 82.94721610900002,
+    "spaet": false,
+    "symbol": "CHRISTMAS",
+    "t": 1798076567.9540489
+   },
+   {
+    "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump",
+    "spaet": true,
+    "t": 1798076597.5043118
+   },
+   {
+    "dauer": 80.05790162086487,
+    "ersteller_verkauft": false,
+    "kaeufer": 288,
+    "mint": "9wsX7yCcCU3uVru3gPe3grL5W8CoyBua8nTDj5sipump",
+    "name": "tandro",
+    "sol": 85.00535968699998,
+    "spaet": false,
+    "symbol": "tandro",
+    "t": 1798076729.9915695
+   },
+   {
+    "dauer": 54.53795766830444,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "Dvsq3iHJmSGCj3KTK6gBb5D8HFXCkZHogz26HukUpump",
+    "name": "Jojo Coin",
+    "sol": 2.5701292429999993,
+    "spaet": false,
+    "symbol": "$JOJO",
+    "t": 1798076848.5623243
    }
   ],
   "uebersicht": 1798075308.771642
