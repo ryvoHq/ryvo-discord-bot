@@ -1200,36 +1200,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8605,
+ "laeufe": 8606,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798144239.2637634,
    1798146782.3131292,
-   1798147681.9329035
+   1798147681.9329035,
+   1798147982.145154
   ],
   "stunde": [
-   {
-    "mint": "BpykBnCRSvmfZ6Yj1pr1uwyC7TRPMA2Q6kgSXBeopump",
-    "spaet": true,
-    "t": 1798144187.1427646
-   },
-   {
-    "mint": "87Q2j84YZgP5WssDGyEsoeq5mYYpwC7RT6gfZ1e9pump",
-    "spaet": true,
-    "t": 1798144249.6567204
-   },
-   {
-    "dauer": 58.88841724395752,
-    "ersteller_verkauft": true,
-    "kaeufer": 346,
-    "mint": "FUPyDAnrXknANXGdfC2vZXQEQNGv12pSmxNxVXwspump",
-    "name": "Rudolph Not Heart",
-    "sol": 85.88993451500009,
-    "spaet": false,
-    "symbol": "RUDOLPH",
-    "t": 1798144333.1354973
-   },
    {
     "dauer": 65.78981614112854,
     "ersteller_verkauft": false,
@@ -1582,6 +1561,39 @@
     "mint": "fQ8enm2j7Dt26kzYjGxsuH2kyyRzFvEhBMYj4fopump",
     "spaet": true,
     "t": 1798147652.9826467
+   },
+   {
+    "dauer": 92.60349249839783,
+    "ersteller_verkauft": true,
+    "kaeufer": 317,
+    "mint": "EbiD8HcjzksCnQ6Fkamnmm9aqzHGQHXsf2qxPXGZpump",
+    "name": "The Future Tesla",
+    "sol": 85.00535974499984,
+    "spaet": false,
+    "symbol": "Tesla",
+    "t": 1798147769.869216
+   },
+   {
+    "dauer": 108.80891132354736,
+    "ersteller_verkauft": true,
+    "kaeufer": 584,
+    "mint": "3scSkRXisRdbGL6Ds2p1C9dwDELGM26uMxuoR6hhpump",
+    "name": "The Future",
+    "sol": 85.00536018799994,
+    "spaet": false,
+    "symbol": "FUTURE",
+    "t": 1798147931.1247652
+   },
+   {
+    "dauer": 219.78262186050415,
+    "ersteller_verkauft": true,
+    "kaeufer": 502,
+    "mint": "D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump",
+    "name": "Logarithmic Ball",
+    "sol": 85.00536052399997,
+    "spaet": false,
+    "symbol": "log(x)ball",
+    "t": 1798147949.1547647
    }
   ],
   "uebersicht": 1798144539.326718
