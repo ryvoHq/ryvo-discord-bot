@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8417,
+ "laeufe": 8418,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,28 +1195,6 @@
    1798093010.5830212
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "fDTCMBFW9KRCRQb1bEFqkQntcPqnSwEC8CPznAmpump",
-    "name": "Solana Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOLC",
-    "t": 1798091597.4143994
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "aZKU5wopt3ro8CCBuqkLrsFo7J7ikiGEqhf7ze7pump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1798091831.7074242
-   },
    {
     "dauer": 81.721599817276,
     "ersteller_verkauft": true,
@@ -1516,6 +1494,28 @@
     "spaet": false,
     "symbol": "TOAD",
     "t": 1798095148.4239345
+   },
+   {
+    "dauer": 693.0863060951233,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "J7KhKgQitNfv5hfbTLhJY73qsjnPNJRnWdx3XiHjpump",
+    "name": "green cat",
+    "sol": 0.04146069900000013,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1798095353.0867224
+   },
+   {
+    "dauer": 136.52684783935547,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "ESio8BazmtrjCQU2ggnmzeq2pJeVLyo4dkCYQ2oQR3A8",
+    "name": "Baby",
+    "sol": 0.7339191680000002,
+    "spaet": false,
+    "symbol": "BABY",
+    "t": 1798095460.3431487
    }
   ],
   "uebersicht": 1798094888.631846
