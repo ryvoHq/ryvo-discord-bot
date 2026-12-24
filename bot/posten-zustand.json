@@ -1186,27 +1186,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8373,
+ "laeufe": 8374,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798079601.8427877,
    1798080801.70978,
    1798080801.70978,
    1798081701.3601062
   ],
   "stunde": [
-   {
-    "dauer": 335.10378241539,
-    "ersteller_verkauft": false,
-    "kaeufer": 452,
-    "mint": "AviiujzwAzEMibbM8awnkXtLNVi2VSEM75aDVDRipump",
-    "name": "Lear",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LEAR",
-    "t": 1798079400.0609257
-   },
    {
     "dauer": 198.0892915725708,
     "ersteller_verkauft": true,
@@ -1517,9 +1505,14 @@
     "spaet": false,
     "symbol": "REFEREE",
     "t": 1798082901.5697374
+   },
+   {
+    "mint": "47oaaRGHe48EEofTeXNJNHgmoWEdYHu72K1t1Ywgpump",
+    "spaet": true,
+    "t": 1798083002.4552152
    }
   ],
-  "uebersicht": 1798079601.8427877
+  "uebersicht": 1798083251.3054905
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
