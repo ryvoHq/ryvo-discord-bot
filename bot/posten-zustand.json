@@ -1193,23 +1193,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8443,
+ "laeufe": 8444,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798101593.2837105
   ],
   "stunde": [
-   {
-    "mint": "G6qeV1eJpWEbaREqkrFEJ1fpm5JjFwM91psEZt9BQTQi",
-    "spaet": true,
-    "t": 1798098895.9263377
-   },
-   {
-    "mint": "rr8y7p1cEP3bZekTnTW1kU7uzZedxB2w3YSb8qipump",
-    "spaet": true,
-    "t": 1798099051.281804
-   },
    {
     "dauer": 29.16750741004944,
     "ersteller_verkauft": true,
@@ -1447,6 +1437,17 @@
     "spaet": false,
     "symbol": "qu25",
     "t": 1798102410.4651973
+   },
+   {
+    "dauer": 173.7551498413086,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "299w3N25PYx7VfW7egRFNdfHrroKdWdjMJe5FisGpump",
+    "name": "coal",
+    "sol": 0.4717316719999997,
+    "spaet": false,
+    "symbol": "coal",
+    "t": 1798102546.733227
    }
   ],
   "uebersicht": 1798102193.3301153
