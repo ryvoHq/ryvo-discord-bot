@@ -1200,58 +1200,13 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8618,
+ "laeufe": 8619,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798147982.145154,
    1798148281.9132612
   ],
   "stunde": [
-   {
-    "dauer": 92.60349249839783,
-    "ersteller_verkauft": true,
-    "kaeufer": 317,
-    "mint": "EbiD8HcjzksCnQ6Fkamnmm9aqzHGQHXsf2qxPXGZpump",
-    "name": "The Future Tesla",
-    "sol": 85.00535974499984,
-    "spaet": false,
-    "symbol": "Tesla",
-    "t": 1798147769.869216
-   },
-   {
-    "dauer": 108.80891132354736,
-    "ersteller_verkauft": true,
-    "kaeufer": 584,
-    "mint": "3scSkRXisRdbGL6Ds2p1C9dwDELGM26uMxuoR6hhpump",
-    "name": "The Future",
-    "sol": 85.00536018799994,
-    "spaet": false,
-    "symbol": "FUTURE",
-    "t": 1798147931.1247652
-   },
-   {
-    "dauer": 219.78262186050415,
-    "ersteller_verkauft": true,
-    "kaeufer": 502,
-    "mint": "D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump",
-    "name": "Logarithmic Ball",
-    "sol": 85.00536052399997,
-    "spaet": false,
-    "symbol": "log(x)ball",
-    "t": 1798147949.1547647
-   },
-   {
-    "dauer": 108.78349900245667,
-    "ersteller_verkauft": true,
-    "kaeufer": 473,
-    "mint": "AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump",
-    "name": "Lucy",
-    "sol": 85.00535990400006,
-    "spaet": false,
-    "symbol": "Lucy",
-    "t": 1798147982.8489192
-   },
    {
     "dauer": 249.05331993103027,
     "ersteller_verkauft": false,
@@ -1516,6 +1471,33 @@
     "spaet": false,
     "symbol": "GCAT",
     "t": 1798151320.6129334
+   },
+   {
+    "dauer": 125.90946650505066,
+    "ersteller_verkauft": false,
+    "kaeufer": 46,
+    "mint": "B8fAvYYmTBgasr2PAWoBhsg6tjtjX1uiadUDo1BYpump",
+    "name": "Christmas Santa Claus",
+    "sol": 84.017704851,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1798151365.2795324
+   },
+   {
+    "mint": "3KwtKae3gAYJKD269Zs2j1n5Mmhmxp1Hpevz1eYrpump",
+    "spaet": true,
+    "t": 1798151408.4884424
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DikrJk25PFuVWUjUj3iS3KA4USLZ3nCD9DdXvv4ppump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798151557.4651213
    }
   ],
   "uebersicht": 1798148281.9132612
