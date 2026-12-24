@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8554,
+ "laeufe": 8555,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1209,33 +1209,6 @@
    1798133199.5461924
   ],
   "stunde": [
-   {
-    "mint": "CCpc1NGVi5w6pPwqoKVfJ4cHXQ2CL5RMicuRsj9apump",
-    "spaet": true,
-    "t": 1798129944.8307216
-   },
-   {
-    "dauer": 125.6576566696167,
-    "ersteller_verkauft": true,
-    "kaeufer": 178,
-    "mint": "2oQ4EdvuvWRjeUPFHaXEVK2YZV9CSWHuxmWhPjMipump",
-    "name": "Kekius Maximus",
-    "sol": 84.25187115999992,
-    "spaet": false,
-    "symbol": "KEKIUS",
-    "t": 1798129996.772283
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "bd1sHcVWmdsQi7dz5DxwQnLobm4DLw39rrxHYiWpump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1798130125.4763813
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1746,6 +1719,17 @@
     "spaet": false,
     "symbol": "KEKIUS",
     "t": 1798133479.7060661
+   },
+   {
+    "dauer": 251.3633918762207,
+    "ersteller_verkauft": true,
+    "kaeufer": 784,
+    "mint": "vZynVWrQh48QvRSaCKNt3UuMfXWGpQR5REE7LmLpump",
+    "name": "Elonmas",
+    "sol": 83.82691095599998,
+    "spaet": false,
+    "symbol": "Elonmas",
+    "t": 1798133552.2062604
    }
   ],
   "uebersicht": 1798133199.5461924
