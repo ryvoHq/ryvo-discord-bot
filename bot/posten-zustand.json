@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8371,
+ "laeufe": 8372,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1196,22 +1196,6 @@
    1798081701.3601062
   ],
   "stunde": [
-   {
-    "dauer": 112.1059455871582,
-    "ersteller_verkauft": false,
-    "kaeufer": 211,
-    "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
-    "name": "Lear",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "LEAR",
-    "t": 1798078919.1384597
-   },
-   {
-    "mint": "GQThRPGckoG1G4sDyNCR55Z5QpcK6LLksVBpXGq6pump",
-    "spaet": true,
-    "t": 1798079005.5958915
-   },
    {
     "mint": "2UX7EGbdY1YReKuL9UZHnCDmW8g712ugKwiPN5sipump",
     "spaet": true,
@@ -1489,6 +1473,28 @@
     "spaet": false,
     "symbol": "cayenne",
     "t": 1798082333.4951422
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump",
+    "name": "Singing Lear",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LEAR",
+    "t": 1798082568.2133036
+   },
+   {
+    "dauer": 24.742417573928833,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "6VopysAYb6awrxgi3BgbocBmxs9vGmW3Lhhnuy9ts3Tr",
+    "name": "Nobubo",
+    "sol": 1.6219885190000007,
+    "spaet": false,
+    "symbol": "nobubo",
+    "t": 1798082602.588885
    }
   ],
   "uebersicht": 1798079601.8427877
