@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8375,
+ "laeufe": 8376,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1196,17 +1196,6 @@
    1798083550.8042393
   ],
   "stunde": [
-   {
-    "dauer": 490.7836790084839,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CP8NJPRyWfviEjTDuJxSPv91BrZN6NXbV1afXHXnpump",
-    "name": "$CHIMPSHOT",
-    "sol": 0.11974812299999997,
-    "spaet": false,
-    "symbol": "CHIMP",
-    "t": 1798080146.1306949
-   },
    {
     "dauer": 274.5811948776245,
     "ersteller_verkauft": true,
@@ -1555,6 +1544,17 @@
     "spaet": false,
     "symbol": "Santa",
     "t": 1798083541.2045524
+   },
+   {
+    "dauer": 22.48769474029541,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "6K4D1Q1UnmdhSmxwUa1EAccpvyQgzyrMD1phSjPJpump",
+    "name": "AURACOIN",
+    "sol": 3.0305029400000003,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1798083556.0482397
    }
   ],
   "uebersicht": 1798083251.3054905
