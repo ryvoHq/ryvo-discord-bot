@@ -1186,7 +1186,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8399,
+ "laeufe": 8400,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1195,11 +1195,6 @@
    1798089655.6599722
   ],
   "stunde": [
-   {
-    "mint": "EAyQKK8yjxpx7BgDx75qwAawwyXa7BkScdH8zkiopump",
-    "spaet": true,
-    "t": 1798086897.1054864
-   },
    {
     "dauer": 33.474833250045776,
     "ersteller_verkauft": true,
@@ -1368,9 +1363,25 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798089466.3662612
+   },
+   {
+    "mint": "FbVwc8v59MGZv6XRZcTbvYFwkR9t3gEGX4HMzJWYpump",
+    "spaet": true,
+    "t": 1798090344.7981582
+   },
+   {
+    "dauer": 139.34426593780518,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "CnNnNteuRM5KvRsYLd2cXZU6jridcEzycBuRWnnKpump",
+    "name": "Frostie The Pump Mayne",
+    "sol": 0.24099400200000082,
+    "spaet": false,
+    "symbol": "PUMPMAYNE",
+    "t": 1798090533.159276
    }
   ],
-  "uebersicht": 1798086898.3436975
+  "uebersicht": 1798090555.219107
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
