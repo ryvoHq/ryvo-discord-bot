@@ -1193,7 +1193,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8446,
+ "laeufe": 8447,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1201,39 +1201,6 @@
    1798103093.1175187
   ],
   "stunde": [
-   {
-    "dauer": 129.54481315612793,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "CYqsJ3WtxHnjPEr5r2tt4AG71gPsJtPu2DoNBy9D4yts",
-    "name": "Tooth",
-    "sol": 0.23209353499999988,
-    "spaet": false,
-    "symbol": "TOOTH",
-    "t": 1798099613.5606802
-   },
-   {
-    "dauer": 82.6372320652008,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4buZgqcgj6F3JrJ2W4br4tmG5s5jMz8zX55Sc6dQpump",
-    "name": "NEKO",
-    "sol": 0.22341054999999996,
-    "spaet": false,
-    "symbol": "NEKO",
-    "t": 1798099629.3429956
-   },
-   {
-    "dauer": 220.0901231765747,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "DS6zZbguBGmnqjnrrV3obMsRTp2pj9WoYKFfshkHpump",
-    "name": "HOE HOE HOE",
-    "sol": 0.2486730540000003,
-    "spaet": false,
-    "symbol": "HOE",
-    "t": 1798099810.1224992
-   },
    {
     "dauer": 32.9539155960083,
     "ersteller_verkauft": true,
@@ -1444,6 +1411,16 @@
     "spaet": false,
     "symbol": "FoodCoin",
     "t": 1798103047.801325
+   },
+   {
+    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+    "spaet": true,
+    "t": 1798103177.4808278
+   },
+   {
+    "mint": "47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump",
+    "spaet": true,
+    "t": 1798103304.8604536
    }
   ],
   "uebersicht": 1798102193.3301153
