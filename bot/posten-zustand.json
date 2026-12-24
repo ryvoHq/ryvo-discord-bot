@@ -1199,7 +1199,7 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8593,
+ "laeufe": 8594,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1209,104 +1209,6 @@
    1798144239.2637634
   ],
   "stunde": [
-   {
-    "dauer": 329.3213505744934,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "9gSKSdc94z59728dWMF1x4ezpCbEThp6gvHEYN26pump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140641.3839452
-   },
-   {
-    "dauer": 342.2562918663025,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HnNsByfQAehfhSS6yNgzejjw5pTNvxwjMha6riWEpump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140653.2525008
-   },
-   {
-    "dauer": 344.8366131782532,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "DmSNdvwfH22iLZ6qiALqqeUK3Dq4kZmYgHRyEmF5pump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140654.5991259
-   },
-   {
-    "dauer": 310.79413056373596,
-    "ersteller_verkauft": true,
-    "kaeufer": 973,
-    "mint": "oXmr366L22STiSomGdu8c7mvFSNbUrrwKgydwNxpump",
-    "name": "Jingle Bells",
-    "sol": 74.68498767599968,
-    "spaet": false,
-    "symbol": "BELLS",
-    "t": 1798140667.5856051
-   },
-   {
-    "dauer": 358.96011686325073,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "Gh8fPdtBJa7qzKrNQ8vEigFCUvfDL4bpA7raWMtFpump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140668.7273045
-   },
-   {
-    "dauer": 374.91042494773865,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3njdwTN6oTYkLrzf1vx3He5GfjKFsatJMzSBYowipump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140685.9159248
-   },
-   {
-    "dauer": 395.0776665210724,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AUi3BYDmQ7HMbFV52idm65hQRD77MgU5538qAxbvpump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140704.8210723
-   },
-   {
-    "mint": "3C9kyQd3UdPjDQ36163zf6HisqwoXL326h8ua9CASY9J",
-    "spaet": true,
-    "t": 1798140751.5891504
-   },
-   {
-    "mint": "9keq8eGZwxAQh1C5u58mzwe9Rrt1CtiuUzHk9NPUpump",
-    "spaet": true,
-    "t": 1798140825.145733
-   },
-   {
-    "dauer": 600.3560771942139,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "J7hwg6U39hMxaTmoFzG2zowvfTJbsYUQmTyoaBFDpump",
-    "name": "freshnet",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FRESHNET",
-    "t": 1798140911.3624785
-   },
    {
     "dauer": 68.92262649536133,
     "ersteller_verkauft": true,
@@ -1702,9 +1604,41 @@
     "mint": "BpykBnCRSvmfZ6Yj1pr1uwyC7TRPMA2Q6kgSXBeopump",
     "spaet": true,
     "t": 1798144187.1427646
+   },
+   {
+    "mint": "87Q2j84YZgP5WssDGyEsoeq5mYYpwC7RT6gfZ1e9pump",
+    "spaet": true,
+    "t": 1798144249.6567204
+   },
+   {
+    "dauer": 58.88841724395752,
+    "ersteller_verkauft": true,
+    "kaeufer": 346,
+    "mint": "FUPyDAnrXknANXGdfC2vZXQEQNGv12pSmxNxVXwspump",
+    "name": "Rudolph Not Heart",
+    "sol": 85.88993451500009,
+    "spaet": false,
+    "symbol": "RUDOLPH",
+    "t": 1798144333.1354973
+   },
+   {
+    "dauer": 65.78981614112854,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "GqPMsEVLMacKAdwF3TDpqmbbcrkhducPZ4m5t9Mepump",
+    "name": "just a rock",
+    "sol": 85.00535908099994,
+    "spaet": false,
+    "symbol": "rock",
+    "t": 1798144442.462373
+   },
+   {
+    "mint": "G35Z2mzESyBeVBxvVAVYoHsa4BxtRtVbgoM3YCpkpump",
+    "spaet": true,
+    "t": 1798144452.8999166
    }
   ],
-  "uebersicht": 1798140891.5364664
+  "uebersicht": 1798144539.326718
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
