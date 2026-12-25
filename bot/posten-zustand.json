@@ -1203,18 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8807,
+ "laeufe": 8808,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798204094.9064279
+   1798204094.9064279,
+   1798205594.5905652
   ],
   "stunde": [
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798201870.6713727
-   },
    {
     "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
     "spaet": true,
@@ -1364,6 +1360,72 @@
     "spaet": false,
     "symbol": "maygoat",
     "t": 1798205190.1785786
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8txw5hdxu25PHVQanSLPdYksmyEzQcWDehAJYygjpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798205330.90783
+   },
+   {
+    "dauer": 35.29677963256836,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "G4zDuYpEwWDAivhR6PQsAZotQbPZyrG3kSvZAxoSpump",
+    "name": "SexySanta",
+    "sol": 0.2817877989999999,
+    "spaet": false,
+    "symbol": "SexyS",
+    "t": 1798205385.6129553
+   },
+   {
+    "dauer": 75.93856978416443,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "Hvw6Ni92rcJG5r31Kths8RoQNDgtHdPUA7of1hzZpump",
+    "name": "GainBro",
+    "sol": 0.4519431609999999,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1798205407.1179075
+   },
+   {
+    "dauer": 1428.1934297084808,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "J58qWSm52dZwcyft4UttMHQLkRSKxnyQLNANpSLxpump",
+    "name": "POGO 🐶🚀",
+    "sol": 1.4252587059999997,
+    "spaet": false,
+    "symbol": "POGO",
+    "t": 1798205452.4657528
+   },
+   {
+    "dauer": 68.99943232536316,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "BP8DeDSDfFUuVB1iyvdJKWnnmdu6dD34a7YjY3Dxpump",
+    "name": "Pepe's Christmas",
+    "sol": 85.03498871599999,
+    "spaet": false,
+    "symbol": "PEPEMAS",
+    "t": 1798205460.095433
+   },
+   {
+    "dauer": 338.83172392845154,
+    "ersteller_verkauft": true,
+    "kaeufer": 534,
+    "mint": "vRwyuorCjdQN6JVh8WcJ5jLk1zPUdbdbX2jfHj6pump",
+    "name": "Just Me Then",
+    "sol": 80.89971731000023,
+    "spaet": false,
+    "symbol": "SOLO",
+    "t": 1798205580.3138368
    }
   ],
   "uebersicht": 1798204695.051622
