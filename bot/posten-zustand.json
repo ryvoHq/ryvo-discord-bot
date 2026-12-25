@@ -1203,11 +1203,12 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8722,
+ "laeufe": 8723,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798179077.7196538
+   1798179077.7196538,
+   1798181530.9823098
   ],
   "stunde": [
    {
@@ -1360,6 +1361,27 @@
     "mint": "kMGYU6q1FAPYiiYNHTuodcZtC3tGoGJuBgZW3hXpump",
     "spaet": true,
     "t": 1798181228.0469093
+   },
+   {
+    "mint": "8yUjYQWKosZmeSTr3wovXygvadPyneYFE3C3AAcjWDox",
+    "spaet": true,
+    "t": 1798181315.3370245
+   },
+   {
+    "mint": "JE2cJBRmodWU9q2hwAiKLkLR14djGdJYafjEvY3jjirX",
+    "spaet": true,
+    "t": 1798181462.0684805
+   },
+   {
+    "dauer": 424.99169850349426,
+    "ersteller_verkauft": true,
+    "kaeufer": 322,
+    "mint": "3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump",
+    "name": "Fronke",
+    "sol": 80.9554237689999,
+    "spaet": false,
+    "symbol": "Fronke",
+    "t": 1798181465.0237124
    }
   ],
   "uebersicht": 1798178778.1819367
