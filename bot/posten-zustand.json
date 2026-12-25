@@ -1203,59 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8821,
+ "laeufe": 8822,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798205594.5905652,
    1798206246.3752034,
    1798207746.0359166
   ],
   "stunde": [
-   {
-    "dauer": 75.93856978416443,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Hvw6Ni92rcJG5r31Kths8RoQNDgtHdPUA7of1hzZpump",
-    "name": "GainBro",
-    "sol": 0.4519431609999999,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1798205407.1179075
-   },
-   {
-    "dauer": 1428.1934297084808,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "J58qWSm52dZwcyft4UttMHQLkRSKxnyQLNANpSLxpump",
-    "name": "POGO 🐶🚀",
-    "sol": 1.4252587059999997,
-    "spaet": false,
-    "symbol": "POGO",
-    "t": 1798205452.4657528
-   },
-   {
-    "dauer": 68.99943232536316,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "BP8DeDSDfFUuVB1iyvdJKWnnmdu6dD34a7YjY3Dxpump",
-    "name": "Pepe's Christmas",
-    "sol": 85.03498871599999,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1798205460.095433
-   },
-   {
-    "dauer": 338.83172392845154,
-    "ersteller_verkauft": true,
-    "kaeufer": 534,
-    "mint": "vRwyuorCjdQN6JVh8WcJ5jLk1zPUdbdbX2jfHj6pump",
-    "name": "Just Me Then",
-    "sol": 80.89971731000023,
-    "spaet": false,
-    "symbol": "SOLO",
-    "t": 1798205580.3138368
-   },
    {
     "mint": "7Qaza867qrzUj6aaw4z73PLjjyjqFNmMm6kDuy1epump",
     "spaet": true,
@@ -1378,6 +1333,22 @@
     "mint": "9QZTumHNfCbn2bBrCLEEUGraJa3oAizMqkc3U6Hbpump",
     "spaet": true,
     "t": 1798208883.485832
+   },
+   {
+    "dauer": 98.55526995658875,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump",
+    "name": "ZEC-mas",
+    "sol": 85.00535912499993,
+    "spaet": false,
+    "symbol": "ZEC-MAS",
+    "t": 1798209217.954238
+   },
+   {
+    "mint": "4BdvTwJYRXPegPpMvAQKY4cs4okpxcfWsXcBuSUBwuTf",
+    "spaet": true,
+    "t": 1798209285.8265934
    }
   ],
   "uebersicht": 1798208346.3801622
