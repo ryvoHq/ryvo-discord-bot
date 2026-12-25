@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8923,
+ "laeufe": 8924,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,11 +1212,6 @@
    1798237499.4277887
   ],
   "stunde": [
-   {
-    "mint": "HrHyyZrgdzdWZDPmjKdChru3tLvGczxAdfnt1vt4pump",
-    "spaet": true,
-    "t": 1798233990.517968
-   },
    {
     "dauer": 46.6448028087616,
     "ersteller_verkauft": true,
@@ -1522,6 +1517,39 @@
     "mint": "DA98XijmDorHcdmstVKdCjEnkF6A6wkat3Wy3ydxpump",
     "spaet": true,
     "t": 1798237494.2937894
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "mSsgXSLRWrHLWXFjvCg3g8iowBXeD2GxWgBhNLTpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798237672.1290746
+   },
+   {
+    "dauer": 33.58438539505005,
+    "ersteller_verkauft": true,
+    "kaeufer": 131,
+    "mint": "2K2931k48xG6u9tvR6cAvWV4nsKt1TUu8aqvxNmipump",
+    "name": "Buca",
+    "sol": 84.80994617999998,
+    "spaet": false,
+    "symbol": "BUCA",
+    "t": 1798237700.6560912
+   },
+   {
+    "dauer": 6.37819766998291,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "Cz9YEXaqzyeSU88ihCfh8gd5XSpuLoytuo4xndJ9pump",
+    "name": "SpaceX MECHAZILLA",
+    "sol": 85.00535909199999,
+    "spaet": false,
+    "symbol": "MECHAZILLA",
+    "t": 1798237714.3150856
    }
   ],
   "uebersicht": 1798235645.4443915
