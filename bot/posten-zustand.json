@@ -1203,26 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8796,
+ "laeufe": 8797,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798198887.0293627,
    1798200436.8684032,
    1798201636.33503
   ],
   "stunde": [
-   {
-    "dauer": 1705.5397012233734,
-    "ersteller_verkauft": true,
-    "kaeufer": 742,
-    "mint": "FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme",
-    "name": "Meme Accounts",
-    "sol": 90.47198803199963,
-    "spaet": false,
-    "symbol": "MEMES",
-    "t": 1798198840.7909963
-   },
    {
     "dauer": 52.02120399475098,
     "ersteller_verkauft": true,
@@ -1334,6 +1322,50 @@
     "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
     "spaet": true,
     "t": 1798202234.1341546
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J4y9uudgt3Gjcmt5P71js8JdT2659TdpHCa5U52AYjpN",
+    "name": "RVALQ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RVALQ",
+    "t": 1798202396.822748
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5jydgR1YRE7zZTPJLKB6DUuiku8p8o49yq7cycXnSd6k",
+    "name": "CANO",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CANO",
+    "t": 1798202405.1223276
+   },
+   {
+    "dauer": 633.3191888332367,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "HKDtYDEfVfvKeYoA4CtCtT6vGFooLEjL6HuC6zypZKto",
+    "name": "Tiny Husky",
+    "sol": 0.06015127699999989,
+    "spaet": false,
+    "symbol": "HUSKY",
+    "t": 1798202456.0500884
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "859izV9v7hrbU8a85DJi6qobqNuxaqk1wEmzbriE3yRg",
+    "name": "WYTQ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WYTQ",
+    "t": 1798202469.063602
    }
   ],
   "uebersicht": 1798201036.9623446
