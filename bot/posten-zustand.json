@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8787,
+ "laeufe": 8788,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,28 +1212,6 @@
    1798198887.0293627
   ],
   "stunde": [
-   {
-    "dauer": 186.97076797485352,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "GttRxhvmsfA5iWxx5grVBxthBDyPUDJWrcvNvw1Xpump",
-    "name": "GIB NIEMALS AUF",
-    "sol": 0.0710825550000001,
-    "spaet": false,
-    "symbol": "GNA",
-    "t": 1798196178.5124812
-   },
-   {
-    "dauer": 32.386998414993286,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "6uwgLdBk3Dv1JsVjn7mLMXbuaDZ2wy1kCiN8BwTZpump",
-    "name": "captain",
-    "sol": 0.31303126300000117,
-    "spaet": false,
-    "symbol": "captain",
-    "t": 1798196216.290236
-   },
    {
     "dauer": 38.22022771835327,
     "ersteller_verkauft": false,
@@ -1406,6 +1384,11 @@
     "spaet": false,
     "symbol": "PENIS",
     "t": 1798199044.9784253
+   },
+   {
+    "mint": "FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5",
+    "spaet": true,
+    "t": 1798199724.592308
    }
   ],
   "uebersicht": 1798197387.7427034
