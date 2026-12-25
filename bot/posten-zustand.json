@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8712,
+ "laeufe": 8713,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1324,9 +1324,25 @@
     "spaet": false,
     "symbol": "XPL",
     "t": 1798178157.2961004
+   },
+   {
+    "mint": "2YtURwVfiCW696NxCbY4S4oeMCtyrmLbnVmkLWdjpump",
+    "spaet": true,
+    "t": 1798178574.1148894
+   },
+   {
+    "dauer": 56.9109902381897,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "423yXi6qY9FWjL4G71cx64ZyuS9UxykTmy3dNQGyyss8",
+    "name": "Huxaan HOBGOBLIN Percent",
+    "sol": 0.22711999699999988,
+    "spaet": false,
+    "symbol": "HHP",
+    "t": 1798178753.9324467
    }
   ],
-  "uebersicht": 1798174712.3541358
+  "uebersicht": 1798178778.1819367
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
