@@ -15,14 +15,14 @@
   "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
   "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
   "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
+  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.moneycontrol.com/world/uae-investors-pull-out-stake-in-trump-family-linked-cryptocurrency-company-article-14110775.html",
   "https://www.businesstoday.in/latest/economy/story/rupee-likely-to-face-depreciation-pressure-as-strong-dollar-crude-oil-above-usd-90-weigh-575471-2026-12-24",
-  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
   "https://www.business-standard.com/world-news/how-the-us-blockade-has-crushed-iran-s-oil-exports-squeezed-economy-126122400296_1.html",
   "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html",
   "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-71-against-us-dollar-as-crude-oil-prices-fall-126122400186_1.html",
-  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.handelsblatt.com/politik/international/usa-us-demokraten-wollen-kryptogeschaeft-der-trump-familie-pruefen/29669594.html",
   "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
   "https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
@@ -1203,22 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8736,
+ "laeufe": 8737,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 92.29738092422485,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "2vVkCDpWCSMSorSC4xBnK2ByjAH2FgpEPfs1vo8Upump",
-    "name": "Chaotic Rocket",
-    "sol": 0.11916266200000007,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1798181918.7952673
-   },
    {
     "dauer": 613.8975257873535,
     "ersteller_verkauft": false,
@@ -1420,6 +1409,22 @@
     "mint": "7ZHaRhLBqs2ijAU2C5zG5scpp7CT6WejyfX5eWkjqxBi",
     "spaet": true,
     "t": 1798185345.1355104
+   },
+   {
+    "mint": "BzhXBo1NsN7e1P25BeE47LPLzhiQaMCSuPsyx4wLG3kB",
+    "spaet": true,
+    "t": 1798185595.7780173
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "128qHfxzj4HKK4SqebnLmiRwSoQTXjudfVr5Apc4pump",
+    "name": "LKG",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LKG",
+    "t": 1798185682.5271466
    }
   ],
   "uebersicht": 1798182431.2091064
@@ -1475,8 +1480,8 @@
    "zeit": 1798128287.6206226
   },
   "smt:BTC:ETH": {
-   "t": 1798128000000,
-   "zeit": 1798131697.8851244
+   "t": 1798182000000,
+   "zeit": 1798185792.752539
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798131600000,
