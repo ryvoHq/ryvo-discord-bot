@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8917,
+ "laeufe": 8918,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,43 +1212,6 @@
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "mint": "4Xpx3PqYJhwJtT8WNoWTxwjUe1wZxLKfvGC6xVsYpump",
-    "spaet": true,
-    "t": 1798232359.814957
-   },
-   {
-    "mint": "5kmGBAVsDjcr2hYUCjDB5wGhNNKSmf7UxMPx3kDapump",
-    "spaet": true,
-    "t": 1798232388.3424642
-   },
-   {
-    "mint": "Dzv5JgjovLqt6r3ohaJfiUauvpS1hpxW3P6Uy1V6pump",
-    "spaet": true,
-    "t": 1798232507.3744862
-   },
-   {
-    "dauer": 84.38867974281311,
-    "ersteller_verkauft": true,
-    "kaeufer": 276,
-    "mint": "J7tcVUxi4zEyv2LieJGf95M4redQDbGygkynNsTppump",
-    "name": "Chiitan",
-    "sol": 66.11551175799994,
-    "spaet": false,
-    "symbol": "CHIITAN",
-    "t": 1798232596.7236784
-   },
-   {
-    "dauer": 1397.0780885219574,
-    "ersteller_verkauft": true,
-    "kaeufer": 49,
-    "mint": "FnRVhbA3mQ7ge5gPoX4GAsubjm7RoPha85cC2EhYpump",
-    "name": "GOD IS GOOD",
-    "sol": 29.826570935000003,
-    "spaet": false,
-    "symbol": "GOD IS GOOD",
-    "t": 1798232598.729322
-   },
    {
     "mint": "7va7W3tgBbdm3WxpjVmn9sq91viwRTdBFXvuY83Wpump",
     "spaet": true,
@@ -1633,6 +1596,33 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798235935.3112226
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798236023.9763587
+   },
+   {
+    "dauer": 135.4829080104828,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "HAprBSUwDWqbfmtq2wL2GVsDid5dMip4xwGtd6ADpump",
+    "name": "PILL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PILL",
+    "t": 1798236033.086769
+   },
+   {
+    "dauer": 65.46518921852112,
+    "ersteller_verkauft": true,
+    "kaeufer": 114,
+    "mint": "4KFs6kwAEt4CJYcgnZbKVxUmgWmjsAH5sTzbU8uepump",
+    "name": "degenerate cat",
+    "sol": 85.00535922700007,
+    "spaet": false,
+    "symbol": "degen",
+    "t": 1798236241.8592002
    }
   ],
   "uebersicht": 1798235645.4443915
@@ -1697,7 +1687,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-24",
+ "swing_tag": "2026-12-25",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-25"
