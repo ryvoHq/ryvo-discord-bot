@@ -1203,18 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8695,
+ "laeufe": 8696,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "mint": "69zbEJcZXk2vs33ycQHGSnUbgCc1jwg7y3UMqjJLpump",
-    "spaet": true,
-    "t": 1798170268.4367466
-   },
    {
     "dauer": 204.47116708755493,
     "ersteller_verkauft": false,
@@ -1360,6 +1355,22 @@
     "spaet": false,
     "symbol": "Stake",
     "t": 1798173800.7906804
+   },
+   {
+    "mint": "8Esd1fRPLsVwrcd3ucLFb7PVe83G4wEaWnMJg8Ywpump",
+    "spaet": true,
+    "t": 1798173871.288323
+   },
+   {
+    "dauer": 97.66488432884216,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "7B8PhgR5yVEyzPE2QHv4CbSQEJ4LYo6d63j26BX7D8jX",
+    "name": "ZIPPER DOG",
+    "sol": 0.321444306,
+    "spaet": false,
+    "symbol": "ZIPPER DOG",
+    "t": 1798174071.111202
    }
   ],
   "uebersicht": 1798171032.6678662
