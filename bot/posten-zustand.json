@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8886,
+ "laeufe": 8887,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,50 +1213,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B7JwR44WBrUjjg3R22VqNGpab4k8yzFSdP2vh46ipump",
-    "name": "Jellyball",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JELLYBALL",
-    "t": 1798223579.5209587
-   },
-   {
-    "dauer": 56.85659837722778,
-    "ersteller_verkauft": true,
-    "kaeufer": 374,
-    "mint": "4JfSL5y2xbtKS4uGhnhFcSPUkEDNPRvbPLbf9GRcpump",
-    "name": "niggalon",
-    "sol": 84.792349894,
-    "spaet": false,
-    "symbol": "niggalon",
-    "t": 1798223614.9862607
-   },
-   {
-    "dauer": 284.53277492523193,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "7u8udjnMULGJtpvwh1uGHm7X4aGotptmL3qrvPQcpump",
-    "name": "trench life",
-    "sol": 1.219756025999998,
-    "spaet": false,
-    "symbol": "trench",
-    "t": 1798223654.7258346
-   },
-   {
-    "dauer": 444.81150674819946,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "GjXevtwd1FwmwWGiRFDeooy2KnT17AevaNDBZoCgpump",
-    "name": "CardPokes ",
-    "sol": 0.09501533699999998,
-    "spaet": false,
-    "symbol": "ModeIQ",
-    "t": 1798223685.243097
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1539,6 +1495,38 @@
     "spaet": false,
     "symbol": "404 code",
     "t": 1798227050.8483536
+   },
+   {
+    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
+    "spaet": true,
+    "t": 1798227173.468472
+   },
+   {
+    "dauer": 58.23764610290527,
+    "ersteller_verkauft": true,
+    "kaeufer": 266,
+    "mint": "34WBuWvkoKeNeAvPyTTmYPZvtAXZcgWVpBUi1fNXpump",
+    "name": "Merry Christmas",
+    "sol": 80.26367097800004,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798227216.1200714
+   },
+   {
+    "mint": "JEGrHy9ugc9pttuTPECcJAcivmFHv72MYtpLpeRWpump",
+    "spaet": true,
+    "t": 1798227348.3368993
+   },
+   {
+    "dauer": 3.838539123535156e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump",
+    "name": "JellyInu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JELLYINU",
+    "t": 1798227420.2512763
    }
   ],
   "uebersicht": 1798223701.024397
