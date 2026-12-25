@@ -1203,68 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8912,
+ "laeufe": 8913,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798232299.941816,
    1798233545.3895917,
-   1798234445.6340344
+   1798234445.6340344,
+   1798234746.1541002
   ],
   "stunde": [
-   {
-    "dauer": 323.63175988197327,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "HqQVWup4DiCopA8Fnhb6xeNc6Tf8AZWFAAZkaM3uUCM5",
-    "name": "Lady Orbdle",
-    "sol": 0.5419400160000003,
-    "spaet": false,
-    "symbol": "LADYO",
-    "t": 1798230862.4846864
-   },
-   {
-    "mint": "CmwnhdhyMe1X1xHqrgMnB4ZfahPKSS4QpuKVGd8Apump",
-    "spaet": true,
-    "t": 1798230909.015743
-   },
-   {
-    "dauer": 74.89270353317261,
-    "ersteller_verkauft": true,
-    "kaeufer": 607,
-    "mint": "DWvE6J5Y21xM5nmTEGCbkxLzi3mz2c95dCemgDkmpump",
-    "name": "FOMOCOIN",
-    "sol": 85.00535994799996,
-    "spaet": false,
-    "symbol": "FOMO",
-    "t": 1798230953.1516993
-   },
-   {
-    "mint": "HvmNSCC14G8wfSfLzxqxF8ovohCqQxdgMRq1jMi9pump",
-    "spaet": true,
-    "t": 1798230967.8531873
-   },
-   {
-    "dauer": 54.80630040168762,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "D8FiytRzFUSt1yCp5Cud2814ANkE1xhAR7E8v8h9pump",
-    "name": "Yeti Bull",
-    "sol": 1.0729646080000008,
-    "spaet": false,
-    "symbol": "YETIBULL",
-    "t": 1798231020.8360856
-   },
-   {
-    "mint": "3WjiZHRCRcmGVARA19XCQJEM9S5PAvZ5Vyxg37Gppump",
-    "spaet": true,
-    "t": 1798231030.799655
-   },
-   {
-    "mint": "5wY91utmdqWtJv6NDg8CkrzqbrVbAmyD2VwVDhdMpump",
-    "spaet": true,
-    "t": 1798231107.470532
-   },
    {
     "mint": "DaFXgpxoYniDFizvFhqHTs7mFTBfzsWMkMUEs9QdVbmH",
     "spaet": true,
@@ -1654,6 +1602,44 @@
     "spaet": false,
     "symbol": "JELLYDROP",
     "t": 1798234408.987837
+   },
+   {
+    "dauer": 565.8391089439392,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "6fu38fXGnkHru1WXNUVa8R9xNPer5y1JNyFFFNS4pump",
+    "name": "trench life",
+    "sol": 0.11068133599999946,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1798234467.8690944
+   },
+   {
+    "dauer": 125.04688930511475,
+    "ersteller_verkauft": true,
+    "kaeufer": 449,
+    "mint": "mDcNeEJmUGNTYsF6jn43xHi9VVjqKNH5PfguZDepump",
+    "name": "Goatcoin",
+    "sol": 80.48205770299984,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798234562.2736537
+   },
+   {
+    "dauer": 412.1780438423157,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "4iudtLUKkSez5NXExwGxUdHwSx8tv8KXtjhFLr45pump",
+    "name": "Cat Cursor",
+    "sol": 82.85078620299996,
+    "spaet": false,
+    "symbol": "CatCursor",
+    "t": 1798234581.0783246
+   },
+   {
+    "mint": "BFu5ZfnGSf5pHFGEvHzon8qjaYmwC7gDVMafjJN2pump",
+    "spaet": true,
+    "t": 1798234679.829773
    }
   ],
   "uebersicht": 1798232000.7639334
