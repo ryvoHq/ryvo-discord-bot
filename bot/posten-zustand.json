@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8906,
+ "laeufe": 8907,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,22 +1211,6 @@
    1798232299.941816
   ],
   "stunde": [
-   {
-    "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX",
-    "spaet": true,
-    "t": 1798229578.585581
-   },
-   {
-    "dauer": 143.96746134757996,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3jU7zUE8nwjQDqCBVeyMFzqB4B5z4jAntVXpJAt4pump",
-    "name": "Jelly Card",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "JELLYCARD",
-    "t": 1798229593.5999877
-   },
    {
     "dauer": 2.4281132221221924,
     "ersteller_verkauft": false,
@@ -1633,6 +1617,32 @@
     "spaet": false,
     "symbol": "Daughter",
     "t": 1798232855.2306845
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Akwyu11zaybTMiqkHjEP9NyCHoCoBoERyASBZhJnpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798233007.782485
+   },
+   {
+    "mint": "C8XF5FYtpweiYjjKabvJQZRr8G3V2jE7TzfHGjuTpump",
+    "spaet": true,
+    "t": 1798233039.2324233
+   },
+   {
+    "mint": "7vzs8yJBL5LpikxMam5fXpJoqoQ2YZxeGeLdTdQApump",
+    "spaet": true,
+    "t": 1798233061.7726514
+   },
+   {
+    "mint": "4Ss6kKh7gV92yZEzzu5jWJqj7Fo28NPb2rYhf6Tppump",
+    "spaet": true,
+    "t": 1798233094.0031168
    }
   ],
   "uebersicht": 1798232000.7639334
