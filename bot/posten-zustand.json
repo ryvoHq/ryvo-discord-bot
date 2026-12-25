@@ -1203,28 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8670,
+ "laeufe": 8671,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "mint": "AdhPYEe7fcCgM1756XcxYQFGmR85A21NBRhfXT9Ypump",
-    "spaet": true,
-    "t": 1798163344.5280683
-   },
-   {
-    "mint": "Fg2HLrdebD72EGwuMYjjiHJncQSDqfVP5L1ZtiYnpump",
-    "spaet": true,
-    "t": 1798163404.8242433
-   },
-   {
-    "mint": "3f4p6HVFP715YAXNcQMPMJoEd1mrRvUft1LCX36Wpump",
-    "spaet": true,
-    "t": 1798163416.4506814
-   },
    {
     "dauer": 29.00289011001587,
     "ersteller_verkauft": true,
@@ -1376,6 +1361,17 @@
     "mint": "AMJRhKST6Fg6nA3YbRtpQkEnGZ5FzxCQuN5oNMNVpump",
     "spaet": true,
     "t": 1798166628.4340138
+   },
+   {
+    "dauer": 746.8328318595886,
+    "ersteller_verkauft": false,
+    "kaeufer": 74,
+    "mint": "6bsz1UmZvA8gV1XwidEcqZ7cK8kTTovUPeYYFGNdpump",
+    "name": "A Horse Everyday",
+    "sol": 84.33543327700004,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1798166906.366833
    }
   ],
   "uebersicht": 1798163733.2971017
