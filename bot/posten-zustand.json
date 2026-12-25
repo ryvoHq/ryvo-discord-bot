@@ -1203,18 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8705,
+ "laeufe": 8706,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798175998.0457866
+   1798175998.0457866,
+   1798176897.8223326
   ],
   "stunde": [
-   {
-    "mint": "Fk78JmSgCXtpgmBoLY7vPqZVr9PU1EhshEgLhikjpump",
-    "spaet": true,
-    "t": 1798173071.9514701
-   },
    {
     "dauer": 673.0728769302368,
     "ersteller_verkauft": true,
@@ -1353,6 +1349,28 @@
     "spaet": false,
     "symbol": "captain",
     "t": 1798176484.520504
+   },
+   {
+    "dauer": 757.8231120109558,
+    "ersteller_verkauft": false,
+    "kaeufer": 754,
+    "mint": "HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump",
+    "name": "Solana 3000",
+    "sol": 84.17148044199999,
+    "spaet": false,
+    "symbol": "3000",
+    "t": 1798176617.3296409
+   },
+   {
+    "dauer": 57.397804260253906,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "A3TVF79JUz9Ry8Szod5cftMfueJeEEfcNJVDcm581djj",
+    "name": "rukdor",
+    "sol": 0.47904093899999983,
+    "spaet": false,
+    "symbol": "rkdr",
+    "t": 1798176753.0698388
    }
   ],
   "uebersicht": 1798174712.3541358
