@@ -1203,43 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8935,
+ "laeufe": 8936,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798237499.4277887,
    1798238699.2694626,
    1798238999.5906818,
    1798240873.1529183
   ],
   "stunde": [
-   {
-    "dauer": 153.30539989471436,
-    "ersteller_verkauft": true,
-    "kaeufer": 7,
-    "mint": "H3AyBvHu9RPmNFzEqLAc44ur2qELXJtfUq6CHLdNpump",
-    "name": " Brian Armstrong",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": " Armstrong",
-    "t": 1798237440.6423795
-   },
-   {
-    "dauer": 491.0786519050598,
-    "ersteller_verkauft": true,
-    "kaeufer": 852,
-    "mint": "ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD",
-    "name": "FLOOD",
-    "sol": 92.26818754599958,
-    "spaet": false,
-    "symbol": "FLOOD",
-    "t": 1798237455.3123083
-   },
-   {
-    "mint": "DA98XijmDorHcdmstVKdCjEnkF6A6wkat3Wy3ydxpump",
-    "spaet": true,
-    "t": 1798237494.2937894
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1550,6 +1522,73 @@
     "spaet": false,
     "symbol": "selekix",
     "t": 1798240789.7276814
+   },
+   {
+    "dauer": 184.95628190040588,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "8LztqggVnXXrK3pgKDVXnrZrxCkR19Jy49kBSL6Lpump",
+    "name": "EGG",
+    "sol": 0.011882163000000086,
+    "spaet": false,
+    "symbol": "EGG",
+    "t": 1798240874.591563
+   },
+   {
+    "dauer": 151.65886998176575,
+    "ersteller_verkauft": true,
+    "kaeufer": 476,
+    "mint": "GqUUVNFzywt9NUvL4jUTiXAmGtQi8xRBiYpM2XLSpump",
+    "name": "Miau Nova",
+    "sol": 84.32217082399985,
+    "spaet": false,
+    "symbol": "MIAUNOVA",
+    "t": 1798240920.70275
+   },
+   {
+    "mint": "529BNwgZxSocHbXEXR4fG8PeAusimyxP9EpQ3nXopump",
+    "spaet": true,
+    "t": 1798240926.9700794
+   },
+   {
+    "mint": "GtcNAAg4RATJkKjFUGeY1csLJYZ5FXWF6NMFhDFwpump",
+    "spaet": true,
+    "t": 1798240931.051856
+   },
+   {
+    "mint": "AbGxiUpG3FXJVDRYr6jmRyfaURj6QAnKKFsgtiiepump",
+    "spaet": true,
+    "t": 1798240935.2069755
+   },
+   {
+    "mint": "Dg8u7VZ4PkSyuqZN5mNWxM6LRzzw8tRUuTgwgJevpump",
+    "spaet": true,
+    "t": 1798240938.4042935
+   },
+   {
+    "mint": "4TDhJEW3BQPWVz6uzwMEbFQ9dEeH1u7YB68UcBKzpump",
+    "spaet": true,
+    "t": 1798240950.4166913
+   },
+   {
+    "mint": "BbsLa99Ekk6frGnNjFa2QUDyifQEBxj36mnke9Pzpump",
+    "spaet": true,
+    "t": 1798240964.900247
+   },
+   {
+    "mint": "DBh7pHJ2RhccoA5a5uEur81Q1fEvZNaGARsNb61Vpump",
+    "spaet": true,
+    "t": 1798240974.7602012
+   },
+   {
+    "mint": "2MwyLvj1m6vhuq391WbyxgwgC7tRngWxqVE3deVUpump",
+    "spaet": true,
+    "t": 1798240983.9117846
+   },
+   {
+    "mint": "D42EtZSCE5FvgaCY5muA1DczqRcjV9HW4RGomRb1pump",
+    "spaet": true,
+    "t": 1798240988.5893588
    }
   ],
   "uebersicht": 1798239299.3543313
