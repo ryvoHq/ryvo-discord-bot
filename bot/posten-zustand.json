@@ -1202,7 +1202,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8638,
+ "laeufe": 8639,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,22 +1211,6 @@
    1798157335.635918
   ],
   "stunde": [
-   {
-    "mint": "XLnrrJqoosvvg923V9Xzz7FNRFGPe5XVmxBQsZtpump",
-    "spaet": true,
-    "t": 1798154351.2319546
-   },
-   {
-    "dauer": 6.556510925292969e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump",
-    "name": "Hoe Hoe Hoe",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "HOE",
-    "t": 1798154572.6509826
-   },
    {
     "dauer": 61.86158037185669,
     "ersteller_verkauft": true,
@@ -1471,6 +1455,17 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798157507.3176982
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump",
+    "name": "Santa Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTAPEPE",
+    "t": 1798158049.0100706
    }
   ],
   "uebersicht": 1798155776.970586
