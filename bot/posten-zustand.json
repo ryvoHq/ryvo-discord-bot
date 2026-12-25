@@ -1203,40 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8671,
+ "laeufe": 8672,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 29.00289011001587,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "9FyMbvY3yzsdys3Pcm9MCPbyaKA7JFjVY35aoeyeW2KJ",
-    "name": "Super Lion",
-    "sol": 0.28999590700000005,
-    "spaet": false,
-    "symbol": "LION",
-    "t": 1798163527.3217824
-   },
-   {
-    "dauer": 30.843233108520508,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "H5xbxixGqLRYEND8d8vRZZhMqMGGaXP9YWW7mC1bpump",
-    "name": "QUAKPLOYEE",
-    "sol": 85.005359072,
-    "spaet": false,
-    "symbol": "QUAKPLOYEE",
-    "t": 1798163565.5225472
-   },
-   {
-    "mint": "3QgGCu5R7TiVh37zYMhZyxXeimHtybChbpPvjZiSpump",
-    "spaet": true,
-    "t": 1798163744.9349148
-   },
    {
     "dauer": 361.7436535358429,
     "ersteller_verkauft": false,
@@ -1372,9 +1345,20 @@
     "spaet": false,
     "symbol": "Horse",
     "t": 1798166906.366833
+   },
+   {
+    "dauer": 63.52108931541443,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "H2gM2bq6u7X9YMY27Bpkkc6gYUpR1Tsn78oDyvcupump",
+    "name": "BOLLIEN",
+    "sol": 85.00535917599998,
+    "spaet": false,
+    "symbol": "BOLLIEN",
+    "t": 1798167156.2541373
    }
   ],
-  "uebersicht": 1798163733.2971017
+  "uebersicht": 1798167386.79563
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
