@@ -1203,40 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8767,
+ "laeufe": 8768,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798192482.7246835
   ],
   "stunde": [
-   {
-    "mint": "2Y8J3La6ri5UkZHTyRpKrNNAe6CnWV3zJ7LZJSpdpump",
-    "spaet": true,
-    "t": 1798190455.3078725
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7H12PeDSV9ieT8vasSfp9ikRCwMkXw6EGxFP2KP9pump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798190591.9342453
-   },
-   {
-    "dauer": 108.75355219841003,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "BiQMCPNDjq2kvzvZMBnuBCJ5sdajXZehoi8kQSPQpump",
-    "name": "LUKA MODRIĆ",
-    "sol": 0.38923907000000013,
-    "spaet": false,
-    "symbol": "MAGICIAN",
-    "t": 1798190718.475225
-   },
    {
     "dauer": 189.14891147613525,
     "ersteller_verkauft": true,
@@ -1437,6 +1410,11 @@
     "spaet": false,
     "symbol": "CATCLUB",
     "t": 1798193851.2152393
+   },
+   {
+    "mint": "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump",
+    "spaet": true,
+    "t": 1798194299.0556083
    }
   ],
   "uebersicht": 1798193382.8041573
