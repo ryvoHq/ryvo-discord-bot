@@ -1203,33 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8840,
+ "laeufe": 8841,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798214788.056293
+  ],
   "stunde": [
-   {
-    "dauer": 160.63745164871216,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "8wFRpywugnBNtjK49tJHVbd5WRiXn3vzVWderKLNpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1798210910.3750856
-   },
-   {
-    "dauer": 1353.7028050422668,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "5jX6v9kwi6pd9YXtjhhmNZHntCt7MTciFvtmu5CQpump",
-    "name": "C-Coin",
-    "sol": 0.10452674299999996,
-    "spaet": false,
-    "symbol": "CC",
-    "t": 1798211073.9807305
-   },
    {
     "mint": "69cmiW9JJLDPjprK8crLjMDDAzg7kft35nhmLsmfpump",
     "spaet": true,
@@ -1399,6 +1379,39 @@
     "mint": "9dFLFwKaDz14TfmLfGbA7iDUHo8dXirG5BmqdvZGpump",
     "spaet": true,
     "t": 1798214463.4564774
+   },
+   {
+    "dauer": 108.7544481754303,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "5i5pPqiFrdBND8Lv5ayNiLuZDPoRMWU3EWuqgjVXpump",
+    "name": "CardPokes",
+    "sol": 0.06343030699999999,
+    "spaet": false,
+    "symbol": "Ufoni",
+    "t": 1798214514.6563284
+   },
+   {
+    "dauer": 672.888135433197,
+    "ersteller_verkauft": false,
+    "kaeufer": 911,
+    "mint": "8Zya3GZkknoeoa3stMs8fZaPvWHv2GNsKtEMooPBpump",
+    "name": "Alf",
+    "sol": 64.84379364799918,
+    "spaet": false,
+    "symbol": "Alf",
+    "t": 1798214637.5583355
+   },
+   {
+    "dauer": 188.54244780540466,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "3PNpCMhr8xuo24qjZz9A9QurffAo8nrDunCmN5iffKHv",
+    "name": "doviok badger betonblack",
+    "sol": 0.13022407799999988,
+    "spaet": false,
+    "symbol": "dvkbdgr",
+    "t": 1798214676.1355598
    }
   ],
   "uebersicht": 1798212688.3341486
