@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8866,
+ "laeufe": 8867,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,42 +1213,6 @@
    1798220624.567264
   ],
   "stunde": [
-   {
-    "mint": "7Uh8x7s4KUjGkpNk2bLvaUvpRqn1NggK91Yy4YuTpump",
-    "spaet": true,
-    "t": 1798218009.4624615
-   },
-   {
-    "mint": "8UHpBragFV7A1SbB7sWsYMgNPTgtJAptugCCEtRHpump",
-    "spaet": true,
-    "t": 1798218033.352836
-   },
-   {
-    "mint": "CwVDeL9aUo9QnHe76w66qJgdJN56aiPVqMTLifbhpump",
-    "spaet": true,
-    "t": 1798218129.8853903
-   },
-   {
-    "dauer": 6.35815691947937,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "2PPqptg6jtDXaCyiCBMceqmp2291trqaGeMPJ7oYpump",
-    "name": "trademarked Inu™",
-    "sol": 85.00535908299999,
-    "spaet": false,
-    "symbol": "INU™",
-    "t": 1798218143.235803
-   },
-   {
-    "mint": "DkbdmazyNGbx3giEYteZHQXdXAvGJPMBfaw57XLRpump",
-    "spaet": true,
-    "t": 1798218149.1942046
-   },
-   {
-    "mint": "ESqqHcAq6QLyufrMLJEMf8WDvxkMRNKTuwR9KYiWiafT",
-    "spaet": true,
-    "t": 1798218185.9621456
-   },
    {
     "mint": "FWYPDiiLgJGY1NqvWgDXCiUzQFguRmt6NjAdptUQpump",
     "spaet": true,
@@ -1716,6 +1680,33 @@
     "mint": "DMfNiGRojzCfHjpwwEHggnsJTui1UTisQWhbtbgtpump",
     "spaet": true,
     "t": 1798221495.2642667
+   },
+   {
+    "dauer": 228.72053956985474,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "8j7Ub58DXRiU7hhB65wYeZat5RqCQ6vjdM4ZKE24pump",
+    "name": "rugpull",
+    "sol": 0.23592504000000006,
+    "spaet": false,
+    "symbol": "RUG",
+    "t": 1798221797.0211565
+   },
+   {
+    "mint": "93ejBZV7sxMqPaCSsmm8S8YxNXbifQvU8uBN5xrHqRfJ",
+    "spaet": true,
+    "t": 1798221826.265278
+   },
+   {
+    "dauer": 80.08046317100525,
+    "ersteller_verkauft": true,
+    "kaeufer": 569,
+    "mint": "D8aYLeQ1gfvusVM4Eoe98KqAXqJrwbAyKPFowqtppump",
+    "name": "Orbi",
+    "sol": 87.62354477000004,
+    "spaet": false,
+    "symbol": "ORBI",
+    "t": 1798221864.4202638
    }
   ],
   "uebersicht": 1798220024.6382916
