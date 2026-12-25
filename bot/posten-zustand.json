@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8678,
+ "laeufe": 8679,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,17 +1212,6 @@
    1798168586.9713688
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4mts5HtBiU5BKFQJP1D9vjfyZfRgUPtQ9sxt4Yyzpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798165341.5442767
-   },
    {
     "mint": "DGsdfSbjQrPz5dZfQ31TesysU6ywf7SW2keipcxpump",
     "spaet": true,
@@ -1444,6 +1433,28 @@
     "spaet": false,
     "symbol": "WTIC",
     "t": 1798168726.148292
+   },
+   {
+    "dauer": 92.6800537109375,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3EYGzP4YwaPVogyuos6f8ZNfQ8rWyBrt57LpZTKapump",
+    "name": "Solana 2099",
+    "sol": -0.0542407219999996,
+    "spaet": false,
+    "symbol": "2099",
+    "t": 1798169098.7646897
+   },
+   {
+    "dauer": 174.98324418067932,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "J7uMwYMcdZScEBAtcgH4NKZaJ5FJcRhWLf4DCq26pump",
+    "name": "LUCKY",
+    "sol": 0.29511737099999996,
+    "spaet": false,
+    "symbol": "LUCKY",
+    "t": 1798169202.1844459
    }
   ],
   "uebersicht": 1798167386.79563
