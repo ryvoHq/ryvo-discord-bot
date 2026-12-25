@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8792,
+ "laeufe": 8793,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1362,6 +1362,22 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798201002.1084983
+   },
+   {
+    "dauer": 59.96614718437195,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "Bedyhq5vP1my3ETCvEKgGGG79qgcpp1DuM548JMRpump",
+    "name": "USMS",
+    "sol": 2.543999612999999,
+    "spaet": false,
+    "symbol": "USMS",
+    "t": 1798201245.0080407
+   },
+   {
+    "mint": "2NDsRe8oYaUPkuv9WaYEx9aoxYiG8RVAA7FrCR2Npump",
+    "spaet": true,
+    "t": 1798201252.3947537
    }
   ],
   "uebersicht": 1798201036.9623446
