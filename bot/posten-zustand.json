@@ -1203,55 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8752,
+ "laeufe": 8753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 42.39210367202759,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "8Njx45VEFiEu7hvkEHVazRtVUF47fYNwB8d9GVv6tLkq",
-    "name": "Matchbox Time",
-    "sol": 0.09729178500000003,
-    "spaet": false,
-    "symbol": "MATCHBOX",
-    "t": 1798186478.2867036
-   },
-   {
-    "dauer": 66.26027464866638,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "B5HCuLzzcDwUAJvTQKZyJPycyswRV5V4SFd7B55BdSzE",
-    "name": "dovzr black",
-    "sol": -0.07691703899999991,
-    "spaet": false,
-    "symbol": "dovzr",
-    "t": 1798186633.877234
-   },
-   {
-    "dauer": 940.2013146877289,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "HnJJdzU5HL7oRMzDNhXRfQ2NkgvPH8cEP3xn11kgpump",
-    "name": "markous",
-    "sol": 0.025157274000000014,
-    "spaet": false,
-    "symbol": "baby",
-    "t": 1798186680.5420308
-   },
-   {
-    "dauer": 91.8268370628357,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "3fAZmu4zaXANAzTTAYPhNFbmjpS9cDktgbKA4cPapump",
-    "name": "SOLANA XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOLMAS",
-    "t": 1798186688.1599424
-   },
    {
     "dauer": 138.35486936569214,
     "ersteller_verkauft": true,
@@ -1423,6 +1379,11 @@
     "spaet": false,
     "symbol": "Claude AI",
     "t": 1798189833.119237
+   },
+   {
+    "mint": "GJvTzYv1SgW45NovTqgm3zQn2ryTxSEKmecDYwNdpump",
+    "spaet": true,
+    "t": 1798190266.0121088
    }
   ],
   "uebersicht": 1798189740.2923548
