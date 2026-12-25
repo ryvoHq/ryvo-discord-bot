@@ -1203,57 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8937,
+ "laeufe": 8938,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798238699.2694626,
    1798238999.5906818,
-   1798240873.1529183
+   1798240873.1529183,
+   1798241773.277451
   ],
   "stunde": [
-   {
-    "mint": "3fkYJSPiYUCpS2wtXo2AVV1BuhXQRfUJRjySsMuppump",
-    "spaet": true,
-    "t": 1798237920.362278
-   },
-   {
-    "mint": "GiECCgCmrXUzbygN2mYLkmokLWHmU5A2enyohayQpump",
-    "spaet": true,
-    "t": 1798238006.8434272
-   },
-   {
-    "dauer": 21.72298550605774,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "Gghp2gjfVgKUQ4scGkvstHhvmeG1ApTNeraNUVB8pump",
-    "name": "ansem",
-    "sol": 73.36465298200001,
-    "spaet": false,
-    "symbol": "ansem",
-    "t": 1798238019.443894
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798238057.9828327
-   },
-   {
-    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
-    "spaet": true,
-    "t": 1798238058.1210375
-   },
-   {
-    "dauer": 10.705275774002075,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "5MA7xjiC2zmtoRua1Jkhpn5ETfHkLuUoA4xp7aHEpump",
-    "name": "pedolon",
-    "sol": 86.73904059799999,
-    "spaet": false,
-    "symbol": "pedolon",
-    "t": 1798238105.4596417
-   },
    {
     "dauer": 104.52625918388367,
     "ersteller_verkauft": true,
@@ -1567,6 +1526,43 @@
     "spaet": false,
     "symbol": "ALLINU",
     "t": 1798241345.4294863
+   },
+   {
+    "mint": "2kbUgwGq7D4Q15rVZDLB51u9TNJi62nKR4wPTzKGAgoB",
+    "spaet": true,
+    "t": 1798241508.4788718
+   },
+   {
+    "dauer": 325.2930040359497,
+    "ersteller_verkauft": false,
+    "kaeufer": 508,
+    "mint": "FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump",
+    "name": "TwitchAI",
+    "sol": 87.995926849,
+    "spaet": false,
+    "symbol": "TwitchAI",
+    "t": 1798241553.773341
+   },
+   {
+    "dauer": 186.47466564178467,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "DEkAvYdwEuqyH5Y8SmhtCRppfobxpNf8hPPaaS58tAQP",
+    "name": "Lucky Shark",
+    "sol": 0.188949135,
+    "spaet": false,
+    "symbol": "SHARK",
+    "t": 1798241573.0141597
+   },
+   {
+    "mint": "CgSavGSv5LpgfXDDK7DDDwJQH2scFbQykqRdB67xpump",
+    "spaet": true,
+    "t": 1798241616.1230795
+   },
+   {
+    "mint": "D9qDwmG1mWZxMjDtNheiTKTY9YNC8K5i4GkmdV6VAXUY",
+    "spaet": true,
+    "t": 1798241621.9802725
    }
   ],
   "uebersicht": 1798239299.3543313
