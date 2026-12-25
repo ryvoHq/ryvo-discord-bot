@@ -1203,25 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8781,
+ "laeufe": 8782,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798194635.2082665,
-   1798197087.6869607
+   1798197087.6869607,
+   1798198287.455631
   ],
   "stunde": [
-   {
-    "dauer": 652.4628005027771,
-    "ersteller_verkauft": true,
-    "kaeufer": 455,
-    "mint": "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP",
-    "name": "Help Everyone",
-    "sol": 77.73613083699968,
-    "spaet": false,
-    "symbol": "HELP",
-    "t": 1798194506.1689217
-   },
    {
     "dauer": 175.65373992919922,
     "ersteller_verkauft": false,
@@ -1373,6 +1362,38 @@
     "spaet": false,
     "symbol": "FUCK YOU ",
     "t": 1798197976.6227229
+   },
+   {
+    "dauer": 63.76020169258118,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "GWvK6FjexA3zwLwwQtTCqLF3wXZHrVBhthvpnR7T1LbR",
+    "name": "Dolphin",
+    "sol": 0.10764369199999999,
+    "spaet": false,
+    "symbol": "DOLPHIN",
+    "t": 1798198049.2375362
+   },
+   {
+    "mint": "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump",
+    "spaet": true,
+    "t": 1798198062.821013
+   },
+   {
+    "mint": "7646gicRV7rD2vgYbfzZaxD2QwWMiRu6hgBWfmX9pump",
+    "spaet": true,
+    "t": 1798198139.6949358
+   },
+   {
+    "dauer": 642.6696937084198,
+    "ersteller_verkauft": true,
+    "kaeufer": 379,
+    "mint": "CqDTZC6uMnwsRGcQ3bRCQAH2sdhdeuoPXy5Mha8Qpump",
+    "name": "Go Fund Meme",
+    "sol": 84.45217970899998,
+    "spaet": false,
+    "symbol": "GFM",
+    "t": 1798198277.5079243
    }
   ],
   "uebersicht": 1798197387.7427034
