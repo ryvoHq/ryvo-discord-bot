@@ -1203,42 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8815,
+ "laeufe": 8816,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798204094.9064279,
    1798205594.5905652,
-   1798206246.3752034
+   1798206246.3752034,
+   1798207746.0359166
   ],
   "stunde": [
-   {
-    "dauer": 987.427140712738,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "6sLgLYBK1U3zvH2GC5xJfAnp7D6axCovxrsH8UeWpump",
-    "name": "SANTA COIN ",
-    "sol": 0.3957497620000018,
-    "spaet": false,
-    "symbol": "BITCOIN ",
-    "t": 1798203858.767651
-   },
-   {
-    "dauer": 399.5966076850891,
-    "ersteller_verkauft": false,
-    "kaeufer": 528,
-    "mint": "GhrU1SQnmxkLTy7MdjVpxHCxzTyWsR3sau737NSzpump",
-    "name": "Jellyheart",
-    "sol": 83.28416843799968,
-    "spaet": false,
-    "symbol": "Jellyheart",
-    "t": 1798203868.921961
-   },
-   {
-    "mint": "A2g3o8qxF1jfHKTEd1hk3Gr33QA1PVv8a2t4SV1zpump",
-    "spaet": true,
-    "t": 1798204034.0660236
-   },
    {
     "dauer": 204.97545194625854,
     "ersteller_verkauft": false,
@@ -1412,6 +1385,17 @@
     "mint": "snDEw4BVvwWqDg3hqcRL7KAfq7nR4PgHSuPMt9rpump",
     "spaet": true,
     "t": 1798207416.756389
+   },
+   {
+    "dauer": 357.7068569660187,
+    "ersteller_verkauft": true,
+    "kaeufer": 536,
+    "mint": "6Y2zL5ZmZrmvQENLDyoWQ2cxusj35WM23Nes8H62ZmJg",
+    "name": "JellyPay",
+    "sol": 85.00536092099992,
+    "spaet": false,
+    "symbol": "JELLYPAY",
+    "t": 1798207602.5029566
    }
   ],
   "uebersicht": 1798204695.051622
