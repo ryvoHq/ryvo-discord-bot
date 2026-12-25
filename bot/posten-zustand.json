@@ -1203,25 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8806,
+ "laeufe": 8807,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798201636.33503,
    1798204094.9064279
   ],
   "stunde": [
-   {
-    "dauer": 549.4624314308167,
-    "ersteller_verkauft": false,
-    "kaeufer": 556,
-    "mint": "x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z",
-    "name": "Hivemind",
-    "sol": 87.74925860999954,
-    "spaet": false,
-    "symbol": "HIVE",
-    "t": 1798201496.5162597
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1343,6 +1331,39 @@
     "spaet": false,
     "symbol": "34%",
     "t": 1798204588.9677243
+   },
+   {
+    "dauer": 507.2524139881134,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "5od7HrfHzgNrvotBgdFFzT5Gj2nL1QitCByUhVNypump",
+    "name": "goat coin",
+    "sol": -0.08048785499999989,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1798205016.8297446
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8V8A4SVUVvbsC4svEMoMaGS6hNN6KWzBzLsZB4icpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798205114.3255994
+   },
+   {
+    "dauer": 224.24173736572266,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "G9d47j4n6dnqFp5aSdrgbnNGGtDhr4M6E2CBBPfKpump",
+    "name": "maygoat",
+    "sol": 0.5473674629999998,
+    "spaet": false,
+    "symbol": "maygoat",
+    "t": 1798205190.1785786
    }
   ],
   "uebersicht": 1798204695.051622
