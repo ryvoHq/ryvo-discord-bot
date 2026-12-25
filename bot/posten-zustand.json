@@ -1203,45 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8899,
+ "laeufe": 8900,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798230128.6116831
   ],
   "stunde": [
-   {
-    "dauer": 58.23764610290527,
-    "ersteller_verkauft": true,
-    "kaeufer": 266,
-    "mint": "34WBuWvkoKeNeAvPyTTmYPZvtAXZcgWVpBUi1fNXpump",
-    "name": "Merry Christmas",
-    "sol": 80.26367097800004,
-    "spaet": false,
-    "symbol": "Christmas",
-    "t": 1798227216.1200714
-   },
-   {
-    "mint": "JEGrHy9ugc9pttuTPECcJAcivmFHv72MYtpLpeRWpump",
-    "spaet": true,
-    "t": 1798227348.3368993
-   },
-   {
-    "dauer": 3.838539123535156e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump",
-    "name": "JellyInu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JELLYINU",
-    "t": 1798227420.2512763
-   },
-   {
-    "mint": "EBz8W5p4ennioudKzqVcXvJSZGM45iwmwwXT4xXopump",
-    "spaet": true,
-    "t": 1798227495.2212048
-   },
    {
     "dauer": 327.5634169578552,
     "ersteller_verkauft": false,
@@ -1575,6 +1543,54 @@
     "spaet": false,
     "symbol": "DOGEHELP",
     "t": 1798230710.1302936
+   },
+   {
+    "dauer": 323.63175988197327,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "HqQVWup4DiCopA8Fnhb6xeNc6Tf8AZWFAAZkaM3uUCM5",
+    "name": "Lady Orbdle",
+    "sol": 0.5419400160000003,
+    "spaet": false,
+    "symbol": "LADYO",
+    "t": 1798230862.4846864
+   },
+   {
+    "mint": "CmwnhdhyMe1X1xHqrgMnB4ZfahPKSS4QpuKVGd8Apump",
+    "spaet": true,
+    "t": 1798230909.015743
+   },
+   {
+    "dauer": 74.89270353317261,
+    "ersteller_verkauft": true,
+    "kaeufer": 607,
+    "mint": "DWvE6J5Y21xM5nmTEGCbkxLzi3mz2c95dCemgDkmpump",
+    "name": "FOMOCOIN",
+    "sol": 85.00535994799996,
+    "spaet": false,
+    "symbol": "FOMO",
+    "t": 1798230953.1516993
+   },
+   {
+    "mint": "HvmNSCC14G8wfSfLzxqxF8ovohCqQxdgMRq1jMi9pump",
+    "spaet": true,
+    "t": 1798230967.8531873
+   },
+   {
+    "dauer": 54.80630040168762,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "D8FiytRzFUSt1yCp5Cud2814ANkE1xhAR7E8v8h9pump",
+    "name": "Yeti Bull",
+    "sol": 1.0729646080000008,
+    "spaet": false,
+    "symbol": "YETIBULL",
+    "t": 1798231020.8360856
+   },
+   {
+    "mint": "3WjiZHRCRcmGVARA19XCQJEM9S5PAvZ5Vyxg37Gppump",
+    "spaet": true,
+    "t": 1798231030.799655
    }
   ],
   "uebersicht": 1798228328.8723836
