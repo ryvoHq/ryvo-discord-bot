@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8694,
+ "laeufe": 8695,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1338,6 +1338,28 @@
     "spaet": false,
     "symbol": "santia",
     "t": 1798173469.8299353
+   },
+   {
+    "dauer": 152.33020186424255,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "6Ujt79aHkZ9fgbp6tJzxWBj87sxc5HL6BcVLLTMwSYuQ",
+    "name": "BALURARUS GOLEM",
+    "sol": -0.40267935499999974,
+    "spaet": false,
+    "symbol": "BALURARUS",
+    "t": 1798173715.9878843
+   },
+   {
+    "dauer": 39.792943477630615,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "BwKdUCs92f9rhXBhp6P9EHAhvpSeC9EjQMn4Rh6Vpump",
+    "name": "GetStake",
+    "sol": 80.56091467499999,
+    "spaet": false,
+    "symbol": "Stake",
+    "t": 1798173800.7906804
    }
   ],
   "uebersicht": 1798171032.6678662
