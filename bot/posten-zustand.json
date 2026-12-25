@@ -1203,41 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8846,
+ "laeufe": 8847,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798214788.056293,
-   1798216051.555475
+   1798216051.555475,
+   1798216351.8315563
   ],
   "stunde": [
-   {
-    "dauer": 212.32833743095398,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "23tNkFp35Viq5VihwDpTJwp7gC3JM6FK2oXLqJcEpump",
-    "name": "Jesus",
-    "sol": 0.22641766300000057,
-    "spaet": false,
-    "symbol": "The S0N",
-    "t": 1798212610.5594342
-   },
-   {
-    "mint": "9MgG1nUpGkp1iXTz8XvVUdsUtFZ8YiMDyt39LhPFpump",
-    "spaet": true,
-    "t": 1798212657.47474
-   },
-   {
-    "dauer": 181.09426522254944,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "Ac84XNFf8XD27pGCH2samUPpi6XvEeNxX76vPi6cpump",
-    "name": "attention",
-    "sol": 0.795287912,
-    "spaet": false,
-    "symbol": "att",
-    "t": 1798212749.0732713
-   },
    {
     "mint": "CivFSNa5bwRHnBN7DTqwfFTPFJjSt7gj1n34ZUBKaUgh",
     "spaet": true,
@@ -1465,9 +1439,25 @@
     "spaet": false,
     "symbol": "Larry",
     "t": 1798215884.5424676
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798216168.9207497
+   },
+   {
+    "dauer": 194.71746397018433,
+    "ersteller_verkauft": true,
+    "kaeufer": 537,
+    "mint": "5PbYhNGfyZp5rHyyAYmHFaHGaUTWn1JRZRUmax4vpump",
+    "name": "Niggasanta",
+    "sol": 85.30165665800003,
+    "spaet": false,
+    "symbol": "Niggasanta",
+    "t": 1798216197.1777759
    }
   ],
-  "uebersicht": 1798212688.3341486
+  "uebersicht": 1798216351.8315563
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
