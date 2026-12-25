@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8804,
+ "laeufe": 8805,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,17 +1211,6 @@
    1798204094.9064279
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7YdfQHkfYxVECHB4Z24BVY8QZeJAkFEZD1BU4JvHpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798201002.1084983
-   },
    {
     "dauer": 59.96614718437195,
     "ersteller_verkauft": false,
@@ -1359,9 +1348,20 @@
     "mint": "A2g3o8qxF1jfHKTEd1hk3Gr33QA1PVv8a2t4SV1zpump",
     "spaet": true,
     "t": 1798204034.0660236
+   },
+   {
+    "dauer": 204.97545194625854,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "HdajJ9X84D4fhcjhKke4AdKToikVCoNDq6seuntrpump",
+    "name": "34percent",
+    "sol": 0.82525956,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1798204588.9677243
    }
   ],
-  "uebersicht": 1798201036.9623446
+  "uebersicht": 1798204695.051622
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
