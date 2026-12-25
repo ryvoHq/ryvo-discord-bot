@@ -1203,57 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8880,
+ "laeufe": 8881,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798225268.9598382
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5tQ8pZKYDy7rMZBXovvZfGw6yuZxkn8q8c5PM26Xpump",
-    "name": "2027 coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798222149.2174394
-   },
-   {
-    "dauer": 44.8759024143219,
-    "ersteller_verkauft": true,
-    "kaeufer": 100,
-    "mint": "BoQyFb83UiQ42LgEN1LB5qQhkzyuL1iLVUSttZvEpump",
-    "name": "PenguinCoin",
-    "sol": 85.00535928199999,
-    "spaet": false,
-    "symbol": "PenguinCoin",
-    "t": 1798222207.4903784
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
-    "name": "Help Somebody",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "wobbles",
-    "t": 1798222219.6789246
-   },
-   {
-    "dauer": 288.09767055511475,
-    "ersteller_verkauft": true,
-    "kaeufer": 546,
-    "mint": "9xSg57vzohxWs7y21CkmP7poJiASN1j9o4p14Cwxpump",
-    "name": "Restricted inu",
-    "sol": 85.00536044599987,
-    "spaet": false,
-    "symbol": "RI",
-    "t": 1798222235.4285705
-   },
    {
     "dauer": 252.99355792999268,
     "ersteller_verkauft": true,
@@ -1530,6 +1486,16 @@
     "mint": "FDTUtu3Xq2xqmyrqsYGp8Fp7R2uorQsXHormdxuHpump",
     "spaet": true,
     "t": 1798225247.8840716
+   },
+   {
+    "mint": "XKsLo6BMWNQRAr9NQeTnx8DasGQQCWSisMqTTh9pump",
+    "spaet": true,
+    "t": 1798225626.0796719
+   },
+   {
+    "mint": "QWoM2LqmCJC4kQZRDMfqEcRBP7owY1miWLECAxfpump",
+    "spaet": true,
+    "t": 1798225794.7931063
    }
   ],
   "uebersicht": 1798223701.024397
