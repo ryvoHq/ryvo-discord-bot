@@ -1202,30 +1202,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8646,
+ "laeufe": 8647,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798157335.635918,
-   1798159432.896582
+   1798159432.896582,
+   1798160387.1494853
   ],
   "stunde": [
-   {
-    "dauer": 198.67212009429932,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "4CufhibrS6hysaTmr6MTgZ9NtXYwRjKjxRg1m1nHpump",
-    "name": "purple",
-    "sol": 0.45209773200000025,
-    "spaet": false,
-    "symbol": "pruple",
-    "t": 1798156643.765446
-   },
-   {
-    "mint": "BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump",
-    "spaet": true,
-    "t": 1798156743.6229262
-   },
    {
     "dauer": 63.139068841934204,
     "ersteller_verkauft": true,
@@ -1387,6 +1372,55 @@
     "mint": "GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump",
     "spaet": true,
     "t": 1798159970.2959385
+   },
+   {
+    "mint": "EFGcuhMZwedKMphC1GU5Mb7h333NkkX1gkF3CSvFpump",
+    "spaet": true,
+    "t": 1798160090.4188378
+   },
+   {
+    "dauer": 102.03693056106567,
+    "ersteller_verkauft": true,
+    "kaeufer": 620,
+    "mint": "8V4hJGgc2Zu4NBGeiM53bv74xL6cP3suM7N2UNHUpump",
+    "name": "go birds",
+    "sol": 85.00536024799983,
+    "spaet": false,
+    "symbol": "birds",
+    "t": 1798160098.9011648
+   },
+   {
+    "dauer": 190.51245093345642,
+    "ersteller_verkauft": false,
+    "kaeufer": 262,
+    "mint": "aZ2weUz7cmHXf3g2sWA6ACp5zbhgZANWeErox8tpump",
+    "name": "Jelly Accounts",
+    "sol": 85.00536035199998,
+    "spaet": false,
+    "symbol": "JA",
+    "t": 1798160121.665794
+   },
+   {
+    "dauer": 169.3080062866211,
+    "ersteller_verkauft": false,
+    "kaeufer": 603,
+    "mint": "6xYGi3u6cCW6LdhEJTrTpAKaxpoXUMVmt9ARpUYwpump",
+    "name": "Stella",
+    "sol": 85.00536017999991,
+    "spaet": false,
+    "symbol": "ステラ",
+    "t": 1798160217.174116
+   },
+   {
+    "dauer": 279.90821504592896,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "8AYzNhXUXpPfJpxrpLY5PN16XPPcqDYuxHbDrngmpump",
+    "name": "prepH",
+    "sol": 0.40472385100000025,
+    "spaet": false,
+    "symbol": "PrepH",
+    "t": 1798160384.0522196
    }
   ],
   "uebersicht": 1798159432.896582
