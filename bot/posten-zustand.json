@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8757,
+ "laeufe": 8758,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 353.2409291267395,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "E8C5SYW92xXu2ghLw4jo2RwEEod1yTt3kPxaS5Rur4ne",
-    "name": "Santa Inu",
-    "sol": 84.807374534,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798187716.7340648
-   },
-   {
-    "mint": "BEGCvdvY4KEHu6AavLHBJBUucQZNSpFjaz43bhCdpump",
-    "spaet": true,
-    "t": 1798187830.8373814
-   },
    {
     "mint": "HgtqVhw3WATFRjvjF5DsascbHt4J4CAaum9ZKmrVpump",
     "spaet": true,
@@ -1389,6 +1373,39 @@
     "spaet": false,
     "symbol": "CATS",
     "t": 1798191148.606841
+   },
+   {
+    "dauer": 343.2479853630066,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "F8E5Bt2Kw8A48eUNzhPBcgkMghmimiguvB9f6ReHpump",
+    "name": "CHIP WAR",
+    "sol": -0.23834091300000107,
+    "spaet": false,
+    "symbol": "MATCH",
+    "t": 1798191373.5070446
+   },
+   {
+    "dauer": 42.08429265022278,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Hx8R7sBnYJ5LR3UECfGZUenzRabYkRiPwBabT6j8BmGC",
+    "name": "Lamb",
+    "sol": 0.1852023870000002,
+    "spaet": false,
+    "symbol": "LAMB",
+    "t": 1798191511.5082755
+   },
+   {
+    "dauer": 48.07905030250549,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "8Ey51JBvWFuCagNaRWTFE8GqVMM84ymZbbTH7Asypump",
+    "name": "LAMBO LOADING",
+    "sol": 0.7246472559999999,
+    "spaet": false,
+    "symbol": "$LOADING",
+    "t": 1798191568.7022796
    }
   ],
   "uebersicht": 1798189740.2923548
