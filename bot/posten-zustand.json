@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8680,
+ "laeufe": 8681,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,17 +1212,6 @@
    1798168586.9713688
   ],
   "stunde": [
-   {
-    "dauer": 136.52858209609985,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "7KtnT63PAJF2ZpSsro8TjM2YP9xS1xE7yuhUYMaMwXAW",
-    "name": "DUNE",
-    "sol": 0.950437269,
-    "spaet": false,
-    "symbol": "DUNE",
-    "t": 1798166153.352153
-   },
    {
     "dauer": 37.403223514556885,
     "ersteller_verkauft": true,
@@ -1472,6 +1461,17 @@
     "spaet": false,
     "symbol": "PEPEMAS",
     "t": 1798169513.5724277
+   },
+   {
+    "dauer": 978.2804038524628,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "CreVcq5qJchcPELkWxb9qmqhme1UzwAWTXDneud4pump",
+    "name": "Doomed Rocket",
+    "sol": 0.03230627599999973,
+    "spaet": false,
+    "symbol": "DOOROC",
+    "t": 1798169760.3312268
    }
   ],
   "uebersicht": 1798167386.79563
