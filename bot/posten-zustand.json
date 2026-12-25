@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8812,
+ "laeufe": 8813,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,11 +1212,6 @@
    1798206246.3752034
   ],
   "stunde": [
-   {
-    "mint": "GFqRaxJ5m4xgnBRG1bm4DgikkpdXrrYtQPL718dypump",
-    "spaet": true,
-    "t": 1798202956.0740244
-   },
    {
     "mint": "2HUUFR4R6nmY8PTwcnYrERgGuPfT4kFWjSFhNgLgpump",
     "spaet": true,
@@ -1384,6 +1379,28 @@
     "spaet": false,
     "symbol": "humanso",
     "t": 1798206115.6068904
+   },
+   {
+    "dauer": 51.191354751586914,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "C3oWEb5BDsjDLAGupDTMf8qZ8xCz7ZfmhpP4tFcJpump",
+    "name": "Dogemas",
+    "sol": 85.00535908199998,
+    "spaet": false,
+    "symbol": "DOGEMAS",
+    "t": 1798206590.7251525
+   },
+   {
+    "dauer": 315.13703632354736,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "EBCTxbv57gWhNaHVvAPNaSutndTQTiDhDsdwt7PRa7ar",
+    "name": "GiantStream",
+    "sol": -0.12276694500000028,
+    "spaet": false,
+    "symbol": "GIASTR",
+    "t": 1798206739.5411632
    }
   ],
   "uebersicht": 1798204695.051622
