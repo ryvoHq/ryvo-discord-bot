@@ -1203,18 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8761,
+ "laeufe": 8762,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798192482.7246835
   ],
   "stunde": [
-   {
-    "mint": "FnHV6bNwChq9fwtGsJu9krT7uTFYgUGpfy2DC598pump",
-    "spaet": true,
-    "t": 1798188977.6031847
-   },
    {
     "mint": "hEwMtHePbMBbt7PCCz9AVTj5TBdkw6mkZ31Giwzpump",
     "spaet": true,
@@ -1414,6 +1409,22 @@
     "spaet": false,
     "symbol": "STAMP",
     "t": 1798192340.5755584
+   },
+   {
+    "dauer": 98.01836633682251,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "Fb7xN52KC6dofdP33Hgcoat3zdDcnAEjnfx5HVkWpump",
+    "name": "Vaska",
+    "sol": 0.8680232120000001,
+    "spaet": false,
+    "symbol": "Boy",
+    "t": 1798192552.2545369
+   },
+   {
+    "mint": "yxTohjnYqPqpLh52sxkAGcBQfWx9XUKsFdJ2bT64pF2",
+    "spaet": true,
+    "t": 1798192571.241903
    }
   ],
   "uebersicht": 1798189740.2923548
