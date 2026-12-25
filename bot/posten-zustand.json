@@ -1203,53 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8660,
+ "laeufe": 8661,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798160687.6083746,
    1798161287.9002452,
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 38.81782078742981,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "ERDqZJyCNwz2YHs4BKNbjW822m7wRCgTB7qQT3zJpump",
-    "name": "PopDeng",
-    "sol": 85.00535913800002,
-    "spaet": false,
-    "symbol": "POPDENG",
-    "t": 1798160461.2373893
-   },
-   {
-    "dauer": 454.3566560745239,
-    "ersteller_verkauft": true,
-    "kaeufer": 631,
-    "mint": "3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump",
-    "name": "Christmas Coin",
-    "sol": 85.00536167299984,
-    "spaet": false,
-    "symbol": "Christmas",
-    "t": 1798160547.2226138
-   },
-   {
-    "mint": "HBYMi3RGKkG7K6FbWZVcMG7vVQbAQHVhAErGnQZspump",
-    "spaet": true,
-    "t": 1798160573.768167
-   },
-   {
-    "dauer": 693.2665138244629,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "HZpeu6r78ChP9jRasa6H7S8BCyABrT7UN6ubnmCKWwsh",
-    "name": "orbbo",
-    "sol": 1.3735044390000075,
-    "spaet": false,
-    "symbol": "or",
-    "t": 1798160695.519598
-   },
    {
     "mint": "EVm4Gzz8vgHT6RhumaVJo7XUm5nwxKRCdM7eVPc1pump",
     "spaet": true,
@@ -1420,6 +1381,17 @@
     "spaet": false,
     "symbol": "call",
     "t": 1798163996.1230366
+   },
+   {
+    "dauer": 62.30580973625183,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8CV3xaiDvkUMfx2wYaJFgWC7duRfFS8cqQ8aF4ZiGVvR",
+    "name": "Fluffy Swordfish",
+    "sol": 0.6485079149999998,
+    "spaet": false,
+    "symbol": "SWORDFISH",
+    "t": 1798164169.0963008
    }
   ],
   "uebersicht": 1798163733.2971017
