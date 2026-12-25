@@ -1203,18 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8826,
+ "laeufe": 8827,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798207746.0359166
   ],
   "stunde": [
-   {
-    "mint": "ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump",
-    "spaet": true,
-    "t": 1798207072.9022331
-   },
    {
     "dauer": 67.29907965660095,
     "ersteller_verkauft": false,
@@ -1315,6 +1310,17 @@
     "mint": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
     "spaet": true,
     "t": 1798210237.3990686
+   },
+   {
+    "dauer": 544.847738981247,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "CrfuaHtpFSM59bZ6JyQaxbNiiHyaXpMWCUWErcDYpump",
+    "name": "Felatio Token",
+    "sol": 0.07027001799999957,
+    "spaet": false,
+    "symbol": "FELA",
+    "t": 1798210690.2472496
    }
   ],
   "uebersicht": 1798208346.3801622
@@ -1346,16 +1352,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798153200000,
-   "zeit": 1798157332.0438528
+   "t": 1798207200000,
+   "zeit": 1798210805.1391184
   },
   "fvg:ETH": {
-   "t": 1798138800000,
-   "zeit": 1798142690.407994
+   "t": 1798207200000,
+   "zeit": 1798210805.1391184
   },
   "fvg:SOL": {
-   "t": 1798153200000,
-   "zeit": 1798157332.0438528
+   "t": 1798207200000,
+   "zeit": 1798210805.1391184
   },
   "fvg:xyz:GOLD": {
    "t": 1798048800000,
