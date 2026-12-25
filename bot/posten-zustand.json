@@ -1203,53 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8854,
+ "laeufe": 8855,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798214788.056293,
    1798216051.555475,
    1798216351.8315563,
    1798216951.410845
   ],
   "stunde": [
-   {
-    "dauer": 672.888135433197,
-    "ersteller_verkauft": false,
-    "kaeufer": 911,
-    "mint": "8Zya3GZkknoeoa3stMs8fZaPvWHv2GNsKtEMooPBpump",
-    "name": "Alf",
-    "sol": 64.84379364799918,
-    "spaet": false,
-    "symbol": "Alf",
-    "t": 1798214637.5583355
-   },
-   {
-    "dauer": 188.54244780540466,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "3PNpCMhr8xuo24qjZz9A9QurffAo8nrDunCmN5iffKHv",
-    "name": "doviok badger betonblack",
-    "sol": 0.13022407799999988,
-    "spaet": false,
-    "symbol": "dvkbdgr",
-    "t": 1798214676.1355598
-   },
-   {
-    "mint": "7bR8EqHo5HhdcXqdX6Xod1vb5e2avqcZChjL1vQLhjwN",
-    "spaet": true,
-    "t": 1798214859.502367
-   },
-   {
-    "mint": "3DjtYvTCaz8A8Uv8j1eXeHpeiguxaNtSRQ9knzVVpump",
-    "spaet": true,
-    "t": 1798214885.2843466
-   },
-   {
-    "mint": "EkkxJjCRxFq3ioz7Kk5xtsauiPJ3cYZQexAgLZH2pump",
-    "spaet": true,
-    "t": 1798214901.1596596
-   },
    {
     "mint": "64T9Gx7RHyui2qioap3eP3LcAnWQM9z5oQp62az2pump",
     "spaet": true,
@@ -1547,6 +1509,11 @@
     "mint": "ESqqHcAq6QLyufrMLJEMf8WDvxkMRNKTuwR9KYiWiafT",
     "spaet": true,
     "t": 1798218185.9621456
+   },
+   {
+    "mint": "FWYPDiiLgJGY1NqvWgDXCiUzQFguRmt6NjAdptUQpump",
+    "spaet": true,
+    "t": 1798218376.3731143
    }
   ],
   "uebersicht": 1798216351.8315563
