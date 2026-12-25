@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8666,
+ "laeufe": 8667,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 571.6464831829071,
-    "ersteller_verkauft": false,
-    "kaeufer": 505,
-    "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
-    "name": "Coinchain",
-    "sol": 89.06808221300012,
-    "spaet": false,
-    "symbol": "COINCHAIN",
-    "t": 1798162068.8686717
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1361,6 +1350,16 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798165341.5442767
+   },
+   {
+    "mint": "DGsdfSbjQrPz5dZfQ31TesysU6ywf7SW2keipcxpump",
+    "spaet": true,
+    "t": 1798165701.8652036
+   },
+   {
+    "mint": "A1RWA36h7L5Q7fnaqcBk365JgvPaYSSVNTrFdn9ipump",
+    "spaet": true,
+    "t": 1798165767.0060737
    }
   ],
   "uebersicht": 1798163733.2971017
