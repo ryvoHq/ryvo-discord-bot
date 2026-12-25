@@ -1203,16 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8837,
+ "laeufe": 8838,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
-    "spaet": true,
-    "t": 1798210237.3990686
-   },
    {
     "dauer": 544.847738981247,
     "ersteller_verkauft": true,
@@ -1350,6 +1345,33 @@
     "mint": "Cs4THV5GV4LWn6oHWY7wD8wsM7MC42xrp44G7Gjppump",
     "spaet": true,
     "t": 1798213365.7300289
+   },
+   {
+    "mint": "Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU",
+    "spaet": true,
+    "t": 1798213589.368803
+   },
+   {
+    "dauer": 165.87242245674133,
+    "ersteller_verkauft": true,
+    "kaeufer": 636,
+    "mint": "9Q2eBJATFJd4m2mg3EtNDHgpA7oo51XDtg8BNp9cpump",
+    "name": "Christmas Inu",
+    "sol": 84.18936483899994,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1798213670.8374796
+   },
+   {
+    "dauer": 94.64956164360046,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "JDqC1incMBqbg3Biuy2YTwfqSfKMNq1kxD9ZZkBWKqRt",
+    "name": "MIBAEL",
+    "sol": 0.19065169800000004,
+    "spaet": false,
+    "symbol": "MIB",
+    "t": 1798213686.0500042
    }
   ],
   "uebersicht": 1798212688.3341486
