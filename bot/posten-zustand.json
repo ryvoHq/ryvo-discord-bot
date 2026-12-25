@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8699,
+ "laeufe": 8700,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 305.1283721923828,
-    "ersteller_verkauft": false,
-    "kaeufer": 269,
-    "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
-    "name": "Racct",
-    "sol": 84.59124019500001,
-    "spaet": false,
-    "symbol": "RACCT",
-    "t": 1798171351.3727202
-   },
    {
     "mint": "DEdJ25rgZBuhgE68K7nGxe4XtxEMr2qAkGW6qp78pump",
     "spaet": true,
@@ -1370,6 +1359,16 @@
     "mint": "3Ez3sXdcS2VQ3n3bDKBxx3kMC2rWX8hiWSDPQAmMpump",
     "spaet": true,
     "t": 1798174489.6600385
+   },
+   {
+    "mint": "3cfbT3FjWVfergrVprc5tWQZwqBHAx9Qgg9Pnbzrpump",
+    "spaet": true,
+    "t": 1798174817.5606515
+   },
+   {
+    "mint": "9D8VforxeRNCNCn2tPsSRCHCeinAVvfJgiNCDJZKvHeh",
+    "spaet": true,
+    "t": 1798174860.8564267
    }
   ],
   "uebersicht": 1798174712.3541358
@@ -1437,5 +1436,5 @@
  "swing_tag": "2026-12-24",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-24"
+ "thread_tag": "2026-12-25"
 }
