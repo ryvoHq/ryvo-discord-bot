@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8655,
+ "laeufe": 8656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798161287.9002452
   ],
   "stunde": [
-   {
-    "mint": "4i3YcSjwMwBeeJA7ezzWuU4S4TZbXWzpMvPbJyvZpump",
-    "spaet": true,
-    "t": 1798159223.5631423
-   },
    {
     "dauer": 180.32128643989563,
     "ersteller_verkauft": true,
@@ -1437,6 +1432,17 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798162359.5731332
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8vEadqVddnWhNicNfqQLQQrjut5VtePBfkbkbg7pump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798162749.678193
    }
   ],
   "uebersicht": 1798159432.896582
