@@ -1203,24 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8828,
+ "laeufe": 8829,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798207746.0359166
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 357.7068569660187,
-    "ersteller_verkauft": true,
-    "kaeufer": 536,
-    "mint": "6Y2zL5ZmZrmvQENLDyoWQ2cxusj35WM23Nes8H62ZmJg",
-    "name": "JellyPay",
-    "sol": 85.00536092099992,
-    "spaet": false,
-    "symbol": "JELLYPAY",
-    "t": 1798207602.5029566
-   },
    {
     "dauer": 43.94815182685852,
     "ersteller_verkauft": false,
@@ -1332,6 +1319,11 @@
     "spaet": false,
     "symbol": "CC",
     "t": 1798211073.9807305
+   },
+   {
+    "mint": "69cmiW9JJLDPjprK8crLjMDDAzg7kft35nhmLsmfpump",
+    "spaet": true,
+    "t": 1798211212.3082333
    }
   ],
   "uebersicht": 1798208346.3801622
