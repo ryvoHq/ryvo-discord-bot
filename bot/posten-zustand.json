@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8677,
+ "laeufe": 8678,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,17 +1212,6 @@
    1798168586.9713688
   ],
   "stunde": [
-   {
-    "dauer": 199.38218927383423,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "25wqrxSvZc1QJtomU919g4mcjAv5vMLpbKYwBi8tGX2t",
-    "name": "Sleepy Panda",
-    "sol": 0.09927439399999993,
-    "spaet": false,
-    "symbol": "PANDA",
-    "t": 1798165310.3186727
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1434,6 +1423,27 @@
     "spaet": false,
     "symbol": "GCAT",
     "t": 1798168418.1189554
+   },
+   {
+    "mint": "A6gWvhCLiWQgD4McB78iEAKethwypYAbtLWb9ijJpump",
+    "spaet": true,
+    "t": 1798168636.069826
+   },
+   {
+    "mint": "3fLA9e26NmTaKC2YBUr7ArFnDfWWqu6P83icsgB6LnYT",
+    "spaet": true,
+    "t": 1798168717.3828287
+   },
+   {
+    "dauer": 56.496798038482666,
+    "ersteller_verkauft": false,
+    "kaeufer": 46,
+    "mint": "6T9WmAXGo59BVAUDEpb5WBwMhh9TQbugHQkEHcAYpump",
+    "name": "WTIC",
+    "sol": 84.536161433,
+    "spaet": false,
+    "symbol": "WTIC",
+    "t": 1798168726.148292
    }
   ],
   "uebersicht": 1798167386.79563
