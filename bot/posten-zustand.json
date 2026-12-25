@@ -1203,31 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8934,
+ "laeufe": 8935,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798237499.4277887,
    1798238699.2694626,
-   1798238999.5906818
+   1798238999.5906818,
+   1798240873.1529183
   ],
   "stunde": [
-   {
-    "mint": "7WPn1AZgLWCsF5C93vs3PUV3d6tks8VVFnvZDBS4pump",
-    "spaet": true,
-    "t": 1798237174.6873982
-   },
-   {
-    "dauer": 16.851671934127808,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "FuVCRSmx6veHczVg1i6pxWn2Ze86cYEWKsVtN55xpump",
-    "name": "Dr. Elephant",
-    "sol": 85.002396147,
-    "spaet": false,
-    "symbol": "Dr. E",
-    "t": 1798237254.4130843
-   },
    {
     "dauer": 153.30539989471436,
     "ersteller_verkauft": true,
@@ -1538,6 +1523,33 @@
     "spaet": false,
     "symbol": "MECHAZILLA",
     "t": 1798240531.9928079
+   },
+   {
+    "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+    "spaet": true,
+    "t": 1798240745.3181732
+   },
+   {
+    "dauer": 306.17250299453735,
+    "ersteller_verkauft": false,
+    "kaeufer": 607,
+    "mint": "j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump",
+    "name": "Slide",
+    "sol": 85.21187669800004,
+    "spaet": false,
+    "symbol": "SLIDE",
+    "t": 1798240761.6517117
+   },
+   {
+    "dauer": 34.80219864845276,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "3iCtQmRntUvXxTC4SBF8rRiawoQHggqBuC4VWjc4PqVa",
+    "name": "selekix",
+    "sol": 0.5165166559999999,
+    "spaet": false,
+    "symbol": "selekix",
+    "t": 1798240789.7276814
    }
   ],
   "uebersicht": 1798239299.3543313
