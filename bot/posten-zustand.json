@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8782,
+ "laeufe": 8783,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,17 +1211,6 @@
    1798198287.455631
   ],
   "stunde": [
-   {
-    "dauer": 175.65373992919922,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "9hmXkKoKumrVqwEnnL6AZz4FukeWRTdugbsfrQgWpump",
-    "name": "Botmeg",
-    "sol": 0.09862818599999948,
-    "spaet": false,
-    "symbol": "BotMeg",
-    "t": 1798194717.772926
-   },
    {
     "dauer": 300.83649230003357,
     "ersteller_verkauft": true,
@@ -1394,6 +1383,28 @@
     "spaet": false,
     "symbol": "GFM",
     "t": 1798198277.5079243
+   },
+   {
+    "dauer": 205.78329753875732,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "33vzuJDhSHeCtojYKDdghUe2WorCcGH5QWnq73j6pump",
+    "name": "SexySanta",
+    "sol": 0.531146306,
+    "spaet": false,
+    "symbol": "SexyS",
+    "t": 1798198387.262299
+   },
+   {
+    "dauer": 89.00764226913452,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "BYhJsSdSdsmeDDQqf1GgMGEo7LiribUhgjKH63PntHgh",
+    "name": "Zorsh Manticore Santa",
+    "sol": 0.05369195900000029,
+    "spaet": false,
+    "symbol": "ZRSHMNTC",
+    "t": 1798198432.3081036
    }
   ],
   "uebersicht": 1798197387.7427034
