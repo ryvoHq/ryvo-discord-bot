@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8887,
+ "laeufe": 8888,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,17 +1213,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump",
-    "name": "Jellyball",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JELLYBALL",
-    "t": 1798223949.85438
-   },
    {
     "dauer": 21.171648502349854,
     "ersteller_verkauft": true,
@@ -1527,6 +1516,33 @@
     "spaet": false,
     "symbol": "JELLYINU",
     "t": 1798227420.2512763
+   },
+   {
+    "mint": "EBz8W5p4ennioudKzqVcXvJSZGM45iwmwwXT4xXopump",
+    "spaet": true,
+    "t": 1798227495.2212048
+   },
+   {
+    "dauer": 327.5634169578552,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "FTiaugPhPw548FgvM3n3TjHAuednpWWnP1TzsdBFpump",
+    "name": "white cat",
+    "sol": 2.367686322999999,
+    "spaet": false,
+    "symbol": "WHITEcAT",
+    "t": 1798227600.6574697
+   },
+   {
+    "dauer": 377.3296618461609,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6EmESkd2h7ywtc4cv3kT3qaDgKBqdzAd784aydP2pump",
+    "name": "SLOP",
+    "sol": 0.5396012299999997,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1798227610.3372262
    }
   ],
   "uebersicht": 1798223701.024397
