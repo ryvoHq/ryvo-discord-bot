@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8860,
+ "laeufe": 8861,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,33 +1213,6 @@
    1798220024.6382916
   ],
   "stunde": [
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798216543.96172
-   },
-   {
-    "dauer": 39.68238091468811,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "68kxxfUnppm5tLiZ8jieYZ3kkmHrLt53PBet9VW1pump",
-    "name": "PumpPill 2.0",
-    "sol": 0.06859671399999974,
-    "spaet": false,
-    "symbol": "$PUMP",
-    "t": 1798216618.9841676
-   },
-   {
-    "dauer": 348.32901787757874,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "FZdxuxLZurvph9YrRCYvb3fpt6RsFNzeAS5zxAD6pump",
-    "name": "Anarchy 2027",
-    "sol": 0.2052874520000004,
-    "spaet": false,
-    "symbol": "A27",
-    "t": 1798216665.1709032
-   },
    {
     "dauer": 87.8389401435852,
     "ersteller_verkauft": true,
@@ -1671,6 +1644,39 @@
     "spaet": false,
     "symbol": "Xmas Feast",
     "t": 1798220004.8666608
+   },
+   {
+    "dauer": 45.87669253349304,
+    "ersteller_verkauft": true,
+    "kaeufer": 241,
+    "mint": "5Fc7eDHCyVwm6YoS53xNjcNkVyozXhhU9rFzX7xnpump",
+    "name": "Spike",
+    "sol": 85.00535946100001,
+    "spaet": false,
+    "symbol": "Spike",
+    "t": 1798220051.7005663
+   },
+   {
+    "dauer": 207.58811926841736,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "9o6MPWfkJWKo3wLKndDuxFYu2R6tR7nWac2oNgDdG39f",
+    "name": "Based Ram",
+    "sol": 0.1377425410000002,
+    "spaet": false,
+    "symbol": "RAM",
+    "t": 1798220213.786159
+   },
+   {
+    "dauer": 443.83793807029724,
+    "ersteller_verkauft": false,
+    "kaeufer": 901,
+    "mint": "7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL",
+    "name": "OfficialCoin™",
+    "sol": 91.50911859399983,
+    "spaet": false,
+    "symbol": "OFFICIAL™",
+    "t": 1798220306.9299562
    }
   ],
   "uebersicht": 1798220024.6382916
