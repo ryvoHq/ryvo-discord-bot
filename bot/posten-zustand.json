@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8730,
+ "laeufe": 8731,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "dauer": 2036.7745449543,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "CiRzn4d85xfMnQQoFGG6G9RwJooK7ej7mPq7jSbNpump",
-    "name": "Norad Santa",
-    "sol": -0.256613437,
-    "spaet": false,
-    "symbol": "NS",
-    "t": 1798180109.5574906
-   },
    {
     "dauer": 143.32459568977356,
     "ersteller_verkauft": true,
@@ -1382,6 +1371,50 @@
     "spaet": false,
     "symbol": "ZEPP94",
     "t": 1798183535.7616842
+   },
+   {
+    "dauer": 135.10003638267517,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "EyJovNbLuaY4wCwRnzK7MMBxRsLmxk7GU22Ko5MZpump",
+    "name": "Screaming Vandal",
+    "sol": 0.12239028299999993,
+    "spaet": false,
+    "symbol": "SCRVAN",
+    "t": 1798183657.4296455
+   },
+   {
+    "dauer": 175.5892949104309,
+    "ersteller_verkauft": false,
+    "kaeufer": 77,
+    "mint": "6cVekiRApExD8ZC5G8gEEvqERGVd1hWyGMba5DC4pump",
+    "name": "Quantum Solana Classic",
+    "sol": 80.70116168799998,
+    "spaet": false,
+    "symbol": "QSOLC",
+    "t": 1798183716.2163653
+   },
+   {
+    "dauer": 910.0601031780243,
+    "ersteller_verkauft": false,
+    "kaeufer": 56,
+    "mint": "Dvv9AZ9N9xSgBbpAMiGkvfknkgHqAXHgz2vXNuKxpump",
+    "name": "GetStake",
+    "sol": 85.00535916700001,
+    "spaet": false,
+    "symbol": "Stake",
+    "t": 1798183747.2464216
+   },
+   {
+    "dauer": 186.36911606788635,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7rg3cdtQYjW61nM6VoR6j7Fmh8q2crkfcuAQbtmepump",
+    "name": "MONEYY",
+    "sol": 0.3583259350000002,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1798183909.647258
    }
   ],
   "uebersicht": 1798182431.2091064
