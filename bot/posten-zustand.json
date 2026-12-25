@@ -1203,58 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8686,
+ "laeufe": 8687,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798168286.9015183,
-   1798168586.9713688
+   1798168586.9713688,
+   1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 162.66833662986755,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "5Qx1yYYyutd8FovVSJtCBt8dnrXBKghVUZXy9iZcZRpt",
-    "name": "Grunvy Giant",
-    "sol": 0.14274705100000099,
-    "spaet": false,
-    "symbol": "GRNV",
-    "t": 1798167796.9348211
-   },
-   {
-    "dauer": 114.03987050056458,
-    "ersteller_verkauft": false,
-    "kaeufer": 75,
-    "mint": "HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump",
-    "name": "BOLLIEN",
-    "sol": 77.82401186899997,
-    "spaet": false,
-    "symbol": "BOLLIEN",
-    "t": 1798167817.4612007
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump",
-    "name": "67MAS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "67MAS",
-    "t": 1798167900.9025733
-   },
-   {
-    "dauer": 35.284204959869385,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "GYR8L6DjxUTV1pTKU3kM2UnE3CWzmT5Ws1uYHWSSpP2U",
-    "name": "Super Wizard",
-    "sol": 0.5836508160000009,
-    "spaet": false,
-    "symbol": "WIZARD",
-    "t": 1798167943.6755135
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1411,6 +1368,44 @@
     "spaet": false,
     "symbol": "Lucy",
     "t": 1798170789.6987634
+   },
+   {
+    "dauer": 305.1283721923828,
+    "ersteller_verkauft": false,
+    "kaeufer": 269,
+    "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+    "name": "Racct",
+    "sol": 84.59124019500001,
+    "spaet": false,
+    "symbol": "RACCT",
+    "t": 1798171351.3727202
+   },
+   {
+    "mint": "DEdJ25rgZBuhgE68K7nGxe4XtxEMr2qAkGW6qp78pump",
+    "spaet": true,
+    "t": 1798171548.0797956
+   },
+   {
+    "dauer": 116.76174354553223,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "DJKsqgmbcrQSKt8JyWqWBWArYa1eXzAqtLyxdvTJpump",
+    "name": "GetStake",
+    "sol": 80.55931579499997,
+    "spaet": false,
+    "symbol": "Stake",
+    "t": 1798171570.475216
+   },
+   {
+    "dauer": 137.2325336933136,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "HQyunnn8XSUaZPY8ZXY5sDnHHBDqK27CwN7DggqAWJcj",
+    "name": "Pumpkin Skull",
+    "sol": 0.3380592549999997,
+    "spaet": false,
+    "symbol": "PUMPKINSKU",
+    "t": 1798171623.522221
    }
   ],
   "uebersicht": 1798171032.6678662
