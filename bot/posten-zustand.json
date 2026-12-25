@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8914,
+ "laeufe": 8915,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,22 +1213,6 @@
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "dauer": 55.44773030281067,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "9yRPLK8mgggAKxxNeQAZ49ZbuLdhCuQTxismoVgobFJN",
-    "name": "TIBTT",
-    "sol": 0.16389512899999994,
-    "spaet": false,
-    "symbol": "$TIBT",
-    "t": 1798231579.3058147
-   },
-   {
-    "mint": "9CgTT1p4D7rsD7XXRdYJxKPyc2P6pvKqPgmZTLeSpump",
-    "spaet": true,
-    "t": 1798231623.671233
-   },
    {
     "mint": "CkVNjohCgAuSi1yiuL4pwJJhP5zhziez8gtQBjkdpump",
     "spaet": true,
@@ -1652,6 +1636,17 @@
     "mint": "rmpX4BpzCHaGYLnAFLrnk7WnxUavQfqLM85ibK6pump",
     "spaet": true,
     "t": 1798235009.3555853
+   },
+   {
+    "dauer": 237.6216745376587,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "EBLJjSScRhbDT7SarKbPNcfUJnAYu56UdrhSmcsLpump",
+    "name": "PILL Community",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PILL",
+    "t": 1798235243.407499
    }
   ],
   "uebersicht": 1798232000.7639334
