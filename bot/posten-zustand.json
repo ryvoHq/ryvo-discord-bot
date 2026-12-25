@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8716,
+ "laeufe": 8717,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,11 +1211,6 @@
    1798179077.7196538
   ],
   "stunde": [
-   {
-    "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
-    "spaet": true,
-    "t": 1798176136.1757681
-   },
    {
     "dauer": 113.67500615119934,
     "ersteller_verkauft": false,
@@ -1351,6 +1346,17 @@
     "spaet": false,
     "symbol": "$GOAT",
     "t": 1798179331.4904087
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+    "name": "Ultron",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ULTRON",
+    "t": 1798179910.0600443
    }
   ],
   "uebersicht": 1798178778.1819367
