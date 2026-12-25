@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8701,
+ "laeufe": 8702,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 97.47703385353088,
-    "ersteller_verkauft": false,
-    "kaeufer": 72,
-    "mint": "FXpHf4Yu1TGuS8BRC6w6v8BAgHxKxyNgMrDKpiX1pump",
-    "name": "zpad",
-    "sol": 85.00535919299998,
-    "spaet": false,
-    "symbol": "ZPAD",
-    "t": 1798171933.8378842
-   },
-   {
-    "mint": "BF6w4WXEJ2d4pDu22CR3yQiv7c9z8d1vNuJyn4vw2Vbf",
-    "spaet": true,
-    "t": 1798172017.166826
-   },
    {
     "dauer": 58.868751525878906,
     "ersteller_verkauft": false,
@@ -1340,6 +1324,22 @@
     "mint": "9D8VforxeRNCNCn2tPsSRCHCeinAVvfJgiNCDJZKvHeh",
     "spaet": true,
     "t": 1798174860.8564267
+   },
+   {
+    "mint": "BesbnKzjiMUypjZwSniKqttS1qxeyeSSsDiebCyKpump",
+    "spaet": true,
+    "t": 1798175595.692522
+   },
+   {
+    "dauer": 185.7843427658081,
+    "ersteller_verkauft": false,
+    "kaeufer": 83,
+    "mint": "H8Hzbx9oR6VvzPnFMniZiSoJzWVJ3LaK4yeLDQHPpump",
+    "name": "OKAY PAL",
+    "sol": 85.00535920599995,
+    "spaet": false,
+    "symbol": "OKPAL",
+    "t": 1798175654.4316564
    }
   ],
   "uebersicht": 1798174712.3541358
