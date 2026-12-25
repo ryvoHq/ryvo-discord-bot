@@ -1203,33 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8741,
+ "laeufe": 8742,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 172.27726912498474,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "HH1Fzw2qAAJJEu4NeKj8UYSD2EDd8DnFYu5pD586wm7a",
-    "name": "Zeppelin CHAIREX",
-    "sol": -0.3100845630000003,
-    "spaet": false,
-    "symbol": "ZEPP94",
-    "t": 1798183535.7616842
-   },
-   {
-    "dauer": 135.10003638267517,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "EyJovNbLuaY4wCwRnzK7MMBxRsLmxk7GU22Ko5MZpump",
-    "name": "Screaming Vandal",
-    "sol": 0.12239028299999993,
-    "spaet": false,
-    "symbol": "SCRVAN",
-    "t": 1798183657.4296455
-   },
    {
     "dauer": 175.5892949104309,
     "ersteller_verkauft": false,
@@ -1458,6 +1436,44 @@
     "spaet": false,
     "symbol": "captain",
     "t": 1798186959.6751313
+   },
+   {
+    "mint": "B7EQwNn1KKVx7jcq4se11wb5dDAEEZG6c6VFmHgSpump",
+    "spaet": true,
+    "t": 1798187137.5055377
+   },
+   {
+    "dauer": 0.0010187625885009766,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "835S31t8F5Goo1LVjdCACKUKpfASLCuFp2KbhFkpump",
+    "name": "You Lost Me at X",
+    "sol": 85.00535905800001,
+    "spaet": false,
+    "symbol": "WHATX",
+    "t": 1798187167.7646914
+   },
+   {
+    "dauer": 1101.2142028808594,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "DjRacqJ8aQNHUfQgkDZ471SqSEcyWsBdiEtTMZ8vpump",
+    "name": "MERRY CHRIMAS",
+    "sol": 1.5972385989999998,
+    "spaet": false,
+    "symbol": "HO",
+    "t": 1798187209.5424073
+   },
+   {
+    "dauer": 283.1860673427582,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "APdv6YtavEa4TkoVA3ycyx2Xskz2GC5VP3zq4A3npump",
+    "name": "goku coin",
+    "sol": 4.793535293000002,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1798187231.111154
    }
   ],
   "uebersicht": 1798186094.1981807
