@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8749,
+ "laeufe": 8750,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "BzhXBo1NsN7e1P25BeE47LPLzhiQaMCSuPsyx4wLG3kB",
-    "spaet": true,
-    "t": 1798185595.7780173
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "128qHfxzj4HKK4SqebnLmiRwSoQTXjudfVr5Apc4pump",
-    "name": "LKG",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "LKG",
-    "t": 1798185682.5271466
-   },
    {
     "dauer": 481.9641215801239,
     "ersteller_verkauft": true,
@@ -1434,6 +1418,27 @@
     "mint": "FnHV6bNwChq9fwtGsJu9krT7uTFYgUGpfy2DC598pump",
     "spaet": true,
     "t": 1798188977.6031847
+   },
+   {
+    "mint": "hEwMtHePbMBbt7PCCz9AVTj5TBdkw6mkZ31Giwzpump",
+    "spaet": true,
+    "t": 1798189360.324988
+   },
+   {
+    "mint": "3rvS3nSftGGnj2MgaKry7yAepKAnaAgXdtfffYHxpump",
+    "spaet": true,
+    "t": 1798189386.4977782
+   },
+   {
+    "dauer": 179.22158980369568,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "7HJiW6v1Tk3bnxLwZGVAUX3AC1cdWJPubY7wgY62pump",
+    "name": "🐸 Moon Frog",
+    "sol": 3.4544968290000004,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1798189426.08806
    }
   ],
   "uebersicht": 1798186094.1981807
