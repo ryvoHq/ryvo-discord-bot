@@ -1203,42 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8659,
+ "laeufe": 8660,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798160387.1494853,
    1798160687.6083746,
-   1798161287.9002452
+   1798161287.9002452,
+   1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 169.3080062866211,
-    "ersteller_verkauft": false,
-    "kaeufer": 603,
-    "mint": "6xYGi3u6cCW6LdhEJTrTpAKaxpoXUMVmt9ARpUYwpump",
-    "name": "Stella",
-    "sol": 85.00536017999991,
-    "spaet": false,
-    "symbol": "ステラ",
-    "t": 1798160217.174116
-   },
-   {
-    "dauer": 279.90821504592896,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "8AYzNhXUXpPfJpxrpLY5PN16XPPcqDYuxHbDrngmpump",
-    "name": "prepH",
-    "sol": 0.40472385100000025,
-    "spaet": false,
-    "symbol": "PrepH",
-    "t": 1798160384.0522196
-   },
-   {
-    "mint": "H2e4rXjN1jg8oohx2CjeourTqWn8JEAKmiJwYvHbREZh",
-    "spaet": true,
-    "t": 1798160431.9856062
-   },
    {
     "dauer": 38.81782078742981,
     "ersteller_verkauft": true,
@@ -1431,6 +1404,22 @@
     "spaet": false,
     "symbol": "QUAKPLOYEE",
     "t": 1798163565.5225472
+   },
+   {
+    "mint": "3QgGCu5R7TiVh37zYMhZyxXeimHtybChbpPvjZiSpump",
+    "spaet": true,
+    "t": 1798163744.9349148
+   },
+   {
+    "dauer": 361.7436535358429,
+    "ersteller_verkauft": false,
+    "kaeufer": 509,
+    "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
+    "name": "apeandcall",
+    "sol": 72.29212316499985,
+    "spaet": false,
+    "symbol": "call",
+    "t": 1798163996.1230366
    }
   ],
   "uebersicht": 1798163733.2971017
