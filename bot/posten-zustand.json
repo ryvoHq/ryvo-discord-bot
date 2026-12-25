@@ -1203,36 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8911,
+ "laeufe": 8912,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798232299.941816,
-   1798233545.3895917
+   1798233545.3895917,
+   1798234445.6340344
   ],
   "stunde": [
-   {
-    "dauer": 57.12027549743652,
-    "ersteller_verkauft": true,
-    "kaeufer": 93,
-    "mint": "9FEvQK4gqkANab8zmXNWPGB47BbiNPGbKNT2eJyPpump",
-    "name": "Lungmas",
-    "sol": 85.00535926200004,
-    "spaet": false,
-    "symbol": "Lungmas",
-    "t": 1798230601.9500449
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
-    "name": "Doge Help Somebody",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOGEHELP",
-    "t": 1798230710.1302936
-   },
    {
     "dauer": 323.63175988197327,
     "ersteller_verkauft": true,
@@ -1653,6 +1632,28 @@
     "mint": "HrHyyZrgdzdWZDPmjKdChru3tLvGczxAdfnt1vt4pump",
     "spaet": true,
     "t": 1798233990.517968
+   },
+   {
+    "dauer": 46.6448028087616,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "39ULHUJRTR6wK3VWzXLMD1JK4syLtLPszwdBJcEk6j7T",
+    "name": "Transistor CAT Teddy",
+    "sol": 0.24775413000000004,
+    "spaet": false,
+    "symbol": "TCT",
+    "t": 1798234344.770014
+   },
+   {
+    "dauer": 442.94319462776184,
+    "ersteller_verkauft": false,
+    "kaeufer": 828,
+    "mint": "Sg2ik9eaNCwGq1cDf3jgkJWFD8hCDkuyKdh9hr3pump",
+    "name": "JellyDrop",
+    "sol": 85.00536199600019,
+    "spaet": false,
+    "symbol": "JELLYDROP",
+    "t": 1798234408.987837
    }
   ],
   "uebersicht": 1798232000.7639334
