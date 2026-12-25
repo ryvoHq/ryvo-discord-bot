@@ -1202,49 +1202,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8648,
+ "laeufe": 8649,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798157335.635918,
    1798159432.896582,
    1798160387.1494853,
    1798160687.6083746
   ],
   "stunde": [
-   {
-    "dauer": 97.49967002868652,
-    "ersteller_verkauft": true,
-    "kaeufer": 165,
-    "mint": "HPdRoNoQXdT1wnGeffvtgfTayoiyKKfHH2RcVaLLpump",
-    "name": "Bloated Miller Butt Token",
-    "sol": 81.24668046800008,
-    "spaet": false,
-    "symbol": "BMBT",
-    "t": 1798157221.5899894
-   },
-   {
-    "dauer": 108.44437623023987,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "DPWdxAf3q76efgH7Q56B2yW9CaDeTeTp32iTEFRqpump",
-    "name": "CATECOIN",
-    "sol": 0.9078129629999999,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798157309.6657546
-   },
-   {
-    "dauer": 510.3320994377136,
-    "ersteller_verkauft": true,
-    "kaeufer": 602,
-    "mint": "4BnpeiTbCMPbyoQj8QzEUqgCTVNPeCamcPpTK25hpump",
-    "name": "McEarly",
-    "sol": 94.62674008699993,
-    "spaet": false,
-    "symbol": "McEarly",
-    "t": 1798157330.860056
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1433,6 +1399,27 @@
     "mint": "HBYMi3RGKkG7K6FbWZVcMG7vVQbAQHVhAErGnQZspump",
     "spaet": true,
     "t": 1798160573.768167
+   },
+   {
+    "dauer": 693.2665138244629,
+    "ersteller_verkauft": true,
+    "kaeufer": 40,
+    "mint": "HZpeu6r78ChP9jRasa6H7S8BCyABrT7UN6ubnmCKWwsh",
+    "name": "orbbo",
+    "sol": 1.3735044390000075,
+    "spaet": false,
+    "symbol": "or",
+    "t": 1798160695.519598
+   },
+   {
+    "mint": "EVm4Gzz8vgHT6RhumaVJo7XUm5nwxKRCdM7eVPc1pump",
+    "spaet": true,
+    "t": 1798160888.8859928
+   },
+   {
+    "mint": "5tDiGejdjZ2SHChactErbexbL7TBg2229ahYrxFHpump",
+    "spaet": true,
+    "t": 1798160924.393456
    }
   ],
   "uebersicht": 1798159432.896582
