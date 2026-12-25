@@ -1203,42 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8688,
+ "laeufe": 8689,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798168286.9015183,
    1798168586.9713688,
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 1845.6216449737549,
-    "ersteller_verkauft": true,
-    "kaeufer": 737,
-    "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-    "name": "JellyTerminal",
-    "sol": 81.36368182899972,
-    "spaet": false,
-    "symbol": "JELLYT",
-    "t": 1798168165.2850943
-   },
-   {
-    "dauer": 1913.4379682540894,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "73yB6RNjcSTsRkkgGvmN6hxMKHbSVrT266fmn7vPpump",
-    "name": "DacityCoin",
-    "sol": 0.16800212899999986,
-    "spaet": false,
-    "symbol": "DCTY",
-    "t": 1798168259.9248767
-   },
-   {
-    "mint": "5g4PSS29mCK9yU1rr1cBVb5tbW2QHyy57be8y6Fipump",
-    "spaet": true,
-    "t": 1798168295.8329518
-   },
    {
     "dauer": 972.3022031784058,
     "ersteller_verkauft": true,
@@ -1395,6 +1367,17 @@
     "spaet": false,
     "symbol": "PUMPKINSKU",
     "t": 1798171623.522221
+   },
+   {
+    "dauer": 97.47703385353088,
+    "ersteller_verkauft": false,
+    "kaeufer": 72,
+    "mint": "FXpHf4Yu1TGuS8BRC6w6v8BAgHxKxyNgMrDKpiX1pump",
+    "name": "zpad",
+    "sol": 85.00535919299998,
+    "spaet": false,
+    "symbol": "ZPAD",
+    "t": 1798171933.8378842
    }
   ],
   "uebersicht": 1798171032.6678662
