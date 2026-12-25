@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8769,
+ "laeufe": 8770,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,22 +1211,6 @@
    1798194635.2082665
   ],
   "stunde": [
-   {
-    "mint": "En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump",
-    "spaet": true,
-    "t": 1798191105.1911647
-   },
-   {
-    "dauer": 74.68065595626831,
-    "ersteller_verkauft": true,
-    "kaeufer": 210,
-    "mint": "4YnvXPEVPYXj9MRB1my5e9uf4TAwPRWn9Qnkwskkpump",
-    "name": "HELP CATS",
-    "sol": 85.02725583700001,
-    "spaet": false,
-    "symbol": "CATS",
-    "t": 1798191148.606841
-   },
    {
     "dauer": 343.2479853630066,
     "ersteller_verkauft": true,
@@ -1405,6 +1389,17 @@
     "spaet": false,
     "symbol": "HELP",
     "t": 1798194506.1689217
+   },
+   {
+    "dauer": 175.65373992919922,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "9hmXkKoKumrVqwEnnL6AZz4FukeWRTdugbsfrQgWpump",
+    "name": "Botmeg",
+    "sol": 0.09862818599999948,
+    "spaet": false,
+    "symbol": "BotMeg",
+    "t": 1798194717.772926
    }
   ],
   "uebersicht": 1798193382.8041573
