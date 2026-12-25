@@ -1202,60 +1202,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8644,
+ "laeufe": 8645,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798156077.0267415,
    1798156376.7019005,
    1798157335.635918,
    1798159432.896582
   ],
   "stunde": [
-   {
-    "dauer": 319.1630449295044,
-    "ersteller_verkauft": true,
-    "kaeufer": 584,
-    "mint": "9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump",
-    "name": "Plan B",
-    "sol": 79.8381239009998,
-    "spaet": false,
-    "symbol": "B",
-    "t": 1798155931.2046385
-   },
-   {
-    "dauer": 102.3924150466919,
-    "ersteller_verkauft": true,
-    "kaeufer": 594,
-    "mint": "AghzhtktVWo2vj9ieKMnEUTF9Wx1SrCVreW2hVu5pump",
-    "name": "Slave Inu",
-    "sol": 85.00535978999996,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798155938.5630357
-   },
-   {
-    "dauer": 272.5652937889099,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "8cD74xtrtCFpQTLZMspKCF952KTYmtoXqcGnt2KEpump",
-    "name": "CHInGA MINGA",
-    "sol": 2.6329592419999996,
-    "spaet": false,
-    "symbol": "CM",
-    "t": 1798156124.892883
-   },
-   {
-    "dauer": 80.26489567756653,
-    "ersteller_verkauft": false,
-    "kaeufer": 404,
-    "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
-    "name": "Project bob",
-    "sol": 85.00535988299988,
-    "spaet": false,
-    "symbol": "bob",
-    "t": 1798156179.9924326
-   },
    {
     "dauer": 284.0959918498993,
     "ersteller_verkauft": true,
@@ -1423,6 +1378,22 @@
     "spaet": false,
     "symbol": "wobbles",
     "t": 1798159421.065057
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
+    "name": "Santa Kekius Maximus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SANTAKEK",
+    "t": 1798159608.5778074
+   },
+   {
+    "mint": "HJzsjkLQSBVPjN5MHDaagnTdncmBT6bADLD1qsTtpump",
+    "spaet": true,
+    "t": 1798159753.1775768
    }
   ],
   "uebersicht": 1798159432.896582
