@@ -1203,96 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8894,
+ "laeufe": 8895,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798226169.0755677,
    1798226768.7777808,
    1798227068.957262
   ],
   "stunde": [
-   {
-    "dauer": 0.0010845661163330078,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump",
-    "name": "JellyCat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JELLYC",
-    "t": 1798225946.5500064
-   },
-   {
-    "dauer": 530.3580827713013,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "2ECb5xg38QxDLY9i4pety5xYuYj3Qt35d5XgdUHnpump",
-    "name": "SANTASOL",
-    "sol": -0.17847720200000008,
-    "spaet": false,
-    "symbol": "$SNTA",
-    "t": 1798226027.7080758
-   },
-   {
-    "dauer": 366.68402218818665,
-    "ersteller_verkauft": true,
-    "kaeufer": 361,
-    "mint": "6rUYDG7SWTdmo1y32y1wda5crGaPjacfSHxGbL8ypump",
-    "name": "Christmas",
-    "sol": 34.37023082000003,
-    "spaet": false,
-    "symbol": "CHRISTMAS",
-    "t": 1798226085.2354536
-   },
-   {
-    "mint": "9z4zqsWBd6v7xhhczd1749TUbnMzt3WkqVoR1neLB1fK",
-    "spaet": true,
-    "t": 1798226099.2592714
-   },
-   {
-    "dauer": 577.7796189785004,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "9vDnajYJFzAfWBEFSY2kGt1JQ6HJ4jQrHyRNLez3a8Sr",
-    "name": "WOBPO",
-    "sol": 0.7349026749999985,
-    "spaet": false,
-    "symbol": "WOBPO",
-    "t": 1798226103.8764358
-   },
-   {
-    "dauer": 25.3197762966156,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "AVitDrK4TGVp93VhFF6MzM1CJh2mmSE6p5rKpbxppump",
-    "name": "DOGE PAID",
-    "sol": 1.2460942090000007,
-    "spaet": false,
-    "symbol": "DOGE PAID",
-    "t": 1798226127.5592058
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798226202.7209392
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798226204.7300062
-   },
-   {
-    "dauer": 28.930957078933716,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "F8MPUU1an9DAEhF4CJ2W6BXPaCU8TwNpz5iixPSR9VKC",
-    "name": "cheems",
-    "sol": 0.9540145369999999,
-    "spaet": false,
-    "symbol": "CHEEMS",
-    "t": 1798226215.5090258
-   },
    {
     "mint": "54j9GQfhXsLvcTAnanNso98dErwWxYYNxMuNWdrPpump",
     "spaet": true,
@@ -1603,6 +1521,44 @@
     "mint": "4DJKbKLJJa6AWyPRLtUNUqqYRgQqjgvh3PZrWb7Xpump",
     "spaet": true,
     "t": 1798229269.2060523
+   },
+   {
+    "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX",
+    "spaet": true,
+    "t": 1798229578.585581
+   },
+   {
+    "dauer": 143.96746134757996,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "3jU7zUE8nwjQDqCBVeyMFzqB4B5z4jAntVXpJAt4pump",
+    "name": "Jelly Card",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JELLYCARD",
+    "t": 1798229593.5999877
+   },
+   {
+    "dauer": 2.4281132221221924,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "62NztCVvbToU1ABqfUaFGf5gjedEJjeKWCYbGRgeJT3m",
+    "name": "ztc",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ztc",
+    "t": 1798229698.95357
+   },
+   {
+    "dauer": 3.5901482105255127,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E7bchMposRSaB7ckEc16g5XXea1CKx2MaKa7vyutQAhZ",
+    "name": "Shadow",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SHADOW",
+    "t": 1798229712.3819175
    }
   ],
   "uebersicht": 1798228328.8723836
