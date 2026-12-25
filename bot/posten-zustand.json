@@ -1203,38 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8751,
+ "laeufe": 8752,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.9840352535247803,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "DKRubZzbRNqLHvPnuDBQpbxwc7BVph6KfTXqCcHRpump",
-    "name": "XMASCHAD",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CHADMAS",
-    "t": 1798186324.9230359
-   },
-   {
-    "dauer": 76.40267205238342,
-    "ersteller_verkauft": false,
-    "kaeufer": 83,
-    "mint": "4fA4cDv2zFvXSJGcxQhtsj6xGGVR4n28ZpvNjvszpump",
-    "name": "Pilly",
-    "sol": 85.005359209,
-    "spaet": false,
-    "symbol": "Pilly",
-    "t": 1798186395.3316092
-   },
-   {
-    "mint": "BxTNvuHrx2UUhtfL7aSm5zFJa76TCHSCnPwNme6Rpump",
-    "spaet": true,
-    "t": 1798186399.6930826
-   },
    {
     "dauer": 42.39210367202759,
     "ersteller_verkauft": true,
@@ -1439,6 +1412,17 @@
     "spaet": false,
     "symbol": "Keeper",
     "t": 1798189472.2834444
+   },
+   {
+    "dauer": 324.11498641967773,
+    "ersteller_verkauft": true,
+    "kaeufer": 60,
+    "mint": "DNBb1xYqrMDSJhjESKXdfiLjsprKZkSRaqSNBVpScu2L",
+    "name": "Claude | Official",
+    "sol": 85.00535918099999,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798189833.119237
    }
   ],
   "uebersicht": 1798189740.2923548
