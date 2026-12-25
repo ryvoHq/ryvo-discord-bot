@@ -1203,42 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8789,
+ "laeufe": 8790,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798197087.6869607,
    1798198287.455631,
-   1798198887.0293627
+   1798198887.0293627,
+   1798200436.8684032
   ],
   "stunde": [
-   {
-    "mint": "2ccmLtb59ppM9wfp9WVw85ffGeN6JE4Q8xxtVB45pump",
-    "spaet": true,
-    "t": 1798196553.414656
-   },
-   {
-    "dauer": 110.30927538871765,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "F2fJLE1QCx9yKh1bfSprhQYTLsEnYPxrbReGAMMRpump",
-    "name": "HANS",
-    "sol": 1.0346961490000004,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1798196626.5254834
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GtsQeXVbUkZ1m5prhuUr642YvVtmwTLFFMWZdo6ypump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798196690.095674
-   },
    {
     "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump",
     "spaet": true,
@@ -1378,6 +1352,22 @@
     "mint": "FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5",
     "spaet": true,
     "t": 1798199724.592308
+   },
+   {
+    "dauer": 257.7639584541321,
+    "ersteller_verkauft": true,
+    "kaeufer": 309,
+    "mint": "79aL4AUbvM11CQiiwQVChZu4ZMitw1zZ8ndVe1NNpump",
+    "name": "ZECFUN",
+    "sol": 87.195632128,
+    "spaet": false,
+    "symbol": "ZECFUN",
+    "t": 1798200218.8163574
+   },
+   {
+    "mint": "FkAXu1AscnR8SGaKfErWgiET3nzS1fSxJ53Hxg2Bpump",
+    "spaet": true,
+    "t": 1798200341.7243652
    }
   ],
   "uebersicht": 1798197387.7427034
