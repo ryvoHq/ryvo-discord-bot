@@ -1203,25 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8927,
+ "laeufe": 8928,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798237499.4277887,
-   1798238699.2694626
+   1798238699.2694626,
+   1798238999.5906818
   ],
   "stunde": [
-   {
-    "dauer": 237.6216745376587,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "EBLJjSScRhbDT7SarKbPNcfUJnAYu56UdrhSmcsLpump",
-    "name": "PILL Community",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PILL",
-    "t": 1798235243.407499
-   },
    {
     "dauer": 181.176420211792,
     "ersteller_verkauft": true,
@@ -1537,6 +1527,49 @@
     "spaet": false,
     "symbol": "Donke",
     "t": 1798238624.3553293
+   },
+   {
+    "dauer": 27.768628358840942,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "3enU4TMM3xQudtwRfgEq7BtY5sjC65GS5C8rKrdipump",
+    "name": "Singapore Goat Coin",
+    "sol": 37.652199591,
+    "spaet": false,
+    "symbol": "SGC",
+    "t": 1798238726.1472862
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798238741.7904332
+   },
+   {
+    "dauer": 96.95549750328064,
+    "ersteller_verkauft": true,
+    "kaeufer": 396,
+    "mint": "GP8q3xjZFkuraKEFzP5e8r4B99m86dxR3qRuoCj7pump",
+    "name": "The Rizzler",
+    "sol": 86.80181639999992,
+    "spaet": false,
+    "symbol": "Rizzler",
+    "t": 1798238822.623218
+   },
+   {
+    "dauer": 252.12094569206238,
+    "ersteller_verkauft": true,
+    "kaeufer": 496,
+    "mint": "2Zg49z8reitaCkwFgd5ZF7S7o9LytWVKD1dsFBgWpump",
+    "name": "t3os",
+    "sol": 75.01893637399968,
+    "spaet": false,
+    "symbol": "t3os",
+    "t": 1798238919.0769303
+   },
+   {
+    "mint": "5qShHdjecgSy8gnqMkmLb4og6M8UsAt8qJ18GLQBpump",
+    "spaet": true,
+    "t": 1798238947.2174025
    }
   ],
   "uebersicht": 1798235645.4443915
