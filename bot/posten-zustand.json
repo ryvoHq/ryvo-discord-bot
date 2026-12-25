@@ -1203,29 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8774,
+ "laeufe": 8775,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798194635.2082665
   ],
   "stunde": [
-   {
-    "dauer": 98.01836633682251,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "Fb7xN52KC6dofdP33Hgcoat3zdDcnAEjnfx5HVkWpump",
-    "name": "Vaska",
-    "sol": 0.8680232120000001,
-    "spaet": false,
-    "symbol": "Boy",
-    "t": 1798192552.2545369
-   },
-   {
-    "mint": "yxTohjnYqPqpLh52sxkAGcBQfWx9XUKsFdJ2bT64pF2",
-    "spaet": true,
-    "t": 1798192571.241903
-   },
    {
     "dauer": 36.38639807701111,
     "ersteller_verkauft": true,
@@ -1345,6 +1329,28 @@
     "spaet": false,
     "symbol": "Claude AI",
     "t": 1798195776.3303723
+   },
+   {
+    "dauer": 186.97076797485352,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "GttRxhvmsfA5iWxx5grVBxthBDyPUDJWrcvNvw1Xpump",
+    "name": "GIB NIEMALS AUF",
+    "sol": 0.0710825550000001,
+    "spaet": false,
+    "symbol": "GNA",
+    "t": 1798196178.5124812
+   },
+   {
+    "dauer": 32.386998414993286,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "6uwgLdBk3Dv1JsVjn7mLMXbuaDZ2wy1kCiN8BwTZpump",
+    "name": "captain",
+    "sol": 0.31303126300000117,
+    "spaet": false,
+    "symbol": "captain",
+    "t": 1798196216.290236
    }
   ],
   "uebersicht": 1798193382.8041573
