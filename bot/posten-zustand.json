@@ -1203,44 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8737,
+ "laeufe": 8738,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 613.8975257873535,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "58fPgWU4pyDmBXXTc2ywREo6hfgdTe7pCmFHmz2jpump",
-    "name": "webepumpin",
-    "sol": 0.050812612000000805,
-    "spaet": false,
-    "symbol": "PMP",
-    "t": 1798182195.9711537
-   },
-   {
-    "dauer": 90.41733980178833,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "8Kzb9bnfXek9hbTpbPtDENzNvStqZCu3frztVkoxpump",
-    "name": "Chaotic Rocket",
-    "sol": 2.603389008999999,
-    "spaet": false,
-    "symbol": "CHAROC",
-    "t": 1798182241.3216383
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "5JV9bkxNCSaDfVjGNNpAUmRuJuPyC9oBtr5cmK6Rpump",
-    "name": "Digital Super Inu",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "DSI",
-    "t": 1798182370.874655
-   },
    {
     "mint": "66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump",
     "spaet": true,
@@ -1425,9 +1392,20 @@
     "spaet": false,
     "symbol": "LKG",
     "t": 1798185682.5271466
+   },
+   {
+    "dauer": 481.9641215801239,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "DVpED11kWtKL8H1Z7EWdV6xQCrwUVVoVkwZFvS5Fpump",
+    "name": "Porsche",
+    "sol": 0.5990393900000014,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1798185892.8957884
    }
   ],
-  "uebersicht": 1798182431.2091064
+  "uebersicht": 1798186094.1981807
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
