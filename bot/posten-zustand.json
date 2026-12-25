@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8729,
+ "laeufe": 8730,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
-    "name": "Ultron",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ULTRON",
-    "t": 1798179910.0600443
-   },
    {
     "dauer": 2036.7745449543,
     "ersteller_verkauft": true,
@@ -1382,6 +1371,17 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1798183164.605013
+   },
+   {
+    "dauer": 172.27726912498474,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "HH1Fzw2qAAJJEu4NeKj8UYSD2EDd8DnFYu5pD586wm7a",
+    "name": "Zeppelin CHAIREX",
+    "sol": -0.3100845630000003,
+    "spaet": false,
+    "symbol": "ZEPP94",
+    "t": 1798183535.7616842
    }
   ],
   "uebersicht": 1798182431.2091064
