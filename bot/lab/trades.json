@@ -478,5 +478,20 @@
   "hoch": 70.597,
   "tief": 65.268,
   "nachricht": "1585087353293119608"
+ },
+ {
+  "id": "2026-12-25-xyz:SP500",
+  "coin": "xyz:SP500",
+  "name": "S&P 500",
+  "seite": "long",
+  "eroeffnet": "2026-12-25T00:14:05.239930+00:00",
+  "einstieg": 7419.8,
+  "stop": 7265.439285714286,
+  "ziel": 7728.521428571428,
+  "grund": "Daily close 7,419.8 above the prior 20-day high 7,401.0 and above the 50-day average 7,287.3.",
+  "status": "offen",
+  "hoch": 7419.8,
+  "tief": 7419.8,
+  "nachricht": "1585812848192258141"
  }
 ]
