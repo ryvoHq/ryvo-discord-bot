@@ -1203,32 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8878,
+ "laeufe": 8879,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798225268.9598382
+  ],
   "stunde": [
-   {
-    "dauer": 186.94243621826172,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "2cRmufLZEkdbyigjcRK6kF4d2LUF7KN5nh6mrqe9eA8a",
-    "name": "flokin",
-    "sol": 0.048308534000000285,
-    "spaet": false,
-    "symbol": "flokin",
-    "t": 1798221388.4650924
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798221458.8112724
-   },
-   {
-    "mint": "DMfNiGRojzCfHjpwwEHggnsJTui1UTisQWhbtbgtpump",
-    "spaet": true,
-    "t": 1798221495.2642667
-   },
    {
     "dauer": 228.72053956985474,
     "ersteller_verkauft": false,
@@ -1544,6 +1525,49 @@
     "mint": "D2hCDsapSpr8LqctVqHkH7Qvd9NX4bFX6W7NmgNRikBg",
     "spaet": true,
     "t": 1798224962.7357583
+   },
+   {
+    "dauer": 272.6770615577698,
+    "ersteller_verkauft": true,
+    "kaeufer": 398,
+    "mint": "4zkDUr2zuUEv2Bo3p7esfQTfoN6VmkiE3wDNYxtepump",
+    "name": "Christmas cracker",
+    "sol": 84.36109436299994,
+    "spaet": false,
+    "symbol": "cracker",
+    "t": 1798225130.5435274
+   },
+   {
+    "dauer": 149.88767313957214,
+    "ersteller_verkauft": true,
+    "kaeufer": 382,
+    "mint": "HXz3raA6CZPom9SdjKMo4jQcHXvuGNaxvdy8e5vocipg",
+    "name": "SixM",
+    "sol": 84.02204757299998,
+    "spaet": false,
+    "symbol": "SixM",
+    "t": 1798225136.9262707
+   },
+   {
+    "mint": "C6nxgH6mj79HyNHNhEZDG6cvumjFRd5Novj5xjCypump",
+    "spaet": true,
+    "t": 1798225214.1516078
+   },
+   {
+    "dauer": 61.14011883735657,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "8LPQRnnFmTLoTtt9TTG2Duo5BGXSzDgA33eBnDfVpump",
+    "name": "sf elitism",
+    "sol": 84.72727344799996,
+    "spaet": false,
+    "symbol": "SfElitism",
+    "t": 1798225244.0208342
+   },
+   {
+    "mint": "FDTUtu3Xq2xqmyrqsYGp8Fp7R2uorQsXHormdxuHpump",
+    "spaet": true,
+    "t": 1798225247.8840716
    }
   ],
   "uebersicht": 1798223701.024397
