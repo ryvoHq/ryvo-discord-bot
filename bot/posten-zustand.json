@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8920,
+ "laeufe": 8921,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,37 +1212,6 @@
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Akwyu11zaybTMiqkHjEP9NyCHoCoBoERyASBZhJnpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798233007.782485
-   },
-   {
-    "mint": "C8XF5FYtpweiYjjKabvJQZRr8G3V2jE7TzfHGjuTpump",
-    "spaet": true,
-    "t": 1798233039.2324233
-   },
-   {
-    "mint": "7vzs8yJBL5LpikxMam5fXpJoqoQ2YZxeGeLdTdQApump",
-    "spaet": true,
-    "t": 1798233061.7726514
-   },
-   {
-    "mint": "4Ss6kKh7gV92yZEzzu5jWJqj7Fo28NPb2rYhf6Tppump",
-    "spaet": true,
-    "t": 1798233094.0031168
-   },
-   {
-    "mint": "DJi1ogLDoeM118BmajsAUkQYXg528GhsFELTJyj9pump",
-    "spaet": true,
-    "t": 1798233272.8910959
-   },
    {
     "dauer": 91.81065249443054,
     "ersteller_verkauft": true,
@@ -1596,6 +1565,22 @@
     "spaet": false,
     "symbol": "degen",
     "t": 1798236241.8592002
+   },
+   {
+    "dauer": 88.78202152252197,
+    "ersteller_verkauft": true,
+    "kaeufer": 264,
+    "mint": "A2C9HhLcoMg5NiWyU4knpwsaxLkZBBLvNitcHp6Zpump",
+    "name": "Santa ELON",
+    "sol": 84.88703856799991,
+    "spaet": false,
+    "symbol": "Santalon",
+    "t": 1798236673.386846
+   },
+   {
+    "mint": "AvhJ9Z62kwoYN5kXJxZ4kgkprVoGE4nzXDr9DL1Cpump",
+    "spaet": true,
+    "t": 1798236896.138444
    }
   ],
   "uebersicht": 1798235645.4443915
