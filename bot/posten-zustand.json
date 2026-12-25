@@ -1203,25 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8783,
+ "laeufe": 8784,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798197087.6869607,
-   1798198287.455631
+   1798198287.455631,
+   1798198887.0293627
   ],
   "stunde": [
-   {
-    "dauer": 300.83649230003357,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "Ak24hAW7tvDE2BubGR5NJBc57N4HLA5U4wac7A7Lpump",
-    "name": "TICKON",
-    "sol": 0.42211166,
-    "spaet": false,
-    "symbol": "TickOn",
-    "t": 1798195200.9783301
-   },
    {
     "dauer": 65.32751965522766,
     "ersteller_verkauft": true,
@@ -1405,6 +1395,17 @@
     "spaet": false,
     "symbol": "ZRSHMNTC",
     "t": 1798198432.3081036
+   },
+   {
+    "dauer": 1705.5397012233734,
+    "ersteller_verkauft": true,
+    "kaeufer": 742,
+    "mint": "FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme",
+    "name": "Meme Accounts",
+    "sol": 90.47198803199963,
+    "spaet": false,
+    "symbol": "MEMES",
+    "t": 1798198840.7909963
    }
   ],
   "uebersicht": 1798197387.7427034
