@@ -1203,22 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8746,
+ "laeufe": 8747,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 23.68488073348999,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "GA7eosDr3BR73JxjqZGJGM9SNbXtWKWmFK5u9iDnDRs2",
-    "name": "sensor marry",
-    "sol": 0.7506400290000003,
-    "spaet": false,
-    "symbol": "sm",
-    "t": 1798184826.6548133
-   },
    {
     "dauer": 189.84565043449402,
     "ersteller_verkauft": true,
@@ -1446,6 +1435,33 @@
     "mint": "HgtqVhw3WATFRjvjF5DsascbHt4J4CAaum9ZKmrVpump",
     "spaet": true,
     "t": 1798188012.9769757
+   },
+   {
+    "mint": "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump",
+    "spaet": true,
+    "t": 1798188308.7625415
+   },
+   {
+    "dauer": 107.17897129058838,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "KkPA2wX1mU6z3FSoL8TN8A9Gdz6jpzUEfu5GYjPpump",
+    "name": "im Headchace 01",
+    "sol": 0.322281335,
+    "spaet": false,
+    "symbol": "$WIZ",
+    "t": 1798188388.768576
+   },
+   {
+    "dauer": 738.7544400691986,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "k2s1TDSr7mmTQTQJ9pwRcKkUHRv9rPFTKTheCyVpump",
+    "name": "goku coin",
+    "sol": 2.3929299990000024,
+    "spaet": false,
+    "symbol": "sol",
+    "t": 1798188527.5052133
    }
   ],
   "uebersicht": 1798186094.1981807
