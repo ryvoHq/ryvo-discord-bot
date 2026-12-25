@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8653,
+ "laeufe": 8654,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,17 +1213,6 @@
    1798161287.9002452
   ],
   "stunde": [
-   {
-    "dauer": 106.15118765830994,
-    "ersteller_verkauft": true,
-    "kaeufer": 586,
-    "mint": "3D9Cu33GwkXcZ8DBFUiv6dfFEn653TtSzutTyhUfpump",
-    "name": "Singing Cat",
-    "sol": 84.0315900219999,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1798158682.7062776
-   },
    {
     "mint": "4i3YcSjwMwBeeJA7ezzWuU4S4TZbXWzpMvPbJyvZpump",
     "spaet": true,
@@ -1437,6 +1426,17 @@
     "spaet": false,
     "symbol": "COINCHAIN",
     "t": 1798162068.8686717
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AMUFktD9utng7iskMyG3AN2o2Lgb812i4QH9tbFjpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798162359.5731332
    }
   ],
   "uebersicht": 1798159432.896582
