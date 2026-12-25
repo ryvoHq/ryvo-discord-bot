@@ -1202,7 +1202,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8639,
+ "laeufe": 8640,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,28 +1211,6 @@
    1798157335.635918
   ],
   "stunde": [
-   {
-    "dauer": 61.86158037185669,
-    "ersteller_verkauft": true,
-    "kaeufer": 306,
-    "mint": "2Hmq2LYCRajkG6LzoTcpEqZfGUAZwMZ6FG25PvpGpump",
-    "name": "Champ",
-    "sol": 85.00535953299999,
-    "spaet": false,
-    "symbol": "CHAMP",
-    "t": 1798154852.2695155
-   },
-   {
-    "dauer": 86.19991779327393,
-    "ersteller_verkauft": true,
-    "kaeufer": 163,
-    "mint": "CXJjtRfGSXaZgwxrLfFTsM4MeHBusDAZAu18wm68pump",
-    "name": "𝕏mas",
-    "sol": 85.00535937999997,
-    "spaet": false,
-    "symbol": "𝕏MAS",
-    "t": 1798154917.101686
-   },
    {
     "dauer": 6.341934204101562e-05,
     "ersteller_verkauft": false,
@@ -1466,6 +1444,33 @@
     "spaet": false,
     "symbol": "SANTAPEPE",
     "t": 1798158049.0100706
+   },
+   {
+    "mint": "FbiBb2nAYzrNeNduDZ7gD21MLRxB1TwaoxpGbonApump",
+    "spaet": true,
+    "t": 1798158308.9642556
+   },
+   {
+    "dauer": 110.45802211761475,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "23pnwfNG4BGnWRheRw6DiNqVND8FcmSjki1yEuQvPAwK",
+    "name": "Proton Cat",
+    "sol": -0.39397213200000064,
+    "spaet": false,
+    "symbol": "Protoncat",
+    "t": 1798158475.6099715
+   },
+   {
+    "dauer": 135.16048336029053,
+    "ersteller_verkauft": true,
+    "kaeufer": 268,
+    "mint": "Bzb4KvzcQ6uLdPNxy1e6FnvodJWwgUd867H3MkYHpump",
+    "name": "Catholicism",
+    "sol": 83.74438821900003,
+    "spaet": false,
+    "symbol": "Catholicism",
+    "t": 1798158503.9603887
    }
   ],
   "uebersicht": 1798155776.970586
