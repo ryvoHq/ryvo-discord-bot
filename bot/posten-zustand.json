@@ -1203,36 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8909,
+ "laeufe": 8910,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798230128.6116831,
    1798232299.941816,
    1798233545.3895917
   ],
   "stunde": [
-   {
-    "mint": "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump",
-    "spaet": true,
-    "t": 1798229995.729578
-   },
-   {
-    "dauer": 141.7510392665863,
-    "ersteller_verkauft": true,
-    "kaeufer": 319,
-    "mint": "8rmrdNFwpw5TH4aYYAkdndkKVq123PVAQgbNBvFFpump",
-    "name": "Doughecoin",
-    "sol": 83.3335979469999,
-    "spaet": false,
-    "symbol": "Doughe",
-    "t": 1798229996.3437934
-   },
-   {
-    "mint": "GJsqKcKEDz2XDnHoR1zttfXy7GfeoeYcubQhB3A1pump",
-    "spaet": true,
-    "t": 1798230026.8248422
-   },
    {
     "mint": "BFCU4tPq3tGGXLYpkUmNi1q5tSSEHWqiCvgSskkzpump",
     "spaet": true,
@@ -1675,6 +1653,33 @@
     "spaet": false,
     "symbol": "FUN",
     "t": 1798233496.899303
+   },
+   {
+    "dauer": 100.08450078964233,
+    "ersteller_verkauft": true,
+    "kaeufer": 399,
+    "mint": "8bKTCDkQvP4HmJ33KkXpWBKzCSRxPkhNXKCSCVuvpump",
+    "name": "Scramble",
+    "sol": 79.14147318899992,
+    "spaet": false,
+    "symbol": "Scramble",
+    "t": 1798233683.102016
+   },
+   {
+    "mint": "5GoJpWxWj1igydHnf9BciQNfi7wsadBRh39yjmvH9EiA",
+    "spaet": true,
+    "t": 1798233755.729023
+   },
+   {
+    "dauer": 122.9704704284668,
+    "ersteller_verkauft": true,
+    "kaeufer": 520,
+    "mint": "DcCAsVoCRYhnbJqUMnDVLkY8nXoeTctzZeLnTHxvpump",
+    "name": "Scramble",
+    "sol": 87.4100644199997,
+    "spaet": false,
+    "symbol": "Scramble",
+    "t": 1798233797.4999926
    }
   ],
   "uebersicht": 1798232000.7639334
