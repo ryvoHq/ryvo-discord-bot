@@ -1203,56 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8903,
+ "laeufe": 8904,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798230128.6116831
+   1798230128.6116831,
+   1798232299.941816
   ],
   "stunde": [
-   {
-    "dauer": 332.1702425479889,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "6mY6J99jYHcZJ5BuXEijD39XYL2TyE2jF8MJ6vU5pump",
-    "name": "The Amazon Monkey",
-    "sol": 0.20941951600000006,
-    "spaet": false,
-    "symbol": "ELIZABETH",
-    "t": 1798228411.5688715
-   },
-   {
-    "mint": "DYcM2sZkyxSrcoU9VmxBevamK1d9yA4GxoeBXRwupump",
-    "spaet": true,
-    "t": 1798228472.4935427
-   },
-   {
-    "dauer": 443.4273681640625,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8Yej6iCnQd42ESGEdaoHyhbWZQE4rQTWkRVD9Wmppump",
-    "name": "human social",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HUMANSOCIAL",
-    "t": 1798228503.3502736
-   },
-   {
-    "dauer": 488.04409289360046,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "2kQX8cLenQCzDHjvkgd7m6ByTXVkLHvRtVNuH6eDpump",
-    "name": "THE ICEMAN",
-    "sol": 0.7907440070000004,
-    "spaet": false,
-    "symbol": "C4L3B3AR5",
-    "t": 1798228629.703774
-   },
-   {
-    "mint": "EwcF4KUe2KRTZHCPN3Su2LH89fUBUsMW6ZEWKGkypump",
-    "spaet": true,
-    "t": 1798228641.632742
-   },
    {
     "mint": "BiQCzMSmYTVpRTo5qbMsEr21S3MZqgLQsnuLvrwHpump",
     "spaet": true,
@@ -1599,6 +1557,55 @@
     "spaet": false,
     "symbol": "grapeees",
     "t": 1798231977.592896
+   },
+   {
+    "dauer": 75.57694172859192,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "CuRT2La9SRMP5rvxP3UVNPdf9rFzCdxPiP1TEXsapump",
+    "name": "BRAINROT COIN",
+    "sol": -0.7980166870000003,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1798232004.697558
+   },
+   {
+    "dauer": 296.2432436943054,
+    "ersteller_verkauft": false,
+    "kaeufer": 365,
+    "mint": "DsBD46pyLLgwPmuGSVUsruTLgKKdhmH8Ht2Vjgiopump",
+    "name": "Perpay",
+    "sol": 79.36828662800012,
+    "spaet": false,
+    "symbol": "PERPAY",
+    "t": 1798232106.9793973
+   },
+   {
+    "dauer": 96.83794069290161,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "3xHKHDgiSpjzRAzEZhe8MgAbVfZxpDCAJsHpx3L9pump",
+    "name": "Dog Think",
+    "sol": 2.7195044149999985,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1798232156.7747414
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798232237.7070827
+   },
+   {
+    "dauer": 0.0008175373077392578,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump",
+    "name": "Skynet Cat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SKYNETCAT",
+    "t": 1798232277.9424992
    }
   ],
   "uebersicht": 1798232000.7639334
