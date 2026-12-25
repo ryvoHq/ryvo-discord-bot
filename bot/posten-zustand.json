@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8673,
+ "laeufe": 8674,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798167686.9829376
   ],
   "stunde": [
-   {
-    "dauer": 62.30580973625183,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8CV3xaiDvkUMfx2wYaJFgWC7duRfFS8cqQ8aF4ZiGVvR",
-    "name": "Fluffy Swordfish",
-    "sol": 0.6485079149999998,
-    "spaet": false,
-    "symbol": "SWORDFISH",
-    "t": 1798164169.0963008
-   },
    {
     "dauer": 1596.822382926941,
     "ersteller_verkauft": false,
@@ -1361,6 +1350,50 @@
     "mint": "49yWH1dWqnZh3xNuVW4cEjLu6GLA73TZ4vE3mhBjpump",
     "spaet": true,
     "t": 1798167674.0054924
+   },
+   {
+    "dauer": 162.66833662986755,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "5Qx1yYYyutd8FovVSJtCBt8dnrXBKghVUZXy9iZcZRpt",
+    "name": "Grunvy Giant",
+    "sol": 0.14274705100000099,
+    "spaet": false,
+    "symbol": "GRNV",
+    "t": 1798167796.9348211
+   },
+   {
+    "dauer": 114.03987050056458,
+    "ersteller_verkauft": false,
+    "kaeufer": 75,
+    "mint": "HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump",
+    "name": "BOLLIEN",
+    "sol": 77.82401186899997,
+    "spaet": false,
+    "symbol": "BOLLIEN",
+    "t": 1798167817.4612007
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump",
+    "name": "67MAS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "67MAS",
+    "t": 1798167900.9025733
+   },
+   {
+    "dauer": 35.284204959869385,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "GYR8L6DjxUTV1pTKU3kM2UnE3CWzmT5Ws1uYHWSSpP2U",
+    "name": "Super Wizard",
+    "sol": 0.5836508160000009,
+    "spaet": false,
+    "symbol": "WIZARD",
+    "t": 1798167943.6755135
    }
   ],
   "uebersicht": 1798167386.79563
