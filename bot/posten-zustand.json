@@ -1203,80 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8861,
+ "laeufe": 8862,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798216951.410845,
    1798219724.4840336,
    1798219724.4840336,
-   1798220024.6382916
+   1798220024.6382916,
+   1798220624.567264
   ],
   "stunde": [
-   {
-    "dauer": 87.8389401435852,
-    "ersteller_verkauft": true,
-    "kaeufer": 280,
-    "mint": "CyJHGhMFimkccDX4eiBgxtcrJn1Dj7B91qnMt3cQpump",
-    "name": "POCO",
-    "sol": 85.00535970100003,
-    "spaet": false,
-    "symbol": "POCO",
-    "t": 1798216739.6908426
-   },
-   {
-    "dauer": 117.1775872707367,
-    "ersteller_verkauft": true,
-    "kaeufer": 630,
-    "mint": "3SY91yguQbscCYztFYxBK5DKsjq5iYtiV7mtoFyxpump",
-    "name": "banditt",
-    "sol": 84.5577046009999,
-    "spaet": false,
-    "symbol": "banditt",
-    "t": 1798216758.812924
-   },
-   {
-    "dauer": 373.26139760017395,
-    "ersteller_verkauft": true,
-    "kaeufer": 558,
-    "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-    "name": "tapp",
-    "sol": 85.70412236399991,
-    "spaet": false,
-    "symbol": "TAPP",
-    "t": 1798216767.3072042
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798216777.3222136
-   },
-   {
-    "dauer": 67.55419945716858,
-    "ersteller_verkauft": true,
-    "kaeufer": 56,
-    "mint": "FYSZAyJfmcrbhxn4FxcAJ3UccLaoULPqNyJ46bkkpump",
-    "name": "if",
-    "sol": 86.661904718,
-    "spaet": false,
-    "symbol": "if",
-    "t": 1798216800.8151495
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798216819.1876426
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798216911.048048
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798216911.0489352
-   },
    {
     "dauer": 264.14051628112793,
     "ersteller_verkauft": true,
@@ -1677,6 +1613,66 @@
     "spaet": false,
     "symbol": "OFFICIAL™",
     "t": 1798220306.9299562
+   },
+   {
+    "dauer": 21.341389894485474,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "DeR4miY8HmcXcoZPmXv2zm7Nx97Xhvw1vhmkcoB8pump",
+    "name": "SHIBA’S CHRISTMAS",
+    "sol": 85.005359109,
+    "spaet": false,
+    "symbol": "SHIBMAS",
+    "t": 1798220376.0238183
+   },
+   {
+    "dauer": 265.75263357162476,
+    "ersteller_verkauft": false,
+    "kaeufer": 445,
+    "mint": "4FUeKs9Nv8HnPHqfcJKgsjGwjAeNTQ8zBU5tXzTbpump",
+    "name": "SLIPS",
+    "sol": 79.69972658999993,
+    "spaet": false,
+    "symbol": "SLIPS",
+    "t": 1798220419.5853133
+   },
+   {
+    "dauer": 47.845913887023926,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "4GdeDZRBSzwSYF5VfAmWzhdH4KzPr51CRQhBUmippump",
+    "name": "ULTRAPAID",
+    "sol": 0.10803775299999963,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1798220458.8667796
+   },
+   {
+    "dauer": 203.23768711090088,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "EACRCEhWbh3rYitpzMa2YfNK7BgTHqTZkD8VB7mnpump",
+    "name": "SANTA COIN ",
+    "sol": 0.22077216999999943,
+    "spaet": false,
+    "symbol": "SANTA",
+    "t": 1798220475.1387696
+   },
+   {
+    "dauer": 111.18797564506531,
+    "ersteller_verkauft": true,
+    "kaeufer": 580,
+    "mint": "ADjfBHxKk6B1pzXk7C8Z2rfJ4rRf9aAsjYrpKZWUpump",
+    "name": "Merry Mememas",
+    "sol": 85.00536030700002,
+    "spaet": false,
+    "symbol": "MEMEMAS",
+    "t": 1798220527.1702538
+   },
+   {
+    "mint": "B8qrvpGZBHFg8hYACRiKywiMy73Qu6oY9xWgeTKqBYAt",
+    "spaet": true,
+    "t": 1798220597.2395961
    }
   ],
   "uebersicht": 1798220024.6382916
