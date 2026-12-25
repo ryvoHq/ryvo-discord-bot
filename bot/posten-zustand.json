@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8882,
+ "laeufe": 8883,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,72 +1211,6 @@
    1798226169.0755677
   ],
   "stunde": [
-   {
-    "dauer": 1031.5591628551483,
-    "ersteller_verkauft": false,
-    "kaeufer": 554,
-    "mint": "BDsRoDNvjS2pCump26xbsdp7gwGeHCBJw54RZ5avpump",
-    "name": "SendJelly",
-    "sol": 83.76494017499986,
-    "spaet": false,
-    "symbol": "SJELLY",
-    "t": 1798222600.2869735
-   },
-   {
-    "dauer": 112.40204977989197,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "BQJx9JEbrcFWv7qkwncZGUTkv7S4P21wiTJ3TySCtPsT",
-    "name": "WallxGib",
-    "sol": 0.10790922300000139,
-    "spaet": false,
-    "symbol": "WA22",
-    "t": 1798222628.0190737
-   },
-   {
-    "dauer": 3.1784658432006836,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "QvZR9ya4nmdmMqrc2vWSbbNoQqNYXH671DoVjHWpump",
-    "name": "MERRY PUMPMAS",
-    "sol": 85.005359068,
-    "spaet": false,
-    "symbol": "PUMPMAS",
-    "t": 1798222654.5864172
-   },
-   {
-    "dauer": 62.56473112106323,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "CFMFbjqiCr4NXPN47MUG77keYGGqTWobpnjSA7VKpump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.28710842700000017,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1798222667.8319423
-   },
-   {
-    "dauer": 59.668312072753906,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump",
-    "name": "ケープペンギン",
-    "sol": 85.00535908799992,
-    "spaet": false,
-    "symbol": "Penguin",
-    "t": 1798222745.0224173
-   },
-   {
-    "dauer": 96.53215742111206,
-    "ersteller_verkauft": true,
-    "kaeufer": 635,
-    "mint": "FUxi7FXmY3dPLT6z3JtcCuPWb2USiwv43e2HovX9pump",
-    "name": "mas",
-    "sol": 80.88683707299997,
-    "spaet": false,
-    "symbol": "MAS",
-    "t": 1798222773.6607018
-   },
    {
     "dauer": 127.67053890228271,
     "ersteller_verkauft": true,
@@ -1546,6 +1480,32 @@
     "spaet": false,
     "symbol": "DOGE PAID",
     "t": 1798226127.5592058
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798226202.7209392
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798226204.7300062
+   },
+   {
+    "dauer": 28.930957078933716,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "F8MPUU1an9DAEhF4CJ2W6BXPaCU8TwNpz5iixPSR9VKC",
+    "name": "cheems",
+    "sol": 0.9540145369999999,
+    "spaet": false,
+    "symbol": "CHEEMS",
+    "t": 1798226215.5090258
+   },
+   {
+    "mint": "54j9GQfhXsLvcTAnanNso98dErwWxYYNxMuNWdrPpump",
+    "spaet": true,
+    "t": 1798226451.1492536
    }
   ],
   "uebersicht": 1798223701.024397
