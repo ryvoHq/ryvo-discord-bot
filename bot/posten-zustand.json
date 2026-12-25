@@ -1203,41 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8858,
+ "laeufe": 8859,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798216051.555475,
    1798216351.8315563,
-   1798216951.410845
+   1798216951.410845,
+   1798219724.4840336,
+   1798219724.4840336
   ],
   "stunde": [
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798215837.6166713
-   },
-   {
-    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
-    "spaet": true,
-    "t": 1798215838.2559702
-   },
-   {
-    "mint": "CKGJCALjJrtQGxXmVgF24w4PUVnVQFptNd4bfGqHpump",
-    "spaet": true,
-    "t": 1798215858.52455
-   },
-   {
-    "dauer": 637.9698078632355,
-    "ersteller_verkauft": false,
-    "kaeufer": 867,
-    "mint": "2uVX6ZdfciGSKoR7XsRtLq2jaRnR6qk4YPdVdwxfpump",
-    "name": "Larry The Bird",
-    "sol": 85.46865595599976,
-    "spaet": false,
-    "symbol": "Larry",
-    "t": 1798215884.5424676
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1565,6 +1540,88 @@
     "spaet": false,
     "symbol": "WHATX",
     "t": 1798219386.7912762
+   },
+   {
+    "dauer": 221.90722799301147,
+    "ersteller_verkauft": true,
+    "kaeufer": 269,
+    "mint": "49vAz9DgqiSC16adxWWyr1rZXFhY8RKkazKn4c4npump",
+    "name": "The Tesla Story",
+    "sol": 84.99712251999992,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1798219431.3772676
+   },
+   {
+    "dauer": 135.6884310245514,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2fV3ms2atEXcwEm3JPY4FuX8q91nkZecP75iF8ZHFTmn",
+    "name": "MadamePimzr",
+    "sol": 0.0667280819999996,
+    "spaet": false,
+    "symbol": "MADA",
+    "t": 1798219447.1536307
+   },
+   {
+    "dauer": 168.94325518608093,
+    "ersteller_verkauft": true,
+    "kaeufer": 502,
+    "mint": "1x4b973GnqvwgThUuLAGXzSKBnxdzd2Z6L3y1sGpump",
+    "name": "Bankcoin",
+    "sol": 84.89441627400005,
+    "spaet": false,
+    "symbol": "BANK",
+    "t": 1798219531.9071565
+   },
+   {
+    "dauer": 155.0388548374176,
+    "ersteller_verkauft": true,
+    "kaeufer": 297,
+    "mint": "84D8pFadbY8GpTN7nCrqbLXfkxrDbTGxbYDfE8Eppump",
+    "name": "Be Like Robin",
+    "sol": 85.00536009599999,
+    "spaet": false,
+    "symbol": "ROBIN",
+    "t": 1798219532.288677
+   },
+   {
+    "dauer": 400.64911341667175,
+    "ersteller_verkauft": true,
+    "kaeufer": 104,
+    "mint": "DV8LiN224pxPn3LAGebZVaFm2cUFZXwf3oyiQuiWpump",
+    "name": "Merry Christmas ",
+    "sol": 85.00535922599995,
+    "spaet": false,
+    "symbol": "MERRYXMAS",
+    "t": 1798219552.7306328
+   },
+   {
+    "dauer": 494.4659502506256,
+    "ersteller_verkauft": false,
+    "kaeufer": 711,
+    "mint": "HCaDqfuQcyBYri3PJs8DNeFURnK9hFPDitqpBiu2pump",
+    "name": "Bankless Coin",
+    "sol": 85.36043255299944,
+    "spaet": false,
+    "symbol": "BANKLESS",
+    "t": 1798219590.6685894
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798219655.858745
+   },
+   {
+    "dauer": 952.0935261249542,
+    "ersteller_verkauft": true,
+    "kaeufer": 469,
+    "mint": "bABacwVAsBv7c8quGXZ7dRkFXcaymDUkARCTK3Ypump",
+    "name": "All Roads Lead To Rome",
+    "sol": 82.577712065,
+    "spaet": false,
+    "symbol": "Rome",
+    "t": 1798219701.4017417
    }
   ],
   "uebersicht": 1798216351.8315563
