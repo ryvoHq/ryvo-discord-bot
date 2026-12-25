@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8820,
+ "laeufe": 8821,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,50 +1212,6 @@
    1798207746.0359166
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8V8A4SVUVvbsC4svEMoMaGS6hNN6KWzBzLsZB4icpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798205114.3255994
-   },
-   {
-    "dauer": 224.24173736572266,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "G9d47j4n6dnqFp5aSdrgbnNGGtDhr4M6E2CBBPfKpump",
-    "name": "maygoat",
-    "sol": 0.5473674629999998,
-    "spaet": false,
-    "symbol": "maygoat",
-    "t": 1798205190.1785786
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8txw5hdxu25PHVQanSLPdYksmyEzQcWDehAJYygjpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798205330.90783
-   },
-   {
-    "dauer": 35.29677963256836,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "G4zDuYpEwWDAivhR6PQsAZotQbPZyrG3kSvZAxoSpump",
-    "name": "SexySanta",
-    "sol": 0.2817877989999999,
-    "spaet": false,
-    "symbol": "SexyS",
-    "t": 1798205385.6129553
-   },
    {
     "dauer": 75.93856978416443,
     "ersteller_verkauft": false,
@@ -1401,6 +1357,27 @@
     "mint": "GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump",
     "spaet": true,
     "t": 1798208364.1134648
+   },
+   {
+    "mint": "DQv7dJWoq6xZ9txDhC3YUEx5Kn19eTfYgs8W1PoSpump",
+    "spaet": true,
+    "t": 1798208862.9181054
+   },
+   {
+    "dauer": 83.35203218460083,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "EoLDJV8gz4c3SYjMhrqsqTPbt7PjqAs7yQ5GKwUQCmTh",
+    "name": "napper",
+    "sol": 0.7810003130000003,
+    "spaet": false,
+    "symbol": "NAP",
+    "t": 1798208883.485713
+   },
+   {
+    "mint": "9QZTumHNfCbn2bBrCLEEUGraJa3oAizMqkc3U6Hbpump",
+    "spaet": true,
+    "t": 1798208883.485832
    }
   ],
   "uebersicht": 1798208346.3801622
