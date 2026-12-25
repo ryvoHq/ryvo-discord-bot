@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8865,
+ "laeufe": 8866,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,33 +1213,6 @@
    1798220624.567264
   ],
   "stunde": [
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798217783.7049193
-   },
-   {
-    "dauer": 86.68562602996826,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "D6N5gQbLoUNxgTyDurPGcjxTnH7e5sx53PkLBwKopump",
-    "name": "HEROKERO",
-    "sol": 1.8930297439999983,
-    "spaet": false,
-    "symbol": "HEROKERO",
-    "t": 1798217816.469015
-   },
-   {
-    "dauer": 1454.1419250965118,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "2CbPKH3Zk4sZVwp821gjfzRj9ena5BAREpDsDxEppump",
-    "name": "Gucci Rick",
-    "sol": 0.7081848030000001,
-    "spaet": false,
-    "symbol": "RICK",
-    "t": 1798217831.8128905
-   },
    {
     "mint": "7Uh8x7s4KUjGkpNk2bLvaUvpRqn1NggK91Yy4YuTpump",
     "spaet": true,
@@ -1711,6 +1684,38 @@
     "spaet": false,
     "symbol": "up",
     "t": 1798221202.8526466
+   },
+   {
+    "dauer": 24.226024866104126,
+    "ersteller_verkauft": true,
+    "kaeufer": 143,
+    "mint": "6Wq4wzn1tSYw7HYL85L8CCb4wZiijhuEoUpyhaVYpump",
+    "name": "Penguin",
+    "sol": 85.00535931700003,
+    "spaet": false,
+    "symbol": "Penguin",
+    "t": 1798221335.639848
+   },
+   {
+    "dauer": 186.94243621826172,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2cRmufLZEkdbyigjcRK6kF4d2LUF7KN5nh6mrqe9eA8a",
+    "name": "flokin",
+    "sol": 0.048308534000000285,
+    "spaet": false,
+    "symbol": "flokin",
+    "t": 1798221388.4650924
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798221458.8112724
+   },
+   {
+    "mint": "DMfNiGRojzCfHjpwwEHggnsJTui1UTisQWhbtbgtpump",
+    "spaet": true,
+    "t": 1798221495.2642667
    }
   ],
   "uebersicht": 1798220024.6382916
