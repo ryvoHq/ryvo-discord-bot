@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8893,
+ "laeufe": 8894,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,11 +1212,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "mint": "QWoM2LqmCJC4kQZRDMfqEcRBP7owY1miWLECAxfpump",
-    "spaet": true,
-    "t": 1798225794.7931063
-   },
    {
     "dauer": 0.0010845661163330078,
     "ersteller_verkauft": false,
@@ -1592,6 +1587,22 @@
     "spaet": false,
     "symbol": "madcoin",
     "t": 1798229178.2705069
+   },
+   {
+    "dauer": 577.1349289417267,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "H6dESrtgLpQD9JtMkaD1aGz8LNbg8C1EsxK1Logmpump",
+    "name": "Happy Holiday",
+    "sol": 0.947798239000001,
+    "spaet": false,
+    "symbol": "HH",
+    "t": 1798229256.3285167
+   },
+   {
+    "mint": "4DJKbKLJJa6AWyPRLtUNUqqYRgQqjgvh3PZrWb7Xpump",
+    "spaet": true,
+    "t": 1798229269.2060523
    }
   ],
   "uebersicht": 1798228328.8723836
