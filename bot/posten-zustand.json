@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8864,
+ "laeufe": 8865,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798220624.567264
   ],
   "stunde": [
-   {
-    "mint": "DAQrEfa6A1cYx1BFKFoDXq6My6XCgxyNeonWa8pQpump",
-    "spaet": true,
-    "t": 1798217583.6751525
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1684,6 +1679,38 @@
     "spaet": false,
     "symbol": "eˣ",
     "t": 1798220876.0557497
+   },
+   {
+    "mint": "4xDzp8ytVianfctxJ9hUVQnpmvxkePGmHTe1PqAxpump",
+    "spaet": true,
+    "t": 1798221080.3183603
+   },
+   {
+    "mint": "7dW7pgtNGFLz7KqDLNBgxNSv6CjyFnnp6zCxY5npump",
+    "spaet": true,
+    "t": 1798221084.546705
+   },
+   {
+    "dauer": 87.06173419952393,
+    "ersteller_verkauft": true,
+    "kaeufer": 628,
+    "mint": "H9QX42S6rAKKAzvEGZyitMm9TST9cRmLPY9s7eThpump",
+    "name": "PenguinCoin",
+    "sol": 85.00536017199995,
+    "spaet": false,
+    "symbol": "PenguinCoin",
+    "t": 1798221113.9773762
+   },
+   {
+    "dauer": 199.37075638771057,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Eg8SJky5F23KC4SRFQ9CWasEw6mqE93LPrTpNCrBpump",
+    "name": "ultra positive",
+    "sol": 0.19865730200000015,
+    "spaet": false,
+    "symbol": "up",
+    "t": 1798221202.8526466
    }
   ],
   "uebersicht": 1798220024.6382916
