@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8672,
+ "laeufe": 8673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798164033.5169835
+   1798167686.9829376
   ],
   "stunde": [
-   {
-    "dauer": 361.7436535358429,
-    "ersteller_verkauft": false,
-    "kaeufer": 509,
-    "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
-    "name": "apeandcall",
-    "sol": 72.29212316499985,
-    "spaet": false,
-    "symbol": "call",
-    "t": 1798163996.1230366
-   },
    {
     "dauer": 62.30580973625183,
     "ersteller_verkauft": true,
@@ -1356,6 +1345,22 @@
     "spaet": false,
     "symbol": "BOLLIEN",
     "t": 1798167156.2541373
+   },
+   {
+    "dauer": 1919.3900396823883,
+    "ersteller_verkauft": false,
+    "kaeufer": 551,
+    "mint": "DAGRKCP3JJLuBhaTxP1R5TWwJUoYYbo2MiFxS2v1pump",
+    "name": "NeeDohCoin",
+    "sol": 81.14747772899999,
+    "spaet": false,
+    "symbol": "NeeDoh",
+    "t": 1798167507.9437978
+   },
+   {
+    "mint": "49yWH1dWqnZh3xNuVW4cEjLu6GLA73TZ4vE3mhBjpump",
+    "spaet": true,
+    "t": 1798167674.0054924
    }
   ],
   "uebersicht": 1798167386.79563
