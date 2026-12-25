@@ -1203,36 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8883,
+ "laeufe": 8884,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798225268.9598382,
-   1798226169.0755677
+   1798226169.0755677,
+   1798226768.7777808
   ],
   "stunde": [
-   {
-    "dauer": 127.67053890228271,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "5PSEWR8v9PK7NhFbtU8QuA8Pw9E15iJaaAw8F6bNpump",
-    "name": "AURACOIN",
-    "sol": 15.915978552000018,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1798222876.8645449
-   },
-   {
-    "dauer": 110.23174452781677,
-    "ersteller_verkauft": true,
-    "kaeufer": 398,
-    "mint": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
-    "name": "Greatest Of All Tech",
-    "sol": 85.00536024700007,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798223031.5468197
-   },
    {
     "dauer": 389.1955976486206,
     "ersteller_verkauft": false,
@@ -1506,6 +1485,33 @@
     "mint": "54j9GQfhXsLvcTAnanNso98dErwWxYYNxMuNWdrPpump",
     "spaet": true,
     "t": 1798226451.1492536
+   },
+   {
+    "dauer": 1340.8025896549225,
+    "ersteller_verkauft": false,
+    "kaeufer": 674,
+    "mint": "67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump",
+    "name": "Zqash",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZQASH",
+    "t": 1798226601.4341588
+   },
+   {
+    "mint": "Huqjo5wmzsS89Q2j3sudfYgLDpPXbRgzpVQtdqAxpump",
+    "spaet": true,
+    "t": 1798226696.0224526
+   },
+   {
+    "dauer": 71.13365840911865,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "5JDZvjRLUqjZPVijY5D1spYoAcTsZc5umVKbLsscpump",
+    "name": "Greatest Of All Tech",
+    "sol": 0.6681322879999999,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798226754.9875321
    }
   ],
   "uebersicht": 1798223701.024397
