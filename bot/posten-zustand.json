@@ -1203,48 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8794,
+ "laeufe": 8795,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798198287.455631,
    1798198887.0293627,
    1798200436.8684032,
    1798201636.33503
   ],
   "stunde": [
-   {
-    "dauer": 63.76020169258118,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "GWvK6FjexA3zwLwwQtTCqLF3wXZHrVBhthvpnR7T1LbR",
-    "name": "Dolphin",
-    "sol": 0.10764369199999999,
-    "spaet": false,
-    "symbol": "DOLPHIN",
-    "t": 1798198049.2375362
-   },
-   {
-    "mint": "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump",
-    "spaet": true,
-    "t": 1798198062.821013
-   },
-   {
-    "mint": "7646gicRV7rD2vgYbfzZaxD2QwWMiRu6hgBWfmX9pump",
-    "spaet": true,
-    "t": 1798198139.6949358
-   },
-   {
-    "dauer": 642.6696937084198,
-    "ersteller_verkauft": true,
-    "kaeufer": 379,
-    "mint": "CqDTZC6uMnwsRGcQ3bRCQAH2sdhdeuoPXy5Mha8Qpump",
-    "name": "Go Fund Meme",
-    "sol": 84.45217970899998,
-    "spaet": false,
-    "symbol": "GFM",
-    "t": 1798198277.5079243
-   },
    {
     "dauer": 205.78329753875732,
     "ersteller_verkauft": true,
@@ -1374,6 +1341,11 @@
     "spaet": false,
     "symbol": "HIVE",
     "t": 1798201496.5162597
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798201870.6713727
    }
   ],
   "uebersicht": 1798201036.9623446
