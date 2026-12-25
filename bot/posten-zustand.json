@@ -1203,26 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8884,
+ "laeufe": 8885,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798225268.9598382,
    1798226169.0755677,
-   1798226768.7777808
+   1798226768.7777808,
+   1798227068.957262
   ],
   "stunde": [
-   {
-    "dauer": 389.1955976486206,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "5LaTiCQMqiGxsXpk26t3rfMonJR39jcuPVzBbZ1Dpump",
-    "name": "The Toad Cat",
-    "sol": 0.8153069660000001,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1798223448.9640706
-   },
    {
     "dauer": 149.49456572532654,
     "ersteller_verkauft": true,
@@ -1512,6 +1502,54 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1798226754.9875321
+   },
+   {
+    "mint": "E9bHXf8B4vdY4gPFBoYPgSnTe9F2yZJdwTD4gcNcpump",
+    "spaet": true,
+    "t": 1798226786.828861
+   },
+   {
+    "dauer": 272.1770625114441,
+    "ersteller_verkauft": true,
+    "kaeufer": 534,
+    "mint": "7HrCrrXsm5eEGofqb4yuKyND3WHZqnVkz7G4cSojpump",
+    "name": "Chance",
+    "sol": 84.67356043600012,
+    "spaet": false,
+    "symbol": "Chance",
+    "t": 1798226821.7116382
+   },
+   {
+    "mint": "Dmiu7YgueXG9d8LnraNhGP2JP45MpLWMz2syEYFXY127",
+    "spaet": true,
+    "t": 1798226825.7463894
+   },
+   {
+    "mint": "8qGGcocUrWAWrNWZVJw3LYKpyVS7ghszzBAg7Pdxpump",
+    "spaet": true,
+    "t": 1798226854.644259
+   },
+   {
+    "dauer": 1527.910385131836,
+    "ersteller_verkauft": false,
+    "kaeufer": 810,
+    "mint": "AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump",
+    "name": "Starknet Terminal",
+    "sol": 89.62161502999972,
+    "spaet": false,
+    "symbol": "STARKT",
+    "t": 1798226964.7088006
+   },
+   {
+    "dauer": 1328.2451462745667,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "5oyoyNZHg5EfLpa7FzupQFztEFWWjems7U7S28zGpump",
+    "name": "404code",
+    "sol": 0.206101751,
+    "spaet": false,
+    "symbol": "404 code",
+    "t": 1798227050.8483536
    }
   ],
   "uebersicht": 1798223701.024397
