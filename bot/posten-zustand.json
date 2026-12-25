@@ -1197,48 +1197,18 @@
  ],
  "indizes_tag": "2026-12-25",
  "krypto_tag": "2026-12-25",
- "lab_log_tag": "2026-12-24",
+ "lab_log_tag": "2026-12-25",
  "lab_scan": "2026-12-25",
- "lab_tageslog": [
-  "Long S&P 500 00:14 UTC, open at 7,419.8"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8941,
+ "laeufe": 8942,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798238999.5906818,
    1798240873.1529183,
    1798241773.277451
   ],
   "stunde": [
-   {
-    "dauer": 96.95549750328064,
-    "ersteller_verkauft": true,
-    "kaeufer": 396,
-    "mint": "GP8q3xjZFkuraKEFzP5e8r4B99m86dxR3qRuoCj7pump",
-    "name": "The Rizzler",
-    "sol": 86.80181639999992,
-    "spaet": false,
-    "symbol": "Rizzler",
-    "t": 1798238822.623218
-   },
-   {
-    "dauer": 252.12094569206238,
-    "ersteller_verkauft": true,
-    "kaeufer": 496,
-    "mint": "2Zg49z8reitaCkwFgd5ZF7S7o9LytWVKD1dsFBgWpump",
-    "name": "t3os",
-    "sol": 75.01893637399968,
-    "spaet": false,
-    "symbol": "t3os",
-    "t": 1798238919.0769303
-   },
-   {
-    "mint": "5qShHdjecgSy8gnqMkmLb4og6M8UsAt8qJ18GLQBpump",
-    "spaet": true,
-    "t": 1798238947.2174025
-   },
    {
     "dauer": 96.63923454284668,
     "ersteller_verkauft": false,
@@ -1514,6 +1484,27 @@
     "mint": "3jChfnKo4JyyoJc98TW5j6DGP6RCzMi8PdVXQzcbpump",
     "spaet": true,
     "t": 1798242348.918489
+   },
+   {
+    "mint": "C6eCHKcquERgpNTkMBpvd9pNn1HcY2uDHS3tbCcbs9se",
+    "spaet": true,
+    "t": 1798242447.7984247
+   },
+   {
+    "mint": "DvjB2B7vSVqUL3biJN3wambwkTZ2wtcb1gFftJZGpump",
+    "spaet": true,
+    "t": 1798242600.5813255
+   },
+   {
+    "dauer": 61.69026780128479,
+    "ersteller_verkauft": true,
+    "kaeufer": 381,
+    "mint": "5UnSyrNRGQg7pPXTC3vEFDirRK63uozayLyPqbHzpump",
+    "name": "AGI",
+    "sol": 85.00535958000003,
+    "spaet": false,
+    "symbol": "AGI",
+    "t": 1798242611.7788253
    }
   ],
   "uebersicht": 1798239299.3543313
