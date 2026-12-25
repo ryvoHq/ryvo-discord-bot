@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8725,
+ "laeufe": 8726,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,22 +1211,6 @@
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "mint": "2YtURwVfiCW696NxCbY4S4oeMCtyrmLbnVmkLWdjpump",
-    "spaet": true,
-    "t": 1798178574.1148894
-   },
-   {
-    "dauer": 56.9109902381897,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "423yXi6qY9FWjL4G71cx64ZyuS9UxykTmy3dNQGyyss8",
-    "name": "Huxaan HOBGOBLIN Percent",
-    "sol": 0.22711999699999988,
-    "spaet": false,
-    "symbol": "HHP",
-    "t": 1798178753.9324467
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1382,9 +1366,42 @@
     "spaet": false,
     "symbol": "CHAROC",
     "t": 1798181918.7952673
+   },
+   {
+    "dauer": 613.8975257873535,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "58fPgWU4pyDmBXXTc2ywREo6hfgdTe7pCmFHmz2jpump",
+    "name": "webepumpin",
+    "sol": 0.050812612000000805,
+    "spaet": false,
+    "symbol": "PMP",
+    "t": 1798182195.9711537
+   },
+   {
+    "dauer": 90.41733980178833,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "8Kzb9bnfXek9hbTpbPtDENzNvStqZCu3frztVkoxpump",
+    "name": "Chaotic Rocket",
+    "sol": 2.603389008999999,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1798182241.3216383
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5JV9bkxNCSaDfVjGNNpAUmRuJuPyC9oBtr5cmK6Rpump",
+    "name": "Digital Super Inu",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "DSI",
+    "t": 1798182370.874655
    }
   ],
-  "uebersicht": 1798178778.1819367
+  "uebersicht": 1798182431.2091064
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
