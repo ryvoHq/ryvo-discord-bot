@@ -1203,11 +1203,12 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8674,
+ "laeufe": 8675,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798167686.9829376
+   1798167686.9829376,
+   1798168286.9015183
   ],
   "stunde": [
    {
@@ -1394,6 +1395,39 @@
     "spaet": false,
     "symbol": "WIZARD",
     "t": 1798167943.6755135
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4HiVyKXRwKSaHn1Lrb8icm9nMrSLRNjgjLARLq9tpump",
+    "name": "Apple",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "APPLE",
+    "t": 1798168086.1772022
+   },
+   {
+    "dauer": 1845.6216449737549,
+    "ersteller_verkauft": true,
+    "kaeufer": 737,
+    "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+    "name": "JellyTerminal",
+    "sol": 81.36368182899972,
+    "spaet": false,
+    "symbol": "JELLYT",
+    "t": 1798168165.2850943
+   },
+   {
+    "dauer": 1913.4379682540894,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "73yB6RNjcSTsRkkgGvmN6hxMKHbSVrT266fmn7vPpump",
+    "name": "DacityCoin",
+    "sol": 0.16800212899999986,
+    "spaet": false,
+    "symbol": "DCTY",
+    "t": 1798168259.9248767
    }
   ],
   "uebersicht": 1798167386.79563
