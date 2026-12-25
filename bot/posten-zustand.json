@@ -1203,35 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8692,
+ "laeufe": 8693,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump",
-    "name": "Santa Jesus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JESUS",
-    "t": 1798169511.5939069
-   },
-   {
-    "dauer": 16.780739784240723,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "8rwRtsFangcKCQPgwujBWc63i1YvAVXVu8KjrKbeL6K1",
-    "name": "Pepe's Christmas",
-    "sol": 84.12935909100001,
-    "spaet": false,
-    "symbol": "PEPEMAS",
-    "t": 1798169513.5724277
-   },
    {
     "dauer": 978.2804038524628,
     "ersteller_verkauft": false,
@@ -1350,6 +1328,16 @@
     "spaet": false,
     "symbol": "ROCKETHE",
     "t": 1798172766.9327934
+   },
+   {
+    "mint": "eHAgd6ciXQYXERV4wMbAFR5QbN3HSPWfv5CuisDpump",
+    "spaet": true,
+    "t": 1798172943.6067479
+   },
+   {
+    "mint": "Fk78JmSgCXtpgmBoLY7vPqZVr9PU1EhshEgLhikjpump",
+    "spaet": true,
+    "t": 1798173071.9514701
    }
   ],
   "uebersicht": 1798171032.6678662
