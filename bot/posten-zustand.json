@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8851,
+ "laeufe": 8852,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "mint": "AboDsez8LSwnmfJrESrL3aLzpVg7w3a4oFC5MzACpump",
-    "spaet": true,
-    "t": 1798213979.336753
-   },
    {
     "dauer": 139.56321716308594,
     "ersteller_verkauft": true,
@@ -1522,6 +1517,38 @@
     "spaet": false,
     "symbol": "GHOST",
     "t": 1798217348.185534
+   },
+   {
+    "mint": "DAQrEfa6A1cYx1BFKFoDXq6My6XCgxyNeonWa8pQpump",
+    "spaet": true,
+    "t": 1798217583.6751525
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798217783.7049193
+   },
+   {
+    "dauer": 86.68562602996826,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "D6N5gQbLoUNxgTyDurPGcjxTnH7e5sx53PkLBwKopump",
+    "name": "HEROKERO",
+    "sol": 1.8930297439999983,
+    "spaet": false,
+    "symbol": "HEROKERO",
+    "t": 1798217816.469015
+   },
+   {
+    "dauer": 1454.1419250965118,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "2CbPKH3Zk4sZVwp821gjfzRj9ena5BAREpDsDxEppump",
+    "name": "Gucci Rick",
+    "sol": 0.7081848030000001,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1798217831.8128905
    }
   ],
   "uebersicht": 1798216351.8315563
