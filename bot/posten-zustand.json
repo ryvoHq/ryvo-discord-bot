@@ -1202,48 +1202,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8642,
+ "laeufe": 8643,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798156077.0267415,
    1798156376.7019005,
-   1798157335.635918
+   1798157335.635918,
+   1798159432.896582
   ],
   "stunde": [
-   {
-    "dauer": 33.263325691223145,
-    "ersteller_verkauft": true,
-    "kaeufer": 1,
-    "mint": "GmQ2ecA5sT8rDucD5QKxeNwupd7qEpjJ21shX6f9pump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1798155622.2215307
-   },
-   {
-    "dauer": 2.3787779808044434,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5LTvudDTEYQWJWhNeZbE9dYH6aUNgFM626Jb6XtVpump",
-    "name": "EVERYONE BUY",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BUY",
-    "t": 1798155733.4122887
-   },
-   {
-    "dauer": 130.62656331062317,
-    "ersteller_verkauft": true,
-    "kaeufer": 187,
-    "mint": "6mMKUXbz1pZnsPT2iktQDZtQos9ayytCKyBRJy2Vpump",
-    "name": "MoonCoin",
-    "sol": 83.80014369499999,
-    "spaet": false,
-    "symbol": "MoonCoin",
-    "t": 1798155809.4354022
-   },
    {
     "dauer": 319.1630449295044,
     "ersteller_verkauft": true,
@@ -1428,9 +1396,36 @@
     "spaet": false,
     "symbol": "CAT",
     "t": 1798158682.7062776
+   },
+   {
+    "mint": "4i3YcSjwMwBeeJA7ezzWuU4S4TZbXWzpMvPbJyvZpump",
+    "spaet": true,
+    "t": 1798159223.5631423
+   },
+   {
+    "dauer": 180.32128643989563,
+    "ersteller_verkauft": true,
+    "kaeufer": 509,
+    "mint": "G7BWdYtUoWfEVXVHDCJm4SjXjyBgs9SiWiK8GLGGpump",
+    "name": "Racist",
+    "sol": 85.05474284000002,
+    "spaet": false,
+    "symbol": "Racist",
+    "t": 1798159369.340336
+   },
+   {
+    "dauer": 773.1583890914917,
+    "ersteller_verkauft": false,
+    "kaeufer": 390,
+    "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
+    "name": "Help Somebody",
+    "sol": 86.96544628099983,
+    "spaet": false,
+    "symbol": "wobbles",
+    "t": 1798159421.065057
    }
   ],
-  "uebersicht": 1798155776.970586
+  "uebersicht": 1798159432.896582
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
