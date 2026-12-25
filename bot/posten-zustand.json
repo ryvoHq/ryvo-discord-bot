@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8697,
+ "laeufe": 8698,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1349,9 +1349,30 @@
     "spaet": false,
     "symbol": "ZIPPER DOG",
     "t": 1798174071.111202
+   },
+   {
+    "dauer": 266.5829772949219,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "GE2StsYf9orajMhHGxc8z93g7nRim59j9oyZ4t5hpump",
+    "name": "white cat",
+    "sol": 1.1179183820000012,
+    "spaet": false,
+    "symbol": "WHITEcAT",
+    "t": 1798174467.9166534
+   },
+   {
+    "mint": "JAcDD718cQgyKdFRdJ4DRQ8F2iLgAAbuXhQWCzQrpump",
+    "spaet": true,
+    "t": 1798174488.6822803
+   },
+   {
+    "mint": "3Ez3sXdcS2VQ3n3bDKBxx3kMC2rWX8hiWSDPQAmMpump",
+    "spaet": true,
+    "t": 1798174489.6600385
    }
   ],
-  "uebersicht": 1798171032.6678662
+  "uebersicht": 1798174712.3541358
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
