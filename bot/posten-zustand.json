@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8778,
+ "laeufe": 8779,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,33 +1211,6 @@
    1798197087.6869607
   ],
   "stunde": [
-   {
-    "mint": "CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump",
-    "spaet": true,
-    "t": 1798193612.3931878
-   },
-   {
-    "dauer": 39.1887903213501,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "9JGCXjkYTh18agMsyFdkbFokvzPHuP6UmR3BAhznNxc",
-    "name": "frfrito",
-    "sol": 0.171857399,
-    "spaet": false,
-    "symbol": "frfrito",
-    "t": 1798193721.8321354
-   },
-   {
-    "dauer": 65.96254563331604,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "DeaX12vHfdMFjy7Jwzfy6oAqojWp8iPzsxb7KrEipump",
-    "name": "Christmas",
-    "sol": 0.706369716,
-    "spaet": false,
-    "symbol": "Christmas",
-    "t": 1798193775.2494855
-   },
    {
     "dauer": 22.17193913459778,
     "ersteller_verkauft": false,
@@ -1395,9 +1368,25 @@
     "spaet": false,
     "symbol": "JELLYBALL",
     "t": 1798197009.7246268
+   },
+   {
+    "dauer": 108.2316198348999,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "9gd7z79avjWnWWSXpLz1sEMQrvVvc6ZwawR1v9P3ykoS",
+    "name": "Claude | Official",
+    "sol": 85.03498880800001,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798197192.534528
+   },
+   {
+    "mint": "EWEzgW2NNy3f4g89BXeoG7XVtnieJLmrmx3xJhvbpump",
+    "spaet": true,
+    "t": 1798197198.9949086
    }
   ],
-  "uebersicht": 1798193382.8041573
+  "uebersicht": 1798197387.7427034
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
