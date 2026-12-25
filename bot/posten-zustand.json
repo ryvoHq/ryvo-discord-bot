@@ -1203,90 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8921,
+ "laeufe": 8922,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798233545.3895917,
    1798234445.6340344,
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "dauer": 91.81065249443054,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "J6LgGfD5Z7M738rxeqZ7WFUQJL15oDtUhQqCEfUP3XAK",
-    "name": "Ember Agent",
-    "sol": 0.17929774800000012,
-    "spaet": false,
-    "symbol": "EMBER",
-    "t": 1798233346.96193
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798233357.1777415
-   },
-   {
-    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
-    "spaet": true,
-    "t": 1798233359.7827184
-   },
-   {
-    "dauer": 69.83945417404175,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "6RbY8zZUpranCgSG3YkEJxV9oWHKFzkBEuPaxiLSpump",
-    "name": "tape",
-    "sol": 0.2543531350000005,
-    "spaet": false,
-    "symbol": "$tape",
-    "t": 1798233415.0721087
-   },
-   {
-    "mint": "EsA74QdnpAH2oREoSWiotWZZhBKa5mmaM7GnkMK28EvW",
-    "spaet": true,
-    "t": 1798233439.3863864
-   },
-   {
-    "mint": "FLKsDcmkK7StCxqYaBp6tkeTCvrFyyxYmn1SxTu5pump",
-    "spaet": true,
-    "t": 1798233445.7110002
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3yut5DFkgpSXbD88Q3twHd7ZgiwMH514XjHwVnf2pump",
-    "name": "Wib&Wob",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WIB&WOB",
-    "t": 1798233459.0284445
-   },
-   {
-    "dauer": 50.5525758266449,
-    "ersteller_verkauft": true,
-    "kaeufer": 310,
-    "mint": "E3yt2bFzRqtF7RZDxqBUFQSK8yztquvVGygf6yUZpump",
-    "name": "alien intelligence",
-    "sol": 85.00535946400008,
-    "spaet": false,
-    "symbol": "AI",
-    "t": 1798233494.611892
-   },
-   {
-    "dauer": 233.02916979789734,
-    "ersteller_verkauft": true,
-    "kaeufer": 620,
-    "mint": "7a2MHucBNSXvEt78uWiMadhKfVFo1RUGUeh4HoU1pump",
-    "name": "fun",
-    "sol": 75.92651837099959,
-    "spaet": false,
-    "symbol": "FUN",
-    "t": 1798233496.899303
-   },
    {
     "dauer": 100.08450078964233,
     "ersteller_verkauft": true,
@@ -1581,6 +1505,11 @@
     "mint": "AvhJ9Z62kwoYN5kXJxZ4kgkprVoGE4nzXDr9DL1Cpump",
     "spaet": true,
     "t": 1798236896.138444
+   },
+   {
+    "mint": "7WPn1AZgLWCsF5C93vs3PUV3d6tks8VVFnvZDBS4pump",
+    "spaet": true,
+    "t": 1798237174.6873982
    }
   ],
   "uebersicht": 1798235645.4443915
