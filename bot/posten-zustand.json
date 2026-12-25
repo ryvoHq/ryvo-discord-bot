@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8825,
+ "laeufe": 8826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798207746.0359166
   ],
   "stunde": [
-   {
-    "dauer": 315.13703632354736,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "EBCTxbv57gWhNaHVvAPNaSutndTQTiDhDsdwt7PRa7ar",
-    "name": "GiantStream",
-    "sol": -0.12276694500000028,
-    "spaet": false,
-    "symbol": "GIASTR",
-    "t": 1798206739.5411632
-   },
    {
     "mint": "ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump",
     "spaet": true,
@@ -1321,6 +1310,11 @@
     "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
     "spaet": true,
     "t": 1798209409.9736273
+   },
+   {
+    "mint": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
+    "spaet": true,
+    "t": 1798210237.3990686
    }
   ],
   "uebersicht": 1798208346.3801622
