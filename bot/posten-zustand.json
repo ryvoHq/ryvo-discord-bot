@@ -1203,29 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8704,
+ "laeufe": 8705,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798175998.0457866
   ],
   "stunde": [
-   {
-    "dauer": 68.59141087532043,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "B9VAMCHkcvPogRhdaf2Rd8hs7KRH48JuZD5xC62S5jjm",
-    "name": "Rocket Hedgehog",
-    "sol": 0.247042771,
-    "spaet": false,
-    "symbol": "ROCKETHE",
-    "t": 1798172766.9327934
-   },
-   {
-    "mint": "eHAgd6ciXQYXERV4wMbAFR5QbN3HSPWfv5CuisDpump",
-    "spaet": true,
-    "t": 1798172943.6067479
-   },
    {
     "mint": "Fk78JmSgCXtpgmBoLY7vPqZVr9PU1EhshEgLhikjpump",
     "spaet": true,
@@ -1358,6 +1342,17 @@
     "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
     "spaet": true,
     "t": 1798176136.1757681
+   },
+   {
+    "dauer": 113.67500615119934,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6cb78yfTnTSiCPwMC7xVM1BeyF6fRaCUz5wXEuQfpump",
+    "name": "captain",
+    "sol": 0.27182783600000027,
+    "spaet": false,
+    "symbol": "captain",
+    "t": 1798176484.520504
    }
   ],
   "uebersicht": 1798174712.3541358
