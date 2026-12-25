@@ -1203,24 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8881,
+ "laeufe": 8882,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798225268.9598382
+   1798225268.9598382,
+   1798226169.0755677
   ],
   "stunde": [
-   {
-    "dauer": 252.99355792999268,
-    "ersteller_verkauft": true,
-    "kaeufer": 591,
-    "mint": "7dhJ9baZSGR4ckHyn413goXb37uGRTiPVuvCteURpump",
-    "name": "Artificial Gooning Inu",
-    "sol": 85.00536014900017,
-    "spaet": false,
-    "symbol": "AGI",
-    "t": 1798222385.2141657
-   },
    {
     "dauer": 1031.5591628551483,
     "ersteller_verkauft": false,
@@ -1496,6 +1486,66 @@
     "mint": "QWoM2LqmCJC4kQZRDMfqEcRBP7owY1miWLECAxfpump",
     "spaet": true,
     "t": 1798225794.7931063
+   },
+   {
+    "dauer": 0.0010845661163330078,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump",
+    "name": "JellyCat",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JELLYC",
+    "t": 1798225946.5500064
+   },
+   {
+    "dauer": 530.3580827713013,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "2ECb5xg38QxDLY9i4pety5xYuYj3Qt35d5XgdUHnpump",
+    "name": "SANTASOL",
+    "sol": -0.17847720200000008,
+    "spaet": false,
+    "symbol": "$SNTA",
+    "t": 1798226027.7080758
+   },
+   {
+    "dauer": 366.68402218818665,
+    "ersteller_verkauft": true,
+    "kaeufer": 361,
+    "mint": "6rUYDG7SWTdmo1y32y1wda5crGaPjacfSHxGbL8ypump",
+    "name": "Christmas",
+    "sol": 34.37023082000003,
+    "spaet": false,
+    "symbol": "CHRISTMAS",
+    "t": 1798226085.2354536
+   },
+   {
+    "mint": "9z4zqsWBd6v7xhhczd1749TUbnMzt3WkqVoR1neLB1fK",
+    "spaet": true,
+    "t": 1798226099.2592714
+   },
+   {
+    "dauer": 577.7796189785004,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "9vDnajYJFzAfWBEFSY2kGt1JQ6HJ4jQrHyRNLez3a8Sr",
+    "name": "WOBPO",
+    "sol": 0.7349026749999985,
+    "spaet": false,
+    "symbol": "WOBPO",
+    "t": 1798226103.8764358
+   },
+   {
+    "dauer": 25.3197762966156,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "AVitDrK4TGVp93VhFF6MzM1CJh2mmSE6p5rKpbxppump",
+    "name": "DOGE PAID",
+    "sol": 1.2460942090000007,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1798226127.5592058
    }
   ],
   "uebersicht": 1798223701.024397
