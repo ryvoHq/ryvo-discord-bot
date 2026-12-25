@@ -1203,63 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8872,
+ "laeufe": 8873,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798220024.6382916,
    1798220624.567264
   ],
   "stunde": [
-   {
-    "dauer": 590.2498230934143,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "s6Xp4zbdbS6NaftbPZhwr1vZwmWszVuZAgnzLpVbbou",
-    "name": "Frog King",
-    "sol": 0.06365040699999942,
-    "spaet": false,
-    "symbol": "FROGKING",
-    "t": 1798219853.643932
-   },
-   {
-    "dauer": 231.39445781707764,
-    "ersteller_verkauft": true,
-    "kaeufer": 514,
-    "mint": "3Y5tT9D8FyRyTfDprkE5EgwjFYitpPunuAgpWZ3Zpump",
-    "name": "Mainnet",
-    "sol": 84.34553921199985,
-    "spaet": false,
-    "symbol": "MAINNET",
-    "t": 1798219932.0817044
-   },
-   {
-    "mint": "7XsbU7qVpB3CnWhYjxzZo2hijovLmEVJ86MCZ4bJYate",
-    "spaet": true,
-    "t": 1798219946.453651
-   },
-   {
-    "dauer": 701.4297115802765,
-    "ersteller_verkauft": true,
-    "kaeufer": 48,
-    "mint": "2Rso64qjeVAADWeGe2sghrs6i39yvU11jWmYiAT4pump",
-    "name": "Trump Xmas Gala",
-    "sol": 84.90585304099999,
-    "spaet": false,
-    "symbol": "Xmas Feast",
-    "t": 1798220004.8666608
-   },
-   {
-    "dauer": 45.87669253349304,
-    "ersteller_verkauft": true,
-    "kaeufer": 241,
-    "mint": "5Fc7eDHCyVwm6YoS53xNjcNkVyozXhhU9rFzX7xnpump",
-    "name": "Spike",
-    "sol": 85.00535946100001,
-    "spaet": false,
-    "symbol": "Spike",
-    "t": 1798220051.7005663
-   },
    {
     "dauer": 207.58811926841736,
     "ersteller_verkauft": true,
@@ -1641,9 +1591,75 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1798223031.5468197
+   },
+   {
+    "dauer": 389.1955976486206,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "5LaTiCQMqiGxsXpk26t3rfMonJR39jcuPVzBbZ1Dpump",
+    "name": "The Toad Cat",
+    "sol": 0.8153069660000001,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1798223448.9640706
+   },
+   {
+    "dauer": 149.49456572532654,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "3MXsfQmVykPRndJAn2KumHfNk1pySG8qbt3g5SaTpump",
+    "name": "Megan Fox",
+    "sol": 0.3618052520000012,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1798223485.1905198
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B7JwR44WBrUjjg3R22VqNGpab4k8yzFSdP2vh46ipump",
+    "name": "Jellyball",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "JELLYBALL",
+    "t": 1798223579.5209587
+   },
+   {
+    "dauer": 56.85659837722778,
+    "ersteller_verkauft": true,
+    "kaeufer": 374,
+    "mint": "4JfSL5y2xbtKS4uGhnhFcSPUkEDNPRvbPLbf9GRcpump",
+    "name": "niggalon",
+    "sol": 84.792349894,
+    "spaet": false,
+    "symbol": "niggalon",
+    "t": 1798223614.9862607
+   },
+   {
+    "dauer": 284.53277492523193,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "7u8udjnMULGJtpvwh1uGHm7X4aGotptmL3qrvPQcpump",
+    "name": "trench life",
+    "sol": 1.219756025999998,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1798223654.7258346
+   },
+   {
+    "dauer": 444.81150674819946,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "GjXevtwd1FwmwWGiRFDeooy2KnT17AevaNDBZoCgpump",
+    "name": "CardPokes ",
+    "sol": 0.09501533699999998,
+    "spaet": false,
+    "symbol": "ModeIQ",
+    "t": 1798223685.243097
    }
   ],
-  "uebersicht": 1798220024.6382916
+  "uebersicht": 1798223701.024397
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
