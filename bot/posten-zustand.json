@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8770,
+ "laeufe": 8771,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,39 +1211,6 @@
    1798194635.2082665
   ],
   "stunde": [
-   {
-    "dauer": 343.2479853630066,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "F8E5Bt2Kw8A48eUNzhPBcgkMghmimiguvB9f6ReHpump",
-    "name": "CHIP WAR",
-    "sol": -0.23834091300000107,
-    "spaet": false,
-    "symbol": "MATCH",
-    "t": 1798191373.5070446
-   },
-   {
-    "dauer": 42.08429265022278,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "Hx8R7sBnYJ5LR3UECfGZUenzRabYkRiPwBabT6j8BmGC",
-    "name": "Lamb",
-    "sol": 0.1852023870000002,
-    "spaet": false,
-    "symbol": "LAMB",
-    "t": 1798191511.5082755
-   },
-   {
-    "dauer": 48.07905030250549,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "8Ey51JBvWFuCagNaRWTFE8GqVMM84ymZbbTH7Asypump",
-    "name": "LAMBO LOADING",
-    "sol": 0.7246472559999999,
-    "spaet": false,
-    "symbol": "$LOADING",
-    "t": 1798191568.7022796
-   },
    {
     "dauer": 81.90359330177307,
     "ersteller_verkauft": false,
@@ -1400,6 +1367,17 @@
     "spaet": false,
     "symbol": "BotMeg",
     "t": 1798194717.772926
+   },
+   {
+    "dauer": 300.83649230003357,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Ak24hAW7tvDE2BubGR5NJBc57N4HLA5U4wac7A7Lpump",
+    "name": "TICKON",
+    "sol": 0.42211166,
+    "spaet": false,
+    "symbol": "TickOn",
+    "t": 1798195200.9783301
    }
   ],
   "uebersicht": 1798193382.8041573
