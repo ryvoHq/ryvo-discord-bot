@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8857,
+ "laeufe": 8858,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,22 +1212,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "dauer": 102.4173436164856,
-    "ersteller_verkauft": true,
-    "kaeufer": 650,
-    "mint": "AD8ggVgS6j5zU72Y5Hz1rCARnYxMPnG6oHvrjuNrpump",
-    "name": "Twitter",
-    "sol": 85.054743093,
-    "spaet": false,
-    "symbol": "Twitter",
-    "t": 1798215536.3487499
-   },
-   {
-    "mint": "B1o87szek6QuCdkioTweFaE1DR39v5AA9UzdJsgnpump",
-    "spaet": true,
-    "t": 1798215791.396956
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1543,6 +1527,44 @@
     "spaet": false,
     "symbol": "SANTA FORCE",
     "t": 1798218972.8123128
+   },
+   {
+    "mint": "29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump",
+    "spaet": true,
+    "t": 1798219195.4945037
+   },
+   {
+    "dauer": 0.01774454116821289,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "q426zwYDZKX3gDpCY1yGWZUM5a3yHgw1kUt15Rcpump",
+    "name": "You Lost Me at X",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "WHATX",
+    "t": 1798219224.1086435
+   },
+   {
+    "dauer": 31.100392818450928,
+    "ersteller_verkauft": false,
+    "kaeufer": 167,
+    "mint": "CKfbYSRC71BzzHEoVmthy8h7V1oeb3iWLyzJEGJ9qnqJ",
+    "name": "Pay Phone",
+    "sol": 70.19054460699985,
+    "spaet": false,
+    "symbol": "PAYPHONE",
+    "t": 1798219385.262332
+   },
+   {
+    "dauer": 91.94699358940125,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "8Ry8tZ7deYXCfib3DXUe4RmzAa7aTJwUhbv5jNKNpump",
+    "name": "You Lost Me at X",
+    "sol": 0.5400691179999997,
+    "spaet": false,
+    "symbol": "WHATX",
+    "t": 1798219386.7912762
    }
   ],
   "uebersicht": 1798216351.8315563
