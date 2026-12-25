@@ -1203,18 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8766,
+ "laeufe": 8767,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798192482.7246835
   ],
   "stunde": [
-   {
-    "mint": "GJvTzYv1SgW45NovTqgm3zQn2ryTxSEKmecDYwNdpump",
-    "spaet": true,
-    "t": 1798190266.0121088
-   },
    {
     "mint": "2Y8J3La6ri5UkZHTyRpKrNNAe6CnWV3zJ7LZJSpdpump",
     "spaet": true,
@@ -1409,6 +1404,39 @@
     "spaet": false,
     "symbol": "frfrito",
     "t": 1798193721.8321354
+   },
+   {
+    "dauer": 65.96254563331604,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "DeaX12vHfdMFjy7Jwzfy6oAqojWp8iPzsxb7KrEipump",
+    "name": "Christmas",
+    "sol": 0.706369716,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798193775.2494855
+   },
+   {
+    "dauer": 22.17193913459778,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "4YpYFSYsuHW9qNHpcMcFZsD9g4XxZpSVtP6s4mP6pump",
+    "name": "SexySanta",
+    "sol": 0.4399001600000002,
+    "spaet": false,
+    "symbol": "SexyS",
+    "t": 1798193850.5261846
+   },
+   {
+    "dauer": 214.52570271492004,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "EWzHB5XzdLuK3jbzpundMdRjp63ouY8QTYuB1ALFo7nK",
+    "name": "Cat Club",
+    "sol": 0.17085993299999994,
+    "spaet": false,
+    "symbol": "CATCLUB",
+    "t": 1798193851.2152393
    }
   ],
   "uebersicht": 1798193382.8041573
