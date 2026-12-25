@@ -1203,46 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8902,
+ "laeufe": 8903,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798230128.6116831
   ],
   "stunde": [
-   {
-    "dauer": 155.25623297691345,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ARGQoipJbjT1YV3oRcTpNemj61kpx7PyQreY27MTpump",
-    "name": "human social",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HUMANSOCIAL",
-    "t": 1798228225.6929982
-   },
-   {
-    "dauer": 8.058608531951904,
-    "ersteller_verkauft": false,
-    "kaeufer": 37,
-    "mint": "CVR7YorPireQ4iXh3YUXtgN4bdNqPXS5hojZpFxNpump",
-    "name": "The Christmas Runner",
-    "sol": 85.00535910799996,
-    "spaet": false,
-    "symbol": "Jack",
-    "t": 1798228253.736607
-   },
-   {
-    "dauer": 303.1731836795807,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B7pVLmgbSYJm1vHGEfCvRitvRVddfDLAYKCVMLK8pump",
-    "name": "human social",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HUMANSOCIAL",
-    "t": 1798228363.0881956
-   },
    {
     "dauer": 332.1702425479889,
     "ersteller_verkauft": true,
@@ -1594,9 +1561,47 @@
     "mint": "9CgTT1p4D7rsD7XXRdYJxKPyc2P6pvKqPgmZTLeSpump",
     "spaet": true,
     "t": 1798231623.671233
+   },
+   {
+    "mint": "CkVNjohCgAuSi1yiuL4pwJJhP5zhziez8gtQBjkdpump",
+    "spaet": true,
+    "t": 1798231750.9517875
+   },
+   {
+    "dauer": 49.566025733947754,
+    "ersteller_verkauft": true,
+    "kaeufer": 325,
+    "mint": "Hb3dLxrW13SoumRtHDB84KDSXrdP3PHdKMF5NZoXpump",
+    "name": "Looping from start",
+    "sol": 85.483714288,
+    "spaet": false,
+    "symbol": "LOOP",
+    "t": 1798231762.8322074
+   },
+   {
+    "dauer": 115.02816319465637,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "4UsUPf3wTJhPdAteYstE2ERqQ2a8YTFs1fXtfNgUpump",
+    "name": "BRAINROT COIN",
+    "sol": 5.854953297999998,
+    "spaet": false,
+    "symbol": "BRAINROT",
+    "t": 1798231840.593254
+   },
+   {
+    "dauer": 139.2492220401764,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "BDcwdWJszBkwmHLzEzzySBY86SqHNieMbdRD4Prdpump",
+    "name": "grapes on grapes",
+    "sol": 0.0028616570000001146,
+    "spaet": false,
+    "symbol": "grapeees",
+    "t": 1798231977.592896
    }
   ],
-  "uebersicht": 1798228328.8723836
+  "uebersicht": 1798232000.7639334
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
