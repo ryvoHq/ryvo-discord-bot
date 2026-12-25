@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8844,
+ "laeufe": 8845,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798214788.056293
   ],
   "stunde": [
-   {
-    "dauer": 33.09256434440613,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
-    "name": "Merry Pumpmas",
-    "sol": 85.00535910699995,
-    "spaet": false,
-    "symbol": "Pumpmas",
-    "t": 1798212150.5878525
-   },
    {
     "dauer": 55.538461446762085,
     "ersteller_verkauft": true,
@@ -1454,6 +1443,17 @@
     "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
     "spaet": true,
     "t": 1798215345.3256457
+   },
+   {
+    "dauer": 102.4173436164856,
+    "ersteller_verkauft": true,
+    "kaeufer": 650,
+    "mint": "AD8ggVgS6j5zU72Y5Hz1rCARnYxMPnG6oHvrjuNrpump",
+    "name": "Twitter",
+    "sol": 85.054743093,
+    "spaet": false,
+    "symbol": "Twitter",
+    "t": 1798215536.3487499
    }
   ],
   "uebersicht": 1798212688.3341486
