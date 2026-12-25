@@ -1200,58 +1200,15 @@
  "lab_scan": "2026-12-24",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8635,
+ "laeufe": 8636,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798156077.0267415,
-   1798156376.7019005
+   1798156376.7019005,
+   1798157335.635918
   ],
   "stunde": [
-   {
-    "dauer": 51.630791425704956,
-    "ersteller_verkauft": true,
-    "kaeufer": 33,
-    "mint": "5a5kNwwN7h3ta3usu64gvQwUpEXLStv8K8mDVYUwEH4n",
-    "name": "Snake",
-    "sol": 0.04210178500000028,
-    "spaet": false,
-    "symbol": "SNAKE",
-    "t": 1798153512.522234
-   },
-   {
-    "dauer": 16.964704275131226,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HEWnBFkEvSeuHZV55FcBKZfoGDVGZ9pjwVs34yqzpump",
-    "name": "TRUMP",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1798153528.4135537
-   },
-   {
-    "dauer": 126.21982860565186,
-    "ersteller_verkauft": true,
-    "kaeufer": 398,
-    "mint": "CNgfn1NHoXQqyMtVvAtxbAUUc6FN55oAujZqADJzpump",
-    "name": "DrownCoin",
-    "sol": 82.55178686399996,
-    "spaet": false,
-    "symbol": "Drown",
-    "t": 1798153636.794414
-   },
-   {
-    "dauer": 133.29151439666748,
-    "ersteller_verkauft": true,
-    "kaeufer": 40,
-    "mint": "Eimvbgi6Zu5SwMvSqUZwvMUWd1FvYsdU19scqotvAQRR",
-    "name": "Lumous Bro",
-    "sol": 0.7240409510000004,
-    "spaet": false,
-    "symbol": "Lumous bro",
-    "t": 1798153646.9314852
-   },
    {
     "dauer": 155.1001913547516,
     "ersteller_verkauft": true,
@@ -1517,6 +1474,39 @@
     "mint": "CycsMZ2mt3bsjyoicWsaEnCmDbLD7Ue838jxwHB8pump",
     "spaet": true,
     "t": 1798156961.221335
+   },
+   {
+    "dauer": 97.49967002868652,
+    "ersteller_verkauft": true,
+    "kaeufer": 165,
+    "mint": "HPdRoNoQXdT1wnGeffvtgfTayoiyKKfHH2RcVaLLpump",
+    "name": "Bloated Miller Butt Token",
+    "sol": 81.24668046800008,
+    "spaet": false,
+    "symbol": "BMBT",
+    "t": 1798157221.5899894
+   },
+   {
+    "dauer": 108.44437623023987,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "DPWdxAf3q76efgH7Q56B2yW9CaDeTeTp32iTEFRqpump",
+    "name": "CATECOIN",
+    "sol": 0.9078129629999999,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1798157309.6657546
+   },
+   {
+    "dauer": 510.3320994377136,
+    "ersteller_verkauft": true,
+    "kaeufer": 602,
+    "mint": "4BnpeiTbCMPbyoQj8QzEUqgCTVNPeCamcPpTK25hpump",
+    "name": "McEarly",
+    "sol": 94.62674008699993,
+    "spaet": false,
+    "symbol": "McEarly",
+    "t": 1798157330.860056
    }
   ],
   "uebersicht": 1798155776.970586
@@ -1548,16 +1538,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798138800000,
-   "zeit": 1798142690.407994
+   "t": 1798153200000,
+   "zeit": 1798157332.0438528
   },
   "fvg:ETH": {
    "t": 1798138800000,
    "zeit": 1798142690.407994
   },
   "fvg:SOL": {
-   "t": 1798138800000,
-   "zeit": 1798142690.407994
+   "t": 1798153200000,
+   "zeit": 1798157332.0438528
   },
   "fvg:xyz:GOLD": {
    "t": 1798048800000,
