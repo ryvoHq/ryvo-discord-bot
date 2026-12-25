@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8910,
+ "laeufe": 8911,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,38 +1211,6 @@
    1798233545.3895917
   ],
   "stunde": [
-   {
-    "mint": "BFCU4tPq3tGGXLYpkUmNi1q5tSSEHWqiCvgSskkzpump",
-    "spaet": true,
-    "t": 1798230260.6343467
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
-    "name": "Zecard",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZECARD",
-    "t": 1798230373.274178
-   },
-   {
-    "mint": "6SZAxstjr5rTntjX4hnVNu6QVAf2n4qWb3pALGxNpump",
-    "spaet": true,
-    "t": 1798230478.4997406
-   },
-   {
-    "dauer": 117.61436557769775,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "FNMu7c384beEKuukAjBQ2jAqcak2nRVHMHn5FswNpump",
-    "name": "nuke",
-    "sol": 0.6916663640000001,
-    "spaet": false,
-    "symbol": "$nuke",
-    "t": 1798230504.8642664
-   },
    {
     "dauer": 57.12027549743652,
     "ersteller_verkauft": true,
@@ -1680,6 +1648,11 @@
     "spaet": false,
     "symbol": "Scramble",
     "t": 1798233797.4999926
+   },
+   {
+    "mint": "HrHyyZrgdzdWZDPmjKdChru3tLvGczxAdfnt1vt4pump",
+    "spaet": true,
+    "t": 1798233990.517968
    }
   ],
   "uebersicht": 1798232000.7639334
