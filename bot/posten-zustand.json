@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8657,
+ "laeufe": 8658,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,22 +1212,6 @@
    1798161287.9002452
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-    "name": "Santa Kekius Maximus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SANTAKEK",
-    "t": 1798159608.5778074
-   },
-   {
-    "mint": "HJzsjkLQSBVPjN5MHDaagnTdncmBT6bADLD1qsTtpump",
-    "spaet": true,
-    "t": 1798159753.1775768
-   },
    {
     "mint": "GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump",
     "spaet": true,
@@ -1431,6 +1415,32 @@
     "spaet": false,
     "symbol": "JESUS",
     "t": 1798162997.7268164
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
+    "name": "XMAS COOLMOON",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "COOLMOON",
+    "t": 1798163155.4501982
+   },
+   {
+    "mint": "AdhPYEe7fcCgM1756XcxYQFGmR85A21NBRhfXT9Ypump",
+    "spaet": true,
+    "t": 1798163344.5280683
+   },
+   {
+    "mint": "Fg2HLrdebD72EGwuMYjjiHJncQSDqfVP5L1ZtiYnpump",
+    "spaet": true,
+    "t": 1798163404.8242433
+   },
+   {
+    "mint": "3f4p6HVFP715YAXNcQMPMJoEd1mrRvUft1LCX36Wpump",
+    "spaet": true,
+    "t": 1798163416.4506814
    }
   ],
   "uebersicht": 1798159432.896582
