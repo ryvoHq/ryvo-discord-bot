@@ -1203,29 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8827,
+ "laeufe": 8828,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798207746.0359166
   ],
   "stunde": [
-   {
-    "dauer": 67.29907965660095,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "Dj5VrpGuH3xdnm5WJJcSgYUvkqb5p1nXkzwkFbzzpump",
-    "name": "Dogemas",
-    "sol": 85.00535909199998,
-    "spaet": false,
-    "symbol": "DOGEMAS",
-    "t": 1798207277.593808
-   },
-   {
-    "mint": "snDEw4BVvwWqDg3hqcRL7KAfq7nR4PgHSuPMt9rpump",
-    "spaet": true,
-    "t": 1798207416.756389
-   },
    {
     "dauer": 357.7068569660187,
     "ersteller_verkauft": true,
@@ -1321,6 +1305,33 @@
     "spaet": false,
     "symbol": "FELA",
     "t": 1798210690.2472496
+   },
+   {
+    "mint": "77AraHV7XkTjSt11C6ZkY7vfB79AYrExCvFqGA52pump",
+    "spaet": true,
+    "t": 1798210844.473695
+   },
+   {
+    "dauer": 160.63745164871216,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "8wFRpywugnBNtjK49tJHVbd5WRiXn3vzVWderKLNpump",
+    "name": "EVERYONE BUY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BUY",
+    "t": 1798210910.3750856
+   },
+   {
+    "dauer": 1353.7028050422668,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "5jX6v9kwi6pd9YXtjhhmNZHntCt7MTciFvtmu5CQpump",
+    "name": "C-Coin",
+    "sol": 0.10452674299999996,
+    "spaet": false,
+    "symbol": "CC",
+    "t": 1798211073.9807305
    }
   ],
   "uebersicht": 1798208346.3801622
