@@ -1203,16 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8758,
+ "laeufe": 8759,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "HgtqVhw3WATFRjvjF5DsascbHt4J4CAaum9ZKmrVpump",
-    "spaet": true,
-    "t": 1798188012.9769757
-   },
    {
     "mint": "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump",
     "spaet": true,
@@ -1406,6 +1401,17 @@
     "spaet": false,
     "symbol": "$LOADING",
     "t": 1798191568.7022796
+   },
+   {
+    "dauer": 81.90359330177307,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "EiHriXMSAhDxNnSzSgzi7LnVfvP4NHsuhaEntUZ5pump",
+    "name": "GetStake",
+    "sol": 84.95597646099999,
+    "spaet": false,
+    "symbol": "Stake",
+    "t": 1798191798.0147543
    }
   ],
   "uebersicht": 1798189740.2923548
