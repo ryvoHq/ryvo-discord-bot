@@ -9,15 +9,15 @@
   "https://www.latimes.com/california/story/2026-12-24/inflation-hits-humble-christmas-tamale-but-lines-remain-long-despite-higher-prices",
   "https://www.hindustantimes.com/world-news/us-news/nearly-half-of-us-gift-givers-cutting-back-on-christmas-presents-due-to-inflation-report-101798140366936.html",
   "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
+  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.moneycontrol.com/news/business/banks/rbi-says-falling-money-velocity-explains-why-rising-money-supply-is-not-fuelling-inflation-14111102.html",
   "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
   "https://economictimes.indiatimes.com/industry/banking/finance/banking/competition-regulator-approves-bank-of-america-acquisition-of-jio-financial-stake/articleshow/136766373.cms",
   "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
   "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
   "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
-  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
   "https://www.moneycontrol.com/world/uae-investors-pull-out-stake-in-trump-family-linked-cryptocurrency-company-article-14110775.html",
   "https://www.businesstoday.in/latest/economy/story/rupee-likely-to-face-depreciation-pressure-as-strong-dollar-crude-oil-above-usd-90-weigh-575471-2026-12-24",
   "https://www.business-standard.com/world-news/how-the-us-blockade-has-crushed-iran-s-oil-exports-squeezed-economy-126122400296_1.html",
@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8834,
+ "laeufe": 8835,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 98.55526995658875,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump",
-    "name": "ZEC-mas",
-    "sol": 85.00535912499993,
-    "spaet": false,
-    "symbol": "ZEC-MAS",
-    "t": 1798209217.954238
-   },
-   {
-    "mint": "4BdvTwJYRXPegPpMvAQKY4cs4okpxcfWsXcBuSUBwuTf",
-    "spaet": true,
-    "t": 1798209285.8265934
-   },
    {
     "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
     "spaet": true,
@@ -1329,6 +1313,33 @@
     "mint": "9MgG1nUpGkp1iXTz8XvVUdsUtFZ8YiMDyt39LhPFpump",
     "spaet": true,
     "t": 1798212657.47474
+   },
+   {
+    "dauer": 181.09426522254944,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "Ac84XNFf8XD27pGCH2samUPpi6XvEeNxX76vPi6cpump",
+    "name": "attention",
+    "sol": 0.795287912,
+    "spaet": false,
+    "symbol": "att",
+    "t": 1798212749.0732713
+   },
+   {
+    "mint": "CivFSNa5bwRHnBN7DTqwfFTPFJjSt7gj1n34ZUBKaUgh",
+    "spaet": true,
+    "t": 1798212771.2942133
+   },
+   {
+    "dauer": 42.14045333862305,
+    "ersteller_verkauft": false,
+    "kaeufer": 275,
+    "mint": "9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump",
+    "name": "Kekius Maximus",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KEKIUS",
+    "t": 1798212918.024685
    }
   ],
   "uebersicht": 1798212688.3341486
