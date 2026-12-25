@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8738,
+ "laeufe": 8739,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump",
-    "spaet": true,
-    "t": 1798182512.6836925
-   },
-   {
-    "dauer": 920.1955876350403,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "9kc61sXATXKnEwhoackHafGZHWWvyj1HAJLdHutLpump",
-    "name": "MERRY CHRIMAS",
-    "sol": 1.0653160590000001,
-    "spaet": false,
-    "symbol": "HO ",
-    "t": 1798182772.4412894
-   },
    {
     "dauer": 65.30498433113098,
     "ersteller_verkauft": false,
@@ -1403,6 +1387,17 @@
     "spaet": false,
     "symbol": "cayenne",
     "t": 1798185892.8957884
+   },
+   {
+    "dauer": 0.9840352535247803,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "DKRubZzbRNqLHvPnuDBQpbxwc7BVph6KfTXqCcHRpump",
+    "name": "XMASCHAD",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "CHADMAS",
+    "t": 1798186324.9230359
    }
   ],
   "uebersicht": 1798186094.1981807
