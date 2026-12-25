@@ -1202,26 +1202,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8649,
+ "laeufe": 8650,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798159432.896582,
    1798160387.1494853,
-   1798160687.6083746
+   1798160687.6083746,
+   1798161287.9002452
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7U6DM8SX3zhxjZqk3g9vSWfT5REp86qhAKG3Wcw5pump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798157507.3176982
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1420,6 +1410,17 @@
     "mint": "5tDiGejdjZ2SHChactErbexbL7TBg2229ahYrxFHpump",
     "spaet": true,
     "t": 1798160924.393456
+   },
+   {
+    "dauer": 618.0588400363922,
+    "ersteller_verkauft": false,
+    "kaeufer": 329,
+    "mint": "GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump",
+    "name": "NeoBlox",
+    "sol": 84.62679009399989,
+    "spaet": false,
+    "symbol": "NEOBLOX",
+    "t": 1798161162.916155
    }
   ],
   "uebersicht": 1798159432.896582
