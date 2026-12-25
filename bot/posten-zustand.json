@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8668,
+ "laeufe": 8669,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8vEadqVddnWhNicNfqQLQQrjut5VtePBfkbkbg7pump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798162749.678193
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1360,6 +1349,39 @@
     "spaet": false,
     "symbol": "DUNE",
     "t": 1798166153.352153
+   },
+   {
+    "dauer": 37.403223514556885,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "HY6yATWuzAgeCqf2fTXP8knwFF6M6YQBxbfb24Jbpump",
+    "name": "LJB",
+    "sol": 0.27458409100000025,
+    "spaet": false,
+    "symbol": "LJB",
+    "t": 1798166327.4430182
+   },
+   {
+    "dauer": 231.43723917007446,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "AckYQiXcsgYdsGKkdhM4C4Qb6EYnqwaEUr7wBGTWpump",
+    "name": "gogo",
+    "sol": 0.3036378499999992,
+    "spaet": false,
+    "symbol": "go",
+    "t": 1798166373.3017278
+   },
+   {
+    "dauer": 78.14457273483276,
+    "ersteller_verkauft": true,
+    "kaeufer": 32,
+    "mint": "36acDLmYJE9RmCtewbyxzp1s9soJeFz5eW8EvfeTUcG5",
+    "name": "Selpo Kelpie",
+    "sol": 0.046178856000000004,
+    "spaet": false,
+    "symbol": "SELPOK",
+    "t": 1798166428.2818804
    }
   ],
   "uebersicht": 1798163733.2971017
