@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8658,
+ "laeufe": 8659,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,38 +1212,6 @@
    1798161287.9002452
   ],
   "stunde": [
-   {
-    "mint": "GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump",
-    "spaet": true,
-    "t": 1798159970.2959385
-   },
-   {
-    "mint": "EFGcuhMZwedKMphC1GU5Mb7h333NkkX1gkF3CSvFpump",
-    "spaet": true,
-    "t": 1798160090.4188378
-   },
-   {
-    "dauer": 102.03693056106567,
-    "ersteller_verkauft": true,
-    "kaeufer": 620,
-    "mint": "8V4hJGgc2Zu4NBGeiM53bv74xL6cP3suM7N2UNHUpump",
-    "name": "go birds",
-    "sol": 85.00536024799983,
-    "spaet": false,
-    "symbol": "birds",
-    "t": 1798160098.9011648
-   },
-   {
-    "dauer": 190.51245093345642,
-    "ersteller_verkauft": false,
-    "kaeufer": 262,
-    "mint": "aZ2weUz7cmHXf3g2sWA6ACp5zbhgZANWeErox8tpump",
-    "name": "Jelly Accounts",
-    "sol": 85.00536035199998,
-    "spaet": false,
-    "symbol": "JA",
-    "t": 1798160121.665794
-   },
    {
     "dauer": 169.3080062866211,
     "ersteller_verkauft": false,
@@ -1441,9 +1409,31 @@
     "mint": "3f4p6HVFP715YAXNcQMPMJoEd1mrRvUft1LCX36Wpump",
     "spaet": true,
     "t": 1798163416.4506814
+   },
+   {
+    "dauer": 29.00289011001587,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "9FyMbvY3yzsdys3Pcm9MCPbyaKA7JFjVY35aoeyeW2KJ",
+    "name": "Super Lion",
+    "sol": 0.28999590700000005,
+    "spaet": false,
+    "symbol": "LION",
+    "t": 1798163527.3217824
+   },
+   {
+    "dauer": 30.843233108520508,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "H5xbxixGqLRYEND8d8vRZZhMqMGGaXP9YWW7mC1bpump",
+    "name": "QUAKPLOYEE",
+    "sol": 85.005359072,
+    "spaet": false,
+    "symbol": "QUAKPLOYEE",
+    "t": 1798163565.5225472
    }
   ],
-  "uebersicht": 1798159432.896582
+  "uebersicht": 1798163733.2971017
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
