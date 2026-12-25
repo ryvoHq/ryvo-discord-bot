@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8856,
+ "laeufe": 8857,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,22 +1212,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "dauer": 0.004897117614746094,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump",
-    "name": "WHO LET CHEF CRUMB COOK",
-    "sol": 38.445768435000005,
-    "spaet": false,
-    "symbol": "WLCCC",
-    "t": 1798215253.3343456
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798215345.3256457
-   },
    {
     "dauer": 102.4173436164856,
     "ersteller_verkauft": true,
@@ -1526,6 +1510,39 @@
     "spaet": false,
     "symbol": "Santa",
     "t": 1798218805.1551597
+   },
+   {
+    "dauer": 25.54913091659546,
+    "ersteller_verkauft": false,
+    "kaeufer": 143,
+    "mint": "3QUz9WDdTB8ZPdwRVfhCwZ9XC2FXHfre1F6M5C5PCF31",
+    "name": "Pay Phone",
+    "sol": 85.00535935000023,
+    "spaet": false,
+    "symbol": "PAYPHONE",
+    "t": 1798218875.6799362
+   },
+   {
+    "dauer": 232.40731358528137,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "8dSF2A7YyiARGBN2caztu29UrSuBByqTvCsUxNJmpump",
+    "name": "🍌 BANANA WIZARD",
+    "sol": 0.029319202000000696,
+    "spaet": false,
+    "symbol": "$BWIZ",
+    "t": 1798218924.0234616
+   },
+   {
+    "dauer": 301.1789128780365,
+    "ersteller_verkauft": false,
+    "kaeufer": 43,
+    "mint": "BWHdQjEapqtocXsXdqSFWLAYvD7PbfjMz6bQdgpqpump",
+    "name": "Trump Santa Jet",
+    "sol": 85.00535915699997,
+    "spaet": false,
+    "symbol": "SANTA FORCE",
+    "t": 1798218972.8123128
    }
   ],
   "uebersicht": 1798216351.8315563
