@@ -1203,28 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8733,
+ "laeufe": 8734,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "mint": "45ekvS4GfMzcsYGzCzHZv9HMdp5M6hKgZGVLVgwipump",
-    "spaet": true,
-    "t": 1798181093.949221
-   },
-   {
-    "mint": "2qA6jPuGrYmMjHCCmqbzJoJ4tg5Pb2BigK4QnJocpump",
-    "spaet": true,
-    "t": 1798181145.6662228
-   },
-   {
-    "mint": "kMGYU6q1FAPYiiYNHTuodcZtC3tGoGJuBgZW3hXpump",
-    "spaet": true,
-    "t": 1798181228.0469093
-   },
    {
     "mint": "8yUjYQWKosZmeSTr3wovXygvadPyneYFE3C3AAcjWDox",
     "spaet": true,
@@ -1398,6 +1383,17 @@
     "mint": "CFG6UYoUossGTT8rbi4MchFYbr6uFufVzWyaF3ynpump",
     "spaet": true,
     "t": 1798184555.0037067
+   },
+   {
+    "dauer": 23.68488073348999,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "GA7eosDr3BR73JxjqZGJGM9SNbXtWKWmFK5u9iDnDRs2",
+    "name": "sensor marry",
+    "sol": 0.7506400290000003,
+    "spaet": false,
+    "symbol": "sm",
+    "t": 1798184826.6548133
    }
   ],
   "uebersicht": 1798182431.2091064
