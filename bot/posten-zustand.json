@@ -1203,52 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8726,
+ "laeufe": 8727,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798179077.7196538,
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1798178938.7570727
-   },
-   {
-    "dauer": 696.0603103637695,
-    "ersteller_verkauft": true,
-    "kaeufer": 309,
-    "mint": "3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump",
-    "name": "cryptocoin",
-    "sol": 66.41248445200004,
-    "spaet": false,
-    "symbol": "crypto",
-    "t": 1798179036.1482573
-   },
-   {
-    "dauer": 101.19565486907959,
-    "ersteller_verkauft": false,
-    "kaeufer": 42,
-    "mint": "A3LnvBYhoC6dxRsWLnwJ8rzkZ85W97xfjrebiuXSpump",
-    "name": "OKAY PAL",
-    "sol": 51.169087961999985,
-    "spaet": false,
-    "symbol": "OKPAL",
-    "t": 1798179040.128169
-   },
-   {
-    "mint": "HcbPWqhamhuRvFJLySeJ24YBPLSww4TjcqKgbSohpump",
-    "spaet": true,
-    "t": 1798179075.8718605
-   },
    {
     "mint": "CiQg1Lu7W2YQzg84ksPbkNJFSDKxrogMZwT5kRH9pump",
     "spaet": true,
@@ -1399,6 +1360,11 @@
     "spaet": false,
     "symbol": "DSI",
     "t": 1798182370.874655
+   },
+   {
+    "mint": "66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump",
+    "spaet": true,
+    "t": 1798182512.6836925
    }
   ],
   "uebersicht": 1798182431.2091064
