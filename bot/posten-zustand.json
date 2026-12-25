@@ -1203,65 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8916,
+ "laeufe": 8917,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798232299.941816,
    1798233545.3895917,
    1798234445.6340344,
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "dauer": 296.2432436943054,
-    "ersteller_verkauft": false,
-    "kaeufer": 365,
-    "mint": "DsBD46pyLLgwPmuGSVUsruTLgKKdhmH8Ht2Vjgiopump",
-    "name": "Perpay",
-    "sol": 79.36828662800012,
-    "spaet": false,
-    "symbol": "PERPAY",
-    "t": 1798232106.9793973
-   },
-   {
-    "dauer": 96.83794069290161,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "3xHKHDgiSpjzRAzEZhe8MgAbVfZxpDCAJsHpx3L9pump",
-    "name": "Dog Think",
-    "sol": 2.7195044149999985,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1798232156.7747414
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798232237.7070827
-   },
-   {
-    "dauer": 0.0008175373077392578,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump",
-    "name": "Skynet Cat",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SKYNETCAT",
-    "t": 1798232277.9424992
-   },
-   {
-    "dauer": 57.759127140045166,
-    "ersteller_verkauft": true,
-    "kaeufer": 249,
-    "mint": "595JCsjCTXDufs1BnJvuKBzXswWhC5ZKu2hhKdJ1pump",
-    "name": "Blastar",
-    "sol": 61.65045276999999,
-    "spaet": false,
-    "symbol": "Blastar",
-    "t": 1798232337.4911127
-   },
    {
     "mint": "4Xpx3PqYJhwJtT8WNoWTxwjUe1wZxLKfvGC6xVsYpump",
     "spaet": true,
@@ -1614,6 +1564,75 @@
     "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
     "spaet": true,
     "t": 1798235614.7269237
+   },
+   {
+    "dauer": 5.030632019042969e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump",
+    "name": "Greatest of All Tits",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798235667.0159407
+   },
+   {
+    "dauer": 291.7460992336273,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "C66SGREsBHo6DiUNWVFv3QzhmqkemYMRDqrGZY9upump",
+    "name": "Cat Cursor",
+    "sol": 83.47688759699996,
+    "spaet": false,
+    "symbol": "CatCursor",
+    "t": 1798235675.1242342
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798235729.470264
+   },
+   {
+    "dauer": 61.60690379142761,
+    "ersteller_verkauft": true,
+    "kaeufer": 190,
+    "mint": "6FMfS8FaxqDnYK91zLJ97GLEUioaG9P87GiR7Wrtpump",
+    "name": "The Christmas Runner",
+    "sol": 85.00535946400012,
+    "spaet": false,
+    "symbol": "Runner",
+    "t": 1798235770.9554994
+   },
+   {
+    "mint": "1ZrVYBpu17LWZA94F4hxdbQXh9ktN1DgwwkbR23pump",
+    "spaet": true,
+    "t": 1798235816.5804322
+   },
+   {
+    "mint": "HvfgnF6EcFg5m2b2LaXwVNExspaxJs68Z3omwcMkpump",
+    "spaet": true,
+    "t": 1798235868.0955565
+   },
+   {
+    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
+    "spaet": true,
+    "t": 1798235874.6456833
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798235889.8965366
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump",
+    "name": "New Year Kittens",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798235935.3112226
    }
   ],
   "uebersicht": 1798235645.4443915
