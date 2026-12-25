@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8915,
+ "laeufe": 8916,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,55 +1213,6 @@
    1798234746.1541002
   ],
   "stunde": [
-   {
-    "mint": "CkVNjohCgAuSi1yiuL4pwJJhP5zhziez8gtQBjkdpump",
-    "spaet": true,
-    "t": 1798231750.9517875
-   },
-   {
-    "dauer": 49.566025733947754,
-    "ersteller_verkauft": true,
-    "kaeufer": 325,
-    "mint": "Hb3dLxrW13SoumRtHDB84KDSXrdP3PHdKMF5NZoXpump",
-    "name": "Looping from start",
-    "sol": 85.483714288,
-    "spaet": false,
-    "symbol": "LOOP",
-    "t": 1798231762.8322074
-   },
-   {
-    "dauer": 115.02816319465637,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "4UsUPf3wTJhPdAteYstE2ERqQ2a8YTFs1fXtfNgUpump",
-    "name": "BRAINROT COIN",
-    "sol": 5.854953297999998,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1798231840.593254
-   },
-   {
-    "dauer": 139.2492220401764,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "BDcwdWJszBkwmHLzEzzySBY86SqHNieMbdRD4Prdpump",
-    "name": "grapes on grapes",
-    "sol": 0.0028616570000001146,
-    "spaet": false,
-    "symbol": "grapeees",
-    "t": 1798231977.592896
-   },
-   {
-    "dauer": 75.57694172859192,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "CuRT2La9SRMP5rvxP3UVNPdf9rFzCdxPiP1TEXsapump",
-    "name": "BRAINROT COIN",
-    "sol": -0.7980166870000003,
-    "spaet": false,
-    "symbol": "BRAINROT",
-    "t": 1798232004.697558
-   },
    {
     "dauer": 296.2432436943054,
     "ersteller_verkauft": false,
@@ -1647,9 +1598,25 @@
     "spaet": false,
     "symbol": "PILL",
     "t": 1798235243.407499
+   },
+   {
+    "dauer": 181.176420211792,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "AfH8KLxgpJLGHESG1FjLZf6ynM3tcbWZojfviiCzpump",
+    "name": "Greatest Of All Tech",
+    "sol": 0.2866453950000012,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798235523.834992
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798235614.7269237
    }
   ],
-  "uebersicht": 1798232000.7639334
+  "uebersicht": 1798235645.4443915
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
