@@ -7,11 +7,11 @@
  "ezb_tag": "2026-12-24",
  "gesehen": [
   "https://www.latimes.com/california/story/2026-12-24/inflation-hits-humble-christmas-tamale-but-lines-remain-long-despite-higher-prices",
-  "https://www.hindustantimes.com/world-news/us-news/nearly-half-of-us-gift-givers-cutting-back-on-christmas-presents-due-to-inflation-report-101798140366936.html",
-  "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
   "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
   "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
   "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+  "https://www.hindustantimes.com/world-news/us-news/nearly-half-of-us-gift-givers-cutting-back-on-christmas-presents-due-to-inflation-report-101798140366936.html",
+  "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
   "https://www.moneycontrol.com/news/business/banks/rbi-says-falling-money-velocity-explains-why-rising-money-supply-is-not-fuelling-inflation-14111102.html",
   "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
   "https://economictimes.indiatimes.com/industry/banking/finance/banking/competition-regulator-approves-bank-of-america-acquisition-of-jio-financial-stake/articleshow/136766373.cms",
@@ -1203,34 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8901,
+ "laeufe": 8902,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798230128.6116831
   ],
   "stunde": [
-   {
-    "mint": "GQrsjvQjE8GJU2TezHT2HPEAkybC7LTjzYVs3nXzpump",
-    "spaet": true,
-    "t": 1798227910.7714534
-   },
-   {
-    "mint": "BPZwoyAXAuJZaqbtdn7Xu2wQ2XPzEWKrwPdx6yfggskC",
-    "spaet": true,
-    "t": 1798228037.481571
-   },
-   {
-    "dauer": 60.833404541015625,
-    "ersteller_verkauft": true,
-    "kaeufer": 259,
-    "mint": "26CtBpWWfQ1N5Fk58Z2nZdAtSpZUaZnHoMJcHU5Qpump",
-    "name": "Mwezi",
-    "sol": 65.5546372509999,
-    "spaet": false,
-    "symbol": "MWEZI",
-    "t": 1798228048.5371974
-   },
    {
     "dauer": 155.25623297691345,
     "ersteller_verkauft": false,
@@ -1583,6 +1562,38 @@
     "mint": "97wv4GgbXvUj5hPqU3vquia39N6XEUQuhimCYfqjpump",
     "spaet": true,
     "t": 1798231258.2568827
+   },
+   {
+    "mint": "BTXw1DasTC91ePKTcwhqQLNZTSkKEn16Y5Sc257Ypump",
+    "spaet": true,
+    "t": 1798231419.2853396
+   },
+   {
+    "dauer": 244.19233202934265,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "FAisCe4E8y86DZtkAD67SHanzVjApKZoukbMZVL3pump",
+    "name": "Christ the Savior",
+    "sol": 75.864872437,
+    "spaet": false,
+    "symbol": "CHRIST",
+    "t": 1798231441.146349
+   },
+   {
+    "dauer": 55.44773030281067,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "9yRPLK8mgggAKxxNeQAZ49ZbuLdhCuQTxismoVgobFJN",
+    "name": "TIBTT",
+    "sol": 0.16389512899999994,
+    "spaet": false,
+    "symbol": "$TIBT",
+    "t": 1798231579.3058147
+   },
+   {
+    "mint": "9CgTT1p4D7rsD7XXRdYJxKPyc2P6pvKqPgmZTLeSpump",
+    "spaet": true,
+    "t": 1798231623.671233
    }
   ],
   "uebersicht": 1798228328.8723836
