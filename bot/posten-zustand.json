@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8892,
+ "laeufe": 8893,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,11 +1212,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "mint": "XKsLo6BMWNQRAr9NQeTnx8DasGQQCWSisMqTTh9pump",
-    "spaet": true,
-    "t": 1798225626.0796719
-   },
    {
     "mint": "QWoM2LqmCJC4kQZRDMfqEcRBP7owY1miWLECAxfpump",
     "spaet": true,
@@ -1570,6 +1565,33 @@
     "mint": "BiQCzMSmYTVpRTo5qbMsEr21S3MZqgLQsnuLvrwHpump",
     "spaet": true,
     "t": 1798228700.352433
+   },
+   {
+    "mint": "if7bzZSnsxGcs1wLiJUMha4z9beaHBzHXwtckQhpump",
+    "spaet": true,
+    "t": 1798229068.5860493
+   },
+   {
+    "dauer": 11.287557363510132,
+    "ersteller_verkauft": false,
+    "kaeufer": 101,
+    "mint": "94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump",
+    "name": "Jelly Card",
+    "sol": 85.00535924299994,
+    "spaet": false,
+    "symbol": "JCARD",
+    "t": 1798229079.9597201
+   },
+   {
+    "dauer": 363.4770131111145,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "Fk61U6nfk38FoxTG6HmrYBdgNXKvPKdbP1WXbKPgpump",
+    "name": "madcoin",
+    "sol": 0.14611442900000007,
+    "spaet": false,
+    "symbol": "madcoin",
+    "t": 1798229178.2705069
    }
   ],
   "uebersicht": 1798228328.8723836
