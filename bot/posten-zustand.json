@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8862,
+ "laeufe": 8863,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,39 +1213,6 @@
    1798220624.567264
   ],
   "stunde": [
-   {
-    "dauer": 264.14051628112793,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "7nudz4o8PaKL9Wm4TcpJ86hTxhKfxSbZtpAd8thNZGky",
-    "name": "ECHOZ",
-    "sol": 0.19182348100000035,
-    "spaet": false,
-    "symbol": "ECHOZ",
-    "t": 1798217180.9167132
-   },
-   {
-    "dauer": 468.8989598751068,
-    "ersteller_verkauft": false,
-    "kaeufer": 72,
-    "mint": "9L9zzepE4cRxvytQUuXbUCm3vBQMyThFmEQppUwXpump",
-    "name": "A Horse Everyday",
-    "sol": 85.00535918199992,
-    "spaet": false,
-    "symbol": "Horse",
-    "t": 1798217258.4860756
-   },
-   {
-    "dauer": 51.097496509552,
-    "ersteller_verkauft": true,
-    "kaeufer": 102,
-    "mint": "34UNThhTLYnYj4q3jvNjEQ1GUNxXHm7jpV8Wq7Yjpump",
-    "name": "Elon Musk Metacoin",
-    "sol": 84.99229258099996,
-    "spaet": false,
-    "symbol": "Rocketman",
-    "t": 1798217296.1100745
-   },
    {
     "dauer": 133.67434072494507,
     "ersteller_verkauft": false,
@@ -1673,6 +1640,61 @@
     "mint": "B8qrvpGZBHFg8hYACRiKywiMy73Qu6oY9xWgeTKqBYAt",
     "spaet": true,
     "t": 1798220597.2395961
+   },
+   {
+    "dauer": 309.5975239276886,
+    "ersteller_verkauft": true,
+    "kaeufer": 95,
+    "mint": "8k6sxLsbdjkACLFWWmLYEcCTTHfb3j18BxMtDg1fpump",
+    "name": "Happy Birthday Jesus",
+    "sol": 85.01622539300001,
+    "spaet": false,
+    "symbol": "HB JESUS",
+    "t": 1798220658.714443
+   },
+   {
+    "dauer": 29.52071475982666,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "FZBkGkbFabFEauEM9hPUM2a3Zo2oh6xNEbPZfALuufUy",
+    "name": "Sheep",
+    "sol": 0.20079785,
+    "spaet": false,
+    "symbol": "SHEEP",
+    "t": 1798220673.0383441
+   },
+   {
+    "dauer": 166.166198015213,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4S545Koxnkxz8hFTHAuXCRDDNVfFrjCFnRn7mb3ypump",
+    "name": "pillo",
+    "sol": 0.470063121,
+    "spaet": false,
+    "symbol": "pillo",
+    "t": 1798220714.1283453
+   },
+   {
+    "dauer": 422.10182452201843,
+    "ersteller_verkauft": true,
+    "kaeufer": 536,
+    "mint": "7RnRCdgsHZejxnjPiFA1E2wDwFeNdpGax94Fnaqhpump",
+    "name": "STUNNED",
+    "sol": 84.40416688400002,
+    "spaet": false,
+    "symbol": "STUNNED",
+    "t": 1798220800.2978528
+   },
+   {
+    "dauer": 68.69873309135437,
+    "ersteller_verkauft": true,
+    "kaeufer": 119,
+    "mint": "7QTQ9NsLhS2EYzLfKQbGALV63ptEKH4yQ8qYtaLKpump",
+    "name": "Exponential Coin",
+    "sol": 85.19388896,
+    "spaet": false,
+    "symbol": "eˣ",
+    "t": 1798220876.0557497
    }
   ],
   "uebersicht": 1798220024.6382916
