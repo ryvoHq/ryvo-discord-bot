@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8867,
+ "laeufe": 8868,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798220624.567264
   ],
   "stunde": [
-   {
-    "mint": "FWYPDiiLgJGY1NqvWgDXCiUzQFguRmt6NjAdptUQpump",
-    "spaet": true,
-    "t": 1798218376.3731143
-   },
    {
     "dauer": 542.9978857040405,
     "ersteller_verkauft": true,
@@ -1707,6 +1702,28 @@
     "spaet": false,
     "symbol": "ORBI",
     "t": 1798221864.4202638
+   },
+   {
+    "dauer": 782.9353957176208,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "B9RqpLRZmVjsCjNPN2mK7XiF7tfUcsbxynikUXWFpump",
+    "name": "Doomed Yeti",
+    "sol": 0.3123637969999997,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1798221910.2431238
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5tQ8pZKYDy7rMZBXovvZfGw6yuZxkn8q8c5PM26Xpump",
+    "name": "2027 coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798222149.2174394
    }
   ],
   "uebersicht": 1798220024.6382916
