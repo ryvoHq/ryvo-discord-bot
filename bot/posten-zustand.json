@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8890,
+ "laeufe": 8891,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,32 +1213,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "mint": "F6jGGgAyAH53gmARbdnxaWsE7EpsrvXpvFGvES5fpump",
-    "spaet": true,
-    "t": 1798224790.9748454
-   },
-   {
-    "mint": "3nu6z3sDKi5CRaYnGEtFkBxJfhCNQGHFfBKsVpytpump",
-    "spaet": true,
-    "t": 1798224838.4980283
-   },
-   {
-    "dauer": 55.93919277191162,
-    "ersteller_verkauft": true,
-    "kaeufer": 184,
-    "mint": "DseZN58vaaEFgRoYprAPSf3CJhEk6nAup4vLeR2Qpump",
-    "name": "BOTMAS",
-    "sol": 85.00535940400009,
-    "spaet": false,
-    "symbol": "BOTMAS",
-    "t": 1798224935.2897594
-   },
-   {
-    "mint": "D2hCDsapSpr8LqctVqHkH7Qvd9NX4bFX6W7NmgNRikBg",
-    "spaet": true,
-    "t": 1798224962.7357583
-   },
    {
     "dauer": 272.6770615577698,
     "ersteller_verkauft": true,
@@ -1581,6 +1555,44 @@
     "spaet": false,
     "symbol": "Jack",
     "t": 1798228253.736607
+   },
+   {
+    "dauer": 303.1731836795807,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B7pVLmgbSYJm1vHGEfCvRitvRVddfDLAYKCVMLK8pump",
+    "name": "human social",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HUMANSOCIAL",
+    "t": 1798228363.0881956
+   },
+   {
+    "dauer": 332.1702425479889,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "6mY6J99jYHcZJ5BuXEijD39XYL2TyE2jF8MJ6vU5pump",
+    "name": "The Amazon Monkey",
+    "sol": 0.20941951600000006,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1798228411.5688715
+   },
+   {
+    "mint": "DYcM2sZkyxSrcoU9VmxBevamK1d9yA4GxoeBXRwupump",
+    "spaet": true,
+    "t": 1798228472.4935427
+   },
+   {
+    "dauer": 443.4273681640625,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8Yej6iCnQd42ESGEdaoHyhbWZQE4rQTWkRVD9Wmppump",
+    "name": "human social",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HUMANSOCIAL",
+    "t": 1798228503.3502736
    }
   ],
   "uebersicht": 1798228328.8723836
