@@ -1203,31 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8793,
+ "laeufe": 8794,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798198287.455631,
    1798198887.0293627,
-   1798200436.8684032
+   1798200436.8684032,
+   1798201636.33503
   ],
   "stunde": [
-   {
-    "mint": "9mjv39Vb3V739dLCiVCnAqB1BJ347WLyRETNqs5hpump",
-    "spaet": true,
-    "t": 1798197834.9129055
-   },
-   {
-    "dauer": 90.29199314117432,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "C2ZyVXPSMNtipJeFH47X1PraSGaqbwnp56gjghBApump",
-    "name": "fuck you",
-    "sol": 0.08979202900000037,
-    "spaet": false,
-    "symbol": "FUCK YOU ",
-    "t": 1798197976.6227229
-   },
    {
     "dauer": 63.76020169258118,
     "ersteller_verkauft": true,
@@ -1378,6 +1363,17 @@
     "mint": "2NDsRe8oYaUPkuv9WaYEx9aoxYiG8RVAA7FrCR2Npump",
     "spaet": true,
     "t": 1798201252.3947537
+   },
+   {
+    "dauer": 549.4624314308167,
+    "ersteller_verkauft": false,
+    "kaeufer": 556,
+    "mint": "x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z",
+    "name": "Hivemind",
+    "sol": 87.74925860999954,
+    "spaet": false,
+    "symbol": "HIVE",
+    "t": 1798201496.5162597
    }
   ],
   "uebersicht": 1798201036.9623446
