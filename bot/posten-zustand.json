@@ -1203,40 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8691,
+ "laeufe": 8692,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 92.6800537109375,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "3EYGzP4YwaPVogyuos6f8ZNfQ8rWyBrt57LpZTKapump",
-    "name": "Solana 2099",
-    "sol": -0.0542407219999996,
-    "spaet": false,
-    "symbol": "2099",
-    "t": 1798169098.7646897
-   },
-   {
-    "dauer": 174.98324418067932,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "J7uMwYMcdZScEBAtcgH4NKZaJ5FJcRhWLf4DCq26pump",
-    "name": "LUCKY",
-    "sol": 0.29511737099999996,
-    "spaet": false,
-    "symbol": "LUCKY",
-    "t": 1798169202.1844459
-   },
-   {
-    "mint": "68Z3HuhLuJSKuPLugFrbgGyn8WQRGsNRkBqCk3fBc6eU",
-    "spaet": true,
-    "t": 1798169311.8039827
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1366,6 +1339,17 @@
     "mint": "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump",
     "spaet": true,
     "t": 1798172272.717839
+   },
+   {
+    "dauer": 68.59141087532043,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "B9VAMCHkcvPogRhdaf2Rd8hs7KRH48JuZD5xC62S5jjm",
+    "name": "Rocket Hedgehog",
+    "sol": 0.247042771,
+    "spaet": false,
+    "symbol": "ROCKETHE",
+    "t": 1798172766.9327934
    }
   ],
   "uebersicht": 1798171032.6678662
