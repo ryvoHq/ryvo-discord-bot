@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8928,
+ "laeufe": 8929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,44 +1212,6 @@
    1798238999.5906818
   ],
   "stunde": [
-   {
-    "dauer": 181.176420211792,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "AfH8KLxgpJLGHESG1FjLZf6ynM3tcbWZojfviiCzpump",
-    "name": "Greatest Of All Tech",
-    "sol": 0.2866453950000012,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798235523.834992
-   },
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798235614.7269237
-   },
-   {
-    "dauer": 5.030632019042969e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump",
-    "name": "Greatest of All Tits",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798235667.0159407
-   },
-   {
-    "dauer": 291.7460992336273,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "C66SGREsBHo6DiUNWVFv3QzhmqkemYMRDqrGZY9upump",
-    "name": "Cat Cursor",
-    "sol": 83.47688759699996,
-    "spaet": false,
-    "symbol": "CatCursor",
-    "t": 1798235675.1242342
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1570,9 +1532,25 @@
     "mint": "5qShHdjecgSy8gnqMkmLb4og6M8UsAt8qJ18GLQBpump",
     "spaet": true,
     "t": 1798238947.2174025
+   },
+   {
+    "dauer": 96.63923454284668,
+    "ersteller_verkauft": false,
+    "kaeufer": 432,
+    "mint": "AbtzHr7yf7KDtzMF5oCftzm1njPmq9Q7mft9Hdqupump",
+    "name": "4epe",
+    "sol": 84.46615129100016,
+    "spaet": false,
+    "symbol": "4epe",
+    "t": 1798239222.9470737
+   },
+   {
+    "mint": "CUtf7meaW56SNxEC6B4LfmdmRyMwkTZ7hszXhWdDpump",
+    "spaet": true,
+    "t": 1798239246.5075934
    }
   ],
-  "uebersicht": 1798235645.4443915
+  "uebersicht": 1798239299.3543313
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
