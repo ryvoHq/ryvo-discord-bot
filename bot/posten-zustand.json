@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8667,
+ "laeufe": 8668,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798164033.5169835
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AMUFktD9utng7iskMyG3AN2o2Lgb812i4QH9tbFjpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798162359.5731332
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1360,6 +1349,17 @@
     "mint": "A1RWA36h7L5Q7fnaqcBk365JgvPaYSSVNTrFdn9ipump",
     "spaet": true,
     "t": 1798165767.0060737
+   },
+   {
+    "dauer": 136.52858209609985,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "7KtnT63PAJF2ZpSsro8TjM2YP9xS1xE7yuhUYMaMwXAW",
+    "name": "DUNE",
+    "sol": 0.950437269,
+    "spaet": false,
+    "symbol": "DUNE",
+    "t": 1798166153.352153
    }
   ],
   "uebersicht": 1798163733.2971017
