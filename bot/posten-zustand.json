@@ -1203,29 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8727,
+ "laeufe": 8728,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798181530.9823098
   ],
   "stunde": [
-   {
-    "mint": "CiQg1Lu7W2YQzg84ksPbkNJFSDKxrogMZwT5kRH9pump",
-    "spaet": true,
-    "t": 1798179165.4346914
-   },
-   {
-    "dauer": 185.6500198841095,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "2wNovJfGz773vgA1ZTk16PGeBbE4g4cv24mDsbMDpump",
-    "name": "goat coin",
-    "sol": 1.1116273529999998,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1798179331.4904087
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1365,6 +1349,28 @@
     "mint": "66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump",
     "spaet": true,
     "t": 1798182512.6836925
+   },
+   {
+    "dauer": 920.1955876350403,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9kc61sXATXKnEwhoackHafGZHWWvyj1HAJLdHutLpump",
+    "name": "MERRY CHRIMAS",
+    "sol": 1.0653160590000001,
+    "spaet": false,
+    "symbol": "HO ",
+    "t": 1798182772.4412894
+   },
+   {
+    "dauer": 65.30498433113098,
+    "ersteller_verkauft": false,
+    "kaeufer": 90,
+    "mint": "Dh9p6vCW4nCGnvN9uKTpQoPnphuMdNfAFat8Gkfapump",
+    "name": "Solana Classic",
+    "sol": 85.00535922199995,
+    "spaet": false,
+    "symbol": "SOLC",
+    "t": 1798182969.6926534
    }
   ],
   "uebersicht": 1798182431.2091064
