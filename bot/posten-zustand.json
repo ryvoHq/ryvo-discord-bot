@@ -1203,30 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8689,
+ "laeufe": 8690,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798168586.9713688,
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 972.3022031784058,
-    "ersteller_verkauft": true,
-    "kaeufer": 1130,
-    "mint": "AuJHnrg6SFDrpQ2djcNuzKvRGoES2MjSPspmeeadxvUw",
-    "name": "Google Cat",
-    "sol": 84.65300172700007,
-    "spaet": false,
-    "symbol": "GCAT",
-    "t": 1798168418.1189554
-   },
-   {
-    "mint": "A6gWvhCLiWQgD4McB78iEAKethwypYAbtLWb9ijJpump",
-    "spaet": true,
-    "t": 1798168636.069826
-   },
    {
     "mint": "3fLA9e26NmTaKC2YBUr7ArFnDfWWqu6P83icsgB6LnYT",
     "spaet": true,
@@ -1378,6 +1361,27 @@
     "spaet": false,
     "symbol": "ZPAD",
     "t": 1798171933.8378842
+   },
+   {
+    "mint": "BF6w4WXEJ2d4pDu22CR3yQiv7c9z8d1vNuJyn4vw2Vbf",
+    "spaet": true,
+    "t": 1798172017.166826
+   },
+   {
+    "dauer": 58.868751525878906,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "81iZuZcDPMAu7hLbbgiswKxTXF3rymW5FFQkNfobpump",
+    "name": "CardPokes",
+    "sol": 0.23304871800000015,
+    "spaet": false,
+    "symbol": "NP Cyber",
+    "t": 1798172225.3310745
+   },
+   {
+    "mint": "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump",
+    "spaet": true,
+    "t": 1798172272.717839
    }
   ],
   "uebersicht": 1798171032.6678662
