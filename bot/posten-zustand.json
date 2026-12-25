@@ -1203,27 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8702,
+ "laeufe": 8703,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798175998.0457866
+  ],
   "stunde": [
-   {
-    "dauer": 58.868751525878906,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "81iZuZcDPMAu7hLbbgiswKxTXF3rymW5FFQkNfobpump",
-    "name": "CardPokes",
-    "sol": 0.23304871800000015,
-    "spaet": false,
-    "symbol": "NP Cyber",
-    "t": 1798172225.3310745
-   },
-   {
-    "mint": "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump",
-    "spaet": true,
-    "t": 1798172272.717839
-   },
    {
     "dauer": 68.59141087532043,
     "ersteller_verkauft": true,
@@ -1340,6 +1326,33 @@
     "spaet": false,
     "symbol": "OKPAL",
     "t": 1798175654.4316564
+   },
+   {
+    "mint": "2tYsEmdPVvWruTjhchSFUzzqKfeAZjRKixqmshWqpump",
+    "spaet": true,
+    "t": 1798175698.9815316
+   },
+   {
+    "dauer": 838.3229510784149,
+    "ersteller_verkauft": true,
+    "kaeufer": 639,
+    "mint": "JBg9MEKdDK3kRsMxTpuHUeMqyLkXdPFMJrh4B6tMpump",
+    "name": "neuronball",
+    "sol": 85.00536188399974,
+    "spaet": false,
+    "symbol": "neuron",
+    "t": 1798175896.5813782
+   },
+   {
+    "dauer": 68.09008193016052,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "9sDNrjCeErpxQEAzkXeLFiQARXBV7ZX8QGS52dCFpump",
+    "name": "LMAO",
+    "sol": 0.7490983530000003,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1798175901.6439404
    }
   ],
   "uebersicht": 1798174712.3541358
