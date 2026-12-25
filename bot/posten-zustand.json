@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8714,
+ "laeufe": 8715,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,27 +1212,6 @@
    1798179077.7196538
   ],
   "stunde": [
-   {
-    "mint": "BesbnKzjiMUypjZwSniKqttS1qxeyeSSsDiebCyKpump",
-    "spaet": true,
-    "t": 1798175595.692522
-   },
-   {
-    "dauer": 185.7843427658081,
-    "ersteller_verkauft": false,
-    "kaeufer": 83,
-    "mint": "H8Hzbx9oR6VvzPnFMniZiSoJzWVJ3LaK4yeLDQHPpump",
-    "name": "OKAY PAL",
-    "sol": 85.00535920599995,
-    "spaet": false,
-    "symbol": "OKPAL",
-    "t": 1798175654.4316564
-   },
-   {
-    "mint": "2tYsEmdPVvWruTjhchSFUzzqKfeAZjRKixqmshWqpump",
-    "spaet": true,
-    "t": 1798175698.9815316
-   },
    {
     "dauer": 838.3229510784149,
     "ersteller_verkauft": true,
@@ -1379,6 +1358,22 @@
     "mint": "HcbPWqhamhuRvFJLySeJ24YBPLSww4TjcqKgbSohpump",
     "spaet": true,
     "t": 1798179075.8718605
+   },
+   {
+    "mint": "CiQg1Lu7W2YQzg84ksPbkNJFSDKxrogMZwT5kRH9pump",
+    "spaet": true,
+    "t": 1798179165.4346914
+   },
+   {
+    "dauer": 185.6500198841095,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "2wNovJfGz773vgA1ZTk16PGeBbE4g4cv24mDsbMDpump",
+    "name": "goat coin",
+    "sol": 1.1116273529999998,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1798179331.4904087
    }
   ],
   "uebersicht": 1798178778.1819367
