@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8771,
+ "laeufe": 8772,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,28 +1211,6 @@
    1798194635.2082665
   ],
   "stunde": [
-   {
-    "dauer": 81.90359330177307,
-    "ersteller_verkauft": false,
-    "kaeufer": 67,
-    "mint": "EiHriXMSAhDxNnSzSgzi7LnVfvP4NHsuhaEntUZ5pump",
-    "name": "GetStake",
-    "sol": 84.95597646099999,
-    "spaet": false,
-    "symbol": "Stake",
-    "t": 1798191798.0147543
-   },
-   {
-    "dauer": 321.43085980415344,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "AzZTp3233HcZj449eaQfsPkSbbD9fr98AJ8fztEDpump",
-    "name": "CHIP WAR",
-    "sol": 0.15368299200000002,
-    "spaet": false,
-    "symbol": "MATCH",
-    "t": 1798191919.372622
-   },
    {
     "mint": "9xDDNNAwGri9zDdRnsGSE9vrtjszJAuRXAfm3m7PDVd",
     "spaet": true,
@@ -1378,6 +1356,17 @@
     "spaet": false,
     "symbol": "TickOn",
     "t": 1798195200.9783301
+   },
+   {
+    "dauer": 65.32751965522766,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "7pqsXsfkaxUSBdFisGeju6ciwGuoTZswRzLiChwmQPR",
+    "name": "WolfV",
+    "sol": 0.08671414200000016,
+    "spaet": false,
+    "symbol": "WOLFV",
+    "t": 1798195415.9541056
    }
   ],
   "uebersicht": 1798193382.8041573
