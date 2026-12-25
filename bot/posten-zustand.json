@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8791,
+ "laeufe": 8792,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,22 +1212,6 @@
    1798200436.8684032
   ],
   "stunde": [
-   {
-    "dauer": 108.2316198348999,
-    "ersteller_verkauft": true,
-    "kaeufer": 54,
-    "mint": "9gd7z79avjWnWWSXpLz1sEMQrvVvc6ZwawR1v9P3ykoS",
-    "name": "Claude | Official",
-    "sol": 85.03498880800001,
-    "spaet": false,
-    "symbol": "Claude AI",
-    "t": 1798197192.534528
-   },
-   {
-    "mint": "EWEzgW2NNy3f4g89BXeoG7XVtnieJLmrmx3xJhvbpump",
-    "spaet": true,
-    "t": 1798197198.9949086
-   },
    {
     "mint": "9mjv39Vb3V739dLCiVCnAqB1BJ347WLyRETNqs5hpump",
     "spaet": true,
@@ -1367,9 +1351,20 @@
     "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump",
     "spaet": true,
     "t": 1798200597.6110022
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7YdfQHkfYxVECHB4Z24BVY8QZeJAkFEZD1BU4JvHpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798201002.1084983
    }
   ],
-  "uebersicht": 1798197387.7427034
+  "uebersicht": 1798201036.9623446
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
