@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-24",
+ "aktien_tag": "2026-12-25",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-25",
  "ebenen_krypto": "2026-12-25",
@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8904,
+ "laeufe": 8905,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,11 +1211,6 @@
    1798232299.941816
   ],
   "stunde": [
-   {
-    "mint": "BiQCzMSmYTVpRTo5qbMsEr21S3MZqgLQsnuLvrwHpump",
-    "spaet": true,
-    "t": 1798228700.352433
-   },
    {
     "mint": "if7bzZSnsxGcs1wLiJUMha4z9beaHBzHXwtckQhpump",
     "spaet": true,
@@ -1606,6 +1601,54 @@
     "spaet": false,
     "symbol": "SKYNETCAT",
     "t": 1798232277.9424992
+   },
+   {
+    "dauer": 57.759127140045166,
+    "ersteller_verkauft": true,
+    "kaeufer": 249,
+    "mint": "595JCsjCTXDufs1BnJvuKBzXswWhC5ZKu2hhKdJ1pump",
+    "name": "Blastar",
+    "sol": 61.65045276999999,
+    "spaet": false,
+    "symbol": "Blastar",
+    "t": 1798232337.4911127
+   },
+   {
+    "mint": "4Xpx3PqYJhwJtT8WNoWTxwjUe1wZxLKfvGC6xVsYpump",
+    "spaet": true,
+    "t": 1798232359.814957
+   },
+   {
+    "mint": "5kmGBAVsDjcr2hYUCjDB5wGhNNKSmf7UxMPx3kDapump",
+    "spaet": true,
+    "t": 1798232388.3424642
+   },
+   {
+    "mint": "Dzv5JgjovLqt6r3ohaJfiUauvpS1hpxW3P6Uy1V6pump",
+    "spaet": true,
+    "t": 1798232507.3744862
+   },
+   {
+    "dauer": 84.38867974281311,
+    "ersteller_verkauft": true,
+    "kaeufer": 276,
+    "mint": "J7tcVUxi4zEyv2LieJGf95M4redQDbGygkynNsTppump",
+    "name": "Chiitan",
+    "sol": 66.11551175799994,
+    "spaet": false,
+    "symbol": "CHIITAN",
+    "t": 1798232596.7236784
+   },
+   {
+    "dauer": 1397.0780885219574,
+    "ersteller_verkauft": true,
+    "kaeufer": 49,
+    "mint": "FnRVhbA3mQ7ge5gPoX4GAsubjm7RoPha85cC2EhYpump",
+    "name": "GOD IS GOOD",
+    "sol": 29.826570935000003,
+    "spaet": false,
+    "symbol": "GOD IS GOOD",
+    "t": 1798232598.729322
    }
   ],
   "uebersicht": 1798232000.7639334
