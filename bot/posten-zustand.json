@@ -1203,41 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8802,
+ "laeufe": 8803,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798200436.8684032,
-   1798201636.33503
+   1798201636.33503,
+   1798204094.9064279
   ],
   "stunde": [
-   {
-    "dauer": 257.7639584541321,
-    "ersteller_verkauft": true,
-    "kaeufer": 309,
-    "mint": "79aL4AUbvM11CQiiwQVChZu4ZMitw1zZ8ndVe1NNpump",
-    "name": "ZECFUN",
-    "sol": 87.195632128,
-    "spaet": false,
-    "symbol": "ZECFUN",
-    "t": 1798200218.8163574
-   },
-   {
-    "mint": "FkAXu1AscnR8SGaKfErWgiET3nzS1fSxJ53Hxg2Bpump",
-    "spaet": true,
-    "t": 1798200341.7243652
-   },
-   {
-    "dauer": 0.007190704345703125,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "kWdGgXoMQJU3yeD85XjTYqftaXX1HfYPsh5GRLGpump",
-    "name": "Still Ticking",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "ROGER",
-    "t": 1798200447.3708105
-   },
    {
     "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump",
     "spaet": true,
@@ -1364,6 +1337,33 @@
     "mint": "8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump",
     "spaet": true,
     "t": 1798203502.160954
+   },
+   {
+    "dauer": 987.427140712738,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "6sLgLYBK1U3zvH2GC5xJfAnp7D6axCovxrsH8UeWpump",
+    "name": "SANTA COIN ",
+    "sol": 0.3957497620000018,
+    "spaet": false,
+    "symbol": "BITCOIN ",
+    "t": 1798203858.767651
+   },
+   {
+    "dauer": 399.5966076850891,
+    "ersteller_verkauft": false,
+    "kaeufer": 528,
+    "mint": "GhrU1SQnmxkLTy7MdjVpxHCxzTyWsR3sau737NSzpump",
+    "name": "Jellyheart",
+    "sol": 83.28416843799968,
+    "spaet": false,
+    "symbol": "Jellyheart",
+    "t": 1798203868.921961
+   },
+   {
+    "mint": "A2g3o8qxF1jfHKTEd1hk3Gr33QA1PVv8a2t4SV1zpump",
+    "spaet": true,
+    "t": 1798204034.0660236
    }
   ],
   "uebersicht": 1798201036.9623446
