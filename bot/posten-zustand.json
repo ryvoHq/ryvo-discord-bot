@@ -1203,25 +1203,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8848,
+ "laeufe": 8849,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798214788.056293,
    1798216051.555475,
-   1798216351.8315563
+   1798216351.8315563,
+   1798216951.410845
   ],
   "stunde": [
-   {
-    "mint": "mFBfJasoSKHRMoCF1fUBgrqMYrUfv4hFj18ujJWpump",
-    "spaet": true,
-    "t": 1798213175.8459525
-   },
-   {
-    "mint": "DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump",
-    "spaet": true,
-    "t": 1798213310.1678107
-   },
    {
     "mint": "Cs4THV5GV4LWn6oHWY7wD8wsM7MC42xrp44G7Gjppump",
     "spaet": true,
@@ -1455,6 +1446,81 @@
     "spaet": false,
     "symbol": "$PUMP",
     "t": 1798216618.9841676
+   },
+   {
+    "dauer": 348.32901787757874,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "FZdxuxLZurvph9YrRCYvb3fpt6RsFNzeAS5zxAD6pump",
+    "name": "Anarchy 2027",
+    "sol": 0.2052874520000004,
+    "spaet": false,
+    "symbol": "A27",
+    "t": 1798216665.1709032
+   },
+   {
+    "dauer": 87.8389401435852,
+    "ersteller_verkauft": true,
+    "kaeufer": 280,
+    "mint": "CyJHGhMFimkccDX4eiBgxtcrJn1Dj7B91qnMt3cQpump",
+    "name": "POCO",
+    "sol": 85.00535970100003,
+    "spaet": false,
+    "symbol": "POCO",
+    "t": 1798216739.6908426
+   },
+   {
+    "dauer": 117.1775872707367,
+    "ersteller_verkauft": true,
+    "kaeufer": 630,
+    "mint": "3SY91yguQbscCYztFYxBK5DKsjq5iYtiV7mtoFyxpump",
+    "name": "banditt",
+    "sol": 84.5577046009999,
+    "spaet": false,
+    "symbol": "banditt",
+    "t": 1798216758.812924
+   },
+   {
+    "dauer": 373.26139760017395,
+    "ersteller_verkauft": true,
+    "kaeufer": 558,
+    "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+    "name": "tapp",
+    "sol": 85.70412236399991,
+    "spaet": false,
+    "symbol": "TAPP",
+    "t": 1798216767.3072042
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798216777.3222136
+   },
+   {
+    "dauer": 67.55419945716858,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "FYSZAyJfmcrbhxn4FxcAJ3UccLaoULPqNyJ46bkkpump",
+    "name": "if",
+    "sol": 86.661904718,
+    "spaet": false,
+    "symbol": "if",
+    "t": 1798216800.8151495
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798216819.1876426
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798216911.048048
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798216911.0489352
    }
   ],
   "uebersicht": 1798216351.8315563
