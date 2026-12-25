@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8745,
+ "laeufe": 8746,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
-    "name": "Digital Super Inu",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "DSI",
-    "t": 1798184527.7348888
-   },
-   {
-    "mint": "CFG6UYoUossGTT8rbi4MchFYbr6uFufVzWyaF3ynpump",
-    "spaet": true,
-    "t": 1798184555.0037067
-   },
    {
     "dauer": 23.68488073348999,
     "ersteller_verkauft": true,
@@ -1457,6 +1441,11 @@
     "mint": "BEGCvdvY4KEHu6AavLHBJBUucQZNSpFjaz43bhCdpump",
     "spaet": true,
     "t": 1798187830.8373814
+   },
+   {
+    "mint": "HgtqVhw3WATFRjvjF5DsascbHt4J4CAaum9ZKmrVpump",
+    "spaet": true,
+    "t": 1798188012.9769757
    }
   ],
   "uebersicht": 1798186094.1981807
