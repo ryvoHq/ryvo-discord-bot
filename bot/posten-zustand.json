@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8888,
+ "laeufe": 8889,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,33 +1213,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "dauer": 21.171648502349854,
-    "ersteller_verkauft": true,
-    "kaeufer": 46,
-    "mint": "78Ta5NQZTjgeujHtUmKokW9gyCxRazHyM7F3rXcEpump",
-    "name": "sf elitism",
-    "sol": 69.83963869100002,
-    "spaet": false,
-    "symbol": "SfElitism",
-    "t": 1798224152.9849486
-   },
-   {
-    "mint": "71uUYVKisj4wLdhrpAeuJXyMQi9ZhPug62xqFcK8pump",
-    "spaet": true,
-    "t": 1798224187.7434964
-   },
-   {
-    "dauer": 338.0300860404968,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "WfarEP6dgVJpm3hRktK97UZzXpouGU2B21LxcmxJ1DA",
-    "name": "Granny ZORKIN Giant CAPTAIN",
-    "sol": 0.720261175,
-    "spaet": false,
-    "symbol": "GRNNYZR",
-    "t": 1798224426.0223095
-   },
    {
     "mint": "D4o8NWCzd3YPiBsCSFg3QPriknrKoMRSFmxLtzMHkeYa",
     "spaet": true,
@@ -1543,6 +1516,38 @@
     "spaet": false,
     "symbol": "SLOP",
     "t": 1798227610.3372262
+   },
+   {
+    "dauer": 141.95841240882874,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "6MbpvSTSTmxEg5S636StEFFCvd7g7nJmeWRLq11nPGjx",
+    "name": "Pabu",
+    "sol": -0.12049037499999998,
+    "spaet": false,
+    "symbol": "PABU",
+    "t": 1798227763.6986165
+   },
+   {
+    "dauer": 521.0064806938171,
+    "ersteller_verkauft": false,
+    "kaeufer": 424,
+    "mint": "4k97BAenuM5LbfNuimBzDcy2CEVxMhsprktDTRSmpump",
+    "name": "human social",
+    "sol": 64.59685864400008,
+    "spaet": false,
+    "symbol": "humanso",
+    "t": 1798227791.9843483
+   },
+   {
+    "mint": "EijbsGmTWT9LYeJ2RAMqF9L9dRpJrAz8yH3bygi2BxGz",
+    "spaet": true,
+    "t": 1798227799.8499877
+   },
+   {
+    "mint": "GQrsjvQjE8GJU2TezHT2HPEAkybC7LTjzYVs3nXzpump",
+    "spaet": true,
+    "t": 1798227910.7714534
    }
   ],
   "uebersicht": 1798223701.024397
