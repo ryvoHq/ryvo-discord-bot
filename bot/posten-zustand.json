@@ -1203,27 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8760,
+ "laeufe": 8761,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798192482.7246835
+  ],
   "stunde": [
-   {
-    "dauer": 7.84386944770813,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "FSbfcVMhEz6qyytQraEJQCpVXwfis25G3HmyDigTpump",
-    "name": "FORTNITE XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "FORTMAS",
-    "t": 1798188609.0813193
-   },
-   {
-    "mint": "BXJ5s87VrjiJPbeDdJ6KazMcWVzkyjhbLTsSDsHQfHuy",
-    "spaet": true,
-    "t": 1798188787.5821407
-   },
    {
     "mint": "FnHV6bNwChq9fwtGsJu9krT7uTFYgUGpfy2DC598pump",
     "spaet": true,
@@ -1401,6 +1387,33 @@
     "mint": "9xDDNNAwGri9zDdRnsGSE9vrtjszJAuRXAfm3m7PDVd",
     "spaet": true,
     "t": 1798192000.3273382
+   },
+   {
+    "mint": "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump",
+    "spaet": true,
+    "t": 1798192283.152166
+   },
+   {
+    "dauer": 110.96923470497131,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "GvrRabtjGdqCSFk2nutNmi57YTjGs31Yn5DBL9fbpump",
+    "name": "CHIP WAR",
+    "sol": 0.05517680299999978,
+    "spaet": false,
+    "symbol": "MATCH",
+    "t": 1798192291.4424284
+   },
+   {
+    "dauer": 1780.9300589561462,
+    "ersteller_verkauft": true,
+    "kaeufer": 601,
+    "mint": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
+    "name": "Jelly Stamps",
+    "sol": 77.7760897739998,
+    "spaet": false,
+    "symbol": "STAMP",
+    "t": 1798192340.5755584
    }
   ],
   "uebersicht": 1798189740.2923548
