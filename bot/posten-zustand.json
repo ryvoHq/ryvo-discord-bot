@@ -1203,34 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8845,
+ "laeufe": 8846,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798214788.056293
+   1798214788.056293,
+   1798216051.555475
   ],
   "stunde": [
-   {
-    "dauer": 55.538461446762085,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "4jmoGmqpHjDkh7WczJh7csQwmnmnwMgpQdXWSzvWKbGa",
-    "name": "Gold",
-    "sol": 1.3082845670000003,
-    "spaet": false,
-    "symbol": "GOLD",
-    "t": 1798212212.763391
-   },
-   {
-    "mint": "FYtmzgvspFbjPYXcgZWcX8wnh75jUt9i6zaMK3Gwpump",
-    "spaet": true,
-    "t": 1798212324.383785
-   },
-   {
-    "mint": "EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump",
-    "spaet": true,
-    "t": 1798212396.9113877
-   },
    {
     "dauer": 212.32833743095398,
     "ersteller_verkauft": true,
@@ -1454,6 +1434,37 @@
     "spaet": false,
     "symbol": "Twitter",
     "t": 1798215536.3487499
+   },
+   {
+    "mint": "B1o87szek6QuCdkioTweFaE1DR39v5AA9UzdJsgnpump",
+    "spaet": true,
+    "t": 1798215791.396956
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798215837.6166713
+   },
+   {
+    "mint": "H3u9UdcHZ2DrCRgsoFiP5kiUMWA9UzijfrV8yhH9pump",
+    "spaet": true,
+    "t": 1798215838.2559702
+   },
+   {
+    "mint": "CKGJCALjJrtQGxXmVgF24w4PUVnVQFptNd4bfGqHpump",
+    "spaet": true,
+    "t": 1798215858.52455
+   },
+   {
+    "dauer": 637.9698078632355,
+    "ersteller_verkauft": false,
+    "kaeufer": 867,
+    "mint": "2uVX6ZdfciGSKoR7XsRtLq2jaRnR6qk4YPdVdwxfpump",
+    "name": "Larry The Bird",
+    "sol": 85.46865595599976,
+    "spaet": false,
+    "symbol": "Larry",
+    "t": 1798215884.5424676
    }
   ],
   "uebersicht": 1798212688.3341486
