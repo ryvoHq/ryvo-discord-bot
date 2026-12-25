@@ -1203,34 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8734,
+ "laeufe": 8735,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798181530.9823098
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "8yUjYQWKosZmeSTr3wovXygvadPyneYFE3C3AAcjWDox",
-    "spaet": true,
-    "t": 1798181315.3370245
-   },
-   {
-    "mint": "JE2cJBRmodWU9q2hwAiKLkLR14djGdJYafjEvY3jjirX",
-    "spaet": true,
-    "t": 1798181462.0684805
-   },
-   {
-    "dauer": 424.99169850349426,
-    "ersteller_verkauft": true,
-    "kaeufer": 322,
-    "mint": "3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump",
-    "name": "Fronke",
-    "sol": 80.9554237689999,
-    "spaet": false,
-    "symbol": "Fronke",
-    "t": 1798181465.0237124
-   },
    {
     "dauer": 92.29738092422485,
     "ersteller_verkauft": true,
@@ -1394,6 +1371,39 @@
     "spaet": false,
     "symbol": "sm",
     "t": 1798184826.6548133
+   },
+   {
+    "dauer": 189.84565043449402,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "4gEKMCZ64PsfGRWeXT8ZGfF7mz7G1kUAjCGVDhfNpump",
+    "name": "Lucky lady 888",
+    "sol": 0.172794223,
+    "spaet": false,
+    "symbol": "LLC",
+    "t": 1798184992.0583942
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+    "name": "Merry Kekmas",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "KEKMAS",
+    "t": 1798185104.3799102
+   },
+   {
+    "dauer": 279.9629154205322,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "53UBNDAnxhNBKT5LFHBjj1TT2vPFjQJ4mgdMRUyjpump",
+    "name": "MERRY CHRIMAS",
+    "sol": 1.9305559969999984,
+    "spaet": false,
+    "symbol": "HO",
+    "t": 1798185146.334789
    }
   ],
   "uebersicht": 1798182431.2091064
