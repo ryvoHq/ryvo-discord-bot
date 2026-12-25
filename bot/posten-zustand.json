@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8889,
+ "laeufe": 8890,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798227068.957262
   ],
   "stunde": [
-   {
-    "mint": "D4o8NWCzd3YPiBsCSFg3QPriknrKoMRSFmxLtzMHkeYa",
-    "spaet": true,
-    "t": 1798224659.582015
-   },
    {
     "mint": "F6jGGgAyAH53gmARbdnxaWsE7EpsrvXpvFGvES5fpump",
     "spaet": true,
@@ -1548,9 +1543,47 @@
     "mint": "GQrsjvQjE8GJU2TezHT2HPEAkybC7LTjzYVs3nXzpump",
     "spaet": true,
     "t": 1798227910.7714534
+   },
+   {
+    "mint": "BPZwoyAXAuJZaqbtdn7Xu2wQ2XPzEWKrwPdx6yfggskC",
+    "spaet": true,
+    "t": 1798228037.481571
+   },
+   {
+    "dauer": 60.833404541015625,
+    "ersteller_verkauft": true,
+    "kaeufer": 259,
+    "mint": "26CtBpWWfQ1N5Fk58Z2nZdAtSpZUaZnHoMJcHU5Qpump",
+    "name": "Mwezi",
+    "sol": 65.5546372509999,
+    "spaet": false,
+    "symbol": "MWEZI",
+    "t": 1798228048.5371974
+   },
+   {
+    "dauer": 155.25623297691345,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ARGQoipJbjT1YV3oRcTpNemj61kpx7PyQreY27MTpump",
+    "name": "human social",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HUMANSOCIAL",
+    "t": 1798228225.6929982
+   },
+   {
+    "dauer": 8.058608531951904,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "CVR7YorPireQ4iXh3YUXtgN4bdNqPXS5hojZpFxNpump",
+    "name": "The Christmas Runner",
+    "sol": 85.00535910799996,
+    "spaet": false,
+    "symbol": "Jack",
+    "t": 1798228253.736607
    }
   ],
-  "uebersicht": 1798223701.024397
+  "uebersicht": 1798228328.8723836
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
