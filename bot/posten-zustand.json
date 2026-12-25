@@ -1203,68 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8810,
+ "laeufe": 8811,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798204094.9064279,
-   1798205594.5905652
+   1798205594.5905652,
+   1798206246.3752034
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "J4y9uudgt3Gjcmt5P71js8JdT2659TdpHCa5U52AYjpN",
-    "name": "RVALQ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "RVALQ",
-    "t": 1798202396.822748
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5jydgR1YRE7zZTPJLKB6DUuiku8p8o49yq7cycXnSd6k",
-    "name": "CANO",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CANO",
-    "t": 1798202405.1223276
-   },
-   {
-    "dauer": 633.3191888332367,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "HKDtYDEfVfvKeYoA4CtCtT6vGFooLEjL6HuC6zypZKto",
-    "name": "Tiny Husky",
-    "sol": 0.06015127699999989,
-    "spaet": false,
-    "symbol": "HUSKY",
-    "t": 1798202456.0500884
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "859izV9v7hrbU8a85DJi6qobqNuxaqk1wEmzbriE3yRg",
-    "name": "WYTQ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "WYTQ",
-    "t": 1798202469.063602
-   },
-   {
-    "mint": "7dwDRTZe7NfhqVWbWQG5BcKmXh6Qobcyu1LsxuoJyZ4w",
-    "spaet": true,
-    "t": 1798202597.2963963
-   },
-   {
-    "mint": "A1xzawrsSWJh1hGTcbRTs4UZaUhoZfmRXjrt5Wzspump",
-    "spaet": true,
-    "t": 1798202627.737495
-   },
    {
     "mint": "GFqRaxJ5m4xgnBRG1bm4DgikkpdXrrYtQPL718dypump",
     "spaet": true,
@@ -1426,6 +1373,17 @@
     "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
     "spaet": true,
     "t": 1798205844.8007169
+   },
+   {
+    "dauer": 396.2018382549286,
+    "ersteller_verkauft": false,
+    "kaeufer": 702,
+    "mint": "BEq3DM4Rmrm1LgNdZNMY9jE5csdpsizhovvXqzPVpump",
+    "name": "human social",
+    "sol": 85.3016574320001,
+    "spaet": false,
+    "symbol": "humanso",
+    "t": 1798206115.6068904
    }
   ],
   "uebersicht": 1798204695.051622
