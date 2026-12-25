@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8717,
+ "laeufe": 8718,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,28 +1211,6 @@
    1798179077.7196538
   ],
   "stunde": [
-   {
-    "dauer": 113.67500615119934,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "6cb78yfTnTSiCPwMC7xVM1BeyF6fRaCUz5wXEuQfpump",
-    "name": "captain",
-    "sol": 0.27182783600000027,
-    "spaet": false,
-    "symbol": "captain",
-    "t": 1798176484.520504
-   },
-   {
-    "dauer": 757.8231120109558,
-    "ersteller_verkauft": false,
-    "kaeufer": 754,
-    "mint": "HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump",
-    "name": "Solana 3000",
-    "sol": 84.17148044199999,
-    "spaet": false,
-    "symbol": "3000",
-    "t": 1798176617.3296409
-   },
    {
     "dauer": 57.397804260253906,
     "ersteller_verkauft": false,
@@ -1357,6 +1335,17 @@
     "spaet": false,
     "symbol": "ULTRON",
     "t": 1798179910.0600443
+   },
+   {
+    "dauer": 2036.7745449543,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CiRzn4d85xfMnQQoFGG6G9RwJooK7ej7mPq7jSbNpump",
+    "name": "Norad Santa",
+    "sol": -0.256613437,
+    "spaet": false,
+    "symbol": "NS",
+    "t": 1798180109.5574906
    }
   ],
   "uebersicht": 1798178778.1819367
