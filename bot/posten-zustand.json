@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8853,
+ "laeufe": 8854,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,44 +1213,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "dauer": 139.56321716308594,
-    "ersteller_verkauft": true,
-    "kaeufer": 596,
-    "mint": "73y783B87dY1oQvo77eSdsZRfzc2woPg3r8iuQxApump",
-    "name": "SPX6900",
-    "sol": 77.76760027899986,
-    "spaet": false,
-    "symbol": "SPX",
-    "t": 1798214379.9902542
-   },
-   {
-    "dauer": 38.748842000961304,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "6y8Z1wyCtuiV5whJgiRpKW2XnXSfWbmDAJNMquGhpump",
-    "name": "GD",
-    "sol": 1.8802018180000004,
-    "spaet": false,
-    "symbol": "GD",
-    "t": 1798214424.6023448
-   },
-   {
-    "mint": "9dFLFwKaDz14TfmLfGbA7iDUHo8dXirG5BmqdvZGpump",
-    "spaet": true,
-    "t": 1798214463.4564774
-   },
-   {
-    "dauer": 108.7544481754303,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "5i5pPqiFrdBND8Lv5ayNiLuZDPoRMWU3EWuqgjVXpump",
-    "name": "CardPokes",
-    "sol": 0.06343030699999999,
-    "spaet": false,
-    "symbol": "Ufoni",
-    "t": 1798214514.6563284
-   },
    {
     "dauer": 672.888135433197,
     "ersteller_verkauft": false,
@@ -1549,6 +1511,42 @@
     "spaet": false,
     "symbol": "RICK",
     "t": 1798217831.8128905
+   },
+   {
+    "mint": "7Uh8x7s4KUjGkpNk2bLvaUvpRqn1NggK91Yy4YuTpump",
+    "spaet": true,
+    "t": 1798218009.4624615
+   },
+   {
+    "mint": "8UHpBragFV7A1SbB7sWsYMgNPTgtJAptugCCEtRHpump",
+    "spaet": true,
+    "t": 1798218033.352836
+   },
+   {
+    "mint": "CwVDeL9aUo9QnHe76w66qJgdJN56aiPVqMTLifbhpump",
+    "spaet": true,
+    "t": 1798218129.8853903
+   },
+   {
+    "dauer": 6.35815691947937,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "2PPqptg6jtDXaCyiCBMceqmp2291trqaGeMPJ7oYpump",
+    "name": "trademarked Inu™",
+    "sol": 85.00535908299999,
+    "spaet": false,
+    "symbol": "INU™",
+    "t": 1798218143.235803
+   },
+   {
+    "mint": "DkbdmazyNGbx3giEYteZHQXdXAvGJPMBfaw57XLRpump",
+    "spaet": true,
+    "t": 1798218149.1942046
+   },
+   {
+    "mint": "ESqqHcAq6QLyufrMLJEMf8WDvxkMRNKTuwR9KYiWiafT",
+    "spaet": true,
+    "t": 1798218185.9621456
    }
   ],
   "uebersicht": 1798216351.8315563
@@ -1592,8 +1590,8 @@
    "zeit": 1798210805.1391184
   },
   "fvg:xyz:GOLD": {
-   "t": 1798048800000,
-   "zeit": 1798052695.8073552
+   "t": 1798214400000,
+   "zeit": 1798218224.0542862
   },
   "fvg:xyz:SP500": {
    "t": 1798200000000,
