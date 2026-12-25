@@ -1203,35 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8721,
+ "laeufe": 8722,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798179077.7196538
   ],
   "stunde": [
-   {
-    "dauer": 119.288991689682,
-    "ersteller_verkauft": true,
-    "kaeufer": 53,
-    "mint": "FgUzUVpy6fkwaKNj1CRf3YpHSAeXLoQAf5DGV14xarpJ",
-    "name": "Nvidia Chip Lock",
-    "sol": 85.00535915000007,
-    "spaet": false,
-    "symbol": "CHIP LOCK",
-    "t": 1798177421.3308024
-   },
-   {
-    "dauer": 82.81051087379456,
-    "ersteller_verkauft": true,
-    "kaeufer": 378,
-    "mint": "4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump",
-    "name": "neuronball",
-    "sol": 83.23522905300037,
-    "spaet": false,
-    "symbol": "neuronball",
-    "t": 1798177430.8837912
-   },
    {
     "dauer": 58.15437316894531,
     "ersteller_verkauft": false,
@@ -1367,6 +1345,21 @@
     "spaet": false,
     "symbol": "PMP",
     "t": 1798180690.0044954
+   },
+   {
+    "mint": "45ekvS4GfMzcsYGzCzHZv9HMdp5M6hKgZGVLVgwipump",
+    "spaet": true,
+    "t": 1798181093.949221
+   },
+   {
+    "mint": "2qA6jPuGrYmMjHCCmqbzJoJ4tg5Pb2BigK4QnJocpump",
+    "spaet": true,
+    "t": 1798181145.6662228
+   },
+   {
+    "mint": "kMGYU6q1FAPYiiYNHTuodcZtC3tGoGJuBgZW3hXpump",
+    "spaet": true,
+    "t": 1798181228.0469093
    }
   ],
   "uebersicht": 1798178778.1819367
