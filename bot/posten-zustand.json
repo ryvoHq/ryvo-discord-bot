@@ -1203,25 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8718,
+ "laeufe": 8719,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798176897.8223326,
    1798179077.7196538
   ],
   "stunde": [
-   {
-    "dauer": 57.397804260253906,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "A3TVF79JUz9Ry8Szod5cftMfueJeEEfcNJVDcm581djj",
-    "name": "rukdor",
-    "sol": 0.47904093899999983,
-    "spaet": false,
-    "symbol": "rkdr",
-    "t": 1798176753.0698388
-   },
    {
     "dauer": 119.288991689682,
     "ersteller_verkauft": true,
@@ -1346,6 +1334,28 @@
     "spaet": false,
     "symbol": "NS",
     "t": 1798180109.5574906
+   },
+   {
+    "dauer": 143.32459568977356,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3zXt1gHXmB7imrZBQe3gh4wmc6MCrL2TBcUbzR1Tpump",
+    "name": "IM RICH",
+    "sol": 7.635516480999997,
+    "spaet": false,
+    "symbol": "$RICH",
+    "t": 1798180546.7972577
+   },
+   {
+    "dauer": 101.4313554763794,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "4uofjrPtUHRx97WExCkf1nBtKVqZVwuc3qwjJszq8MsK",
+    "name": "Brave Tiger",
+    "sol": 1.4280956409999976,
+    "spaet": false,
+    "symbol": "TIGER",
+    "t": 1798180571.329611
    }
   ],
   "uebersicht": 1798178778.1819367
