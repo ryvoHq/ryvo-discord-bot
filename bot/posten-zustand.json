@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8849,
+ "laeufe": 8850,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,16 +1213,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "mint": "Cs4THV5GV4LWn6oHWY7wD8wsM7MC42xrp44G7Gjppump",
-    "spaet": true,
-    "t": 1798213365.7300289
-   },
-   {
-    "mint": "Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU",
-    "spaet": true,
-    "t": 1798213589.368803
-   },
    {
     "dauer": 165.87242245674133,
     "ersteller_verkauft": true,
@@ -1521,6 +1511,17 @@
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
     "t": 1798216911.0489352
+   },
+   {
+    "dauer": 264.14051628112793,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "7nudz4o8PaKL9Wm4TcpJ86hTxhKfxSbZtpAd8thNZGky",
+    "name": "ECHOZ",
+    "sol": 0.19182348100000035,
+    "spaet": false,
+    "symbol": "ECHOZ",
+    "t": 1798217180.9167132
    }
   ],
   "uebersicht": 1798216351.8315563
