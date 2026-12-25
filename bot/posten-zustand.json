@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8850,
+ "laeufe": 8851,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,39 +1213,6 @@
    1798216951.410845
   ],
   "stunde": [
-   {
-    "dauer": 165.87242245674133,
-    "ersteller_verkauft": true,
-    "kaeufer": 636,
-    "mint": "9Q2eBJATFJd4m2mg3EtNDHgpA7oo51XDtg8BNp9cpump",
-    "name": "Christmas Inu",
-    "sol": 84.18936483899994,
-    "spaet": false,
-    "symbol": "CI",
-    "t": 1798213670.8374796
-   },
-   {
-    "dauer": 94.64956164360046,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "JDqC1incMBqbg3Biuy2YTwfqSfKMNq1kxD9ZZkBWKqRt",
-    "name": "MIBAEL",
-    "sol": 0.19065169800000004,
-    "spaet": false,
-    "symbol": "MIB",
-    "t": 1798213686.0500042
-   },
-   {
-    "dauer": 0.9694931507110596,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "n2TXcdZpCbdVqNfgVtJrQSRaDRepAPUth4dZPnvpump",
-    "name": "ARRAKEEN",
-    "sol": 85.00535905899999,
-    "spaet": false,
-    "symbol": "ARRAKEEN",
-    "t": 1798213891.3207736
-   },
    {
     "mint": "AboDsez8LSwnmfJrESrL3aLzpVg7w3a4oFC5MzACpump",
     "spaet": true,
@@ -1522,6 +1489,39 @@
     "spaet": false,
     "symbol": "ECHOZ",
     "t": 1798217180.9167132
+   },
+   {
+    "dauer": 468.8989598751068,
+    "ersteller_verkauft": false,
+    "kaeufer": 72,
+    "mint": "9L9zzepE4cRxvytQUuXbUCm3vBQMyThFmEQppUwXpump",
+    "name": "A Horse Everyday",
+    "sol": 85.00535918199992,
+    "spaet": false,
+    "symbol": "Horse",
+    "t": 1798217258.4860756
+   },
+   {
+    "dauer": 51.097496509552,
+    "ersteller_verkauft": true,
+    "kaeufer": 102,
+    "mint": "34UNThhTLYnYj4q3jvNjEQ1GUNxXHm7jpV8Wq7Yjpump",
+    "name": "Elon Musk Metacoin",
+    "sol": 84.99229258099996,
+    "spaet": false,
+    "symbol": "Rocketman",
+    "t": 1798217296.1100745
+   },
+   {
+    "dauer": 133.67434072494507,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "2bDnns3GNkZsRq79ziSPbZQYFpdhsYcCUHCVVyFk6CAG",
+    "name": "Ghost Viking 2.0",
+    "sol": 1.4137875920000003,
+    "spaet": false,
+    "symbol": "GHOST",
+    "t": 1798217348.185534
    }
   ],
   "uebersicht": 1798216351.8315563
