@@ -1203,27 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8839,
+ "laeufe": 8840,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 544.847738981247,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "CrfuaHtpFSM59bZ6JyQaxbNiiHyaXpMWCUWErcDYpump",
-    "name": "Felatio Token",
-    "sol": 0.07027001799999957,
-    "spaet": false,
-    "symbol": "FELA",
-    "t": 1798210690.2472496
-   },
-   {
-    "mint": "77AraHV7XkTjSt11C6ZkY7vfB79AYrExCvFqGA52pump",
-    "spaet": true,
-    "t": 1798210844.473695
-   },
    {
     "dauer": 160.63745164871216,
     "ersteller_verkauft": true,
@@ -1388,6 +1372,33 @@
     "mint": "AboDsez8LSwnmfJrESrL3aLzpVg7w3a4oFC5MzACpump",
     "spaet": true,
     "t": 1798213979.336753
+   },
+   {
+    "dauer": 139.56321716308594,
+    "ersteller_verkauft": true,
+    "kaeufer": 596,
+    "mint": "73y783B87dY1oQvo77eSdsZRfzc2woPg3r8iuQxApump",
+    "name": "SPX6900",
+    "sol": 77.76760027899986,
+    "spaet": false,
+    "symbol": "SPX",
+    "t": 1798214379.9902542
+   },
+   {
+    "dauer": 38.748842000961304,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "6y8Z1wyCtuiV5whJgiRpKW2XnXSfWbmDAJNMquGhpump",
+    "name": "GD",
+    "sol": 1.8802018180000004,
+    "spaet": false,
+    "symbol": "GD",
+    "t": 1798214424.6023448
+   },
+   {
+    "mint": "9dFLFwKaDz14TfmLfGbA7iDUHo8dXirG5BmqdvZGpump",
+    "spaet": true,
+    "t": 1798214463.4564774
    }
   ],
   "uebersicht": 1798212688.3341486
@@ -1439,8 +1450,8 @@
    "zeit": 1798203793.5166278
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798124400000,
-   "zeit": 1798128287.6206226
+   "t": 1798210800000,
+   "zeit": 1798214487.1850898
   },
   "smt:BTC:ETH": {
    "t": 1798182000000,
