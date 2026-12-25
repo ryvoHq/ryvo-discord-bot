@@ -1203,35 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8768,
+ "laeufe": 8769,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798192482.7246835
+   1798192482.7246835,
+   1798194635.2082665
   ],
   "stunde": [
-   {
-    "dauer": 189.14891147613525,
-    "ersteller_verkauft": true,
-    "kaeufer": 29,
-    "mint": "HRoSARFQ88uF6igCHfRnhaCSCxbAnKKja9jdJ62Vpump",
-    "name": "CATECOIN",
-    "sol": 2.2326542800000015,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798190863.1309643
-   },
-   {
-    "dauer": 458.45453095436096,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "WPgwARXj8Bbo727EPQDV5Sd5CEHpxE9VkboxppVk3cV",
-    "name": "FLASHLIGHT",
-    "sol": 0.12145899099999988,
-    "spaet": false,
-    "symbol": "FLSHLGH",
-    "t": 1798190983.3659468
-   },
    {
     "mint": "En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump",
     "spaet": true,
@@ -1415,6 +1394,17 @@
     "mint": "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump",
     "spaet": true,
     "t": 1798194299.0556083
+   },
+   {
+    "dauer": 652.4628005027771,
+    "ersteller_verkauft": true,
+    "kaeufer": 455,
+    "mint": "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP",
+    "name": "Help Everyone",
+    "sol": 77.73613083699968,
+    "spaet": false,
+    "symbol": "HELP",
+    "t": 1798194506.1689217
    }
   ],
   "uebersicht": 1798193382.8041573
