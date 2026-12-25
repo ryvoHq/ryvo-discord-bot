@@ -1202,26 +1202,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8645,
+ "laeufe": 8646,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798156376.7019005,
    1798157335.635918,
    1798159432.896582
   ],
   "stunde": [
-   {
-    "dauer": 284.0959918498993,
-    "ersteller_verkauft": true,
-    "kaeufer": 637,
-    "mint": "FSQsjTNxGeqojGbUuFfZKtUFnUWteJwzYQZ1LJZ1pump",
-    "name": "superintelligent genie",
-    "sol": 85.00536036600013,
-    "spaet": false,
-    "symbol": "SG",
-    "t": 1798156210.7863457
-   },
    {
     "dauer": 198.67212009429932,
     "ersteller_verkauft": false,
@@ -1394,6 +1382,11 @@
     "mint": "HJzsjkLQSBVPjN5MHDaagnTdncmBT6bADLD1qsTtpump",
     "spaet": true,
     "t": 1798159753.1775768
+   },
+   {
+    "mint": "GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump",
+    "spaet": true,
+    "t": 1798159970.2959385
    }
   ],
   "uebersicht": 1798159432.896582
