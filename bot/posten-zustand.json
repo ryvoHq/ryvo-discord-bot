@@ -1203,24 +1203,13 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8693,
+ "laeufe": 8694,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798171632.1568875
   ],
   "stunde": [
-   {
-    "dauer": 978.2804038524628,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "CreVcq5qJchcPELkWxb9qmqhme1UzwAWTXDneud4pump",
-    "name": "Doomed Rocket",
-    "sol": 0.03230627599999973,
-    "spaet": false,
-    "symbol": "DOOROC",
-    "t": 1798169760.3312268
-   },
    {
     "mint": "69zbEJcZXk2vs33ycQHGSnUbgCc1jwg7y3UMqjJLpump",
     "spaet": true,
@@ -1338,6 +1327,17 @@
     "mint": "Fk78JmSgCXtpgmBoLY7vPqZVr9PU1EhshEgLhikjpump",
     "spaet": true,
     "t": 1798173071.9514701
+   },
+   {
+    "dauer": 673.0728769302368,
+    "ersteller_verkauft": true,
+    "kaeufer": 33,
+    "mint": "CwhiuHhRUAkYNFo8AzqYp7nVbia357Y6q1ECBP1opump",
+    "name": "Santia",
+    "sol": 0.08409495800000207,
+    "spaet": false,
+    "symbol": "santia",
+    "t": 1798173469.8299353
    }
   ],
   "uebersicht": 1798171032.6678662
