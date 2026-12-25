@@ -1203,24 +1203,14 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8777,
+ "laeufe": 8778,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798194635.2082665
+   1798194635.2082665,
+   1798197087.6869607
   ],
   "stunde": [
-   {
-    "dauer": 36.38639807701111,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "BHWBBDa8XGymNtKDdP8JXQAXuqiEdm654TiJDxL7PXvf",
-    "name": "Snoogu Cat",
-    "sol": 0.3934369929999999,
-    "spaet": false,
-    "symbol": "SNOOGU",
-    "t": 1798193242.8490329
-   },
    {
     "mint": "CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump",
     "spaet": true,
@@ -1389,6 +1379,22 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798196690.095674
+   },
+   {
+    "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump",
+    "spaet": true,
+    "t": 1798196932.6707916
+   },
+   {
+    "dauer": 327.21630120277405,
+    "ersteller_verkauft": false,
+    "kaeufer": 620,
+    "mint": "58jk15cs2DtTYLZissxqcrsmboescLHEgJvthypApump",
+    "name": "JellyBall",
+    "sol": 86.01125656699972,
+    "spaet": false,
+    "symbol": "JELLYBALL",
+    "t": 1798197009.7246268
    }
   ],
   "uebersicht": 1798193382.8041573
