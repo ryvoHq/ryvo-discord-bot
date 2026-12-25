@@ -1203,22 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8739,
+ "laeufe": 8740,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 65.30498433113098,
-    "ersteller_verkauft": false,
-    "kaeufer": 90,
-    "mint": "Dh9p6vCW4nCGnvN9uKTpQoPnphuMdNfAFat8Gkfapump",
-    "name": "Solana Classic",
-    "sol": 85.00535922199995,
-    "spaet": false,
-    "symbol": "SOLC",
-    "t": 1798182969.6926534
-   },
    {
     "dauer": 70.91217350959778,
     "ersteller_verkauft": true,
@@ -1398,6 +1387,66 @@
     "spaet": false,
     "symbol": "CHADMAS",
     "t": 1798186324.9230359
+   },
+   {
+    "dauer": 76.40267205238342,
+    "ersteller_verkauft": false,
+    "kaeufer": 83,
+    "mint": "4fA4cDv2zFvXSJGcxQhtsj6xGGVR4n28ZpvNjvszpump",
+    "name": "Pilly",
+    "sol": 85.005359209,
+    "spaet": false,
+    "symbol": "Pilly",
+    "t": 1798186395.3316092
+   },
+   {
+    "mint": "BxTNvuHrx2UUhtfL7aSm5zFJa76TCHSCnPwNme6Rpump",
+    "spaet": true,
+    "t": 1798186399.6930826
+   },
+   {
+    "dauer": 42.39210367202759,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "8Njx45VEFiEu7hvkEHVazRtVUF47fYNwB8d9GVv6tLkq",
+    "name": "Matchbox Time",
+    "sol": 0.09729178500000003,
+    "spaet": false,
+    "symbol": "MATCHBOX",
+    "t": 1798186478.2867036
+   },
+   {
+    "dauer": 66.26027464866638,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "B5HCuLzzcDwUAJvTQKZyJPycyswRV5V4SFd7B55BdSzE",
+    "name": "dovzr black",
+    "sol": -0.07691703899999991,
+    "spaet": false,
+    "symbol": "dovzr",
+    "t": 1798186633.877234
+   },
+   {
+    "dauer": 940.2013146877289,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "HnJJdzU5HL7oRMzDNhXRfQ2NkgvPH8cEP3xn11kgpump",
+    "name": "markous",
+    "sol": 0.025157274000000014,
+    "spaet": false,
+    "symbol": "baby",
+    "t": 1798186680.5420308
+   },
+   {
+    "dauer": 91.8268370628357,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "3fAZmu4zaXANAzTTAYPhNFbmjpS9cDktgbKA4cPapump",
+    "name": "SOLANA XMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SOLMAS",
+    "t": 1798186688.1599424
    }
   ],
   "uebersicht": 1798186094.1981807
