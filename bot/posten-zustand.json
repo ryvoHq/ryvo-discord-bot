@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8931,
+ "laeufe": 8932,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,17 +1212,6 @@
    1798238999.5906818
   ],
   "stunde": [
-   {
-    "dauer": 65.46518921852112,
-    "ersteller_verkauft": true,
-    "kaeufer": 114,
-    "mint": "4KFs6kwAEt4CJYcgnZbKVxUmgWmjsAH5sTzbU8uepump",
-    "name": "degenerate cat",
-    "sol": 85.00535922700007,
-    "spaet": false,
-    "symbol": "degen",
-    "t": 1798236241.8592002
-   },
    {
     "dauer": 88.78202152252197,
     "ersteller_verkauft": true,
@@ -1490,6 +1479,43 @@
     "mint": "5nGnmUgkADaaqVcy5TEbCVEeeKH9Kw4W21u2agmLpump",
     "spaet": true,
     "t": 1798239438.8938742
+   },
+   {
+    "mint": "25oJwbEisF3SihM7PWoseeL8FuGkj2ZQjDDRfasMdsbf",
+    "spaet": true,
+    "t": 1798239690.7290082
+   },
+   {
+    "mint": "2GzH8zFwLpqc6kyZe2ysHjwKQCmSMidvB6PiF526sUfP",
+    "spaet": true,
+    "t": 1798239813.2492206
+   },
+   {
+    "dauer": 69.79627203941345,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "31bx2gRQykQqBr2VdFgk29CSDftLDRtc37x2tRSRsmu5",
+    "name": "lumirus cyclops",
+    "sol": 0.19433298900000007,
+    "spaet": false,
+    "symbol": "LUMIRUS",
+    "t": 1798239833.8330162
+   },
+   {
+    "dauer": 166.48924589157104,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "Ew2mGyS1Ay7BxhQrDSiqC2n8RbhM4oUvMMZJLuiVpump",
+    "name": "puff",
+    "sol": 0.18868468900000007,
+    "spaet": false,
+    "symbol": "puff",
+    "t": 1798239900.0599911
+   },
+   {
+    "mint": "1ScCMRsLNkDX5AKzns5dYhWArsgrKSDPTdowAvhpump",
+    "spaet": true,
+    "t": 1798239924.0283666
    }
   ],
   "uebersicht": 1798239299.3543313
