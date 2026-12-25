@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8772,
+ "laeufe": 8773,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,11 +1211,6 @@
    1798194635.2082665
   ],
   "stunde": [
-   {
-    "mint": "9xDDNNAwGri9zDdRnsGSE9vrtjszJAuRXAfm3m7PDVd",
-    "spaet": true,
-    "t": 1798192000.3273382
-   },
    {
     "mint": "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump",
     "spaet": true,
@@ -1367,6 +1362,17 @@
     "spaet": false,
     "symbol": "WOLFV",
     "t": 1798195415.9541056
+   },
+   {
+    "dauer": 516.0639202594757,
+    "ersteller_verkauft": true,
+    "kaeufer": 55,
+    "mint": "AHbFuBC6GyzHMZEJFHBNL8bVdGxPEZXUHukCunyxpaUN",
+    "name": "Claude | Official",
+    "sol": 85.00437646000003,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798195776.3303723
    }
   ],
   "uebersicht": 1798193382.8041573
