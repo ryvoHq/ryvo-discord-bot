@@ -1203,22 +1203,11 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8750,
+ "laeufe": 8751,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 481.9641215801239,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "DVpED11kWtKL8H1Z7EWdV6xQCrwUVVoVkwZFvS5Fpump",
-    "name": "Porsche",
-    "sol": 0.5990393900000014,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1798185892.8957884
-   },
    {
     "dauer": 0.9840352535247803,
     "ersteller_verkauft": false,
@@ -1439,9 +1428,20 @@
     "spaet": false,
     "symbol": "$MFRG",
     "t": 1798189426.08806
+   },
+   {
+    "dauer": 144.11240410804749,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "5iYcVpDBTMsgGqBjttsDpKA67Q5moRkDmGWfLNCCpump",
+    "name": "SolKeeper ",
+    "sol": 0.3646235210000001,
+    "spaet": false,
+    "symbol": "Keeper",
+    "t": 1798189472.2834444
    }
   ],
-  "uebersicht": 1798186094.1981807
+  "uebersicht": 1798189740.2923548
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
