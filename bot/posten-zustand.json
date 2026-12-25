@@ -1203,19 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8895,
+ "laeufe": 8896,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798226768.7777808,
-   1798227068.957262
+   1798227068.957262,
+   1798230128.6116831
   ],
   "stunde": [
-   {
-    "mint": "54j9GQfhXsLvcTAnanNso98dErwWxYYNxMuNWdrPpump",
-    "spaet": true,
-    "t": 1798226451.1492536
-   },
    {
     "dauer": 1340.8025896549225,
     "ersteller_verkauft": false,
@@ -1559,6 +1555,54 @@
     "spaet": false,
     "symbol": "SHADOW",
     "t": 1798229712.3819175
+   },
+   {
+    "dauer": 288.3711235523224,
+    "ersteller_verkauft": true,
+    "kaeufer": 289,
+    "mint": "HLiMxUMFE5D1ufj4Myy81rmcRamxz9sV6rQLZXunpump",
+    "name": "Wib&Wob",
+    "sol": 85.80310250400002,
+    "spaet": false,
+    "symbol": "Wib&Wob",
+    "t": 1798229868.2931783
+   },
+   {
+    "mint": "CkW8bSXMCCSF8BiUYeNkRwy4tSdevjEWFvcgnPGXpump",
+    "spaet": true,
+    "t": 1798229901.568833
+   },
+   {
+    "dauer": 491.15192222595215,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "ARCaqrd7fT6wc13EL5A1kxVLwMWMyfan6VtAd97Hpump",
+    "name": "Jelly Card",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JELLYCARD",
+    "t": 1798229941.2691379
+   },
+   {
+    "mint": "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump",
+    "spaet": true,
+    "t": 1798229995.729578
+   },
+   {
+    "dauer": 141.7510392665863,
+    "ersteller_verkauft": true,
+    "kaeufer": 319,
+    "mint": "8rmrdNFwpw5TH4aYYAkdndkKVq123PVAQgbNBvFFpump",
+    "name": "Doughecoin",
+    "sol": 83.3335979469999,
+    "spaet": false,
+    "symbol": "Doughe",
+    "t": 1798229996.3437934
+   },
+   {
+    "mint": "GJsqKcKEDz2XDnHoR1zttfXy7GfeoeYcubQhB3A1pump",
+    "spaet": true,
+    "t": 1798230026.8248422
    }
   ],
   "uebersicht": 1798228328.8723836
