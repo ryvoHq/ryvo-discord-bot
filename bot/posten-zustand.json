@@ -1203,41 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8922,
+ "laeufe": 8923,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798234445.6340344,
-   1798234746.1541002
+   1798234746.1541002,
+   1798237499.4277887
   ],
   "stunde": [
-   {
-    "dauer": 100.08450078964233,
-    "ersteller_verkauft": true,
-    "kaeufer": 399,
-    "mint": "8bKTCDkQvP4HmJ33KkXpWBKzCSRxPkhNXKCSCVuvpump",
-    "name": "Scramble",
-    "sol": 79.14147318899992,
-    "spaet": false,
-    "symbol": "Scramble",
-    "t": 1798233683.102016
-   },
-   {
-    "mint": "5GoJpWxWj1igydHnf9BciQNfi7wsadBRh39yjmvH9EiA",
-    "spaet": true,
-    "t": 1798233755.729023
-   },
-   {
-    "dauer": 122.9704704284668,
-    "ersteller_verkauft": true,
-    "kaeufer": 520,
-    "mint": "DcCAsVoCRYhnbJqUMnDVLkY8nXoeTctzZeLnTHxvpump",
-    "name": "Scramble",
-    "sol": 87.4100644199997,
-    "spaet": false,
-    "symbol": "Scramble",
-    "t": 1798233797.4999926
-   },
    {
     "mint": "HrHyyZrgdzdWZDPmjKdChru3tLvGczxAdfnt1vt4pump",
     "spaet": true,
@@ -1510,6 +1484,44 @@
     "mint": "7WPn1AZgLWCsF5C93vs3PUV3d6tks8VVFnvZDBS4pump",
     "spaet": true,
     "t": 1798237174.6873982
+   },
+   {
+    "dauer": 16.851671934127808,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "FuVCRSmx6veHczVg1i6pxWn2Ze86cYEWKsVtN55xpump",
+    "name": "Dr. Elephant",
+    "sol": 85.002396147,
+    "spaet": false,
+    "symbol": "Dr. E",
+    "t": 1798237254.4130843
+   },
+   {
+    "dauer": 153.30539989471436,
+    "ersteller_verkauft": true,
+    "kaeufer": 7,
+    "mint": "H3AyBvHu9RPmNFzEqLAc44ur2qELXJtfUq6CHLdNpump",
+    "name": " Brian Armstrong",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": " Armstrong",
+    "t": 1798237440.6423795
+   },
+   {
+    "dauer": 491.0786519050598,
+    "ersteller_verkauft": true,
+    "kaeufer": 852,
+    "mint": "ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD",
+    "name": "FLOOD",
+    "sol": 92.26818754599958,
+    "spaet": false,
+    "symbol": "FLOOD",
+    "t": 1798237455.3123083
+   },
+   {
+    "mint": "DA98XijmDorHcdmstVKdCjEnkF6A6wkat3Wy3ydxpump",
+    "spaet": true,
+    "t": 1798237494.2937894
    }
   ],
   "uebersicht": 1798235645.4443915
