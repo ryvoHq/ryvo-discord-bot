@@ -1203,32 +1203,15 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8790,
+ "laeufe": 8791,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798197087.6869607,
    1798198287.455631,
    1798198887.0293627,
    1798200436.8684032
   ],
   "stunde": [
-   {
-    "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump",
-    "spaet": true,
-    "t": 1798196932.6707916
-   },
-   {
-    "dauer": 327.21630120277405,
-    "ersteller_verkauft": false,
-    "kaeufer": 620,
-    "mint": "58jk15cs2DtTYLZissxqcrsmboescLHEgJvthypApump",
-    "name": "JellyBall",
-    "sol": 86.01125656699972,
-    "spaet": false,
-    "symbol": "JELLYBALL",
-    "t": 1798197009.7246268
-   },
    {
     "dauer": 108.2316198348999,
     "ersteller_verkauft": true,
@@ -1368,6 +1351,22 @@
     "mint": "FkAXu1AscnR8SGaKfErWgiET3nzS1fSxJ53Hxg2Bpump",
     "spaet": true,
     "t": 1798200341.7243652
+   },
+   {
+    "dauer": 0.007190704345703125,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "kWdGgXoMQJU3yeD85XjTYqftaXX1HfYPsh5GRLGpump",
+    "name": "Still Ticking",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "ROGER",
+    "t": 1798200447.3708105
+   },
+   {
+    "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump",
+    "spaet": true,
+    "t": 1798200597.6110022
    }
   ],
   "uebersicht": 1798197387.7427034
