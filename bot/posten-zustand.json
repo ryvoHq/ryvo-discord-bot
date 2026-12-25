@@ -1203,7 +1203,7 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8710,
+ "laeufe": 8711,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,27 +1211,6 @@
    1798176897.8223326
   ],
   "stunde": [
-   {
-    "dauer": 266.5829772949219,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "GE2StsYf9orajMhHGxc8z93g7nRim59j9oyZ4t5hpump",
-    "name": "white cat",
-    "sol": 1.1179183820000012,
-    "spaet": false,
-    "symbol": "WHITEcAT",
-    "t": 1798174467.9166534
-   },
-   {
-    "mint": "JAcDD718cQgyKdFRdJ4DRQ8F2iLgAAbuXhQWCzQrpump",
-    "spaet": true,
-    "t": 1798174488.6822803
-   },
-   {
-    "mint": "3Ez3sXdcS2VQ3n3bDKBxx3kMC2rWX8hiWSDPQAmMpump",
-    "spaet": true,
-    "t": 1798174489.6600385
-   },
    {
     "mint": "3cfbT3FjWVfergrVprc5tWQZwqBHAx9Qgg9Pnbzrpump",
     "spaet": true,
@@ -1344,6 +1323,17 @@
     "spaet": false,
     "symbol": "neuronball",
     "t": 1798177430.8837912
+   },
+   {
+    "dauer": 58.15437316894531,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "C8sLqVTo7kYBERidX6TCzGNfGW1zpdipgav9w4cBpump",
+    "name": "XPL",
+    "sol": 16.611508671,
+    "spaet": false,
+    "symbol": "XPL",
+    "t": 1798178157.2961004
    }
   ],
   "uebersicht": 1798174712.3541358
