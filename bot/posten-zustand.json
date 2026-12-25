@@ -1202,36 +1202,16 @@
   "Long S&P 500 00:14 UTC, open at 7,419.8"
  ],
  "lab_woche": "2026-W51",
- "laeufe": 8647,
+ "laeufe": 8648,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798157335.635918,
    1798159432.896582,
-   1798160387.1494853
+   1798160387.1494853,
+   1798160687.6083746
   ],
   "stunde": [
-   {
-    "dauer": 63.139068841934204,
-    "ersteller_verkauft": true,
-    "kaeufer": 570,
-    "mint": "ZCv9H65QBjuQb4ELDQhd9RsBQa1X438y89gk1zrpump",
-    "name": "dream big",
-    "sol": 85.00535978199989,
-    "spaet": false,
-    "symbol": "dream",
-    "t": 1798156790.6724396
-   },
-   {
-    "mint": "EiChkALth7b4qwudEipA6RpDTiAs1EYQ8NxUuAPYpump",
-    "spaet": true,
-    "t": 1798156933.9602733
-   },
-   {
-    "mint": "CycsMZ2mt3bsjyoicWsaEnCmDbLD7Ue838jxwHB8pump",
-    "spaet": true,
-    "t": 1798156961.221335
-   },
    {
     "dauer": 97.49967002868652,
     "ersteller_verkauft": true,
@@ -1421,6 +1401,38 @@
     "spaet": false,
     "symbol": "PrepH",
     "t": 1798160384.0522196
+   },
+   {
+    "mint": "H2e4rXjN1jg8oohx2CjeourTqWn8JEAKmiJwYvHbREZh",
+    "spaet": true,
+    "t": 1798160431.9856062
+   },
+   {
+    "dauer": 38.81782078742981,
+    "ersteller_verkauft": true,
+    "kaeufer": 64,
+    "mint": "ERDqZJyCNwz2YHs4BKNbjW822m7wRCgTB7qQT3zJpump",
+    "name": "PopDeng",
+    "sol": 85.00535913800002,
+    "spaet": false,
+    "symbol": "POPDENG",
+    "t": 1798160461.2373893
+   },
+   {
+    "dauer": 454.3566560745239,
+    "ersteller_verkauft": true,
+    "kaeufer": 631,
+    "mint": "3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump",
+    "name": "Christmas Coin",
+    "sol": 85.00536167299984,
+    "spaet": false,
+    "symbol": "Christmas",
+    "t": 1798160547.2226138
+   },
+   {
+    "mint": "HBYMi3RGKkG7K6FbWZVcMG7vVQbAQHVhAErGnQZspump",
+    "spaet": true,
+    "t": 1798160573.768167
    }
   ],
   "uebersicht": 1798159432.896582
