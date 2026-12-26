@@ -1208,25 +1208,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9230,
+ "laeufe": 9231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798320419.197658,
    1798320419.197658,
-   1798321319.6331582
+   1798321319.6331582,
+   1798323189.4310503
   ],
   "stunde": [
-   {
-    "mint": "4pCJ5s6fJZ9C2BzJnQieSRWmvshoqVDYaXmeMQpnpump",
-    "spaet": true,
-    "t": 1798319409.0820892
-   },
-   {
-    "mint": "ETMKmSr5KF5UpdjRBEVw654kLKFpo8WjvccgmWhspump",
-    "spaet": true,
-    "t": 1798319559.0637908
-   },
    {
     "dauer": 75.26760363578796,
     "ersteller_verkauft": false,
@@ -1553,6 +1544,22 @@
     "spaet": false,
     "symbol": "KOZMU",
     "t": 1798322861.5856285
+   },
+   {
+    "dauer": 182.1095473766327,
+    "ersteller_verkauft": true,
+    "kaeufer": 430,
+    "mint": "2Rh5t6j53iHTxvfJqLBBuSqbGYqJHobtRXztYcDrpump",
+    "name": "sugarinu",
+    "sol": 78.36823423400003,
+    "spaet": false,
+    "symbol": "sugarinu",
+    "t": 1798322901.2326021
+   },
+   {
+    "mint": "ETeHc3wbCvYaPSih53Lyys3VseFxkRRNn9hS2vUtbVME",
+    "spaet": true,
+    "t": 1798322959.1219656
    }
   ],
   "uebersicht": 1798319819.2021601
