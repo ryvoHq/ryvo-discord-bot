@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8958,
+ "laeufe": 8959,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,22 +1210,6 @@
    1798244519.3905618
   ],
   "stunde": [
-   {
-    "mint": "EwDXBhVTQ5z5oNgTDSXkMzMdPNNjMoLvWtha1iRypump",
-    "spaet": true,
-    "t": 1798243779.01111
-   },
-   {
-    "dauer": 55.01898741722107,
-    "ersteller_verkauft": true,
-    "kaeufer": 347,
-    "mint": "HsEt8xFtr95HQqJCDhAPFyKF4BoWWMptdBZdjzN1pump",
-    "name": "Mechazilla",
-    "sol": 85.00535960599998,
-    "spaet": false,
-    "symbol": "MECHAZILLA",
-    "t": 1798243885.173661
-   },
    {
     "dauer": 1332.703624010086,
     "ersteller_verkauft": false,
@@ -1472,6 +1456,33 @@
     "mint": "Hz8BcvVaV9cJLYtmoUqKsAJjFE6iZNvW2aHf2ostpump",
     "spaet": true,
     "t": 1798247166.9820755
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
+    "name": "Pepe++",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Pepe++",
+    "t": 1798247285.5783021
+   },
+   {
+    "mint": "8hghKpuTDzSb43fmpaHyoVR9d6WtmESzwFKLLRNjpump",
+    "spaet": true,
+    "t": 1798247364.1981733
+   },
+   {
+    "dauer": 160.58167958259583,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "3JqCxCehPRCeZgxa1we1C3MmrSAryFqFCU9JokoFpump",
+    "name": "SOL 2027",
+    "sol": 0.26060389700000014,
+    "spaet": false,
+    "symbol": "SOL7",
+    "t": 1798247435.6115732
    }
   ],
   "uebersicht": 1798247283.2023904
