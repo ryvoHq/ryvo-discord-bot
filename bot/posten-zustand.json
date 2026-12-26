@@ -1202,35 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8988,
+ "laeufe": 8989,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798255266.706258
   ],
   "stunde": [
-   {
-    "dauer": 117.11094927787781,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "CphPxgsPovJ2smq8inAZtvqko3JNX7om7YErsmoNpump",
-    "name": "SexySanta",
-    "sol": 0.7298519000000002,
-    "spaet": false,
-    "symbol": "SexyS",
-    "t": 1798252123.0353286
-   },
-   {
-    "dauer": 87.84871768951416,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "HdWX4gTrJ3jyg9VKdULMg3YnVXYzbtdcnsGj5B6Rpump",
-    "name": "BAILZO",
-    "sol": 85.00535919,
-    "spaet": false,
-    "symbol": "BAILZO",
-    "t": 1798252215.6290364
-   },
    {
     "mint": "uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
     "spaet": true,
@@ -1510,6 +1488,17 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1798255476.7136652
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump",
+    "name": "Starknet Terminal",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "STARKT",
+    "t": 1798255584.4730518
    }
   ],
   "uebersicht": 1798254609.3080614
