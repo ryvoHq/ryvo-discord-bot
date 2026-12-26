@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8955,
+ "laeufe": 8956,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,33 +1211,6 @@
    1798244519.3905618
   ],
   "stunde": [
-   {
-    "dauer": 110.24408626556396,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "9xYbKf342vaE4Cr1JLUnbiu7tYRwP8B9DotbVRgrpump",
-    "name": "CHIP WAR",
-    "sol": 0.901663335,
-    "spaet": false,
-    "symbol": "MATCH",
-    "t": 1798242955.369454
-   },
-   {
-    "mint": "12xMH5gf7CCugJDBszVo4QHmRAaBbZm8wLP7h1pzpump",
-    "spaet": true,
-    "t": 1798242987.732734
-   },
-   {
-    "dauer": 294.2782208919525,
-    "ersteller_verkauft": false,
-    "kaeufer": 308,
-    "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
-    "name": "Scanny",
-    "sol": 86.20572352399981,
-    "spaet": false,
-    "symbol": "Scanny",
-    "t": 1798243079.6424825
-   },
    {
     "dauer": 97.68599724769592,
     "ersteller_verkauft": true,
@@ -1458,6 +1431,49 @@
     "mint": "JqMVV5nUTGTGeugqcwfY1cVVoutrsHTeXusUcpupump",
     "spaet": true,
     "t": 1798246078.4933517
+   },
+   {
+    "dauer": 262.69507694244385,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "KAJDxvx8inyZNjTvWkfbwzoUyugZtfgEBcQVPuTpump",
+    "name": "Christmas Cunnilingus coin",
+    "sol": 0.02353728699999981,
+    "spaet": false,
+    "symbol": "CUNNI",
+    "t": 1798246432.0871363
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "n5VioY1cH9BzwzvqecJ4kpgta8vvhPjdgDMAZjppump",
+    "name": "UGR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798246477.0968282
+   },
+   {
+    "mint": "9gJKheY2XD1nC59FTJuF9FVrJPhZktdLsaX8uKdG9dxS",
+    "spaet": true,
+    "t": 1798246582.9812546
+   },
+   {
+    "mint": "61ZQUvdJQ6NHvTZPm1je6mFyusnrb9mypSf3vrkYpump",
+    "spaet": true,
+    "t": 1798246610.7926605
+   },
+   {
+    "dauer": 410.34622597694397,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "FiaRknHqcBantNTzms9hYc56zESw2Zpm8a8REghSC8Z8",
+    "name": "yaridor",
+    "sol": 0.5492047919999985,
+    "spaet": false,
+    "symbol": "yaridor",
+    "t": 1798246667.9289362
    }
   ],
   "uebersicht": 1798243618.9115958
