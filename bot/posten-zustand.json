@@ -1204,48 +1204,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9045,
+ "laeufe": 9046,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798268071.4189324,
    1798269271.228793,
    1798269271.228793
   ],
   "stunde": [
-   {
-    "dauer": 641.756817817688,
-    "ersteller_verkauft": true,
-    "kaeufer": 381,
-    "mint": "CzPf1XX2izj7gNUwoxVKeAMNnzbqfMhnW12VDDeipump",
-    "name": "artificially alive",
-    "sol": 86.28934110300023,
-    "spaet": false,
-    "symbol": "AATS",
-    "t": 1798267908.465137
-   },
-   {
-    "dauer": 186.90092301368713,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "2h5hagMDVKeuMcPKdRVwit8HwnXqPNArz2tdXWokpump",
-    "name": "Porsche",
-    "sol": 0.558143297999999,
-    "spaet": false,
-    "symbol": "cayenne",
-    "t": 1798268011.9759965
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump",
-    "name": "UGR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798268110.881852
-   },
    {
     "mint": "CkqQ9khVKP5TxnWHMBafX5D2HBsnrC1FqRz47SC7pump",
     "spaet": true,
@@ -1494,6 +1460,33 @@
     "spaet": false,
     "symbol": "#MINIBTC",
     "t": 1798271111.1586366
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798271528.7762132
+   },
+   {
+    "dauer": 37.41912317276001,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "E3UbHcNNkR4uBePTD3A9xKUQvZKKyTpnvu8KJQtUF5ao",
+    "name": "SantaclawsBeer",
+    "sol": 0.3304950180000006,
+    "spaet": false,
+    "symbol": "SA26",
+    "t": 1798271571.9951544
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E9JZveGxrda4c1NK6yEStCtY3fQv2c6kgPC9SPVXpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798271636.0691319
    }
   ],
   "uebersicht": 1798269871.3678005
