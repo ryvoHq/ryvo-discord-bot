@@ -1202,25 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9029,
+ "laeufe": 9030,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798263477.9702659,
    1798265923.7662544
   ],
   "stunde": [
-   {
-    "dauer": 267.4057936668396,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "7NKonGDF5XrDJPmpLkGyETx5wMuyPLnjWN8NLsDcZPBa",
-    "name": "Vexekily",
-    "sol": 0.43616150600000014,
-    "spaet": false,
-    "symbol": "VXK",
-    "t": 1798263284.597328
-   },
    {
     "dauer": 1086.5827248096466,
     "ersteller_verkauft": false,
@@ -1387,6 +1375,27 @@
     "spaet": false,
     "symbol": "Claude AI",
     "t": 1798266568.832219
+   },
+   {
+    "dauer": 69.01996517181396,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "DbmW6CNEEmaHpfS7GcYQ8ojoM7fYqosesZ7Me1P3pump",
+    "name": "i lost $173",
+    "sol": -0.04270041600000011,
+    "spaet": false,
+    "symbol": "lost",
+    "t": 1798266963.937225
+   },
+   {
+    "mint": "C2mxecfqh5YSVfsnEzGP52dHtPyCbWF8HgX1GCrEpump",
+    "spaet": true,
+    "t": 1798267038.5640223
+   },
+   {
+    "mint": "FhUZt7DP6tf3Uk63uUNwzDmKMRu4qpbVY8oVvry5pump",
+    "spaet": true,
+    "t": 1798267093.7999895
    }
   ],
   "uebersicht": 1798266223.8398595
