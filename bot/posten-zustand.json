@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8970,
+ "laeufe": 8971,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,27 +1212,6 @@
    1798250638.2672412
   ],
   "stunde": [
-   {
-    "mint": "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump",
-    "spaet": true,
-    "t": 1798247112.6777182
-   },
-   {
-    "mint": "Hz8BcvVaV9cJLYtmoUqKsAJjFE6iZNvW2aHf2ostpump",
-    "spaet": true,
-    "t": 1798247166.9820755
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
-    "name": "Pepe++",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Pepe++",
-    "t": 1798247285.5783021
-   },
    {
     "mint": "8hghKpuTDzSb43fmpaHyoVR9d6WtmESzwFKLLRNjpump",
     "spaet": true,
@@ -1533,9 +1512,25 @@
     "mint": "8H9x88XnmL1ckvAHrSHFfBh3eztLqBpDgAV57pF5coc5",
     "spaet": true,
     "t": 1798250597.9811783
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1798250687.4132516
+   },
+   {
+    "mint": "5f5rS8uNmeNPY1VP6qmN7D4wTQy68Lvm4Lf3iZJppump",
+    "spaet": true,
+    "t": 1798250842.2685614
    }
   ],
-  "uebersicht": 1798247283.2023904
+  "uebersicht": 1798250937.9071627
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
