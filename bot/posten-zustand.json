@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9012,
+ "laeufe": 9013,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,17 +1210,6 @@
    1798261977.6106398
   ],
   "stunde": [
-   {
-    "dauer": 137.17496871948242,
-    "ersteller_verkauft": true,
-    "kaeufer": 416,
-    "mint": "6zQygNNLdTbzLAxsVFj6mRZHwCQVyEJDxanuvQBxpump",
-    "name": "Branch",
-    "sol": 85.00536049099989,
-    "spaet": false,
-    "symbol": "BRANCH",
-    "t": 1798258763.6668944
-   },
    {
     "mint": "5223yHRXkkUvp1jjhammddPndzrf81W2yDsPuTGLpump",
     "spaet": true,
@@ -1321,9 +1310,63 @@
     "spaet": false,
     "symbol": "FLYTRADER",
     "t": 1798262190.8683822
+   },
+   {
+    "dauer": 50.108664989471436,
+    "ersteller_verkauft": true,
+    "kaeufer": 78,
+    "mint": "4maJYVX8vgX8GC9HjiC1VxVAdQdMJY6JhHzcoAyWhHjS",
+    "name": "Flytrader",
+    "sol": 77.63139833899992,
+    "spaet": false,
+    "symbol": "FLY",
+    "t": 1798262278.2098858
+   },
+   {
+    "dauer": 299.30561447143555,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "2LjQqezyFwg1VL8SeQCDTqj2Xu365HKcLD9Z3PDcYK6z",
+    "name": "Zebra",
+    "sol": -0.09087176099999952,
+    "spaet": false,
+    "symbol": "ZEBRA",
+    "t": 1798262325.4433115
+   },
+   {
+    "mint": "5Ai7QCHEQM5FANLzVt55QRgp4j9a5ycwhoTxqonnpump",
+    "spaet": true,
+    "t": 1798262467.3705502
+   },
+   {
+    "mint": "Cu12HSxJFyfTytFsBne6wGrjvsZupNyEwYgHYVCeZmWe",
+    "spaet": true,
+    "t": 1798262510.7133102
+   },
+   {
+    "dauer": 295.33104705810547,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "xgire5ycdQJQCfsg8Vbt2BR3M1URCpetjLYYwp3pump",
+    "name": "$CHIMPSHOT",
+    "sol": -0.10576237000000024,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1798262515.071536
+   },
+   {
+    "dauer": 328.7982623577118,
+    "ersteller_verkauft": false,
+    "kaeufer": 231,
+    "mint": "Dvpfo96fQScp6Ay51KYEYF9oKnZ63PUbxM227P87pump",
+    "name": "GANTRA",
+    "sol": 82.84329829599992,
+    "spaet": false,
+    "symbol": "GANTRA",
+    "t": 1798262539.091432
    }
   ],
-  "uebersicht": 1798258928.5552368
+  "uebersicht": 1798262577.869502
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
