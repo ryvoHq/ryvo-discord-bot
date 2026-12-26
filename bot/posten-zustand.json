@@ -1204,18 +1204,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9112,
+ "laeufe": 9113,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798286989.5783086
+   1798286989.5783086,
+   1798290353.738704
   ],
   "stunde": [
-   {
-    "mint": "9FguthkTJamDFg6FfFDtasgHyTcJpjDZnd3x9PJ8pump",
-    "spaet": true,
-    "t": 1798286656.9423268
-   },
    {
     "dauer": 299.9645516872406,
     "ersteller_verkauft": false,
@@ -1331,6 +1327,28 @@
     "spaet": false,
     "symbol": "YZY",
     "t": 1798289601.5520632
+   },
+   {
+    "dauer": 101.04805088043213,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "FHq5zcUx8VuEg4KFnghrdHeqMPWsNiPbTV1B37gkpump",
+    "name": "AXIOM ",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AXIOM",
+    "t": 1798290307.0678506
+   },
+   {
+    "dauer": 576.3809895515442,
+    "ersteller_verkauft": true,
+    "kaeufer": 398,
+    "mint": "39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump",
+    "name": "Effective Accelerationism",
+    "sol": 84.24684555099999,
+    "spaet": false,
+    "symbol": "e/acc",
+    "t": 1798290342.5409584
    }
   ],
   "uebersicht": 1798289152.4793036
