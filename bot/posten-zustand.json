@@ -1208,60 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9222,
+ "laeufe": 9223,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798317377.2897983,
    1798318877.251295,
    1798320419.197658,
    1798320419.197658
   ],
   "stunde": [
-   {
-    "dauer": 467.56391501426697,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3woJYDChn1ebyqKXLVCoo4rggXE332modW5B8AiYpump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798317160.9254034
-   },
-   {
-    "dauer": 101.90523862838745,
-    "ersteller_verkauft": true,
-    "kaeufer": 217,
-    "mint": "6nRSVqBCW9gxfykeCbr44efAm5DcbEbTS645sMkjpump",
-    "name": "Zergification",
-    "sol": 85.00535937800004,
-    "spaet": false,
-    "symbol": "ZERG",
-    "t": 1798317298.038126
-   },
-   {
-    "dauer": 607.885552406311,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "31UhdfiLHBBpjDYyggkAhTVEMteiWjLuFtghMM7Ypump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798317301.0044596
-   },
-   {
-    "dauer": 93.11309146881104,
-    "ersteller_verkauft": true,
-    "kaeufer": 621,
-    "mint": "4hKBAWqBrM3mu7VAvSQ38t45cRFNdZ1EE4s5Uobnpump",
-    "name": "Nvidia Inu",
-    "sol": 85.00536015799982,
-    "spaet": false,
-    "symbol": "NI",
-    "t": 1798317381.4615896
-   },
    {
     "dauer": 854.495288848877,
     "ersteller_verkauft": true,
@@ -1588,6 +1543,43 @@
     "mint": "Hek8PwrVuo6xsnKNWsoTm3GFT1dtrnX1QUD9Aouxpump",
     "spaet": true,
     "t": 1798320530.6682136
+   },
+   {
+    "dauer": 85.39596891403198,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "2e6DRWx2gJ9WvesFsrpi2FGtmMwwN5zXb2ULnPK9pump",
+    "name": "BeeBrain",
+    "sol": 84.71340271999988,
+    "spaet": false,
+    "symbol": "BEEBRAIN",
+    "t": 1798320775.0642226
+   },
+   {
+    "mint": "AkMwGUMxFNdva4Jr12GkaE7cQoDUHUu2ehVBj298pump",
+    "spaet": true,
+    "t": 1798320845.6887257
+   },
+   {
+    "mint": "HPQ2wmBJcpeAq5fRQf2F1vjmEgbHYQP1AxowYrPgpump",
+    "spaet": true,
+    "t": 1798320933.2233377
+   },
+   {
+    "dauer": 0.000164031982421875,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+    "name": "One Dollar Pilly",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$1PILLY",
+    "t": 1798320957.8281305
+   },
+   {
+    "mint": "3HGLCr8FWH1vZdoHbNmMJhK87MTXf15RgNHQd5tcpump",
+    "spaet": true,
+    "t": 1798320983.2738533
    }
   ],
   "uebersicht": 1798319819.2021601
