@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9035,
+ "laeufe": 9036,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,28 +1212,6 @@
    1798268071.4189324
   ],
   "stunde": [
-   {
-    "dauer": 271.2392430305481,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "41Qs29KWK2TsyryumjiiESsDN5C6rxC1md16ed5Mpump",
-    "name": "the rabbitt snow ",
-    "sol": 0.2888781249999972,
-    "spaet": false,
-    "symbol": "$NOW",
-    "t": 1798265201.1697981
-   },
-   {
-    "dauer": 630.3606925010681,
-    "ersteller_verkauft": false,
-    "kaeufer": 65,
-    "mint": "BMGSrYM3c1kXx1qorPohD2wvoY4B8RRHh7uCPCo3pump",
-    "name": "CIRCLEDATA",
-    "sol": 85.00535919800002,
-    "spaet": false,
-    "symbol": "CIRCLEDATA",
-    "t": 1798265282.832076
-   },
    {
     "dauer": 167.1325204372406,
     "ersteller_verkauft": true,
@@ -1378,6 +1356,28 @@
     "mint": "CkqQ9khVKP5TxnWHMBafX5D2HBsnrC1FqRz47SC7pump",
     "spaet": true,
     "t": 1798268278.9392543
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump",
+    "name": "Anonymous Zebra",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ZEAL",
+    "t": 1798268785.050044
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "SikJTkMYYXVQT6rZoVWCfMKFvazbCxuLS6i5osXpump",
+    "name": "Cyber Agent Cash",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CAC",
+    "t": 1798268915.5923138
    }
   ],
   "uebersicht": 1798266223.8398595
