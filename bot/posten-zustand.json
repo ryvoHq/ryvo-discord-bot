@@ -1208,36 +1208,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9125,
+ "laeufe": 9126,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798290353.738704,
    1798293698.939427
   ],
   "stunde": [
-   {
-    "dauer": 101.04805088043213,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "FHq5zcUx8VuEg4KFnghrdHeqMPWsNiPbTV1B37gkpump",
-    "name": "AXIOM ",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AXIOM",
-    "t": 1798290307.0678506
-   },
-   {
-    "dauer": 576.3809895515442,
-    "ersteller_verkauft": true,
-    "kaeufer": 398,
-    "mint": "39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump",
-    "name": "Effective Accelerationism",
-    "sol": 84.24684555099999,
-    "spaet": false,
-    "symbol": "e/acc",
-    "t": 1798290342.5409584
-   },
    {
     "dauer": 516.553421497345,
     "ersteller_verkauft": true,
@@ -1415,6 +1392,22 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798293689.183414
+   },
+   {
+    "dauer": 378.4330093860626,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "DTdpZTDBGdVFEq6dnBS4YhZyjXhtD6pkJkLuXusTU3gD",
+    "name": "Brave Whale",
+    "sol": 0.9629621280000014,
+    "spaet": false,
+    "symbol": "WHALE",
+    "t": 1798293705.6253335
+   },
+   {
+    "mint": "G1W8sQfHhL6wZw94ePH8WgexyiEyQUtxCmhJTSFypump",
+    "spaet": true,
+    "t": 1798293966.2524242
    }
   ],
   "uebersicht": 1798292799.0020332
