@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9245,
+ "laeufe": 9246,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,22 +1219,6 @@
    1798327137.0159006
   ],
   "stunde": [
-   {
-    "mint": "E1A7mdyLigdnw9mQYuBcNTX4CVMtMwD2YGpbqmehpump",
-    "spaet": true,
-    "t": 1798323602.9775362
-   },
-   {
-    "dauer": 1109.3734135627747,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "5rwu5t3wyXtGFzxrppNDCPhfjs2DVrLJJfs6voxenckL",
-    "name": "JellyTerminal",
-    "sol": 85.36096068400005,
-    "spaet": false,
-    "symbol": "JELLYT",
-    "t": 1798323700.4766247
-   },
    {
     "mint": "3BmAinJikLMA5WjFZD4HctK1U18Q3GazSE7GtMptpump",
     "spaet": true,
@@ -1502,6 +1486,28 @@
     "spaet": false,
     "symbol": "Buy",
     "t": 1798327023.8908162
+   },
+   {
+    "dauer": 816.0003895759583,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "6X9abczZdqGan5VD19jdjFwLi6WhFUucCAjD8vC4pump",
+    "name": "GrokBOT",
+    "sol": 0.14408111899999995,
+    "spaet": false,
+    "symbol": "GrokBOT",
+    "t": 1798327293.0503428
+   },
+   {
+    "dauer": 436.3453712463379,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "CwrHrGNGH2ieEd6tFLMxVWT8fkNAjpYDy5WwcB3jpump",
+    "name": "$OVERLORD",
+    "sol": 0.03940028600000004,
+    "spaet": false,
+    "symbol": "OVL",
+    "t": 1798327321.7238219
    }
   ],
   "uebersicht": 1798327137.0159006
