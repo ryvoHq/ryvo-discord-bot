@@ -1202,35 +1202,11 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9003,
+ "laeufe": 9004,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798256466.9521744
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 737.4017441272736,
-    "ersteller_verkauft": false,
-    "kaeufer": 340,
-    "mint": "BY9LbL7H8bCF3GJku4VHMhGyd8KUvVf1D8oUaR9BjmX3",
-    "name": "James Torres⁠",
-    "sol": 82.69460401199991,
-    "spaet": false,
-    "symbol": "JAMES",
-    "t": 1798256413.5462763
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "52VDUffEGsdPNZfF2MaD2WiuphsSvBuGG7VAVPj5pump",
-    "name": "Cyber Agent Cash",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CAC",
-    "t": 1798256470.3914974
-   },
    {
     "mint": "D8KdM9T4qUgm3Bk2xTHj52PWUboS9REfu8FfyZNMpump",
     "spaet": true,
@@ -1411,6 +1387,17 @@
     "mint": "CFXVoFq9sTkPeFcbnV37ZHhizhf4BH7EwQvTiLfpump",
     "spaet": true,
     "t": 1798259783.5447886
+   },
+   {
+    "dauer": 1069.868100643158,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "E4e8WvHvBqLQfjfBKBn9DekvRWz1iUDA7jGrqegppump",
+    "name": "MVKBB",
+    "sol": 0.15582057000000007,
+    "spaet": false,
+    "symbol": "🪙",
+    "t": 1798259978.3574393
    }
   ],
   "uebersicht": 1798258928.5552368
