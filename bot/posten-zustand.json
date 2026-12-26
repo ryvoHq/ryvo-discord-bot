@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9156,
+ "laeufe": 9157,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,17 +1216,6 @@
    1798300103.1115654
   ],
   "stunde": [
-   {
-    "dauer": 108.15099954605103,
-    "ersteller_verkauft": true,
-    "kaeufer": 402,
-    "mint": "CW8a2SNoUe5iX3TNruTuufgUJst9J8grrYvAjxeKm9xF",
-    "name": "GrokPod",
-    "sol": 78.67974166399974,
-    "spaet": false,
-    "symbol": "GrokPod",
-    "t": 1798298799.4419756
-   },
    {
     "mint": "EoyBk4D8tRS2wykAQR1D1JyoMZg2XU71JkENr2xJpump",
     "spaet": true,
@@ -1442,6 +1431,38 @@
     "spaet": false,
     "symbol": "Hinode",
     "t": 1798302195.9130454
+   },
+   {
+    "mint": "AyPnG3d1P7nVMsYgFrvq2rCyyzb7ohMPbySt8JLBpump",
+    "spaet": true,
+    "t": 1798302350.3812275
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Defv1iX6riL8GH4EXBtimnToq2ZPtfqx9nfstH9pump",
+    "name": "Strategic Oil American Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOAR",
+    "t": 1798302455.2653396
+   },
+   {
+    "dauer": 74.98594880104065,
+    "ersteller_verkauft": true,
+    "kaeufer": 509,
+    "mint": "B1XRiMuK9Z3uLGjq2EaEqtoevU9Q5pE7duPQDugLpump",
+    "name": "Margie Rose",
+    "sol": 85.00535975899994,
+    "spaet": false,
+    "symbol": "Rose",
+    "t": 1798302470.8240895
+   },
+   {
+    "mint": "4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump",
+    "spaet": true,
+    "t": 1798302527.8472722
    }
   ],
   "uebersicht": 1798300103.1115654
