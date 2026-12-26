@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-25",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-25",
- "ebenen_krypto": "2026-12-25",
+ "ebenen_krypto": "2026-12-26",
  "ebenen_trad": "2026-12-25",
  "ezb_tag": "2026-12-24",
  "gesehen": [
@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9021,
+ "laeufe": 9022,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,28 +1210,6 @@
    1798263477.9702659
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dsv7ah6grbGx7jL7RxKv5fTQ3KHCrY46w89Xv9cpump",
-    "name": "UNITED GOLD RESERVE",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798261173.5288196
-   },
-   {
-    "dauer": 189.0196669101715,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "3ujQCGyjssYxVdWGvqsST2DBjQv5e3pDAaC3LKrDpump",
-    "name": "KITTEN MONEY",
-    "sol": 0.08567894900000024,
-    "spaet": false,
-    "symbol": "catmoney",
-    "t": 1798261233.243079
-   },
    {
     "mint": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump",
     "spaet": true,
@@ -1429,6 +1407,17 @@
     "mint": "7oL68vKpvSxm4zv8rnRwTRu7fqAA5FdCcGJ4fB2Hpump",
     "spaet": true,
     "t": 1798264412.3041177
+   },
+   {
+    "dauer": 200.01737880706787,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3rDEeGYg3XKPuJBadTnE8zSV5N7q5zigVjkTEkq3Q9Pi",
+    "name": "Cosmic Rhinoceros",
+    "sol": 0.10276596499999985,
+    "spaet": false,
+    "symbol": "RHINOCEROS",
+    "t": 1798264967.010411
    }
   ],
   "uebersicht": 1798262577.869502
@@ -1488,8 +1477,8 @@
    "zeit": 1798185792.752539
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798196400000,
-   "zeit": 1798200134.7081752
+   "t": 1798261200000,
+   "zeit": 1798265022.985696
   }
  },
  "status_nachricht": "1575110333385801839",
