@@ -1204,40 +1204,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9032,
+ "laeufe": 9033,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798265923.7662544
+   1798265923.7662544,
+   1798268071.4189324
   ],
   "stunde": [
-   {
-    "dauer": 56.489431381225586,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "HBN3VfBqLvaqUwmjbFaEbEsG5rWcKuNnxfRJoUFgpump",
-    "name": "frunks",
-    "sol": 0.22101637099999982,
-    "spaet": false,
-    "symbol": "frunks",
-    "t": 1798264290.2344449
-   },
-   {
-    "dauer": 239.7393457889557,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "DWrQoTu8V9AGtkyFxvWrEXqKX2xVNyTuUG5uw7GPpump",
-    "name": "Gucci Rick",
-    "sol": 0.5748050179999993,
-    "spaet": false,
-    "symbol": "RICK",
-    "t": 1798264316.7852137
-   },
-   {
-    "mint": "7oL68vKpvSxm4zv8rnRwTRu7fqAA5FdCcGJ4fB2Hpump",
-    "spaet": true,
-    "t": 1798264412.3041177
-   },
    {
     "dauer": 200.01737880706787,
     "ersteller_verkauft": true,
@@ -1372,6 +1346,38 @@
     "mint": "FhUZt7DP6tf3Uk63uUNwzDmKMRu4qpbVY8oVvry5pump",
     "spaet": true,
     "t": 1798267093.7999895
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798267824.6326115
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798267825.4210398
+   },
+   {
+    "dauer": 641.756817817688,
+    "ersteller_verkauft": true,
+    "kaeufer": 381,
+    "mint": "CzPf1XX2izj7gNUwoxVKeAMNnzbqfMhnW12VDDeipump",
+    "name": "artificially alive",
+    "sol": 86.28934110300023,
+    "spaet": false,
+    "symbol": "AATS",
+    "t": 1798267908.465137
+   },
+   {
+    "dauer": 186.90092301368713,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2h5hagMDVKeuMcPKdRVwit8HwnXqPNArz2tdXWokpump",
+    "name": "Porsche",
+    "sol": 0.558143297999999,
+    "spaet": false,
+    "symbol": "cayenne",
+    "t": 1798268011.9759965
    }
   ],
   "uebersicht": 1798266223.8398595
