@@ -1202,41 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8980,
+ "laeufe": 8981,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798250037.908351,
    1798250638.2672412
   ],
   "stunde": [
-   {
-    "mint": "Ha2w4yJWwH2DGLVdev9B5jrstbBPq5tJe3nQ5TTqpump",
-    "spaet": true,
-    "t": 1798249845.89736
-   },
-   {
-    "dauer": 87.36877083778381,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "6SC4FN1Tkz5GSUhHsspovMeUq3D1JuV35JNVNWz6pump",
-    "name": "beer",
-    "sol": 0.36917883799999984,
-    "spaet": false,
-    "symbol": "beer",
-    "t": 1798250071.0770504
-   },
-   {
-    "dauer": 232.88714718818665,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "BoL3ujsmewwVKZDuJYVNKLuFQ48mPpsiEdb8t2VSpump",
-    "name": "Infinity",
-    "sol": 0.09250355600000013,
-    "spaet": false,
-    "symbol": "INFINTE",
-    "t": 1798250105.5990608
-   },
    {
     "mint": "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump",
     "spaet": true,
@@ -1533,6 +1505,28 @@
     "spaet": false,
     "symbol": "BOTTLE",
     "t": 1798253352.4054208
+   },
+   {
+    "dauer": 72.6052098274231,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "26YwRSo3QdQ1HqTZmhzyME7Kjm9RmsDEFLDHShHqMEqT",
+    "name": "paxux undine",
+    "sol": 0.12303193600000009,
+    "spaet": false,
+    "symbol": "$PAXUX",
+    "t": 1798253442.5906665
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7yRw9YjZiXcbbNwrMLN6PhVqp35aMiovnmdJ516rpump",
+    "name": "Cyber Agent Cash",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CAC",
+    "t": 1798253631.9707751
    }
   ],
   "uebersicht": 1798250937.9071627
