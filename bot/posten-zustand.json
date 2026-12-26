@@ -1208,11 +1208,12 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9134,
+ "laeufe": 9135,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798293698.939427
+   1798293698.939427,
+   1798296457.5470004
   ],
   "stunde": [
    {
@@ -1463,9 +1464,25 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798296073.242607
+   },
+   {
+    "mint": "6Qgz1JPJYyPW9AWCN9uSrny9HrF6vSxL35G6AgJKpump",
+    "spaet": true,
+    "t": 1798296187.7406647
+   },
+   {
+    "dauer": 600.265608549118,
+    "ersteller_verkauft": true,
+    "kaeufer": 475,
+    "mint": "CKPJDHcsjTwQ6fXBayrcpycv7God2eh2m78qtJytpump",
+    "name": "Never Stop Digging",
+    "sol": 82.73592345399973,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798296200.9955385
    }
   ],
-  "uebersicht": 1798292799.0020332
+  "uebersicht": 1798296457.5470004
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
