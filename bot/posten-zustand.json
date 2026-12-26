@@ -1204,25 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9090,
+ "laeufe": 9091,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798280595.3123116,
    1798281195.2142453
   ],
   "stunde": [
-   {
-    "dauer": 828.806890964508,
-    "ersteller_verkauft": false,
-    "kaeufer": 369,
-    "mint": "3r1x5qtvvhRFekfuFVvmgWBTagmMntNsHV5f4EV8pump",
-    "name": "Dexless",
-    "sol": 93.15245760199922,
-    "spaet": false,
-    "symbol": "DEXLESS",
-    "t": 1798280546.1339898
-   },
    {
     "mint": "8L92PqUZou13t6nToX7MhgFh6REc75WmLMGZr8eJnDDu",
     "spaet": true,
@@ -1368,6 +1356,33 @@
     "spaet": false,
     "symbol": "DOGE",
     "t": 1798283867.9098668
+   },
+   {
+    "mint": "BPimLQPDYuxofd12mdUpBmgQQQiwPB2NUvFQmTDHK22S",
+    "spaet": true,
+    "t": 1798283965.573982
+   },
+   {
+    "dauer": 159.20004653930664,
+    "ersteller_verkauft": true,
+    "kaeufer": 339,
+    "mint": "4LLH6fRCHvGH4Dq1A97q3jdGYhtWnbrPetSBf67fpump",
+    "name": "IronforgeRPC",
+    "sol": 84.213754951,
+    "spaet": false,
+    "symbol": "IFRG",
+    "t": 1798283980.6607955
+   },
+   {
+    "dauer": 16.255595922470093,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "wMiyQp4s8LKrMhkpJMywMFS2H1RBoofzfZwvk93pump",
+    "name": "peep",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEEP",
+    "t": 1798284190.2723012
    }
   ],
   "uebersicht": 1798281495.3647168
