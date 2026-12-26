@@ -1204,23 +1204,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9060,
+ "laeufe": 9061,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798275399.7639925
+   1798275399.7639925,
+   1798275999.8309922
   ],
   "stunde": [
-   {
-    "mint": "DSLivqobTR7JoicZnAjzozCnHVbNS1mqUwDjNhbC2Pjs",
-    "spaet": true,
-    "t": 1798272127.5213993
-   },
-   {
-    "mint": "Hkgz8tL92zYgYDkMGbWLq1KbfUUhyrCD6e44vTmmpump",
-    "spaet": true,
-    "t": 1798272140.5921278
-   },
    {
     "dauer": 22.133820295333862,
     "ersteller_verkauft": false,
@@ -1389,6 +1380,50 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1798275611.4194386
+   },
+   {
+    "dauer": 72.94461369514465,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "8Myzzi8QS8vNZovCWYX85p92D8s8uTKiStPPMYshpump",
+    "name": "MoonChacha",
+    "sol": 0.5954742680000005,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1798275789.5392542
+   },
+   {
+    "dauer": 1051.2516582012177,
+    "ersteller_verkauft": true,
+    "kaeufer": 370,
+    "mint": "E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL",
+    "name": "Freenet",
+    "sol": 82.73100562200004,
+    "spaet": false,
+    "symbol": "Freenet",
+    "t": 1798275831.1534233
+   },
+   {
+    "dauer": 2175.698741197586,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "5ZR6mnAZdYWk2sKdpeyocgD2i5FA5NiNf5muuXyApump",
+    "name": "MONKSKY",
+    "sol": 0.23407614799999985,
+    "spaet": false,
+    "symbol": "MONKSKY",
+    "t": 1798275875.6684427
+   },
+   {
+    "dauer": 0.016202211380004883,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "yTzKzBnJ6jb8znJ9Uz8tVc9eB9nakQ5j6KwoaM7pump",
+    "name": "Block Bill By Default",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "BBBD",
+    "t": 1798275902.7156363
    }
   ],
   "uebersicht": 1798274199.651355
