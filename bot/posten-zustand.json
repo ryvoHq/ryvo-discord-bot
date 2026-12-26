@@ -1209,30 +1209,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9234,
+ "laeufe": 9235,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798321319.6331582,
-   1798323189.4310503
+   1798323189.4310503,
+   1798324389.7361395
   ],
   "stunde": [
-   {
-    "mint": "Hek8PwrVuo6xsnKNWsoTm3GFT1dtrnX1QUD9Aouxpump",
-    "spaet": true,
-    "t": 1798320530.6682136
-   },
-   {
-    "dauer": 85.39596891403198,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "2e6DRWx2gJ9WvesFsrpi2FGtmMwwN5zXb2ULnPK9pump",
-    "name": "BeeBrain",
-    "sol": 84.71340271999988,
-    "spaet": false,
-    "symbol": "BEEBRAIN",
-    "t": 1798320775.0642226
-   },
    {
     "mint": "AkMwGUMxFNdva4Jr12GkaE7cQoDUHUu2ehVBj298pump",
     "spaet": true,
@@ -1522,6 +1507,39 @@
     "spaet": false,
     "symbol": "PEPE++",
     "t": 1798324049.8419309
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
+    "name": "just buy 1SOL worth of this coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "1SOL",
+    "t": 1798324182.1057043
+   },
+   {
+    "dauer": 752.263799905777,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "5LFasYyN4xz9YeGishwSVt7Qe1csSM2ggsNNWYHaixHc",
+    "name": "FenshKitsune",
+    "sol": 0.06585690399999994,
+    "spaet": false,
+    "symbol": "Fnshktsn",
+    "t": 1798324230.4309359
+   },
+   {
+    "dauer": 199.83714365959167,
+    "ersteller_verkauft": true,
+    "kaeufer": 480,
+    "mint": "AwmPNKx1J2zDMvMbRkECqoBCCKoTRqN6UCqdEo9Lpump",
+    "name": "GROK",
+    "sol": 75.39548847199997,
+    "spaet": false,
+    "symbol": "GROK",
+    "t": 1798324347.2373352
    }
   ],
   "uebersicht": 1798323489.5390177
