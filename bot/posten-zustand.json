@@ -1209,70 +1209,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9242,
+ "laeufe": 9243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798323189.4310503,
    1798324389.7361395,
-   1798324689.295869
+   1798324689.295869,
+   1798326536.7838025
   ],
   "stunde": [
-   {
-    "dauer": 5.4836273193359375e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
-    "name": "Believe In $1",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BELIEVE",
-    "t": 1798322721.2737787
-   },
-   {
-    "dauer": 0.8056399822235107,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "7Fw2egALtTLgnTSMT6aMcMBRShDmJSQy13KaKKU5pump",
-    "name": "ELONMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ELONMAS",
-    "t": 1798322732.2950747
-   },
-   {
-    "dauer": 50.97693371772766,
-    "ersteller_verkauft": true,
-    "kaeufer": 163,
-    "mint": "4w1W3sBuhGryG32ZbGhe3AquEwLMdEW4tmhZ49URpump",
-    "name": "Slow Inu",
-    "sol": 84.27492484800004,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798322755.4143398
-   },
-   {
-    "dauer": 142.13713121414185,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "AEXCGAEY2KW7Hc444Lzeth3umEQ8XqvTcQc4w3oqPYkL",
-    "name": "Kozmu Bunny",
-    "sol": 0.1398283010000002,
-    "spaet": false,
-    "symbol": "KOZMU",
-    "t": 1798322861.5856285
-   },
-   {
-    "dauer": 182.1095473766327,
-    "ersteller_verkauft": true,
-    "kaeufer": 430,
-    "mint": "2Rh5t6j53iHTxvfJqLBBuSqbGYqJHobtRXztYcDrpump",
-    "name": "sugarinu",
-    "sol": 78.36823423400003,
-    "spaet": false,
-    "symbol": "sugarinu",
-    "t": 1798322901.2326021
-   },
    {
     "mint": "ETeHc3wbCvYaPSih53Lyys3VseFxkRRNn9hS2vUtbVME",
     "spaet": true,
@@ -1507,6 +1453,22 @@
     "spaet": false,
     "symbol": "GrokBOT",
     "t": 1798325971.224127
+   },
+   {
+    "mint": "7r5AiMHB33QUuEe7RxXnhyDMUyDXNH9R2MS1344spump",
+    "spaet": true,
+    "t": 1798326514.435091
+   },
+   {
+    "dauer": 306.39399433135986,
+    "ersteller_verkauft": true,
+    "kaeufer": 356,
+    "mint": "27vrdWWZGbFAoqpFEG1CuGxYAoimkyBSCGpszeFZpump",
+    "name": "QuantumPad",
+    "sol": 77.53084084899997,
+    "spaet": false,
+    "symbol": "QPAD",
+    "t": 1798326527.9366052
    }
   ],
   "uebersicht": 1798323489.5390177
