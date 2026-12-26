@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9140,
+ "laeufe": 9141,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,28 +1216,6 @@
    1798297357.1906903
   ],
   "stunde": [
-   {
-    "dauer": 85.09247779846191,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump",
-    "name": "クララ",
-    "sol": 84.53745002399997,
-    "spaet": false,
-    "symbol": "Clara",
-    "t": 1798294182.4871733
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4AmhHZmE6LKD6bxsRea9kcQ6F9vR5kQDuoJ61Fjmpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798294254.5262418
-   },
    {
     "dauer": 0.011631965637207031,
     "ersteller_verkauft": false,
@@ -1410,6 +1388,22 @@
     "spaet": false,
     "symbol": "SolZ",
     "t": 1798297281.7869163
+   },
+   {
+    "dauer": 32.39462184906006,
+    "ersteller_verkauft": true,
+    "kaeufer": 75,
+    "mint": "HPv1mLCKtnKhsTaJHYsFbM2YMLjDnvoGdete9mGppump",
+    "name": "Chinese Inu",
+    "sol": 40.578073931000006,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1798297772.6684465
+   },
+   {
+    "mint": "3fqzWfWL4CmKXztWvmRh8uTF1AUS7zGQ9Hd6DDUGpump",
+    "spaet": true,
+    "t": 1798297895.96356
    }
   ],
   "uebersicht": 1798296457.5470004
