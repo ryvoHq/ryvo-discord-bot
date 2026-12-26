@@ -1204,68 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9054,
+ "laeufe": 9055,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798272026.2477882
   ],
   "stunde": [
-   {
-    "dauer": 26.051432371139526,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "A3phhhpQbK6B1N4v35uDbd14tjZ5bcdiuEyxZdV2pump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270304.5683885
-   },
-   {
-    "dauer": 80.18589067459106,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "9f4YC4dCnAv9b8HQtW3SV9S9P7u357iGdb9Hakx9pump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270326.1714842
-   },
-   {
-    "dauer": 58.999558448791504,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "6scPVa4GQJyukkJF2y4C3etiq8Wk5Hd3W3o64Q2npump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270336.636211
-   },
-   {
-    "dauer": 156.0764238834381,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EPXmftMB6T2gkB48GHf7CogbHqJAjrDxSAkLKMwPpump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270402.2108383
-   },
-   {
-    "dauer": 275.09587049484253,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2ymDzeDu9PzjndeBXKXYNpSWYVpTe6bptGHABYmnpump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270541.2638872
-   },
    {
     "dauer": 365.04753255844116,
     "ersteller_verkauft": false,
@@ -1481,9 +1426,31 @@
     "mint": "BgvuNZatMHKp2XTLN6qHrFBfUf3qgfc2K6LyE1d1pump",
     "spaet": true,
     "t": 1798273788.835301
+   },
+   {
+    "dauer": 890.5467891693115,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4GgRyPexE4aVi4c8Wr4CnMB4ezmCZtq9TbJBakwzpump",
+    "name": "GREENEY",
+    "sol": 0.016115237000000737,
+    "spaet": false,
+    "symbol": "GREENEY",
+    "t": 1798274126.0572755
+   },
+   {
+    "dauer": 621.9158277511597,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "GeYKLzyCzLupi7L8Hnvcm3pXVSHHpYLCsWRo7rZhpump",
+    "name": "copperflag",
+    "sol": 1.8834704219999996,
+    "spaet": false,
+    "symbol": "cof",
+    "t": 1798274198.125242
    }
   ],
-  "uebersicht": 1798269871.3678005
+  "uebersicht": 1798274199.651355
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
