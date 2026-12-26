@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9176,
+ "laeufe": 9177,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,17 +1218,6 @@
    1798306201.2353513
   ],
   "stunde": [
-   {
-    "dauer": 224.47541046142578,
-    "ersteller_verkauft": true,
-    "kaeufer": 47,
-    "mint": "AX44haDFgS9wMb5qAKEq4m26aiSE2R6tN1fbie2xpump",
-    "name": "degenerate cat",
-    "sol": 84.71081287300001,
-    "spaet": false,
-    "symbol": "degen",
-    "t": 1798304196.2467043
-   },
    {
     "dauer": 77.04395985603333,
     "ersteller_verkauft": true,
@@ -1584,9 +1573,25 @@
     "mint": "3fDrVcBtopBc74pEbsVV1MRKddGEWGUYqhbTkRkWpump",
     "spaet": true,
     "t": 1798307660.0710764
+   },
+   {
+    "dauer": 55.353692054748535,
+    "ersteller_verkauft": false,
+    "kaeufer": 42,
+    "mint": "CgGofSSD3yK4PJYi76QNPT1TVurNAa1LvEMHnkNNaNNs",
+    "name": "Fly Market Making",
+    "sol": 85.13008730600001,
+    "spaet": false,
+    "symbol": "FMM",
+    "t": 1798307946.4834843
+   },
+   {
+    "mint": "AF6SoaLibQHKwgis2uzMVEZFjMED4tdemtUZxjRspump",
+    "spaet": true,
+    "t": 1798307986.5946999
    }
   ],
-  "uebersicht": 1798304401.330122
+  "uebersicht": 1798308069.3735964
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
