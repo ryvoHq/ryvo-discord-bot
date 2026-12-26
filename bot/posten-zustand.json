@@ -1204,47 +1204,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9070,
+ "laeufe": 9071,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798275399.7639925,
-   1798275999.8309922
+   1798275999.8309922,
+   1798278749.8469224
   ],
   "stunde": [
-   {
-    "dauer": 95.02483367919922,
-    "ersteller_verkauft": true,
-    "kaeufer": 307,
-    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-    "name": "FreenetOrg",
-    "sol": 89.68885004100002,
-    "spaet": false,
-    "symbol": "Freenet",
-    "t": 1798274903.6939325
-   },
-   {
-    "dauer": 57.18634915351868,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "4pp1qSFJHpok254MEjPMaKf7a52e71xNYBR47WnB5pTL",
-    "name": "Toucan",
-    "sol": 0.4327519710000002,
-    "spaet": false,
-    "symbol": "TOUCAN",
-    "t": 1798274979.54718
-   },
-   {
-    "dauer": 150.74013376235962,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "5mT6Rcn8HjqT34Pv8XXc1wvwjW2yX1NgzaprcJMQpump",
-    "name": "MoonChacha",
-    "sol": 0.4974118040000005,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1798275141.371084
-   },
    {
     "dauer": 482.161269903183,
     "ersteller_verkauft": true,
@@ -1474,6 +1442,32 @@
     "mint": "6XFqtbBVWm9qLXBjHUE8QpWQCHRr4Cy1fMWa3eFppump",
     "spaet": true,
     "t": 1798278318.8389552
+   },
+   {
+    "mint": "HsnZpvsFAisw2QyJLmhL48V6ALyfrswBa4McYVojpump",
+    "spaet": true,
+    "t": 1798278450.8251128
+   },
+   {
+    "mint": "CPxnuU3V6vpXdKpwVgLL32DiiUFxkTjdMuuQB5Pqpump",
+    "spaet": true,
+    "t": 1798278473.2519126
+   },
+   {
+    "dauer": 378.38355588912964,
+    "ersteller_verkauft": true,
+    "kaeufer": 394,
+    "mint": "GEdnk8f6yVNM9T5UefJ2HpBuZLp4JBAj356MwFgJpump",
+    "name": "Accel/AI",
+    "sol": 84.9075823060001,
+    "spaet": false,
+    "symbol": "Accel",
+    "t": 1798278485.5445654
+   },
+   {
+    "mint": "q3UdZ4zgxskDCa1JyEAfNnE9tRKLV39q2uPs7uLpump",
+    "spaet": true,
+    "t": 1798278497.651907
    }
   ],
   "uebersicht": 1798277850.3988984
