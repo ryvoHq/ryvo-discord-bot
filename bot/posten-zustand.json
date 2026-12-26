@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9174,
+ "laeufe": 9175,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,27 +1218,6 @@
    1798306201.2353513
   ],
   "stunde": [
-   {
-    "mint": "EdiJgWjGvRpwstGg64uPJCivXTs89WVYW2nLDNiXpump",
-    "spaet": true,
-    "t": 1798303635.5816643
-   },
-   {
-    "dauer": 114.82949614524841,
-    "ersteller_verkauft": false,
-    "kaeufer": 574,
-    "mint": "2PTQ4Q6NHU2VHTjrAWNFTwSwjVjpkpUNxPLBTDvrpump",
-    "name": "DexOnUs",
-    "sol": 80.24615660000002,
-    "spaet": false,
-    "symbol": "DEXONUS",
-    "t": 1798303863.117789
-   },
-   {
-    "mint": "38E7jh4WnUUm1LTcE1hj3DFAwe4hvQV8vbfvshVTpump",
-    "spaet": true,
-    "t": 1798303867.28442
-   },
    {
     "mint": "2Kd9B6JpT3BoozM8iyCPZR8uWKVAjMytoixjs5uopump",
     "spaet": true,
@@ -1579,6 +1558,22 @@
     "spaet": false,
     "symbol": "$BOT",
     "t": 1798307079.0884943
+   },
+   {
+    "mint": "5XbNVDDZ29gMMbBTBizeKWBmJyjHQ7px3aXKFiTKpump",
+    "spaet": true,
+    "t": 1798307391.0956907
+   },
+   {
+    "dauer": 236.8226022720337,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "GV3gYGLU4ddKCbGiiJ9cfbG4DFJLeBKMqAWgJukApump",
+    "name": "CHRISTMAS SOLANA",
+    "sol": -0.1976502439999999,
+    "spaet": false,
+    "symbol": "CHRISTSOL",
+    "t": 1798307447.0169685
    }
   ],
   "uebersicht": 1798304401.330122
