@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9208,
+ "laeufe": 9209,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1217,11 +1217,6 @@
    1798316777.1780598
   ],
   "stunde": [
-   {
-    "mint": "CmKUKwU5vkCjmEjP7e7Dykyz8PAo8CbCgdrF9KyVpump",
-    "spaet": true,
-    "t": 1798313387.2302024
-   },
    {
     "mint": "5rtTYD4d44rnRipdiqgxp4AbeE5NjjiSRYZXWkhBpump",
     "spaet": true,
@@ -1516,6 +1511,50 @@
     "spaet": false,
     "symbol": "NEURONCL1",
     "t": 1798316759.7939837
+   },
+   {
+    "dauer": 95.83169913291931,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "4MSkphcQqrm7tbMp1DMG81jnN8n9qkGjYBUGYwqwpump",
+    "name": "neuron cl1",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NEURONCL1",
+    "t": 1798316790.1258192
+   },
+   {
+    "dauer": 5.571233749389648,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump",
+    "name": "IDYL Network",
+    "sol": 85.005359109,
+    "spaet": false,
+    "symbol": "IDYL",
+    "t": 1798316818.5399337
+   },
+   {
+    "dauer": 240.7836787700653,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "3ZtsW2DcZWDCGQjZSPQWnitUb1yYtS5djM6puDj1b4eD",
+    "name": "MIBPO692",
+    "sol": 0.20729345400000007,
+    "spaet": false,
+    "symbol": "MIBPO692",
+    "t": 1798316837.290326
+   },
+   {
+    "dauer": 308.9725832939148,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HsNgKBMaDcsBLSLBfL2uBg1ixNkhxjgqfv6jTekGpump",
+    "name": "neuron cl1",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NEURONCL1",
+    "t": 1798317002.866503
    }
   ],
   "uebersicht": 1798315495.9642918
