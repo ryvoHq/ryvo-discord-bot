@@ -1209,41 +1209,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9253,
+ "laeufe": 9254,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798326536.7838025,
    1798327137.0159006,
-   1798328037.7058618
+   1798328037.7058618,
+   1798329583.0475335
   ],
   "stunde": [
-   {
-    "mint": "A2JKFdTfwYWernQcLy8WSeMs638z2xTGVJ5AyihQpump",
-    "spaet": true,
-    "t": 1798325764.070827
-   },
-   {
-    "mint": "FxM7uPb1mpJmUPD7WiGEmCv4zW2UXhHzjZ7EjVcmpump",
-    "spaet": true,
-    "t": 1798325773.9974797
-   },
-   {
-    "mint": "GGP7omzpQy1NufUxBknQUvZH7oYnzTZMP35he3AJpump",
-    "spaet": true,
-    "t": 1798325891.6828022
-   },
-   {
-    "dauer": 453.26553535461426,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "6hZjm2eGS4MHPVQ7WBvEno2Envb3vFRX9YznsKTJpump",
-    "name": "GrokBOT",
-    "sol": 0.0932532179999999,
-    "spaet": false,
-    "symbol": "GrokBOT",
-    "t": 1798325971.224127
-   },
    {
     "mint": "7r5AiMHB33QUuEe7RxXnhyDMUyDXNH9R2MS1344spump",
     "spaet": true,
@@ -1411,6 +1386,22 @@
     "spaet": false,
     "symbol": "CATCASH",
     "t": 1798328815.407983
+   },
+   {
+    "mint": "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump",
+    "spaet": true,
+    "t": 1798329287.9595332
+   },
+   {
+    "dauer": 387.9899592399597,
+    "ersteller_verkauft": true,
+    "kaeufer": 499,
+    "mint": "2BZM5JoabBnraagmkV5bdpSh672kgvjG52gjw837pump",
+    "name": "Doxd",
+    "sol": 76.7662894179998,
+    "spaet": false,
+    "symbol": "Doxd",
+    "t": 1798329401.508797
    }
   ],
   "uebersicht": 1798327137.0159006
