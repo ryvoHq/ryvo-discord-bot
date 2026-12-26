@@ -1208,22 +1208,11 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9163,
+ "laeufe": 9164,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 56.23524188995361,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "2nrcrTLYuzymtTkMT9avMSRFwwU4psiB4qH7SZxDpump",
-    "name": "Happyfeet",
-    "sol": 85.00535910099995,
-    "spaet": false,
-    "symbol": "Happyfeet",
-    "t": 1798300714.8522885
-   },
    {
     "mint": "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump",
     "spaet": true,
@@ -1459,9 +1448,20 @@
     "mint": "2Kd9B6JpT3BoozM8iyCPZR8uWKVAjMytoixjs5uopump",
     "spaet": true,
     "t": 1798303969.4943163
+   },
+   {
+    "dauer": 224.47541046142578,
+    "ersteller_verkauft": true,
+    "kaeufer": 47,
+    "mint": "AX44haDFgS9wMb5qAKEq4m26aiSE2R6tN1fbie2xpump",
+    "name": "degenerate cat",
+    "sol": 84.71081287300001,
+    "spaet": false,
+    "symbol": "degen",
+    "t": 1798304196.2467043
    }
   ],
-  "uebersicht": 1798300103.1115654
+  "uebersicht": 1798304401.330122
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
