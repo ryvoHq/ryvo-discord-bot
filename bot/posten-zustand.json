@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9016,
+ "laeufe": 9017,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,17 +1211,6 @@
    1798263477.9702659
   ],
   "stunde": [
-   {
-    "dauer": 1069.868100643158,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "E4e8WvHvBqLQfjfBKBn9DekvRWz1iUDA7jGrqegppump",
-    "name": "MVKBB",
-    "sol": 0.15582057000000007,
-    "spaet": false,
-    "symbol": "🪙",
-    "t": 1798259978.3574393
-   },
    {
     "dauer": 641.3088383674622,
     "ersteller_verkauft": false,
@@ -1404,6 +1393,22 @@
     "spaet": false,
     "symbol": "VXK",
     "t": 1798263284.597328
+   },
+   {
+    "dauer": 1086.5827248096466,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "Fs9LFf4EqahBzipDACNE7dbCgTubJoJDzzsebiqjpump",
+    "name": "TRX",
+    "sol": 0.07060613200000007,
+    "spaet": false,
+    "symbol": "TRON",
+    "t": 1798263637.3646543
+   },
+   {
+    "mint": "55MnkB4RbMeR7xcNg5ojBfedzUhh9RWoribHS2hipump",
+    "spaet": true,
+    "t": 1798263659.967562
    }
   ],
   "uebersicht": 1798262577.869502
