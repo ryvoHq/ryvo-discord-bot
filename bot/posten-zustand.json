@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9080,
+ "laeufe": 9081,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1213,11 +1213,6 @@
    1798281195.2142453
   ],
   "stunde": [
-   {
-    "mint": "EHHuUB4WEC4hVRnYeXxbnEyr249vDQtGdKuy7rjFpump",
-    "spaet": true,
-    "t": 1798277733.7905054
-   },
    {
     "dauer": 58.01476240158081,
     "ersteller_verkauft": true,
@@ -1405,9 +1400,25 @@
     "spaet": false,
     "symbol": "unpaid",
     "t": 1798280899.7488704
+   },
+   {
+    "mint": "3puvTdXRULxxiMFHGVkCQ8VoiozPDd9S2fRQzcrVG5Dw",
+    "spaet": true,
+    "t": 1798281222.2379904
+   },
+   {
+    "dauer": 32.39775085449219,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "EMUsNu2CsMWWPtbLaqUhgVyurYprejgeP92A775w5r3p",
+    "name": "Cosmic Turtle",
+    "sol": 1.6424295860000002,
+    "spaet": false,
+    "symbol": "TURTLE",
+    "t": 1798281408.5455148
    }
   ],
-  "uebersicht": 1798277850.3988984
+  "uebersicht": 1798281495.3647168
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
