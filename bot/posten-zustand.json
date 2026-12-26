@@ -1202,16 +1202,11 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8983,
+ "laeufe": 8984,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "5f5rS8uNmeNPY1VP6qmN7D4wTQy68Lvm4Lf3iZJppump",
-    "spaet": true,
-    "t": 1798250842.2685614
-   },
    {
     "dauer": 262.5236620903015,
     "ersteller_verkauft": false,
@@ -1488,9 +1483,36 @@
     "spaet": false,
     "symbol": "$ANT",
     "t": 1798253973.0288525
+   },
+   {
+    "dauer": 81.04510116577148,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "45q6RWHL1tgRmngwMgoGzkbTpFhKixZUbBR7BcZRpump",
+    "name": "WTIC",
+    "sol": 85.00535912500003,
+    "spaet": false,
+    "symbol": "WTIC",
+    "t": 1798254316.9175289
+   },
+   {
+    "mint": "4qCrZp4EJkr2uz6qhh2Gws76UWGXKRoNM5nQQA9apump",
+    "spaet": true,
+    "t": 1798254502.7351015
+   },
+   {
+    "dauer": 87.83518099784851,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "2yGF52JWhasmes48CAxiRuc2J4CRA2dRdmQwCx67pump",
+    "name": "FreakHouse",
+    "sol": 0.46698434499999997,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1798254524.841808
    }
   ],
-  "uebersicht": 1798250937.9071627
+  "uebersicht": 1798254609.3080614
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
