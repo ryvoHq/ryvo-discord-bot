@@ -1201,37 +1201,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8946,
+ "laeufe": 8947,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798240873.1529183,
    1798241773.277451,
-   1798243319.356401
+   1798243319.356401,
+   1798244219.8672616
   ],
   "stunde": [
-   {
-    "dauer": 41.47982430458069,
-    "ersteller_verkauft": true,
-    "kaeufer": 222,
-    "mint": "99HCZvcP6pVBBvZFvxLNRaeXsfWjsx3sY2ahbdDQpump",
-    "name": "spiral",
-    "sol": 85.00535947199994,
-    "spaet": false,
-    "symbol": "spiral",
-    "t": 1798240352.6268873
-   },
-   {
-    "dauer": 60.34624719619751,
-    "ersteller_verkauft": true,
-    "kaeufer": 131,
-    "mint": "8FUxQwxnWaYEdbDDSK7agbPupBcxXdSFfFWFDbjppump",
-    "name": "SpaceX MECHAZILLA",
-    "sol": 85.1608875890001,
-    "spaet": false,
-    "symbol": "MECHAZILLA",
-    "t": 1798240531.9928079
-   },
    {
     "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
     "spaet": true,
@@ -1513,6 +1492,22 @@
     "spaet": false,
     "symbol": "MECHAZILLA",
     "t": 1798243885.173661
+   },
+   {
+    "dauer": 1332.703624010086,
+    "ersteller_verkauft": false,
+    "kaeufer": 455,
+    "mint": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+    "name": "Pepe++",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PEPE++",
+    "t": 1798244016.9845517
+   },
+   {
+    "mint": "CL2yZnmYWfzonQNiBaf4YFdw2cMTkgoZwbBpvp9Dpump",
+    "spaet": true,
+    "t": 1798244104.0771446
    }
   ],
   "uebersicht": 1798243618.9115958
