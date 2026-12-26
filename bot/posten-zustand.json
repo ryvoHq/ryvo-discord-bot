@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9065,
+ "laeufe": 9066,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,22 +1212,6 @@
    1798275999.8309922
   ],
   "stunde": [
-   {
-    "dauer": 248.25567317008972,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "HTaShsRBw6ao7cjoLDYwUGWw3geyqRMvCeThTNeDpump",
-    "name": "34percent",
-    "sol": 0.15509556800000024,
-    "spaet": false,
-    "symbol": "34%",
-    "t": 1798273433.4325233
-   },
-   {
-    "mint": "9xJp4fJJGyTCs9idev7A74ARvmvEGK9mf8dTGP2Bpump",
-    "spaet": true,
-    "t": 1798273536.129551
-   },
    {
     "mint": "CcpyBaicRM8izqueFT5VsiZ7mHVKizAKaDXwoRUgpump",
     "spaet": true,
@@ -1435,6 +1419,17 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1798276557.4583788
+   },
+   {
+    "dauer": 260.9773919582367,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "2hRs5z1mRiJyYKxRzFkd84CHn6htL1acZbHJGWUdpump",
+    "name": "ATLAS",
+    "sol": 0.06661274899999996,
+    "spaet": false,
+    "symbol": "ATLAS",
+    "t": 1798277009.3827083
    }
   ],
   "uebersicht": 1798274199.651355
