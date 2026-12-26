@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8957,
+ "laeufe": 8958,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,17 +1210,6 @@
    1798244519.3905618
   ],
   "stunde": [
-   {
-    "dauer": 42.630770206451416,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "5ScRxJXEj8AzfAtrfg6sf8MvpmUqm9KTTDMVd7dmpump",
-    "name": "laptop",
-    "sol": 0.2274513610000001,
-    "spaet": false,
-    "symbol": "lptp",
-    "t": 1798243595.6722167
-   },
    {
     "mint": "EwDXBhVTQ5z5oNgTDSXkMzMdPNNjMoLvWtha1iRypump",
     "spaet": true,
@@ -1473,9 +1462,19 @@
     "spaet": false,
     "symbol": "GTFS",
     "t": 1798246894.3156006
+   },
+   {
+    "mint": "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump",
+    "spaet": true,
+    "t": 1798247112.6777182
+   },
+   {
+    "mint": "Hz8BcvVaV9cJLYtmoUqKsAJjFE6iZNvW2aHf2ostpump",
+    "spaet": true,
+    "t": 1798247166.9820755
    }
   ],
-  "uebersicht": 1798243618.9115958
+  "uebersicht": 1798247283.2023904
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
