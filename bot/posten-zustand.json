@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8953,
+ "laeufe": 8954,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1211,27 +1211,6 @@
    1798244519.3905618
   ],
   "stunde": [
-   {
-    "dauer": 398.54139971733093,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "7kNappsdDrNdUAn4xah4YMreAqPhkYNQwhMN8Bzspump",
-    "name": "santa coin",
-    "sol": 0.4887105629999999,
-    "spaet": false,
-    "symbol": "sol",
-    "t": 1798242230.835022
-   },
-   {
-    "mint": "3jChfnKo4JyyoJc98TW5j6DGP6RCzMi8PdVXQzcbpump",
-    "spaet": true,
-    "t": 1798242348.918489
-   },
-   {
-    "mint": "C6eCHKcquERgpNTkMBpvd9pNn1HcY2uDHS3tbCcbs9se",
-    "spaet": true,
-    "t": 1798242447.7984247
-   },
    {
     "mint": "DvjB2B7vSVqUL3biJN3wambwkTZ2wtcb1gFftJZGpump",
     "spaet": true,
@@ -1463,6 +1442,38 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798245648.7892542
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "S62iHHsRA7JmZ7eRVtNUBhwXiPT4mWpiBDUyE9xpump",
+    "name": "NBC",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1798245887.4493606
+   },
+   {
+    "dauer": 317.1980504989624,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "51vyAEVpzouNUE8swvgtVdBBbonLLqTFCUidvQZXpump",
+    "name": "LOLOP",
+    "sol": 1.7372067600000012,
+    "spaet": false,
+    "symbol": "LOLOP",
+    "t": 1798245933.1314967
+   },
+   {
+    "mint": "5bL2djBqCq9prLEhHh6yRgygUjvkouYHPCi1HoKkpump",
+    "spaet": true,
+    "t": 1798245935.6831858
+   },
+   {
+    "mint": "JqMVV5nUTGTGeugqcwfY1cVVoutrsHTeXusUcpupump",
+    "spaet": true,
+    "t": 1798246078.4933517
    }
   ],
   "uebersicht": 1798243618.9115958
