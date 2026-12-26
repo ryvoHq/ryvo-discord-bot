@@ -1208,54 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9177,
+ "laeufe": 9178,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798304701.1005056,
    1798305901.2558157,
    1798306201.2353513,
    1798306201.2353513
   ],
   "stunde": [
-   {
-    "dauer": 77.04395985603333,
-    "ersteller_verkauft": true,
-    "kaeufer": 259,
-    "mint": "4UtVLC57ojYnJKnD9igHboVe3y1C8CKVrYWNKqAZpump",
-    "name": "Deep Fried",
-    "sol": 79.35164130799993,
-    "spaet": false,
-    "symbol": "FRIED",
-    "t": 1798304524.888434
-   },
-   {
-    "mint": "FcGzWPAd3qtRRNnEnhYcYbqU7b5Fch1dP9yuE74ryKjX",
-    "spaet": true,
-    "t": 1798304594.6516879
-   },
-   {
-    "dauer": 352.3031656742096,
-    "ersteller_verkauft": false,
-    "kaeufer": 534,
-    "mint": "BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump",
-    "name": "Attention",
-    "sol": 92.57028700799985,
-    "spaet": false,
-    "symbol": "ATTENTION",
-    "t": 1798304653.9990215
-   },
-   {
-    "dauer": 32.53260946273804,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump",
-    "name": "didi camel",
-    "sol": 84.75829077600001,
-    "spaet": false,
-    "symbol": "didi",
-    "t": 1798304661.7256496
-   },
    {
     "mint": "HRtDRKszK1wmBo166vna5mBC6U8UEk8LzvA9uvX4pump",
     "spaet": true,
@@ -1589,6 +1550,17 @@
     "mint": "AF6SoaLibQHKwgis2uzMVEZFjMED4tdemtUZxjRspump",
     "spaet": true,
     "t": 1798307986.5946999
+   },
+   {
+    "dauer": 0.2909724712371826,
+    "ersteller_verkauft": false,
+    "kaeufer": 4,
+    "mint": "d6AU9KQjfwZxCmtp6BCiZhiwW1cBPK2uB774ieypump",
+    "name": "PromptPad",
+    "sol": 85.005359059,
+    "spaet": false,
+    "symbol": "Prompt",
+    "t": 1798308231.8014872
    }
   ],
   "uebersicht": 1798308069.3735964
