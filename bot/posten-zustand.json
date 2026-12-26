@@ -1202,19 +1202,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9015,
+ "laeufe": 9016,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798260428.2675478,
-   1798261977.6106398
+   1798261977.6106398,
+   1798263477.9702659
   ],
   "stunde": [
-   {
-    "mint": "CFXVoFq9sTkPeFcbnV37ZHhizhf4BH7EwQvTiLfpump",
-    "spaet": true,
-    "t": 1798259783.5447886
-   },
    {
     "dauer": 1069.868100643158,
     "ersteller_verkauft": false,
@@ -1386,6 +1382,28 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1798263090.5356908
+   },
+   {
+    "dauer": 1206.8074295520782,
+    "ersteller_verkauft": true,
+    "kaeufer": 513,
+    "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump",
+    "name": "New Eden",
+    "sol": 90.02407092499986,
+    "spaet": false,
+    "symbol": "Eden",
+    "t": 1798263251.4706755
+   },
+   {
+    "dauer": 267.4057936668396,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "7NKonGDF5XrDJPmpLkGyETx5wMuyPLnjWN8NLsDcZPBa",
+    "name": "Vexekily",
+    "sol": 0.43616150600000014,
+    "spaet": false,
+    "symbol": "VXK",
+    "t": 1798263284.597328
    }
   ],
   "uebersicht": 1798262577.869502
