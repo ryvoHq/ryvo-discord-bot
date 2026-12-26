@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9227,
+ "laeufe": 9228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,28 +1218,6 @@
    1798321319.6331582
   ],
   "stunde": [
-   {
-    "dauer": 287.0001404285431,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "3aX8uN8t2YTtzCebWW7erWqvQXc8ihMDNJbN7Dmcpump",
-    "name": "SATINU",
-    "sol": 0.5661603619999995,
-    "spaet": false,
-    "symbol": "SATINU",
-    "t": 1798318405.2159333
-   },
-   {
-    "dauer": 756.734879732132,
-    "ersteller_verkauft": false,
-    "kaeufer": 632,
-    "mint": "Fx8VB2JJZhVrknewxEHk3ENsEkBgcdKxyFtooobcpump",
-    "name": "Donald Castro",
-    "sol": 86.20133481399975,
-    "spaet": false,
-    "symbol": "TRUMP",
-    "t": 1798318589.8468108
-   },
    {
     "dauer": 106.83184671401978,
     "ersteller_verkauft": true,
@@ -1554,6 +1532,27 @@
     "spaet": false,
     "symbol": "X",
     "t": 1798321833.6032016
+   },
+   {
+    "mint": "4KJ2oxWfUbyoA3R2S9Y39496uvrFTSsUBK8RpNLHpump",
+    "spaet": true,
+    "t": 1798322021.7423024
+   },
+   {
+    "mint": "cxAhKUiTnRtdEBUZS3o7PyEoHcd1AjDHWV4dU8tpump",
+    "spaet": true,
+    "t": 1798322146.6564157
+   },
+   {
+    "dauer": 17.624318838119507,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "DzzdrhMpea5ZczcXtXtrmamCk5TGCBDxQn7XJwfopump",
+    "name": "tete",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TETE",
+    "t": 1798322274.5699186
    }
   ],
   "uebersicht": 1798319819.2021601
