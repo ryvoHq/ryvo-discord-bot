@@ -1202,18 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8989,
+ "laeufe": 8990,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798255266.706258
   ],
   "stunde": [
-   {
-    "mint": "uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
-    "spaet": true,
-    "t": 1798252559.3496652
-   },
    {
     "mint": "FiUTovx4j9LNrduKgXatoGRer5Tne1gH61prUZpRpump",
     "spaet": true,
@@ -1499,6 +1494,39 @@
     "spaet": false,
     "symbol": "STARKT",
     "t": 1798255584.4730518
+   },
+   {
+    "dauer": 199.4367015361786,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "5o1Jo4NQwCNLwBmQVcyWMqteWsjq3AjtqfNQTxnppump",
+    "name": "Santia",
+    "sol": 3.2555893439999997,
+    "spaet": false,
+    "symbol": "santia",
+    "t": 1798255947.3144455
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C7daBbQdayNF6BqZF3XUoJWvPg5wwjU28W9RXgrdpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798255962.4844658
+   },
+   {
+    "dauer": 271.3201308250427,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "7T6fah53MmQjRBPrGkQxApxUnManUEitDxm2gLupump",
+    "name": "PUMPMAS",
+    "sol": 1.7730049490000004,
+    "spaet": false,
+    "symbol": "PUMPMAS",
+    "t": 1798256123.3834476
    }
   ],
   "uebersicht": 1798254609.3080614
