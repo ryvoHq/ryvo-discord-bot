@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9170,
+ "laeufe": 9171,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,16 +1218,6 @@
    1798306201.2353513
   ],
   "stunde": [
-   {
-    "mint": "4w97FsUp2h3UceFUjyUpDk3ysCbbKtpx796RA84MvnAs",
-    "spaet": true,
-    "t": 1798302620.6637237
-   },
-   {
-    "mint": "46V32XAUWodVJ6kaGTetevXSjbQUrxM5sX6wtn6Xpump",
-    "spaet": true,
-    "t": 1798302715.879923
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1579,6 +1569,44 @@
     "spaet": false,
     "symbol": "Polytap",
     "t": 1798306196.3981197
+   },
+   {
+    "mint": "DAXREGnDNnY5cK958YmY5GyjKgjPhJFNryCyvNawpump",
+    "spaet": true,
+    "t": 1798306214.5780396
+   },
+   {
+    "dauer": 445.98629236221313,
+    "ersteller_verkauft": true,
+    "kaeufer": 256,
+    "mint": "4ur75CVaNc79zNGA7aTXn7bg431NmXmiViD9tzoLpump",
+    "name": "RatGPT",
+    "sol": 82.47438384999994,
+    "spaet": false,
+    "symbol": "RatGPT",
+    "t": 1798306296.0486565
+   },
+   {
+    "dauer": 6.987796306610107,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump",
+    "name": "didi camel",
+    "sol": 85.00535909500006,
+    "spaet": false,
+    "symbol": "didi",
+    "t": 1798306314.3706276
+   },
+   {
+    "dauer": 231.41902375221252,
+    "ersteller_verkauft": true,
+    "kaeufer": 415,
+    "mint": "5Y8QpHBBJD9dPM2QB9mPUeGLbvgiPV3aQLcFYzWipump",
+    "name": "Bunker Coin",
+    "sol": 79.06018601200002,
+    "spaet": false,
+    "symbol": "BUNK",
+    "t": 1798306487.9294984
    }
   ],
   "uebersicht": 1798304401.330122
