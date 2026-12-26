@@ -1204,46 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9056,
+ "laeufe": 9057,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798272026.2477882
   ],
   "stunde": [
-   {
-    "dauer": 679.6708076000214,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "F5ZWtqFjA6r5187tkbhHkiGyMEqxGJAvhSPLGfCipump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798270957.9316943
-   },
-   {
-    "dauer": 813.6690835952759,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "2jqYMcVK91XkDqC7J9cNCgDDHFbWCfWXBkuiHew9pump",
-    "name": "Cat Cursor",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "CATCURSOR",
-    "t": 1798271092.4009285
-   },
-   {
-    "dauer": 34.318363666534424,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "CpeDtKmLBFzYoXjv1jaeMR3yJXDa4HABbMgP3D68pump",
-    "name": "MINIBTC",
-    "sol": 1.919375094999999,
-    "spaet": false,
-    "symbol": "#MINIBTC",
-    "t": 1798271111.1586366
-   },
    {
     "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
     "spaet": true,
@@ -1410,6 +1377,28 @@
     "spaet": false,
     "symbol": "zMeme",
     "t": 1798274390.627835
+   },
+   {
+    "dauer": 245.07709908485413,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "44aQHsmH3dp3ND4sQGt7oRuXP9HWCHEEwk9X7R7LGSg5",
+    "name": "Frog",
+    "sol": -0.10546943099999981,
+    "spaet": false,
+    "symbol": "FROG",
+    "t": 1798274647.8585358
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "SCQJYadRdemNeBSSxs6NiNpcZyQKxuNfmoTETTspump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798274758.412911
    }
   ],
   "uebersicht": 1798274199.651355
