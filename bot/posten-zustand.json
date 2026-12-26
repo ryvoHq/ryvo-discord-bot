@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9026,
+ "laeufe": 9027,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,27 +1210,6 @@
    1798265923.7662544
   ],
   "stunde": [
-   {
-    "dauer": 173.8156340122223,
-    "ersteller_verkauft": false,
-    "kaeufer": 209,
-    "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-    "name": "FlyTrader",
-    "sol": 87.62252398399994,
-    "spaet": false,
-    "symbol": "FlyTrader",
-    "t": 1798262809.1550689
-   },
-   {
-    "mint": "Dqjzk95yuRdckPsiVKqFxcf6R5iQv8gj67D4j8uvpump",
-    "spaet": true,
-    "t": 1798262854.8087525
-   },
-   {
-    "mint": "4w7pjjKHqCvLSGpQkdfqj44vEkprM9wBDKMie8QFcARM",
-    "spaet": true,
-    "t": 1798262878.5918763
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1403,6 +1382,22 @@
     "spaet": false,
     "symbol": "CAC",
     "t": 1798265871.1136837
+   },
+   {
+    "dauer": 13.363707780838013,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2Yy3o69eCVPEUQzcrpXvZovkpjSyg1Yvhyk5QBumMa5a",
+    "name": "NOBTH",
+    "sol": 2.0621787069999997,
+    "spaet": false,
+    "symbol": "NBTH",
+    "t": 1798266333.0683353
+   },
+   {
+    "mint": "8w5Kq94zThn7szR5axwJTvU6HdB8UHztJgR8K4rnpump",
+    "spaet": true,
+    "t": 1798266407.4717588
    }
   ],
   "uebersicht": 1798266223.8398595
