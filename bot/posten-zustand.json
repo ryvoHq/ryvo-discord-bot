@@ -1208,43 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9228,
+ "laeufe": 9229,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798318877.251295,
    1798320419.197658,
    1798320419.197658,
    1798321319.6331582
   ],
   "stunde": [
-   {
-    "dauer": 106.83184671401978,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "8514wJ2gUpiEkkf2PdMnUK1fzg19x7Htz3wG7x5Jpump",
-    "name": "goat coin",
-    "sol": 0.3805404429999998,
-    "spaet": false,
-    "symbol": "$GOAT",
-    "t": 1798318703.8547056
-   },
-   {
-    "mint": "E8BfTo3KwBJYrJ4xo7unTFk5BZSwD5c1iSb7uBMMpump",
-    "spaet": true,
-    "t": 1798318758.5900033
-   },
-   {
-    "dauer": 2732.1847865581512,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "6FmShopdqs9oTRWxyrqeGXsZpCRvrPZHaUtdaMFRpump",
-    "name": "Mecasimetra",
-    "sol": -0.11114908700000013,
-    "spaet": false,
-    "symbol": "KPT",
-    "t": 1798318770.038799
-   },
    {
     "dauer": 68.74146580696106,
     "ersteller_verkauft": false,
@@ -1553,6 +1525,16 @@
     "spaet": false,
     "symbol": "TETE",
     "t": 1798322274.5699186
+   },
+   {
+    "mint": "GdXGzuuv8pwzCNgAjCjpgJJxDzkX2w5UJb73T3NPpump",
+    "spaet": true,
+    "t": 1798322326.6065612
+   },
+   {
+    "mint": "24BqKRLuBHH2NZKvAcus4ZttDTPTfotvokz3nzucDcHo",
+    "spaet": true,
+    "t": 1798322395.881948
    }
   ],
   "uebersicht": 1798319819.2021601
@@ -1617,7 +1599,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-25",
+ "swing_tag": "2026-12-26",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-26"
