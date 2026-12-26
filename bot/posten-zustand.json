@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9218,
+ "laeufe": 9219,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1217,22 +1217,6 @@
    1798318877.251295
   ],
   "stunde": [
-   {
-    "mint": "2YXDeB6tfHa1rGEmBdmNpSye32Q37z1Efra7Wevzpump",
-    "spaet": true,
-    "t": 1798315954.6689754
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CedsNWqntKMJhuBCzdHXYr15pgRrVR7JN6swaiCupump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798316000.9513898
-   },
    {
     "dauer": 66.12197208404541,
     "ersteller_verkauft": true,
@@ -1606,9 +1590,41 @@
     "mint": "4pCJ5s6fJZ9C2BzJnQieSRWmvshoqVDYaXmeMQpnpump",
     "spaet": true,
     "t": 1798319409.0820892
+   },
+   {
+    "mint": "ETMKmSr5KF5UpdjRBEVw654kLKFpo8WjvccgmWhspump",
+    "spaet": true,
+    "t": 1798319559.0637908
+   },
+   {
+    "dauer": 75.26760363578796,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump",
+    "name": "ZAPP",
+    "sol": 85.005359064,
+    "spaet": false,
+    "symbol": "ZAPP",
+    "t": 1798319678.6201093
+   },
+   {
+    "mint": "2RL7tb1oKhm3tNAMQDeaes6bL6xhn4yB3RBRc64BN7s5",
+    "spaet": true,
+    "t": 1798319774.3017087
+   },
+   {
+    "dauer": 503.7748794555664,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3eJ7WDVeLoJvvk9RPz2HSopbwfqq9N98GJj9YC9vpump",
+    "name": "The Toad Cat",
+    "sol": 1.185750001000001,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1798319791.4443097
    }
   ],
-  "uebersicht": 1798315495.9642918
+  "uebersicht": 1798319819.2021601
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
