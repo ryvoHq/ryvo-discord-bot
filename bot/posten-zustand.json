@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9067,
+ "laeufe": 9068,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,28 +1212,6 @@
    1798275999.8309922
   ],
   "stunde": [
-   {
-    "dauer": 890.5467891693115,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "4GgRyPexE4aVi4c8Wr4CnMB4ezmCZtq9TbJBakwzpump",
-    "name": "GREENEY",
-    "sol": 0.016115237000000737,
-    "spaet": false,
-    "symbol": "GREENEY",
-    "t": 1798274126.0572755
-   },
-   {
-    "dauer": 621.9158277511597,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "GeYKLzyCzLupi7L8Hnvcm3pXVSHHpYLCsWRo7rZhpump",
-    "name": "copperflag",
-    "sol": 1.8834704219999996,
-    "spaet": false,
-    "symbol": "cof",
-    "t": 1798274198.125242
-   },
    {
     "dauer": 72.80156254768372,
     "ersteller_verkauft": true,
@@ -1453,9 +1431,14 @@
     "spaet": false,
     "symbol": "MCH",
     "t": 1798277486.7354736
+   },
+   {
+    "mint": "EHHuUB4WEC4hVRnYeXxbnEyr249vDQtGdKuy7rjFpump",
+    "spaet": true,
+    "t": 1798277733.7905054
    }
   ],
-  "uebersicht": 1798274199.651355
+  "uebersicht": 1798277850.3988984
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
