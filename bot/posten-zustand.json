@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9198,
+ "laeufe": 9199,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,22 +1216,6 @@
    1798313996.517359
   ],
   "stunde": [
-   {
-    "mint": "AoC3wmRcdw5VmuyNiJ4igtVPRa9AdMYBTWa8f1Mtpump",
-    "spaet": true,
-    "t": 1798310521.93361
-   },
-   {
-    "dauer": 373.2610070705414,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "J7RfzV256kMmYLRFbMw8w7azTEnt5AumT2KfgUfcpump",
-    "name": "Rudolph ",
-    "sol": 0.0328239349999999,
-    "spaet": false,
-    "symbol": "Roo",
-    "t": 1798310557.143344
-   },
    {
     "mint": "5kwuedgsAn3unbFv95Gg6sitjydpP17iMVATCUTQpump",
     "spaet": true,
@@ -1457,6 +1441,33 @@
     "spaet": false,
     "symbol": "HIGHER",
     "t": 1798313849.7761366
+   },
+   {
+    "dauer": 77.67794966697693,
+    "ersteller_verkauft": true,
+    "kaeufer": 339,
+    "mint": "8PRBAbqZjcH7hsGjZ4zLUL5AntQYAkrcw1PoPemypump",
+    "name": "Where To Invade Next",
+    "sol": 61.72289724600003,
+    "spaet": false,
+    "symbol": "WHERENEXT",
+    "t": 1798314021.5260205
+   },
+   {
+    "dauer": 0.0009741783142089844,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump",
+    "name": "Deep Fried",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FRIED",
+    "t": 1798314026.789362
+   },
+   {
+    "mint": "AuUJ8J2kD7oyGZEzuFXFW3uhEjYw2zjbHkkmTjHppump",
+    "spaet": true,
+    "t": 1798314174.0440376
    }
   ],
   "uebersicht": 1798311853.1223009
