@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9011,
+ "laeufe": 9012,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,22 +1210,6 @@
    1798261977.6106398
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump",
-    "name": "TELEPAD",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TELEPAD",
-    "t": 1798258504.0945516
-   },
-   {
-    "mint": "RDGXJ3pZ8qp7dRmAnZNVhXFfvDZCAuoXv2zSkWUpump",
-    "spaet": true,
-    "t": 1798258557.2212048
-   },
    {
     "dauer": 137.17496871948242,
     "ersteller_verkauft": true,
@@ -1316,6 +1300,27 @@
     "spaet": false,
     "symbol": "FLY",
     "t": 1798261876.4744797
+   },
+   {
+    "mint": "9jkoimuf6zKzYJLMGp3GpXDQwGgJ4E6HoijJDWz1pump",
+    "spaet": true,
+    "t": 1798262029.5722067
+   },
+   {
+    "mint": "DFbhjinSRRgXSfsTd8htfKRsxSqgNu3sVFVmez16pump",
+    "spaet": true,
+    "t": 1798262135.7880907
+   },
+   {
+    "dauer": 73.57325339317322,
+    "ersteller_verkauft": true,
+    "kaeufer": 321,
+    "mint": "696bk8ZgaiWbnor1z1nAa3UU1bpJgf6QFp1tLmx9pump",
+    "name": "Flytrader",
+    "sol": 76.86035732600014,
+    "spaet": false,
+    "symbol": "FLYTRADER",
+    "t": 1798262190.8683822
    }
   ],
   "uebersicht": 1798258928.5552368
