@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9136,
+ "laeufe": 9137,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,39 +1216,6 @@
    1798296457.5470004
   ],
   "stunde": [
-   {
-    "dauer": 49.51738381385803,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "4eALQhreFFVzFjjHJyqfid5niZpoCw76Vn4oC17Fpump",
-    "name": "bitcoin 3.0",
-    "sol": 85.00535910299998,
-    "spaet": false,
-    "symbol": "BTC3",
-    "t": 1798293190.9772458
-   },
-   {
-    "dauer": 27.043143272399902,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "HqbUPCxm5uepCp7hXAU7txG9cGKsLNxfkavHYCw8pump",
-    "name": "PS5 Jailbreak",
-    "sol": 84.97797969699992,
-    "spaet": false,
-    "symbol": "elnino",
-    "t": 1798293256.9865003
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G1kz98QDhd4DnxQvqY5YtLAhx6c26eAWnLtWCdqqpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798293453.7521923
-   },
    {
     "dauer": 231.61422085762024,
     "ersteller_verkauft": true,
@@ -1470,6 +1437,33 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798296200.9955385
+   },
+   {
+    "mint": "9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump",
+    "spaet": true,
+    "t": 1798296761.8653448
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4ywNFxSDVNY5SC3JPU9BX5VN5sPSjPZw9Cv3QRhsru3x",
+    "name": "FREEROLL",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FREEROLL",
+    "t": 1798296838.7181256
+   },
+   {
+    "dauer": 922.4805202484131,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "E2trHVqXCBE5CwiirgQFht4hqQKAeudNvAAktmFupump",
+    "name": "JUMP COIN",
+    "sol": 0.10537696799999957,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1798296964.4095566
    }
   ],
   "uebersicht": 1798296457.5470004
