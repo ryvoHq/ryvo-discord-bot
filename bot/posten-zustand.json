@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8996,
+ "laeufe": 8997,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,17 +1210,6 @@
    1798256466.9521744
   ],
   "stunde": [
-   {
-    "dauer": 81.04510116577148,
-    "ersteller_verkauft": false,
-    "kaeufer": 41,
-    "mint": "45q6RWHL1tgRmngwMgoGzkbTpFhKixZUbBR7BcZRpump",
-    "name": "WTIC",
-    "sol": 85.00535912500003,
-    "spaet": false,
-    "symbol": "WTIC",
-    "t": 1798254316.9175289
-   },
    {
     "mint": "4qCrZp4EJkr2uz6qhh2Gws76UWGXKRoNM5nQQA9apump",
     "spaet": true,
@@ -1452,6 +1441,43 @@
     "mint": "3bu2JcFLAnrDNM4HeXR33TEHqBV2aGpYEFN4K1H6pump",
     "spaet": true,
     "t": 1798257267.6545048
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
+    "name": "ARRAKEEN",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ARRAKEEN",
+    "t": 1798257876.3745596
+   },
+   {
+    "mint": "9sqXMDsy3HYckuTHLjQtgUGWQ11CfRena1a2R8vw5wqP",
+    "spaet": true,
+    "t": 1798257882.2144275
+   },
+   {
+    "mint": "4ctZGyhhiUeM2Ycayvv6mbuwQmEHc9tjAgDEuQQvMFWj",
+    "spaet": true,
+    "t": 1798257928.4848056
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "42Y2EQdo6trYmB9apTiApACEBb4oTn5WDn6KWTWqpump",
+    "name": "UGR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798257948.382249
+   },
+   {
+    "mint": "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump",
+    "spaet": true,
+    "t": 1798257975.1173291
    }
   ],
   "uebersicht": 1798254609.3080614
