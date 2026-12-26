@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9008,
+ "laeufe": 9009,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1330,6 +1330,28 @@
     "mint": "BCKX7BkBrxkGzKibQ5nmCXXbxP4d8gorW5MsGgiXpump",
     "spaet": true,
     "t": 1798260964.0244784
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dsv7ah6grbGx7jL7RxKv5fTQ3KHCrY46w89Xv9cpump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798261173.5288196
+   },
+   {
+    "dauer": 189.0196669101715,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3ujQCGyjssYxVdWGvqsST2DBjQv5e3pDAaC3LKrDpump",
+    "name": "KITTEN MONEY",
+    "sol": 0.08567894900000024,
+    "spaet": false,
+    "symbol": "catmoney",
+    "t": 1798261233.243079
    }
   ],
   "uebersicht": 1798258928.5552368
@@ -1361,8 +1383,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798207200000,
-   "zeit": 1798210805.1391184
+   "t": 1798257600000,
+   "zeit": 1798261376.9814467
   },
   "fvg:ETH": {
    "t": 1798254000000,
@@ -1397,5 +1419,5 @@
  "swing_tag": "2026-12-25",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-25"
+ "thread_tag": "2026-12-26"
 }
