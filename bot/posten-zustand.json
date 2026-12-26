@@ -1202,22 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8986,
+ "laeufe": 8987,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798255266.706258
+  ],
   "stunde": [
-   {
-    "dauer": 11.965733528137207,
-    "ersteller_verkauft": false,
-    "kaeufer": 107,
-    "mint": "2qwFapmp5odCzUx8DdP63H8Waj95nSJZT61jQGcNpump",
-    "name": "market making mathematics",
-    "sol": 85.00535925100002,
-    "spaet": false,
-    "symbol": "mmm",
-    "t": 1798251474.9004738
-   },
    {
     "dauer": 49.58388328552246,
     "ersteller_verkauft": false,
@@ -1487,6 +1478,38 @@
     "mint": "BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump",
     "spaet": true,
     "t": 1798254867.6283324
+   },
+   {
+    "dauer": 313.8596239089966,
+    "ersteller_verkauft": true,
+    "kaeufer": 531,
+    "mint": "vtzZCw3HoYna8X73d5xxhwo4Fvzyu4RGiMYEqXwpump",
+    "name": "poke",
+    "sol": 63.96010987599999,
+    "spaet": false,
+    "symbol": "POKE",
+    "t": 1798255017.5920792
+   },
+   {
+    "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
+    "spaet": true,
+    "t": 1798255121.177462
+   },
+   {
+    "dauer": 26.165558099746704,
+    "ersteller_verkauft": true,
+    "kaeufer": 1,
+    "mint": "UDMtggnsP6BXEm6FsBFbkE6M5WtCvPWD977KZvhjhC6",
+    "name": "poke",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "POKE",
+    "t": 1798255128.4806592
+   },
+   {
+    "mint": "F8pXWqwKSu8aK1Y6ArLEYfcY8qb5LvF7Btg1FmAEpump",
+    "spaet": true,
+    "t": 1798255209.8327603
    }
   ],
   "uebersicht": 1798254609.3080614
