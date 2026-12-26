@@ -1202,29 +1202,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9010,
+ "laeufe": 9011,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798260428.2675478
+   1798260428.2675478,
+   1798261977.6106398
   ],
   "stunde": [
-   {
-    "dauer": 110.39792227745056,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "Fjc8DY5PVpbMijj2HbfH3ovkkiwxiKd6tp93JHXdBgks",
-    "name": "Sovereign Kek",
-    "sol": 0.3293309590000002,
-    "spaet": false,
-    "symbol": "SKEK",
-    "t": 1798258203.0515482
-   },
-   {
-    "mint": "8L5pKh5kntttq4t5CabmACi6bBh2QoyUKJQpipcapump",
-    "spaet": true,
-    "t": 1798258263.2533634
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1320,6 +1305,17 @@
     "mint": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump",
     "spaet": true,
     "t": 1798261526.6500027
+   },
+   {
+    "dauer": 223.35339546203613,
+    "ersteller_verkauft": true,
+    "kaeufer": 449,
+    "mint": "AhaNt7Bs6Ap6LHtiz8TjmLvRn9NkSn8ELYdiF96Lxzu8",
+    "name": "flytrader",
+    "sol": 66.01296137399974,
+    "spaet": false,
+    "symbol": "FLY",
+    "t": 1798261876.4744797
    }
   ],
   "uebersicht": 1798258928.5552368
