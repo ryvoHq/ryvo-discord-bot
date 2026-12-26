@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9200,
+ "laeufe": 9201,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,17 +1216,6 @@
    1798313996.517359
   ],
   "stunde": [
-   {
-    "dauer": 329.4718749523163,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "DeD9RZtvGeNSEjqyqEqdiaDmg5thqWmg5QNSgE6qpump",
-    "name": "SKYNET",
-    "sol": 0.11387130199999908,
-    "spaet": false,
-    "symbol": "T900",
-    "t": 1798311230.6854098
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1528,6 +1517,22 @@
     "spaet": false,
     "symbol": "213321",
     "t": 1798314497.3909967
+   },
+   {
+    "dauer": 135.12135648727417,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump",
+    "name": "The Nietzschean Uber Driver",
+    "sol": 84.40087940700003,
+    "spaet": false,
+    "symbol": "UBERDRIVER",
+    "t": 1798314800.0128314
+   },
+   {
+    "mint": "4iPs5fUREQsEgeuEFCbQxZBiH31mbYFg4QM8trabXzzm",
+    "spaet": true,
+    "t": 1798314817.4630513
    }
   ],
   "uebersicht": 1798311853.1223009
