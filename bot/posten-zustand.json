@@ -1204,39 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9109,
+ "laeufe": 9110,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798286989.5783086
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump",
-    "name": "Bankless",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "BANKLESS",
-    "t": 1798285745.1361234
-   },
-   {
-    "mint": "FWGh3nQLgoD1aE4kfQoSh8nvhC7rCb4MGQ67qQQnpump",
-    "spaet": true,
-    "t": 1798285805.9633029
-   },
-   {
-    "mint": "3jQ86XNXzc6vUSmXF6dSPrwpmwToXi7Be8zX2cHqpump",
-    "spaet": true,
-    "t": 1798285822.472664
-   },
-   {
-    "mint": "8zK9UnCDpKYvc3uJEgxGF37w7SozaxBccRq353fVpump",
-    "spaet": true,
-    "t": 1798285834.7560592
-   },
    {
     "mint": "533S4w78PxTAktSXHPzr47Yhn8F4SCHEGA6H9BWjpump",
     "spaet": true,
@@ -1425,6 +1399,17 @@
     "mint": "64yZWh1yxtgEiuVRD5Au3qoJXRwt6th3DX7NyjC1pump",
     "spaet": true,
     "t": 1798288875.3825772
+   },
+   {
+    "dauer": 299.0630831718445,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "4yrR7niwDi6E7VJpd6mynbZi9Bzvyq65mVR2Hut4pump",
+    "name": "VRL",
+    "sol": 0.08869315800000042,
+    "spaet": false,
+    "symbol": "vrl",
+    "t": 1798289383.3634582
    }
   ],
   "uebersicht": 1798289152.4793036
