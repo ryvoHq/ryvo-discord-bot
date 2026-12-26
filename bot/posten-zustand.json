@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9251,
+ "laeufe": 9252,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,32 +1218,6 @@
    1798328037.7058618
   ],
   "stunde": [
-   {
-    "mint": "6QnLnVEjwREdh9ysX7c7gndZ4Qj8MT23ATUCuoL68Yp7",
-    "spaet": true,
-    "t": 1798325120.7923026
-   },
-   {
-    "mint": "8hmKRSm4EuFCrkZGguU3cTJZZmBu6mXrme6KnyESpump",
-    "spaet": true,
-    "t": 1798325211.3124945
-   },
-   {
-    "mint": "Fr6px5HRdh4aNjDyWzPxF1YPZwMDbZKjpiYeyurjy47n",
-    "spaet": true,
-    "t": 1798325249.969946
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
-    "name": "$1 Trillion Dollar",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "$1T",
-    "t": 1798325353.5404627
-   },
    {
     "mint": "memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y",
     "spaet": true,
@@ -1436,6 +1410,17 @@
     "spaet": false,
     "symbol": "Baby",
     "t": 1798328026.9996998
+   },
+   {
+    "dauer": 301.8420453071594,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "HMsomrepsZL9n4XNEyPGpH5YAy1BKw2bi5Nhgyewpump",
+    "name": "Catcash",
+    "sol": 0.11502439299999995,
+    "spaet": false,
+    "symbol": "CATCASH",
+    "t": 1798328815.407983
    }
   ],
   "uebersicht": 1798327137.0159006
