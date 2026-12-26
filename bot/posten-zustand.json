@@ -1204,24 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9103,
+ "laeufe": 9104,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798286989.5783086
   ],
   "stunde": [
-   {
-    "dauer": 16.255595922470093,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wMiyQp4s8LKrMhkpJMywMFS2H1RBoofzfZwvk93pump",
-    "name": "peep",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PEEP",
-    "t": 1798284190.2723012
-   },
    {
     "mint": "7dU2LsjZZtdVrEqBGnJfvzJwahCJe6dfNynoKRYKxMa4",
     "spaet": true,
@@ -1454,6 +1443,22 @@
     "spaet": false,
     "symbol": "FWIENDS",
     "t": 1798287579.2713082
+   },
+   {
+    "dauer": 3.1816036701202393,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2P3xWCtfky8bFgR3SwpLewqxLSRhipodnr1z3k3ecpvu",
+    "name": "Kekcoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "KEK",
+    "t": 1798287760.0189621
+   },
+   {
+    "mint": "89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump",
+    "spaet": true,
+    "t": 1798287783.7948177
    }
   ],
   "uebersicht": 1798285140.5974054
