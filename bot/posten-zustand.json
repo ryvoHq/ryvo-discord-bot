@@ -1202,32 +1202,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9004,
+ "laeufe": 9005,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798260428.2675478
+  ],
   "stunde": [
-   {
-    "mint": "D8KdM9T4qUgm3Bk2xTHj52PWUboS9REfu8FfyZNMpump",
-    "spaet": true,
-    "t": 1798256620.202364
-   },
-   {
-    "mint": "6RtcUQvNzEZWxvgX7xUeqmjWRCiPANdsQ2Dpzf5KELxq",
-    "spaet": true,
-    "t": 1798256640.4863212
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ELUhRGvUsg8dwj9VEpPQBfTLKuANqZXbEmA6y7hpump",
-    "name": "UGR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798256787.36577
-   },
    {
     "dauer": 608.6194968223572,
     "ersteller_verkauft": true,
@@ -1398,6 +1379,17 @@
     "spaet": false,
     "symbol": "🪙",
     "t": 1798259978.3574393
+   },
+   {
+    "dauer": 641.3088383674622,
+    "ersteller_verkauft": false,
+    "kaeufer": 368,
+    "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
+    "name": "Fly Market Making",
+    "sol": 82.84591346599996,
+    "spaet": false,
+    "symbol": "FMM",
+    "t": 1798260269.0831254
    }
   ],
   "uebersicht": 1798258928.5552368
