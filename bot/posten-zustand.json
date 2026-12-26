@@ -1204,38 +1204,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9037,
+ "laeufe": 9038,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798265923.7662544,
    1798268071.4189324,
    1798269271.228793,
    1798269271.228793
   ],
   "stunde": [
-   {
-    "dauer": 368.2141182422638,
-    "ersteller_verkauft": false,
-    "kaeufer": 438,
-    "mint": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
-    "name": "VIVA CUBA LIBRE",
-    "sol": 88.63779450699971,
-    "spaet": false,
-    "symbol": "LIBRE",
-    "t": 1798265822.4624312
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "s1pnAktPgfFcZEhTbTK3HEfLEgKer4eCc95QZrppump",
-    "name": "Cyber Agent Cash",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CAC",
-    "t": 1798265871.1136837
-   },
    {
     "dauer": 13.363707780838013,
     "ersteller_verkauft": true,
@@ -1386,6 +1363,32 @@
     "spaet": false,
     "symbol": "CUBA",
     "t": 1798269228.2893028
+   },
+   {
+    "mint": "6gzfHQfLQUyLZJfH2YH3gapsWDG6af8Faw6az64ppump",
+    "spaet": true,
+    "t": 1798269290.8177674
+   },
+   {
+    "mint": "DhXKH1etUCqZF3GMaVXwVpAPM7vKVfgwu1VUaToDy2Y9",
+    "spaet": true,
+    "t": 1798269453.7478216
+   },
+   {
+    "dauer": 69.6707410812378,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HUxXNnC8PRigr83o1Bix8uSJoFYUsxLr6S7FTY2cpump",
+    "name": "LMAO",
+    "sol": 0.7205327769999994,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1798269453.748161
+   },
+   {
+    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
+    "spaet": true,
+    "t": 1798269538.0410886
    }
   ],
   "uebersicht": 1798266223.8398595
