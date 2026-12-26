@@ -1208,24 +1208,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9132,
+ "laeufe": 9133,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798293698.939427
   ],
   "stunde": [
-   {
-    "dauer": 52.249377727508545,
-    "ersteller_verkauft": false,
-    "kaeufer": 77,
-    "mint": "FZB7Mss2DWH57QBUM7tJPFj1Tjb4JtjAHXnXgNcMpump",
-    "name": "UGR",
-    "sol": 85.00535919500001,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798292185.2289307
-   },
    {
     "mint": "CXc7m6zUR6ZgPUqNMaa5K275C8hvsvsVv9ZavnHFpump",
     "spaet": true,
@@ -1474,6 +1463,22 @@
     "spaet": false,
     "symbol": "BPCATE",
     "t": 1798295534.9786618
+   },
+   {
+    "mint": "H9cLcKncVK68fMEubqD117YchH7hqaS9rKk3wsnfpump",
+    "spaet": true,
+    "t": 1798295652.2954285
+   },
+   {
+    "dauer": 78.20332527160645,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "4gdnN9a2vri7YF5KuHXTj2MeWNukciwaGwzm3XWDdTm9",
+    "name": "Dexfreener.com",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Dexfreener",
+    "t": 1798295714.1258411
    }
   ],
   "uebersicht": 1798292799.0020332
