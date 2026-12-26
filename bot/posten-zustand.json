@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8966,
+ "laeufe": 8967,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,38 +1210,6 @@
    1798249438.2651625
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "S62iHHsRA7JmZ7eRVtNUBhwXiPT4mWpiBDUyE9xpump",
-    "name": "NBC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798245887.4493606
-   },
-   {
-    "dauer": 317.1980504989624,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "51vyAEVpzouNUE8swvgtVdBBbonLLqTFCUidvQZXpump",
-    "name": "LOLOP",
-    "sol": 1.7372067600000012,
-    "spaet": false,
-    "symbol": "LOLOP",
-    "t": 1798245933.1314967
-   },
-   {
-    "mint": "5bL2djBqCq9prLEhHh6yRgygUjvkouYHPCi1HoKkpump",
-    "spaet": true,
-    "t": 1798245935.6831858
-   },
-   {
-    "mint": "JqMVV5nUTGTGeugqcwfY1cVVoutrsHTeXusUcpupump",
-    "spaet": true,
-    "t": 1798246078.4933517
-   },
    {
     "dauer": 262.69507694244385,
     "ersteller_verkauft": true,
@@ -1487,6 +1455,39 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798249397.3564196
+   },
+   {
+    "dauer": 114.84247350692749,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "CufhN6cVHqUeZdZZRN98fZ9995ciaNSg7tpKT7sCpump",
+    "name": "Golden Scar",
+    "sol": 0.12405668799999997,
+    "spaet": false,
+    "symbol": "BGW",
+    "t": 1798249505.6799774
+   },
+   {
+    "dauer": 48.410297870635986,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "EeV2DUFs14bbYqkUtQeukkkLsdeWmN87DxJWrsHYpump",
+    "name": "BetOnBlack",
+    "sol": 0.07823393799999992,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1798249525.591705
+   },
+   {
+    "dauer": 37.041226625442505,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "5Ub93MNsoqwm8dd6UTq9xydPHcWmuXuii3Jx499tpump",
+    "name": "DOGE PAID",
+    "sol": 7.885421369000001,
+    "spaet": false,
+    "symbol": "DOGE PAID",
+    "t": 1798249716.3569443
    }
   ],
   "uebersicht": 1798247283.2023904
