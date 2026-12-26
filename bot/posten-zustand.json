@@ -1208,65 +1208,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9197,
+ "laeufe": 9198,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798312453.524342
+   1798312453.524342,
+   1798313996.517359
   ],
   "stunde": [
-   {
-    "mint": "F8RkLYfcEvG7QbwMf7RZcSVAtZVGVETfggi4uBNEpump",
-    "spaet": true,
-    "t": 1798310100.5720024
-   },
-   {
-    "mint": "9hAh4pRDjnsJQ853WkxeRnRmuD4vtyFkzVmwX96apump",
-    "spaet": true,
-    "t": 1798310117.974043
-   },
-   {
-    "mint": "2XXSWFhExcEShAAk6h3aLrYMxLzZJcrARL5gdeGapump",
-    "spaet": true,
-    "t": 1798310242.4696226
-   },
-   {
-    "dauer": 81.43414974212646,
-    "ersteller_verkauft": true,
-    "kaeufer": 149,
-    "mint": "7nTJrY6bsB9mmBkNUecFKBkjCzWedwyciSvYAMjNpump",
-    "name": "Oswald the Lucky Rabbit",
-    "sol": 84.40167579499997,
-    "spaet": false,
-    "symbol": "Oswald",
-    "t": 1798310293.4418685
-   },
-   {
-    "mint": "6fRUTXQK3t13DKZAJcMyTWB13NH14eqSyj3DnDmrpump",
-    "spaet": true,
-    "t": 1798310298.3374743
-   },
-   {
-    "mint": "GswTmotiHTSeBDcjmRLJa9nEz7qW1uG5xUzie7v4pump",
-    "spaet": true,
-    "t": 1798310319.7693615
-   },
-   {
-    "dauer": 27.304264307022095,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "5SqECXpSmcfLjP1MFbdh6e7NKJ4GSjXEZWkL3dxjpump",
-    "name": "PUMPMAS",
-    "sol": 85.00535913300001,
-    "spaet": false,
-    "symbol": "PUMPMAS",
-    "t": 1798310329.9591694
-   },
-   {
-    "mint": "4uq2K9WCeQ34fgSKsbhehqvj4ARZGox1wyo5FiQMpump",
-    "spaet": true,
-    "t": 1798310346.5697591
-   },
    {
     "mint": "AoC3wmRcdw5VmuyNiJ4igtVPRa9AdMYBTWa8f1Mtpump",
     "spaet": true,
@@ -1465,6 +1414,49 @@
     "spaet": false,
     "symbol": "HIGHER",
     "t": 1798313601.7146
+   },
+   {
+    "mint": "Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9",
+    "spaet": true,
+    "t": 1798313739.4204884
+   },
+   {
+    "dauer": 316.75274085998535,
+    "ersteller_verkauft": true,
+    "kaeufer": 567,
+    "mint": "i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick",
+    "name": "BRICK BY BRICK",
+    "sol": 74.77877873399963,
+    "spaet": false,
+    "symbol": "BRICK",
+    "t": 1798313746.420294
+   },
+   {
+    "dauer": 207.75312519073486,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2iWAMw9oRcR84PAd5zPXuVXCoDKj3ZBDBobNU6Fxpump",
+    "name": "Higher",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1798313755.5883858
+   },
+   {
+    "mint": "4wRZ4RjRJbwZEgEYLyuMd4VBHWoDMPPqTBqQWGsgpump",
+    "spaet": true,
+    "t": 1798313794.7062044
+   },
+   {
+    "dauer": 301.9731321334839,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JCRAzDGoCZ7J2qtdfvTFySBgTPuNBhRJJrfFFxL4pump",
+    "name": "Higher",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1798313849.7761366
    }
   ],
   "uebersicht": 1798311853.1223009
