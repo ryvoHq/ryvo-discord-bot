@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9238,
+ "laeufe": 9239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,39 +1218,6 @@
    1798324689.295869
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump",
-    "name": "Trump $250",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "$250",
-    "t": 1798321526.964491
-   },
-   {
-    "dauer": 924.2711808681488,
-    "ersteller_verkauft": false,
-    "kaeufer": 64,
-    "mint": "EXPiB8gEKF829k6dUs1jwrFoDpxonhESm4P6Yjadpump",
-    "name": "New Year 2027",
-    "sol": 82.459071407,
-    "spaet": false,
-    "symbol": "NEWYEAR",
-    "t": 1798321531.9447033
-   },
-   {
-    "dauer": 57.34131145477295,
-    "ersteller_verkauft": true,
-    "kaeufer": 171,
-    "mint": "EQsXPKmeka7AqZA1qrs61bbizwWMWvtykysZqcSepump",
-    "name": "Satoshi Nakamoto",
-    "sol": 85.2077921140001,
-    "spaet": false,
-    "symbol": "TMP",
-    "t": 1798321597.6733594
-   },
    {
     "dauer": 56.251636028289795,
     "ersteller_verkauft": false,
@@ -1531,6 +1498,26 @@
     "spaet": false,
     "symbol": "DJdumb",
     "t": 1798324691.4649713
+   },
+   {
+    "mint": "HX1Fny3Nb5JxXrx224nCeNHb2ta7Yb7SPbHW6h1Vpump",
+    "spaet": true,
+    "t": 1798325061.886171
+   },
+   {
+    "mint": "6QnLnVEjwREdh9ysX7c7gndZ4Qj8MT23ATUCuoL68Yp7",
+    "spaet": true,
+    "t": 1798325120.7923026
+   },
+   {
+    "mint": "8hmKRSm4EuFCrkZGguU3cTJZZmBu6mXrme6KnyESpump",
+    "spaet": true,
+    "t": 1798325211.3124945
+   },
+   {
+    "mint": "Fr6px5HRdh4aNjDyWzPxF1YPZwMDbZKjpiYeyurjy47n",
+    "spaet": true,
+    "t": 1798325249.969946
    }
   ],
   "uebersicht": 1798323489.5390177
