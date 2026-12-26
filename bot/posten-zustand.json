@@ -1202,35 +1202,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8965,
+ "laeufe": 8966,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798248183.6067107
+   1798248183.6067107,
+   1798249438.2651625
   ],
   "stunde": [
-   {
-    "dauer": 38.264612436294556,
-    "ersteller_verkauft": true,
-    "kaeufer": 187,
-    "mint": "2uJtCHnp4XvuWboMGriL7pNcwVjeGtTyrJfhJXhapump",
-    "name": "Slopmas",
-    "sol": 81.79312603999999,
-    "spaet": false,
-    "symbol": "SLOPMAS",
-    "t": 1798245627.2259505
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CAWavF7knACGWxBVvzcXmCgWafBmy1kVQbzTgtjnpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798245648.7892542
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1475,6 +1454,39 @@
     "mint": "25v31sbXDFCvrwupfdfJxAGwZ9cztmfhSVo5JbFipump",
     "spaet": true,
     "t": 1798248989.898015
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6FfSaxCnAu43tY7oo4wiDC1qGqfhJPzrdmpfeHoEpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798249179.4052331
+   },
+   {
+    "dauer": 256.69803047180176,
+    "ersteller_verkauft": false,
+    "kaeufer": 476,
+    "mint": "5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump",
+    "name": "Rack",
+    "sol": 84.57864630699986,
+    "spaet": false,
+    "symbol": "RACK",
+    "t": 1798249219.6328428
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7MEh4ocGVJhrEyudwjMkU81d75GXUqGbXC2QhKspump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798249397.3564196
    }
   ],
   "uebersicht": 1798247283.2023904
