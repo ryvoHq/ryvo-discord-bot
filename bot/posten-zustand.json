@@ -1208,14 +1208,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9147,
+ "laeufe": 9148,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798296457.5470004,
    1798297357.1906903,
    1798298603.452339,
-   1798299503.5088408
+   1798299503.5088408,
+   1798300103.1115654
   ],
   "stunde": [
    {
@@ -1418,9 +1418,63 @@
     "spaet": false,
     "symbol": "uinhim",
     "t": 1798299523.2313561
+   },
+   {
+    "dauer": 586.4706158638,
+    "ersteller_verkauft": false,
+    "kaeufer": 85,
+    "mint": "6JisRLk58nX8aa3NiXXUv85mKSmozYyUdDuzm7P3pump",
+    "name": "RATS",
+    "sol": 84.92100800899998,
+    "spaet": false,
+    "symbol": "RATS",
+    "t": 1798299825.3884242
+   },
+   {
+    "dauer": 232.11469674110413,
+    "ersteller_verkauft": true,
+    "kaeufer": 509,
+    "mint": "ALnb7Xmg9LkiGTwAciS2zA5BNkJ8GrJop1tffgTApump",
+    "name": "Magic Cat",
+    "sol": 75.87723798599998,
+    "spaet": false,
+    "symbol": "MAGICCAT",
+    "t": 1798299836.583301
+   },
+   {
+    "mint": "FtqpnxaVRN2BoiCJKWNzpgBiiZZSD1kEcQg6Eer1pump",
+    "spaet": true,
+    "t": 1798299876.360195
+   },
+   {
+    "dauer": 68.52544736862183,
+    "ersteller_verkauft": false,
+    "kaeufer": 210,
+    "mint": "8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump",
+    "name": "IQ276",
+    "sol": 54.252781502,
+    "spaet": false,
+    "symbol": "IQ276",
+    "t": 1798299877.971142
+   },
+   {
+    "dauer": 39.55665636062622,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "FgUcofwZnYACdWHeCnp4eGxnbB2BAqJbKkhth4t9pump",
+    "name": "Elon Musk Metacoin",
+    "sol": 39.44794874300001,
+    "spaet": false,
+    "symbol": "Rocketman",
+    "t": 1798299883.1371164
+   },
+   {
+    "mint": "99zJWVE46nCWkPWGtfG2szQqn8pCFxnDghMhRVD4pump",
+    "spaet": true,
+    "t": 1798300015.3854008
    }
   ],
-  "uebersicht": 1798296457.5470004
+  "uebersicht": 1798300103.1115654
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
