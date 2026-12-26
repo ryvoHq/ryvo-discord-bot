@@ -1202,25 +1202,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8967,
+ "laeufe": 8968,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798248183.6067107,
-   1798249438.2651625
+   1798249438.2651625,
+   1798250037.908351
   ],
   "stunde": [
-   {
-    "dauer": 262.69507694244385,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "KAJDxvx8inyZNjTvWkfbwzoUyugZtfgEBcQVPuTpump",
-    "name": "Christmas Cunnilingus coin",
-    "sol": 0.02353728699999981,
-    "spaet": false,
-    "symbol": "CUNNI",
-    "t": 1798246432.0871363
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1488,6 +1478,22 @@
     "spaet": false,
     "symbol": "DOGE PAID",
     "t": 1798249716.3569443
+   },
+   {
+    "dauer": 504.9696979522705,
+    "ersteller_verkauft": false,
+    "kaeufer": 450,
+    "mint": "L8cAiJFrW9kQxARgRGiAckJFHKiHSXFQSSpYJgVpump",
+    "name": "Solflare Kingdom",
+    "sol": 85.00536114799975,
+    "spaet": false,
+    "symbol": "KINGDOM",
+    "t": 1798249762.8687885
+   },
+   {
+    "mint": "Ha2w4yJWwH2DGLVdev9B5jrstbBPq5tJe3nQ5TTqpump",
+    "spaet": true,
+    "t": 1798249845.89736
    }
   ],
   "uebersicht": 1798247283.2023904
