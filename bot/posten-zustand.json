@@ -1204,19 +1204,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9046,
+ "laeufe": 9047,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798269271.228793,
-   1798269271.228793
+   1798269271.228793,
+   1798272026.2477882
   ],
   "stunde": [
-   {
-    "mint": "CkqQ9khVKP5TxnWHMBafX5D2HBsnrC1FqRz47SC7pump",
-    "spaet": true,
-    "t": 1798268278.9392543
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1487,6 +1483,44 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798271636.0691319
+   },
+   {
+    "dauer": 402.4954721927643,
+    "ersteller_verkauft": false,
+    "kaeufer": 664,
+    "mint": "A6pgZgn1MiCpLkCgiUBsmpmkeTJsXRUtFTJEhsJGpump",
+    "name": "Expand",
+    "sol": 80.88038263599962,
+    "spaet": false,
+    "symbol": "Expand",
+    "t": 1798271840.1110168
+   },
+   {
+    "mint": "EuJHEQx17P5kFjNmAYbktFHk2RQDAvPwfkXbZNugpump",
+    "spaet": true,
+    "t": 1798271842.932859
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "LvHwKM8um2YHShE2Mc56m2fnGSSUrDHc32bekampump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1798271851.5198421
+   },
+   {
+    "dauer": 485.7108347415924,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "3f3kn2Ce56iMrmfGECfK6wGHEJ9y3dWGDLgK9GUTpump",
+    "name": "HAPPYBIRD",
+    "sol": 0.17841333899999945,
+    "spaet": false,
+    "symbol": "$HBIRD",
+    "t": 1798272018.6598237
    }
   ],
   "uebersicht": 1798269871.3678005
