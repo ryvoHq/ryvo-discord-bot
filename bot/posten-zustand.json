@@ -1204,52 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9059,
+ "laeufe": 9060,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798272026.2477882,
    1798275399.7639925
   ],
   "stunde": [
-   {
-    "dauer": 402.4954721927643,
-    "ersteller_verkauft": false,
-    "kaeufer": 664,
-    "mint": "A6pgZgn1MiCpLkCgiUBsmpmkeTJsXRUtFTJEhsJGpump",
-    "name": "Expand",
-    "sol": 80.88038263599962,
-    "spaet": false,
-    "symbol": "Expand",
-    "t": 1798271840.1110168
-   },
-   {
-    "mint": "EuJHEQx17P5kFjNmAYbktFHk2RQDAvPwfkXbZNugpump",
-    "spaet": true,
-    "t": 1798271842.932859
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "LvHwKM8um2YHShE2Mc56m2fnGSSUrDHc32bekampump",
-    "name": "USQR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1798271851.5198421
-   },
-   {
-    "dauer": 485.7108347415924,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "3f3kn2Ce56iMrmfGECfK6wGHEJ9y3dWGDLgK9GUTpump",
-    "name": "HAPPYBIRD",
-    "sol": 0.17841333899999945,
-    "spaet": false,
-    "symbol": "$HBIRD",
-    "t": 1798272018.6598237
-   },
    {
     "mint": "DSLivqobTR7JoicZnAjzozCnHVbNS1mqUwDjNhbC2Pjs",
     "spaet": true,
@@ -1417,6 +1378,17 @@
     "spaet": false,
     "symbol": "Freenet",
     "t": 1798275184.3839724
+   },
+   {
+    "dauer": 132.10425209999084,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "6QAUw9uJpf5e7a4aJWyusf76zetf5FhEBGsUkA5vpump",
+    "name": "MoonChacha",
+    "sol": 0.5584032870000004,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1798275611.4194386
    }
   ],
   "uebersicht": 1798274199.651355
