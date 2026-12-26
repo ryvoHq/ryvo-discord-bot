@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9086,
+ "laeufe": 9087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,11 +1212,6 @@
    1798281195.2142453
   ],
   "stunde": [
-   {
-    "mint": "G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump",
-    "spaet": true,
-    "t": 1798279351.7831438
-   },
    {
     "dauer": 223.3907265663147,
     "ersteller_verkauft": false,
@@ -1366,6 +1361,17 @@
     "spaet": false,
     "symbol": "KaiCenat",
     "t": 1798282724.4363327
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump",
+    "name": "Anonymous Zebra",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ZEAL",
+    "t": 1798283001.3716464
    }
   ],
   "uebersicht": 1798281495.3647168
@@ -1421,8 +1427,8 @@
    "zeit": 1798214487.1850898
   },
   "smt:BTC:ETH": {
-   "t": 1798182000000,
-   "zeit": 1798185792.752539
+   "t": 1798279200000,
+   "zeit": 1798283039.9408035
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798261200000,
