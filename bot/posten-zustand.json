@@ -1208,37 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9216,
+ "laeufe": 9217,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798315495.9642918,
    1798316777.1780598,
    1798317377.2897983,
    1798318877.251295
   ],
   "stunde": [
-   {
-    "dauer": 1108.1544964313507,
-    "ersteller_verkauft": true,
-    "kaeufer": 1041,
-    "mint": "68YHVK1KjsRnGKV8UVJDpfJxvmCUUfrKGaVCEZdGpump",
-    "name": "CheckitMorty",
-    "sol": 84.03705058999938,
-    "spaet": false,
-    "symbol": "Morty",
-    "t": 1798315457.0574498
-   },
-   {
-    "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1",
-    "spaet": true,
-    "t": 1798315467.8877187
-   },
-   {
-    "mint": "2ZRpsZCCCZjYcz6S7mgDCERRbJjjy72rHvJPmLHYpump",
-    "spaet": true,
-    "t": 1798315595.5621026
-   },
    {
     "mint": "EDuCCe5BdUTtZ3xMomeHdaTNPFtfqUZHRVLrKe5Ppump",
     "spaet": true,
@@ -1613,6 +1591,32 @@
     "spaet": false,
     "symbol": "KPT",
     "t": 1798318770.038799
+   },
+   {
+    "dauer": 68.74146580696106,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "BTo5AX5ehDpGnYQqZBxRYprqPvgKknhHeYVwRnUjpump",
+    "name": "BeeBrain",
+    "sol": 85.005359087,
+    "spaet": false,
+    "symbol": "BEEBRAIN",
+    "t": 1798319014.4327831
+   },
+   {
+    "mint": "A6y2Y4KTosxBiGvhNdYenu5cCwxC8n3jkVEwRCHbpump",
+    "spaet": true,
+    "t": 1798319020.2825313
+   },
+   {
+    "mint": "6vuZC8gxsPz99eR7tNRj1dDAewBCR6sejxjwTYBq6bXR",
+    "spaet": true,
+    "t": 1798319134.7445889
+   },
+   {
+    "mint": "AsQLix3Ug1jxytyrfYWR4VcPMEmcHtbgemRie4Xppump",
+    "spaet": true,
+    "t": 1798319148.5357459
    }
   ],
   "uebersicht": 1798315495.9642918
