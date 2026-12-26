@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9213,
+ "laeufe": 9214,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1217,27 +1217,6 @@
    1798317377.2897983
   ],
   "stunde": [
-   {
-    "dauer": 135.12135648727417,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump",
-    "name": "The Nietzschean Uber Driver",
-    "sol": 84.40087940700003,
-    "spaet": false,
-    "symbol": "UBERDRIVER",
-    "t": 1798314800.0128314
-   },
-   {
-    "mint": "4iPs5fUREQsEgeuEFCbQxZBiH31mbYFg4QM8trabXzzm",
-    "spaet": true,
-    "t": 1798314817.4630513
-   },
-   {
-    "mint": "6i1gSUx1yHdMz13DbJFSNzXhRXbkTeL8kVyoydCEC8bA",
-    "spaet": true,
-    "t": 1798314970.2172267
-   },
    {
     "mint": "9bEgWVtUz8hZFc1aWSzjZTNwPDovgkpVb1m79e7Zpump",
     "spaet": true,
@@ -1616,6 +1595,17 @@
     "spaet": false,
     "symbol": "LATERGAN",
     "t": 1798318275.1121988
+   },
+   {
+    "dauer": 287.0001404285431,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "3aX8uN8t2YTtzCebWW7erWqvQXc8ihMDNJbN7Dmcpump",
+    "name": "SATINU",
+    "sol": 0.5661603619999995,
+    "spaet": false,
+    "symbol": "SATINU",
+    "t": 1798318405.2159333
    }
   ],
   "uebersicht": 1798315495.9642918
