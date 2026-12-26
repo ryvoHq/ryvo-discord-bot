@@ -1208,38 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9151,
+ "laeufe": 9152,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798297357.1906903,
    1798298603.452339,
    1798299503.5088408,
    1798300103.1115654
   ],
   "stunde": [
-   {
-    "dauer": 34.16279149055481,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "8zWuw1BgpS9afQTxtjgJDYAiz1J6HdfEG9RRTPR2pump",
-    "name": "Never Stop Digging",
-    "sol": 85.00535909399999,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798297221.8591304
-   },
-   {
-    "dauer": 312.51264786720276,
-    "ersteller_verkauft": true,
-    "kaeufer": 643,
-    "mint": "HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump",
-    "name": "Solana Zero",
-    "sol": 61.0796978559998,
-    "spaet": false,
-    "symbol": "SolZ",
-    "t": 1798297281.7869163
-   },
    {
     "dauer": 32.39462184906006,
     "ersteller_verkauft": true,
@@ -1478,6 +1455,22 @@
     "spaet": false,
     "symbol": "Happyfeet",
     "t": 1798300714.8522885
+   },
+   {
+    "mint": "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump",
+    "spaet": true,
+    "t": 1798300919.4333193
+   },
+   {
+    "dauer": 57.91190695762634,
+    "ersteller_verkauft": false,
+    "kaeufer": 395,
+    "mint": "HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx",
+    "name": "Happyfeet",
+    "sol": 87.41927575499989,
+    "spaet": false,
+    "symbol": "Happyfeet",
+    "t": 1798300987.1704412
    }
   ],
   "uebersicht": 1798300103.1115654
