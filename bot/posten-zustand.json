@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8972,
+ "laeufe": 8973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,38 +1212,6 @@
    1798250638.2672412
   ],
   "stunde": [
-   {
-    "mint": "FyCMF8xwLtFKinRDyyDUMoTDu299p58XSiorgtgjpump",
-    "spaet": true,
-    "t": 1798247774.3752635
-   },
-   {
-    "dauer": 6.95388650894165,
-    "ersteller_verkauft": false,
-    "kaeufer": 156,
-    "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
-    "name": "ぴょん",
-    "sol": 85.00535938400002,
-    "spaet": false,
-    "symbol": "Pyon",
-    "t": 1798247780.2402105
-   },
-   {
-    "dauer": 320.05041217803955,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "2UwiSV4XuhqygqcdUZpsEZdk5xyyQKVNYvS1p3RVpump",
-    "name": "SCANNY",
-    "sol": 0.10042625200000019,
-    "spaet": false,
-    "symbol": "SCANNY",
-    "t": 1798247817.0722973
-   },
-   {
-    "mint": "EVXx98w8DnSAQ81rUPdzkqATWJwyydSyaxWkjCdhpump",
-    "spaet": true,
-    "t": 1798247919.0270047
-   },
    {
     "mint": "6R7dPtQouSemBWaXZjFfvXBQ4BkDyNPNHyFJoqqhd5qa",
     "spaet": true,
@@ -1518,6 +1486,39 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798251192.3702545
+   },
+   {
+    "dauer": 552.7504436969757,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "2nVt89K2zVc5xtkKwT2cYCLEkQph9P53NbDEeHaXpump",
+    "name": "Chaotic Rocket",
+    "sol": 0.05907801899999912,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1798251245.950239
+   },
+   {
+    "dauer": 126.55411100387573,
+    "ersteller_verkauft": false,
+    "kaeufer": 458,
+    "mint": "G5i4WFyHLvfeaung9H3HPghrvPS2JMt7m5VFVUYhpump",
+    "name": "αₙ = 1 − exp(−vₙ / 2 )",
+    "sol": 85.00536052500007,
+    "spaet": false,
+    "symbol": "mmm",
+    "t": 1798251278.6498055
+   },
+   {
+    "dauer": 11.965733528137207,
+    "ersteller_verkauft": false,
+    "kaeufer": 107,
+    "mint": "2qwFapmp5odCzUx8DdP63H8Waj95nSJZT61jQGcNpump",
+    "name": "market making mathematics",
+    "sol": 85.00535925100002,
+    "spaet": false,
+    "symbol": "mmm",
+    "t": 1798251474.9004738
    }
   ],
   "uebersicht": 1798250937.9071627
