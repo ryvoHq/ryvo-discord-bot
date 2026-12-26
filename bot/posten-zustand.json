@@ -1202,65 +1202,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8974,
+ "laeufe": 8975,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798248183.6067107,
    1798249438.2651625,
    1798250037.908351,
    1798250638.2672412
   ],
   "stunde": [
-   {
-    "dauer": 142.23268508911133,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "AsaPZPezLBPveCzAs9eUK5BRNcTE5vDnJwRUjcSnpump",
-    "name": "SCANNY",
-    "sol": 0.11732469200000015,
-    "spaet": false,
-    "symbol": "SCANNY",
-    "t": 1798248075.5349205
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-    "name": "JellyStocks",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "JellyStocks",
-    "t": 1798248104.6640406
-   },
-   {
-    "mint": "Gvs4hKYiqtqEjHYkEUFuseWSssoPj4K91gZZAH96pump",
-    "spaet": true,
-    "t": 1798248162.1946073
-   },
-   {
-    "dauer": 654.9594213962555,
-    "ersteller_verkauft": false,
-    "kaeufer": 619,
-    "mint": "5Nk97HBRz1WXcSSvaNQuQ1UBgcAVE457sbkd5HJPpump",
-    "name": "AISMC-20",
-    "sol": 91.16501771700001,
-    "spaet": false,
-    "symbol": "AISMC",
-    "t": 1798248175.2238274
-   },
-   {
-    "dauer": 443.45872950553894,
-    "ersteller_verkauft": true,
-    "kaeufer": 60,
-    "mint": "BKH1aV9LcRg2e8mq2gk2SwtpJqkKnPRo7qMcbhxGpump",
-    "name": "WTIC",
-    "sol": 84.91025318899999,
-    "spaet": false,
-    "symbol": "WTIC",
-    "t": 1798248271.862123
-   },
    {
     "mint": "GK3MNtDoP8y7zvhDoc9W8yyYCxqqWj6jid1r5Hz1pump",
     "spaet": true,
@@ -1514,6 +1464,17 @@
     "spaet": false,
     "symbol": "mmm",
     "t": 1798251474.9004738
+   },
+   {
+    "dauer": 49.58388328552246,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "74RqV5fuqGS4e6uVg87pBFFBZ6PpYnDp9S5V1jRXpump",
+    "name": "LimeQore",
+    "sol": 85.00535914699991,
+    "spaet": false,
+    "symbol": "LimeQore",
+    "t": 1798251734.7866488
    }
   ],
   "uebersicht": 1798250937.9071627
