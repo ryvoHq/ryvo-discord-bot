@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9221,
+ "laeufe": 9222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,55 +1218,6 @@
    1798320419.197658
   ],
   "stunde": [
-   {
-    "dauer": 240.7836787700653,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "3ZtsW2DcZWDCGQjZSPQWnitUb1yYtS5djM6puDj1b4eD",
-    "name": "MIBPO692",
-    "sol": 0.20729345400000007,
-    "spaet": false,
-    "symbol": "MIBPO692",
-    "t": 1798316837.290326
-   },
-   {
-    "dauer": 308.9725832939148,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HsNgKBMaDcsBLSLBfL2uBg1ixNkhxjgqfv6jTekGpump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798317002.866503
-   },
-   {
-    "dauer": 400.96557331085205,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ymufxKvhMkegDd7rXRDkXAxz4jJv7WJpMfEKxxqpump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798317094.4667277
-   },
-   {
-    "mint": "9dZELKhDVPwnXFccCFYhj2TZLeVLXZFLFYvNTVdypump",
-    "spaet": true,
-    "t": 1798317104.7382157
-   },
-   {
-    "dauer": 483.6406445503235,
-    "ersteller_verkauft": false,
-    "kaeufer": 334,
-    "mint": "2XVpZZ7XZqEYMeeqdDLjU7MFfsPTmzcya8c3sR6Bpump",
-    "name": "ForgETH",
-    "sol": 78.16072343799998,
-    "spaet": false,
-    "symbol": "FORGETH",
-    "t": 1798317115.7348635
-   },
    {
     "dauer": 467.56391501426697,
     "ersteller_verkauft": false,
@@ -1632,6 +1583,11 @@
     "mint": "7zwykdLPagBsqANGRxXmfRXUduELE6maTufd7hzepump",
     "spaet": true,
     "t": 1798320418.3519979
+   },
+   {
+    "mint": "Hek8PwrVuo6xsnKNWsoTm3GFT1dtrnX1QUD9Aouxpump",
+    "spaet": true,
+    "t": 1798320530.6682136
    }
   ],
   "uebersicht": 1798319819.2021601
