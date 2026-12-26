@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-26",
  "ebenen_krypto": "2026-12-26",
- "ebenen_trad": "2026-12-25",
+ "ebenen_trad": "2026-12-26",
  "ezb_tag": "2026-12-24",
  "gesehen": [
   "https://retail.economictimes.indiatimes.com/news/industry/tight-liquidity-inflation-concerns-likely-to-moderate-banking-credit-growth-in-second-half-of-fy27/137052687",
@@ -1204,22 +1204,11 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9099,
+ "laeufe": 9100,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump",
-    "name": "Anonymous Zebra",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ZEAL",
-    "t": 1798283001.3716464
-   },
    {
     "dauer": 210.60809564590454,
     "ersteller_verkauft": true,
@@ -1453,6 +1442,33 @@
     "spaet": false,
     "symbol": "KRRGLG",
     "t": 1798286046.3497612
+   },
+   {
+    "dauer": 6.37791633605957,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ep2Dek5d97ZS2AVfha7UyrtWy5Ur5VxY7RCvA79KraLf",
+    "name": "Npc",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NPC",
+    "t": 1798286397.6266387
+   },
+   {
+    "dauer": 1.9439070224761963,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HEqj5A5GBhFfxWjSu4vsrq5g5gyg8KHjemUiR8CbMWHg",
+    "name": "Man",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MAN",
+    "t": 1798286407.3159754
+   },
+   {
+    "mint": "9FguthkTJamDFg6FfFDtasgHyTcJpjDZnd3x9PJ8pump",
+    "spaet": true,
+    "t": 1798286656.9423268
    }
   ],
   "uebersicht": 1798285140.5974054
