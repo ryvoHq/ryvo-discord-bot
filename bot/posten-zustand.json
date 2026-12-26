@@ -1204,7 +1204,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9078,
+ "laeufe": 9079,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1212,28 +1212,6 @@
    1798280595.3123116
   ],
   "stunde": [
-   {
-    "dauer": 260.9773919582367,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "2hRs5z1mRiJyYKxRzFkd84CHn6htL1acZbHJGWUdpump",
-    "name": "ATLAS",
-    "sol": 0.06661274899999996,
-    "spaet": false,
-    "symbol": "ATLAS",
-    "t": 1798277009.3827083
-   },
-   {
-    "dauer": 140.88614916801453,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "2MKv3AwetmS6992ot1y9csDC2ESua9vJW1SC3mfqpump",
-    "name": "MoonChacha",
-    "sol": 0.33610277999999966,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1798277272.7428672
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1432,6 +1410,11 @@
     "spaet": false,
     "symbol": "DEXLESS",
     "t": 1798280546.1339898
+   },
+   {
+    "mint": "8L92PqUZou13t6nToX7MhgFh6REc75WmLMGZr8eJnDDu",
+    "spaet": true,
+    "t": 1798280777.157223
    }
   ],
   "uebersicht": 1798277850.3988984
