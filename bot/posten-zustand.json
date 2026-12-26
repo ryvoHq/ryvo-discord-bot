@@ -1202,48 +1202,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8978,
+ "laeufe": 8979,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798249438.2651625,
    1798250037.908351,
    1798250638.2672412
   ],
   "stunde": [
-   {
-    "dauer": 256.69803047180176,
-    "ersteller_verkauft": false,
-    "kaeufer": 476,
-    "mint": "5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump",
-    "name": "Rack",
-    "sol": 84.57864630699986,
-    "spaet": false,
-    "symbol": "RACK",
-    "t": 1798249219.6328428
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7MEh4ocGVJhrEyudwjMkU81d75GXUqGbXC2QhKspump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798249397.3564196
-   },
-   {
-    "dauer": 114.84247350692749,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "CufhN6cVHqUeZdZZRN98fZ9995ciaNSg7tpKT7sCpump",
-    "name": "Golden Scar",
-    "sol": 0.12405668799999997,
-    "spaet": false,
-    "symbol": "BGW",
-    "t": 1798249505.6799774
-   },
    {
     "dauer": 48.410297870635986,
     "ersteller_verkauft": true,
@@ -1524,6 +1490,44 @@
     "spaet": false,
     "symbol": "Tv",
     "t": 1798252754.0976415
+   },
+   {
+    "dauer": 525.6117963790894,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "CNeFbbM8BynkkfnqLKcZHAVspu3kPzR98WjnVHhjJDPP",
+    "name": "huxdor",
+    "sol": 0.1456843070000003,
+    "spaet": false,
+    "symbol": "huxdor",
+    "t": 1798252812.3308983
+   },
+   {
+    "mint": "6n5mAVcf2uaSSoFQD5zKeVt4DwsbWtHkJS5zoHrdpump",
+    "spaet": true,
+    "t": 1798252890.690615
+   },
+   {
+    "dauer": 622.787487745285,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "HqYdzYPrjh5dL2H1qzGwL6tTQkSDJmgCgJCmbYyRpump",
+    "name": "QBIT",
+    "sol": 4.812090373999999,
+    "spaet": false,
+    "symbol": "$QBIT",
+    "t": 1798252934.4369001
+   },
+   {
+    "dauer": 709.0165860652924,
+    "ersteller_verkauft": false,
+    "kaeufer": 69,
+    "mint": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump",
+    "name": "Michael Coin",
+    "sol": 84.71173290999995,
+    "spaet": false,
+    "symbol": "MICHAEL",
+    "t": 1798253091.9010963
    }
   ],
   "uebersicht": 1798250937.9071627
