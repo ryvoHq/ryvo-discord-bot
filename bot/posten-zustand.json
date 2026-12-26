@@ -1202,42 +1202,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8956,
+ "laeufe": 8957,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798243319.356401,
    1798244219.8672616,
    1798244519.3905618
   ],
   "stunde": [
-   {
-    "dauer": 97.68599724769592,
-    "ersteller_verkauft": true,
-    "kaeufer": 342,
-    "mint": "62DV1g6VC2w9AnVFjz3CJrSmqxyASoMVoq3RfkF4pump",
-    "name": "Efficiency",
-    "sol": 86.66127339399985,
-    "spaet": false,
-    "symbol": "Efficiency",
-    "t": 1798243178.08253
-   },
-   {
-    "mint": "BEDeeMmY7iBx4pY1mwdSyHC8K622rwkXoMShFTFapump",
-    "spaet": true,
-    "t": 1798243263.142716
-   },
-   {
-    "dauer": 45.21620011329651,
-    "ersteller_verkauft": true,
-    "kaeufer": 135,
-    "mint": "G8GPqV87VZBTTSueNFujM9BKcHUPr1zPJbjpTuUhpump",
-    "name": "Pepe++",
-    "sol": 85.005359275,
-    "spaet": false,
-    "symbol": "PEPE++",
-    "t": 1798243341.7034752
-   },
    {
     "dauer": 42.630770206451416,
     "ersteller_verkauft": true,
@@ -1474,6 +1446,33 @@
     "spaet": false,
     "symbol": "yaridor",
     "t": 1798246667.9289362
+   },
+   {
+    "mint": "9otfjFJZJTYSVDx1ZLtU4o5imtqYGaVKWZLK9Bjmpump",
+    "spaet": true,
+    "t": 1798246688.9293578
+   },
+   {
+    "dauer": 34.98677158355713,
+    "ersteller_verkauft": false,
+    "kaeufer": 207,
+    "mint": "ESuuQPuWKM49nKLENjKE5DpE25cCYJQYfW8xKxqftapy",
+    "name": "Tappymarket",
+    "sol": 59.14436556099983,
+    "spaet": false,
+    "symbol": "Tappy",
+    "t": 1798246812.2592165
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DF6R8HPoZX9XZcsuCcyZn3F6rMXg9P8KPdDnhfPpump",
+    "name": "GTFS",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1798246894.3156006
    }
   ],
   "uebersicht": 1798243618.9115958
@@ -1517,8 +1516,8 @@
    "zeit": 1798210805.1391184
   },
   "fvg:xyz:GOLD": {
-   "t": 1798214400000,
-   "zeit": 1798218224.0542862
+   "t": 1798243200000,
+   "zeit": 1798246982.379124
   },
   "fvg:xyz:SP500": {
    "t": 1798200000000,
