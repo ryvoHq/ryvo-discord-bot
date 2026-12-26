@@ -1204,22 +1204,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9100,
+ "laeufe": 9101,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798286989.5783086
+  ],
   "stunde": [
-   {
-    "dauer": 210.60809564590454,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "DDN5JvLeEkPFDxYdkbsMriKimeqfwezsbYSneNNYMY14",
-    "name": "Quinrus Goblin",
-    "sol": 0.045361960999999895,
-    "spaet": false,
-    "symbol": "QNRSGB",
-    "t": 1798283387.169782
-   },
    {
     "dauer": 247.89415502548218,
     "ersteller_verkauft": false,
@@ -1469,6 +1460,28 @@
     "mint": "9FguthkTJamDFg6FfFDtasgHyTcJpjDZnd3x9PJ8pump",
     "spaet": true,
     "t": 1798286656.9423268
+   },
+   {
+    "dauer": 299.9645516872406,
+    "ersteller_verkauft": false,
+    "kaeufer": 576,
+    "mint": "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP",
+    "name": "Dex",
+    "sol": 85.05662001699994,
+    "spaet": false,
+    "symbol": "DEX",
+    "t": 1798286832.0704706
+   },
+   {
+    "dauer": 35.67691469192505,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "8aEN8u6xdbA9KSgqaTJdBkPrNSP8sam4FQ4fmNhxpump",
+    "name": "DERPCAT",
+    "sol": 0.3153470360000001,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1798286936.858831
    }
   ],
   "uebersicht": 1798285140.5974054
