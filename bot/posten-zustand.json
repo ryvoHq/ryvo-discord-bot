@@ -1209,42 +1209,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9244,
+ "laeufe": 9245,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798324389.7361395,
    1798324689.295869,
-   1798326536.7838025
+   1798326536.7838025,
+   1798327137.0159006
   ],
   "stunde": [
-   {
-    "dauer": 19.37451195716858,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
-    "name": "Hako",
-    "sol": 85.00535908499997,
-    "spaet": false,
-    "symbol": "Hako",
-    "t": 1798323261.727607
-   },
-   {
-    "mint": "26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump",
-    "spaet": true,
-    "t": 1798323449.1042018
-   },
-   {
-    "dauer": 236.80784606933594,
-    "ersteller_verkauft": true,
-    "kaeufer": 406,
-    "mint": "4sgBdsRrhzJWtSVwHnrYnuixsn6EHgH8XVdSxkG3pump",
-    "name": "King Of The Callout",
-    "sol": 83.18366683799992,
-    "spaet": false,
-    "symbol": "KING ",
-    "t": 1798323527.7016673
-   },
    {
     "mint": "E1A7mdyLigdnw9mQYuBcNTX4CVMtMwD2YGpbqmehpump",
     "spaet": true,
@@ -1506,9 +1480,31 @@
     "spaet": false,
     "symbol": "VOO",
     "t": 1798326811.6091464
+   },
+   {
+    "dauer": 194.7090940475464,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "4wMi5kqh2yQXcjfZFQpU4DY8HeA5sGkykdoxsxTipump",
+    "name": "100x",
+    "sol": 0.0007940449999999585,
+    "spaet": false,
+    "symbol": "100x",
+    "t": 1798326960.5570815
+   },
+   {
+    "dauer": 279.0194706916809,
+    "ersteller_verkauft": true,
+    "kaeufer": 356,
+    "mint": "4bGhUtU4J5raw6VhdWSBFjEyAub9sjQ1mmukTuDPpump",
+    "name": "Buy And Hold",
+    "sol": 74.19234945099997,
+    "spaet": false,
+    "symbol": "Buy",
+    "t": 1798327023.8908162
    }
   ],
-  "uebersicht": 1798323489.5390177
+  "uebersicht": 1798327137.0159006
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
