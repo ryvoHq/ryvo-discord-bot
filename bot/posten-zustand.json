@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9219,
+ "laeufe": 9220,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1217,22 +1217,6 @@
    1798318877.251295
   ],
   "stunde": [
-   {
-    "dauer": 66.12197208404541,
-    "ersteller_verkauft": true,
-    "kaeufer": 188,
-    "mint": "5dHb38ghPHBbmj8Jpgc3iZxRQpaWs4jAEkadeceQpump",
-    "name": "Buy Now, Pay Later",
-    "sol": 84.51647047699993,
-    "spaet": false,
-    "symbol": "BNPL",
-    "t": 1798316283.9725986
-   },
-   {
-    "mint": "HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump",
-    "spaet": true,
-    "t": 1798316325.422975
-   },
    {
     "dauer": 504.62986731529236,
     "ersteller_verkauft": true,
@@ -1622,6 +1606,33 @@
     "spaet": false,
     "symbol": "TOAD",
     "t": 1798319791.4443097
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MFC4cCZ7WXmk9qabpb9DcGLdn7sVJqcJKpFGzoXgFKT",
+    "name": "erg",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "egergrgrgg",
+    "t": 1798319836.1929944
+   },
+   {
+    "mint": "6MXQyNSAFweUD8tDX4spom2BcyCKpRN5KaeNmGpUpump",
+    "spaet": true,
+    "t": 1798320033.4369335
+   },
+   {
+    "dauer": 0.0006906986236572266,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "Dgi7UFBiauSpc2dbrCGX8tTV7DLQyMVX5N3Y844Lpump",
+    "name": "One Dollar Pilly",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$1PILLY",
+    "t": 1798320074.6231294
    }
   ],
   "uebersicht": 1798319819.2021601
