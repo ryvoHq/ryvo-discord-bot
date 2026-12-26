@@ -1208,29 +1208,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9189,
+ "laeufe": 9190,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798308969.143441
   ],
   "stunde": [
-   {
-    "mint": "AF6SoaLibQHKwgis2uzMVEZFjMED4tdemtUZxjRspump",
-    "spaet": true,
-    "t": 1798307986.5946999
-   },
-   {
-    "dauer": 0.2909724712371826,
-    "ersteller_verkauft": false,
-    "kaeufer": 4,
-    "mint": "d6AU9KQjfwZxCmtp6BCiZhiwW1cBPK2uB774ieypump",
-    "name": "PromptPad",
-    "sol": 85.005359059,
-    "spaet": false,
-    "symbol": "Prompt",
-    "t": 1798308231.8014872
-   },
    {
     "dauer": 1078.3667991161346,
     "ersteller_verkauft": false,
@@ -1393,9 +1377,25 @@
     "spaet": false,
     "symbol": "T900",
     "t": 1798311230.6854098
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump",
+    "name": "PromptPad",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Prompt",
+    "t": 1798311661.3815737
+   },
+   {
+    "mint": "ErNe11J5Da876z4qNeFvLicRHuP9d2uMgRAoBJp7pump",
+    "spaet": true,
+    "t": 1798311779.405394
    }
   ],
-  "uebersicht": 1798308069.3735964
+  "uebersicht": 1798311853.1223009
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
