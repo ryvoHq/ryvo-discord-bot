@@ -1204,40 +1204,14 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9058,
+ "laeufe": 9059,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798272026.2477882
+   1798272026.2477882,
+   1798275399.7639925
   ],
   "stunde": [
-   {
-    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
-    "spaet": true,
-    "t": 1798271528.7762132
-   },
-   {
-    "dauer": 37.41912317276001,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "E3UbHcNNkR4uBePTD3A9xKUQvZKKyTpnvu8KJQtUF5ao",
-    "name": "SantaclawsBeer",
-    "sol": 0.3304950180000006,
-    "spaet": false,
-    "symbol": "SA26",
-    "t": 1798271571.9951544
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "E9JZveGxrda4c1NK6yEStCtY3fQv2c6kgPC9SPVXpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798271636.0691319
-   },
    {
     "dauer": 402.4954721927643,
     "ersteller_verkauft": false,
@@ -1421,6 +1395,28 @@
     "spaet": false,
     "symbol": "TOUCAN",
     "t": 1798274979.54718
+   },
+   {
+    "dauer": 150.74013376235962,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5mT6Rcn8HjqT34Pv8XXc1wvwjW2yX1NgzaprcJMQpump",
+    "name": "MoonChacha",
+    "sol": 0.4974118040000005,
+    "spaet": false,
+    "symbol": "MCH",
+    "t": 1798275141.371084
+   },
+   {
+    "dauer": 482.161269903183,
+    "ersteller_verkauft": true,
+    "kaeufer": 612,
+    "mint": "3qohj6eEtGVxidw6jip6vHPppZWK8o2g3XBaJCRkpump",
+    "name": "Freenet",
+    "sol": 82.91497501599984,
+    "spaet": false,
+    "symbol": "Freenet",
+    "t": 1798275184.3839724
    }
   ],
   "uebersicht": 1798274199.651355
