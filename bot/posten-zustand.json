@@ -1208,25 +1208,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9142,
+ "laeufe": 9143,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798296457.5470004,
-   1798297357.1906903
+   1798297357.1906903,
+   1798298603.452339
   ],
   "stunde": [
-   {
-    "dauer": 155.567236661911,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "5dED4JwiaGwE6db2Chb2hKE2zgRH2V4SYRfw7Q5Bpump",
-    "name": "The Sheep",
-    "sol": 85.0053591069999,
-    "spaet": false,
-    "symbol": "SHEEP",
-    "t": 1798294999.3146873
-   },
    {
     "dauer": 52.296690225601196,
     "ersteller_verkauft": false,
@@ -1426,6 +1416,55 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798298259.236908
+   },
+   {
+    "mint": "4fuebHdNWczn88ouQdwNaShe9TNpQ2XTTwbGR2fzpump",
+    "spaet": true,
+    "t": 1798298345.0370426
+   },
+   {
+    "dauer": 527.3275415897369,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "JBtvSCLBhb13REbpNiPYCuPsPP7k8mWuqqX44Yr5pump",
+    "name": "how it feels",
+    "sol": 85.00489941499987,
+    "spaet": false,
+    "symbol": "FEELS",
+    "t": 1798298355.8873167
+   },
+   {
+    "dauer": 100.10947585105896,
+    "ersteller_verkauft": true,
+    "kaeufer": 102,
+    "mint": "54S8Tb7r6zwaimSgNxHTbmstcvag4Zr2McjtTPX6pump",
+    "name": "Post-Quantum Solana",
+    "sol": 83.49449777100004,
+    "spaet": false,
+    "symbol": "PQS",
+    "t": 1798298481.6716163
+   },
+   {
+    "dauer": 544.9974603652954,
+    "ersteller_verkauft": false,
+    "kaeufer": 722,
+    "mint": "BSJZYbBVam7BC5L5nR7Ag8QQv7FgQvwQxjDTz9tepump",
+    "name": "onbrain.fun",
+    "sol": 84.32079304099996,
+    "spaet": false,
+    "symbol": "ONBRAIN",
+    "t": 1798298488.8874588
+   },
+   {
+    "dauer": 237.63964772224426,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "Ap96DBvyRqbKETarfqK5VErTJMd9V43LB1qnxpzjpump",
+    "name": "HUSS HUSS HUSS",
+    "sol": -0.3531455659999993,
+    "spaet": false,
+    "symbol": "HUSS",
+    "t": 1798298566.3311732
    }
   ],
   "uebersicht": 1798296457.5470004
