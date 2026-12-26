@@ -1204,36 +1204,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9079,
+ "laeufe": 9080,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798278749.8469224,
-   1798280595.3123116
+   1798280595.3123116,
+   1798281195.2142453
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump",
-    "name": "zMeme",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "zMeme",
-    "t": 1798277410.480497
-   },
-   {
-    "dauer": 167.14992117881775,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "pai5r41oM4igwzmWZskh5vuHN2FDERTYWBEvQkCpump",
-    "name": "MoonChacha",
-    "sol": 0.9545426370000007,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1798277486.7354736
-   },
    {
     "mint": "EHHuUB4WEC4hVRnYeXxbnEyr249vDQtGdKuy7rjFpump",
     "spaet": true,
@@ -1415,6 +1394,17 @@
     "mint": "8L92PqUZou13t6nToX7MhgFh6REc75WmLMGZr8eJnDDu",
     "spaet": true,
     "t": 1798280777.157223
+   },
+   {
+    "dauer": 363.77470779418945,
+    "ersteller_verkauft": false,
+    "kaeufer": 537,
+    "mint": "JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump",
+    "name": "unpaiddex",
+    "sol": 76.75768475299982,
+    "spaet": false,
+    "symbol": "unpaid",
+    "t": 1798280899.7488704
    }
   ],
   "uebersicht": 1798277850.3988984
