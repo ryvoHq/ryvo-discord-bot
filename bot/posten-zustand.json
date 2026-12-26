@@ -1208,31 +1208,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9145,
+ "laeufe": 9146,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798296457.5470004,
    1798297357.1906903,
-   1798298603.452339
+   1798298603.452339,
+   1798299503.5088408
   ],
   "stunde": [
-   {
-    "mint": "H9cLcKncVK68fMEubqD117YchH7hqaS9rKk3wsnfpump",
-    "spaet": true,
-    "t": 1798295652.2954285
-   },
-   {
-    "dauer": 78.20332527160645,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "4gdnN9a2vri7YF5KuHXTj2MeWNukciwaGwzm3XWDdTm9",
-    "name": "Dexfreener.com",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Dexfreener",
-    "t": 1798295714.1258411
-   },
    {
     "mint": "DwEQHDDv7NF8DyByYH7fvWqdRcVxTZAKFiMBJhcWpump",
     "spaet": true,
@@ -1432,6 +1417,28 @@
     "mint": "HqdvtX12YmStr3xtrAVvtyyreahPz8Peo6zP1hu3pump",
     "spaet": true,
     "t": 1798299015.7634747
+   },
+   {
+    "dauer": 269.2685778141022,
+    "ersteller_verkauft": true,
+    "kaeufer": 600,
+    "mint": "4Ftq7jckTVpEH4sXb5Ckab9WBHKws32rcn5FghtuwLZw",
+    "name": "GrokPod",
+    "sol": 47.40835040699973,
+    "spaet": false,
+    "symbol": "GrokPod",
+    "t": 1798299220.9269412
+   },
+   {
+    "dauer": 18.54453206062317,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "2im3G3NBoPET4A3zDdMQuMK8BN5d8Jqfv9MG7NvYpump",
+    "name": "mewzilla",
+    "sol": 84.55219917199999,
+    "spaet": false,
+    "symbol": "mewzilla",
+    "t": 1798299383.5867693
    }
   ],
   "uebersicht": 1798296457.5470004
