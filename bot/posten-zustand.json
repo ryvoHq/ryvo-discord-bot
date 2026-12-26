@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9241,
+ "laeufe": 9242,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,11 +1218,6 @@
    1798324689.295869
   ],
   "stunde": [
-   {
-    "mint": "24BqKRLuBHH2NZKvAcus4ZttDTPTfotvokz3nzucDcHo",
-    "spaet": true,
-    "t": 1798322395.881948
-   },
    {
     "dauer": 5.4836273193359375e-05,
     "ersteller_verkauft": false,
@@ -1501,6 +1496,17 @@
     "mint": "GGP7omzpQy1NufUxBknQUvZH7oYnzTZMP35he3AJpump",
     "spaet": true,
     "t": 1798325891.6828022
+   },
+   {
+    "dauer": 453.26553535461426,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "6hZjm2eGS4MHPVQ7WBvEno2Envb3vFRX9YznsKTJpump",
+    "name": "GrokBOT",
+    "sol": 0.0932532179999999,
+    "spaet": false,
+    "symbol": "GrokBOT",
+    "t": 1798325971.224127
    }
   ],
   "uebersicht": 1798323489.5390177
