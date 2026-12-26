@@ -1204,22 +1204,11 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9093,
+ "laeufe": 9094,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 32.39775085449219,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "EMUsNu2CsMWWPtbLaqUhgVyurYprejgeP92A775w5r3p",
-    "name": "Cosmic Turtle",
-    "sol": 1.6424295860000002,
-    "spaet": false,
-    "symbol": "TURTLE",
-    "t": 1798281408.5455148
-   },
    {
     "mint": "5u6Zz3Prje1bLcCYCcaXsLVQfnwATLHKCNVMCK7Jpump",
     "spaet": true,
@@ -1370,9 +1359,36 @@
     "mint": "H1ewA9DpbkBkoUyumxA7wJapTwFAUJaa8gMviX1dCtAx",
     "spaet": true,
     "t": 1798284639.8624122
+   },
+   {
+    "dauer": 28.124380826950073,
+    "ersteller_verkauft": false,
+    "kaeufer": 67,
+    "mint": "91bMxSncqDHML997HTkrMgSLzMZX7kYANaXw7dHQpump",
+    "name": "SOLARA",
+    "sol": 85.00535912600002,
+    "spaet": false,
+    "symbol": "SOLARA",
+    "t": 1798284857.8365197
+   },
+   {
+    "mint": "6jP6hkKDna1mtks2C7zewXkEHyKcoALYUey3bxk9pump",
+    "spaet": true,
+    "t": 1798284928.3874872
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "CH1TxwUg2tuuxSTc65wciCK1Ufc136zoDfdnPPBHpump",
+    "name": "Bankless",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "BANKLESS",
+    "t": 1798284975.1998475
    }
   ],
-  "uebersicht": 1798281495.3647168
+  "uebersicht": 1798285140.5974054
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
