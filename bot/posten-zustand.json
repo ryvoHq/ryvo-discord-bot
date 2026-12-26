@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9173,
+ "laeufe": 9174,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,11 +1218,6 @@
    1798306201.2353513
   ],
   "stunde": [
-   {
-    "mint": "B3AVWoKUvyFj5JgSNJgcZCUHdQMaPXQYjwsrovzzuxSo",
-    "spaet": true,
-    "t": 1798303311.6302025
-   },
    {
     "mint": "EdiJgWjGvRpwstGg64uPJCivXTs89WVYW2nLDNiXpump",
     "spaet": true,
@@ -1551,6 +1546,39 @@
     "mint": "E2XYZvE6Wz7s9pU5qHZrQeXPhwHpQsy3Wye3o1Fpump",
     "spaet": true,
     "t": 1798306639.133483
+   },
+   {
+    "dauer": 96.06712412834167,
+    "ersteller_verkauft": true,
+    "kaeufer": 428,
+    "mint": "EvXVZ7r6P8Y5y2myNDRRik27BLCPjPGj6GW9MwiNpump",
+    "name": "Game Of Thrones Coin",
+    "sol": 85.00535967900005,
+    "spaet": false,
+    "symbol": "GOT",
+    "t": 1798306889.4315743
+   },
+   {
+    "dauer": 235.3160583972931,
+    "ersteller_verkauft": false,
+    "kaeufer": 479,
+    "mint": "Gzun37CqXHXUQbUwpYj87wqVEuMCWuNdwab4GLhNpump",
+    "name": "whooz.",
+    "sol": 84.77770629199975,
+    "spaet": false,
+    "symbol": "whooz",
+    "t": 1798306941.229784
+   },
+   {
+    "dauer": 297.88629150390625,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "FjPFCmXyFAxncsc42bBvoukT1j5JuPrkxz6qHUngpump",
+    "name": "BotCoin",
+    "sol": 0.18660547899999994,
+    "spaet": false,
+    "symbol": "$BOT",
+    "t": 1798307079.0884943
    }
   ],
   "uebersicht": 1798304401.330122
