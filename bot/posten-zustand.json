@@ -1208,38 +1208,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9164,
+ "laeufe": 9165,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798304701.1005056
+  ],
   "stunde": [
-   {
-    "mint": "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump",
-    "spaet": true,
-    "t": 1798300919.4333193
-   },
-   {
-    "dauer": 57.91190695762634,
-    "ersteller_verkauft": false,
-    "kaeufer": 395,
-    "mint": "HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx",
-    "name": "Happyfeet",
-    "sol": 87.41927575499989,
-    "spaet": false,
-    "symbol": "Happyfeet",
-    "t": 1798300987.1704412
-   },
-   {
-    "dauer": 27.927505016326904,
-    "ersteller_verkauft": true,
-    "kaeufer": 71,
-    "mint": "6AuZ7aL6zJ6yKnJvcTBqEZUNRYTpL75rQ2PUt9RFpump",
-    "name": "Sullycoin",
-    "sol": 85.00535915300003,
-    "spaet": false,
-    "symbol": "Sully",
-    "t": 1798301079.3213863
-   },
    {
     "mint": "H4yryoFH7ax5iZZjmgZANMGLpthUin1kRWLdcZsTGYMd",
     "spaet": true,
@@ -1459,6 +1434,44 @@
     "spaet": false,
     "symbol": "degen",
     "t": 1798304196.2467043
+   },
+   {
+    "dauer": 77.04395985603333,
+    "ersteller_verkauft": true,
+    "kaeufer": 259,
+    "mint": "4UtVLC57ojYnJKnD9igHboVe3y1C8CKVrYWNKqAZpump",
+    "name": "Deep Fried",
+    "sol": 79.35164130799993,
+    "spaet": false,
+    "symbol": "FRIED",
+    "t": 1798304524.888434
+   },
+   {
+    "mint": "FcGzWPAd3qtRRNnEnhYcYbqU7b5Fch1dP9yuE74ryKjX",
+    "spaet": true,
+    "t": 1798304594.6516879
+   },
+   {
+    "dauer": 352.3031656742096,
+    "ersteller_verkauft": false,
+    "kaeufer": 534,
+    "mint": "BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump",
+    "name": "Attention",
+    "sol": 92.57028700799985,
+    "spaet": false,
+    "symbol": "ATTENTION",
+    "t": 1798304653.9990215
+   },
+   {
+    "dauer": 32.53260946273804,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump",
+    "name": "didi camel",
+    "sol": 84.75829077600001,
+    "spaet": false,
+    "symbol": "didi",
+    "t": 1798304661.7256496
    }
   ],
   "uebersicht": 1798304401.330122
