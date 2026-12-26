@@ -1201,24 +1201,15 @@
  "lab_scan": "2026-12-25",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8943,
+ "laeufe": 8944,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798240873.1529183,
-   1798241773.277451
+   1798241773.277451,
+   1798243319.356401
   ],
   "stunde": [
-   {
-    "mint": "5nGnmUgkADaaqVcy5TEbCVEeeKH9Kw4W21u2agmLpump",
-    "spaet": true,
-    "t": 1798239438.8938742
-   },
-   {
-    "mint": "25oJwbEisF3SihM7PWoseeL8FuGkj2ZQjDDRfasMdsbf",
-    "spaet": true,
-    "t": 1798239690.7290082
-   },
    {
     "mint": "2GzH8zFwLpqc6kyZe2ysHjwKQCmSMidvB6PiF526sUfP",
     "spaet": true,
@@ -1505,6 +1496,33 @@
     "mint": "12xMH5gf7CCugJDBszVo4QHmRAaBbZm8wLP7h1pzpump",
     "spaet": true,
     "t": 1798242987.732734
+   },
+   {
+    "dauer": 294.2782208919525,
+    "ersteller_verkauft": false,
+    "kaeufer": 308,
+    "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+    "name": "Scanny",
+    "sol": 86.20572352399981,
+    "spaet": false,
+    "symbol": "Scanny",
+    "t": 1798243079.6424825
+   },
+   {
+    "dauer": 97.68599724769592,
+    "ersteller_verkauft": true,
+    "kaeufer": 342,
+    "mint": "62DV1g6VC2w9AnVFjz3CJrSmqxyASoMVoq3RfkF4pump",
+    "name": "Efficiency",
+    "sol": 86.66127339399985,
+    "spaet": false,
+    "symbol": "Efficiency",
+    "t": 1798243178.08253
+   },
+   {
+    "mint": "BEDeeMmY7iBx4pY1mwdSyHC8K622rwkXoMShFTFapump",
+    "spaet": true,
+    "t": 1798243263.142716
    }
   ],
   "uebersicht": 1798239299.3543313
