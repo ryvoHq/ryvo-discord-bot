@@ -1208,24 +1208,13 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9195,
+ "laeufe": 9196,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798312453.524342
   ],
   "stunde": [
-   {
-    "dauer": 240.16761422157288,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3xBLkFRoxHRLVVEGCjvDvq13BvhgQUpuLHz1xsNepump",
-    "name": "Prime Ball",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PRIMEBALL",
-    "t": 1798309556.961726
-   },
    {
     "mint": "6e5fcX4QcWX96dT8AfFgMxi32tpmRhYhdSc71dGHseRp",
     "spaet": true,
@@ -1443,6 +1432,44 @@
     "mint": "2QJQpYTz6a4jzaf7gKzuWMLyxiibh7upcB7BdigRpump",
     "spaet": true,
     "t": 1798312962.7459059
+   },
+   {
+    "dauer": 141.42354917526245,
+    "ersteller_verkauft": true,
+    "kaeufer": 289,
+    "mint": "65zJnMEt8zCyPG2t42jBDNHPztsz57h2xuVCyXdNpump",
+    "name": "2027 will be our year",
+    "sol": 88.88079055200005,
+    "spaet": false,
+    "symbol": "manifest",
+    "t": 1798313128.0053644
+   },
+   {
+    "dauer": 1.215482234954834,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "4fLfN8YMBvLFty3KwfUypB3V4zLHSVmuWtySxojHpump",
+    "name": "Higher",
+    "sol": 85.005359086,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1798313154.368968
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
+    "name": "TELEPAD",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TELEPAD",
+    "t": 1798313160.1857164
+   },
+   {
+    "mint": "CmKUKwU5vkCjmEjP7e7Dykyz8PAo8CbCgdrF9KyVpump",
+    "spaet": true,
+    "t": 1798313387.2302024
    }
   ],
   "uebersicht": 1798311853.1223009
