@@ -1202,37 +1202,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8969,
+ "laeufe": 8970,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798248183.6067107,
    1798249438.2651625,
-   1798250037.908351
+   1798250037.908351,
+   1798250638.2672412
   ],
   "stunde": [
-   {
-    "dauer": 34.98677158355713,
-    "ersteller_verkauft": false,
-    "kaeufer": 207,
-    "mint": "ESuuQPuWKM49nKLENjKE5DpE25cCYJQYfW8xKxqftapy",
-    "name": "Tappymarket",
-    "sol": 59.14436556099983,
-    "spaet": false,
-    "symbol": "Tappy",
-    "t": 1798246812.2592165
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DF6R8HPoZX9XZcsuCcyZn3F6rMXg9P8KPdDnhfPpump",
-    "name": "GTFS",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1798246894.3156006
-   },
    {
     "mint": "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump",
     "spaet": true,
@@ -1522,6 +1501,38 @@
     "spaet": false,
     "symbol": "CATV",
     "t": 1798250307.864972
+   },
+   {
+    "mint": "G6eGXRgMAnCB9RFgXv9BC7Wh9cEyHLt9wTGx1X4Hpump",
+    "spaet": true,
+    "t": 1798250539.3158324
+   },
+   {
+    "dauer": 313.0141701698303,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "HZymZW4vvM9ZrnpUykG8tzSPU9HqbsomHbArhGWpump",
+    "name": "Merry Christmas",
+    "sol": 85.00535913100002,
+    "spaet": false,
+    "symbol": "MERRYXMAS",
+    "t": 1798250558.5172257
+   },
+   {
+    "dauer": 285.82452487945557,
+    "ersteller_verkauft": true,
+    "kaeufer": 477,
+    "mint": "7dTjN4doDa5CecY5BQcUqGncTcGCZUpevn6p9RBfpump",
+    "name": "αₙ = 1 − exp(−vₙ / 2 )",
+    "sol": 85.00536082499985,
+    "spaet": false,
+    "symbol": "mmm",
+    "t": 1798250563.3400562
+   },
+   {
+    "mint": "8H9x88XnmL1ckvAHrSHFfBh3eztLqBpDgAV57pF5coc5",
+    "spaet": true,
+    "t": 1798250597.9811783
    }
   ],
   "uebersicht": 1798247283.2023904
