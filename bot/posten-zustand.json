@@ -1202,7 +1202,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 8998,
+ "laeufe": 8999,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1210,27 +1210,6 @@
    1798256466.9521744
   ],
   "stunde": [
-   {
-    "mint": "Gz97WYE5wBrUXSShWcxQnUvL79ZCC1WmmA1tgNJhpump",
-    "spaet": true,
-    "t": 1798254841.2022932
-   },
-   {
-    "mint": "BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump",
-    "spaet": true,
-    "t": 1798254867.6283324
-   },
-   {
-    "dauer": 313.8596239089966,
-    "ersteller_verkauft": true,
-    "kaeufer": 531,
-    "mint": "vtzZCw3HoYna8X73d5xxhwo4Fvzyu4RGiMYEqXwpump",
-    "name": "poke",
-    "sol": 63.96010987599999,
-    "spaet": false,
-    "symbol": "POKE",
-    "t": 1798255017.5920792
-   },
    {
     "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
     "spaet": true,
@@ -1478,6 +1457,22 @@
     "mint": "8L5pKh5kntttq4t5CabmACi6bBh2QoyUKJQpipcapump",
     "spaet": true,
     "t": 1798258263.2533634
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump",
+    "name": "TELEPAD",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TELEPAD",
+    "t": 1798258504.0945516
+   },
+   {
+    "mint": "RDGXJ3pZ8qp7dRmAnZNVhXFfvDZCAuoXv2zSkWUpump",
+    "spaet": true,
+    "t": 1798258557.2212048
    }
   ],
   "uebersicht": 1798254609.3080614
