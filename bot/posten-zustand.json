@@ -1208,7 +1208,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9206,
+ "laeufe": 9207,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1216,39 +1216,6 @@
    1798315495.9642918
   ],
   "stunde": [
-   {
-    "dauer": 205.3240613937378,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CNwHFnCqySrtn8iKGVndnyfQVTBFcfuMFrk16sARpump",
-    "name": "The Nietzschean Uber Driver",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TNUD",
-    "t": 1798312666.1615398
-   },
-   {
-    "dauer": 268.0798327922821,
-    "ersteller_verkauft": true,
-    "kaeufer": 1,
-    "mint": "D27ZeU4oqBWwgw2Bjtyv3ZYmPoXcGw5FiUfxPyxJpump",
-    "name": "The Nietzschean Uber Driver",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TNUD",
-    "t": 1798312729.1386933
-   },
-   {
-    "dauer": 71.60761737823486,
-    "ersteller_verkauft": true,
-    "kaeufer": 539,
-    "mint": "GwetKAy96zJKyYsAh2mQbxDrcLD4tpEG6Xp4xjbepump",
-    "name": "MrBeast Files",
-    "sol": 76.01482518099995,
-    "spaet": false,
-    "symbol": "MrBeast",
-    "t": 1798312741.3835425
-   },
    {
     "mint": "2QJQpYTz6a4jzaf7gKzuWMLyxiibh7upcB7BdigRpump",
     "spaet": true,
@@ -1548,6 +1515,22 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798316000.9513898
+   },
+   {
+    "dauer": 66.12197208404541,
+    "ersteller_verkauft": true,
+    "kaeufer": 188,
+    "mint": "5dHb38ghPHBbmj8Jpgc3iZxRQpaWs4jAEkadeceQpump",
+    "name": "Buy Now, Pay Later",
+    "sol": 84.51647047699993,
+    "spaet": false,
+    "symbol": "BNPL",
+    "t": 1798316283.9725986
+   },
+   {
+    "mint": "HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump",
+    "spaet": true,
+    "t": 1798316325.422975
    }
   ],
   "uebersicht": 1798315495.9642918
