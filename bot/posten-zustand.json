@@ -1208,59 +1208,16 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9220,
+ "laeufe": 9221,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798316777.1780598,
    1798317377.2897983,
-   1798318877.251295
+   1798318877.251295,
+   1798320419.197658,
+   1798320419.197658
   ],
   "stunde": [
-   {
-    "dauer": 504.62986731529236,
-    "ersteller_verkauft": true,
-    "kaeufer": 711,
-    "mint": "8P5efoiVfNKtUbM2ujmb6JGYC3WxenBF483T2GBxpump",
-    "name": "just buy 1SOL worth of this coin",
-    "sol": 82.13277728199947,
-    "spaet": false,
-    "symbol": "1SOL",
-    "t": 1798316647.8877017
-   },
-   {
-    "dauer": 65.5170738697052,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DvKp4gaVJAPxzPaBiFemWV6FXaZr9FL5GzhuLr5opump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798316759.7939837
-   },
-   {
-    "dauer": 95.83169913291931,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "4MSkphcQqrm7tbMp1DMG81jnN8n9qkGjYBUGYwqwpump",
-    "name": "neuron cl1",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NEURONCL1",
-    "t": 1798316790.1258192
-   },
-   {
-    "dauer": 5.571233749389648,
-    "ersteller_verkauft": true,
-    "kaeufer": 44,
-    "mint": "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump",
-    "name": "IDYL Network",
-    "sol": 85.005359109,
-    "spaet": false,
-    "symbol": "IDYL",
-    "t": 1798316818.5399337
-   },
    {
     "dauer": 240.7836787700653,
     "ersteller_verkauft": true,
@@ -1633,6 +1590,48 @@
     "spaet": false,
     "symbol": "$1PILLY",
     "t": 1798320074.6231294
+   },
+   {
+    "dauer": 362.76112389564514,
+    "ersteller_verkauft": true,
+    "kaeufer": 499,
+    "mint": "4ti22CaiKtD1WgJoMEx29adbmNtjYYA8c6DNVzhjpump",
+    "name": "Singularity",
+    "sol": 72.56654544599968,
+    "spaet": false,
+    "symbol": "Singularity",
+    "t": 1798320142.5269017
+   },
+   {
+    "mint": "5uWA7VHtHpAWe4CwMrwgn784R8vGoiQaJkgBL9mypump",
+    "spaet": true,
+    "t": 1798320152.8366263
+   },
+   {
+    "dauer": 326.3467845916748,
+    "ersteller_verkauft": true,
+    "kaeufer": 540,
+    "mint": "8QYTn2QJ69N5StUcBzMGQbDFCkPZzDEVZ87EzakPpump",
+    "name": "Doomscrolling Monkey",
+    "sol": 84.73698990800013,
+    "spaet": false,
+    "symbol": "Doomscroll",
+    "t": 1798320282.1589217
+   },
+   {
+    "mint": "2MjvddBU9CK6kCiWS9JzhTSsHYoPi8F1ftCoX6gbnWoy",
+    "spaet": true,
+    "t": 1798320289.2566211
+   },
+   {
+    "mint": "Dq6yzGfuSub6K3adMhRB375AzFgyRZo31U95b3uiPtJ3",
+    "spaet": true,
+    "t": 1798320291.3061693
+   },
+   {
+    "mint": "7zwykdLPagBsqANGRxXmfRXUduELE6maTufd7hzepump",
+    "spaet": true,
+    "t": 1798320418.3519979
    }
   ],
   "uebersicht": 1798319819.2021601
