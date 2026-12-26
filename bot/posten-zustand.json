@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9239,
+ "laeufe": 9240,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,38 +1218,6 @@
    1798324689.295869
   ],
   "stunde": [
-   {
-    "dauer": 56.251636028289795,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "GqoXGEsdz7uScSd2b5qajMiMdAqUkAbr7DdvvifMpump",
-    "name": "Super Dario",
-    "sol": 85.00535911399999,
-    "spaet": false,
-    "symbol": "DARIO",
-    "t": 1798321822.3668687
-   },
-   {
-    "mint": "7XV5qfm6wurwip137bwrdeLR1eAh6uKSJwTEm7Gqpump",
-    "spaet": true,
-    "t": 1798321825.5677555
-   },
-   {
-    "dauer": 2.1340978145599365,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "GgvdFjV7mHLn6idmPpYduc4S3R4gDn36rjqZMfBuXXX",
-    "name": "X Coin",
-    "sol": 85.005359163,
-    "spaet": false,
-    "symbol": "X",
-    "t": 1798321833.6032016
-   },
-   {
-    "mint": "4KJ2oxWfUbyoA3R2S9Y39496uvrFTSsUBK8RpNLHpump",
-    "spaet": true,
-    "t": 1798322021.7423024
-   },
    {
     "mint": "cxAhKUiTnRtdEBUZS3o7PyEoHcd1AjDHWV4dU8tpump",
     "spaet": true,
@@ -1518,6 +1486,27 @@
     "mint": "Fr6px5HRdh4aNjDyWzPxF1YPZwMDbZKjpiYeyurjy47n",
     "spaet": true,
     "t": 1798325249.969946
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
+    "name": "$1 Trillion Dollar",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$1T",
+    "t": 1798325353.5404627
+   },
+   {
+    "mint": "memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y",
+    "spaet": true,
+    "t": 1798325434.2710643
+   },
+   {
+    "mint": "C9SnypvwRsfTMW1f11VsarsBLnxZLjR28jLXsbM21a8m",
+    "spaet": true,
+    "t": 1798325517.5615897
    }
   ],
   "uebersicht": 1798323489.5390177
