@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9439,
+ "laeufe": 9440,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,17 +1221,6 @@
    1798381159.1668446
   ],
   "stunde": [
-   {
-    "dauer": 90.00997877120972,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "5SbWAuD9TrXqKfuQuvpU91qdF1XgBfHkqLQntMpspump",
-    "name": "MONEYY",
-    "sol": 1.877420531000001,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1798377818.3652773
-   },
    {
     "dauer": 271.9353165626526,
     "ersteller_verkauft": true,
@@ -1378,6 +1367,22 @@
     "spaet": false,
     "symbol": "ZCAT",
     "t": 1798381113.298583
+   },
+   {
+    "dauer": 83.98303365707397,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump",
+    "name": "Burtcoin",
+    "sol": 85.00535908900001,
+    "spaet": false,
+    "symbol": "Burt",
+    "t": 1798381167.0730166
+   },
+   {
+    "mint": "5UCfWfP5QeYDDiqQWqmEWVvE6cvGVMCR41LCVYXWpump",
+    "spaet": true,
+    "t": 1798381280.2756727
    }
   ],
   "uebersicht": 1798381159.1668446
