@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9376,
+ "laeufe": 9377,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,17 +1219,6 @@
    1798363230.1167936
   ],
   "stunde": [
-   {
-    "dauer": 487.64140462875366,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "kn69zmJbghgbNDw1dpc6GCpa4wgGS4upFnXpvjdSzgn",
-    "name": "Sneaky Puffin",
-    "sol": 0.0989312309999998,
-    "spaet": false,
-    "symbol": "PUFFIN",
-    "t": 1798360047.773913
-   },
    {
     "dauer": 544.2913188934326,
     "ersteller_verkauft": true,
@@ -1370,6 +1359,11 @@
     "mint": "HNhnN1EMWHLtpTsfze7kKTvtD5pyVfahgdvHq7Rjpump",
     "spaet": true,
     "t": 1798363441.169811
+   },
+   {
+    "mint": "sF6vCkvbbjh6qWf1DLSZHexg1jsGEaLMp1WM5wRpump",
+    "spaet": true,
+    "t": 1798363661.494137
    }
   ],
   "uebersicht": 1798361682.5897584
