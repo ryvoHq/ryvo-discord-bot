@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9293,
+ "laeufe": 9294,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1220,11 +1220,6 @@
    1798339939.8940895
   ],
   "stunde": [
-   {
-    "mint": "pS4NNQTG1v4g9N2drR4CPRRbfDBSpwAXLM7yAjppump",
-    "spaet": true,
-    "t": 1798336789.4649358
-   },
    {
     "dauer": 122.57722997665405,
     "ersteller_verkauft": true,
@@ -1457,6 +1452,32 @@
     "mint": "8TzYbTvCe587j3dxpcx8ZvMgaaLKMWY9q7AqV4S2pump",
     "spaet": true,
     "t": 1798340211.4390495
+   },
+   {
+    "mint": "FHUGXeKsyzq9571qav4tVW2pgaVrxdokBuyk3Tbxpump",
+    "spaet": true,
+    "t": 1798340314.0199244
+   },
+   {
+    "mint": "55bbpxEb3jpUuT5fiEUWtRdgh9V3vEDLFZWpFqxgsxiS",
+    "spaet": true,
+    "t": 1798340478.552539
+   },
+   {
+    "mint": "6HxL84RqoJJ8TAFgR4QuWjuEPjLhXsnBFasq7Uegvcwi",
+    "spaet": true,
+    "t": 1798340539.797997
+   },
+   {
+    "dauer": 18.61051106452942,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "BuH2szCWmjCACZznA99CU5Bgm1MXeUsay9v41rvWpump",
+    "name": "Chebbo",
+    "sol": 85.00535914999999,
+    "spaet": false,
+    "symbol": "Chebbo",
+    "t": 1798340560.1784344
    }
   ],
   "uebersicht": 1798338739.6792536
@@ -1516,8 +1537,8 @@
    "zeit": 1798283039.9408035
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798261200000,
-   "zeit": 1798265022.985696
+   "t": 1798336800000,
+   "zeit": 1798340584.089186
   }
  },
  "status_nachricht": "1575110333385801839",
