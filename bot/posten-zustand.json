@@ -1213,12 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9496,
+ "laeufe": 9497,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798394550.382539,
-   1798395150.1767933
+   1798395150.1767933,
+   1798397302.7560804
   ],
   "stunde": [
    {
@@ -1453,6 +1454,44 @@
     "mint": "92JsjM1goNjHvjbZGc38in5DcCo4pPs1vxW1RMu2pump",
     "spaet": true,
     "t": 1798396984.9239323
+   },
+   {
+    "dauer": 134.5607714653015,
+    "ersteller_verkauft": true,
+    "kaeufer": 209,
+    "mint": "ED5kVJYYvgviUa8yGvydMZeZR1v7nJLZLaZajqTCpump",
+    "name": "SomebodyGPT",
+    "sol": 63.54095119199994,
+    "spaet": false,
+    "symbol": "SOMEBODY",
+    "t": 1798397135.2310724
+   },
+   {
+    "dauer": 1121.006416797638,
+    "ersteller_verkauft": false,
+    "kaeufer": 654,
+    "mint": "8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump",
+    "name": "rovers",
+    "sol": 49.04013298699985,
+    "spaet": false,
+    "symbol": "rovers",
+    "t": 1798397193.8112288
+   },
+   {
+    "dauer": 91.43879961967468,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "EQAb1QFQ8WyWCHnDaCWBPzZdsk51cZouKkxtVWM5GKk4",
+    "name": "Savage Robot",
+    "sol": 1.9087197160000005,
+    "spaet": false,
+    "symbol": "SAV",
+    "t": 1798397196.0206344
+   },
+   {
+    "mint": "7PrduWyh5bhr9KF4qZtHtCARRWwexdD7gDjYh9GYpump",
+    "spaet": true,
+    "t": 1798397272.8097107
    }
   ],
   "uebersicht": 1798396702.4871225
