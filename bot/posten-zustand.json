@@ -1212,17 +1212,14 @@
  "lab_log_tag": "2026-12-26",
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
- "lab_woche": "2026-W51",
- "laeufe": 9486,
+ "lab_woche": "2026-W52",
+ "laeufe": 9487,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798394550.382539
+  ],
   "stunde": [
-   {
-    "mint": "2ANvV5McfUB8ydE27kDTMPdiJ9wCFe8DnuHCBjUPpump",
-    "spaet": true,
-    "t": 1798390902.8512452
-   },
    {
     "dauer": 391.7876386642456,
     "ersteller_verkauft": false,
@@ -1362,6 +1359,44 @@
     "spaet": false,
     "symbol": "TikTok US",
     "t": 1798394032.6197066
+   },
+   {
+    "dauer": 306.9642667770386,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "CqZaxwAdPQZ96usayQtgpmdPXxWQLjzyGJgczBASpump",
+    "name": "The Amazon Monkey",
+    "sol": 0.06175015300000025,
+    "spaet": false,
+    "symbol": "ELIZABETH",
+    "t": 1798394282.9549866
+   },
+   {
+    "mint": "Fp8EqL4oNscVsmxFpHAF1XGKMxfnTsRzxVcJszGgpump",
+    "spaet": true,
+    "t": 1798394341.0282722
+   },
+   {
+    "dauer": 206.68834567070007,
+    "ersteller_verkauft": true,
+    "kaeufer": 127,
+    "mint": "29G8UUE2HLJedHpjUmirfPurscr4ogf7Dn47YPRMpump",
+    "name": "nigger coin",
+    "sol": 85.00535951799995,
+    "spaet": false,
+    "symbol": "NIGGER",
+    "t": 1798394457.0684872
+   },
+   {
+    "dauer": 464.7990577220917,
+    "ersteller_verkauft": true,
+    "kaeufer": 662,
+    "mint": "BtkcuHa6xBhCXsEfwQFBntBVedZhtapMETvz1Zsxpump",
+    "name": "Coins with Embedded Living LLMs",
+    "sol": 84.21516672699948,
+    "spaet": false,
+    "symbol": "CELL",
+    "t": 1798394525.1945853
    }
   ],
   "uebersicht": 1798392098.9202003
