@@ -1211,35 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9368,
+ "laeufe": 9369,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798361382.222118
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "RXnPV27qPAGi5AheCoJppmegeqXUxKv6L1NspnNpump",
-    "name": "TikTok | Official Team",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TikTok US",
-    "t": 1798357974.5111601
-   },
-   {
-    "dauer": 406.23169136047363,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "AVL19FyHdG6KMwTvtH6sLrxTtFuv3MEK42VPnk9L1SZ6",
-    "name": "Drailix Beast",
-    "sol": 0.08702304600000009,
-    "spaet": false,
-    "symbol": "DOXED",
-    "t": 1798358043.5478258
-   },
    {
     "dauer": 2053.3931155204773,
     "ersteller_verkauft": true,
@@ -1347,9 +1325,31 @@
     "spaet": false,
     "symbol": "Accelerate",
     "t": 1798361197.3969548
+   },
+   {
+    "dauer": 49.02425813674927,
+    "ersteller_verkauft": false,
+    "kaeufer": 80,
+    "mint": "3W5FzgfK6JpuUgMd7CkgieVfZDyR4gRyHV9gzKLRpump",
+    "name": "Nvidia Mascot",
+    "sol": 85.00535913899998,
+    "spaet": false,
+    "symbol": "NIVI",
+    "t": 1798361466.4590364
+   },
+   {
+    "dauer": 198.13980627059937,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3kL6bs7bytZkt3NXoeiPbPXNSCa2oTRGa2WvCxNSpump",
+    "name": "Masters of Mayhem",
+    "sol": 0.5140235619999993,
+    "spaet": false,
+    "symbol": "MOM",
+    "t": 1798361530.0825083
    }
   ],
-  "uebersicht": 1798358017.532674
+  "uebersicht": 1798361682.5897584
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
