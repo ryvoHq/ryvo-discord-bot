@@ -1213,7 +1213,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9492,
+ "laeufe": 9493,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,17 +1221,6 @@
    1798395150.1767933
   ],
   "stunde": [
-   {
-    "dauer": 348.7185757160187,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "CT1b3gE8d28fpWDZH4LYEKpkiZ6rqQ3nrMHweyzhpump",
-    "name": "TWEETY AI",
-    "sol": 0.3012412009999997,
-    "spaet": false,
-    "symbol": "TAI",
-    "t": 1798392391.8556345
-   },
    {
     "dauer": 2.1778292655944824,
     "ersteller_verkauft": false,
@@ -1422,6 +1411,11 @@
     "spaet": false,
     "symbol": "FRANK",
     "t": 1798395787.684446
+   },
+   {
+    "mint": "41jPoDWaTokkHqS3qFBrypC8Af5JrCwQn2WLrbK3pump",
+    "spaet": true,
+    "t": 1798395838.0390275
    }
   ],
   "uebersicht": 1798392098.9202003
