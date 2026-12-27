@@ -1211,23 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9405,
+ "laeufe": 9406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798370142.1572275
   ],
   "stunde": [
-   {
-    "mint": "3nvHPGFwyDNHCPcUmCXBx62fLFtKz3viAFEnFgAYGQAn",
-    "spaet": true,
-    "t": 1798368266.1733167
-   },
-   {
-    "mint": "BCcYxdfvmavJM9ApV8ETN2zyC5GNHr7Ub5b6Mjcif2dR",
-    "spaet": true,
-    "t": 1798368343.822109
-   },
    {
     "mint": "4tEE3KigLWy9ibehCAtXT6VyNTfcezc2wwBQ9c8ZRwNs",
     "spaet": true,
@@ -1334,6 +1324,17 @@
     "spaet": false,
     "symbol": "SUMO",
     "t": 1798370981.0934558
+   },
+   {
+    "dauer": 222.55958342552185,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "HUCwNnN36j99mW5PkPRjy3MaPRF8M87eE65DVpU7pump",
+    "name": "Doomed Yeti",
+    "sol": 4.522773144999999,
+    "spaet": false,
+    "symbol": "DOOYET",
+    "t": 1798371848.8230064
    }
   ],
   "uebersicht": 1798369841.8572698
