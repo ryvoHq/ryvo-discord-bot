@@ -1214,24 +1214,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9538,
+ "laeufe": 9539,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798406438.107365
   ],
   "stunde": [
-   {
-    "dauer": 158.32221031188965,
-    "ersteller_verkauft": true,
-    "kaeufer": 68,
-    "mint": "2uKvHz89EjTY1zmfxHHP18x9oXY3wxKfgJA2Veqrpump",
-    "name": "Clark",
-    "sol": 78.10717207099997,
-    "spaet": false,
-    "symbol": "CLARK",
-    "t": 1798404984.5782516
-   },
    {
     "dauer": 289.7498013973236,
     "ersteller_verkauft": true,
@@ -1460,6 +1449,38 @@
     "mint": "Hh42rzUWApU3raP7VW8TPvyfABNqGc5WCiWCN6E2pump",
     "spaet": true,
     "t": 1798408400.5206704
+   },
+   {
+    "mint": "GqvanALKQwGUZQ5CFvsSaf7ny4q65bFNZ7r8qRM1pump",
+    "spaet": true,
+    "t": 1798408583.019115
+   },
+   {
+    "dauer": 30.764525175094604,
+    "ersteller_verkauft": true,
+    "kaeufer": 64,
+    "mint": "87TLLWxgknFEfnnmSNfc359yUkFjs6RLRXTqmz6ppump",
+    "name": "Clark",
+    "sol": 86.74859152200004,
+    "spaet": false,
+    "symbol": "CLARK",
+    "t": 1798408696.575497
+   },
+   {
+    "mint": "e4XnYSeeymYNZ51sshVHjRH3gAmWjYtcUTgxQYCpump",
+    "spaet": true,
+    "t": 1798408730.2412121
+   },
+   {
+    "dauer": 130.69873976707458,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "CtVjeao1Tvr9dHW4VLm8LFCxx75kASRqRshrbtsYpump",
+    "name": "doom",
+    "sol": -0.12114699699999995,
+    "spaet": false,
+    "symbol": "$doomsday",
+    "t": 1798408822.5731688
    }
   ],
   "uebersicht": 1798407638.1778107
@@ -1491,16 +1512,16 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798358400000,
-   "zeit": 1798362029.20052
+   "t": 1798405200000,
+   "zeit": 1798408876.4946892
   },
   "fvg:ETH": {
-   "t": 1798358400000,
-   "zeit": 1798362029.20052
+   "t": 1798405200000,
+   "zeit": 1798408876.4946892
   },
   "fvg:SOL": {
-   "t": 1798254000000,
-   "zeit": 1798257665.6193514
+   "t": 1798405200000,
+   "zeit": 1798408876.4946892
   },
   "fvg:xyz:GOLD": {
    "t": 1798383600000,
@@ -1524,7 +1545,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-26",
+ "swing_tag": "2026-12-27",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-27"
