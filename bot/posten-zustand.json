@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9442,
+ "laeufe": 9443,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,17 +1221,6 @@
    1798381159.1668446
   ],
   "stunde": [
-   {
-    "dauer": 264.32748556137085,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "A9u3qbgAjGCHpPEUgQi7k9BVwsqPVf3NoXfAHQoFQpge",
-    "name": "Cosmic Hippo",
-    "sol": 0.09027755300000018,
-    "spaet": false,
-    "symbol": "HIPPO",
-    "t": 1798378677.7485702
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1399,6 +1388,27 @@
     "mint": "CmJp46nnjpMJoxr1jPWkEwkyarC3MU7nHXm37Dmypump",
     "spaet": true,
     "t": 1798382025.3149745
+   },
+   {
+    "mint": "G4KDyCZyr8djwPSeun2CEp8JAzdJYCDMTBv8Ldt2pump",
+    "spaet": true,
+    "t": 1798382069.7808683
+   },
+   {
+    "dauer": 307.18508219718933,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "Cw5G4PZTt4jBFjroFLxo8Y3hGYozTntqU2QDeHDjabQR",
+    "name": "Lil Rocket Otter",
+    "sol": 0.11110479800000084,
+    "spaet": false,
+    "symbol": "OTTER",
+    "t": 1798382095.9463804
+   },
+   {
+    "mint": "6mFC1gk3GVo2Ht8eg8PHvtfB15CxJVmCbhDsyf5fpump",
+    "spaet": true,
+    "t": 1798382280.3665786
    }
   ],
   "uebersicht": 1798381159.1668446
