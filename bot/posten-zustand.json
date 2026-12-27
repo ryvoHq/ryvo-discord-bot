@@ -1211,18 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9406,
+ "laeufe": 9407,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798370142.1572275
   ],
   "stunde": [
-   {
-    "mint": "4tEE3KigLWy9ibehCAtXT6VyNTfcezc2wwBQ9c8ZRwNs",
-    "spaet": true,
-    "t": 1798368630.8697395
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1335,6 +1330,17 @@
     "spaet": false,
     "symbol": "DOOYET",
     "t": 1798371848.8230064
+   },
+   {
+    "dauer": 155.7952015399933,
+    "ersteller_verkauft": true,
+    "kaeufer": 57,
+    "mint": "VbaR7yMriBUApY7Vu1k9npUDPMVpUWuuwCjH8W3Pm9F",
+    "name": "Anthropic | Official Team",
+    "sol": 85.00535918199998,
+    "spaet": false,
+    "symbol": "Anthropic",
+    "t": 1798372096.5043957
    }
   ],
   "uebersicht": 1798369841.8572698
