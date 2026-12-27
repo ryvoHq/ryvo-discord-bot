@@ -1210,29 +1210,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9308,
+ "laeufe": 9309,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798342685.2229335
+   1798342685.2229335,
+   1798344857.04314
   ],
   "stunde": [
-   {
-    "mint": "Fvxup3YFeYq2EUsYjUGNnEdL8FU2k4YfEJfvP8MBpump",
-    "spaet": true,
-    "t": 1798341206.6853626
-   },
-   {
-    "dauer": 86.05810165405273,
-    "ersteller_verkauft": false,
-    "kaeufer": 61,
-    "mint": "BZQiKwYAs3ucU7pXH3J7pF4EKAbJKGMtpT1hxKPYpump",
-    "name": "Chebbo",
-    "sol": 84.30450797199998,
-    "spaet": false,
-    "symbol": "Chebbo",
-    "t": 1798341223.6589532
-   },
    {
     "mint": "89nAuKv4pMhJce78eZGYDy27Wa4LdVcC6e48gLmkpump",
     "spaet": true,
@@ -1366,6 +1351,33 @@
     "mint": "2HEtju9MsxYXFmFQ7Ei8H7476zdmrSMWdP9853sDpump",
     "spaet": true,
     "t": 1798344164.3307338
+   },
+   {
+    "dauer": 29.72710609436035,
+    "ersteller_verkauft": false,
+    "kaeufer": 150,
+    "mint": "3BZ1XZe4s4n1y4oyg9SW3WsM36kV6en4JCUQL6mgpump",
+    "name": "Social",
+    "sol": 75.07318284399997,
+    "spaet": false,
+    "symbol": "SOCIAL",
+    "t": 1798344662.45987
+   },
+   {
+    "dauer": 716.3732359409332,
+    "ersteller_verkauft": true,
+    "kaeufer": 390,
+    "mint": "3y5CFZ7UteDtduEedVSRdAWuRFfHvMgfxELvTvrXpump",
+    "name": "Banner",
+    "sol": 76.32787003499996,
+    "spaet": false,
+    "symbol": "Banner",
+    "t": 1798344710.4750667
+   },
+   {
+    "mint": "3Rz3eFeRay8ojURw1VqqBW4JTHVHk8Ui9243Zvg8pump",
+    "spaet": true,
+    "t": 1798344812.8637903
    }
   ],
   "uebersicht": 1798342385.0353012
