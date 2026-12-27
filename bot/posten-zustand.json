@@ -1209,25 +1209,15 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9269,
+ "laeufe": 9270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798332930.1043704,
-   1798333830.292222
+   1798333830.292222,
+   1798334130.2657814
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4EyCoKotJrTgQMucRWbtuqej7RLg7KjYZm5FY7fXpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798330412.0421681
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1423,6 +1413,28 @@
     "mint": "DvpvURwVfTo84tuv5tJGWa9iSN7WwwbP2x5ya49qpump",
     "spaet": true,
     "t": 1798333802.2903733
+   },
+   {
+    "dauer": 276.1835689544678,
+    "ersteller_verkauft": false,
+    "kaeufer": 285,
+    "mint": "4ccfNJ8hrM5o2PSrZ74L4bjGDBBCKKvWvXfZ1DGNpump",
+    "name": "Harry Potter Memes",
+    "sol": 79.29193900999996,
+    "spaet": false,
+    "symbol": "HARRY",
+    "t": 1798333893.4090695
+   },
+   {
+    "dauer": 2035.2814710140228,
+    "ersteller_verkauft": true,
+    "kaeufer": 70,
+    "mint": "HRwtoGqeNEMqjAQaVZH2UUNPt64ixmfTzNhd4cHwpump",
+    "name": "National Basketball Association",
+    "sol": 85.50878804699998,
+    "spaet": false,
+    "symbol": "NBA",
+    "t": 1798333923.9442456
    }
   ],
   "uebersicht": 1798330782.9400764
