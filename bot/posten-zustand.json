@@ -1209,32 +1209,15 @@
  "lab_scan": "2026-12-26",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9255,
+ "laeufe": 9256,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798326536.7838025,
    1798327137.0159006,
    1798328037.7058618,
    1798329583.0475335
   ],
   "stunde": [
-   {
-    "mint": "7r5AiMHB33QUuEe7RxXnhyDMUyDXNH9R2MS1344spump",
-    "spaet": true,
-    "t": 1798326514.435091
-   },
-   {
-    "dauer": 306.39399433135986,
-    "ersteller_verkauft": true,
-    "kaeufer": 356,
-    "mint": "27vrdWWZGbFAoqpFEG1CuGxYAoimkyBSCGpszeFZpump",
-    "name": "QuantumPad",
-    "sol": 77.53084084899997,
-    "spaet": false,
-    "symbol": "QPAD",
-    "t": 1798326527.9366052
-   },
    {
     "dauer": 32.621275663375854,
     "ersteller_verkauft": false,
@@ -1423,6 +1406,17 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798329850.6442013
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CE49mS9Q6jXaY77Q3dvgaWY9c73ScLUfU3WubXoTpump",
+    "name": "Trump $250",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$250",
+    "t": 1798330127.8524144
    }
   ],
   "uebersicht": 1798327137.0159006
