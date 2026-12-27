@@ -1211,12 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9377,
+ "laeufe": 9378,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798361382.222118,
-   1798363230.1167936
+   1798363230.1167936,
+   1798364129.6079047
   ],
   "stunde": [
    {
@@ -1364,6 +1365,28 @@
     "mint": "sF6vCkvbbjh6qWf1DLSZHexg1jsGEaLMp1WM5wRpump",
     "spaet": true,
     "t": 1798363661.494137
+   },
+   {
+    "dauer": 1431.049217224121,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "5BWxNi9FCcBR9UVWrH9uFDE2aafnFKoKUdWSZ5CGpump",
+    "name": "jos inu",
+    "sol": 2.4298914560000004,
+    "spaet": false,
+    "symbol": "jos.inu",
+    "t": 1798363914.7449265
+   },
+   {
+    "dauer": 474.4478120803833,
+    "ersteller_verkauft": true,
+    "kaeufer": 362,
+    "mint": "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH",
+    "name": "BATCHPAD",
+    "sol": 85.30165646799986,
+    "spaet": false,
+    "symbol": "BATCH",
+    "t": 1798364023.7321794
    }
   ],
   "uebersicht": 1798361682.5897584
