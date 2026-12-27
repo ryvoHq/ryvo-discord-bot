@@ -1211,35 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9370,
+ "laeufe": 9371,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798361382.222118
   ],
   "stunde": [
-   {
-    "dauer": 2053.3931155204773,
-    "ersteller_verkauft": true,
-    "kaeufer": 36,
-    "mint": "ECmD4zNykPNM8pZGiHQ7s1K2FWAUrJEFuR7bJn3mpump",
-    "name": "MOON BUCK$",
-    "sol": 2.8277617410000193,
-    "spaet": false,
-    "symbol": "🌙 BUCK",
-    "t": 1798358422.6453505
-   },
-   {
-    "dauer": 753.3240873813629,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "V5NBKECZqqpmk5mjaCFtJLrDx2Ro3KdvzGGX2N7pump",
-    "name": "jesuscat",
-    "sol": 2.7541078360000033,
-    "spaet": false,
-    "symbol": "jesuscat",
-    "t": 1798358424.103938
-   },
    {
     "dauer": 66.31394743919373,
     "ersteller_verkauft": false,
@@ -1347,6 +1325,32 @@
     "spaet": false,
     "symbol": "MOM",
     "t": 1798361530.0825083
+   },
+   {
+    "mint": "CM8T5s5WjzhkL9f751QheR9aELLVa6axswsjt8xtCHJc",
+    "spaet": true,
+    "t": 1798361737.7615805
+   },
+   {
+    "mint": "G8nbJh38tWui94511cK46sE6EUUTVGxk6YWr1FLtpump",
+    "spaet": true,
+    "t": 1798361750.281214
+   },
+   {
+    "mint": "76GBxM3B7xnYDJpHLSQDPFES3n8cZDFXKDixaEQqpump",
+    "spaet": true,
+    "t": 1798361885.498559
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yyRhr5YcHpMcHo67fsjk9AcBEyM7dXbEuzDvaGUpump",
+    "name": "Global Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOF",
+    "t": 1798361968.2676532
    }
   ],
   "uebersicht": 1798361682.5897584
@@ -1378,12 +1382,12 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798257600000,
-   "zeit": 1798261376.9814467
+   "t": 1798358400000,
+   "zeit": 1798362029.20052
   },
   "fvg:ETH": {
-   "t": 1798254000000,
-   "zeit": 1798257665.6193514
+   "t": 1798358400000,
+   "zeit": 1798362029.20052
   },
   "fvg:SOL": {
    "t": 1798254000000,
