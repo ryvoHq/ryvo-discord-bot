@@ -1211,36 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9390,
+ "laeufe": 9391,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798364129.6079047,
    1798366274.832227
   ],
   "stunde": [
-   {
-    "dauer": 1431.049217224121,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "5BWxNi9FCcBR9UVWrH9uFDE2aafnFKoKUdWSZ5CGpump",
-    "name": "jos inu",
-    "sol": 2.4298914560000004,
-    "spaet": false,
-    "symbol": "jos.inu",
-    "t": 1798363914.7449265
-   },
-   {
-    "dauer": 474.4478120803833,
-    "ersteller_verkauft": true,
-    "kaeufer": 362,
-    "mint": "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH",
-    "name": "BATCHPAD",
-    "sol": 85.30165646799986,
-    "spaet": false,
-    "symbol": "BATCH",
-    "t": 1798364023.7321794
-   },
    {
     "dauer": 91.06337594985962,
     "ersteller_verkauft": false,
@@ -1332,6 +1309,22 @@
     "spaet": false,
     "symbol": "2027PUMP",
     "t": 1798366073.904119
+   },
+   {
+    "mint": "7wMZFwP3jxRaMGQ4pc6izhH7jZWcJqRjrR5Lw7mopump",
+    "spaet": true,
+    "t": 1798367570.9765701
+   },
+   {
+    "dauer": 182.32270336151123,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3BPzz4CmN4j6D2KZ3wu6Epj86ec8yVW3aSuHgpB5pump",
+    "name": "TOGETHER",
+    "sol": 0.19613049000000046,
+    "spaet": false,
+    "symbol": "TOGETHER",
+    "t": 1798367774.0545928
    }
   ],
   "uebersicht": 1798365974.6316633
