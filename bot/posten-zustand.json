@@ -1210,25 +1210,16 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9290,
+ "laeufe": 9291,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798337839.7218359,
    1798338739.6792536,
-   1798339639.9982078
+   1798339639.9982078,
+   1798339939.8940895
   ],
   "stunde": [
-   {
-    "mint": "5su2Mt4YcH3VNM4Zz1wGH15SL87EYg75ZNvpfd4HUkAz",
-    "spaet": true,
-    "t": 1798336194.1310685
-   },
-   {
-    "mint": "CYQJNBtTUT6XQiNGpMV8dKNX8DRa4TWTn8sBQm1eHeXq",
-    "spaet": true,
-    "t": 1798336317.4992888
-   },
    {
     "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
     "spaet": true,
@@ -1412,6 +1403,39 @@
     "spaet": false,
     "symbol": "$CCOW",
     "t": 1798339617.0077827
+   },
+   {
+    "dauer": 737.2335197925568,
+    "ersteller_verkauft": false,
+    "kaeufer": 908,
+    "mint": "5Cdvk8cCiTixwuuv4TkMZg9ng6yKrYb9hDPoNsZPpump",
+    "name": "Solana Offline",
+    "sol": 77.5270630069995,
+    "spaet": false,
+    "symbol": "OFFLINE",
+    "t": 1798339652.5697763
+   },
+   {
+    "dauer": 433.0213415622711,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "AYaSj2bALWastkDov85ZSxXsLfxzfhqqdDr9PF66pump",
+    "name": "Perc Perc Perc Sahur",
+    "sol": -0.09313831300000006,
+    "spaet": false,
+    "symbol": "PPP",
+    "t": 1798339896.7265308
+   },
+   {
+    "dauer": 163.49511003494263,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Dg4dwHE3razmfwWv4kdNkLotqm6snRdrX4GrYJAbpump",
+    "name": "GOOP HEAD",
+    "sol": -0.007782336999999764,
+    "spaet": false,
+    "symbol": "GOOPER",
+    "t": 1798339921.9939
    }
   ],
   "uebersicht": 1798338739.6792536
