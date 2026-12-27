@@ -1210,24 +1210,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9318,
+ "laeufe": 9319,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798344857.04314
+   1798344857.04314,
+   1798347645.8112273
   ],
   "stunde": [
-   {
-    "dauer": 28.774845838546753,
-    "ersteller_verkauft": false,
-    "kaeufer": 162,
-    "mint": "8Ubw7T61GSKk4qXMnkrkWNMGm5Pjjjs1Yz6gh6oHpump",
-    "name": "Key Opinion Losers",
-    "sol": 64.455991772,
-    "spaet": false,
-    "symbol": "KOL",
-    "t": 1798343801.5849166
-   },
    {
     "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
     "spaet": true,
@@ -1301,6 +1291,39 @@
     "mint": "3KW9fRC1TLCBX6aRTVBUJcWMwFC3NB5Frqkjp6H3pump",
     "spaet": true,
     "t": 1798346470.4576526
+   },
+   {
+    "dauer": 345.1685440540314,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "7vzjH4vYM27cMJdRcCWRmiKbe5tLv7y7146vSWBApump",
+    "name": "KIMCHI",
+    "sol": -0.036542999000000145,
+    "spaet": false,
+    "symbol": "KIMCHI",
+    "t": 1798347394.4979472
+   },
+   {
+    "dauer": 308.7843527793884,
+    "ersteller_verkauft": true,
+    "kaeufer": 575,
+    "mint": "GxEG1tsNAdvwJhoudhd4Fzeyf19HpnQ5nkcgHQshpump",
+    "name": "Whale ",
+    "sol": 64.65151485499989,
+    "spaet": false,
+    "symbol": "Whale",
+    "t": 1798347475.9355948
+   },
+   {
+    "dauer": 463.3828012943268,
+    "ersteller_verkauft": false,
+    "kaeufer": 75,
+    "mint": "DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump",
+    "name": "SCOUTRA",
+    "sol": 78.12082855999996,
+    "spaet": false,
+    "symbol": "SCOUTRA",
+    "t": 1798347639.1777413
    }
   ],
   "uebersicht": 1798346057.0486298
@@ -1368,5 +1391,5 @@
  "swing_tag": "2026-12-26",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-26"
+ "thread_tag": "2026-12-27"
 }
