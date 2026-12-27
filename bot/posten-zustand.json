@@ -1211,37 +1211,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9381,
+ "laeufe": 9382,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798361382.222118,
    1798363230.1167936,
    1798364129.6079047
   ],
   "stunde": [
-   {
-    "dauer": 362.8632261753082,
-    "ersteller_verkauft": false,
-    "kaeufer": 475,
-    "mint": "JBPWkVgRvCj4QKAEAGPD1P9DCLXTjYA8HtHDqHfGpump",
-    "name": "Accelerate",
-    "sol": 84.88645583799968,
-    "spaet": false,
-    "symbol": "Accelerate",
-    "t": 1798361197.3969548
-   },
-   {
-    "dauer": 49.02425813674927,
-    "ersteller_verkauft": false,
-    "kaeufer": 80,
-    "mint": "3W5FzgfK6JpuUgMd7CkgieVfZDyR4gRyHV9gzKLRpump",
-    "name": "Nvidia Mascot",
-    "sol": 85.00535913899998,
-    "spaet": false,
-    "symbol": "NIVI",
-    "t": 1798361466.4590364
-   },
    {
     "dauer": 198.13980627059937,
     "ersteller_verkauft": true,
@@ -1403,6 +1380,11 @@
     "mint": "DQaJJfH3HRc4oNUBTJxeMz2GzCLLGWhPVxX1JjiNpump",
     "spaet": true,
     "t": 1798364684.5849745
+   },
+   {
+    "mint": "Byp2ye5XqXktYsvNiujKr5yWrpPzwTBUrHKBUdS6xmZQ",
+    "spaet": true,
+    "t": 1798364933.985295
    }
   ],
   "uebersicht": 1798361682.5897584
