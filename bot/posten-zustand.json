@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9279,
+ "laeufe": 9280,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,11 +1219,6 @@
    1798334777.7158923
   ],
   "stunde": [
-   {
-    "mint": "8kBWtJdmEvJQ1q8MJiAcojWxJ5DgP6bGue2bHjKMpump",
-    "spaet": true,
-    "t": 1798332991.3292658
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1357,6 +1352,22 @@
     "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
     "spaet": true,
     "t": 1798336538.1171322
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8KXDMyxqTzZmFesqeZimnoVcTZnvK56Vjx1tpn1Fpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798336664.7143617
+   },
+   {
+    "mint": "pS4NNQTG1v4g9N2drR4CPRRbfDBSpwAXLM7yAjppump",
+    "spaet": true,
+    "t": 1798336789.4649358
    }
   ],
   "uebersicht": 1798335077.7978835
