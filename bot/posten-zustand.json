@@ -1214,33 +1214,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9546,
+ "laeufe": 9547,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 221.16180634498596,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "Fgfj4fxck5TCAZmWxFVQC8bLRvFGGUqwQL2a4fkW9tCz",
-    "name": "TigerV",
-    "sol": 0.039999232999999836,
-    "spaet": false,
-    "symbol": "TIGERV",
-    "t": 1798407246.843147
-   },
-   {
-    "dauer": 346.728120803833,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "3raHKaSP7tTFZez9kdyyzRLTZL1bKGpt1u7KWvPjLbVU",
-    "name": "FLOKIN",
-    "sol": -0.006008958999999844,
-    "spaet": false,
-    "symbol": "FLOK",
-    "t": 1798407353.760092
-   },
    {
     "dauer": 37.6256582736969,
     "ersteller_verkauft": false,
@@ -1363,6 +1341,33 @@
     "mint": "AaeL1Bsz7CaapMSFQzY4eeYRGvuk1RWmUp5CECtHpump",
     "spaet": true,
     "t": 1798410662.1078367
+   },
+   {
+    "mint": "G5H7FJYkJXZ5wLxaMVmL1GycymcuwZqmd9tFAQhAzktH",
+    "spaet": true,
+    "t": 1798410806.5759306
+   },
+   {
+    "dauer": 59.95482540130615,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "2ggPaQJ3GzhmbqtioZHceG3JmLTPqL1aTVnM15xJUAvF",
+    "name": "Electric Robot",
+    "sol": 13.456621492999998,
+    "spaet": false,
+    "symbol": "ELECT",
+    "t": 1798410948.5889142
+   },
+   {
+    "dauer": 243.0606598854065,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "FY1DWS9ZUEAXacsWKY3d89ZePDA966a8vfE4Fi3ypump",
+    "name": "DICE",
+    "sol": 0.034004729000000185,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798411018.0886283
    }
   ],
   "uebersicht": 1798407638.1778107
