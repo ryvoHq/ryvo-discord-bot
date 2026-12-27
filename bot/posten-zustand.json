@@ -1211,36 +1211,15 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9385,
+ "laeufe": 9386,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798363230.1167936,
-   1798364129.6079047
+   1798364129.6079047,
+   1798366274.832227
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A1zmmLXQUPWfu2UB42YgwkDmpjb5Q1XrrM4de6iPpump",
-    "name": "zQash",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "zQash",
-    "t": 1798362437.5726993
-   },
-   {
-    "dauer": 296.2511444091797,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "6owfHw5Kro3aaGzHLfge8RdACAgBf1bGiwSqi8Zfpump",
-    "name": "Grand Theft Goat",
-    "sol": 1.3433333189999994,
-    "spaet": false,
-    "symbol": "GTGOAT",
-    "t": 1798362616.2277575
-   },
    {
     "dauer": 176.5634777545929,
     "ersteller_verkauft": false,
@@ -1375,6 +1354,28 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798365599.4910688
+   },
+   {
+    "dauer": 435.5427782535553,
+    "ersteller_verkauft": false,
+    "kaeufer": 609,
+    "mint": "t1JyXRHHbHKikQBfgNeexa5fbXErPenhurnkXGjYdog",
+    "name": "Unique Dog Identity",
+    "sol": 83.36924667099929,
+    "spaet": false,
+    "symbol": "UDI",
+    "t": 1798366013.8432565
+   },
+   {
+    "dauer": 123.9891619682312,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "AdAVqB1kd9rmq192junpbV3DNzYDitbH5xvyL5iepump",
+    "name": "2027 Pump",
+    "sol": 1.0303319729999998,
+    "spaet": false,
+    "symbol": "2027PUMP",
+    "t": 1798366073.904119
    }
   ],
   "uebersicht": 1798365974.6316633
