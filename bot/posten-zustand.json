@@ -1213,29 +1213,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9459,
+ "laeufe": 9460,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798383259.1983263
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "989s2fuJT5GdUKGPcQ1q14RHRMJr3QKoHCXuW4Kcpump",
-    "spaet": true,
-    "t": 1798383213.1620555
-   },
-   {
-    "dauer": 756.0346410274506,
-    "ersteller_verkauft": true,
-    "kaeufer": 666,
-    "mint": "4gVGMJqUNskH1L3cTZRnp31w1P2DUoJAdP5kCYfJpump",
-    "name": "bid this cat",
-    "sol": 56.686553165999705,
-    "spaet": false,
-    "symbol": "btc",
-    "t": 1798383222.5012512
-   },
    {
     "mint": "Eu4MxKgTu4j3YMZ9SH6xP48BA6hzYnWgL6QSrtvRpump",
     "spaet": true,
@@ -1401,6 +1383,17 @@
     "spaet": false,
     "symbol": "accel",
     "t": 1798386531.0085988
+   },
+   {
+    "dauer": 183.29704666137695,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "9F47DQy44iBheKksXuVasg33NY1WwXWfaP2T1ta4pump",
+    "name": "Feral Specter",
+    "sol": 0.10203224899999995,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1798386757.5383947
    }
   ],
   "uebersicht": 1798384805.9782114
