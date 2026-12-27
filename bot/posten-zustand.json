@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9294,
+ "laeufe": 9295,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1220,17 +1220,6 @@
    1798339939.8940895
   ],
   "stunde": [
-   {
-    "dauer": 122.57722997665405,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "5UzMUcQ4FLRk4iVXpXqL857PxJMQBKbvAkmKF6eipump",
-    "name": "The Toad Cat",
-    "sol": 1.3407237609999991,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1798337080.477628
-   },
    {
     "mint": "54XYneSvHbqyZ1nGgrwyximxm7ZWYVHfLne8S8V6pump",
     "spaet": true,
@@ -1478,6 +1467,27 @@
     "spaet": false,
     "symbol": "Chebbo",
     "t": 1798340560.1784344
+   },
+   {
+    "mint": "b8j3J43LRBu2JAg93mxvhrnsDrt5daZgLbN2bzkpump",
+    "spaet": true,
+    "t": 1798340653.971105
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Lb4r1YMCY7pJU18WAENpH67U6DB5JeGqmyayWXCpump",
+    "name": "Build in Lean",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LEAN",
+    "t": 1798340874.6128998
+   },
+   {
+    "mint": "GKTyGqcMzqdjLLQ9e2ZjiYuStwBeQTWZhLAmgDKmxnCD",
+    "spaet": true,
+    "t": 1798340882.3793585
    }
   ],
   "uebersicht": 1798338739.6792536
