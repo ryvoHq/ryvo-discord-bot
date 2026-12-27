@@ -1213,47 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9451,
+ "laeufe": 9452,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798381159.1668446,
    1798383259.1983263
   ],
   "stunde": [
-   {
-    "dauer": 367.1787762641907,
-    "ersteller_verkauft": true,
-    "kaeufer": 505,
-    "mint": "J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD",
-    "name": "AI Accelerationism",
-    "sol": 82.32825474299976,
-    "spaet": false,
-    "symbol": "ai/acc",
-    "t": 1798381100.3184714
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7YzRoesyung5Y7c3jzuBBPGdZrHirZvX8TNWqcRJaEYn",
-    "name": "ZCAT",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ZCAT",
-    "t": 1798381113.298583
-   },
-   {
-    "dauer": 83.98303365707397,
-    "ersteller_verkauft": false,
-    "kaeufer": 31,
-    "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump",
-    "name": "Burtcoin",
-    "sol": 85.00535908900001,
-    "spaet": false,
-    "symbol": "Burt",
-    "t": 1798381167.0730166
-   },
    {
     "mint": "5UCfWfP5QeYDDiqQWqmEWVvE6cvGVMCR41LCVYXWpump",
     "spaet": true,
@@ -1379,9 +1345,20 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798384441.138168
+   },
+   {
+    "dauer": 255.10475158691406,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "Aexm9AZgRHVvCTgR63dW93mWZmurGBQ1gzC64LDupump",
+    "name": "Infinite Capital Injection",
+    "sol": 0.3568839739999999,
+    "spaet": false,
+    "symbol": "ICI",
+    "t": 1798384509.5208719
    }
   ],
-  "uebersicht": 1798381159.1668446
+  "uebersicht": 1798384805.9782114
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
