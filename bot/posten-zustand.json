@@ -1210,31 +1210,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9335,
+ "laeufe": 9336,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798348845.8296306,
    1798351308.6616185,
    1798351905.515782
   ],
   "stunde": [
-   {
-    "mint": "9t61DsMFK6ncmqA9HhvWkEMSCHs93QEyUPkG1vQcpump",
-    "spaet": true,
-    "t": 1798348618.090956
-   },
-   {
-    "dauer": 496.1427731513977,
-    "ersteller_verkauft": true,
-    "kaeufer": 350,
-    "mint": "H1LkCLAJNeqfoaHcxu4ghYxgQkbGbdLQHBuCnNv42YDk",
-    "name": "PERCOLATOR",
-    "sol": 87.83885546499997,
-    "spaet": false,
-    "symbol": "PERCOLATOR",
-    "t": 1798348706.9450173
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1315,6 +1298,17 @@
     "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
     "spaet": true,
     "t": 1798352104.8000422
+   },
+   {
+    "dauer": 58.118974685668945,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "ArX4dA2Ssf6aaRLjLKKEHMo4dY4KjLF6tWwhxcrcpump",
+    "name": "potter",
+    "sol": 4.3060977639999996,
+    "spaet": false,
+    "symbol": "potter",
+    "t": 1798352368.0302393
    }
   ],
   "uebersicht": 1798350704.9686904
