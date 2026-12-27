@@ -1218,22 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9552,
+ "laeufe": 9553,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 96.48253273963928,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "CWoSVVybEMGKVXC2w4sRJDZ8VavNm4x5K38c4G8rpump",
-    "name": "MisoCoin",
-    "sol": 84.71664262799999,
-    "spaet": false,
-    "symbol": "MISO",
-    "t": 1798408951.826351
-   },
    {
     "mint": "43ayCE3vprTxnjNWGm3L9xFZi9uaxMbKcFK8sZ5epump",
     "spaet": true,
@@ -1372,6 +1361,17 @@
     "spaet": false,
     "symbol": "FOMO",
     "t": 1798412543.3548253
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9VWG4Tg46v5zxQe6jB1p1xvMw8QN3zgHw4wDQPu4pump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798412729.5701463
    }
   ],
   "uebersicht": 1798411948.7404401
