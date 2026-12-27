@@ -1214,49 +1214,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9511,
+ "laeufe": 9512,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 189.46856331825256,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Hy2W2YAmbqHgxUCB9qnTXh9eh5rtqE6UZ9M9dVf3pump",
-    "name": "rovers",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROVERS",
-    "t": 1798397682.2573252
-   },
-   {
-    "mint": "G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD",
-    "spaet": true,
-    "t": 1798397697.9431093
-   },
-   {
-    "dauer": 193.22797775268555,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "G6jRNZWoSz6uSza84JaUhkTj8nHrpHgrEZGbAn5fbgve",
-    "name": "Rich",
-    "sol": 3.514211218,
-    "spaet": false,
-    "symbol": "RICH",
-    "t": 1798397781.336582
-   },
-   {
-    "dauer": 89.9916296005249,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "3fkYWfaRsRqfXT6uhb6A8fbs2qfJuv5fWaSZ6WseebAh",
-    "name": "Cyber Wojak AI",
-    "sol": 2.2272418359999997,
-    "spaet": false,
-    "symbol": "CYBE",
-    "t": 1798397926.6563785
-   },
    {
     "mint": "1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump",
     "spaet": true,
@@ -1415,6 +1377,22 @@
     "spaet": false,
     "symbol": "NYE5\n",
     "t": 1798400998.768195
+   },
+   {
+    "mint": "Cjka8KpKL5oATg3n2qQnJJ4tbHrgnafLGpFevU9pump",
+    "spaet": true,
+    "t": 1798401259.720982
+   },
+   {
+    "dauer": 133.69664430618286,
+    "ersteller_verkauft": true,
+    "kaeufer": 478,
+    "mint": "CegYN2n8zYX9NgRaxvePVPLkWXiqxwF7YeETxoyGpump",
+    "name": "Opium Dog",
+    "sol": 50.69446695799999,
+    "spaet": false,
+    "symbol": "OpiumDog",
+    "t": 1798401534.7018921
    }
   ],
   "uebersicht": 1798400347.9713116
