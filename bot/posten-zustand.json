@@ -1211,24 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9419,
+ "laeufe": 9420,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798373193.5704916
   ],
   "stunde": [
-   {
-    "dauer": 155.7952015399933,
-    "ersteller_verkauft": true,
-    "kaeufer": 57,
-    "mint": "VbaR7yMriBUApY7Vu1k9npUDPMVpUWuuwCjH8W3Pm9F",
-    "name": "Anthropic | Official Team",
-    "sol": 85.00535918199998,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1798372096.5043957
-   },
    {
     "dauer": 27.729948043823242,
     "ersteller_verkauft": false,
@@ -1359,6 +1348,66 @@
     "spaet": false,
     "symbol": "$BOT",
     "t": 1798375582.7042751
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1798375660.6471562
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8xHySfR9W1nbXrfKp47nPpZorwWs87nyL95PASCPpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798375660.9609852
+   },
+   {
+    "mint": "6DU9fYUmmpC9CVd2tYkMZn9aQrh31dd9P1YcP6DJpump",
+    "spaet": true,
+    "t": 1798375765.4469545
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VQFTeBoTNUMEjWy5Nahep5WHjMY6XFGUNZXuDgFpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798375787.7650132
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1798375809.6033142
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AehwwyW2waweS4kT4dMMDR5y7HrG3minEFkSHAkWpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798375872.8955874
    }
   ],
   "uebersicht": 1798373493.5954773
