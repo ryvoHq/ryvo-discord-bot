@@ -1210,46 +1210,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9353,
+ "laeufe": 9354,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798355574.919488
   ],
   "stunde": [
-   {
-    "dauer": 593.385445356369,
-    "ersteller_verkauft": true,
-    "kaeufer": 87,
-    "mint": "4zZQnfEY4uZYtUwCWMxvj3G2YpDfQJBZS5TuTY51vqNp",
-    "name": "Starknet",
-    "sol": 85.12016113699995,
-    "spaet": false,
-    "symbol": "Starknet",
-    "t": 1798353576.5522654
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "81QB3LKVauXrmP4nqdNwcdHjCA7nkbzjyhayiyt5pump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798353654.2387965
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BmvKvenSj4EBfMCsakmsExqDr4yeNnE5uvRUn3Lvpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798353743.188461
-   },
    {
     "mint": "3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump",
     "spaet": true,
@@ -1323,6 +1290,17 @@
     "mint": "7vj3Uo5nCQY6g9eoyBZJr5bVML9QHDqQLbangoA5pump",
     "spaet": true,
     "t": 1798356854.1859882
+   },
+   {
+    "dauer": 126.07664203643799,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "6CPDVchPqeMgT7ZHDx97KoaK1sdt8m6SetKbCYnjpump",
+    "name": "The Toad Cat",
+    "sol": 0.7382626479999997,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1798357363.5942764
    }
   ],
   "uebersicht": 1798354374.755836
