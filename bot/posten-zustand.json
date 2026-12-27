@@ -1214,35 +1214,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9527,
+ "laeufe": 9528,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798403393.1880372
   ],
   "stunde": [
-   {
-    "dauer": 136.2863872051239,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "8ixdMMaSYEJB3AAvSfji6PcTn1phzbaUSP3zRdZhpump",
-    "name": "RedCarpet",
-    "sol": 0.298235503,
-    "spaet": false,
-    "symbol": "$RED",
-    "t": 1798402125.431968
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "52oLZkJ5taBJhUMrbgKTRPx81sNMKGtvytGkqUvQpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798402162.9037495
-   },
    {
     "mint": "4xY45vm7aR1wKBqqQF9K89x2FMGPbU2mFSEAvjozpump",
     "spaet": true,
@@ -1581,6 +1559,50 @@
     "spaet": false,
     "symbol": "CLARK",
     "t": 1798404984.5782516
+   },
+   {
+    "dauer": 289.7498013973236,
+    "ersteller_verkauft": true,
+    "kaeufer": 72,
+    "mint": "8pGqkpHMTwcyQ1GeMsDEmWwPDFeZqSFdRGtYTYKU3m72",
+    "name": "Google | Official Team",
+    "sol": 84.96589257400002,
+    "spaet": false,
+    "symbol": "Gemini",
+    "t": 1798405587.0865593
+   },
+   {
+    "dauer": 36.391013860702515,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4XMq4BHxejT74WpkQdcPbPSNWvFSvh45ibfadde1pump",
+    "name": "Wen Moon",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WENMOON",
+    "t": 1798405653.195953
+   },
+   {
+    "dauer": 153.8457612991333,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DLwRrFKR2eFVvNmNRnDXccbCyYHPwAkofG9Eua6tpump",
+    "name": "Wen Moon",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WENMOON",
+    "t": 1798405771.1100163
+   },
+   {
+    "dauer": 174.65906739234924,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9pPFVhnycMaMkgMVcumbwJFMbK2saUMwByNrt7G2pump",
+    "name": "Wen Moon",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WENMOON",
+    "t": 1798405791.638962
    }
   ],
   "uebersicht": 1798403992.4913528
