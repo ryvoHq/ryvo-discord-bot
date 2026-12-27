@@ -1218,38 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9551,
+ "laeufe": 9552,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 30.764525175094604,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "87TLLWxgknFEfnnmSNfc359yUkFjs6RLRXTqmz6ppump",
-    "name": "Clark",
-    "sol": 86.74859152200004,
-    "spaet": false,
-    "symbol": "CLARK",
-    "t": 1798408696.575497
-   },
-   {
-    "mint": "e4XnYSeeymYNZ51sshVHjRH3gAmWjYtcUTgxQYCpump",
-    "spaet": true,
-    "t": 1798408730.2412121
-   },
-   {
-    "dauer": 130.69873976707458,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "CtVjeao1Tvr9dHW4VLm8LFCxx75kASRqRshrbtsYpump",
-    "name": "doom",
-    "sol": -0.12114699699999995,
-    "spaet": false,
-    "symbol": "$doomsday",
-    "t": 1798408822.5731688
-   },
    {
     "dauer": 96.48253273963928,
     "ersteller_verkauft": false,
@@ -1388,6 +1361,17 @@
     "spaet": false,
     "symbol": "RACCOIN",
     "t": 1798412007.8787441
+   },
+   {
+    "dauer": 315.2804663181305,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "CicREn1L7azZEsVQ6zVGDSHBQgwop3fRwmcAszbopump",
+    "name": "FOMO",
+    "sol": -0.16431933399999973,
+    "spaet": false,
+    "symbol": "FOMO",
+    "t": 1798412543.3548253
    }
   ],
   "uebersicht": 1798411948.7404401
@@ -1447,8 +1431,8 @@
    "zeit": 1798358616.3113894
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798380000000,
-   "zeit": 1798384204.5283566
+   "t": 1798408800000,
+   "zeit": 1798412548.0712948
   }
  },
  "status_nachricht": "1575110333385801839",
