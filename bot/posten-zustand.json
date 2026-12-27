@@ -1211,52 +1211,16 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9432,
+ "laeufe": 9433,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798376542.3605258,
-   1798377142.4466956
+   1798377142.4466956,
+   1798379612.3841197,
+   1798379612.3841197
   ],
   "stunde": [
-   {
-    "mint": "6DU9fYUmmpC9CVd2tYkMZn9aQrh31dd9P1YcP6DJpump",
-    "spaet": true,
-    "t": 1798375765.4469545
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VQFTeBoTNUMEjWy5Nahep5WHjMY6XFGUNZXuDgFpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798375787.7650132
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump",
-    "name": "United States Oil Ventures",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1798375809.6033142
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AehwwyW2waweS4kT4dMMDR5y7HrG3minEFkSHAkWpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798375872.8955874
-   },
    {
     "dauer": 134.6720323562622,
     "ersteller_verkauft": false,
@@ -1386,6 +1350,28 @@
     "mint": "ApjxBBDxSLUmBQy18VmYoQoNmYmELoytticdHmtFpump",
     "spaet": true,
     "t": 1798379228.2589831
+   },
+   {
+    "dauer": 738.4604003429413,
+    "ersteller_verkauft": false,
+    "kaeufer": 535,
+    "mint": "Hg4NzTEBjSbgAA8R8uhRwVuAfnTGxQuNRheseMgpump",
+    "name": "Layer Terminal",
+    "sol": 68.84860750199968,
+    "spaet": false,
+    "symbol": "LAYER",
+    "t": 1798379361.992966
+   },
+   {
+    "dauer": 612.3833084106445,
+    "ersteller_verkauft": false,
+    "kaeufer": 537,
+    "mint": "7BD5wqcubr4ocT6X9Y4z8dPUJDKk47EzfYwM7gTvpump",
+    "name": "Quantum Artificial Creation",
+    "sol": 73.8652222289999,
+    "spaet": false,
+    "symbol": "QAC",
+    "t": 1798379513.9583714
    }
   ],
   "uebersicht": 1798377142.4466956
