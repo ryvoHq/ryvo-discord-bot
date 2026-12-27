@@ -1213,7 +1213,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9491,
+ "laeufe": 9492,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,21 +1221,6 @@
    1798395150.1767933
   ],
   "stunde": [
-   {
-    "mint": "6GY49PN7gSprdDyXnfcoAPLW1Mjz9hvrhi3VdhrSpump",
-    "spaet": true,
-    "t": 1798391974.1867807
-   },
-   {
-    "mint": "GLYjCY3kjXtxmDDxYsBRu9HJWQkhsTqptVks7WHWoUUQ",
-    "spaet": true,
-    "t": 1798392057.8860202
-   },
-   {
-    "mint": "DCkUGaCTn92QqZdFmXQq3WKdB9xTpviov27veEnvpump",
-    "spaet": true,
-    "t": 1798392184.1065137
-   },
    {
     "dauer": 348.7185757160187,
     "ersteller_verkauft": false,
@@ -1415,6 +1400,28 @@
     "spaet": false,
     "symbol": "THEG",
     "t": 1798395244.5826647
+   },
+   {
+    "dauer": 95.51429414749146,
+    "ersteller_verkauft": true,
+    "kaeufer": 62,
+    "mint": "C73rQHHqN73ZAwbFcxLEJVLhsqJ2AuR7Pm5DaUdEvWA6",
+    "name": "Claude | Official",
+    "sol": 84.765389354,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798395692.272892
+   },
+   {
+    "dauer": 157.65812849998474,
+    "ersteller_verkauft": false,
+    "kaeufer": 66,
+    "mint": "333pg2Z45p2qke714DyWDYrznjEs2iQbL8mysGujpump",
+    "name": "Frank Ocean New Song",
+    "sol": 85.40257309600003,
+    "spaet": false,
+    "symbol": "FRANK",
+    "t": 1798395787.684446
    }
   ],
   "uebersicht": 1798392098.9202003
