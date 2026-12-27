@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9324,
+ "laeufe": 9325,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,11 +1218,6 @@
    1798348845.8296306
   ],
   "stunde": [
-   {
-    "mint": "3ezrSzpWUV4V9xWKZb1qthv5amxGro3f4g2vu8FwN5kC",
-    "spaet": true,
-    "t": 1798345806.4082994
-   },
    {
     "dauer": 446.5834438800812,
     "ersteller_verkauft": true,
@@ -1303,6 +1298,17 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798348978.239914
+   },
+   {
+    "dauer": 212.50528359413147,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "5vFJUxdChtR21tPmdTLbSfEYFCq5eGYQsiwzQK3Dpump",
+    "name": "K6 ",
+    "sol": 0.3313235729999989,
+    "spaet": false,
+    "symbol": "K6",
+    "t": 1798349281.0623465
    }
   ],
   "uebersicht": 1798346057.0486298
