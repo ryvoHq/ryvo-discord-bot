@@ -1211,36 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9422,
+ "laeufe": 9423,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798373193.5704916,
    1798376542.3605258
   ],
   "stunde": [
-   {
-    "dauer": 771.8148972988129,
-    "ersteller_verkauft": false,
-    "kaeufer": 74,
-    "mint": "AXQBgRBPrbjpS2XMe6eWypByfLrgA2hXS2VrNs4oDr8t",
-    "name": "mewzilla",
-    "sol": 85.05669146400002,
-    "spaet": false,
-    "symbol": "mewzilla",
-    "t": 1798373144.8434997
-   },
-   {
-    "dauer": 221.07356142997742,
-    "ersteller_verkauft": true,
-    "kaeufer": 480,
-    "mint": "GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump",
-    "name": "Sink",
-    "sol": 83.67103260699974,
-    "spaet": false,
-    "symbol": "SINK",
-    "t": 1798373164.7400236
-   },
    {
     "mint": "CE5P32tqsTpTs7B5tdG2PFsdWy5EYeJaUVwXqCbFpump",
     "spaet": true,
@@ -1415,6 +1392,17 @@
     "spaet": false,
     "symbol": "XPAIR",
     "t": 1798376290.113061
+   },
+   {
+    "dauer": 189.23987746238708,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "H23BYgnRyihCfA9XwaMi8xqoKUrP3PyJbbGZF9dspump",
+    "name": "X",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "X",
+    "t": 1798376667.4833028
    }
   ],
   "uebersicht": 1798373493.5954773
