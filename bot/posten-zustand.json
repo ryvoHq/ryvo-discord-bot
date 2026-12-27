@@ -1213,18 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9458,
+ "laeufe": 9459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798383259.1983263
   ],
   "stunde": [
-   {
-    "mint": "F88KQYoeQKv7xJGcCywzrycErU9XuVTv3JU6qhNrpump",
-    "spaet": true,
-    "t": 1798382926.3781714
-   },
    {
     "mint": "989s2fuJT5GdUKGPcQ1q14RHRMJr3QKoHCXuW4Kcpump",
     "spaet": true,
@@ -1395,6 +1390,17 @@
     "spaet": false,
     "symbol": "FERSPE",
     "t": 1798386032.6525986
+   },
+   {
+    "dauer": 154.23562455177307,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "QFx2wWcz8qcNZF68YbxbAZsoJKJP7jyyhHRiXA5zhde",
+    "name": "brimeux",
+    "sol": 0.09731430699999999,
+    "spaet": false,
+    "symbol": "accel",
+    "t": 1798386531.0085988
    }
   ],
   "uebersicht": 1798384805.9782114
