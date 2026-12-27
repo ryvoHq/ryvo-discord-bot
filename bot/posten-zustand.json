@@ -1213,27 +1213,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9467,
+ "laeufe": 9468,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9PZ1dt5QCNSWRPunQQXCX3EpuXnJR6BAzL6EcSkkiZAK",
-    "spaet": true,
-    "t": 1798385628.890305
-   },
-   {
-    "dauer": 63.92599296569824,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "B4pbkQGzkwGN8Ynudq4Z52pogQ7SDKbtVdLfnrw6pump",
-    "name": "Hogwarts Coin",
-    "sol": 85.03500847899997,
-    "spaet": false,
-    "symbol": "HOGWARTS",
-    "t": 1798385704.6356792
-   },
    {
     "mint": "ESFmQdBdkjnpeHFTMGC4DHFuLLsKMhEozBjAekj1pump",
     "spaet": true,
@@ -1439,6 +1423,32 @@
     "mint": "HQUDbM3DRPUnRg5NXNMRb9ULZ2NfVoXhjKuP6DoBpump",
     "spaet": true,
     "t": 1798388957.2688816
+   },
+   {
+    "mint": "8QL9nuFGmNTjhpW6ywFMZfQRSxsQYZC6RGe4qamypump",
+    "spaet": true,
+    "t": 1798389153.0767994
+   },
+   {
+    "mint": "7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump",
+    "spaet": true,
+    "t": 1798389168.557298
+   },
+   {
+    "mint": "AC2hN1ddrmUDBTK6qmzGm1EfYzE8VrERjM9e13PWpump",
+    "spaet": true,
+    "t": 1798389223.7915957
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8T4Ja9ksQes51io6y9xKVUwnVwBd7MFSHStuMtZgpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798389245.29124
    }
   ],
   "uebersicht": 1798388453.2967734
