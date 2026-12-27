@@ -1213,16 +1213,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9484,
+ "laeufe": 9485,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "ArLvFqZu99gMxixMWAotD8Tcd2DCWN94jhBegXmcpump",
-    "spaet": true,
-    "t": 1798390312.8143616
-   },
    {
     "mint": "6ePKr9Cv3shHtjdfmyTTcdNQrpEuasye5fXYBCxpump",
     "spaet": true,
@@ -1328,6 +1323,28 @@
     "spaet": false,
     "symbol": "Prime",
     "t": 1798393351.6233594
+   },
+   {
+    "dauer": 23.206642150878906,
+    "ersteller_verkauft": false,
+    "kaeufer": 151,
+    "mint": "JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump",
+    "name": "Perpimons",
+    "sol": 85.00535935899993,
+    "spaet": false,
+    "symbol": "PERPI",
+    "t": 1798393751.2172132
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Zj7wQAeezEBetD5LjmByDaw6ejHMcuLDVEh8wrQpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798393937.0603917
    }
   ],
   "uebersicht": 1798392098.9202003
