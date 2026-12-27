@@ -1218,43 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9559,
+ "laeufe": 9560,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "G5H7FJYkJXZ5wLxaMVmL1GycymcuwZqmd9tFAQhAzktH",
-    "spaet": true,
-    "t": 1798410806.5759306
-   },
-   {
-    "dauer": 59.95482540130615,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "2ggPaQJ3GzhmbqtioZHceG3JmLTPqL1aTVnM15xJUAvF",
-    "name": "Electric Robot",
-    "sol": 13.456621492999998,
-    "spaet": false,
-    "symbol": "ELECT",
-    "t": 1798410948.5889142
-   },
-   {
-    "dauer": 243.0606598854065,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "FY1DWS9ZUEAXacsWKY3d89ZePDA966a8vfE4Fi3ypump",
-    "name": "DICE",
-    "sol": 0.034004729000000185,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1798411018.0886283
-   },
-   {
-    "mint": "U7xK4mEyTd3FHMfe5NZGMqyGGCVAy33spCF1DYMpump",
-    "spaet": true,
-    "t": 1798411063.9834256
-   },
    {
     "mint": "CC3DJDdmcjbDcH2xrxapG6cnDpDvJBGLtSqjV5kApump",
     "spaet": true,
@@ -1438,6 +1406,17 @@
     "spaet": false,
     "symbol": "POTTER",
     "t": 1798414279.2758472
+   },
+   {
+    "dauer": 333.8338465690613,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "AfFVWwgu97y5jEaJ2NgMGfE6dk4ZGz4B7NU2e7Nbpump",
+    "name": "HANS",
+    "sol": -0.04267110999999994,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1798414404.8869696
    }
   ],
   "uebersicht": 1798411948.7404401
