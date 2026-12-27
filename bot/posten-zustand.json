@@ -1213,16 +1213,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9485,
+ "laeufe": 9486,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6ePKr9Cv3shHtjdfmyTTcdNQrpEuasye5fXYBCxpump",
-    "spaet": true,
-    "t": 1798390560.866005
-   },
    {
     "mint": "2ANvV5McfUB8ydE27kDTMPdiJ9wCFe8DnuHCBjUPpump",
     "spaet": true,
@@ -1345,6 +1340,28 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798393937.0603917
+   },
+   {
+    "dauer": 570.2249178886414,
+    "ersteller_verkauft": true,
+    "kaeufer": 82,
+    "mint": "HCUzSmJRMcmeEW61bpffEfGLDQFvE2SpeS5duf23pump",
+    "name": "SpaceX official",
+    "sol": 85.00535921299996,
+    "spaet": false,
+    "symbol": "SpaceX",
+    "t": 1798393960.395445
+   },
+   {
+    "dauer": 468.42915511131287,
+    "ersteller_verkauft": true,
+    "kaeufer": 79,
+    "mint": "5ya9u2kfxNFpkWvds78CX3GDfU56o9WBndUJEM992B7Q",
+    "name": "TikTok | Official Team",
+    "sol": 85.005359183,
+    "spaet": false,
+    "symbol": "TikTok US",
+    "t": 1798394032.6197066
    }
   ],
   "uebersicht": 1798392098.9202003
