@@ -1213,23 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9455,
+ "laeufe": 9456,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798383259.1983263
   ],
   "stunde": [
-   {
-    "mint": "6mFC1gk3GVo2Ht8eg8PHvtfB15CxJVmCbhDsyf5fpump",
-    "spaet": true,
-    "t": 1798382280.3665786
-   },
-   {
-    "mint": "AERx2ZFkNN37g4xGhZZhaKFfxVEcxvL1JtNxw23cpump",
-    "spaet": true,
-    "t": 1798382384.2328
-   },
    {
     "mint": "41qVS6BYzKU3gMNUJ8bUcKL6Cd9bWTgpjfGgfgngpump",
     "spaet": true,
@@ -1372,6 +1362,33 @@
     "spaet": false,
     "symbol": "HOGWARTS",
     "t": 1798385704.6356792
+   },
+   {
+    "mint": "ESFmQdBdkjnpeHFTMGC4DHFuLLsKMhEozBjAekj1pump",
+    "spaet": true,
+    "t": 1798385877.5773475
+   },
+   {
+    "dauer": 65.41080975532532,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "F7yEepDZyg8CPZ1sNK4kwByZ7DnADYJbrGPJQ3ovpump",
+    "name": "keith",
+    "sol": 8.529160877000002,
+    "spaet": false,
+    "symbol": "keith",
+    "t": 1798385958.3958235
+   },
+   {
+    "dauer": 269.67548632621765,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5WEZkZQNf4NTbzZynwh31WupvXRGmnRwon1bk2WvFHQ1",
+    "name": "Pixel Possum",
+    "sol": 0.22435929200000032,
+    "spaet": false,
+    "symbol": "POSSUM",
+    "t": 1798385966.7825034
    }
   ],
   "uebersicht": 1798384805.9782114
