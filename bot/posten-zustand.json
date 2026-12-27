@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9355,
+ "laeufe": 9356,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,11 +1219,6 @@
    1798357717.3032355
   ],
   "stunde": [
-   {
-    "mint": "CP4sNje5fbsWGfyZ8WiASbWc1t4DSeHuB4uM8dc6pump",
-    "spaet": true,
-    "t": 1798354306.504909
-   },
    {
     "mint": "C9rCqbH5YzBaxbswF4sYdBUSgVyFNPbb66JG7VDgpump",
     "spaet": true,
@@ -1315,9 +1310,20 @@
     "spaet": false,
     "symbol": "EcoGPT",
     "t": 1798357693.9797647
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RXnPV27qPAGi5AheCoJppmegeqXUxKv6L1NspnNpump",
+    "name": "TikTok | Official Team",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TikTok US",
+    "t": 1798357974.5111601
    }
   ],
-  "uebersicht": 1798354374.755836
+  "uebersicht": 1798358017.532674
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
