@@ -1218,22 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9563,
+ "laeufe": 9564,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 1151.63530087471,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "GVtEuccNTYymQjRFyPYEvp43bkumG6mv1aHRdu67pump",
-    "name": "Raccoon",
-    "sol": 0.35757998200000013,
-    "spaet": false,
-    "symbol": "RACCOIN",
-    "t": 1798412007.8787441
-   },
    {
     "dauer": 315.2804663181305,
     "ersteller_verkauft": true,
@@ -1402,6 +1391,16 @@
     "spaet": false,
     "symbol": "RACCOIN",
     "t": 1798415525.9420671
+   },
+   {
+    "mint": "6yzkWsWRgZgrNYoYStE6JQbwZrB8An7YSXeFPYaYpump",
+    "spaet": true,
+    "t": 1798415814.7986846
+   },
+   {
+    "mint": "5UME6LS92W6jFBB2vfL9eRgC4Uqr1UXstZB6CRQFpump",
+    "spaet": true,
+    "t": 1798415861.7653565
    }
   ],
   "uebersicht": 1798415592.2841244
