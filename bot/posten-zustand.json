@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9383,
+ "laeufe": 9384,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,22 +1219,6 @@
    1798364129.6079047
   ],
   "stunde": [
-   {
-    "mint": "76GBxM3B7xnYDJpHLSQDPFES3n8cZDFXKDixaEQqpump",
-    "spaet": true,
-    "t": 1798361885.498559
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "yyRhr5YcHpMcHo67fsjk9AcBEyM7dXbEuzDvaGUpump",
-    "name": "Global Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOF",
-    "t": 1798361968.2676532
-   },
    {
     "dauer": 92.6515851020813,
     "ersteller_verkauft": false,
@@ -1369,6 +1353,39 @@
     "mint": "3rks1zMsmuvcNrFkYZT7Ze8aess9JgaNGJLFqqQgpump",
     "spaet": true,
     "t": 1798365077.2902405
+   },
+   {
+    "dauer": 125.19417810440063,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "C3wsJ5TKN5A4wbLNJASndLkpaVs6vqnBjYgdLZ8dpump",
+    "name": "JUMP COIN",
+    "sol": 1.059488975,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1798365481.7341127
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EY5bA8yvUgM8qzFXri5MS3hfBaFRksXXJDamqXcBpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798365518.8529792
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4bdXkkcdevDDYTfZT16c6SiinHHcL8pZcfcPGCEtpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798365599.4910688
    }
   ],
   "uebersicht": 1798361682.5897584
