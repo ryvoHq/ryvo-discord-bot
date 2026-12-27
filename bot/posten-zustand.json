@@ -1218,16 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9554,
+ "laeufe": 9555,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8XEwD3hK9YdJNTW3BAe4xBtH6aBGQLasoUd1imNLpump",
-    "spaet": true,
-    "t": 1798409777.3739464
-   },
    {
     "dauer": 141.44696927070618,
     "ersteller_verkauft": true,
@@ -1356,6 +1351,28 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798412729.5701463
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump",
+    "name": "Clark",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLARK",
+    "t": 1798413440.2075572
+   },
+   {
+    "dauer": 353.45590901374817,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "AjkjYBr19YqH3iPRASS4Ly7AZyaEVhPhcvY8C7k8pump",
+    "name": "LONG CAT",
+    "sol": 0.25479516600000074,
+    "spaet": false,
+    "symbol": "LONG CAT",
+    "t": 1798413448.3465712
    }
   ],
   "uebersicht": 1798411948.7404401
