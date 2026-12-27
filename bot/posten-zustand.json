@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9342,
+ "laeufe": 9343,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,17 +1218,6 @@
    1798351905.515782
   ],
   "stunde": [
-   {
-    "dauer": 102.97552061080933,
-    "ersteller_verkauft": false,
-    "kaeufer": 94,
-    "mint": "GhVGUCN2pM3D11UQNHRka2bJq9zGzRN2ZzQM3E2xpump",
-    "name": "HELP SOMEBODY",
-    "sol": 85.10535921699999,
-    "spaet": false,
-    "symbol": "HELP",
-    "t": 1798350596.358059
-   },
    {
     "dauer": 665.794506072998,
     "ersteller_verkauft": false,
@@ -1314,9 +1303,19 @@
     "mint": "3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump",
     "spaet": true,
     "t": 1798354044.3130562
+   },
+   {
+    "mint": "CYK7QgFdq5rjpmPrJGeJbqupEVwH6H7SaLGZ3tZCEZue",
+    "spaet": true,
+    "t": 1798354077.421281
+   },
+   {
+    "mint": "CP4sNje5fbsWGfyZ8WiASbWc1t4DSeHuB4uM8dc6pump",
+    "spaet": true,
+    "t": 1798354306.504909
    }
   ],
-  "uebersicht": 1798350704.9686904
+  "uebersicht": 1798354374.755836
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
