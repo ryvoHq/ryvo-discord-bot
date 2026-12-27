@@ -1209,7 +1209,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9273,
+ "laeufe": 9274,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,11 +1219,6 @@
    1798334777.7158923
   ],
   "stunde": [
-   {
-    "mint": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES",
-    "spaet": true,
-    "t": 1798331381.662185
-   },
    {
     "dauer": 141.16143202781677,
     "ersteller_verkauft": false,
@@ -1405,9 +1400,25 @@
     "spaet": false,
     "symbol": "/acc",
     "t": 1798334663.624968
+   },
+   {
+    "mint": "DY8k9yaR5bbW9RKArynBocMkRC8eHQScFd4Ru4o9pump",
+    "spaet": true,
+    "t": 1798334922.7141566
+   },
+   {
+    "dauer": 85.42762851715088,
+    "ersteller_verkauft": false,
+    "kaeufer": 312,
+    "mint": "96AksufhAFPZci4vSv5ibmpwo1qYwvKVDj9myq1Lpump",
+    "name": "Donutcoin",
+    "sol": 79.77674377099997,
+    "spaet": false,
+    "symbol": "DONUT",
+    "t": 1798334981.9281354
    }
   ],
-  "uebersicht": 1798330782.9400764
+  "uebersicht": 1798335077.7978835
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
