@@ -1213,16 +1213,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9483,
+ "laeufe": 9484,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
-    "spaet": true,
-    "t": 1798389850.365813
-   },
    {
     "mint": "ArLvFqZu99gMxixMWAotD8Tcd2DCWN94jhBegXmcpump",
     "spaet": true,
@@ -1322,6 +1317,17 @@
     "mint": "AzUHcAJbPdwjHKFX4bgcTJQHEKZTgsDYYNscKJjbR4BG",
     "spaet": true,
     "t": 1798393335.0929348
+   },
+   {
+    "dauer": 2.379913091659546,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5nUQjBk7KSmkEPJmVPrwD4ubJWsoEDEu75ndNYUzrNWz",
+    "name": "Prime",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Prime",
+    "t": 1798393351.6233594
    }
   ],
   "uebersicht": 1798392098.9202003
