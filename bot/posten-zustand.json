@@ -1213,24 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9453,
+ "laeufe": 9454,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798383259.1983263
   ],
   "stunde": [
-   {
-    "dauer": 190.00902462005615,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "64mZY173puqmrZ9jSWSCuykuf9g75bE6jXUXY3Aupump",
-    "name": "d:\\tmp",
-    "sol": 0.640292126,
-    "spaet": false,
-    "symbol": "TMP",
-    "t": 1798381518.3446772
-   },
    {
     "dauer": 87.22515797615051,
     "ersteller_verkauft": true,
@@ -1361,6 +1350,44 @@
     "mint": "5zPJoMhdfrbq2wq4dPuWRWBbfT8HNjxXrswwEajspump",
     "spaet": true,
     "t": 1798384961.5664008
+   },
+   {
+    "dauer": 31.88464903831482,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "3oKcxirn6RmPHXGyH6QZfJVp9MDRXc77sbjsZRwHpump",
+    "name": "Hogwarts Coin",
+    "sol": 85.00535908299997,
+    "spaet": false,
+    "symbol": "HOGWARTS",
+    "t": 1798385117.6309686
+   },
+   {
+    "dauer": 480.39352440834045,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "AznqxsQyjGWCBbrcJx71z2DJp2ZCaQDKagrP13w4pump",
+    "name": "Harry Potter Coin",
+    "sol": 0.052349028999999936,
+    "spaet": false,
+    "symbol": "HARRY",
+    "t": 1798385128.0491548
+   },
+   {
+    "mint": "ohmF2gYhbTW8syhxMxiXNKzqoghMdjTB477YAGoAYme",
+    "spaet": true,
+    "t": 1798385156.1553001
+   },
+   {
+    "dauer": 315.54945135116577,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "ARHvvXUv4TmmwLT8oVrSnJEyKXJyABQ9bzvPLPiqpump",
+    "name": "Jesus Fucking Christ",
+    "sol": 0.0661898419999999,
+    "spaet": false,
+    "symbol": "JFC",
+    "t": 1798385272.3991828
    }
   ],
   "uebersicht": 1798384805.9782114
