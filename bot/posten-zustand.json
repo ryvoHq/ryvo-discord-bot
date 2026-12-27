@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9291,
+ "laeufe": 9292,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1220,11 +1220,6 @@
    1798339939.8940895
   ],
   "stunde": [
-   {
-    "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
-    "spaet": true,
-    "t": 1798336538.1171322
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1436,6 +1431,43 @@
     "spaet": false,
     "symbol": "GOOPER",
     "t": 1798339921.9939
+   },
+   {
+    "mint": "3hR4pnT6jScLB3jhyGWL5eJytMWoG5bvGAvMyh8Ppump",
+    "spaet": true,
+    "t": 1798339957.7547784
+   },
+   {
+    "dauer": 249.8831090927124,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "FebM26HgqA5cvHYNVTVkrELDoCG9mhNQoKiTqzyTpump",
+    "name": "SPOON",
+    "sol": -0.3144349929999999,
+    "spaet": false,
+    "symbol": "SPOON",
+    "t": 1798340131.711555
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GNgQJxeVdY65RQAP71j6Jn4CCtG5KEYMNcJxdhUapump",
+    "name": "$1 can change your life",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$1",
+    "t": 1798340144.1028497
+   },
+   {
+    "mint": "CQ5hKP7dMXEnyAz1xojaTDZV473btsYzSJW27rkepump",
+    "spaet": true,
+    "t": 1798340192.0834801
+   },
+   {
+    "mint": "8TzYbTvCe587j3dxpcx8ZvMgaaLKMWY9q7AqV4S2pump",
+    "spaet": true,
+    "t": 1798340211.4390495
    }
   ],
   "uebersicht": 1798338739.6792536
