@@ -1213,7 +1213,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9497,
+ "laeufe": 9498,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1222,39 +1222,6 @@
    1798397302.7560804
   ],
   "stunde": [
-   {
-    "dauer": 23.206642150878906,
-    "ersteller_verkauft": false,
-    "kaeufer": 151,
-    "mint": "JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump",
-    "name": "Perpimons",
-    "sol": 85.00535935899993,
-    "spaet": false,
-    "symbol": "PERPI",
-    "t": 1798393751.2172132
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Zj7wQAeezEBetD5LjmByDaw6ejHMcuLDVEh8wrQpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798393937.0603917
-   },
-   {
-    "dauer": 570.2249178886414,
-    "ersteller_verkauft": true,
-    "kaeufer": 82,
-    "mint": "HCUzSmJRMcmeEW61bpffEfGLDQFvE2SpeS5duf23pump",
-    "name": "SpaceX official",
-    "sol": 85.00535921299996,
-    "spaet": false,
-    "symbol": "SpaceX",
-    "t": 1798393960.395445
-   },
    {
     "dauer": 468.42915511131287,
     "ersteller_verkauft": true,
@@ -1492,6 +1459,38 @@
     "mint": "7PrduWyh5bhr9KF4qZtHtCARRWwexdD7gDjYh9GYpump",
     "spaet": true,
     "t": 1798397272.8097107
+   },
+   {
+    "mint": "zPcZ1QckC75peEpWoTBvqbuhbAJkdK6P9uWTX6Lpump",
+    "spaet": true,
+    "t": 1798397337.5433033
+   },
+   {
+    "dauer": 268.181640625,
+    "ersteller_verkauft": false,
+    "kaeufer": 102,
+    "mint": "29GAxxrR4zXxmxxjcqEi65iSbWPavjf5nb85xKwgpump",
+    "name": "tacocat",
+    "sol": 84.610646608,
+    "spaet": false,
+    "symbol": "tacocat",
+    "t": 1798397368.8114913
+   },
+   {
+    "mint": "Zw4vbvAyLaAMhXAJcn2HM5P5G73fmMUT3Z3d5uYpump",
+    "spaet": true,
+    "t": 1798397400.7010288
+   },
+   {
+    "dauer": 60.551735401153564,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GxaGaxUA8FvsJzLke7j6UciaXaPijdSyqeNsAS5Ypump",
+    "name": "rovers",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ROVERS",
+    "t": 1798397553.0471218
    }
   ],
   "uebersicht": 1798396702.4871225
