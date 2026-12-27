@@ -1213,18 +1213,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9456,
+ "laeufe": 9457,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798383259.1983263
   ],
   "stunde": [
-   {
-    "mint": "41qVS6BYzKU3gMNUJ8bUcKL6Cd9bWTgpjfGgfgngpump",
-    "spaet": true,
-    "t": 1798382436.7202682
-   },
    {
     "mint": "F88KQYoeQKv7xJGcCywzrycErU9XuVTv3JU6qhNrpump",
     "spaet": true,
@@ -1389,6 +1384,17 @@
     "spaet": false,
     "symbol": "POSSUM",
     "t": 1798385966.7825034
+   },
+   {
+    "dauer": 164.69087624549866,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "DCA88uPjYoNjq55e6NLtsa5SoUrVq7wJE61sHXCepump",
+    "name": "Feral Specter",
+    "sol": -0.08809832899999999,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1798386032.6525986
    }
   ],
   "uebersicht": 1798384805.9782114
