@@ -1211,24 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9371,
+ "laeufe": 9372,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798361382.222118
   ],
   "stunde": [
-   {
-    "dauer": 66.31394743919373,
-    "ersteller_verkauft": false,
-    "kaeufer": 91,
-    "mint": "6fC9oFjNmFt6uhkrZhanv34XV1b88Vjm17EuJECppump",
-    "name": "tapp",
-    "sol": 85.30165552800007,
-    "spaet": false,
-    "symbol": "TAPP",
-    "t": 1798358453.6477318
-   },
    {
     "dauer": 344.20129203796387,
     "ersteller_verkauft": true,
@@ -1351,6 +1340,17 @@
     "spaet": false,
     "symbol": "GOF",
     "t": 1798361968.2676532
+   },
+   {
+    "dauer": 92.6515851020813,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "71Qfi4JZfgj5Tt4f8DMkwcymYem1SeESdeV3S1Hmpump",
+    "name": "Chaotic Rocket",
+    "sol": 6.013304766999999,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1798362245.952966
    }
   ],
   "uebersicht": 1798361682.5897584
@@ -1410,8 +1410,8 @@
    "zeit": 1798358616.3113894
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798336800000,
-   "zeit": 1798340584.089186
+   "t": 1798358400000,
+   "zeit": 1798362329.0871472
   }
  },
  "status_nachricht": "1575110333385801839",
