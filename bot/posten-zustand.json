@@ -1209,24 +1209,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9268,
+ "laeufe": 9269,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798332930.1043704
+   1798332930.1043704,
+   1798333830.292222
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CE49mS9Q6jXaY77Q3dvgaWY9c73ScLUfU3WubXoTpump",
-    "name": "Trump $250",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "$250",
-    "t": 1798330127.8524144
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1384,6 +1374,55 @@
     "mint": "8kBWtJdmEvJQ1q8MJiAcojWxJ5DgP6bGue2bHjKMpump",
     "spaet": true,
     "t": 1798332991.3292658
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HfW8XReps1A6PDBquK7Eanezdz9yhtoxZUSdvs7wpump",
+    "name": "Cat Cursor",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CatCursor",
+    "t": 1798333609.8611803
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump",
+    "name": "Trump $250",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$250",
+    "t": 1798333611.2048736
+   },
+   {
+    "dauer": 153.58132243156433,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "WyCbnYgyx39P8HgVSekKmRjawpV4dJ8PUDhHfVmpump",
+    "name": "Go Cash Supporters",
+    "sol": 2.2134295370000006,
+    "spaet": false,
+    "symbol": "GOCASHSUP",
+    "t": 1798333722.029454
+   },
+   {
+    "dauer": 1365.2255039215088,
+    "ersteller_verkauft": false,
+    "kaeufer": 410,
+    "mint": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
+    "name": "QPump",
+    "sol": 77.31523525499995,
+    "spaet": false,
+    "symbol": "QPUMP",
+    "t": 1798333770.894699
+   },
+   {
+    "mint": "DvpvURwVfTo84tuv5tJGWa9iSN7WwwbP2x5ya49qpump",
+    "spaet": true,
+    "t": 1798333802.2903733
    }
   ],
   "uebersicht": 1798330782.9400764
