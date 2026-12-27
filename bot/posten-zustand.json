@@ -1214,22 +1214,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9518,
+ "laeufe": 9519,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798403393.1880372
+  ],
   "stunde": [
-   {
-    "dauer": 521.7408814430237,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "7wpwk8CpL5Ujviq5oeLM9jB3etVJnemNTrMEMDuVpump",
-    "name": "I am Hayley's Beautiful smile",
-    "sol": 0.09754744100000003,
-    "spaet": false,
-    "symbol": "hayley",
-    "t": 1798399744.3568125
-   },
    {
     "mint": "6LwwVzyW2wByq6c4DMjYMG1tn9AmK1AH8bu5xa4Dpump",
     "spaet": true,
@@ -1509,6 +1500,38 @@
     "spaet": false,
     "symbol": "NUKE",
     "t": 1798403027.149482
+   },
+   {
+    "dauer": 61.674397468566895,
+    "ersteller_verkauft": false,
+    "kaeufer": 237,
+    "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r",
+    "name": "Nuke Cuba From Orbit",
+    "sol": 53.57342615300003,
+    "spaet": false,
+    "symbol": "NUKE",
+    "t": 1798403148.3273013
+   },
+   {
+    "mint": "EfgHCLg7StA7h9eDcfYfCj3SjfHtVGyq6dMZzejdCGeR",
+    "spaet": true,
+    "t": 1798403203.6821678
+   },
+   {
+    "mint": "9ouQZEDCrbsyMqiGqodzQVNEjvsRQ51d6MoWy73apump",
+    "spaet": true,
+    "t": 1798403246.436167
+   },
+   {
+    "dauer": 359.31662225723267,
+    "ersteller_verkauft": false,
+    "kaeufer": 291,
+    "mint": "4RmCuRXz49fpeLhNhmMrhzMg3fMKw4fyJarzdnKppump",
+    "name": "ORBITCOIN",
+    "sol": 48.85295743999999,
+    "spaet": false,
+    "symbol": "ORBITCOIN",
+    "t": 1798403325.3589242
    }
   ],
   "uebersicht": 1798400347.9713116
