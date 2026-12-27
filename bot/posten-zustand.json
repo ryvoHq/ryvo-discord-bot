@@ -1211,46 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9395,
+ "laeufe": 9396,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798366274.832227
   ],
   "stunde": [
-   {
-    "dauer": 125.19417810440063,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "C3wsJ5TKN5A4wbLNJASndLkpaVs6vqnBjYgdLZ8dpump",
-    "name": "JUMP COIN",
-    "sol": 1.059488975,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1798365481.7341127
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EY5bA8yvUgM8qzFXri5MS3hfBaFRksXXJDamqXcBpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798365518.8529792
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4bdXkkcdevDDYTfZT16c6SiinHHcL8pZcfcPGCEtpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798365599.4910688
-   },
    {
     "dauer": 435.5427782535553,
     "ersteller_verkauft": false,
@@ -1303,6 +1270,22 @@
     "mint": "4tEE3KigLWy9ibehCAtXT6VyNTfcezc2wwBQ9c8ZRwNs",
     "spaet": true,
     "t": 1798368630.8697395
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Eh3TNug6hvcy4Pih8ND57uDjMxmtjNwi5JysAwagpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798368949.3096874
+   },
+   {
+    "mint": "5ykyahv26wFp8y4f7xWvXUaK1wX97cLVEFyJuoWJpump",
+    "spaet": true,
+    "t": 1798369206.2237623
    }
   ],
   "uebersicht": 1798365974.6316633
