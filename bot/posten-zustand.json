@@ -1210,24 +1210,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9322,
+ "laeufe": 9323,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798347645.8112273
+   1798347645.8112273,
+   1798348845.8296306
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump",
-    "name": "Bunker PQC",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "BUNKER",
-    "t": 1798345095.5264328
-   },
    {
     "mint": "3ezrSzpWUV4V9xWKZb1qthv5amxGro3f4g2vu8FwN5kC",
     "spaet": true,
@@ -1286,6 +1276,22 @@
     "spaet": false,
     "symbol": "SCOUTRA",
     "t": 1798347639.1777413
+   },
+   {
+    "mint": "9t61DsMFK6ncmqA9HhvWkEMSCHs93QEyUPkG1vQcpump",
+    "spaet": true,
+    "t": 1798348618.090956
+   },
+   {
+    "dauer": 496.1427731513977,
+    "ersteller_verkauft": true,
+    "kaeufer": 350,
+    "mint": "H1LkCLAJNeqfoaHcxu4ghYxgQkbGbdLQHBuCnNv42YDk",
+    "name": "PERCOLATOR",
+    "sol": 87.83885546499997,
+    "spaet": false,
+    "symbol": "PERCOLATOR",
+    "t": 1798348706.9450173
    }
   ],
   "uebersicht": 1798346057.0486298
