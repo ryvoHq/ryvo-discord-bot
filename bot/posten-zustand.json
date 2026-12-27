@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9429,
+ "laeufe": 9430,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,11 +1219,6 @@
    1798377142.4466956
   ],
   "stunde": [
-   {
-    "mint": "BkvHLpZzpdDP1CRfTzkhRdW2dNgicPi4dsdQVpGzpump",
-    "spaet": true,
-    "t": 1798374841.2418547
-   },
    {
     "dauer": 27.08447766304016,
     "ersteller_verkauft": false,
@@ -1421,6 +1416,17 @@
     "spaet": false,
     "symbol": "Gemini",
     "t": 1798377924.4995117
+   },
+   {
+    "dauer": 264.32748556137085,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "A9u3qbgAjGCHpPEUgQi7k9BVwsqPVf3NoXfAHQoFQpge",
+    "name": "Cosmic Hippo",
+    "sol": 0.09027755300000018,
+    "spaet": false,
+    "symbol": "HIPPO",
+    "t": 1798378677.7485702
    }
   ],
   "uebersicht": 1798377142.4466956
