@@ -1210,25 +1210,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9285,
+ "laeufe": 9286,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798334777.7158923,
    1798337839.7218359
   ],
   "stunde": [
-   {
-    "dauer": 242.67945218086243,
-    "ersteller_verkauft": true,
-    "kaeufer": 253,
-    "mint": "6A7xx2R9bbBH6zzFxPJ3AzMoQtfsE22b5kwmmohGpump",
-    "name": "Accelerationism",
-    "sol": 65.94735361799991,
-    "spaet": false,
-    "symbol": "/acc",
-    "t": 1798334663.624968
-   },
    {
     "mint": "DY8k9yaR5bbW9RKArynBocMkRC8eHQScFd4Ru4o9pump",
     "spaet": true,
@@ -1356,6 +1344,39 @@
     "spaet": false,
     "symbol": "SHARK",
     "t": 1798337991.2863703
+   },
+   {
+    "dauer": 126.42728352546692,
+    "ersteller_verkauft": true,
+    "kaeufer": 63,
+    "mint": "13EhYKxFJf1YQZgtDz2iwQEFaa2rmjzY37mahTbpump",
+    "name": "CNN Cat",
+    "sol": 84.995705054,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1798338185.5332284
+   },
+   {
+    "dauer": 306.19095373153687,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "EhfPXA6b1cvQBBWGHM6hjK7vjHLszf7UCBSsVrMzpump",
+    "name": "34percent",
+    "sol": 10.349468087999995,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1798338273.4251308
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "J8jGAe6ynv9B6oxdXqfxw2To83kWWWdXtghHDEEapump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798338327.0143182
    }
   ],
   "uebersicht": 1798335077.7978835
