@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9440,
+ "laeufe": 9441,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,17 +1221,6 @@
    1798381159.1668446
   ],
   "stunde": [
-   {
-    "dauer": 271.9353165626526,
-    "ersteller_verkauft": true,
-    "kaeufer": 70,
-    "mint": "D9nu9eTbYW1VbyQvYJP9N7BKYNfuTXcvZQnUGzwGtHh7",
-    "name": "Google | Official Team",
-    "sol": 85.88980091000006,
-    "spaet": false,
-    "symbol": "Gemini",
-    "t": 1798377924.4995117
-   },
    {
     "dauer": 264.32748556137085,
     "ersteller_verkauft": true,
@@ -1383,6 +1372,17 @@
     "mint": "5UCfWfP5QeYDDiqQWqmEWVvE6cvGVMCR41LCVYXWpump",
     "spaet": true,
     "t": 1798381280.2756727
+   },
+   {
+    "dauer": 190.00902462005615,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "64mZY173puqmrZ9jSWSCuykuf9g75bE6jXUXY3Aupump",
+    "name": "d:\\tmp",
+    "sol": 0.640292126,
+    "spaet": false,
+    "symbol": "TMP",
+    "t": 1798381518.3446772
    }
   ],
   "uebersicht": 1798381159.1668446
