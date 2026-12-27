@@ -1211,20 +1211,16 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9438,
+ "laeufe": 9439,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798379612.3841197,
    1798379612.3841197,
-   1798380558.813289
+   1798380558.813289,
+   1798381159.1668446
   ],
   "stunde": [
-   {
-    "mint": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
-    "spaet": true,
-    "t": 1798377279.0548148
-   },
    {
     "dauer": 90.00997877120972,
     "ersteller_verkauft": true,
@@ -1360,9 +1356,31 @@
     "spaet": false,
     "symbol": "GenZ",
     "t": 1798380741.870396
+   },
+   {
+    "dauer": 367.1787762641907,
+    "ersteller_verkauft": true,
+    "kaeufer": 505,
+    "mint": "J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD",
+    "name": "AI Accelerationism",
+    "sol": 82.32825474299976,
+    "spaet": false,
+    "symbol": "ai/acc",
+    "t": 1798381100.3184714
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7YzRoesyung5Y7c3jzuBBPGdZrHirZvX8TNWqcRJaEYn",
+    "name": "ZCAT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZCAT",
+    "t": 1798381113.298583
    }
   ],
-  "uebersicht": 1798377142.4466956
+  "uebersicht": 1798381159.1668446
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
