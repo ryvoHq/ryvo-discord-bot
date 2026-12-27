@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9430,
+ "laeufe": 9431,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1219,22 +1219,6 @@
    1798377142.4466956
   ],
   "stunde": [
-   {
-    "dauer": 27.08447766304016,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "Hyuiapdjewr47oKwvvcF1ebum1bXKrvZTHwJHC9Zpump",
-    "name": "Hogwarts Coin",
-    "sol": 85.00535908299999,
-    "spaet": false,
-    "symbol": "HOGWARTS",
-    "t": 1798375214.5226092
-   },
-   {
-    "mint": "A5dkFi7Ytjd6PTo66TpmK6kSA93FA2pV8NBQNG3Hpump",
-    "spaet": true,
-    "t": 1798375411.5600991
-   },
    {
     "mint": "HAJNmmrZJ1BDZprAjqji89LB1HnW2PpBVnAyzN3upump",
     "spaet": true,
@@ -1427,6 +1411,33 @@
     "spaet": false,
     "symbol": "HIPPO",
     "t": 1798378677.7485702
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AW955Nx5uWK9dnjXFAshcY4MwTZ8awxGnaEKCQj5pump",
+    "name": "UNITED GOLD RESERVE",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798378951.111693
+   },
+   {
+    "dauer": 163.58458495140076,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "79TEvEubZB2sWwsxgoSgEsYVM9uiep9vAELskPzdpump",
+    "name": "PEPEXAI",
+    "sol": 0.2531161849999998,
+    "spaet": false,
+    "symbol": "PEPEXAI",
+    "t": 1798378971.5380282
+   },
+   {
+    "mint": "FRyWnX6mnjhLktRdbrsqfDVohQ6NhwC3iz8xm2hrpump",
+    "spaet": true,
+    "t": 1798379004.5782819
    }
   ],
   "uebersicht": 1798377142.4466956
