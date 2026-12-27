@@ -1210,12 +1210,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9289,
+ "laeufe": 9290,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798337839.7218359,
-   1798338739.6792536
+   1798338739.6792536,
+   1798339639.9982078
   ],
   "stunde": [
    {
@@ -1378,6 +1379,39 @@
     "mint": "94ngX9LqbPRn5Egf1AA2sHp4FHGv1Mjkxd5pT6FPpump",
     "spaet": true,
     "t": 1798339032.4298744
+   },
+   {
+    "dauer": 134.83364295959473,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "DupG4vVbKbJpsSu3wHAFgLFnWLH2TgcuWJAEsigupump",
+    "name": "Eat Children",
+    "sol": 85.00535913599998,
+    "spaet": false,
+    "symbol": "sapijiju",
+    "t": 1798339420.3949323
+   },
+   {
+    "dauer": 1011.5352957248688,
+    "ersteller_verkauft": false,
+    "kaeufer": 754,
+    "mint": "3pQFYUdJuogGBJTER4R34i619WE1XVPcZaBpikV7pump",
+    "name": "Fren",
+    "sol": 85.6111649709998,
+    "spaet": false,
+    "symbol": "FREN",
+    "t": 1798339461.2982657
+   },
+   {
+    "dauer": 279.5304665565491,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "L1mef4M8arTwya3pbuZWvRP7Sz2E1RQQXBJZX3Fpump",
+    "name": "cat cow",
+    "sol": 0.1840811220000001,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1798339617.0077827
    }
   ],
   "uebersicht": 1798338739.6792536
