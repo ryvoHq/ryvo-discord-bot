@@ -1213,7 +1213,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9495,
+ "laeufe": 9496,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1221,33 +1221,6 @@
    1798395150.1767933
   ],
   "stunde": [
-   {
-    "dauer": 2.1778292655944824,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3cRWkVzNd1Vnpoky4HxkeuqCmtFrfiaTsPYVa1xbyGDM",
-    "name": "vvv",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "vvv",
-    "t": 1798393320.1378653
-   },
-   {
-    "mint": "AzUHcAJbPdwjHKFX4bgcTJQHEKZTgsDYYNscKJjbR4BG",
-    "spaet": true,
-    "t": 1798393335.0929348
-   },
-   {
-    "dauer": 2.379913091659546,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5nUQjBk7KSmkEPJmVPrwD4ubJWsoEDEu75ndNYUzrNWz",
-    "name": "Prime",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Prime",
-    "t": 1798393351.6233594
-   },
    {
     "dauer": 23.206642150878906,
     "ersteller_verkauft": false,
@@ -1442,6 +1415,44 @@
     "mint": "uBxc5pcdTwTZS2EEaSytj6N6Jd7hDGGcEVPQASwpump",
     "spaet": true,
     "t": 1798396510.4762065
+   },
+   {
+    "dauer": 147.30573987960815,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "CryQPdShEcoLAf92hGWLKWgQuQUHcWGB8WeVCacH4HA1",
+    "name": "Invation Geeked",
+    "sol": -0.48682382100000055,
+    "spaet": false,
+    "symbol": "INVTNG",
+    "t": 1798396716.0347981
+   },
+   {
+    "dauer": 572.6441326141357,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "H9Z15L2pVyV84i46Tx4QYkC57JrZ9iLfekNZWMJkuxj1",
+    "name": "GLIMX",
+    "sol": 0.41267297099999967,
+    "spaet": false,
+    "symbol": "GLIMX",
+    "t": 1798396806.1963346
+   },
+   {
+    "dauer": 684.8781633377075,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "38jLK2w9Kaj1D7qKDZGjxT6i3oDMAciPzogDDtampump",
+    "name": "LarrytheLadder",
+    "sol": -4.871584975000003,
+    "spaet": false,
+    "symbol": "$LARRY",
+    "t": 1798396832.3879304
+   },
+   {
+    "mint": "92JsjM1goNjHvjbZGc38in5DcCo4pPs1vxW1RMu2pump",
+    "spaet": true,
+    "t": 1798396984.9239323
    }
   ],
   "uebersicht": 1798396702.4871225
