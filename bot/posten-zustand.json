@@ -6,6 +6,7 @@
  "ebenen_trad": "2026-12-26",
  "ezb_tag": "2026-12-24",
  "gesehen": [
+  "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
   "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
   "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
   "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
@@ -1210,23 +1211,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9354,
+ "laeufe": 9355,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798355574.919488
+   1798355574.919488,
+   1798357717.3032355
   ],
   "stunde": [
-   {
-    "mint": "3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump",
-    "spaet": true,
-    "t": 1798354044.3130562
-   },
-   {
-    "mint": "CYK7QgFdq5rjpmPrJGeJbqupEVwH6H7SaLGZ3tZCEZue",
-    "spaet": true,
-    "t": 1798354077.421281
-   },
    {
     "mint": "CP4sNje5fbsWGfyZ8WiASbWc1t4DSeHuB4uM8dc6pump",
     "spaet": true,
@@ -1301,6 +1293,28 @@
     "spaet": false,
     "symbol": "TOAD",
     "t": 1798357363.5942764
+   },
+   {
+    "dauer": 621.361328125,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "BDpDQtTnnrNJifKsDcsgkjZ8KtwemFBDRHXERgqYpump",
+    "name": "mayhem bull",
+    "sol": 0.09033555700000005,
+    "spaet": false,
+    "symbol": "bull",
+    "t": 1798357429.5025892
+   },
+   {
+    "dauer": 1193.1152534484863,
+    "ersteller_verkauft": true,
+    "kaeufer": 755,
+    "mint": "93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF",
+    "name": "EcoGPT",
+    "sol": 85.46665857900021,
+    "spaet": false,
+    "symbol": "EcoGPT",
+    "t": 1798357693.9797647
    }
   ],
   "uebersicht": 1798354374.755836
