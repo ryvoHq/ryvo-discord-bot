@@ -1209,37 +1209,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9257,
+ "laeufe": 9258,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798327137.0159006,
    1798328037.7058618,
    1798329583.0475335
   ],
   "stunde": [
-   {
-    "dauer": 194.7090940475464,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "4wMi5kqh2yQXcjfZFQpU4DY8HeA5sGkykdoxsxTipump",
-    "name": "100x",
-    "sol": 0.0007940449999999585,
-    "spaet": false,
-    "symbol": "100x",
-    "t": 1798326960.5570815
-   },
-   {
-    "dauer": 279.0194706916809,
-    "ersteller_verkauft": true,
-    "kaeufer": 356,
-    "mint": "4bGhUtU4J5raw6VhdWSBFjEyAub9sjQ1mmukTuDPpump",
-    "name": "Buy And Hold",
-    "sol": 74.19234945099997,
-    "spaet": false,
-    "symbol": "Buy",
-    "t": 1798327023.8908162
-   },
    {
     "dauer": 816.0003895759583,
     "ersteller_verkauft": false,
@@ -1385,9 +1362,30 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798330412.0421681
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cc8t7Kw9LeniKaGaPzKuK9LegQWvGMn6W45MGEuDpump",
+    "name": "Trump $250",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "$250",
+    "t": 1798330568.0664465
+   },
+   {
+    "mint": "5fRazh8Z1k8v2EV3VmBDQkC3dfgnn2yiGe9axTPzpump",
+    "spaet": true,
+    "t": 1798330725.5252385
+   },
+   {
+    "mint": "Chvvfpr3Q6ZZLbZ9WzkgWhvDzTxj1mX5e8tgdnL3pump",
+    "spaet": true,
+    "t": 1798330763.205877
    }
   ],
-  "uebersicht": 1798327137.0159006
+  "uebersicht": 1798330782.9400764
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
