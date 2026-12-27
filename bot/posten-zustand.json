@@ -1214,22 +1214,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9549,
+ "laeufe": 9550,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 68.52371406555176,
-    "ersteller_verkauft": true,
-    "kaeufer": 112,
-    "mint": "7g1n9kzs7vaGf5U6jKZxwZsEqdiZLb9DJF8K9zjopump",
-    "name": "Clark",
-    "sol": 56.631469290000005,
-    "spaet": false,
-    "symbol": "CLARK",
-    "t": 1798408279.0661356
-   },
    {
     "dauer": 207.60393929481506,
     "ersteller_verkauft": true,
@@ -1394,9 +1383,20 @@
     "mint": "CyHxnhYxwm1r6yFGNjmPpQVNjsqVeiM2cWQh5v47pump",
     "spaet": true,
     "t": 1798411534.2207234
+   },
+   {
+    "dauer": 766.106005191803,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "6J8Q6RcCJPRMKqAuoACejBJbG7oPUd2iGk8MB1Ttpump",
+    "name": "CHONK",
+    "sol": 0.12650210200000003,
+    "spaet": false,
+    "symbol": "CHONK",
+    "t": 1798411710.0291607
    }
   ],
-  "uebersicht": 1798407638.1778107
+  "uebersicht": 1798411948.7404401
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
