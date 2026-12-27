@@ -1211,35 +1211,13 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9397,
+ "laeufe": 9398,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798366274.832227
   ],
   "stunde": [
-   {
-    "dauer": 435.5427782535553,
-    "ersteller_verkauft": false,
-    "kaeufer": 609,
-    "mint": "t1JyXRHHbHKikQBfgNeexa5fbXErPenhurnkXGjYdog",
-    "name": "Unique Dog Identity",
-    "sol": 83.36924667099929,
-    "spaet": false,
-    "symbol": "UDI",
-    "t": 1798366013.8432565
-   },
-   {
-    "dauer": 123.9891619682312,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "AdAVqB1kd9rmq192junpbV3DNzYDitbH5xvyL5iepump",
-    "name": "2027 Pump",
-    "sol": 1.0303319729999998,
-    "spaet": false,
-    "symbol": "2027PUMP",
-    "t": 1798366073.904119
-   },
    {
     "mint": "7wMZFwP3jxRaMGQ4pc6izhH7jZWcJqRjrR5Lw7mopump",
     "spaet": true,
@@ -1286,9 +1264,20 @@
     "mint": "5ykyahv26wFp8y4f7xWvXUaK1wX97cLVEFyJuoWJpump",
     "spaet": true,
     "t": 1798369206.2237623
+   },
+   {
+    "dauer": 104.00171542167664,
+    "ersteller_verkauft": true,
+    "kaeufer": 35,
+    "mint": "DmBA515je3HWyZajgswoTGLrdBJCxozJ1KPPUgG5jTuj",
+    "name": "WORTH",
+    "sol": 0.7947669770000003,
+    "spaet": false,
+    "symbol": "WORTH",
+    "t": 1798369583.7317276
    }
   ],
-  "uebersicht": 1798365974.6316633
+  "uebersicht": 1798369841.8572698
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
