@@ -1214,22 +1214,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9544,
+ "laeufe": 9545,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 78.75764203071594,
-    "ersteller_verkauft": true,
-    "kaeufer": 100,
-    "mint": "9xkNAM9Gi1GNVDKb2CFq7Uz6XkJKR1a329gQ6UWZpump",
-    "name": "Clark",
-    "sol": 86.03416847799998,
-    "spaet": false,
-    "symbol": "CLARK",
-    "t": 1798406868.7777045
-   },
    {
     "dauer": 221.16180634498596,
     "ersteller_verkauft": true,
@@ -1369,6 +1358,11 @@
     "spaet": false,
     "symbol": "CMC",
     "t": 1798410053.1782353
+   },
+   {
+    "mint": "AaeL1Bsz7CaapMSFQzY4eeYRGvuk1RWmUp5CECtHpump",
+    "spaet": true,
+    "t": 1798410662.1078367
    }
   ],
   "uebersicht": 1798407638.1778107
