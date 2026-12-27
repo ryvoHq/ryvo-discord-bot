@@ -1210,35 +1210,15 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9300,
+ "laeufe": 9301,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798339639.9982078,
-   1798339939.8940895
+   1798339939.8940895,
+   1798342685.2229335
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Hx98KoUpyBRdhSt4YMG2a2C7rtso6pVR6u8RNn4tpump",
-    "name": "United Gold Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798338787.4884605
-   },
-   {
-    "mint": "GcaJTUa5tkmD1MJtBvZHNz47KNCQs2LXb4kVhxkFpump",
-    "spaet": true,
-    "t": 1798339031.713049
-   },
-   {
-    "mint": "94ngX9LqbPRn5Egf1AA2sHp4FHGv1Mjkxd5pT6FPpump",
-    "spaet": true,
-    "t": 1798339032.4298744
-   },
    {
     "dauer": 134.83364295959473,
     "ersteller_verkauft": false,
@@ -1447,6 +1427,44 @@
     "spaet": false,
     "symbol": "PVY",
     "t": 1798342363.9981556
+   },
+   {
+    "dauer": 25.055139541625977,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "JCPSxhrC7dhVAuDpENDEnDLgZ4DvuHyvW2KFbSpZpump",
+    "name": "ROLLY",
+    "sol": 84.66403094599998,
+    "spaet": false,
+    "symbol": "ROLLY",
+    "t": 1798342406.72818
+   },
+   {
+    "dauer": 396.53576946258545,
+    "ersteller_verkauft": false,
+    "kaeufer": 486,
+    "mint": "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
+    "name": "Plug",
+    "sol": 84.82611163600009,
+    "spaet": false,
+    "symbol": "PLUG",
+    "t": 1798342492.792155
+   },
+   {
+    "mint": "4q1RCsLWWX19JGhFP3jBBCgZcNUrSxtVupb6Y9w4pump",
+    "spaet": true,
+    "t": 1798342628.4562228
+   },
+   {
+    "dauer": 3.344707727432251,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7it793qFY19uVwBsr6cbGsX4TAKSMLKh45fjUoyKpump",
+    "name": "Pvy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PVY",
+    "t": 1798342677.2064247
    }
   ],
   "uebersicht": 1798342385.0353012
