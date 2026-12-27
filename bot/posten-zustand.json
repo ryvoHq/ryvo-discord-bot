@@ -1210,7 +1210,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9312,
+ "laeufe": 9313,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1218,55 +1218,6 @@
    1798344857.04314
   ],
   "stunde": [
-   {
-    "mint": "89nAuKv4pMhJce78eZGYDy27Wa4LdVcC6e48gLmkpump",
-    "spaet": true,
-    "t": 1798342285.6554036
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "TBnddtzbhsRmAdiuahbcMHSiwrZ3ArBEQwqGYbipump",
-    "name": "Trump $250",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "$250",
-    "t": 1798342287.0923154
-   },
-   {
-    "dauer": 114.22462773323059,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "5U7vPEX2kRMH2HVwKWbBcmCMVaJ8TC822Miamd7Rpump",
-    "name": "MoonChacha",
-    "sol": 0.44763909300000027,
-    "spaet": false,
-    "symbol": "MCH",
-    "t": 1798342299.1391857
-   },
-   {
-    "dauer": 8.366569995880127,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "H3u61DtwyhWgmGzpUg1WHSatyEyyb5YyQvapB3zXpump",
-    "name": "Pvy",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PVY",
-    "t": 1798342363.9981556
-   },
-   {
-    "dauer": 25.055139541625977,
-    "ersteller_verkauft": false,
-    "kaeufer": 32,
-    "mint": "JCPSxhrC7dhVAuDpENDEnDLgZ4DvuHyvW2KFbSpZpump",
-    "name": "ROLLY",
-    "sol": 84.66403094599998,
-    "spaet": false,
-    "symbol": "ROLLY",
-    "t": 1798342406.72818
-   },
    {
     "dauer": 396.53576946258545,
     "ersteller_verkauft": false,
@@ -1389,9 +1340,25 @@
     "spaet": false,
     "symbol": "BUNKER",
     "t": 1798345095.5264328
+   },
+   {
+    "mint": "3ezrSzpWUV4V9xWKZb1qthv5amxGro3f4g2vu8FwN5kC",
+    "spaet": true,
+    "t": 1798345806.4082994
+   },
+   {
+    "dauer": 446.5834438800812,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "8qZwZUyePoBvMG9Mtnpaa18oEGyK3FdXKvKv3gT1pump",
+    "name": "$Claude Coin Project",
+    "sol": 0.31734039600000397,
+    "spaet": false,
+    "symbol": "$CLAUDE",
+    "t": 1798345919.416065
    }
   ],
-  "uebersicht": 1798342385.0353012
+  "uebersicht": 1798346057.0486298
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
