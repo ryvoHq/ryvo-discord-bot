@@ -1214,49 +1214,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9510,
+ "laeufe": 9511,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 268.181640625,
-    "ersteller_verkauft": false,
-    "kaeufer": 102,
-    "mint": "29GAxxrR4zXxmxxjcqEi65iSbWPavjf5nb85xKwgpump",
-    "name": "tacocat",
-    "sol": 84.610646608,
-    "spaet": false,
-    "symbol": "tacocat",
-    "t": 1798397368.8114913
-   },
-   {
-    "mint": "Zw4vbvAyLaAMhXAJcn2HM5P5G73fmMUT3Z3d5uYpump",
-    "spaet": true,
-    "t": 1798397400.7010288
-   },
-   {
-    "dauer": 60.551735401153564,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GxaGaxUA8FvsJzLke7j6UciaXaPijdSyqeNsAS5Ypump",
-    "name": "rovers",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROVERS",
-    "t": 1798397553.0471218
-   },
-   {
-    "dauer": 122.17401480674744,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5b4Y2FwfWSP8hSq8LrXynn3DEoFpmBh7inqsvioTpump",
-    "name": "rovers",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ROVERS",
-    "t": 1798397615.3234055
-   },
    {
     "dauer": 189.46856331825256,
     "ersteller_verkauft": false,
@@ -1442,6 +1404,17 @@
     "spaet": false,
     "symbol": "CLARK",
     "t": 1798400805.3275049
+   },
+   {
+    "dauer": 222.4905903339386,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "DFYmamwDAcEevpXCLyEo9LXAPNSUKKYR9sW23wtKpump",
+    "name": "BBC Whale: 5 Days to New Year's",
+    "sol": -0.5912212629999999,
+    "spaet": false,
+    "symbol": "NYE5\n",
+    "t": 1798400998.768195
    }
   ],
   "uebersicht": 1798400347.9713116
