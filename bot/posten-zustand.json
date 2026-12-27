@@ -1211,28 +1211,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9374,
+ "laeufe": 9375,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798361382.222118
+   1798361382.222118,
+   1798363230.1167936
   ],
   "stunde": [
-   {
-    "mint": "9utpkjx27BiPwbozaGzyWM8bfVc5Jp1C4TWFyp8rpump",
-    "spaet": true,
-    "t": 1798359330.62289
-   },
-   {
-    "mint": "3SYbgSoEEU5wEV1na12R7WuTPXFDDJEMbGNA5Qwz7FcH",
-    "spaet": true,
-    "t": 1798359459.362754
-   },
-   {
-    "mint": "EVwLrwr2aejChDNbQzudKtGo1rsUHWsvD6rbJVm8pump",
-    "spaet": true,
-    "t": 1798359528.0201857
-   },
    {
     "dauer": 487.64140462875366,
     "ersteller_verkauft": true,
@@ -1357,6 +1343,28 @@
     "spaet": false,
     "symbol": "MGOAT",
     "t": 1798362819.3561082
+   },
+   {
+    "dauer": 160.94888925552368,
+    "ersteller_verkauft": true,
+    "kaeufer": 57,
+    "mint": "GG9e4JhrrphXq9EDG8Lazii21p2MXZuvAq81dDbmCD2z",
+    "name": "Claude | Official",
+    "sol": 85.00535918700001,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798363111.3156457
+   },
+   {
+    "dauer": 948.5257039070129,
+    "ersteller_verkauft": false,
+    "kaeufer": 641,
+    "mint": "6VcZ26YwHr5DoZ7YvpfddPLnzPQDMzEGZ3TodiYK9B7j",
+    "name": "The Blind Runner",
+    "sol": 71.36336358299967,
+    "spaet": false,
+    "symbol": "Milo",
+    "t": 1798363180.89936
    }
   ],
   "uebersicht": 1798361682.5897584
