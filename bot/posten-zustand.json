@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-26",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-26",
- "ebenen_krypto": "2026-12-26",
+ "ebenen_krypto": "2026-12-27",
  "ebenen_trad": "2026-12-26",
  "ezb_tag": "2026-12-24",
  "gesehen": [
@@ -1210,36 +1210,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9331,
+ "laeufe": 9332,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798347645.8112273,
-   1798348845.8296306
+   1798348845.8296306,
+   1798351308.6616185
   ],
   "stunde": [
-   {
-    "dauer": 308.7843527793884,
-    "ersteller_verkauft": true,
-    "kaeufer": 575,
-    "mint": "GxEG1tsNAdvwJhoudhd4Fzeyf19HpnQ5nkcgHQshpump",
-    "name": "Whale ",
-    "sol": 64.65151485499989,
-    "spaet": false,
-    "symbol": "Whale",
-    "t": 1798347475.9355948
-   },
-   {
-    "dauer": 463.3828012943268,
-    "ersteller_verkauft": false,
-    "kaeufer": 75,
-    "mint": "DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump",
-    "name": "SCOUTRA",
-    "sol": 78.12082855999996,
-    "spaet": false,
-    "symbol": "SCOUTRA",
-    "t": 1798347639.1777413
-   },
    {
     "mint": "9t61DsMFK6ncmqA9HhvWkEMSCHs93QEyUPkG1vQcpump",
     "spaet": true,
@@ -1304,6 +1282,17 @@
     "spaet": false,
     "symbol": "HELP",
     "t": 1798350596.358059
+   },
+   {
+    "dauer": 665.794506072998,
+    "ersteller_verkauft": false,
+    "kaeufer": 755,
+    "mint": "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump",
+    "name": "Early",
+    "sol": 85.06366909499977,
+    "spaet": false,
+    "symbol": "EARLY",
+    "t": 1798351256.7150648
    }
   ],
   "uebersicht": 1798350704.9686904
