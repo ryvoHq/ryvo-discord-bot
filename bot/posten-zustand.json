@@ -1213,29 +1213,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9488,
+ "laeufe": 9489,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798394550.382539
+   1798394550.382539,
+   1798395150.1767933
   ],
   "stunde": [
-   {
-    "dauer": 1386.1483306884766,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "DijebEF5CYYZDLE14a2ivy4avXVHreGXd9VoZvffpump",
-    "name": "digital economy",
-    "sol": 0.7760797929999996,
-    "spaet": false,
-    "symbol": "economy",
-    "t": 1798391401.753282
-   },
-   {
-    "mint": "7baJPDKfzNu1SbuVNU26ijzqR7Rp9BwNmqoDvUH8pump",
-    "spaet": true,
-    "t": 1798391527.8005595
-   },
    {
     "dauer": 244.53790497779846,
     "ersteller_verkauft": false,
@@ -1386,6 +1371,55 @@
     "spaet": false,
     "symbol": "CELL",
     "t": 1798394525.1945853
+   },
+   {
+    "dauer": 171.46959829330444,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "EakSXAtWWRFTjLg7Z41667rz6d3wvDf46ecumBfspump",
+    "name": "Ron",
+    "sol": 0.07738731300000007,
+    "spaet": false,
+    "symbol": "DOGE",
+    "t": 1798394860.2251065
+   },
+   {
+    "dauer": 1462.606917142868,
+    "ersteller_verkauft": true,
+    "kaeufer": 548,
+    "mint": "DD3u7KWDFmX7agBSRgjnPUWxX7XxozU8bmA2DQWLpump",
+    "name": "pengi",
+    "sol": 84.87107220600004,
+    "spaet": false,
+    "symbol": "pengi",
+    "t": 1798394868.8632338
+   },
+   {
+    "mint": "Gfz92mrJiNSXS4pjAm5REZN5gH2QxioR8U3J8esUpump",
+    "spaet": true,
+    "t": 1798394997.4123166
+   },
+   {
+    "dauer": 70.32803273200989,
+    "ersteller_verkauft": true,
+    "kaeufer": 52,
+    "mint": "AHuqYZT8zaWhycwXgYq8kpr6i2WyzxrYqx2qxyKkJAbh",
+    "name": "Claude | Official",
+    "sol": 85.00535915600001,
+    "spaet": false,
+    "symbol": "Claude AI",
+    "t": 1798395054.8343108
+   },
+   {
+    "dauer": 197.22286081314087,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "6mdcUDRd6CHKiMwzveudfDoKBHwdMNzw67kvfvp4pump",
+    "name": "captain",
+    "sol": 0.23892654400000005,
+    "spaet": false,
+    "symbol": "captain",
+    "t": 1798395113.2339041
    }
   ],
   "uebersicht": 1798392098.9202003
