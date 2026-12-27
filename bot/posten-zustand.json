@@ -1211,29 +1211,14 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9423,
+ "laeufe": 9424,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798376542.3605258
+   1798376542.3605258,
+   1798377142.4466956
   ],
   "stunde": [
-   {
-    "mint": "CE5P32tqsTpTs7B5tdG2PFsdWy5EYeJaUVwXqCbFpump",
-    "spaet": true,
-    "t": 1798373261.5707426
-   },
-   {
-    "dauer": 1996.847187280655,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "Coz4j9KXo5KrpKRUoSn67sngTswJctqDHQP4QX2xpump",
-    "name": "BabyGirl 🕊️",
-    "sol": 0.45941424799999936,
-    "spaet": false,
-    "symbol": "$RIP",
-    "t": 1798373344.01488
-   },
    {
     "mint": "2AHbZCmKF86f5sbkZ7VeS7aWFHQALJQtzfY5Q1Ydpump",
     "spaet": true,
@@ -1403,9 +1388,20 @@
     "spaet": false,
     "symbol": "X",
     "t": 1798376667.4833028
+   },
+   {
+    "dauer": 501.3819570541382,
+    "ersteller_verkauft": true,
+    "kaeufer": 539,
+    "mint": "BAa2b8K1qKb5ub1w6kEAqZ1mmmLCqfZw7WuW5wxWYz5k",
+    "name": "Internet Retirement Account",
+    "sol": 74.30087307400004,
+    "spaet": false,
+    "symbol": "IRA",
+    "t": 1798376883.933127
    }
   ],
-  "uebersicht": 1798373493.5954773
+  "uebersicht": 1798377142.4466956
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
