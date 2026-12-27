@@ -1211,37 +1211,16 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9436,
+ "laeufe": 9437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798377142.4466956,
    1798379612.3841197,
-   1798379612.3841197
+   1798379612.3841197,
+   1798380558.813289
   ],
   "stunde": [
-   {
-    "dauer": 189.23987746238708,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "H23BYgnRyihCfA9XwaMi8xqoKUrP3PyJbbGZF9dspump",
-    "name": "X",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "X",
-    "t": 1798376667.4833028
-   },
-   {
-    "dauer": 501.3819570541382,
-    "ersteller_verkauft": true,
-    "kaeufer": 539,
-    "mint": "BAa2b8K1qKb5ub1w6kEAqZ1mmmLCqfZw7WuW5wxWYz5k",
-    "name": "Internet Retirement Account",
-    "sol": 74.30087307400004,
-    "spaet": false,
-    "symbol": "IRA",
-    "t": 1798376883.933127
-   },
    {
     "mint": "Amq95mbC9x8tSejk8nkjE4orKq13DkYM5JcA3dx58YkA",
     "spaet": true,
@@ -1365,6 +1344,17 @@
     "mint": "9Ly15r8pqdUBn9AskN77bXVb3f2qPpxNHZkgSheHpump",
     "spaet": true,
     "t": 1798380172.6809912
+   },
+   {
+    "dauer": 182.75231742858887,
+    "ersteller_verkauft": false,
+    "kaeufer": 256,
+    "mint": "5tKNXk89mZR1xFwkXrPzK1gUhGXJAEWFF9JYhmcGpump",
+    "name": "Spiral",
+    "sol": 79.44223358299998,
+    "spaet": false,
+    "symbol": "Spiral",
+    "t": 1798380458.7241602
    }
   ],
   "uebersicht": 1798377142.4466956
