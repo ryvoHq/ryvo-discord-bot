@@ -1218,32 +1218,11 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9560,
+ "laeufe": 9561,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "CC3DJDdmcjbDcH2xrxapG6cnDpDvJBGLtSqjV5kApump",
-    "spaet": true,
-    "t": 1798411210.0658243
-   },
-   {
-    "mint": "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
-    "spaet": true,
-    "t": 1798411224.5975723
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2Qt3vddhyPAU32dB55EEWQbxojsKTUk7K4Wyeuncpump",
-    "name": "Hako",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Hako",
-    "t": 1798411329.176067
-   },
    {
     "dauer": 75.78157353401184,
     "ersteller_verkauft": false,
@@ -1417,6 +1396,28 @@
     "spaet": false,
     "symbol": "HANS",
     "t": 1798414404.8869696
+   },
+   {
+    "dauer": 309.8001711368561,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "HodnxGkkYjJkNFDBD5rKnGhNdq7gS1ckiq9W8xm6dLDf",
+    "name": "Modem Stenks",
+    "sol": -1.053150369000001,
+    "spaet": false,
+    "symbol": "MO37",
+    "t": 1798414755.861586
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump",
+    "name": "Harry Potter",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "POTTER",
+    "t": 1798414898.6925125
    }
   ],
   "uebersicht": 1798411948.7404401
