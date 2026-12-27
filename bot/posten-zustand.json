@@ -1211,7 +1211,7 @@
  "lab_scan": "2026-12-27",
  "lab_tageslog": [],
  "lab_woche": "2026-W51",
- "laeufe": 9379,
+ "laeufe": 9380,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1220,17 +1220,6 @@
    1798364129.6079047
   ],
   "stunde": [
-   {
-    "dauer": 544.2913188934326,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "F8HncGeuXDZNTqT9PjHynYCx2PsCgRSTFkBVmaPrpump",
-    "name": "Jensen Gigabyte",
-    "sol": 0.10665507300000002,
-    "spaet": false,
-    "symbol": "GigJen",
-    "t": 1798360991.7018433
-   },
    {
     "dauer": 362.8632261753082,
     "ersteller_verkauft": false,
@@ -1387,6 +1376,33 @@
     "spaet": false,
     "symbol": "BATCH",
     "t": 1798364023.7321794
+   },
+   {
+    "dauer": 91.06337594985962,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "87jKPYbwpWmimP92USVvvUcUUiWLXNGnpTPEpD8kpump",
+    "name": "FreakHouse",
+    "sol": 0.3586220029999998,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1798364436.3604069
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump",
+    "name": "zQash",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "zQash",
+    "t": 1798364650.4135334
+   },
+   {
+    "mint": "DQaJJfH3HRc4oNUBTJxeMz2GzCLLGWhPVxX1JjiNpump",
+    "spaet": true,
+    "t": 1798364684.5849745
    }
   ],
   "uebersicht": 1798361682.5897584
