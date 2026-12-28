@@ -1220,22 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9642,
+ "laeufe": 9643,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 141.27565550804138,
-    "ersteller_verkauft": true,
-    "kaeufer": 78,
-    "mint": "75qDXsekF2N6m5j2vcNwMPZhjyusip1TZeSKQ4kthZwv",
-    "name": "Happy New Year",
-    "sol": 85.20415847399993,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798434497.5727546
-   },
    {
     "dauer": 16.072471618652344,
     "ersteller_verkauft": false,
@@ -1353,9 +1342,25 @@
     "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump",
     "spaet": true,
     "t": 1798437798.4367614
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "E7U9qrF7JkwPrPADwX3WuwhNRkaPycCRbvtpuG3Cpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798437934.246745
+   },
+   {
+    "mint": "BgvMULxYYXrK5V4F3R9SYcwSt2LcYsQKFfUC3c9opump",
+    "spaet": true,
+    "t": 1798438107.6740398
    }
   ],
-  "uebersicht": 1798434469.7224896
+  "uebersicht": 1798438132.322925
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
