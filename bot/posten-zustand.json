@@ -1224,29 +1224,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9764,
+ "laeufe": 9765,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798468812.6085465
+   1798468812.6085465,
+   1798472179.9130912
   ],
   "stunde": [
-   {
-    "mint": "H6hAcH6v72UnRtZeF9Fv4iU9robA7CxTckBzpT1wpump",
-    "spaet": true,
-    "t": 1798468373.850959
-   },
-   {
-    "dauer": 209.60120701789856,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "58FZVNTLtkNQ3PoS9M3Dsgjan3nFy1uiy5dTwCQapump",
-    "name": "MENACE",
-    "sol": 1.774110175,
-    "spaet": false,
-    "symbol": "MENACE",
-    "t": 1798468375.3499193
-   },
    {
     "dauer": 814.0678606033325,
     "ersteller_verkauft": false,
@@ -1366,6 +1351,33 @@
     "mint": "3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump",
     "spaet": true,
     "t": 1798471709.078643
+   },
+   {
+    "dauer": 24.38772702217102,
+    "ersteller_verkauft": false,
+    "kaeufer": 29,
+    "mint": "A8BtCfFrQmKZeh4ADGX3dPitn5jB7FEQ9snC4t59pump",
+    "name": "CigarCoin",
+    "sol": 85.00535909000001,
+    "spaet": false,
+    "symbol": "Cigar",
+    "t": 1798472064.9045465
+   },
+   {
+    "dauer": 1227.338327407837,
+    "ersteller_verkauft": false,
+    "kaeufer": 594,
+    "mint": "4H485KTnDe36gsCKkVHDrS23BQSvU76Ls1EAaS3Kpump",
+    "name": "BlackDesk",
+    "sol": 88.45421016399959,
+    "spaet": false,
+    "symbol": "BLACKDESK",
+    "t": 1798472103.1927495
+   },
+   {
+    "mint": "HS5Ycy1FiUYy3QhWKfpn31eQwXRc2Hua5bKZL4hYpump",
+    "spaet": true,
+    "t": 1798472163.4379253
    }
   ],
   "uebersicht": 1798468812.6085465
