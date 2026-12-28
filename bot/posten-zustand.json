@@ -1218,18 +1218,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9582,
+ "laeufe": 9583,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "mint": "8Zm2fvD3y7hB9jqJvzFoREJPEBXacpuxDhAuktZxpump",
-    "spaet": true,
-    "t": 1798417468.915102
-   },
    {
     "dauer": 151.36047410964966,
     "ersteller_verkauft": true,
@@ -1428,6 +1423,17 @@
     "spaet": false,
     "symbol": "POTTER",
     "t": 1798420759.8011613
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
+    "name": "RushMine",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "RUSHMINE",
+    "t": 1798420915.0892758
    }
   ],
   "uebersicht": 1798419262.5575457
