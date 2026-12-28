@@ -1220,7 +1220,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9603,
+ "laeufe": 9604,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1230,27 +1230,6 @@
    1798425972.3917472
   ],
   "stunde": [
-   {
-    "mint": "J3WLqg41T5BvWQwqRXNzawce72iRut2mX8T5d5F2pump",
-    "spaet": true,
-    "t": 1798423297.7098503
-   },
-   {
-    "mint": "9NxrSCxmPL4YhQ3t3hAnhtzvnJ8jA27WZEY3WrqWpump",
-    "spaet": true,
-    "t": 1798423315.5412767
-   },
-   {
-    "dauer": 129.03892731666565,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "BPiHX1sLZhQnLJVWPAnJnTzZX4uDrBSvRPU3jTnipump",
-    "name": "moonsquid",
-    "sol": 0.18944832999999953,
-    "spaet": false,
-    "symbol": "msn",
-    "t": 1798423428.2889428
-   },
    {
     "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
     "spaet": true,
@@ -1374,9 +1353,42 @@
     "spaet": false,
     "symbol": "TRADE WAR",
     "t": 1798426716.252199
+   },
+   {
+    "dauer": 373.79463815689087,
+    "ersteller_verkauft": true,
+    "kaeufer": 163,
+    "mint": "2qotHB2NhNV6cSDqDbEUfv9xQ3hTNjTQYWT7vigF9c3Z",
+    "name": "Google Cat",
+    "sol": 84.55230910300004,
+    "spaet": false,
+    "symbol": "GCAT",
+    "t": 1798426838.4496064
+   },
+   {
+    "dauer": 458.0968599319458,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "7NcVBoN7UFT3WjjD2egXtyNJf3RXQ9NBCqUhTCtkpump",
+    "name": "CardPokes",
+    "sol": 0.10407419000000001,
+    "spaet": false,
+    "symbol": "New planet",
+    "t": 1798427001.8711166
+   },
+   {
+    "dauer": 359.4049623012543,
+    "ersteller_verkauft": true,
+    "kaeufer": 184,
+    "mint": "Fs1MvGUzUhoxANmZXAUNqTrnr5bhu4CyZsyyr2Tepump",
+    "name": "eCash 2.0",
+    "sol": 86.89437963999958,
+    "spaet": false,
+    "symbol": "eCASH2",
+    "t": 1798427016.862776
    }
   ],
-  "uebersicht": 1798422916.3342643
+  "uebersicht": 1798427125.7438827
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
