@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9823,
+ "laeufe": 9824,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,28 +1233,6 @@
    1798487485.2428887
   ],
   "stunde": [
-   {
-    "dauer": 0.012314558029174805,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "38AxXeTf3bDKGVX49fE9bJMTnHTymRW5LbizPCEtEMqQ",
-    "name": "The Bitcoin Dog",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BITDOG",
-    "t": 1798484870.8714025
-   },
-   {
-    "dauer": 14.001168012619019,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "9dZpWRPkPzZS3CmymxV6kGuQtScL2oyEv4zaGXcCpump",
-    "name": "Independent Publisher",
-    "sol": 84.52047802499997,
-    "spaet": false,
-    "symbol": "PUBLISHER",
-    "t": 1798484897.5372834
-   },
    {
     "dauer": 316.58694863319397,
     "ersteller_verkauft": false,
@@ -1463,6 +1441,22 @@
     "spaet": false,
     "symbol": "AGI2027",
     "t": 1798488258.2296886
+   },
+   {
+    "mint": "C4Fia9qUfMcXKkaaVRmPodZJQAKresbbMHRqxwMYpump",
+    "spaet": true,
+    "t": 1798488417.5657122
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "36HBSRQjXLGuoc413AMn4oSYxT6cbyLV3M2X1vwxpump",
+    "name": "Synthetic Influencer",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798488572.632885
    }
   ],
   "uebersicht": 1798484410.5446815
