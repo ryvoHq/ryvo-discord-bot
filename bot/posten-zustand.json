@@ -1220,22 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9660,
+ "laeufe": 9661,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump",
-    "name": "Souper Inu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798439233.6225195
-   },
    {
     "mint": "DP8TCaRURqJMZQL7PQJSig3MSNE4PsVLfV2uPA2qpump",
     "spaet": true,
@@ -1286,6 +1275,17 @@
     "mint": "J6pvxGozy93FM3jje7AZoPJQXGSwWPKzsrbYNbJRpump",
     "spaet": true,
     "t": 1798442641.9639063
+   },
+   {
+    "dauer": 14.074263572692871,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Ce7pFXNunpaZQcnexJKYPcyUW82o9A1NhUt5iqEvpump",
+    "name": "TEPE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TEPE",
+    "t": 1798442796.9504037
    }
   ],
   "uebersicht": 1798442464.7307732
