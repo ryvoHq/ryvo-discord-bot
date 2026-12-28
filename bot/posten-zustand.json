@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9808,
+ "laeufe": 9809,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,17 +1234,6 @@
    1798483508.6406147
   ],
   "stunde": [
-   {
-    "dauer": 90.14193677902222,
-    "ersteller_verkauft": true,
-    "kaeufer": 259,
-    "mint": "5rgtstJ2moK49bw2UNCTgzntadhqaGCDVm1Acgctpump",
-    "name": "Yes Chad",
-    "sol": 37.35038237600003,
-    "spaet": false,
-    "symbol": "YC",
-    "t": 1798480777.7313066
-   },
    {
     "mint": "7tBqMRkCqb7Yr2tM6G8TeKNQbxdSnn5bNYZRB34Ch95T",
     "spaet": true,
@@ -1527,9 +1516,46 @@
     "spaet": false,
     "symbol": "NIFE",
     "t": 1798484057.8767302
+   },
+   {
+    "dauer": 920.0803852081299,
+    "ersteller_verkauft": true,
+    "kaeufer": 649,
+    "mint": "hLJ6VjghVkswKktpTb1g5oeg5ndTc5mR3xRptJysUqp",
+    "name": "HentaiAtlas",
+    "sol": 57.73222715799965,
+    "spaet": false,
+    "symbol": "Hentai",
+    "t": 1798484118.3914192
+   },
+   {
+    "mint": "AykqfqF9esYa3DWyRKZocbG54Lx4SivN1DtUPNa6pump",
+    "spaet": true,
+    "t": 1798484249.4420068
+   },
+   {
+    "dauer": 445.34894728660583,
+    "ersteller_verkauft": true,
+    "kaeufer": 412,
+    "mint": "61djJyC13tFACSkzEpDkZKP85PL1RxbCPe5uZNB1pump",
+    "name": "Onward and upward",
+    "sol": 78.41456209399998,
+    "spaet": false,
+    "symbol": "TOGETHER",
+    "t": 1798484368.7399402
+   },
+   {
+    "mint": "9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump",
+    "spaet": true,
+    "t": 1798484381.1429565
+   },
+   {
+    "mint": "AShA8Y9qrLRC4gvDTNikQmPkYLLA3992xKbjGdorpump",
+    "spaet": true,
+    "t": 1798484398.5369856
    }
   ],
-  "uebersicht": 1798480754.2759306
+  "uebersicht": 1798484410.5446815
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
