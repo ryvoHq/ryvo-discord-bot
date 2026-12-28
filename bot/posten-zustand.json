@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9712,
+ "laeufe": 9713,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1232,17 +1232,6 @@
    1798456233.605509
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FS7T6Ju3t2gjddYRFs1pjrAv13DfVy6f2YuR14gpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798453616.8457239
-   },
    {
     "dauer": 269.817999124527,
     "ersteller_verkauft": true,
@@ -1414,6 +1403,17 @@
     "mint": "4u5RX3eTo2SnA4rXL5KS4Nypd1b3coi5p35YJV9f1v9e",
     "spaet": true,
     "t": 1798457054.8623521
+   },
+   {
+    "dauer": 67.55176663398743,
+    "ersteller_verkauft": false,
+    "kaeufer": 330,
+    "mint": "2s7pcd3D6GD7EGBDjFyGDx94c8QSPh4REdekZQtApump",
+    "name": "WhereWe'reGoing,WeDon'tNeedRoads",
+    "sol": 85.00535945099986,
+    "spaet": false,
+    "symbol": "TNEEDROADS",
+    "t": 1798457293.3753788
    }
   ],
   "uebersicht": 1798453448.2366326
