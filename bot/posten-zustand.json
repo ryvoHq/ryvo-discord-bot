@@ -1220,26 +1220,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9682,
+ "laeufe": 9683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798447331.751413,
    1798447331.751413,
-   1798448597.7503648
+   1798448597.7503648,
+   1798449197.5237906
   ],
   "stunde": [
-   {
-    "dauer": 65.97009110450745,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "GhSKtpB83WX5frZ78GRMvUCvixjRSR3N15S6RmDrpump",
-    "name": "CATECOIN",
-    "sol": 0.6691313459999999,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798445359.9381258
-   },
    {
     "mint": "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump",
     "spaet": true,
@@ -1369,6 +1359,17 @@
     "spaet": false,
     "symbol": "Ai",
     "t": 1798448458.00125
+   },
+   {
+    "dauer": 956.047554731369,
+    "ersteller_verkauft": false,
+    "kaeufer": 465,
+    "mint": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump",
+    "name": "Parent",
+    "sol": 86.67917072200017,
+    "spaet": false,
+    "symbol": "PARENT",
+    "t": 1798448914.4822085
    }
   ],
   "uebersicht": 1798446132.2480068
