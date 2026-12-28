@@ -1224,13 +1224,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9707,
+ "laeufe": 9708,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798453448.2366326,
    1798453448.2366326,
-   1798455633.6600497
+   1798455633.6600497,
+   1798456233.605509
   ],
   "stunde": [
    {
@@ -1373,6 +1374,44 @@
     "spaet": false,
     "symbol": "WIGA",
     "t": 1798455910.8423877
+   },
+   {
+    "dauer": 1375.5816357135773,
+    "ersteller_verkauft": false,
+    "kaeufer": 746,
+    "mint": "EaaQWRmkmzLyAkLDS6KhTTj1FCRuCEBkR6MYSfP3bKRe",
+    "name": "Buffet",
+    "sol": 81.72782028799966,
+    "spaet": false,
+    "symbol": "BUFFET",
+    "t": 1798456136.1203427
+   },
+   {
+    "mint": "4xrDP9BM74Yv2kLtn1PC75naZsTmU5K9LR2wTQWpump",
+    "spaet": true,
+    "t": 1798456167.8464339
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G5Ukd57TjFAb6ugozCxtybC4gCKSEUHPpym38BRCpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798456180.6277466
+   },
+   {
+    "dauer": 784.172235250473,
+    "ersteller_verkauft": false,
+    "kaeufer": 483,
+    "mint": "9vtJCgqzVeMbK4JsTioBLvLCExXJ8sXQHYT7MDaSFLAP",
+    "name": "FlapFun",
+    "sol": 75.47126204999996,
+    "spaet": false,
+    "symbol": "FFUN",
+    "t": 1798456215.2164383
    }
   ],
   "uebersicht": 1798453448.2366326
