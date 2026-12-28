@@ -1218,7 +1218,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9575,
+ "laeufe": 9576,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1226,17 +1226,6 @@
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "dauer": 203.3979308605194,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "GwfwhCc9FN1hnNxzkV1ZCWYHRhc4ervPMTZRBkoPpump",
-    "name": "Raccoon",
-    "sol": -0.047296561000000036,
-    "spaet": false,
-    "symbol": "RACCOIN",
-    "t": 1798415525.9420671
-   },
    {
     "mint": "6yzkWsWRgZgrNYoYStE6JQbwZrB8An7YSXeFPYaYpump",
     "spaet": true,
@@ -1432,9 +1421,36 @@
     "spaet": false,
     "symbol": "Norbert",
     "t": 1798418944.156006
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
+    "name": "Bonnie",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "BONNIE",
+    "t": 1798418965.7718449
+   },
+   {
+    "mint": "2BMK6JYaqSp8z4LcJvirMb9jAapSZxjvUwqszfLvpump",
+    "spaet": true,
+    "t": 1798419000.781952
+   },
+   {
+    "dauer": 139.0959029197693,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "G6ihpfjnGHRqSyfaxopFXE63wHnwjpEppEzSrMiypump",
+    "name": "NETANJAHU",
+    "sol": 0.6307033330000007,
+    "spaet": false,
+    "symbol": "BIBI",
+    "t": 1798419260.3581824
    }
   ],
-  "uebersicht": 1798415592.2841244
+  "uebersicht": 1798419262.5575457
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
