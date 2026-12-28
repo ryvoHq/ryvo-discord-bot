@@ -1218,7 +1218,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9579,
+ "laeufe": 9580,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1226,22 +1226,6 @@
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "dauer": 678.847407579422,
-    "ersteller_verkauft": false,
-    "kaeufer": 70,
-    "mint": "CNiSwvFLyJRoUkeY95qVWEphobsByKzPAkWnt1t5pump",
-    "name": "BMW",
-    "sol": 84.81422963400003,
-    "spaet": false,
-    "symbol": "BMW",
-    "t": 1798416384.144727
-   },
-   {
-    "mint": "bbcAhA4bF5m4z2RuyDBLXGDcG4ty7h9v5jscY83pump",
-    "spaet": true,
-    "t": 1798416594.7965891
-   },
    {
     "dauer": 1067.5454232692719,
     "ersteller_verkauft": true,
@@ -1455,6 +1439,11 @@
     "spaet": false,
     "symbol": "$stimi",
     "t": 1798419735.5068576
+   },
+   {
+    "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+    "spaet": true,
+    "t": 1798420106.7480423
    }
   ],
   "uebersicht": 1798419262.5575457
