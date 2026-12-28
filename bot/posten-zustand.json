@@ -1220,7 +1220,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9683,
+ "laeufe": 9684,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1230,11 +1230,6 @@
    1798449197.5237906
   ],
   "stunde": [
-   {
-    "mint": "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump",
-    "spaet": true,
-    "t": 1798445729.4397533
-   },
    {
     "dauer": 130.7206974029541,
     "ersteller_verkauft": true,
@@ -1370,6 +1365,28 @@
     "spaet": false,
     "symbol": "PARENT",
     "t": 1798448914.4822085
+   },
+   {
+    "dauer": 965.4881813526154,
+    "ersteller_verkauft": true,
+    "kaeufer": 805,
+    "mint": "HhVYxDJKzCUiy85Zrw8PoS89w5g58FxH5MtwXoc2pump",
+    "name": "Reddit Pad",
+    "sol": 86.85578146400002,
+    "spaet": false,
+    "symbol": "REDDITPAD",
+    "t": 1798449302.627071
+   },
+   {
+    "dauer": 111.40442657470703,
+    "ersteller_verkauft": true,
+    "kaeufer": 127,
+    "mint": "8B3JLjW7HZY6cf9AxXMr6mGTuv7FcfjbHKzAFv6Whobw",
+    "name": "Pressure Rising.",
+    "sol": 96.06118299800005,
+    "spaet": false,
+    "symbol": "CUBA 2.0",
+    "t": 1798449379.8842256
    }
   ],
   "uebersicht": 1798446132.2480068
