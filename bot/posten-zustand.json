@@ -1220,19 +1220,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9608,
+ "laeufe": 9609,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798425671.8290312,
-   1798425972.3917472
+   1798425972.3917472,
+   1798428626.21972
   ],
   "stunde": [
-   {
-    "mint": "xQJ9hfHKtRunXsncaMXgnHm7XbymsXHHf2WiST5pump",
-    "spaet": true,
-    "t": 1798424814.857239
-   },
    {
     "dauer": 273.23764419555664,
     "ersteller_verkauft": true,
@@ -1367,6 +1363,28 @@
     "spaet": false,
     "symbol": "eCash2.0",
     "t": 1798428274.1500278
+   },
+   {
+    "dauer": 146.38391709327698,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "5HTQFXncc9dkSUWzRUMjP4FtnxuRZZntXJoq7MW2cC7x",
+    "name": "Sleepy Club",
+    "sol": 0.0940135790000001,
+    "spaet": false,
+    "symbol": "SLEEPY",
+    "t": 1798428400.9539526
+   },
+   {
+    "dauer": 303.3950204849243,
+    "ersteller_verkauft": true,
+    "kaeufer": 544,
+    "mint": "FCX9DMZDV98D9ah1CtayQQoqMqqmsbcDaCE1BeQ7pump",
+    "name": "Horizon",
+    "sol": 95.57747227199971,
+    "spaet": false,
+    "symbol": "HORIZON",
+    "t": 1798428536.770138
    }
   ],
   "uebersicht": 1798427125.7438827
