@@ -1227,20 +1227,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9852,
+ "laeufe": 9853,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798494623.6982405,
    1798495823.5838587,
-   1798496423.6083586
+   1798496423.6083586,
+   1798497023.6457167
   ],
   "stunde": [
-   {
-    "mint": "Ea9r1Jt196Wiz3zV5e1qDxU7jg3kuKj1jCpS3etHpump",
-    "spaet": true,
-    "t": 1798493232.8998234
-   },
    {
     "mint": "G5aeFj8Phw6hBdjdspkKGHvdk3RBFJ9JyUH5ovPnpump",
     "spaet": true,
@@ -1401,6 +1397,33 @@
     "spaet": false,
     "symbol": "Maxine",
     "t": 1798496324.464762
+   },
+   {
+    "dauer": 499.44816160202026,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "3du6jEw9ZtQtzv1DKwS3SkcQ6sVjYXCSQGdXpY5AYVZY",
+    "name": "DOVUEL",
+    "sol": 0.2678739839999996,
+    "spaet": false,
+    "symbol": "DOVUEL",
+    "t": 1798496832.6370296
+   },
+   {
+    "mint": "Ejc6oHYhy1BnnWUL1dMwbibMBNZw4ftQoXFjR58bpump",
+    "spaet": true,
+    "t": 1798496893.851943
+   },
+   {
+    "dauer": 346.3237216472626,
+    "ersteller_verkauft": true,
+    "kaeufer": 462,
+    "mint": "6JwM5gZkhSXj5R8SatsoB5m6eF1TzL9zev43iyR8pump",
+    "name": "Dogechain",
+    "sol": 71.16998490299999,
+    "spaet": false,
+    "symbol": "DOGE",
+    "t": 1798496922.4268208
    }
   ],
   "uebersicht": 1798496423.6083586
