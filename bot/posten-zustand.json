@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9860,
+ "laeufe": 9861,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1237,27 +1237,6 @@
    1798498872.4800205
   ],
   "stunde": [
-   {
-    "mint": "DbC9t9gmXdJ3XBKBD1weWS2VNXfUAWhaCCMM7UmGpump",
-    "spaet": true,
-    "t": 1798495330.4970791
-   },
-   {
-    "mint": "5N7LpvVPKXxhXGu2UjrHvJnDqt4SJmdTLRduWALupump",
-    "spaet": true,
-    "t": 1798495340.7658446
-   },
-   {
-    "dauer": 312.9833564758301,
-    "ersteller_verkauft": false,
-    "kaeufer": 457,
-    "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
-    "name": "Unrestricted",
-    "sol": 71.99148799499976,
-    "spaet": false,
-    "symbol": "UNRESTRICTED",
-    "t": 1798495502.8472188
-   },
    {
     "dauer": 314.2717230319977,
     "ersteller_verkauft": true,
@@ -1480,6 +1459,33 @@
     "spaet": false,
     "symbol": "INBOUND",
     "t": 1798498647.5524704
+   },
+   {
+    "mint": "5fvDtJRi6JDac5P9szjCwgKs6agLRZd5k3521YE6pump",
+    "spaet": true,
+    "t": 1798498903.2466898
+   },
+   {
+    "dauer": 360.1319172382355,
+    "ersteller_verkauft": true,
+    "kaeufer": 313,
+    "mint": "HxE2sy94Ram5qScvu36N6zqyLamNH6j1G7PrbDLdpump",
+    "name": "don’t drink and call",
+    "sol": 76.74835771699993,
+    "spaet": false,
+    "symbol": "CALL",
+    "t": 1798499026.1894562
+   },
+   {
+    "dauer": 457.4359858036041,
+    "ersteller_verkauft": true,
+    "kaeufer": 348,
+    "mint": "ENQRLZbsUZWKEQNNciunchhvJEqLJpw5bF2Yepykpump",
+    "name": "don’t drink and call",
+    "sol": 73.8095108829999,
+    "spaet": false,
+    "symbol": "CALL",
+    "t": 1798499123.0991282
    }
   ],
   "uebersicht": 1798496423.6083586
