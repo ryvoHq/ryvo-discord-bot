@@ -1220,33 +1220,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9675,
+ "laeufe": 9676,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798447331.751413,
+   1798447331.751413
+  ],
   "stunde": [
-   {
-    "dauer": 254.33178758621216,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "98LZp2hCPHYQFYiYZRoKe4GCAq8LaYus5XjncB8Tpump",
-    "name": "ULTRAPAID",
-    "sol": 0.5166971589999997,
-    "spaet": false,
-    "symbol": "ULTRA",
-    "t": 1798443442.9424047
-   },
-   {
-    "dauer": 109.20976877212524,
-    "ersteller_verkauft": false,
-    "kaeufer": 236,
-    "mint": "2pAzmkXDdmQqE95dQM65sJsJ7GsSGYmyarvyneZwpump",
-    "name": "messiAMM",
-    "sol": 67.82820930099993,
-    "spaet": false,
-    "symbol": "MESSIAMM",
-    "t": 1798443468.3373375
-   },
    {
     "mint": "BmftropFqDdZ9XEVWkwQgkhmsbN7kN5MKB253zj9AVnz",
     "spaet": true,
@@ -1348,6 +1329,39 @@
     "mint": "HuLXApeYsxWGgo9ibPrrBwp454xRtkrRWHXRyeUxpump",
     "spaet": true,
     "t": 1798446734.7523656
+   },
+   {
+    "dauer": 321.2138514518738,
+    "ersteller_verkauft": false,
+    "kaeufer": 416,
+    "mint": "8sGo2CzYCz7bis9g2jDTUwdQ3L5fMkV85Y9vS7kkpump",
+    "name": "World Peace",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Peace",
+    "t": 1798447187.4187057
+   },
+   {
+    "dauer": 229.20357370376587,
+    "ersteller_verkauft": true,
+    "kaeufer": 80,
+    "mint": "2pfji2kZYYLTRiPo8kcmcwLRyeGFAqxjvTgAq4KDjwiW",
+    "name": "Elon's Next Gift",
+    "sol": 85.00535918800004,
+    "spaet": false,
+    "symbol": "TWO SHARES",
+    "t": 1798447227.636158
+   },
+   {
+    "dauer": 1933.8729858398438,
+    "ersteller_verkauft": false,
+    "kaeufer": 352,
+    "mint": "GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump",
+    "name": "Bambicoin",
+    "sol": 83.14842981899972,
+    "spaet": false,
+    "symbol": "BAMBI",
+    "t": 1798447246.4876564
    }
   ],
   "uebersicht": 1798446132.2480068
