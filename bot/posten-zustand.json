@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9838,
+ "laeufe": 9839,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1237,17 +1237,6 @@
    1798492574.2852743
   ],
   "stunde": [
-   {
-    "dauer": 735.6239624023438,
-    "ersteller_verkauft": false,
-    "kaeufer": 444,
-    "mint": "5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump",
-    "name": "Scrip",
-    "sol": 79.03932474399953,
-    "spaet": false,
-    "symbol": "SCRIP",
-    "t": 1798489192.4368894
-   },
    {
     "dauer": 138.31175923347473,
     "ersteller_verkauft": true,
@@ -1674,6 +1663,38 @@
     "mint": "8jxsJxy95nKvTs93o8nAHUpXDCtY879tjRJzq8cji2pi",
     "spaet": true,
     "t": 1798492489.7174842
+   },
+   {
+    "dauer": 37.51950716972351,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9R8HbXp9TxCjAvYCW4LCS2AGHGSGdcnWTqtKWGuCpump",
+    "name": "SHRINCSBOOK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SHRINCSBOOK",
+    "t": 1798492576.1376681
+   },
+   {
+    "dauer": 52.88983154296875,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "HJDmkVBxtvAubhE8ExJTPr9y7f7zgT3XnwLfAcf6pump",
+    "name": "SHRINCSBOOK",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SHRINCSBOOK",
+    "t": 1798492591.8277414
+   },
+   {
+    "mint": "VU52C6TwRdVbgacAFy1ysTgSyGAU4dJqjjzEg1xpump",
+    "spaet": true,
+    "t": 1798492592.189115
+   },
+   {
+    "mint": "7sJ2min4NgookB8myYxWQRJ8nxWBhUohuU4fu5shpump",
+    "spaet": true,
+    "t": 1798492873.075893
    }
   ],
   "uebersicht": 1798492574.2852743
