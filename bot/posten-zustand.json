@@ -1220,40 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9635,
+ "laeufe": 9636,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798432318.693774
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 485.32723665237427,
-    "ersteller_verkauft": true,
-    "kaeufer": 421,
-    "mint": "6E2mMASQyh7mdispRBXPiYGB84UWhubFseqcdh1Ypump",
-    "name": "Umber Finch",
-    "sol": 85.52072663399994,
-    "spaet": false,
-    "symbol": "UMBERFINCH",
-    "t": 1798432144.7233717
-   },
-   {
-    "mint": "HNzERFBoyCfagvKoGA1EwaibhAcBve1fdmecSPrMpump",
-    "spaet": true,
-    "t": 1798432163.6364079
-   },
-   {
-    "dauer": 187.65590691566467,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "8EYMiwNJJ8QCDewKqAxtxveu3tEwdzb7H6W4jAVPEMDU",
-    "name": "Super Cat",
-    "sol": 0.8434313309999999,
-    "spaet": false,
-    "symbol": "CAT",
-    "t": 1798432196.9005687
-   },
    {
     "mint": "78NqERVNvxaHrNuDxWAMPeeRoAXZ21g4Wp5bMJqumxTG",
     "spaet": true,
@@ -1422,6 +1393,17 @@
     "spaet": false,
     "symbol": "RUSHPAD",
     "t": 1798435212.3246748
+   },
+   {
+    "dauer": 5.633476972579956,
+    "ersteller_verkauft": false,
+    "kaeufer": 57,
+    "mint": "83EEP5a7e172pD2dnMAcvNb79fDj6PRkKRHJE9dTpump",
+    "name": "Souper Intelligence",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798435749.8557153
    }
   ],
   "uebersicht": 1798434469.7224896
