@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9786,
+ "laeufe": 9787,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,11 +1234,6 @@
    1798476793.5759976
   ],
   "stunde": [
-   {
-    "mint": "GKiNVV8FXB2Jwjp9gxpwLcm35pGxj6CDdhZapBbPpump",
-    "spaet": true,
-    "t": 1798474504.7760863
-   },
    {
     "dauer": 78.64495086669922,
     "ersteller_verkauft": false,
@@ -1611,6 +1606,39 @@
     "spaet": false,
     "symbol": "ACCUMULATE",
     "t": 1798477947.5938327
+   },
+   {
+    "dauer": 296.06652641296387,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "4gZt3pWf5AUg1ZhwqbLwybtPRkPc4QR74wcUCV8vSAtv",
+    "name": "Quokka Rocket",
+    "sol": 0.04355114600000013,
+    "spaet": false,
+    "symbol": "QOKRK",
+    "t": 1798478134.494569
+   },
+   {
+    "dauer": 0.00019121170043945312,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "4UiJR6h2Y5oTiYomVdmPnzULUGi3MoUET5kwVwEEpump",
+    "name": "Nitcoin ",
+    "sol": 85.005359062,
+    "spaet": false,
+    "symbol": "NTC",
+    "t": 1798478174.3213248
+   },
+   {
+    "dauer": 499.4061315059662,
+    "ersteller_verkauft": true,
+    "kaeufer": 751,
+    "mint": "GDBbYR7bbcHHjNcRTWFcQuSJ3M2ArypHFbd2FmFzpump",
+    "name": "Burtcoin",
+    "sol": 85.4615022709997,
+    "spaet": false,
+    "symbol": "Burt",
+    "t": 1798478224.7620487
    }
   ],
   "uebersicht": 1798477093.8780444
