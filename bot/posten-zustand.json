@@ -1218,34 +1218,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9581,
+ "laeufe": 9582,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "mint": "F3jihPaC7m3vFJJcxbb2RUdhiXC3xcb56H4a8ni3pump",
-    "spaet": true,
-    "t": 1798416923.7122955
-   },
-   {
-    "mint": "5rri5VhM8HTAGDmukD77Ajme9UUyr3L59zLg9eAppump",
-    "spaet": true,
-    "t": 1798416976.1969817
-   },
-   {
-    "dauer": 192.8533673286438,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "HFjjyrivENZ4RjxBYWCkcTXqrpwsLhKKm9MFZqKdLg9V",
-    "name": "Cosmic Hippo",
-    "sol": -0.11960261199999972,
-    "spaet": false,
-    "symbol": "HIPPO",
-    "t": 1798417082.9869747
-   },
    {
     "mint": "8Zm2fvD3y7hB9jqJvzFoREJPEBXacpuxDhAuktZxpump",
     "spaet": true,
@@ -1438,6 +1417,17 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798420358.8864787
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3JjMG5kgrNuUjHjCcipQLSqGEgkJ9iFnU9P5pv5qpump",
+    "name": "Harry Potter",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "POTTER",
+    "t": 1798420759.8011613
    }
   ],
   "uebersicht": 1798419262.5575457
