@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-27",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-27",
- "ebenen_krypto": "2026-12-27",
+ "ebenen_krypto": "2026-12-28",
  "ebenen_trad": "2026-12-27",
  "ezb_tag": "2026-12-24",
  "gesehen": [
@@ -1220,33 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9641,
+ "laeufe": 9642,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 115.85194063186646,
-    "ersteller_verkauft": false,
-    "kaeufer": 73,
-    "mint": "86abJyo8QWjfFYPQvatWxack5boDvZRqgWGHBgwgpump",
-    "name": "RING JONG UN",
-    "sol": 85.48454191799996,
-    "spaet": false,
-    "symbol": "RINGJONGUN",
-    "t": 1798434035.6116107
-   },
-   {
-    "dauer": 192.76176953315735,
-    "ersteller_verkauft": false,
-    "kaeufer": 206,
-    "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
-    "name": "Greatest Of All Tokens",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798434213.2446592
-   },
    {
     "dauer": 141.27565550804138,
     "ersteller_verkauft": true,
@@ -1370,6 +1348,11 @@
     "spaet": false,
     "symbol": "RINGJONGUN",
     "t": 1798437263.2003567
+   },
+   {
+    "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump",
+    "spaet": true,
+    "t": 1798437798.4367614
    }
   ],
   "uebersicht": 1798434469.7224896
@@ -1425,12 +1408,12 @@
    "zeit": 1798419860.4723809
   },
   "smt:BTC:ETH": {
-   "t": 1798354800000,
-   "zeit": 1798358616.3113894
+   "t": 1798434000000,
+   "zeit": 1798437830.4441795
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798408800000,
-   "zeit": 1798412548.0712948
+   "t": 1798434000000,
+   "zeit": 1798437830.4441795
   }
  },
  "status_nachricht": "1575110333385801839",
