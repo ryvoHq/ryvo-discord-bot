@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9713,
+ "laeufe": 9714,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1414,9 +1414,36 @@
     "spaet": false,
     "symbol": "TNEEDROADS",
     "t": 1798457293.3753788
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fk7hd55e6CuiSfZagmsNFeGLAGtZS2oJCL48u2FMpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798457580.3898315
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ZRhGQBMLZEXwwdWp4a2LVDQFsAfndC1dpM1DbnUpump",
+    "name": "UCR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UCR",
+    "t": 1798457683.4223192
+   },
+   {
+    "mint": "3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai",
+    "spaet": true,
+    "t": 1798457809.686909
    }
   ],
-  "uebersicht": 1798453448.2366326
+  "uebersicht": 1798457814.7792935
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
