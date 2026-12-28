@@ -1224,46 +1224,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9800,
+ "laeufe": 9801,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798481353.7994552
+   1798481353.7994552,
+   1798482009.3945622
   ],
   "stunde": [
-   {
-    "dauer": 296.06652641296387,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "4gZt3pWf5AUg1ZhwqbLwybtPRkPc4QR74wcUCV8vSAtv",
-    "name": "Quokka Rocket",
-    "sol": 0.04355114600000013,
-    "spaet": false,
-    "symbol": "QOKRK",
-    "t": 1798478134.494569
-   },
-   {
-    "dauer": 0.00019121170043945312,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "4UiJR6h2Y5oTiYomVdmPnzULUGi3MoUET5kwVwEEpump",
-    "name": "Nitcoin ",
-    "sol": 85.005359062,
-    "spaet": false,
-    "symbol": "NTC",
-    "t": 1798478174.3213248
-   },
-   {
-    "dauer": 499.4061315059662,
-    "ersteller_verkauft": true,
-    "kaeufer": 751,
-    "mint": "GDBbYR7bbcHHjNcRTWFcQuSJ3M2ArypHFbd2FmFzpump",
-    "name": "Burtcoin",
-    "sol": 85.4615022709997,
-    "spaet": false,
-    "symbol": "Burt",
-    "t": 1798478224.7620487
-   },
    {
     "dauer": 6.8097193241119385,
     "ersteller_verkauft": false,
@@ -1485,6 +1453,44 @@
     "mint": "4HYJrzcz8Atqb7ButxMdmRxQ2nD4LMmQ7TTXAQCjpump",
     "spaet": true,
     "t": 1798481655.1149487
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
+    "name": "WAR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WAR",
+    "t": 1798481740.3378909
+   },
+   {
+    "mint": "FALgevMF8kuKUouVJQdh3BYCZY3BXaU2WH8jxoUepump",
+    "spaet": true,
+    "t": 1798481840.4175925
+   },
+   {
+    "dauer": 297.7017707824707,
+    "ersteller_verkauft": true,
+    "kaeufer": 490,
+    "mint": "2mrUVMZ1eHEDMx18Xn8CxC5XwABWEciMwKNyXH5Zpump",
+    "name": "Lol",
+    "sol": 75.76563447599989,
+    "spaet": false,
+    "symbol": "LOL",
+    "t": 1798481850.922834
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DDwZ46rFQghYLPf1X3JXFVqgXQsGoy117jTmnGqwpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798481937.4075754
    }
   ],
   "uebersicht": 1798480754.2759306
