@@ -1224,56 +1224,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9720,
+ "laeufe": 9721,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798456233.605509
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 1375.5816357135773,
-    "ersteller_verkauft": false,
-    "kaeufer": 746,
-    "mint": "EaaQWRmkmzLyAkLDS6KhTTj1FCRuCEBkR6MYSfP3bKRe",
-    "name": "Buffet",
-    "sol": 81.72782028799966,
-    "spaet": false,
-    "symbol": "BUFFET",
-    "t": 1798456136.1203427
-   },
-   {
-    "mint": "4xrDP9BM74Yv2kLtn1PC75naZsTmU5K9LR2wTQWpump",
-    "spaet": true,
-    "t": 1798456167.8464339
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "G5Ukd57TjFAb6ugozCxtybC4gCKSEUHPpym38BRCpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798456180.6277466
-   },
-   {
-    "dauer": 784.172235250473,
-    "ersteller_verkauft": false,
-    "kaeufer": 483,
-    "mint": "9vtJCgqzVeMbK4JsTioBLvLCExXJ8sXQHYT7MDaSFLAP",
-    "name": "FlapFun",
-    "sol": 75.47126204999996,
-    "spaet": false,
-    "symbol": "FFUN",
-    "t": 1798456215.2164383
-   },
-   {
-    "mint": "UcyRSe1sdRCUJeNDyXJc6f4QdJZuRMqVxgodDj1DkFR",
-    "spaet": true,
-    "t": 1798456313.2556922
-   },
    {
     "dauer": 85.90108680725098,
     "ersteller_verkauft": false,
@@ -1409,6 +1364,22 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798459323.4530041
+   },
+   {
+    "dauer": 274.04346537590027,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "C4U8cZfoMuwboqXJCzQwJFJLFuWX59XHiwgg7PaNtgzr",
+    "name": "Atom CLAVICULAR",
+    "sol": 0.04561868799999991,
+    "spaet": false,
+    "symbol": "AT78",
+    "t": 1798459684.0969968
+   },
+   {
+    "mint": "9dJCQX4tetgjbyqCG8g3AvpmiinrNvajFN8WpgjTDD8T",
+    "spaet": true,
+    "t": 1798459778.7930179
    }
   ],
   "uebersicht": 1798457814.7792935
