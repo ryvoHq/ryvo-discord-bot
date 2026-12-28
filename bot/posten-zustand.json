@@ -1224,42 +1224,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9705,
+ "laeufe": 9706,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798451947.7922103,
    1798453448.2366326,
-   1798453448.2366326
+   1798453448.2366326,
+   1798455633.6600497
   ],
   "stunde": [
-   {
-    "dauer": 331.6179687976837,
-    "ersteller_verkauft": true,
-    "kaeufer": 363,
-    "mint": "BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg",
-    "name": "BeeLLM",
-    "sol": 81.88529450100006,
-    "spaet": false,
-    "symbol": "BeeLLM",
-    "t": 1798451764.798137
-   },
-   {
-    "dauer": 84.63986992835999,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "GnjCvjWSX1BCbSW6Kk9xNhd8XRwghjZ9YBZoL6uepump",
-    "name": "Pope John Paul II",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "johnpaul",
-    "t": 1798451815.0017831
-   },
-   {
-    "mint": "5CRXBbKp7bn5dzE4fz1zexqPDYumJETPMY2Eh4P3pump",
-    "spaet": true,
-    "t": 1798451995.4322162
-   },
    {
     "mint": "7B9wankJe4sceovdFqdboA2fpr6R5ZQThJ6s3FJhpump",
     "spaet": true,
@@ -1345,6 +1318,33 @@
     "mint": "97Lu4mraR7jRbxYiPitNbJY3t34TwTnb6Z2cQnVEpump",
     "spaet": true,
     "t": 1798455303.1662867
+   },
+   {
+    "mint": "2N4GLZBGeW1kC9qEavcaZG2T4tckkDQj11y8kwZYpump",
+    "spaet": true,
+    "t": 1798455448.4316652
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2XyCAwc2oQnbWG7XYjhvFYbR97g7Xavxns5koMippump",
+    "name": "Souper Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798455489.2634323
+   },
+   {
+    "dauer": 579.2632312774658,
+    "ersteller_verkauft": true,
+    "kaeufer": 560,
+    "mint": "6mpf8qHtCZE8FDgRAug7qFwwx5MZswxV9ewooGjqpump",
+    "name": "Warhol",
+    "sol": 79.69539881499979,
+    "spaet": false,
+    "symbol": "Warhol",
+    "t": 1798455614.981656
    }
   ],
   "uebersicht": 1798453448.2366326
