@@ -1220,27 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9672,
+ "laeufe": 9673,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "J6pvxGozy93FM3jje7AZoPJQXGSwWPKzsrbYNbJRpump",
-    "spaet": true,
-    "t": 1798442641.9639063
-   },
-   {
-    "dauer": 14.074263572692871,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Ce7pFXNunpaZQcnexJKYPcyUW82o9A1NhUt5iqEvpump",
-    "name": "TEPE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TEPE",
-    "t": 1798442796.9504037
-   },
    {
     "dauer": 254.33178758621216,
     "ersteller_verkauft": true,
@@ -1337,6 +1321,17 @@
     "mint": "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump",
     "spaet": true,
     "t": 1798445729.4397533
+   },
+   {
+    "dauer": 130.7206974029541,
+    "ersteller_verkauft": true,
+    "kaeufer": 61,
+    "mint": "HsTmG98TWMojxZYZEo7LnxknuUdUKc3fdEo5rhya3jd7",
+    "name": "Happy New Year",
+    "sol": 85.18396792299997,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798446201.0243654
    }
   ],
   "uebersicht": 1798446132.2480068
