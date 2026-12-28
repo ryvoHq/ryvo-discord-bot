@@ -1220,22 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9647,
+ "laeufe": 9648,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 5.633476972579956,
-    "ersteller_verkauft": false,
-    "kaeufer": 57,
-    "mint": "83EEP5a7e172pD2dnMAcvNb79fDj6PRkKRHJE9dTpump",
-    "name": "Souper Intelligence",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798435749.8557153
-   },
    {
     "dauer": 13.767906904220581,
     "ersteller_verkauft": true,
@@ -1324,6 +1313,17 @@
     "mint": "HrKHT7L6ooAFjL9sUAyWxj7trx1mts9nCv9bhuxLpump",
     "spaet": true,
     "t": 1798439032.9681618
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump",
+    "name": "Souper Inu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798439233.6225195
    }
   ],
   "uebersicht": 1798438132.322925
