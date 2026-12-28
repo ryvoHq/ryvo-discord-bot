@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9784,
+ "laeufe": 9785,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,27 +1234,6 @@
    1798476793.5759976
   ],
   "stunde": [
-   {
-    "mint": "ae8bphzLTfTEn12fEczFkNSjoXx8Dfjv7LKEFhzpump",
-    "spaet": true,
-    "t": 1798473834.601488
-   },
-   {
-    "dauer": 86.07061052322388,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump",
-    "name": "The Liberator",
-    "sol": 85.07122869000004,
-    "spaet": false,
-    "symbol": "Trump",
-    "t": 1798473931.5376484
-   },
-   {
-    "mint": "FLzmzQwXAmksSnKDdDpgtzMH11DGmfZ6XRbVTDKpump",
-    "spaet": true,
-    "t": 1798474093.415031
-   },
    {
     "dauer": 290.31739950180054,
     "ersteller_verkauft": false,
@@ -1572,6 +1551,44 @@
     "spaet": false,
     "symbol": "PUGE",
     "t": 1798477340.7402549
+   },
+   {
+    "dauer": 4.6078431606292725,
+    "ersteller_verkauft": false,
+    "kaeufer": 81,
+    "mint": "4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump",
+    "name": "Marvin Bot",
+    "sol": 85.00535915799996,
+    "spaet": false,
+    "symbol": "MARVIN",
+    "t": 1798477470.9815779
+   },
+   {
+    "dauer": 95.07695317268372,
+    "ersteller_verkauft": true,
+    "kaeufer": 70,
+    "mint": "3rgqMECjCgtVCAQDMoXmvj5dfoY4ybCtqJ9DqRaupump",
+    "name": "Trump Venezuela",
+    "sol": 85.005359208,
+    "spaet": false,
+    "symbol": "TRUMPVZLA",
+    "t": 1798477538.2690437
+   },
+   {
+    "dauer": 854.0683817863464,
+    "ersteller_verkauft": true,
+    "kaeufer": 84,
+    "mint": "CcmHkio2DrAd4dRJ9HfchG1ouooz6kd9uS9focMyNb8a",
+    "name": "PCT",
+    "sol": 85.00535918899995,
+    "spaet": false,
+    "symbol": "PCT",
+    "t": 1798477585.846151
+   },
+   {
+    "mint": "Foqi6SSv1WsKw3sbngECmtREVuiSeKVKnRsRe3ZVpump",
+    "spaet": true,
+    "t": 1798477662.6149204
    }
   ],
   "uebersicht": 1798477093.8780444
