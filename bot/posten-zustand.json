@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9782,
+ "laeufe": 9783,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,22 +1234,6 @@
    1798476793.5759976
   ],
   "stunde": [
-   {
-    "mint": "A2aGTeJx6hNFjZYbdgvfyrxGWAQxdHr8Tj2S9AQTJ9Ao",
-    "spaet": true,
-    "t": 1798473220.60625
-   },
-   {
-    "dauer": 0.00023555755615234375,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AAtofrY3UA3YDqPJtdgUJPzbLFW31kexAY6dtuo5pump",
-    "name": "World War III",
-    "sol": 85.00535906100001,
-    "spaet": false,
-    "symbol": "NUKE",
-    "t": 1798473383.0497165
-   },
    {
     "mint": "6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump",
     "spaet": true,
@@ -1532,9 +1516,47 @@
     "mint": "7rwNCP5AbS5F1jntWsjwYJeQtq6KAbVWXHrw28KRpump",
     "spaet": true,
     "t": 1798476755.7228649
+   },
+   {
+    "mint": "Gr4qbF1BXwwiRSFxv9v8EVdUNw3qdnqNAKGCv7j7j4HQ",
+    "spaet": true,
+    "t": 1798476888.5955367
+   },
+   {
+    "dauer": 100.14012551307678,
+    "ersteller_verkauft": false,
+    "kaeufer": 49,
+    "mint": "BBQpw52AAXxaoukrzgLA8X3G8pdEwbyjy9yM8P7Xpump",
+    "name": "Trump Venezuela",
+    "sol": 85.00535915099998,
+    "spaet": false,
+    "symbol": "TRUMPVZLA",
+    "t": 1798476951.2004697
+   },
+   {
+    "dauer": 252.17156267166138,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "7PfimR8xb8E8CeMHcghmdnqpviNBLCprMCpnpJdrpump",
+    "name": "ECONOMY CASH",
+    "sol": 0.11331451999999993,
+    "spaet": false,
+    "symbol": "€cash",
+    "t": 1798477000.202701
+   },
+   {
+    "dauer": 248.78422164916992,
+    "ersteller_verkauft": true,
+    "kaeufer": 87,
+    "mint": "5odNMqa1iHpVeVX2hfj6RrMqWQc6cBiVhVyWeMtpump",
+    "name": "Catecoin",
+    "sol": 85.005359215,
+    "spaet": false,
+    "symbol": "CATE",
+    "t": 1798477010.249567
    }
   ],
-  "uebersicht": 1798473443.7691681
+  "uebersicht": 1798477093.8780444
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
