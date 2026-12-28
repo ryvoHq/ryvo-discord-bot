@@ -1220,45 +1220,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9616,
+ "laeufe": 9617,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798428626.21972
   ],
   "stunde": [
-   {
-    "dauer": 458.0968599319458,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "7NcVBoN7UFT3WjjD2egXtyNJf3RXQ9NBCqUhTCtkpump",
-    "name": "CardPokes",
-    "sol": 0.10407419000000001,
-    "spaet": false,
-    "symbol": "New planet",
-    "t": 1798427001.8711166
-   },
-   {
-    "dauer": 359.4049623012543,
-    "ersteller_verkauft": true,
-    "kaeufer": 184,
-    "mint": "Fs1MvGUzUhoxANmZXAUNqTrnr5bhu4CyZsyyr2Tepump",
-    "name": "eCash 2.0",
-    "sol": 86.89437963999958,
-    "spaet": false,
-    "symbol": "eCASH2",
-    "t": 1798427016.862776
-   },
-   {
-    "mint": "7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH",
-    "spaet": true,
-    "t": 1798427136.6347587
-   },
-   {
-    "mint": "HUUNZerzzG3Nk5K5dukbQuy5FznHiuKHbv2ptteVpump",
-    "spaet": true,
-    "t": 1798427188.5861015
-   },
    {
     "dauer": 656.8492968082428,
     "ersteller_verkauft": true,
@@ -1393,9 +1361,31 @@
     "mint": "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump",
     "spaet": true,
     "t": 1798430508.0321875
+   },
+   {
+    "dauer": 80.64869952201843,
+    "ersteller_verkauft": false,
+    "kaeufer": 72,
+    "mint": "8AvHUzV5c7dyDW5Ez7CCEoKRyZ2inTksbo3JUfxPpump",
+    "name": "ALLESTRA",
+    "sol": 85.00619080499992,
+    "spaet": false,
+    "symbol": "ALLESTRA",
+    "t": 1798430522.3396926
+   },
+   {
+    "dauer": 355.43885684013367,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "H2TQfWvYXjUKzbbs56KBnfsdX1QKk849WcvgMGgEpump",
+    "name": "Peak",
+    "sol": 0.23167917100000018,
+    "spaet": false,
+    "symbol": "PEAKK",
+    "t": 1798430780.4883747
    }
   ],
-  "uebersicht": 1798427125.7438827
+  "uebersicht": 1798430818.7826946
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
