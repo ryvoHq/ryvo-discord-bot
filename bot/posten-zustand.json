@@ -1220,24 +1220,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9629,
+ "laeufe": 9630,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798432318.693774
   ],
   "stunde": [
-   {
-    "dauer": 355.43885684013367,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "H2TQfWvYXjUKzbbs56KBnfsdX1QKk849WcvgMGgEpump",
-    "name": "Peak",
-    "sol": 0.23167917100000018,
-    "spaet": false,
-    "symbol": "PEAKK",
-    "t": 1798430780.4883747
-   },
    {
     "mint": "3VNSmRLTvS54LWnynJNqEege21nzdjy1rEsPhsNxpump",
     "spaet": true,
@@ -1405,9 +1394,20 @@
     "spaet": false,
     "symbol": "RINGJONGUN",
     "t": 1798434035.6116107
+   },
+   {
+    "dauer": 192.76176953315735,
+    "ersteller_verkauft": false,
+    "kaeufer": 206,
+    "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
+    "name": "Greatest Of All Tokens",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798434213.2446592
    }
   ],
-  "uebersicht": 1798430818.7826946
+  "uebersicht": 1798434469.7224896
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
