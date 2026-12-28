@@ -1224,51 +1224,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9794,
+ "laeufe": 9795,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798476793.5759976
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "YHgBhbDcnQSHcb9DU58bZmF5inu4PjMZY81xuxmpump",
-    "name": "UGR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798476575.157992
-   },
-   {
-    "dauer": 357.43894052505493,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "E5rSkia2NwANd4K1i5RKtQR6oBTrSjWkJWHNaV8Vpump",
-    "name": "chartupp",
-    "sol": 0.04221876300000005,
-    "spaet": false,
-    "symbol": "chartupp",
-    "t": 1798476610.7398934
-   },
-   {
-    "dauer": 874.8873255252838,
-    "ersteller_verkauft": false,
-    "kaeufer": 560,
-    "mint": "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump",
-    "name": "ORC",
-    "sol": 85.4654711489998,
-    "spaet": false,
-    "symbol": "ORC",
-    "t": 1798476670.3906796
-   },
-   {
-    "mint": "7rwNCP5AbS5F1jntWsjwYJeQtq6KAbVWXHrw28KRpump",
-    "spaet": true,
-    "t": 1798476755.7228649
-   },
    {
     "mint": "Gr4qbF1BXwwiRSFxv9v8EVdUNw3qdnqNAKGCv7j7j4HQ",
     "spaet": true,
@@ -1602,6 +1562,17 @@
     "mint": "HrDQ5fYxdT5wgVGnTYaMb3UWsBFbKDtCnqaB8qJQpump",
     "spaet": true,
     "t": 1798480124.7189844
+   },
+   {
+    "dauer": 559.4523417949677,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "DdDiPa1cpZfHQZHa2MC39a6v2JEMb6Vpjqqtmp2Npump",
+    "name": "$CHIMPSHOT",
+    "sol": 1.7628887079999995,
+    "spaet": false,
+    "symbol": "CHIMP",
+    "t": 1798480332.4042704
    }
   ],
   "uebersicht": 1798477093.8780444
