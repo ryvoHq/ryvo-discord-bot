@@ -1224,36 +1224,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9755,
+ "laeufe": 9756,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798465722.0017085,
    1798468812.6085465
   ],
   "stunde": [
-   {
-    "dauer": 580.6233706474304,
-    "ersteller_verkauft": false,
-    "kaeufer": 717,
-    "mint": "6FHoeW7cQ2mBpmHJWDdBcbpT5MdrKBYQGtDLmbEhpump",
-    "name": "Man from the Future",
-    "sol": 84.43934910599968,
-    "spaet": false,
-    "symbol": "CASTRO",
-    "t": 1798465697.925384
-   },
-   {
-    "dauer": 73.09760594367981,
-    "ersteller_verkauft": false,
-    "kaeufer": 38,
-    "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump",
-    "name": "NORA",
-    "sol": 84.85998402499993,
-    "spaet": false,
-    "symbol": "NORA",
-    "t": 1798465872.4931114
-   },
    {
     "mint": "GsxnCsEJkxK9mN3YtvPPVjijqFvszTPVD8UMaRSHpump",
     "spaet": true,
@@ -1355,6 +1332,28 @@
     "spaet": false,
     "symbol": "FOX",
     "t": 1798468745.3958266
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7TjtU8y7HN4SeX3mnZm3vCQ2ra9ZM5pX7aLviBHLpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798469236.3274643
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "44e7agPjzot2LJq9SEAtTAPM6c8rSd4hkHzShSntpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798469335.9202034
    }
   ],
   "uebersicht": 1798468812.6085465
