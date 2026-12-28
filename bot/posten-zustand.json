@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9812,
+ "laeufe": 9813,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,37 +1233,6 @@
    1798483508.6406147
   ],
   "stunde": [
-   {
-    "mint": "EfT3PhqcPd7QtcqiCV8Ac53Zee5tXq91b47oLvkMpump",
-    "spaet": true,
-    "t": 1798481497.2393699
-   },
-   {
-    "mint": "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump",
-    "spaet": true,
-    "t": 1798481518.0063396
-   },
-   {
-    "mint": "8kuX4S5tT7DDcErFLNhwsotpWKC1HV8PTYEbmMMcpump",
-    "spaet": true,
-    "t": 1798481624.0377765
-   },
-   {
-    "mint": "4HYJrzcz8Atqb7ButxMdmRxQ2nD4LMmQ7TTXAQCjpump",
-    "spaet": true,
-    "t": 1798481655.1149487
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
-    "name": "WAR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WAR",
-    "t": 1798481740.3378909
-   },
    {
     "mint": "FALgevMF8kuKUouVJQdh3BYCZY3BXaU2WH8jxoUepump",
     "spaet": true,
@@ -1558,6 +1527,39 @@
     "spaet": false,
     "symbol": "JUMP",
     "t": 1798485067.61883
+   },
+   {
+    "dauer": 466.4567015171051,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "ETiTVQsbdaNwQE2LUSbAmpAq46FFq9imEmdyU1vNpump",
+    "name": "Jensen Haungs Leather Jacket ",
+    "sol": -0.40507205800000046,
+    "spaet": false,
+    "symbol": "JHLJ",
+    "t": 1798485105.6067364
+   },
+   {
+    "dauer": 172.93997883796692,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "BajaSCm5cQdqV453cQbyA92vyL4eTEVCunBqkmkDpump",
+    "name": "Loneliness",
+    "sol": 4.144370196000004,
+    "spaet": false,
+    "symbol": "Lone",
+    "t": 1798485222.5309353
+   },
+   {
+    "dauer": 0.0002732276916503906,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump",
+    "name": "GoProInu",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GPROINU",
+    "t": 1798485341.2564683
    }
   ],
   "uebersicht": 1798484410.5446815
