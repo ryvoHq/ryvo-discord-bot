@@ -1224,48 +1224,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9811,
+ "laeufe": 9812,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798481353.7994552,
    1798482009.3945622,
    1798482610.0740256,
    1798483508.6406147
   ],
   "stunde": [
-   {
-    "mint": "3L5zwh3iAD9L4o9zg6734nBbcf2LZB818uhHzbbJpump",
-    "spaet": true,
-    "t": 1798481191.424746
-   },
-   {
-    "dauer": 200.97131085395813,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "4iZqSeX1w1zvyBdbnTaS8WpViTmUsQw8ZCsP36azpump",
-    "name": "CATECOIN",
-    "sol": 0.3841017749999984,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798481263.0882423
-   },
-   {
-    "dauer": 384.8846049308777,
-    "ersteller_verkauft": false,
-    "kaeufer": 281,
-    "mint": "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi",
-    "name": "PQ402",
-    "sol": 79.16163338899983,
-    "spaet": false,
-    "symbol": "PQPAY",
-    "t": 1798481332.408715
-   },
-   {
-    "mint": "KUuvXsCkXXLW5b2EEdmZKPysmomuRusy6ed6LHipump",
-    "spaet": true,
-    "t": 1798481476.8278859
-   },
    {
     "mint": "EfT3PhqcPd7QtcqiCV8Ac53Zee5tXq91b47oLvkMpump",
     "spaet": true,
@@ -1558,6 +1525,39 @@
     "mint": "7CJKHXXCBKj63tKHAUoY7JE28hKrTx1hRT1ZUSzypump",
     "spaet": true,
     "t": 1798484627.9561722
+   },
+   {
+    "dauer": 0.012314558029174805,
+    "ersteller_verkauft": false,
+    "kaeufer": 5,
+    "mint": "38AxXeTf3bDKGVX49fE9bJMTnHTymRW5LbizPCEtEMqQ",
+    "name": "The Bitcoin Dog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITDOG",
+    "t": 1798484870.8714025
+   },
+   {
+    "dauer": 14.001168012619019,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "9dZpWRPkPzZS3CmymxV6kGuQtScL2oyEv4zaGXcCpump",
+    "name": "Independent Publisher",
+    "sol": 84.52047802499997,
+    "spaet": false,
+    "symbol": "PUBLISHER",
+    "t": 1798484897.5372834
+   },
+   {
+    "dauer": 316.58694863319397,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "EoCcrmuURFQrfFwFoXnmCiSt5S4JFNmhw2uGTMcjpump",
+    "name": "JUMP COIN",
+    "sol": 2.123197186000003,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1798485067.61883
    }
   ],
   "uebersicht": 1798484410.5446815
