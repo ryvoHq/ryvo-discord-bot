@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9709,
+ "laeufe": 9710,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,28 +1234,6 @@
    1798456233.605509
   ],
   "stunde": [
-   {
-    "dauer": 269.8627235889435,
-    "ersteller_verkauft": true,
-    "kaeufer": 463,
-    "mint": "CFbbR8iHvDV2gWzNPWk2xyzJTvbEdXou7Du161hrpump",
-    "name": "Vera Test 2",
-    "sol": 83.93758632299998,
-    "spaet": false,
-    "symbol": "VTEST2",
-    "t": 1798453173.9337778
-   },
-   {
-    "dauer": 346.8146209716797,
-    "ersteller_verkauft": false,
-    "kaeufer": 428,
-    "mint": "4ZzuTzYLBoHBLX8ksYsKhweyUyCHTtQdjEHfcr5wpump",
-    "name": "The Final Coin",
-    "sol": 46.53228330999994,
-    "spaet": false,
-    "symbol": "COIN",
-    "t": 1798453221.8420086
-   },
    {
     "dauer": 113.39367818832397,
     "ersteller_verkauft": true,
@@ -1428,6 +1406,22 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798456424.9486263
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6ZhmvuLfNM1cnBvKcJ68fnmzzFuo9RNpbzcYfZRPpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798456600.9568238
+   },
+   {
+    "mint": "BaKxMNKHonXNuXvwUSG75Jc7wF62rozZRwedECUhpump",
+    "spaet": true,
+    "t": 1798456647.7702715
    }
   ],
   "uebersicht": 1798453448.2366326
