@@ -1227,56 +1227,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9868,
+ "laeufe": 9869,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798498872.4800205
   ],
   "stunde": [
-   {
-    "dauer": 230.86477327346802,
-    "ersteller_verkauft": true,
-    "kaeufer": 243,
-    "mint": "FQy9XezJaHcovJrGCsFkaKkXV61mfV31aucaKhkspump",
-    "name": "mAIrrage",
-    "sol": 67.33042060900002,
-    "spaet": false,
-    "symbol": "mAIrrage",
-    "t": 1798497456.0821173
-   },
-   {
-    "dauer": 169.67540884017944,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "9QjeTY2GMZrFswdjrkSBNK8KxeFi4p5CNExN7r2zpump",
-    "name": "Moon and Shadow",
-    "sol": 85.14714343899995,
-    "spaet": false,
-    "symbol": "M&S",
-    "t": 1798497471.2972806
-   },
-   {
-    "mint": "2Bm7vrUZAJg7CaVgu9XfQeiVPb39ANtjCEmYaBXBpump",
-    "spaet": true,
-    "t": 1798497525.3263628
-   },
-   {
-    "mint": "TvxEg8unxCjSjH1f2nyeCFxRce6f2ZH6f1A85kJpump",
-    "spaet": true,
-    "t": 1798497652.9817767
-   },
-   {
-    "dauer": 368.2888894081116,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump",
-    "name": "XColonist",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "XCOL",
-    "t": 1798497662.85279
-   },
    {
     "dauer": 144.4622941017151,
     "ersteller_verkauft": true,
@@ -1483,6 +1440,27 @@
     "spaet": false,
     "symbol": "Kayne",
     "t": 1798500721.1384032
+   },
+   {
+    "mint": "CDaM41RkSSF8H9j3Gk74GWJRzBzEAaiUuzgzgM21pump",
+    "spaet": true,
+    "t": 1798501083.7947576
+   },
+   {
+    "dauer": 9.48808741569519,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5aCT8ATo26p3eJ4exz3d3sTuv1iU8gx2gNnmkJHwpump",
+    "name": "YE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Kayne",
+    "t": 1798501127.5037916
+   },
+   {
+    "mint": "9DDvbd1QAcUffPKKKJ57odPSWGpn4xgd6LwjEw85pump",
+    "spaet": true,
+    "t": 1798501182.3994422
    }
   ],
   "uebersicht": 1798500072.5069637
