@@ -1218,7 +1218,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9577,
+ "laeufe": 9578,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1226,27 +1226,6 @@
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "mint": "7zeEk6TCMKXtDsx9rfNqjK8VzDCn5VoeHpVjGdyJpump",
-    "spaet": true,
-    "t": 1798415968.6567516
-   },
-   {
-    "mint": "6bs9sEMVKwhcYNqqTqmpZnNPGFVfZmFBG2JmKN6upump",
-    "spaet": true,
-    "t": 1798415979.7719138
-   },
-   {
-    "dauer": 565.5929651260376,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "6rYAXmp4VL98ZYSWfPp9RWkEq3p7DK8mNEvmnnyzpump",
-    "name": "falling guy",
-    "sol": -0.0994472920000001,
-    "spaet": false,
-    "symbol": "fg",
-    "t": 1798416157.032991
-   },
    {
     "dauer": 678.847407579422,
     "ersteller_verkauft": false,
@@ -1454,6 +1433,28 @@
     "spaet": false,
     "symbol": "FERSPE",
     "t": 1798419463.4642525
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+    "name": "Looksmaxing King",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CLAVICULAR",
+    "t": 1798419691.9793577
+   },
+   {
+    "dauer": 156.86030840873718,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "6KhxfRDr7mqiwAZWbNY3cCvxRDxMuENvuCcdfefTpump",
+    "name": "stimi",
+    "sol": 1.470440793,
+    "spaet": false,
+    "symbol": "$stimi",
+    "t": 1798419735.5068576
    }
   ],
   "uebersicht": 1798419262.5575457
@@ -1497,16 +1498,16 @@
    "zeit": 1798408876.4946892
   },
   "fvg:xyz:GOLD": {
-   "t": 1798383600000,
-   "zeit": 1798387551.5402172
+   "t": 1798416000000,
+   "zeit": 1798419860.4723809
   },
   "fvg:xyz:SP500": {
    "t": 1798200000000,
    "zeit": 1798203793.5166278
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798354800000,
-   "zeit": 1798358616.3113894
+   "t": 1798416000000,
+   "zeit": 1798419860.4723809
   },
   "smt:BTC:ETH": {
    "t": 1798354800000,
