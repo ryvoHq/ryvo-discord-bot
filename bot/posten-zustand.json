@@ -1220,21 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9662,
+ "laeufe": 9663,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "ECMnwuS4zEsxkGZFpprzKjy9dP97WFC9aqpFBXfXpump",
-    "spaet": true,
-    "t": 1798440009.951536
-   },
-   {
-    "mint": "5hQhVncnk74cQ76Q8FRJmrirUdbKNFrGhjfhprmfpump",
-    "spaet": true,
-    "t": 1798440015.182626
-   },
    {
     "mint": "77Xfahsv1cJBbWy2iDdbFANKfr5Jd8rMFXzYz2Fypump",
     "spaet": true,
@@ -1281,6 +1271,28 @@
     "spaet": false,
     "symbol": "TEPE",
     "t": 1798442796.9504037
+   },
+   {
+    "dauer": 254.33178758621216,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "98LZp2hCPHYQFYiYZRoKe4GCAq8LaYus5XjncB8Tpump",
+    "name": "ULTRAPAID",
+    "sol": 0.5166971589999997,
+    "spaet": false,
+    "symbol": "ULTRA",
+    "t": 1798443442.9424047
+   },
+   {
+    "dauer": 109.20976877212524,
+    "ersteller_verkauft": false,
+    "kaeufer": 236,
+    "mint": "2pAzmkXDdmQqE95dQM65sJsJ7GsSGYmyarvyneZwpump",
+    "name": "messiAMM",
+    "sol": 67.82820930099993,
+    "spaet": false,
+    "symbol": "MESSIAMM",
+    "t": 1798443468.3373375
    }
   ],
   "uebersicht": 1798442464.7307732
