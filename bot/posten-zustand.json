@@ -1227,24 +1227,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9869,
+ "laeufe": 9870,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798498872.4800205
   ],
   "stunde": [
-   {
-    "dauer": 144.4622941017151,
-    "ersteller_verkauft": true,
-    "kaeufer": 53,
-    "mint": "BgX8dtKhVUm95dKNFFshgCijWNtG1zy8k3t1MKwppump",
-    "name": "Kanye",
-    "sol": 28.977130079999984,
-    "spaet": false,
-    "symbol": "YE",
-    "t": 1798497856.043851
-   },
    {
     "mint": "4Ex9uN6tf9Pm68LtnQjn4x1bHYzH7A1qc9nHGjyjaihL",
     "spaet": true,
@@ -1461,6 +1450,28 @@
     "mint": "9DDvbd1QAcUffPKKKJ57odPSWGpn4xgd6LwjEw85pump",
     "spaet": true,
     "t": 1798501182.3994422
+   },
+   {
+    "dauer": 7.198955535888672,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5VMYSzrkX5QubA1V9V5JJtrrVJ1rJeDWFHGtyGwhpump",
+    "name": "YE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Kayne",
+    "t": 1798501409.184142
+   },
+   {
+    "dauer": 270.5074534416199,
+    "ersteller_verkauft": true,
+    "kaeufer": 121,
+    "mint": "5PiurMzjTHKHRQMm6VPosJospxUeTLwThUYvJVAopump",
+    "name": "Cuba Monitor",
+    "sol": 66.120602679,
+    "spaet": false,
+    "symbol": "CubaMonitor",
+    "t": 1798501536.4198086
    }
   ],
   "uebersicht": 1798500072.5069637
