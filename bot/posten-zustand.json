@@ -1218,41 +1218,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9580,
+ "laeufe": 9581,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798416791.3925407,
    1798418662.0612776
   ],
   "stunde": [
-   {
-    "dauer": 1067.5454232692719,
-    "ersteller_verkauft": true,
-    "kaeufer": 646,
-    "mint": "FH9u3yMxguWRuEnPcif9JNfgyHu2s3ML6rwXP4iWpump",
-    "name": "Baby Hedwig",
-    "sol": 78.66510655499974,
-    "spaet": false,
-    "symbol": "BABYHEDWIG",
-    "t": 1798416739.6132085
-   },
-   {
-    "dauer": 696.2034606933594,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "7Yt8ScfMAvT7VA8NtRvAAhiGghGFcPVj8BbeVhAjpump",
-    "name": "tappstream",
-    "sol": 0.9165344220000002,
-    "spaet": false,
-    "symbol": "TAPPSTREAM",
-    "t": 1798416754.764271
-   },
-   {
-    "mint": "dkwoeyMxk9LoGJH78ECCLzLayGHMGne6c846GUFpump",
-    "spaet": true,
-    "t": 1798416772.82166
-   },
    {
     "mint": "F3jihPaC7m3vFJJcxbb2RUdhiXC3xcb56H4a8ni3pump",
     "spaet": true,
@@ -1444,6 +1416,28 @@
     "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
     "spaet": true,
     "t": 1798420106.7480423
+   },
+   {
+    "dauer": 125.15173530578613,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "H96Pspqez1yvHVuHymAJsqyoayQEpuonc8N31wzQpump",
+    "name": "Quanticular",
+    "sol": 85.12676906899995,
+    "spaet": false,
+    "symbol": "Quant",
+    "t": 1798420293.040231
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GDUYtraDTx8MNbrZeEh21dDhkMjQQFih79EYvvPQpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798420358.8864787
    }
   ],
   "uebersicht": 1798419262.5575457
