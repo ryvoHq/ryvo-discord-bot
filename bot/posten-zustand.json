@@ -1218,57 +1218,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9568,
+ "laeufe": 9569,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798416791.3925407
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump",
-    "name": "Clark",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CLARK",
-    "t": 1798413440.2075572
-   },
-   {
-    "dauer": 353.45590901374817,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "AjkjYBr19YqH3iPRASS4Ly7AZyaEVhPhcvY8C7k8pump",
-    "name": "LONG CAT",
-    "sol": 0.25479516600000074,
-    "spaet": false,
-    "symbol": "LONG CAT",
-    "t": 1798413448.3465712
-   },
-   {
-    "dauer": 345.7513544559479,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "4uKnhUbxkQ9d1HYZFswzTTjwPAUH5rcXP9ELnbRszyaV",
-    "name": "Pocket Cloud",
-    "sol": 0.06156621900000009,
-    "spaet": false,
-    "symbol": "CLOUD",
-    "t": 1798413530.1741257
-   },
-   {
-    "dauer": 201.47509241104126,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "3BYJz64XZUeXL5KVbTW8YaNE5EQKEFNMn3vWQ7PQpump",
-    "name": "Last Chance 2027",
-    "sol": 0.7520183050000002,
-    "spaet": false,
-    "symbol": "LAST27",
-    "t": 1798413542.22785
-   },
    {
     "dauer": 308.63849449157715,
     "ersteller_verkauft": false,
@@ -1445,6 +1401,27 @@
     "mint": "dkwoeyMxk9LoGJH78ECCLzLayGHMGne6c846GUFpump",
     "spaet": true,
     "t": 1798416772.82166
+   },
+   {
+    "mint": "F3jihPaC7m3vFJJcxbb2RUdhiXC3xcb56H4a8ni3pump",
+    "spaet": true,
+    "t": 1798416923.7122955
+   },
+   {
+    "mint": "5rri5VhM8HTAGDmukD77Ajme9UUyr3L59zLg9eAppump",
+    "spaet": true,
+    "t": 1798416976.1969817
+   },
+   {
+    "dauer": 192.8533673286438,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "HFjjyrivENZ4RjxBYWCkcTXqrpwsLhKKm9MFZqKdLg9V",
+    "name": "Cosmic Hippo",
+    "sol": -0.11960261199999972,
+    "spaet": false,
+    "symbol": "HIPPO",
+    "t": 1798417082.9869747
    }
   ],
   "uebersicht": 1798415592.2841244
