@@ -1227,60 +1227,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9861,
+ "laeufe": 9862,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798495823.5838587,
    1798496423.6083586,
    1798497023.6457167,
    1798498872.4800205
   ],
   "stunde": [
-   {
-    "dauer": 314.2717230319977,
-    "ersteller_verkauft": true,
-    "kaeufer": 401,
-    "mint": "AY8LczGV5kFkd9rYcJqpmHurxmikQY9KjMM3M3pPpump",
-    "name": "Xlayer",
-    "sol": 80.12086020199999,
-    "spaet": false,
-    "symbol": "XLAYER",
-    "t": 1798495585.3770077
-   },
-   {
-    "dauer": 272.33210611343384,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "BDX9vnfX5cDgLWGcuEhbRzmaYYtZjTbjRJhH4xVKpump",
-    "name": "PUMP",
-    "sol": 0.2829971950000001,
-    "spaet": false,
-    "symbol": "PUMP ",
-    "t": 1798495676.7742448
-   },
-   {
-    "dauer": 465.9724521636963,
-    "ersteller_verkauft": true,
-    "kaeufer": 518,
-    "mint": "FDpxSsoTeMiS7NbbXj85tcbrKoGqSMoXywwT65JDpump",
-    "name": "Molly⁠coin",
-    "sol": 75.29200334499997,
-    "spaet": false,
-    "symbol": "MOLLY",
-    "t": 1798495820.057309
-   },
-   {
-    "dauer": 301.45677518844604,
-    "ersteller_verkauft": false,
-    "kaeufer": 309,
-    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
-    "name": "ye",
-    "sol": 72.51574461999981,
-    "spaet": false,
-    "symbol": "YE",
-    "t": 1798495865.9272788
-   },
    {
     "dauer": 121.20892786979675,
     "ersteller_verkauft": true,
@@ -1486,6 +1441,33 @@
     "spaet": false,
     "symbol": "CALL",
     "t": 1798499123.0991282
+   },
+   {
+    "dauer": 1189.500445842743,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9fdw3XPbEX817wJ9ngukt6Z2L4P7uY7Ew45CEZnWpump",
+    "name": "67%",
+    "sol": -0.6186097389999965,
+    "spaet": false,
+    "symbol": "SXSN",
+    "t": 1798499279.8666058
+   },
+   {
+    "dauer": 4.808639049530029,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6D1JG6WDGTR4UqTkrfJqsVhaXsySUe8uGiv5WCbPpump",
+    "name": "YE",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Kayne",
+    "t": 1798499317.0409274
+   },
+   {
+    "mint": "QF2DpGfrYQ8QCPsy4cMQjkUwmDJiAFbMoyvfCJDpump",
+    "spaet": true,
+    "t": 1798499364.1599894
    }
   ],
   "uebersicht": 1798496423.6083586
