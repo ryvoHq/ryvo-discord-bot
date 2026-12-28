@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9751,
+ "laeufe": 9752,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1232,16 +1232,6 @@
    1798465722.0017085
   ],
   "stunde": [
-   {
-    "mint": "CbQWnuAKDGuqbnTLSBZSbXawS5Rp7p2MjMAcCsBGpump",
-    "spaet": true,
-    "t": 1798464756.3278177
-   },
-   {
-    "mint": "GhcbL9Wyvgz4SGt4geeThtmJrHiYqH8diuxf1RKwpump",
-    "spaet": true,
-    "t": 1798464818.5063798
-   },
    {
     "dauer": 43.20837354660034,
     "ersteller_verkauft": false,
@@ -1375,6 +1365,22 @@
     "spaet": false,
     "symbol": "BEAR",
     "t": 1798467867.657159
+   },
+   {
+    "mint": "H6hAcH6v72UnRtZeF9Fv4iU9robA7CxTckBzpT1wpump",
+    "spaet": true,
+    "t": 1798468373.850959
+   },
+   {
+    "dauer": 209.60120701789856,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "58FZVNTLtkNQ3PoS9M3Dsgjan3nFy1uiy5dTwCQapump",
+    "name": "MENACE",
+    "sol": 1.774110175,
+    "spaet": false,
+    "symbol": "MENACE",
+    "t": 1798468375.3499193
    }
   ],
   "uebersicht": 1798465122.18364
