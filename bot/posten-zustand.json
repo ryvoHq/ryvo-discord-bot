@@ -1220,30 +1220,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9612,
+ "laeufe": 9613,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798425972.3917472,
    1798428626.21972
   ],
   "stunde": [
-   {
-    "dauer": 2673.7251403331757,
-    "ersteller_verkauft": true,
-    "kaeufer": 751,
-    "mint": "EmrCizrMwS9bypGYoL9w8g2fgUHjdQgbBoKQEK1vpump",
-    "name": "ClavicularCoin",
-    "sol": 66.21132837799968,
-    "spaet": false,
-    "symbol": "CLAVICULAR",
-    "t": 1798425731.8248801
-   },
-   {
-    "mint": "1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump",
-    "spaet": true,
-    "t": 1798425787.1860526
-   },
    {
     "mint": "GYufBJShzug55HzRnaYpVayqTCqGZVTHn3jzkSkQxi7h",
     "spaet": true,
@@ -1395,6 +1378,32 @@
     "spaet": false,
     "symbol": "ELIZABETH",
     "t": 1798428785.7350924
+   },
+   {
+    "mint": "5xoq1xaJrSPAfA6Bcz7mVcfW3ZSemS4hCy7uQRKfpump",
+    "spaet": true,
+    "t": 1798429390.9637697
+   },
+   {
+    "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+    "spaet": true,
+    "t": 1798429428.5482612
+   },
+   {
+    "mint": "EZWo2HxjuF9T7JzTN1jiK5QnT31QmjMQy8UCWWVvpump",
+    "spaet": true,
+    "t": 1798429476.4681098
+   },
+   {
+    "dauer": 72.5428397655487,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "9MGdVfu21MUGEG1KNjLD5w917iFAdK4GQobKAR2Spump",
+    "name": "pump coin ",
+    "sol": 0.4492212229999998,
+    "spaet": false,
+    "symbol": "pump",
+    "t": 1798429492.2873394
    }
   ],
   "uebersicht": 1798427125.7438827
