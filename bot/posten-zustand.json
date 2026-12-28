@@ -1224,48 +1224,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9781,
+ "laeufe": 9782,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798473143.2360182,
    1798475243.4383872,
    1798475593.4261715,
-   1798475893.8264835
+   1798475893.8264835,
+   1798476793.5759976
   ],
   "stunde": [
-   {
-    "dauer": 573.5037052631378,
-    "ersteller_verkauft": false,
-    "kaeufer": 554,
-    "mint": "HykzxcD86mjDqxrpPYj2uPPVTdtNpFP4Ky45mfQ2pump",
-    "name": "El Ave de la Libertad",
-    "sol": 46.495291763000026,
-    "spaet": false,
-    "symbol": "TOCORORO",
-    "t": 1798472910.692614
-   },
-   {
-    "dauer": 124.21115517616272,
-    "ersteller_verkauft": true,
-    "kaeufer": 116,
-    "mint": "4Uty2F7RxbFRR3XPyn3ExzchsGRiE3aZNvuEELAYpump",
-    "name": "fomoliquid",
-    "sol": 39.941967832000024,
-    "spaet": false,
-    "symbol": "FOMOLIQUID",
-    "t": 1798472989.2310624
-   },
-   {
-    "mint": "2TLmZs5tUEVSX7CzCfzZ61afokff6yDs1hn9DDc3pump",
-    "spaet": true,
-    "t": 1798473001.2606568
-   },
-   {
-    "mint": "CEiiaLXYmJYbYKBiRYMFSa2oT6zEeDn3J7r1bDzxFFpd",
-    "spaet": true,
-    "t": 1798473008.332347
-   },
    {
     "mint": "A2aGTeJx6hNFjZYbdgvfyrxGWAQxdHr8Tj2S9AQTJ9Ao",
     "spaet": true,
@@ -1526,6 +1494,44 @@
     "mint": "DcKSdNAJ1ptXsLpvrrurFN8r8wR29wr1Nuaf5TMgpump",
     "spaet": true,
     "t": 1798476441.205857
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "YHgBhbDcnQSHcb9DU58bZmF5inu4PjMZY81xuxmpump",
+    "name": "UGR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798476575.157992
+   },
+   {
+    "dauer": 357.43894052505493,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "E5rSkia2NwANd4K1i5RKtQR6oBTrSjWkJWHNaV8Vpump",
+    "name": "chartupp",
+    "sol": 0.04221876300000005,
+    "spaet": false,
+    "symbol": "chartupp",
+    "t": 1798476610.7398934
+   },
+   {
+    "dauer": 874.8873255252838,
+    "ersteller_verkauft": false,
+    "kaeufer": 560,
+    "mint": "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump",
+    "name": "ORC",
+    "sol": 85.4654711489998,
+    "spaet": false,
+    "symbol": "ORC",
+    "t": 1798476670.3906796
+   },
+   {
+    "mint": "7rwNCP5AbS5F1jntWsjwYJeQtq6KAbVWXHrw28KRpump",
+    "spaet": true,
+    "t": 1798476755.7228649
    }
   ],
   "uebersicht": 1798473443.7691681
