@@ -1227,111 +1227,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9844,
+ "laeufe": 9845,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798491973.9394608,
    1798492574.2852743,
-   1798492574.2852743
+   1798492574.2852743,
+   1798494623.6982405
   ],
   "stunde": [
-   {
-    "mint": "Bp2Nv1o8FcAzAk6N2cYim4fhvCFGa7oSAd2Am9h6pump",
-    "spaet": true,
-    "t": 1798490778.8919709
-   },
-   {
-    "mint": "AGnMqqh9Pu9MkC8bJYXhi5Fo1jRzJaWCbNrtuMjSN2ZX",
-    "spaet": true,
-    "t": 1798490782.9834635
-   },
-   {
-    "mint": "CNA66zJtdAWaddHYPLk9iGdLU1BRNZ2Vz2STPqugpump",
-    "spaet": true,
-    "t": 1798490786.1893506
-   },
-   {
-    "mint": "ArjeB4BQdctgoL7mCoha6wKzAe2nFHHjbjLETbf4StSG",
-    "spaet": true,
-    "t": 1798490795.729694
-   },
-   {
-    "mint": "Gx4HxPZ8Soewgn5reZ4SEVeGD9vTGiTiSiQZk7omxgZa",
-    "spaet": true,
-    "t": 1798490801.6292603
-   },
-   {
-    "mint": "GWupzDVxUwyZM4gXQgfgg1uT4isaGYKTijp6VRRgTHcD",
-    "spaet": true,
-    "t": 1798490802.0684106
-   },
-   {
-    "mint": "J5r6YzFMvLYEttatKbwKc9MfGfXEERiqtWbpGRw2a5jE",
-    "spaet": true,
-    "t": 1798490805.4145484
-   },
-   {
-    "mint": "D1erxW4U75Gzb38mN3HkdxaMSZUBa1Ezx24u2SieThnn",
-    "spaet": true,
-    "t": 1798490814.1833684
-   },
-   {
-    "mint": "DQTKixvTe8hnG93qsBqjX9sYYoao6mDAG8VGdgTpump",
-    "spaet": true,
-    "t": 1798490814.4928246
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "SzT1ZHXfWeDYrDfyMciArFXPMnECm1Mo4FXVsUapump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798490815.6718845
-   },
-   {
-    "mint": "6acmZRW9HZ3s8z6TmKpnFQwYV8vPjgcfXmx1YgHmpump",
-    "spaet": true,
-    "t": 1798490845.1059754
-   },
-   {
-    "mint": "6QqfLFubB1iwzFzc5RutQidM6toeRDNdzMzwxZJvpump",
-    "spaet": true,
-    "t": 1798490868.428215
-   },
-   {
-    "mint": "B461ujxMqcCwToZ4ysvSeqEL8r6K2D1ZWmTKRCsnF7RN",
-    "spaet": true,
-    "t": 1798490875.9974484
-   },
-   {
-    "mint": "HibAw27EQ9XwwQRzGd51y4uYYuiP4UeKHtG8uQ7ppump",
-    "spaet": true,
-    "t": 1798490900.926161
-   },
-   {
-    "mint": "8mtBqqUGssfL3UgekNSkw7Q25a7yXyEWMnuNKbYxpump",
-    "spaet": true,
-    "t": 1798490906.887712
-   },
-   {
-    "mint": "2WdME6LqFk8dpDeiUtLA46sMizgxaeCyVGFYpokBr1d3",
-    "spaet": true,
-    "t": 1798490914.696905
-   },
-   {
-    "mint": "ihDDc8WCoVYrUE2vKgaExQEf9ioiQ5kh6bych39bgX2",
-    "spaet": true,
-    "t": 1798490965.076955
-   },
-   {
-    "mint": "2RJnBLWotMwQwbFNkD3E921RWYhMis2drhFQy6p3VJhF",
-    "spaet": true,
-    "t": 1798490982.435252
-   },
    {
     "mint": "A3fPus5VHaGcqMLQfoXURN1ewrpFjGtQHXfm2p45pump",
     "spaet": true,
@@ -1534,6 +1439,22 @@
     "spaet": false,
     "symbol": "warcoin",
     "t": 1798493713.5883763
+   },
+   {
+    "dauer": 353.6807999610901,
+    "ersteller_verkauft": true,
+    "kaeufer": 516,
+    "mint": "CSHu3t1RqC61snCRUoi744aZ3611e3SomVLQVpFFpump",
+    "name": "Pirate Coin",
+    "sol": 49.99670422099993,
+    "spaet": false,
+    "symbol": "Pirate",
+    "t": 1798494503.513083
+   },
+   {
+    "mint": "4XkZT4SikUSrzicpZWDXBX3XYrwf6inoAkqcTk1cpump",
+    "spaet": true,
+    "t": 1798494554.6838202
    }
   ],
   "uebersicht": 1798492574.2852743
