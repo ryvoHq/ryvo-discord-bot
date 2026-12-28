@@ -1224,48 +1224,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9778,
+ "laeufe": 9779,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798472179.9130912,
    1798473143.2360182,
    1798475243.4383872,
-   1798475593.4261715
+   1798475593.4261715,
+   1798475893.8264835
   ],
   "stunde": [
-   {
-    "dauer": 24.38772702217102,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "A8BtCfFrQmKZeh4ADGX3dPitn5jB7FEQ9snC4t59pump",
-    "name": "CigarCoin",
-    "sol": 85.00535909000001,
-    "spaet": false,
-    "symbol": "Cigar",
-    "t": 1798472064.9045465
-   },
-   {
-    "dauer": 1227.338327407837,
-    "ersteller_verkauft": false,
-    "kaeufer": 594,
-    "mint": "4H485KTnDe36gsCKkVHDrS23BQSvU76Ls1EAaS3Kpump",
-    "name": "BlackDesk",
-    "sol": 88.45421016399959,
-    "spaet": false,
-    "symbol": "BLACKDESK",
-    "t": 1798472103.1927495
-   },
-   {
-    "mint": "HS5Ycy1FiUYy3QhWKfpn31eQwXRc2Hua5bKZL4hYpump",
-    "spaet": true,
-    "t": 1798472163.4379253
-   },
-   {
-    "mint": "7Ujn5Rtp53RodXb68MEnJyQc9bqGgqpgGbDSz2t5pump",
-    "spaet": true,
-    "t": 1798472243.9004006
-   },
    {
     "mint": "2j1Eo4Mvtv2jS31xWp1ikEKpqxrS3DBfs28sgBVcpump",
     "spaet": true,
@@ -1509,6 +1477,49 @@
     "mint": "7BgejQPwv1BeDccLTZvLBJ1BVF9AZpWQhdAJnvySpump",
     "spaet": true,
     "t": 1798475524.7408333
+   },
+   {
+    "dauer": 109.55329251289368,
+    "ersteller_verkauft": true,
+    "kaeufer": 207,
+    "mint": "7Bb2nNnrmQsUyiLfGyAcDYZ2QeUKam5Ykhti2zk8pump",
+    "name": "snoovatar",
+    "sol": 85.00535945399993,
+    "spaet": false,
+    "symbol": "snoovatar",
+    "t": 1798475616.671785
+   },
+   {
+    "mint": "HuSbXKA3U98GkvFvYfan3khKyGjtdbM4jUkY3XhQSZAh",
+    "spaet": true,
+    "t": 1798475680.710507
+   },
+   {
+    "mint": "7WGbpRLVHbSDUoAmFUdHkjQ7CLDePUAMnWuSgKgypump",
+    "spaet": true,
+    "t": 1798475811.8006094
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GzNTaQtgWhw9CSCYcsmv3QHdKvZpEFjJa3d2GaGpump",
+    "name": "UGR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798475836.0311053
+   },
+   {
+    "dauer": 315.75351548194885,
+    "ersteller_verkauft": true,
+    "kaeufer": 600,
+    "mint": "AH1SJELpSbpBdExEcXs4aMEeiWcuZT6CyQWdLBCMpump",
+    "name": "LET CUBA LIVE",
+    "sol": 84.71208561999977,
+    "spaet": false,
+    "symbol": "LCL",
+    "t": 1798475848.54064
    }
   ],
   "uebersicht": 1798473443.7691681
