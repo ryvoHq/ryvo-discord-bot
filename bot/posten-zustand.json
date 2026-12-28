@@ -1224,48 +1224,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9824,
+ "laeufe": 9825,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798485985.3993812,
    1798487185.4659076,
-   1798487485.2428887
+   1798487485.2428887,
+   1798488918.1706436
   ],
   "stunde": [
-   {
-    "dauer": 316.58694863319397,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "EoCcrmuURFQrfFwFoXnmCiSt5S4JFNmhw2uGTMcjpump",
-    "name": "JUMP COIN",
-    "sol": 2.123197186000003,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1798485067.61883
-   },
-   {
-    "dauer": 466.4567015171051,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "ETiTVQsbdaNwQE2LUSbAmpAq46FFq9imEmdyU1vNpump",
-    "name": "Jensen Haungs Leather Jacket ",
-    "sol": -0.40507205800000046,
-    "spaet": false,
-    "symbol": "JHLJ",
-    "t": 1798485105.6067364
-   },
-   {
-    "dauer": 172.93997883796692,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "BajaSCm5cQdqV453cQbyA92vyL4eTEVCunBqkmkDpump",
-    "name": "Loneliness",
-    "sol": 4.144370196000004,
-    "spaet": false,
-    "symbol": "Lone",
-    "t": 1798485222.5309353
-   },
    {
     "dauer": 0.0002732276916503906,
     "ersteller_verkauft": false,
@@ -1457,9 +1425,69 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798488572.632885
+   },
+   {
+    "dauer": 256.35298800468445,
+    "ersteller_verkauft": true,
+    "kaeufer": 582,
+    "mint": "HD1JFXGhL26dzbNKbrA74FUWcqF92eWDhsKGdHKpump",
+    "name": "Nayantara",
+    "sol": 82.5743148879999,
+    "spaet": false,
+    "symbol": "Nayantara",
+    "t": 1798488710.5580318
+   },
+   {
+    "dauer": 7.0655622482299805,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "qbnaxf8uPLQBUHcsvSrwvQuMU3bEwHXVQdcJurbpump",
+    "name": "Independent Publisher",
+    "sol": 85.00535907699998,
+    "spaet": false,
+    "symbol": "PUBLISHER",
+    "t": 1798488723.750675
+   },
+   {
+    "dauer": 918.0050139427185,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "ReA5rVhVhSVwsMib12roeGo1uQVb2Uzu8pUtXbcpump",
+    "name": "Sanfa",
+    "sol": 0.10890476199999997,
+    "spaet": false,
+    "symbol": "SANFA",
+    "t": 1798488741.5088365
+   },
+   {
+    "mint": "44n5z11Z2KQjATt4pUQ9nUxbTupC1AHHGANg9Xpgm7kQ",
+    "spaet": true,
+    "t": 1798488747.5543344
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HwSAvf8AbKUNzzYYCGhhBtE3VfgtAQfQ43jDoPuspump",
+    "name": "AGI 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AGI2027",
+    "t": 1798488768.4554381
+   },
+   {
+    "dauer": 38.26564836502075,
+    "ersteller_verkauft": true,
+    "kaeufer": 104,
+    "mint": "4bvZoWktmp9cQWxDNgpcoZocdppyknTS95nNoWespump",
+    "name": "Dr. Cohen",
+    "sol": 85.96057593999996,
+    "spaet": false,
+    "symbol": "Cohen",
+    "t": 1798488814.2384417
    }
   ],
-  "uebersicht": 1798484410.5446815
+  "uebersicht": 1798488918.1706436
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
