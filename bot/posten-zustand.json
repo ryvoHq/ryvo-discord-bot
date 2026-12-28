@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9742,
+ "laeufe": 9743,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,17 +1233,6 @@
    1798465722.0017085
   ],
   "stunde": [
-   {
-    "dauer": 95.06493186950684,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "8N77bmr8AhgzCztJMqvWBr97wVqoUSqw5UbaTyJipump",
-    "name": "NORA",
-    "sol": 0.5479898320000004,
-    "spaet": false,
-    "symbol": "NORA",
-    "t": 1798462149.3808231
-   },
    {
     "mint": "Fz5fqjveeHCkv4v3aUPmVB4JG1QYwB7UaZvxi4M6pump",
     "spaet": true,
@@ -1380,6 +1369,17 @@
     "spaet": false,
     "symbol": "CASTRO",
     "t": 1798465697.925384
+   },
+   {
+    "dauer": 73.09760594367981,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump",
+    "name": "NORA",
+    "sol": 84.85998402499993,
+    "spaet": false,
+    "symbol": "NORA",
+    "t": 1798465872.4931114
    }
   ],
   "uebersicht": 1798465122.18364
