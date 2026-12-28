@@ -1224,22 +1224,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9725,
+ "laeufe": 9726,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 67.55176663398743,
-    "ersteller_verkauft": false,
-    "kaeufer": 330,
-    "mint": "2s7pcd3D6GD7EGBDjFyGDx94c8QSPh4REdekZQtApump",
-    "name": "WhereWe'reGoing,WeDon'tNeedRoads",
-    "sol": 85.00535945099986,
-    "spaet": false,
-    "symbol": "TNEEDROADS",
-    "t": 1798457293.3753788
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1374,6 +1363,11 @@
     "spaet": false,
     "symbol": "ICE",
     "t": 1798460802.9670236
+   },
+   {
+    "mint": "FPbz8qBywQxwF3kC4arYpenuYgjpyagZJft5KqU6pump",
+    "spaet": true,
+    "t": 1798460915.2647426
    }
   ],
   "uebersicht": 1798457814.7792935
