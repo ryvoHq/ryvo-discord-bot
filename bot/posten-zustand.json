@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9825,
+ "laeufe": 9826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,32 +1234,6 @@
    1798488918.1706436
   ],
   "stunde": [
-   {
-    "dauer": 0.0002732276916503906,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump",
-    "name": "GoProInu",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GPROINU",
-    "t": 1798485341.2564683
-   },
-   {
-    "mint": "PKhgomoWgYktUfx6Q3bwsaa18YnMvfkbBiuA7cgC8GE",
-    "spaet": true,
-    "t": 1798485411.575254
-   },
-   {
-    "mint": "595MkCiF3mwdS5RQ1CwvVMtonJERvVHMKVRx187EEhEf",
-    "spaet": true,
-    "t": 1798485477.9977715
-   },
-   {
-    "mint": "C4AvwVyGvDbC3XovuL4yEd2crkSupAwFL9f6RC7jpump",
-    "spaet": true,
-    "t": 1798485492.4124694
-   },
    {
     "mint": "4iZYekLXXZUW5SQdwdcRdfxy6XyZEmVR7mvnfuPXpump",
     "spaet": true,
@@ -1485,6 +1459,28 @@
     "spaet": false,
     "symbol": "Cohen",
     "t": 1798488814.2384417
+   },
+   {
+    "dauer": 527.3054890632629,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "8naRZAmjvzw27D1EsmPDfkQzBXoNXBiLoDqyTo88pump",
+    "name": "Fuckforex10000%",
+    "sol": 0.693921706,
+    "spaet": false,
+    "symbol": "XAUDT10000",
+    "t": 1798488943.5117362
+   },
+   {
+    "dauer": 735.6239624023438,
+    "ersteller_verkauft": false,
+    "kaeufer": 444,
+    "mint": "5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump",
+    "name": "Scrip",
+    "sol": 79.03932474399953,
+    "spaet": false,
+    "symbol": "SCRIP",
+    "t": 1798489192.4368894
    }
   ],
   "uebersicht": 1798488918.1706436
