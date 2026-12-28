@@ -1224,33 +1224,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9728,
+ "laeufe": 9729,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 204.0859112739563,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "B5KLSK78tFjmSwJDkhkP9E2F81NtXDppy2CyuQAJpump",
-    "name": "Diggo",
-    "sol": 0.15063993800000008,
-    "spaet": false,
-    "symbol": "DIG",
-    "t": 1798458221.4639974
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GrAacXVUCPwBY7vf7FjrNtwPXHZPfCJXeR9Q7WW8pump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798458292.6868472
-   },
    {
     "dauer": 345.6263349056244,
     "ersteller_verkauft": true,
@@ -1330,6 +1308,28 @@
     "mint": "FPbz8qBywQxwF3kC4arYpenuYgjpyagZJft5KqU6pump",
     "spaet": true,
     "t": 1798460915.2647426
+   },
+   {
+    "dauer": 158.66930770874023,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "FcXyfvBi952ZAN1xVcxNSo3PPL7tCHVQEHfwzpW41myu",
+    "name": "Frosty Bear",
+    "sol": 0.6892059660000005,
+    "spaet": false,
+    "symbol": "BEAR",
+    "t": 1798462030.2643218
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DPBSSCBB2L3FxFemeQ7t2eFE13asLHpeeG53RS7Epump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798462039.3759158
    }
   ],
   "uebersicht": 1798461466.9591906
