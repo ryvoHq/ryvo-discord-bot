@@ -1224,52 +1224,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9819,
+ "laeufe": 9820,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798485985.3993812,
-   1798487185.4659076
+   1798487185.4659076,
+   1798487485.2428887
   ],
   "stunde": [
-   {
-    "dauer": 1315.330191373825,
-    "ersteller_verkauft": false,
-    "kaeufer": 234,
-    "mint": "BwRAHfiUyo9GSECPm6xzeYJYU9qa5kBTi5FaFmtGpump",
-    "name": "When Da Yit Gone Flurgin",
-    "sol": -0.03269439999999246,
-    "spaet": false,
-    "symbol": "Flurgin",
-    "t": 1798483603.3461397
-   },
-   {
-    "mint": "JAAX7Y9vfxgFadxyv5gGS4NE8K3EvNaccGxaCs5ipump",
-    "spaet": true,
-    "t": 1798483690.311627
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
-    "name": "Peace Coin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PEACE",
-    "t": 1798483835.8629975
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump",
-    "name": "UGR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798483870.8906121
-   },
    {
     "dauer": 218.00119996070862,
     "ersteller_verkauft": false,
@@ -1509,6 +1472,17 @@
     "spaet": false,
     "symbol": "VERSTAND",
     "t": 1798487006.1802104
+   },
+   {
+    "dauer": 1666.9940345287323,
+    "ersteller_verkauft": true,
+    "kaeufer": 460,
+    "mint": "JCeg6MbyU5HxA86zg4Uc53BUTh6UKNyqeeoy98Popump",
+    "name": "Tequila",
+    "sol": 37.4303406569999,
+    "spaet": false,
+    "symbol": "Tequila",
+    "t": 1798487277.6882114
    }
   ],
   "uebersicht": 1798484410.5446815
