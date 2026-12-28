@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9846,
+ "laeufe": 9847,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1237,22 +1237,6 @@
    1798494623.6982405
   ],
   "stunde": [
-   {
-    "dauer": 56.190800189971924,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "D3A7v7RbnF8SeQ3VFb5Qh4gxYnf6TujsY1zaM7xMqsMZ",
-    "name": "#SOSCuba",
-    "sol": 29.088564442000013,
-    "spaet": false,
-    "symbol": "SosCuba",
-    "t": 1798491490.2912223
-   },
-   {
-    "mint": "42PyovzSdSnj1i9s1RPBe64PGaGPJ2XG2ZWuc7Whpump",
-    "spaet": true,
-    "t": 1798491551.4906719
-   },
    {
     "mint": "3YLdMCYqGbSewBJ1stFG4moVFVfx89vSMV2dpimupump",
     "spaet": true,
@@ -1449,6 +1433,22 @@
     "mint": "QWdaYhg34iphpLc78RUDV2AKRweXsNmGarGoBKSpump",
     "spaet": true,
     "t": 1798494789.6517756
+   },
+   {
+    "mint": "FkqvH4Eo5HgCyKw2Vs6ayyVeUMtUoUD9D5PtBafVPcnZ",
+    "spaet": true,
+    "t": 1798495008.5244684
+   },
+   {
+    "dauer": 343.86083793640137,
+    "ersteller_verkauft": false,
+    "kaeufer": 49,
+    "mint": "7kc8saJLgKHY7oqJdarJnF2FcpF6ayiLbtFAfQrUpump",
+    "name": "Mr 2027 Guy",
+    "sol": 85.30165541699989,
+    "spaet": false,
+    "symbol": "Ketnipz",
+    "t": 1798495117.3713484
    }
   ],
   "uebersicht": 1798492574.2852743
@@ -1513,7 +1513,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-27",
+ "swing_tag": "2026-12-28",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-28"
