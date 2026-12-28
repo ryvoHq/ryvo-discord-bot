@@ -1220,49 +1220,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9606,
+ "laeufe": 9607,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798424172.0773983,
    1798424472.068257,
    1798425671.8290312,
    1798425972.3917472
   ],
   "stunde": [
-   {
-    "dauer": 232.18212461471558,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "G1YHtCoBz98eVeHEV8HqVaLGWvEStf3VV5nFuGfnpump",
-    "name": "Raccoon",
-    "sol": 0.2638903409999999,
-    "spaet": false,
-    "symbol": "RACCOIN",
-    "t": 1798424165.6232514
-   },
-   {
-    "dauer": 591.1076884269714,
-    "ersteller_verkauft": false,
-    "kaeufer": 260,
-    "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-    "name": "Blood Client",
-    "sol": 75.30560077500002,
-    "spaet": false,
-    "symbol": "BLOOD",
-    "t": 1798424210.8915303
-   },
-   {
-    "dauer": 176.45306396484375,
-    "ersteller_verkauft": true,
-    "kaeufer": 70,
-    "mint": "5FTWEAuQcisU89rN7VgVGT2EPpMpSYbXP5EiYRfQGL3Y",
-    "name": "looksmax.org",
-    "sol": 87.96940375400001,
-    "spaet": false,
-    "symbol": "LOOKSMAX",
-    "t": 1798424267.9242563
-   },
    {
     "dauer": 0.003483295440673828,
     "ersteller_verkauft": false,
@@ -1402,6 +1368,11 @@
     "spaet": false,
     "symbol": "ALLESTRA",
     "t": 1798427695.2434065
+   },
+   {
+    "mint": "5GFm8PcfohQoMXtmqpVorkVyhM481VY6Y3K57kwvpump",
+    "spaet": true,
+    "t": 1798427742.8148656
    }
   ],
   "uebersicht": 1798427125.7438827
