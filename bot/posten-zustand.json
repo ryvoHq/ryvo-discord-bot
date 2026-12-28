@@ -1224,51 +1224,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9752,
+ "laeufe": 9753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798465422.1931884,
-   1798465722.0017085
+   1798465722.0017085,
+   1798468812.6085465
   ],
   "stunde": [
-   {
-    "dauer": 43.20837354660034,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "GKaiFvu2xApimkXfqbg9msGekZgBKgq7ypCmwJahpump",
-    "name": "NORA",
-    "sol": 84.999319017,
-    "spaet": false,
-    "symbol": "NORA",
-    "t": 1798465058.667051
-   },
-   {
-    "mint": "BE7B25PVzPjAPhLDmC9rBp33mCyJ9N9vVQbv2z9xpump",
-    "spaet": true,
-    "t": 1798465135.7411456
-   },
-   {
-    "mint": "7H5RNWaPfYFxVhicfyysQkV9AVAvDyFfrcmThHF4pump",
-    "spaet": true,
-    "t": 1798465154.4928792
-   },
-   {
-    "dauer": 541.9640355110168,
-    "ersteller_verkauft": true,
-    "kaeufer": 773,
-    "mint": "9Nv34KpKWiyHUdhGbHjfa8eMRNgekJZidmNexDf6pump",
-    "name": "MetaDEX",
-    "sol": 88.71565895899931,
-    "spaet": false,
-    "symbol": "METADEX",
-    "t": 1798465169.440704
-   },
-   {
-    "mint": "9tb2zGMJWvS5sFE37s8fkeUezw9w9mQ4E1iwdjjKpump",
-    "spaet": true,
-    "t": 1798465189.9405391
-   },
    {
     "dauer": 225.6282021999359,
     "ersteller_verkauft": false,
@@ -1381,9 +1345,31 @@
     "spaet": false,
     "symbol": "MENACE",
     "t": 1798468375.3499193
+   },
+   {
+    "dauer": 814.0678606033325,
+    "ersteller_verkauft": false,
+    "kaeufer": 694,
+    "mint": "5Hb8yj26v9uhjB1KRTM3UQBEZcUXr8SZMrEKoKxppump",
+    "name": "Bunker",
+    "sol": 107.14303463699997,
+    "spaet": false,
+    "symbol": "Bunker",
+    "t": 1798468607.617531
+   },
+   {
+    "dauer": 107.66114163398743,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "HYnrmZC8tqKgDnmJWGkZUWKyNEW8BQ94WJUenasKupPh",
+    "name": "Little Fox",
+    "sol": -0.0885802060000003,
+    "spaet": false,
+    "symbol": "FOX",
+    "t": 1798468745.3958266
    }
   ],
-  "uebersicht": 1798465122.18364
+  "uebersicht": 1798468812.6085465
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
