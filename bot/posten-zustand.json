@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9858,
+ "laeufe": 9859,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1236,16 +1236,6 @@
    1798497023.6457167
   ],
   "stunde": [
-   {
-    "mint": "Hkoo3BrpHPWDw8u8k29L5WEdtfhgbjDYnqJ4L5dTpump",
-    "spaet": true,
-    "t": 1798494734.7011414
-   },
-   {
-    "mint": "QWdaYhg34iphpLc78RUDV2AKRweXsNmGarGoBKSpump",
-    "spaet": true,
-    "t": 1798494789.6517756
-   },
    {
     "mint": "FkqvH4Eo5HgCyKw2Vs6ayyVeUMtUoUD9D5PtBafVPcnZ",
     "spaet": true,
@@ -1472,6 +1462,28 @@
     "mint": "4Ex9uN6tf9Pm68LtnQjn4x1bHYzH7A1qc9nHGjyjaihL",
     "spaet": true,
     "t": 1798498126.8908343
+   },
+   {
+    "dauer": 843.215588092804,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "H7AdvN2QnjWHmgpGGHSvnmEK9EoC2ibkmjL2Eeedpump",
+    "name": "Chaotic Rocket",
+    "sol": 0.05498158299999991,
+    "spaet": false,
+    "symbol": "CHAROC",
+    "t": 1798498457.0454328
+   },
+   {
+    "dauer": 0.004517078399658203,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+    "name": "Cuba Inu",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "CI",
+    "t": 1798498543.4937665
    }
   ],
   "uebersicht": 1798496423.6083586
