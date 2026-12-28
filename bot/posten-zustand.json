@@ -1218,31 +1218,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9598,
+ "laeufe": 9599,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798422316.0332193,
    1798424172.0773983,
-   1798424472.068257
+   1798424472.068257,
+   1798425671.8290312
   ],
   "stunde": [
-   {
-    "mint": "5Z1SJZ9UQkKNu5jNk1S4DWSfPQXW1ib2K8yrzuqLpump",
-    "spaet": true,
-    "t": 1798421948.7831516
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "PdLxeTPS5ad6w9F6aK5R6zzKayxcckfrg8uRtU6pump",
-    "name": "FCR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798421998.9466827
-   },
    {
     "mint": "448BLauyZz8SxTw9g2SofnC1aVNq63JiNeKjajqppump",
     "spaet": true,
@@ -1365,6 +1350,17 @@
     "mint": "xQJ9hfHKtRunXsncaMXgnHm7XbymsXHHf2WiST5pump",
     "spaet": true,
     "t": 1798424814.857239
+   },
+   {
+    "dauer": 273.23764419555664,
+    "ersteller_verkauft": true,
+    "kaeufer": 547,
+    "mint": "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump",
+    "name": "eCash 2.0",
+    "sol": 76.20078995599961,
+    "spaet": false,
+    "symbol": "eCash 2.0",
+    "t": 1798425429.118857
    }
   ],
   "uebersicht": 1798422916.3342643
