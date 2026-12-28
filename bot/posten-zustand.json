@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9702,
+ "laeufe": 9703,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,11 +1233,6 @@
    1798453448.2366326
   ],
   "stunde": [
-   {
-    "mint": "Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump",
-    "spaet": true,
-    "t": 1798451016.5471983
-   },
    {
     "dauer": 331.6179687976837,
     "ersteller_verkauft": true,
@@ -1313,6 +1308,28 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798453616.8457239
+   },
+   {
+    "dauer": 269.817999124527,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "727uoTzNyrYpmpx1PjfRq53bmzCCGHCvdPidP7p5pump",
+    "name": "TempuraCat",
+    "sol": 0.204849801,
+    "spaet": false,
+    "symbol": "TEMPURACAT",
+    "t": 1798454607.5415466
+   },
+   {
+    "dauer": 166.59813976287842,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "2CGUUxmB1dD45Js7pQDi2n1K8RZXh4QjousxRCPYoaqU",
+    "name": "Pizza Thief",
+    "sol": 0.182316248,
+    "spaet": false,
+    "symbol": "PIZZA",
+    "t": 1798454709.2311497
    }
   ],
   "uebersicht": 1798453448.2366326
