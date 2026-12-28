@@ -1224,29 +1224,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9768,
+ "laeufe": 9769,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798472179.9130912
+   1798472179.9130912,
+   1798473143.2360182
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "44e7agPjzot2LJq9SEAtTAPM6c8rSd4hkHzShSntpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798469335.9202034
-   },
-   {
-    "mint": "9WEkaANzi1t6xCAEqPnUJ61azRueCK23fJdgcMLGpump",
-    "spaet": true,
-    "t": 1798469496.10957
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1375,6 +1360,38 @@
     "mint": "x5ueoXJ8jv3TLifZxWjDPy6BEi3eEP4ytWHQ71Npump",
     "spaet": true,
     "t": 1798472639.1853416
+   },
+   {
+    "dauer": 573.5037052631378,
+    "ersteller_verkauft": false,
+    "kaeufer": 554,
+    "mint": "HykzxcD86mjDqxrpPYj2uPPVTdtNpFP4Ky45mfQ2pump",
+    "name": "El Ave de la Libertad",
+    "sol": 46.495291763000026,
+    "spaet": false,
+    "symbol": "TOCORORO",
+    "t": 1798472910.692614
+   },
+   {
+    "dauer": 124.21115517616272,
+    "ersteller_verkauft": true,
+    "kaeufer": 116,
+    "mint": "4Uty2F7RxbFRR3XPyn3ExzchsGRiE3aZNvuEELAYpump",
+    "name": "fomoliquid",
+    "sol": 39.941967832000024,
+    "spaet": false,
+    "symbol": "FOMOLIQUID",
+    "t": 1798472989.2310624
+   },
+   {
+    "mint": "2TLmZs5tUEVSX7CzCfzZ61afokff6yDs1hn9DDc3pump",
+    "spaet": true,
+    "t": 1798473001.2606568
+   },
+   {
+    "mint": "CEiiaLXYmJYbYKBiRYMFSa2oT6zEeDn3J7r1bDzxFFpd",
+    "spaet": true,
+    "t": 1798473008.332347
    }
   ],
   "uebersicht": 1798468812.6085465
