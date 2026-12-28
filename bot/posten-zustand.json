@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9807,
+ "laeufe": 9808,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1234,17 +1234,6 @@
    1798483508.6406147
   ],
   "stunde": [
-   {
-    "dauer": 559.4523417949677,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "DdDiPa1cpZfHQZHa2MC39a6v2JEMb6Vpjqqtmp2Npump",
-    "name": "$CHIMPSHOT",
-    "sol": 1.7628887079999995,
-    "spaet": false,
-    "symbol": "CHIMP",
-    "t": 1798480332.4042704
-   },
    {
     "dauer": 90.14193677902222,
     "ersteller_verkauft": true,
@@ -1489,6 +1478,55 @@
     "mint": "JAAX7Y9vfxgFadxyv5gGS4NE8K3EvNaccGxaCs5ipump",
     "spaet": true,
     "t": 1798483690.311627
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
+    "name": "Peace Coin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PEACE",
+    "t": 1798483835.8629975
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump",
+    "name": "UGR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798483870.8906121
+   },
+   {
+    "dauer": 218.00119996070862,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7BeDbzAwvQ4rASC9Yv5MfXF7Ksr8RSNZj7w61uCtpump",
+    "name": "Near is for everyone",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NIFE",
+    "t": 1798483914.0522056
+   },
+   {
+    "mint": "4KQeXkjcCGWHyndtTNfWJaTAtVTrGH5FRqjmVT2ppump",
+    "spaet": true,
+    "t": 1798483956.4751048
+   },
+   {
+    "dauer": 323.15967774391174,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5bjTVY3hGRdLq83kM2ymUpSuAMZxEQoPWtLFyZFLpump",
+    "name": "Near is for everyone",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NIFE",
+    "t": 1798484057.8767302
    }
   ],
   "uebersicht": 1798480754.2759306
