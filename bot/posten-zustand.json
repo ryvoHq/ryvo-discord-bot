@@ -1220,49 +1220,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9689,
+ "laeufe": 9690,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798447331.751413,
-   1798447331.751413,
    1798448597.7503648,
    1798449197.5237906
   ],
   "stunde": [
-   {
-    "dauer": 321.2138514518738,
-    "ersteller_verkauft": false,
-    "kaeufer": 416,
-    "mint": "8sGo2CzYCz7bis9g2jDTUwdQ3L5fMkV85Y9vS7kkpump",
-    "name": "World Peace",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Peace",
-    "t": 1798447187.4187057
-   },
-   {
-    "dauer": 229.20357370376587,
-    "ersteller_verkauft": true,
-    "kaeufer": 80,
-    "mint": "2pfji2kZYYLTRiPo8kcmcwLRyeGFAqxjvTgAq4KDjwiW",
-    "name": "Elon's Next Gift",
-    "sol": 85.00535918800004,
-    "spaet": false,
-    "symbol": "TWO SHARES",
-    "t": 1798447227.636158
-   },
-   {
-    "dauer": 1933.8729858398438,
-    "ersteller_verkauft": false,
-    "kaeufer": 352,
-    "mint": "GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump",
-    "name": "Bambicoin",
-    "sol": 83.14842981899972,
-    "spaet": false,
-    "symbol": "BAMBI",
-    "t": 1798447246.4876564
-   },
    {
     "dauer": 274.5415105819702,
     "ersteller_verkauft": true,
@@ -1419,6 +1384,11 @@
     "spaet": false,
     "symbol": "FALCON9",
     "t": 1798450359.9115043
+   },
+   {
+    "mint": "Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump",
+    "spaet": true,
+    "t": 1798451016.5471983
    }
   ],
   "uebersicht": 1798449797.9678564
