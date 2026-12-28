@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9822,
+ "laeufe": 9823,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,21 +1233,6 @@
    1798487485.2428887
   ],
   "stunde": [
-   {
-    "mint": "G3jUA48f6b8gLWAUMPfKFsEr9JunC2AbkCgs1qZZpump",
-    "spaet": true,
-    "t": 1798484501.0965645
-   },
-   {
-    "mint": "iu4nWW7xo6J6G1Yoasphmkjz2iFpdKb6RpPnGoKpump",
-    "spaet": true,
-    "t": 1798484619.6010873
-   },
-   {
-    "mint": "7CJKHXXCBKj63tKHAUoY7JE28hKrTx1hRT1ZUSzypump",
-    "spaet": true,
-    "t": 1798484627.9561722
-   },
    {
     "dauer": 0.012314558029174805,
     "ersteller_verkauft": false,
@@ -1435,6 +1420,49 @@
     "spaet": false,
     "symbol": "SpaceX",
     "t": 1798488000.397254
+   },
+   {
+    "mint": "7jCnZnJtEPA4kiceF3eoCKWwwMypV2uCtCvG7o7JbXAm",
+    "spaet": true,
+    "t": 1798488047.90574
+   },
+   {
+    "dauer": 26.62134885787964,
+    "ersteller_verkauft": false,
+    "kaeufer": 159,
+    "mint": "AHTEnoCNGQ31EKSt8ZaGx41g4bnr4ve4qYJkSweSpump",
+    "name": "Qubnet",
+    "sol": 85.00535939599993,
+    "spaet": false,
+    "symbol": "Qubnet",
+    "t": 1798488076.5126817
+   },
+   {
+    "mint": "8VpjVANfzpqDYqbMtGpYqjc9AhYjaZpNo6Hzy7Ympump",
+    "spaet": true,
+    "t": 1798488127.325675
+   },
+   {
+    "dauer": 269.32897758483887,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "4TpWfeGSFG9jXSTQY99UMPNjV2ULWCpcDDu69EZed58d",
+    "name": "General DERPCAT",
+    "sol": -0.3297002840000012,
+    "spaet": false,
+    "symbol": "GE26",
+    "t": 1798488147.9316816
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G2RTdnYHuKhzWU89mxHvPX6onD1XCchY7DNZDqohpump",
+    "name": "AGI 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AGI2027",
+    "t": 1798488258.2296886
    }
   ],
   "uebersicht": 1798484410.5446815
