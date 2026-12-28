@@ -1227,43 +1227,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9850,
+ "laeufe": 9851,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798492574.2852743,
-   1798492574.2852743,
    1798494623.6982405,
-   1798495823.5838587
+   1798495823.5838587,
+   1798496423.6083586
   ],
   "stunde": [
-   {
-    "dauer": 37.51950716972351,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9R8HbXp9TxCjAvYCW4LCS2AGHGSGdcnWTqtKWGuCpump",
-    "name": "SHRINCSBOOK",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SHRINCSBOOK",
-    "t": 1798492576.1376681
-   },
-   {
-    "dauer": 52.88983154296875,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "HJDmkVBxtvAubhE8ExJTPr9y7f7zgT3XnwLfAcf6pump",
-    "name": "SHRINCSBOOK",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SHRINCSBOOK",
-    "t": 1798492591.8277414
-   },
-   {
-    "mint": "VU52C6TwRdVbgacAFy1ysTgSyGAU4dJqjjzEg1xpump",
-    "spaet": true,
-    "t": 1798492592.189115
-   },
    {
     "mint": "7sJ2min4NgookB8myYxWQRJ8nxWBhUohuU4fu5shpump",
     "spaet": true,
@@ -1401,9 +1373,42 @@
     "spaet": false,
     "symbol": "YE",
     "t": 1798495865.9272788
+   },
+   {
+    "dauer": 121.20892786979675,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HRF9bhN5zS3m1t7kG4sE8oFTXyv737uYuZqiEZ9sAMwN",
+    "name": "Neon Fox",
+    "sol": -0.02354564500000009,
+    "spaet": false,
+    "symbol": "FOX",
+    "t": 1798496145.705489
+   },
+   {
+    "dauer": 131.95224452018738,
+    "ersteller_verkauft": true,
+    "kaeufer": 411,
+    "mint": "5uzG9Wzw7AFUSQqy41e9AT8cqm277ktY2JiqousHpump",
+    "name": "Maxine",
+    "sol": 81.35049322099994,
+    "spaet": false,
+    "symbol": "Maxine",
+    "t": 1798496175.0575023
+   },
+   {
+    "dauer": 247.87043976783752,
+    "ersteller_verkauft": true,
+    "kaeufer": 447,
+    "mint": "FeQzoigfQ2KGHyiDVRpRwM5FMDjvSa7JiQRHqZ9qpump",
+    "name": "Maxine",
+    "sol": 81.88004496599986,
+    "spaet": false,
+    "symbol": "Maxine",
+    "t": 1798496324.464762
    }
   ],
-  "uebersicht": 1798492574.2852743
+  "uebersicht": 1798496423.6083586
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
