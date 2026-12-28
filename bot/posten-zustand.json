@@ -1227,54 +1227,16 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9848,
+ "laeufe": 9849,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798491973.9394608,
    1798492574.2852743,
    1798492574.2852743,
-   1798494623.6982405
+   1798494623.6982405,
+   1798495823.5838587
   ],
   "stunde": [
-   {
-    "dauer": 119.69725155830383,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4KhCNhQvnZswRmNgQPq5G7ZLLXqB5FTcgJxvpbABpump",
-    "name": "Hacktron",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HACKTRON",
-    "t": 1798491992.0492306
-   },
-   {
-    "dauer": 124.82247567176819,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "A8tncve92L3iyNfqC9vFXpsQmWgnm9dmyFvogBWbpump",
-    "name": "Hacktron",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HACKTRON",
-    "t": 1798491998.4326456
-   },
-   {
-    "mint": "6D4qxpaJKmFPBzxQRK5pUUG5C2aMoMcJKdCWzG1nBWWq",
-    "spaet": true,
-    "t": 1798492046.3181994
-   },
-   {
-    "dauer": 206.78288078308105,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "BgfwWr2zBRhTUHKy6z61esaSsPGFu62K6B2JVSuYpump",
-    "name": "Hacktron",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HACKTRON",
-    "t": 1798492078.6271346
-   },
    {
     "dauer": 10.683717966079712,
     "ersteller_verkauft": false,
@@ -1433,6 +1395,39 @@
     "spaet": false,
     "symbol": "UNRESTRICTED",
     "t": 1798495502.8472188
+   },
+   {
+    "dauer": 314.2717230319977,
+    "ersteller_verkauft": true,
+    "kaeufer": 401,
+    "mint": "AY8LczGV5kFkd9rYcJqpmHurxmikQY9KjMM3M3pPpump",
+    "name": "Xlayer",
+    "sol": 80.12086020199999,
+    "spaet": false,
+    "symbol": "XLAYER",
+    "t": 1798495585.3770077
+   },
+   {
+    "dauer": 272.33210611343384,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "BDX9vnfX5cDgLWGcuEhbRzmaYYtZjTbjRJhH4xVKpump",
+    "name": "PUMP",
+    "sol": 0.2829971950000001,
+    "spaet": false,
+    "symbol": "PUMP ",
+    "t": 1798495676.7742448
+   },
+   {
+    "dauer": 465.9724521636963,
+    "ersteller_verkauft": true,
+    "kaeufer": 518,
+    "mint": "FDpxSsoTeMiS7NbbXj85tcbrKoGqSMoXywwT65JDpump",
+    "name": "Molly⁠coin",
+    "sol": 75.29200334499997,
+    "spaet": false,
+    "symbol": "MOLLY",
+    "t": 1798495820.057309
    }
   ],
   "uebersicht": 1798492574.2852743
