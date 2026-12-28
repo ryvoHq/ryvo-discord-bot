@@ -1220,51 +1220,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9628,
+ "laeufe": 9629,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798432318.693774
   ],
   "stunde": [
-   {
-    "dauer": 946.3732283115387,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "Fs8NvUyCFnsKAgipbSRagVSqXWVA7eBoiKFUfMsypump",
-    "name": "Looksmax CATE",
-    "sol": 0.2910349779999995,
-    "spaet": false,
-    "symbol": "BPCATE",
-    "t": 1798430340.8362472
-   },
-   {
-    "dauer": 807.1286454200745,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "2A95ziM8HpdX4QQGpncxhqbXnzJ9YiAkBXZ8DLufpump",
-    "name": "Baby Hedwig",
-    "sol": 0.4807739340000001,
-    "spaet": false,
-    "symbol": "Hedwig",
-    "t": 1798430398.7160797
-   },
-   {
-    "mint": "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump",
-    "spaet": true,
-    "t": 1798430508.0321875
-   },
-   {
-    "dauer": 80.64869952201843,
-    "ersteller_verkauft": false,
-    "kaeufer": 72,
-    "mint": "8AvHUzV5c7dyDW5Ez7CCEoKRyZ2inTksbo3JUfxPpump",
-    "name": "ALLESTRA",
-    "sol": 85.00619080499992,
-    "spaet": false,
-    "symbol": "ALLESTRA",
-    "t": 1798430522.3396926
-   },
    {
     "dauer": 355.43885684013367,
     "ersteller_verkauft": true,
@@ -1421,6 +1383,28 @@
     "spaet": false,
     "symbol": "messiAMM",
     "t": 1798433487.210767
+   },
+   {
+    "dauer": 140.39006066322327,
+    "ersteller_verkauft": true,
+    "kaeufer": 75,
+    "mint": "Dra9sKZ1cDNnkJtdR1s1XTb2khm9UCzse6zZkWLaZGSF",
+    "name": "Porsche",
+    "sol": 85.00369671800003,
+    "spaet": false,
+    "symbol": "Porsche",
+    "t": 1798433887.7016242
+   },
+   {
+    "dauer": 115.85194063186646,
+    "ersteller_verkauft": false,
+    "kaeufer": 73,
+    "mint": "86abJyo8QWjfFYPQvatWxack5boDvZRqgWGHBgwgpump",
+    "name": "RING JONG UN",
+    "sol": 85.48454191799996,
+    "spaet": false,
+    "symbol": "RINGJONGUN",
+    "t": 1798434035.6116107
    }
   ],
   "uebersicht": 1798430818.7826946
@@ -1488,5 +1472,5 @@
  "swing_tag": "2026-12-27",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-27"
+ "thread_tag": "2026-12-28"
 }
