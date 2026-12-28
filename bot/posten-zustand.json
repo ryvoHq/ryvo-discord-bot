@@ -1220,22 +1220,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9648,
+ "laeufe": 9649,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 13.767906904220581,
-    "ersteller_verkauft": true,
-    "kaeufer": 5,
-    "mint": "3msnbSCVCWhu2PyxLP2yCNHeF9bPGo76cFrEuRvn6bjE",
-    "name": "QUELARIAN",
-    "sol": 15.629969758,
-    "spaet": false,
-    "symbol": "QLRN",
-    "t": 1798436070.3319886
-   },
    {
     "dauer": 3.8621299266815186,
     "ersteller_verkauft": false,
@@ -1324,6 +1313,11 @@
     "spaet": false,
     "symbol": "SI",
     "t": 1798439233.6225195
+   },
+   {
+    "mint": "DP8TCaRURqJMZQL7PQJSig3MSNE4PsVLfV2uPA2qpump",
+    "spaet": true,
+    "t": 1798439532.223389
    }
   ],
   "uebersicht": 1798438132.322925
