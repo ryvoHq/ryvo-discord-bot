@@ -1227,37 +1227,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9863,
+ "laeufe": 9864,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798496423.6083586,
    1798497023.6457167,
    1798498872.4800205
   ],
   "stunde": [
-   {
-    "dauer": 131.95224452018738,
-    "ersteller_verkauft": true,
-    "kaeufer": 411,
-    "mint": "5uzG9Wzw7AFUSQqy41e9AT8cqm277ktY2JiqousHpump",
-    "name": "Maxine",
-    "sol": 81.35049322099994,
-    "spaet": false,
-    "symbol": "Maxine",
-    "t": 1798496175.0575023
-   },
-   {
-    "dauer": 247.87043976783752,
-    "ersteller_verkauft": true,
-    "kaeufer": 447,
-    "mint": "FeQzoigfQ2KGHyiDVRpRwM5FMDjvSa7JiQRHqZ9qpump",
-    "name": "Maxine",
-    "sol": 81.88004496599986,
-    "spaet": false,
-    "symbol": "Maxine",
-    "t": 1798496324.464762
-   },
    {
     "dauer": 499.44816160202026,
     "ersteller_verkauft": true,
@@ -1472,9 +1449,25 @@
     "mint": "EgDB3NuC584We9HCScbDorbYYHLgootzcgSXUEzNpump",
     "spaet": true,
     "t": 1798499741.9043722
+   },
+   {
+    "dauer": 105.56951689720154,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "54bbLyqkgWm8dEHXqi5Dj6HVqLaRBMYfJ4phK98mpump",
+    "name": "Fluffalo Wings",
+    "sol": 0.19386483499999996,
+    "spaet": false,
+    "symbol": "FLUFFALO",
+    "t": 1798499873.7206526
+   },
+   {
+    "mint": "TGv6iLPtViMCRq4t87xeVJfYvc4K4Rx7fJavTysFAyA",
+    "spaet": true,
+    "t": 1798499905.178896
    }
   ],
-  "uebersicht": 1798496423.6083586
+  "uebersicht": 1798500072.5069637
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
