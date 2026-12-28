@@ -1224,36 +1224,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9775,
+ "laeufe": 9776,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798472179.9130912,
-   1798473143.2360182
+   1798473143.2360182,
+   1798475243.4383872
   ],
   "stunde": [
-   {
-    "dauer": 79.50821876525879,
-    "ersteller_verkauft": true,
-    "kaeufer": 358,
-    "mint": "HvUiCkFuJf8RKNCFcCRp6GckqE9bLQ2YMe8GSbUVpump",
-    "name": "FREE CUBA",
-    "sol": 82.45557215600002,
-    "spaet": false,
-    "symbol": "CUBA",
-    "t": 1798471343.887872
-   },
-   {
-    "dauer": 276.32230019569397,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "CNAfFEQ5AQgcNaWPVpqweMVPg4e7Qnx4FA7WNd85zi1b",
-    "name": "Lollipop Gecko",
-    "sol": 0.09303303399999978,
-    "spaet": false,
-    "symbol": "GECKO",
-    "t": 1798471580.365129
-   },
    {
     "mint": "3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump",
     "spaet": true,
@@ -1464,6 +1443,39 @@
     "mint": "BrhhPWKngbxd5HPodsf9nyvApQX2uNnvpdJKbUmhpump",
     "spaet": true,
     "t": 1798474773.8926115
+   },
+   {
+    "dauer": 1483.0949342250824,
+    "ersteller_verkauft": false,
+    "kaeufer": 530,
+    "mint": "q7p4dtmwD7gtpnvefzdmX33GTmU5tBonDSzHk5Jpump",
+    "name": "Grok Bot Plushie",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BOT",
+    "t": 1798475010.3096912
+   },
+   {
+    "dauer": 473.16670274734497,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "HBp1ke4hxgMMhb3XbHFH51V6Rq5nbt8aSCP3VU6Npump",
+    "name": "Bye Bye Cuba",
+    "sol": 0.04172615199999995,
+    "spaet": false,
+    "symbol": "$BYEBYE",
+    "t": 1798475142.2570615
+   },
+   {
+    "dauer": 136.57405495643616,
+    "ersteller_verkauft": true,
+    "kaeufer": 282,
+    "mint": "ESV9A2XNT9xcDv8H7pvz58xyL9WmB4GwHPHNzdFYpump",
+    "name": "Grok Bot Plushie",
+    "sol": 35.19596685100003,
+    "spaet": false,
+    "symbol": "BOT",
+    "t": 1798475202.3557127
    }
   ],
   "uebersicht": 1798473443.7691681
