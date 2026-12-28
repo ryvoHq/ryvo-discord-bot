@@ -1218,35 +1218,14 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9593,
+ "laeufe": 9594,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798422316.0332193
+   1798422316.0332193,
+   1798424172.0773983
   ],
   "stunde": [
-   {
-    "dauer": 125.15173530578613,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "H96Pspqez1yvHVuHymAJsqyoayQEpuonc8N31wzQpump",
-    "name": "Quanticular",
-    "sol": 85.12676906899995,
-    "spaet": false,
-    "symbol": "Quant",
-    "t": 1798420293.040231
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GDUYtraDTx8MNbrZeEh21dDhkMjQQFih79EYvvPQpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798420358.8864787
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1370,6 +1349,33 @@
     "spaet": false,
     "symbol": "msn",
     "t": 1798423428.2889428
+   },
+   {
+    "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
+    "spaet": true,
+    "t": 1798423878.3562934
+   },
+   {
+    "dauer": 589.6136565208435,
+    "ersteller_verkauft": true,
+    "kaeufer": 616,
+    "mint": "FTQzweCNMW3pcR8trY9Z8T41ecqFnAMPePXqicFLpump",
+    "name": "SPERM",
+    "sol": 84.27873105399969,
+    "spaet": false,
+    "symbol": "SPERM",
+    "t": 1798423983.069248
+   },
+   {
+    "dauer": 232.18212461471558,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "G1YHtCoBz98eVeHEV8HqVaLGWvEStf3VV5nFuGfnpump",
+    "name": "Raccoon",
+    "sol": 0.2638903409999999,
+    "spaet": false,
+    "symbol": "RACCOIN",
+    "t": 1798424165.6232514
    }
   ],
   "uebersicht": 1798422916.3342643
