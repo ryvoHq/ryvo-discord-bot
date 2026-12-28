@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9804,
+ "laeufe": 9805,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1233,22 +1233,6 @@
    1798482610.0740256
   ],
   "stunde": [
-   {
-    "dauer": 120.24516153335571,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "3cUpSfbCKwh2Fkp8YAvX4yet746T6ufDpgE4vRA9VDZW",
-    "name": "Pig",
-    "sol": 0.49335653199999996,
-    "spaet": false,
-    "symbol": "PIG",
-    "t": 1798479369.769396
-   },
-   {
-    "mint": "BrnqtM7LwaerZgQdPSciMAEYoF9bS2vQVeYKaSgvpump",
-    "spaet": true,
-    "t": 1798479588.0742376
-   },
    {
     "dauer": 92.75780606269836,
     "ersteller_verkauft": true,
@@ -1503,6 +1487,22 @@
     "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
     "spaet": true,
     "t": 1798482818.3721585
+   },
+   {
+    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
+    "spaet": true,
+    "t": 1798483094.560665
+   },
+   {
+    "dauer": 1178.102358341217,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "CmgA4f6RKeYgseUBWAQDjzcDjXx2kvTtn72WsbQapump",
+    "name": "Just A Meme",
+    "sol": 0.12867108099999963,
+    "spaet": false,
+    "symbol": "JUSTAMEME",
+    "t": 1798483190.4144793
    }
   ],
   "uebersicht": 1798480754.2759306
