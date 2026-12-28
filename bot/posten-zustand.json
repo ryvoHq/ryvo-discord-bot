@@ -1224,11 +1224,12 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9740,
+ "laeufe": 9741,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798462666.9589005
+   1798462666.9589005,
+   1798465422.1931884
   ],
   "stunde": [
    {
@@ -1363,6 +1364,43 @@
     "spaet": false,
     "symbol": "NORA",
     "t": 1798465058.667051
+   },
+   {
+    "mint": "BE7B25PVzPjAPhLDmC9rBp33mCyJ9N9vVQbv2z9xpump",
+    "spaet": true,
+    "t": 1798465135.7411456
+   },
+   {
+    "mint": "7H5RNWaPfYFxVhicfyysQkV9AVAvDyFfrcmThHF4pump",
+    "spaet": true,
+    "t": 1798465154.4928792
+   },
+   {
+    "dauer": 541.9640355110168,
+    "ersteller_verkauft": true,
+    "kaeufer": 773,
+    "mint": "9Nv34KpKWiyHUdhGbHjfa8eMRNgekJZidmNexDf6pump",
+    "name": "MetaDEX",
+    "sol": 88.71565895899931,
+    "spaet": false,
+    "symbol": "METADEX",
+    "t": 1798465169.440704
+   },
+   {
+    "mint": "9tb2zGMJWvS5sFE37s8fkeUezw9w9mQ4E1iwdjjKpump",
+    "spaet": true,
+    "t": 1798465189.9405391
+   },
+   {
+    "dauer": 225.6282021999359,
+    "ersteller_verkauft": false,
+    "kaeufer": 27,
+    "mint": "yNixq94ZMZSdR3SxUDFvLXT2Lb4JExG622vGDTcpump",
+    "name": "Faustian Spirit",
+    "sol": 85.00535908600001,
+    "spaet": false,
+    "symbol": "Faustian",
+    "t": 1798465309.758043
    }
   ],
   "uebersicht": 1798465122.18364
