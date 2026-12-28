@@ -1220,40 +1220,15 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9697,
+ "laeufe": 9698,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798451947.7922103
+   1798451947.7922103,
+   1798453448.2366326,
+   1798453448.2366326
   ],
   "stunde": [
-   {
-    "mint": "DUdYZPtLy21N9WHWKAEpXhs1gyYFMgYc4ZJmSkgdpump",
-    "spaet": true,
-    "t": 1798449576.5320628
-   },
-   {
-    "dauer": 233.79473233222961,
-    "ersteller_verkauft": true,
-    "kaeufer": 450,
-    "mint": "85GhE62tikCfTCzu9HrcCqfZTSPVZ916pfJomzC3pump",
-    "name": "SouperInu",
-    "sol": 85.00536035599976,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798449733.885413
-   },
-   {
-    "dauer": 429.1717300415039,
-    "ersteller_verkauft": true,
-    "kaeufer": 543,
-    "mint": "3nPsAgkaEiGRfrvjGqvnsYLgND93a4un4NE4eQg9pump",
-    "name": "World War 3",
-    "sol": 91.20453812999949,
-    "spaet": false,
-    "symbol": "WWIII",
-    "t": 1798449754.884956
-   },
    {
     "mint": "EZwBvRtizRfmCAe1BL5jcdGdEWJykwQDkoazfSJTvZxE",
     "spaet": true,
@@ -1322,9 +1297,42 @@
     "mint": "7B9wankJe4sceovdFqdboA2fpr6R5ZQThJ6s3FJhpump",
     "spaet": true,
     "t": 1798452111.8383727
+   },
+   {
+    "dauer": 269.8627235889435,
+    "ersteller_verkauft": true,
+    "kaeufer": 463,
+    "mint": "CFbbR8iHvDV2gWzNPWk2xyzJTvbEdXou7Du161hrpump",
+    "name": "Vera Test 2",
+    "sol": 83.93758632299998,
+    "spaet": false,
+    "symbol": "VTEST2",
+    "t": 1798453173.9337778
+   },
+   {
+    "dauer": 346.8146209716797,
+    "ersteller_verkauft": false,
+    "kaeufer": 428,
+    "mint": "4ZzuTzYLBoHBLX8ksYsKhweyUyCHTtQdjEHfcr5wpump",
+    "name": "The Final Coin",
+    "sol": 46.53228330999994,
+    "spaet": false,
+    "symbol": "COIN",
+    "t": 1798453221.8420086
+   },
+   {
+    "dauer": 113.39367818832397,
+    "ersteller_verkauft": true,
+    "kaeufer": 43,
+    "mint": "E1ZGsmb2NEM6K8aE9FSP3HjWgFmEAuopp1daiyJyWjrW",
+    "name": "Supernatural Intelligence",
+    "sol": 35.638106213,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798453442.9396217
    }
   ],
-  "uebersicht": 1798449797.9678564
+  "uebersicht": 1798453448.2366326
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
