@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9854,
+ "laeufe": 9855,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1237,22 +1237,6 @@
    1798497023.6457167
   ],
   "stunde": [
-   {
-    "mint": "BPSMHPFMWpYPkpUqhdtMvhW96PN6c2fKZzbe9K7Spump",
-    "spaet": true,
-    "t": 1798493550.4949257
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
-    "name": "warcoin",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "warcoin",
-    "t": 1798493713.5883763
-   },
    {
     "dauer": 353.6807999610901,
     "ersteller_verkauft": true,
@@ -1419,6 +1403,33 @@
     "spaet": false,
     "symbol": "DOGE",
     "t": 1798496922.4268208
+   },
+   {
+    "mint": "4piu7VfA9U8YmB4S8MNVagT21V7roqDUR8dUVriwpump",
+    "spaet": true,
+    "t": 1798497148.0174472
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
+    "name": "The Liberator",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Liberator",
+    "t": 1798497230.734694
+   },
+   {
+    "dauer": 159.7175714969635,
+    "ersteller_verkauft": true,
+    "kaeufer": 256,
+    "mint": "6cPzXZR3DtcxG34PamiTK8fzNjRJvkipaR753Wgepump",
+    "name": "Catcoin",
+    "sol": 25.871764234000004,
+    "spaet": false,
+    "symbol": "CATCOIN",
+    "t": 1798497242.6422453
    }
   ],
   "uebersicht": 1798496423.6083586
