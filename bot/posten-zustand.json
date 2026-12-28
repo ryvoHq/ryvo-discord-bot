@@ -1224,24 +1224,13 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9767,
+ "laeufe": 9768,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798472179.9130912
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7TjtU8y7HN4SeX3mnZm3vCQ2ra9ZM5pX7aLviBHLpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798469236.3274643
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1376,6 +1365,16 @@
     "spaet": false,
     "symbol": "US.CUBA",
     "t": 1798472452.1640005
+   },
+   {
+    "mint": "2H96rbt2fc6A1tjX4V2VY9CeMg6uKr9Ykd8MkdGEpump",
+    "spaet": true,
+    "t": 1798472573.3030515
+   },
+   {
+    "mint": "x5ueoXJ8jv3TLifZxWjDPy6BEi3eEP4ytWHQ71Npump",
+    "spaet": true,
+    "t": 1798472639.1853416
    }
   ],
   "uebersicht": 1798468812.6085465
