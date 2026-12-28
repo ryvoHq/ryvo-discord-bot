@@ -1224,7 +1224,7 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9817,
+ "laeufe": 9818,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1232,22 +1232,6 @@
    1798485985.3993812
   ],
   "stunde": [
-   {
-    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
-    "spaet": true,
-    "t": 1798483094.560665
-   },
-   {
-    "dauer": 1178.102358341217,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "CmgA4f6RKeYgseUBWAQDjzcDjXx2kvTtn72WsbQapump",
-    "name": "Just A Meme",
-    "sol": 0.12867108099999963,
-    "spaet": false,
-    "symbol": "JUSTAMEME",
-    "t": 1798483190.4144793
-   },
    {
     "dauer": 214.66539120674133,
     "ersteller_verkauft": true,
@@ -1531,6 +1515,27 @@
     "spaet": false,
     "symbol": "ketnipz",
     "t": 1798486451.1322231
+   },
+   {
+    "mint": "BSMyiTYGt7QUqaJ7vrRjYuXtQxdeRJqVi1yeoBSqpump",
+    "spaet": true,
+    "t": 1798486747.360069
+   },
+   {
+    "dauer": 124.55966258049011,
+    "ersteller_verkauft": false,
+    "kaeufer": 209,
+    "mint": "Gx289odCQcUJAZmQuHxpDYVFVgRwtNj4XRw2y6nRpump",
+    "name": "Comp",
+    "sol": 89.82921131199993,
+    "spaet": false,
+    "symbol": "COMP",
+    "t": 1798486820.4667492
+   },
+   {
+    "mint": "EySQHFfVDZUVTQVX1pq5xmD3zYKxDkySFsTFboYkpump",
+    "spaet": true,
+    "t": 1798486854.340987
    }
   ],
   "uebersicht": 1798484410.5446815
