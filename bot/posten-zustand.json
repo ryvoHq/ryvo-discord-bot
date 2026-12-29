@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10038,
+ "laeufe": 10039,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,16 +1246,6 @@
    1798547704.8366516
   ],
   "stunde": [
-   {
-    "mint": "7kKT8onzTEDL2hTvda7FGPL4xtQPKeVTSJFkEt8kpump",
-    "spaet": true,
-    "t": 1798545077.3589616
-   },
-   {
-    "mint": "7Moh1EJkd815JqZFBrg4nHVnhqWHWQbhSJxmaKSN4Ri",
-    "spaet": true,
-    "t": 1798545186.019577
-   },
    {
     "dauer": 529.414386510849,
     "ersteller_verkauft": false,
@@ -1326,6 +1316,17 @@
     "spaet": false,
     "symbol": "CHARLOT",
     "t": 1798548286.8134463
+   },
+   {
+    "dauer": 671.9385657310486,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "DxJkmS1GYYyyVGCXwjK2MjcAHJnSbizktKFwABBpwtx3",
+    "name": "lucky kabosu",
+    "sol": 0.01324835900000022,
+    "spaet": false,
+    "symbol": "LUCKY",
+    "t": 1798548637.7321477
    }
   ],
   "uebersicht": 1798546159.9651997
