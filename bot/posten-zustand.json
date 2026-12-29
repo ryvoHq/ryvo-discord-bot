@@ -1242,7 +1242,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10137,
+ "laeufe": 10138,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1252,16 +1252,6 @@
    1798574840.4365072
   ],
   "stunde": [
-   {
-    "mint": "9xuGUEJ63Ffx9MTASqgE64ivsSD6HkgQLRd4iazKpump",
-    "spaet": true,
-    "t": 1798572660.6600096
-   },
-   {
-    "mint": "G7rFiWzzRJSdkTb4VpAPziBFhjto35UcArKGUdzmpump",
-    "spaet": true,
-    "t": 1798572703.540583
-   },
    {
     "mint": "GyS6KKnkf8uru5tiRorAJ4DNS9xiEJ2GuZUYWMSTpump",
     "spaet": true,
@@ -1511,9 +1501,20 @@
     "mint": "BEZ9wqBpkiRpPkf8itp2zQXcXSjrV6KSYzStuPSRyX42",
     "spaet": true,
     "t": 1798575983.8819194
+   },
+   {
+    "dauer": 82.69039916992188,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6aMgHg45uHxc13ecFmmJw4m92aVkh1KXhXHLEd1Upump",
+    "name": "Bitcoiner",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1798576253.2478437
    }
   ],
-  "uebersicht": 1798572693.5097992
+  "uebersicht": 1798576341.187052
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
