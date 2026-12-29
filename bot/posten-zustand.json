@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10107,
+ "laeufe": 10108,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1247,11 +1247,6 @@
    1798566583.614071
   ],
   "stunde": [
-   {
-    "mint": "2KtenF49necSnDyULFrV5nNJz8CB5fmaq61zRLUfhzVn",
-    "spaet": true,
-    "t": 1798564207.9039235
-   },
    {
     "dauer": 222.66131925582886,
     "ersteller_verkauft": true,
@@ -1410,6 +1405,33 @@
     "mint": "9JDopb1viVqejM31r1pnD31HeAtBqgqPTHW7eAebpump",
     "spaet": true,
     "t": 1798567366.231366
+   },
+   {
+    "dauer": 17.313984632492065,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VQ9ntBKMxJhi31WhNkyH4W39xhS4G4kbkg3CsxqsbYE",
+    "name": "soup",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "soup",
+    "t": 1798567688.9219322
+   },
+   {
+    "mint": "ggxcYUuvknBfMXQFfbBXqZdXUjVGawDMW2Ftkjwpump",
+    "spaet": true,
+    "t": 1798567730.6480489
+   },
+   {
+    "dauer": 3.786888599395752,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "A8AiyaRpbRdxpA2Ha3Y5GpD8XYg289wztkFQ5yk5UqM6",
+    "name": "blarp",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "blarp",
+    "t": 1798567796.8954406
    }
   ],
   "uebersicht": 1798565383.7385843
