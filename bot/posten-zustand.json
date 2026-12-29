@@ -1242,45 +1242,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10154,
+ "laeufe": 10155,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798581852.124386
   ],
   "stunde": [
-   {
-    "mint": "9RaUyksNUAzc69qAHVc8rx6xX1WVbgPeoj4CaTpppump",
-    "spaet": true,
-    "t": 1798578320.2463677
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6Jt7hSnZexhszWMCP4VShQQm2VNkbhHfA2kVx6idpump",
-    "name": "Quantum Zcash",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "QZEC",
-    "t": 1798578338.1695156
-   },
-   {
-    "dauer": 40.93832969665527,
-    "ersteller_verkauft": false,
-    "kaeufer": 71,
-    "mint": "6FE6E24doRi1krr2wbBSPvrhKrWLYcByoJJA9d4qdSSm",
-    "name": "F92652",
-    "sol": 42.41166002599998,
-    "spaet": false,
-    "symbol": "FFT2652",
-    "t": 1798578393.3293839
-   },
-   {
-    "mint": "FSJjc92dNwVCgJX9SqKFUWkKiatyypk9b6d61amMpump",
-    "spaet": true,
-    "t": 1798578511.7994084
-   },
    {
     "mint": "8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk",
     "spaet": true,
@@ -1503,6 +1471,22 @@
     "spaet": false,
     "symbol": "SolanaOS",
     "t": 1798581669.2064946
+   },
+   {
+    "mint": "BWt7Yim2JzeKgyc2AVrLrCWXJ8kN3mJ6fssfxDQXpump",
+    "spaet": true,
+    "t": 1798581858.80718
+   },
+   {
+    "dauer": 256.32382702827454,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "2AGdChNMiaYGCPqNzzo5fHJ3WpXKVgZp2zYNLvG6pump",
+    "name": "Degenerative intelligence token",
+    "sol": -0.4950401900000001,
+    "spaet": false,
+    "symbol": "DGIT",
+    "t": 1798582011.4533951
    }
   ],
   "uebersicht": 1798580952.4788058
