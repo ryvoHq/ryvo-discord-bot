@@ -1238,25 +1238,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10047,
+ "laeufe": 10048,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798547704.8366516,
    1798549204.721423
   ],
   "stunde": [
-   {
-    "dauer": 1172.0382328033447,
-    "ersteller_verkauft": false,
-    "kaeufer": 874,
-    "mint": "2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump",
-    "name": "Whole Market",
-    "sol": 80.0952261839995,
-    "spaet": false,
-    "symbol": "WHOLE",
-    "t": 1798547658.5951934
-   },
    {
     "dauer": 323.43231868743896,
     "ersteller_verkauft": true,
@@ -1369,6 +1357,22 @@
     "spaet": false,
     "symbol": "Anthropig",
     "t": 1798550970.01647
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8pJJtioqHtwwAJjB8YKB3RZeWWJaqiKuwijzhXwqpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798551242.2563884
+   },
+   {
+    "mint": "8kr9h5NhjuVXCvbpyob5C33PC9znUGhj7rus1XMXz1VT",
+    "spaet": true,
+    "t": 1798551339.1225958
    }
   ],
   "uebersicht": 1798550453.3374197
