@@ -1233,16 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10001,
+ "laeufe": 10002,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9n1ZomoNcVLt7roQEBg4tyPEZruAH6GWJPWe8aUbpump",
-    "spaet": true,
-    "t": 1798534788.134248
-   },
    {
     "mint": "37GLP22GpKUkUYC1aAik5ogCpoFRy1k1TcKrcQM6pump",
     "spaet": true,
@@ -1299,6 +1294,17 @@
     "spaet": false,
     "symbol": "2027Inu",
     "t": 1798538191.258516
+   },
+   {
+    "dauer": 206.63520526885986,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "E4NytSqf2rm737TJruCpe5H8mLQeNW66aH8Z6EpJpump",
+    "name": "greentole",
+    "sol": 0.16313104099999945,
+    "spaet": false,
+    "symbol": "GNTL",
+    "t": 1798538512.4658794
    }
   ],
   "uebersicht": 1798534972.9443927
