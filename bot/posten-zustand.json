@@ -1238,47 +1238,15 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10111,
+ "laeufe": 10112,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798566283.8541903,
-   1798566583.614071
+   1798566583.614071,
+   1798569027.686243
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "37us3o8MCt1wSdd3ivpgg18F9g3ZGHyPShWQztNUpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798565182.3461506
-   },
-   {
-    "dauer": 12.296935319900513,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump",
-    "name": "Blue Mode",
-    "sol": 84.12764422099998,
-    "spaet": false,
-    "symbol": "BLUE",
-    "t": 1798565187.737444
-   },
-   {
-    "dauer": 0.04317021369934082,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "ACrR5cDvFgS4eGAA3ZQu8j3N11fxJsgtGvwADxhypump",
-    "name": "100 Million mcap before 2027",
-    "sol": 85.00535906100001,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798565336.3350246
-   },
    {
     "mint": "DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump",
     "spaet": true,
@@ -1492,9 +1460,20 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1798568680.1808693
+   },
+   {
+    "dauer": 895.9703555107117,
+    "ersteller_verkauft": false,
+    "kaeufer": 750,
+    "mint": "aDMZjExA8TzVa3icbNCVDu9pnYKAxLcxwrgyywppump",
+    "name": "BILLY",
+    "sol": 78.50986373699948,
+    "spaet": false,
+    "symbol": "BILLY",
+    "t": 1798568798.3775158
    }
   ],
-  "uebersicht": 1798565383.7385843
+  "uebersicht": 1798569027.686243
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
