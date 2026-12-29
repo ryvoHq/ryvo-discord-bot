@@ -1233,22 +1233,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9983,
+ "laeufe": 9984,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798533395.9560082
+  ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GmhML3XbL29QJ35HDx4RbZNqChq4vpz9wpNmHAepump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1798529703.3772483
-   },
    {
     "mint": "8Bbsi1cARCFsP4YQeMn3CbcY9DW5sTBVEaD7ot4Gpump",
     "spaet": true,
@@ -1359,6 +1350,17 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798533055.250237
+   },
+   {
+    "dauer": 312.14747309684753,
+    "ersteller_verkauft": false,
+    "kaeufer": 500,
+    "mint": "AFuzNfqKzDJHTbZQTgfYeSXCaMLUYGaG8gWWEUA1pump",
+    "name": "Summit",
+    "sol": 83.69327685999988,
+    "spaet": false,
+    "symbol": "SUMMIT",
+    "t": 1798533360.8562362
    }
   ],
   "uebersicht": 1798530644.1283672
