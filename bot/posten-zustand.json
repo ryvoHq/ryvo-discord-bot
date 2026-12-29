@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10110,
+ "laeufe": 10111,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,11 +1246,6 @@
    1798566583.614071
   ],
   "stunde": [
-   {
-    "mint": "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump",
-    "spaet": true,
-    "t": 1798564956.807192
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1475,6 +1470,28 @@
     "mint": "n7EQvbrkxZdCRcaWJdc2vPvbnXkXPMnZT6Qg3NLpump",
     "spaet": true,
     "t": 1798568415.2761748
+   },
+   {
+    "dauer": 287.52155327796936,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "DHBMqcicF2fJpgLyqurwSKgLUyyGmiHNvPRgZtcvNhSg",
+    "name": "Pillow",
+    "sol": -0.5636125169999996,
+    "spaet": false,
+    "symbol": "PILLOW",
+    "t": 1798568606.1359422
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cd2UBs1tdzzMSsvUGakwNaK7wpbRQmYM7cReN43Spump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798568680.1808693
    }
   ],
   "uebersicht": 1798565383.7385843
