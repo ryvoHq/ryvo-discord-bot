@@ -1227,24 +1227,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9916,
+ "laeufe": 9917,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798513851.753396
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
-    "name": "Wojak 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "WOJAK27",
-    "t": 1798511147.9508073
-   },
    {
     "mint": "9F5Q9x1CrxCA8XipNTvY9XaCBf99Cg5YheikreFgsMiu",
     "spaet": true,
@@ -1414,6 +1403,33 @@
     "mint": "AtYkV5Ac9BDaHkZ2PCNCkYpcqec96tEPAhsxaK9ipump",
     "spaet": true,
     "t": 1798514219.4788995
+   },
+   {
+    "dauer": 141.98440194129944,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "CsKasZDUrVZa2TSgkiw9xnx94xu5b16WqBaBXmSBoaA1",
+    "name": "Hornlotl",
+    "sol": 0.14807583999999996,
+    "spaet": false,
+    "symbol": "YELL",
+    "t": 1798514495.1642756
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump",
+    "name": "Cuban Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CUPE",
+    "t": 1798514558.7955134
+   },
+   {
+    "mint": "Hca9PYkZzEdSdPz1S4qHUdCot4hdYkyXsqvmExyUpump",
+    "spaet": true,
+    "t": 1798514613.7311437
    }
   ],
   "uebersicht": 1798511398.0759482
