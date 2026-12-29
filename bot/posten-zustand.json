@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10045,
+ "laeufe": 10046,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,17 +1246,6 @@
    1798549204.721423
   ],
   "stunde": [
-   {
-    "dauer": 210.46458959579468,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "B75nRARdxuub5PJV94ivBCmPYrGwuuXUqvSBhVhBpump",
-    "name": "Bamboza",
-    "sol": 0.16152315399999992,
-    "spaet": false,
-    "symbol": "bamboza",
-    "t": 1798546888.8439028
-   },
    {
     "dauer": 300.27925300598145,
     "ersteller_verkauft": true,
@@ -1359,6 +1348,11 @@
     "mint": "5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump",
     "spaet": true,
     "t": 1798550450.146668
+   },
+   {
+    "mint": "79qRL6xyG6GKNSwCm2Ziy6hRV6xxMbpp6Eu3AjjBpump",
+    "spaet": true,
+    "t": 1798550749.024236
    }
   ],
   "uebersicht": 1798550453.3374197
