@@ -1242,38 +1242,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10153,
+ "laeufe": 10154,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798581852.124386
+  ],
   "stunde": [
-   {
-    "dauer": 166.6148681640625,
-    "ersteller_verkauft": true,
-    "kaeufer": 331,
-    "mint": "7ZTGtGqMJK7gBZTxPNahsALpYJwne1EEXdETbMvFpump",
-    "name": "Flossie",
-    "sol": 78.38854721099999,
-    "spaet": false,
-    "symbol": "FLOSSIE",
-    "t": 1798577970.3018894
-   },
-   {
-    "dauer": 163.45188641548157,
-    "ersteller_verkauft": false,
-    "kaeufer": 135,
-    "mint": "PNyezpFw4jDnxBp8wpAmeTzAS4w98cWdtK1z6Afpump",
-    "name": "jam.family",
-    "sol": 55.180255568999996,
-    "spaet": false,
-    "symbol": "jam",
-    "t": 1798578003.558393
-   },
-   {
-    "mint": "DV3v9bpBrtfQ5KbLcsGZjCf942SKidxdhFeAernRpump",
-    "spaet": true,
-    "t": 1798578236.5025098
-   },
    {
     "mint": "9RaUyksNUAzc69qAHVc8rx6xX1WVbgPeoj4CaTpppump",
     "spaet": true,
@@ -1512,6 +1487,22 @@
     "spaet": false,
     "symbol": "SEX",
     "t": 1798581452.5605206
+   },
+   {
+    "mint": "Dq3ppAW3Y86DTYyCusJ648oBESa9Lq1r7aTtQkSPpump",
+    "spaet": true,
+    "t": 1798581640.3566618
+   },
+   {
+    "dauer": 296.396155834198,
+    "ersteller_verkauft": false,
+    "kaeufer": 259,
+    "mint": "4z8Y6MbTiEkco6zZnwCyeMZKSCjwTYJt59Uz6jQKpump",
+    "name": "SolanaOS",
+    "sol": 33.98448065200006,
+    "spaet": false,
+    "symbol": "SolanaOS",
+    "t": 1798581669.2064946
    }
   ],
   "uebersicht": 1798580952.4788058
@@ -1576,7 +1567,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-28",
+ "swing_tag": "2026-12-29",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-29"
