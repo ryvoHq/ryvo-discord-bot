@@ -1242,28 +1242,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10155,
+ "laeufe": 10156,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798581852.124386
   ],
   "stunde": [
-   {
-    "mint": "8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk",
-    "spaet": true,
-    "t": 1798578643.9229372
-   },
-   {
-    "mint": "GkBK4D1JevFqfBxGUAxcbS346FikhsRke5iwT4ZARMf",
-    "spaet": true,
-    "t": 1798578650.0132034
-   },
-   {
-    "mint": "9rYDpHx7DjTAGMryAJgaYKhVPjbqtgXyute3Me6Apump",
-    "spaet": true,
-    "t": 1798578657.2743983
-   },
    {
     "mint": "5UVfQeXdfGoYpqL2mbJPfvn9n7UfqcZumwuxEJDwpump",
     "spaet": true,
@@ -1487,6 +1472,27 @@
     "spaet": false,
     "symbol": "DGIT",
     "t": 1798582011.4533951
+   },
+   {
+    "dauer": 893.7357358932495,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "91npJoAirfKLsaLgw7Huk523ba7R8QN4mSSgh31Gpump",
+    "name": "24252627",
+    "sol": 0.10342045299999995,
+    "spaet": false,
+    "symbol": "ESC2425262",
+    "t": 1798582239.2668703
+   },
+   {
+    "mint": "GQePs4RwKrRScwfHNYTE1m98Y1iERuUDURhi7eQppump",
+    "spaet": true,
+    "t": 1798582378.3501034
+   },
+   {
+    "mint": "6bRjnHBwPCWGc8HrFFCbq7Nsqfv5g9o7xAn2HESWpump",
+    "spaet": true,
+    "t": 1798582387.2070994
    }
   ],
   "uebersicht": 1798580952.4788058
