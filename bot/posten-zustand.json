@@ -1242,34 +1242,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10162,
+ "laeufe": 10163,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798581852.124386
+   1798581852.124386,
+   1798584305.0807896
   ],
   "stunde": [
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798580463.3558643
-   },
-   {
-    "mint": "5bhxrDR4xjEPoPMhFPDVfGqZE68Sj3bqAgF2XS8qpump",
-    "spaet": true,
-    "t": 1798580469.9008033
-   },
-   {
-    "dauer": 376.78071689605713,
-    "ersteller_verkauft": false,
-    "kaeufer": 175,
-    "mint": "BBFhW453KnajB9xf8sbbk1xZ61Voar5A53owZ9Repump",
-    "name": "Relinked",
-    "sol": 41.020648909999984,
-    "spaet": false,
-    "symbol": "RELINKED",
-    "t": 1798580476.963325
-   },
    {
     "dauer": 250.39734077453613,
     "ersteller_verkauft": false,
@@ -1520,6 +1500,39 @@
     "spaet": false,
     "symbol": "Moat",
     "t": 1798583911.5066001
+   },
+   {
+    "dauer": 109.59325337409973,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "8WgRWY46WPqjSvtNdFZbHv5W4EG4ZoSrk542dVnpump",
+    "name": "DICE",
+    "sol": 0.150873032,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798584035.8060982
+   },
+   {
+    "dauer": 900.5746700763702,
+    "ersteller_verkauft": false,
+    "kaeufer": 395,
+    "mint": "6k1CKD3xSFoWm2hGAEpXt1VFvmsDaMwSKZNWVVQEbskt",
+    "name": "baskt",
+    "sol": 95.98926654899995,
+    "spaet": false,
+    "symbol": "baskt",
+    "t": 1798584132.7385695
+   },
+   {
+    "dauer": 242.64843773841858,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "CCuzwE3XeoKe5GaphD99zQrWWj4TniadobQoyguxAyUE",
+    "name": "Royal Duck",
+    "sol": 1.2781733609999986,
+    "spaet": false,
+    "symbol": "ROYALDUC",
+    "t": 1798584277.9775183
    }
   ],
   "uebersicht": 1798580952.4788058
