@@ -1233,10 +1233,12 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9945,
+ "laeufe": 9946,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798522740.5867977
+  ],
   "stunde": [
    {
     "mint": "7yTjVZWz1G8datPbS444NU91ULh5Pr7TsFuDZn2Kdxmh",
@@ -1279,6 +1281,27 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798522188.6866012
+   },
+   {
+    "dauer": 750.6615381240845,
+    "ersteller_verkauft": false,
+    "kaeufer": 453,
+    "mint": "ARXz8ESMnQoAh6pxnwmXBzYZAig26bktJEuNVTA6pump",
+    "name": "Quantperp",
+    "sol": 61.60219911599984,
+    "spaet": false,
+    "symbol": "Quantperp",
+    "t": 1798522490.89173
+   },
+   {
+    "mint": "HVwgVmUvGwQ2rYtCmggY5pCrEEktMM2hXEuXTghqpump",
+    "spaet": true,
+    "t": 1798522602.5106926
+   },
+   {
+    "mint": "h6a21TeZyj4Yrwqm7Cti1WAEF2p2PiBiNFvHotqpump",
+    "spaet": true,
+    "t": 1798522643.294289
    }
   ],
   "uebersicht": 1798519693.7914429
