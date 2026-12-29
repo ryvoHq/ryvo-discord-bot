@@ -1227,7 +1227,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9891,
+ "laeufe": 9892,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1235,50 +1235,6 @@
    1798505572.6138427
   ],
   "stunde": [
-   {
-    "dauer": 52.51240682601929,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3jrE4SUcobt8jQmBBYetEkuQaPYZkuutmRZnsqqkpump",
-    "name": "Tequila",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Tequila",
-    "t": 1798503998.5600007
-   },
-   {
-    "dauer": 301.7300112247467,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "BenxhyWdKkPfFtzwYjYhZib5nFHnk5mLRu3tzyg2pump",
-    "name": "SOLANA XMAS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SOLMAS",
-    "t": 1798504018.8528273
-   },
-   {
-    "dauer": 103.8729293346405,
-    "ersteller_verkauft": true,
-    "kaeufer": 61,
-    "mint": "AscM73qCbsGz2Yws1x5TdvPpiXrCKwC5n8qVLXvAndFF",
-    "name": "Near is for everyone",
-    "sol": 85.00535916599996,
-    "spaet": false,
-    "symbol": "NIFE",
-    "t": 1798504120.172822
-   },
-   {
-    "dauer": 269.02874970436096,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "EYxWQdkgKDWtigQCj3scXbCt92KDYNg1iFLBqsZNpump",
-    "name": "bustour ",
-    "sol": 0.11735928200000018,
-    "spaet": false,
-    "symbol": "busTour",
-    "t": 1798504126.804618
-   },
    {
     "mint": "CxtvUzXdgRjatRyaRK7FQ9zJgodWy3nWXALpK7tYTMr7",
     "spaet": true,
@@ -1503,9 +1459,25 @@
     "spaet": false,
     "symbol": "DONT",
     "t": 1798507400.8173308
+   },
+   {
+    "mint": "B8JAJWuRMwjuFRiVY4EL517ZgiDwH2kXaiGoagFPpump",
+    "spaet": true,
+    "t": 1798507475.0864074
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5qtDYgb1bKEBEhJiDARkvzjfynZmjoorxrvRjcWcpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798507571.8300908
    }
   ],
-  "uebersicht": 1798504072.7568674
+  "uebersicht": 1798507742.4367
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
