@@ -1227,38 +1227,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9899,
+ "laeufe": 9900,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 26.811336755752563,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "3UKuXw4fzNfibZcgEtu2Ezzge2dBYd2ASf6eufQgpump",
-    "name": "Lucky Green",
-    "sol": 1.2873237620000002,
-    "spaet": false,
-    "symbol": "Lucky",
-    "t": 1798506007.825403
-   },
-   {
-    "mint": "139Eq97DbrQGTWpEqGD2BZv3UNZg3WHmJ4vPbzLDpump",
-    "spaet": true,
-    "t": 1798506059.9785278
-   },
-   {
-    "dauer": 272.9556407928467,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "E4AREomdUFTiur2T5ytyfTKvxQ2N4ZzxQkXTrjSjqZ4a",
-    "name": "Radaron 394",
-    "sol": 0.14414046600000027,
-    "spaet": false,
-    "symbol": "$394",
-    "t": 1798506098.0832555
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1396,6 +1369,16 @@
     "spaet": false,
     "symbol": "NBC",
     "t": 1798509593.7167406
+   },
+   {
+    "mint": "3gKG5TH2Ns1APKubxcyrgH5MtzgCF5cDF1kfFMjSpump",
+    "spaet": true,
+    "t": 1798509697.892716
+   },
+   {
+    "mint": "87821aXjSWCg97tm44vEMf4w9ZkCixKcu9i5MaXbpump",
+    "spaet": true,
+    "t": 1798509723.7297163
    }
   ],
   "uebersicht": 1798507742.4367
@@ -1451,8 +1434,8 @@
    "zeit": 1798419860.4723809
   },
   "smt:BTC:ETH": {
-   "t": 1798434000000,
-   "zeit": 1798437830.4441795
+   "t": 1798506000000,
+   "zeit": 1798509896.0672748
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798434000000,
