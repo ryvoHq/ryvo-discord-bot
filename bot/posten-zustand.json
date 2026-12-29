@@ -1227,29 +1227,11 @@
  "lab_scan": "2026-12-28",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9872,
+ "laeufe": 9873,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798498872.4800205
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 1034.9056680202484,
-    "ersteller_verkauft": false,
-    "kaeufer": 301,
-    "mint": "EoTWvH9Wc7hntzPeufX9uvv84ZCepuzec9T8z7zrpump",
-    "name": "Inbound",
-    "sol": 66.25242479299992,
-    "spaet": false,
-    "symbol": "INBOUND",
-    "t": 1798498647.5524704
-   },
-   {
-    "mint": "5fvDtJRi6JDac5P9szjCwgKs6agLRZd5k3521YE6pump",
-    "spaet": true,
-    "t": 1798498903.2466898
-   },
    {
     "dauer": 360.1319172382355,
     "ersteller_verkauft": true,
@@ -1461,6 +1443,27 @@
     "spaet": false,
     "symbol": "DoZer",
     "t": 1798502215.3515499
+   },
+   {
+    "dauer": 1012.235940694809,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "DBtt7tR3353cQVXo59jREQYg62AUsjvqjwi1Fa9Apump",
+    "name": "BaByGuRlZ",
+    "sol": 1.6760156630000027,
+    "spaet": false,
+    "symbol": "BBGRZ",
+    "t": 1798502272.00502
+   },
+   {
+    "mint": "kN1bRUpKvsq28pfA4ahgSS7ohq4K1BjSJ52wFr4pump",
+    "spaet": true,
+    "t": 1798502344.8043964
+   },
+   {
+    "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+    "spaet": true,
+    "t": 1798502461.4850638
    }
   ],
   "uebersicht": 1798500072.5069637
