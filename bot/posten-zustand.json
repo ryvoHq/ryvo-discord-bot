@@ -1233,22 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9980,
+ "laeufe": 9981,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7NqHhTzP5DdZX1sno3xWy427mFWcJi2TAeJgXDbFpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798528719.316575
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1316,6 +1305,22 @@
     "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump",
     "spaet": true,
     "t": 1798532188.6945345
+   },
+   {
+    "mint": "AxDvsNm4gjue6JXsCSdfysH6qWRE3PGrTvonp577pump",
+    "spaet": true,
+    "t": 1798532246.284684
+   },
+   {
+    "dauer": 418.0995063781738,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "PayaGKvU9rrLrJ8BEVuBfpa2pDG9Da4D8NXK9wHu3kb",
+    "name": "Neon Tiger",
+    "sol": 0.07509302200000026,
+    "spaet": false,
+    "symbol": "TIGER",
+    "t": 1798532489.3675678
    }
   ],
   "uebersicht": 1798530644.1283672
