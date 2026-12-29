@@ -1233,16 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9940,
+ "laeufe": 9941,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-    "spaet": true,
-    "t": 1798517886.0219967
-   },
    {
     "dauer": 61.2033166885376,
     "ersteller_verkauft": true,
@@ -1279,6 +1274,17 @@
     "mint": "9nUjQ6rYsS1ADzxW5UofU7RRTCoEEB8heD79ve2cpump",
     "spaet": true,
     "t": 1798519865.7867851
+   },
+   {
+    "dauer": 659.394365310669,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "GsiC8p2RbmxsNwmmtQrCydU7t4erx362r7G2mWD4pump",
+    "name": "Prophet",
+    "sol": -0.8275291039999995,
+    "spaet": false,
+    "symbol": "Prophet",
+    "t": 1798521301.6549332
    }
   ],
   "uebersicht": 1798519693.7914429
