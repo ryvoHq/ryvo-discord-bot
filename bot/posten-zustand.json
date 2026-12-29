@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10081,
+ "laeufe": 10082,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,17 +1246,6 @@
    1798560196.7370746
   ],
   "stunde": [
-   {
-    "dauer": 111.45670557022095,
-    "ersteller_verkauft": true,
-    "kaeufer": 253,
-    "mint": "4wBCeHX2LAWf2YbSRs1jcr1Y2nj38p6cW8x1rVHkpump",
-    "name": "Toly The Grey",
-    "sol": 85.03737768599997,
-    "spaet": false,
-    "symbol": "TOLY",
-    "t": 1798556949.867786
-   },
    {
     "dauer": 141.50308799743652,
     "ersteller_verkauft": true,
@@ -1482,6 +1471,22 @@
     "spaet": false,
     "symbol": "ICI",
     "t": 1798560418.6454856
+   },
+   {
+    "dauer": 82.87404990196228,
+    "ersteller_verkauft": true,
+    "kaeufer": 166,
+    "mint": "DLq7NgEWi2Rmou9XhTrSRbFwNJc3zmFGDti5WWF8pump",
+    "name": "Moonhouse",
+    "sol": 56.272264977999995,
+    "spaet": false,
+    "symbol": "Moonhouse",
+    "t": 1798560534.4600263
+   },
+   {
+    "mint": "BkbmtTVz8JrTQPdMZTezsKVa34p5N9QuMxPHCc54pump",
+    "spaet": true,
+    "t": 1798560567.5369756
    }
   ],
   "uebersicht": 1798557741.843098
