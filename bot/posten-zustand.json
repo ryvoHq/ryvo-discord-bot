@@ -1238,24 +1238,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10053,
+ "laeufe": 10054,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798549204.721423
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 599.9552340507507,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "CUSEjRTsu6oyvZuGH7QsnhphBHNV6AmBQbWUscseB6Bd",
-    "name": "line birb",
-    "sol": 0.3150168339999998,
-    "spaet": false,
-    "symbol": "CHEEKY",
-    "t": 1798549113.3764505
-   },
    {
     "mint": "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump",
     "spaet": true,
@@ -1387,6 +1374,26 @@
     "mint": "A1Zua5k6G1f8mM19T72PX6T3o75Q8iMsDxDYVZUgpump",
     "spaet": true,
     "t": 1798552506.6419606
+   },
+   {
+    "mint": "5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump",
+    "spaet": true,
+    "t": 1798552754.5744548
+   },
+   {
+    "mint": "9ijpX3htevPpnQvQ6s714e6dfbzKJGUX8tNg2mGy1vNh",
+    "spaet": true,
+    "t": 1798552828.374754
+   },
+   {
+    "mint": "BXY2zThnDUqJyEroy7ciTx3kMpYRW4ocuA1UCEwH7tho",
+    "spaet": true,
+    "t": 1798552837.6511946
+   },
+   {
+    "mint": "3RpWJaVeHJzNAiBPuzaTme8snE5Yhnk6EasvvLdVxg8C",
+    "spaet": true,
+    "t": 1798552858.1514573
    }
   ],
   "uebersicht": 1798550453.3374197
@@ -1442,8 +1449,8 @@
    "zeit": 1798542217.0106342
   },
   "smt:BTC:ETH": {
-   "t": 1798506000000,
-   "zeit": 1798509896.0672748
+   "t": 1798549200000,
+   "zeit": 1798552899.7604504
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798513200000,
