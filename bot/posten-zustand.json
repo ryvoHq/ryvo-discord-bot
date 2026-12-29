@@ -1238,26 +1238,16 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10102,
+ "laeufe": 10103,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798563539.4031312,
    1798564440.0963044,
-   1798566283.8541903
+   1798566283.8541903,
+   1798566583.614071
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2tppDeAK3hDK9Bgo9MCV15YDBzp1DdtEKRpKW3Zapump",
-    "name": "Global Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOF",
-    "t": 1798562757.0984719
-   },
    {
     "mint": "6Gq9sEg3aW3DF5z8jf6yeD29PFtd1hm5qABu6a8zrGRw",
     "spaet": true,
@@ -1453,6 +1443,27 @@
     "spaet": false,
     "symbol": "1B",
     "t": 1798566187.952059
+   },
+   {
+    "mint": "43PC2FsfWUHdDH2EsDp41Mu4AnDCdyBDfrBHsLS1VTUK",
+    "spaet": true,
+    "t": 1798566412.6634166
+   },
+   {
+    "mint": "CQRqv3jnWWs8mtCZ2NaRK8EuRV5VpdcvjdUWJF4aeo4X",
+    "spaet": true,
+    "t": 1798566421.7101593
+   },
+   {
+    "dauer": 268.9689407348633,
+    "ersteller_verkauft": true,
+    "kaeufer": 266,
+    "mint": "6AZS2YYeKmnawL6JHMvh4L49VfWp3LRAoCzVBmdbpump",
+    "name": "KETNIP",
+    "sol": 70.38013931099994,
+    "spaet": false,
+    "symbol": "KETNIP",
+    "t": 1798566438.9081912
    }
   ],
   "uebersicht": 1798565383.7385843
