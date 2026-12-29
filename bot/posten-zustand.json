@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10069,
+ "laeufe": 10070,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,11 +1246,6 @@
    1798556541.6196463
   ],
   "stunde": [
-   {
-    "mint": "DVYN1RjDiWhnsHNHdEeYXSfAtX1Fz1XaHdrgBHP38tQY",
-    "spaet": true,
-    "t": 1798553719.1815188
-   },
    {
     "mint": "J4feXjm1TEidPygccB4VMgYRsqUcS34UCbFbpYYh3jP5",
     "spaet": true,
@@ -1357,6 +1352,33 @@
     "spaet": false,
     "symbol": "TOLY",
     "t": 1798556949.867786
+   },
+   {
+    "dauer": 141.50308799743652,
+    "ersteller_verkauft": true,
+    "kaeufer": 481,
+    "mint": "AFsKkb7YFs1ctooTqDMqD18hGTTR2YPv5MqqZ3eBpump",
+    "name": "FlossieCoin",
+    "sol": 85.69035722,
+    "spaet": false,
+    "symbol": "Flossie",
+    "t": 1798557226.97186
+   },
+   {
+    "mint": "9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump",
+    "spaet": true,
+    "t": 1798557340.1265976
+   },
+   {
+    "dauer": 86.44711875915527,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "CtyVekRf9j8MJF8MN7dNHHUoWX7kdZPSDnF79sgbpump",
+    "name": "Human Not Required",
+    "sol": -0.20810182100000035,
+    "spaet": false,
+    "symbol": "HNR",
+    "t": 1798557404.889938
    }
   ],
   "uebersicht": 1798554101.2710736
