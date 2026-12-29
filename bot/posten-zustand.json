@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10099,
+ "laeufe": 10100,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,11 +1246,6 @@
    1798564440.0963044
   ],
   "stunde": [
-   {
-    "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
-    "spaet": true,
-    "t": 1798561976.0965686
-   },
    {
     "mint": "EwZwrpp3qHy6of87GKgkh38ykfTxFtGUSsP7n3Vdpump",
     "spaet": true,
@@ -1430,6 +1425,22 @@
     "spaet": false,
     "symbol": "100M",
     "t": 1798565336.3350246
+   },
+   {
+    "mint": "DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump",
+    "spaet": true,
+    "t": 1798565578.1226196
+   },
+   {
+    "dauer": 244.3505494594574,
+    "ersteller_verkauft": true,
+    "kaeufer": 5,
+    "mint": "6xFHt6DZfZtXHjDtjy95fvoQQ1nN9Gvquh96UHKapump",
+    "name": "Infinity Rewards",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "INFINITY",
+    "t": 1798565664.1268454
    }
   ],
   "uebersicht": 1798565383.7385843
