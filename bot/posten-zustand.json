@@ -1233,10 +1233,12 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10006,
+ "laeufe": 10007,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798540069.2861118
+  ],
   "stunde": [
    {
     "mint": "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump",
@@ -1344,6 +1346,28 @@
     "spaet": false,
     "symbol": "WCSR",
     "t": 1798539694.5008543
+   },
+   {
+    "dauer": 276.0365312099457,
+    "ersteller_verkauft": false,
+    "kaeufer": 175,
+    "mint": "vWgEFAE1rFLRsjeLuUNnqJQQUnxQek1piF4eYxbpump",
+    "name": "The Big 27",
+    "sol": 77.19229940200003,
+    "spaet": false,
+    "symbol": "27",
+    "t": 1798539810.831675
+   },
+   {
+    "dauer": 1000.8740062713623,
+    "ersteller_verkauft": false,
+    "kaeufer": 459,
+    "mint": "2j4khg1VDiThKnGyyR9LdZfuFsk35B7heQdyCAzWpump",
+    "name": "Boop",
+    "sol": 88.84761156400003,
+    "spaet": false,
+    "symbol": "BOOP",
+    "t": 1798539971.4182293
    }
   ],
   "uebersicht": 1798538868.7907343
