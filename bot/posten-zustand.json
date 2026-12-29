@@ -1233,68 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9960,
+ "laeufe": 9961,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798523341.0365593
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "NajR7LMqdihUHanyYYeZDsey2go3CU6vj3F1JWapump",
-    "name": "Global Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOF",
-    "t": 1798523184.75135
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "irRbfvp95NjTfqWjAr9qoC8bRg77TXtoB4VMN7cpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798523286.7261934
-   },
-   {
-    "dauer": 577.3837733268738,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "8TZ1oxwjXdcJ4ib7B2KyqwrbnXq6JxtVWWcV9H7Ppump",
-    "name": "🇨🇺 CUBAPAZ COIN",
-    "sol": 23.56904256100001,
-    "spaet": false,
-    "symbol": "#NOWAR",
-    "t": 1798523309.078082
-   },
-   {
-    "dauer": 1425.1611239910126,
-    "ersteller_verkauft": true,
-    "kaeufer": 296,
-    "mint": "CdWbGkjZX1EUMBYrEJ4RPMpWZNkzNFKVUebTCWodpump",
-    "name": "Beast Bucks",
-    "sol": 93.06590428600005,
-    "spaet": false,
-    "symbol": "BEASTBUCKS",
-    "t": 1798523319.5197337
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BkmKs7tKrqye38DxscDxXFxgPDeaeUPrceWfJhWipump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798523364.7681696
-   },
    {
     "mint": "CRidBgLt7fZ1x7wycoGcwopQwjQMWyx1RvDsC9NMpump",
     "spaet": true,
@@ -1444,9 +1387,25 @@
     "spaet": false,
     "symbol": "Cuba",
     "t": 1798526570.547789
+   },
+   {
+    "mint": "CAzVXfpTDFwvSaESKW1F9bUmqLxYkc7vTboCwtEYfFnZ",
+    "spaet": true,
+    "t": 1798526834.5017831
+   },
+   {
+    "dauer": 144.90635538101196,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "47VhBZ2csCDbok9aZ3qUxn9ydXGx9ZyJbBeF8sccRQaZ",
+    "name": "Yaridor",
+    "sol": 0.06335478200000004,
+    "spaet": false,
+    "symbol": "YARIDOR",
+    "t": 1798526988.0827508
    }
   ],
-  "uebersicht": 1798523341.0365593
+  "uebersicht": 1798526990.4843905
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
