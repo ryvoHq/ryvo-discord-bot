@@ -1238,35 +1238,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10071,
+ "laeufe": 10072,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798554401.2016726,
-   1798556541.6196463
+   1798556541.6196463,
+   1798558042.2703578
   ],
   "stunde": [
-   {
-    "mint": "J4feXjm1TEidPygccB4VMgYRsqUcS34UCbFbpYYh3jP5",
-    "spaet": true,
-    "t": 1798554292.2075303
-   },
-   {
-    "mint": "GWjrDzatrxj6CiQGeudoQUF5uBZWG6ZBpQbFTvhrKLkv",
-    "spaet": true,
-    "t": 1798554295.4747112
-   },
-   {
-    "dauer": 947.9068028926849,
-    "ersteller_verkauft": false,
-    "kaeufer": 544,
-    "mint": "DYDjKUnLxEfUqoewecjhTdbK1xZQprBYRs95TvuLvdp",
-    "name": "Soly",
-    "sol": 58.0657579779998,
-    "spaet": false,
-    "symbol": "Soly",
-    "t": 1798554370.1683247
-   },
    {
     "mint": "432wT2v4TrPjNE5gDRNaZDxL2TcMixWquWq3kG1XvhtQ",
     "spaet": true,
@@ -1394,6 +1373,39 @@
     "mint": "3Dh8qJ6Rwau9ETPnbbfGyEwz2fjGDLv2Sxpr5LpETR7x",
     "spaet": true,
     "t": 1798557680.5639615
+   },
+   {
+    "dauer": 276.36780309677124,
+    "ersteller_verkauft": false,
+    "kaeufer": 520,
+    "mint": "BDkokqBtPUk26p99apCX86W3zJcAYXSvpfPbaUrvpump",
+    "name": "Zoe",
+    "sol": 58.996748505999804,
+    "spaet": false,
+    "symbol": "ZOE",
+    "t": 1798557834.0010135
+   },
+   {
+    "dauer": 143.6093828678131,
+    "ersteller_verkauft": true,
+    "kaeufer": 263,
+    "mint": "25j1VyXqMabQsrVwkPfxyfiAPbBHnXYWicE2A5dJpump",
+    "name": "Zeus",
+    "sol": 67.57330372899995,
+    "spaet": false,
+    "symbol": "Zeus",
+    "t": 1798557892.3823245
+   },
+   {
+    "dauer": 32.949543714523315,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "A4tSdKpJdNBYBhdH9RSWWijUkXKUfMPg5Z7LqY6mpump",
+    "name": "McDonalds XMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MACMAS",
+    "t": 1798557910.6435082
    }
   ],
   "uebersicht": 1798557741.843098
