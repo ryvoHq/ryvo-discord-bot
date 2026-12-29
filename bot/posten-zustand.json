@@ -1238,13 +1238,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10116,
+ "laeufe": 10117,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798569027.686243,
    1798569627.6707618,
-   1798570227.7881234
+   1798570227.7881234,
+   1798570527.4824417
   ],
   "stunde": [
    {
@@ -1488,6 +1489,33 @@
     "spaet": false,
     "symbol": "Burn",
     "t": 1798570113.4991033
+   },
+   {
+    "mint": "2psGACgEJF8oxj9AaLe3UMbj7EPYyBjxQGXTtsbWpump",
+    "spaet": true,
+    "t": 1798570249.008245
+   },
+   {
+    "dauer": 137.48054671287537,
+    "ersteller_verkauft": true,
+    "kaeufer": 91,
+    "mint": "Av8zMmKZjCJipnoRa7JS2JPNMXDg4wySiWSPXyQdYNS2",
+    "name": "Pope Leo XIV Dog",
+    "sol": 87.04994718500015,
+    "spaet": false,
+    "symbol": "Max",
+    "t": 1798570302.7436213
+   },
+   {
+    "dauer": 415.0131125450134,
+    "ersteller_verkauft": true,
+    "kaeufer": 562,
+    "mint": "27NA8f2ddDL5aqcYARgEV2MeaztE4SE2xJqH3W77pump",
+    "name": "Live Until 2029",
+    "sol": 89.91853007899972,
+    "spaet": false,
+    "symbol": "2029",
+    "t": 1798570403.743775
    }
   ],
   "uebersicht": 1798569027.686243
