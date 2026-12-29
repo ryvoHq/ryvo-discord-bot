@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10105,
+ "laeufe": 10106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1247,17 +1247,6 @@
    1798566583.614071
   ],
   "stunde": [
-   {
-    "dauer": 682.4979569911957,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "8n8b5pU936YKCXnSiriDphgNrU8araWbpAwbrffFpump",
-    "name": "DICE",
-    "sol": -0.6901563919999997,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1798563682.6745985
-   },
    {
     "mint": "2KtenF49necSnDyULFrV5nNJz8CB5fmaq61zRLUfhzVn",
     "spaet": true,
@@ -1416,6 +1405,11 @@
     "mint": "6HgT6iMuMC87hKDhRtEJwYQ4U6dnciHDVafYfWLwpump",
     "spaet": true,
     "t": 1798567105.937195
+   },
+   {
+    "mint": "9JDopb1viVqejM31r1pnD31HeAtBqgqPTHW7eAebpump",
+    "spaet": true,
+    "t": 1798567366.231366
    }
   ],
   "uebersicht": 1798565383.7385843
@@ -1475,8 +1469,8 @@
    "zeit": 1798552899.7604504
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798513200000,
-   "zeit": 1798516938.0174239
+   "t": 1798563600000,
+   "zeit": 1798567483.302407
   }
  },
  "status_nachricht": "1575110333385801839",
