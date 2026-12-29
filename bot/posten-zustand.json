@@ -1227,45 +1227,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9879,
+ "laeufe": 9880,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798503772.837203
   ],
   "stunde": [
-   {
-    "mint": "6jQzGKqpMkWehPDBUgH4E6L1HHniiwwMQFNyZuLbpump",
-    "spaet": true,
-    "t": 1798500642.8774862
-   },
-   {
-    "dauer": 7.501928806304932,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "FW6Kd7WvTFmuAMVdv7di5vCkd2gRxERLe3729j3fpump",
-    "name": "YE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Kayne",
-    "t": 1798500702.3628445
-   },
-   {
-    "mint": "AakyAA7wYXZJkBF7yrjTZanyCjTWdbffABuZjM2pump",
-    "spaet": true,
-    "t": 1798500721.1163125
-   },
-   {
-    "dauer": 222.43601059913635,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "47124KauEPeyuVKZewgxrWY3Lzno3W3iFx97QPFApump",
-    "name": "YE",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Kayne",
-    "t": 1798500721.1384032
-   },
    {
     "mint": "CDaM41RkSSF8H9j3Gk74GWJRzBzEAaiUuzgzgM21pump",
     "spaet": true,
@@ -1435,6 +1403,38 @@
     "spaet": false,
     "symbol": "SOLMAS",
     "t": 1798504018.8528273
+   },
+   {
+    "dauer": 103.8729293346405,
+    "ersteller_verkauft": true,
+    "kaeufer": 61,
+    "mint": "AscM73qCbsGz2Yws1x5TdvPpiXrCKwC5n8qVLXvAndFF",
+    "name": "Near is for everyone",
+    "sol": 85.00535916599996,
+    "spaet": false,
+    "symbol": "NIFE",
+    "t": 1798504120.172822
+   },
+   {
+    "dauer": 269.02874970436096,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "EYxWQdkgKDWtigQCj3scXbCt92KDYNg1iFLBqsZNpump",
+    "name": "bustour ",
+    "sol": 0.11735928200000018,
+    "spaet": false,
+    "symbol": "busTour",
+    "t": 1798504126.804618
+   },
+   {
+    "mint": "CxtvUzXdgRjatRyaRK7FQ9zJgodWy3nWXALpK7tYTMr7",
+    "spaet": true,
+    "t": 1798504193.6211243
+   },
+   {
+    "mint": "54EPWkC82SwYdcjwaHP4Bt5JZ3S6kftnpQLTmtcUpump",
+    "spaet": true,
+    "t": 1798504312.6816566
    }
   ],
   "uebersicht": 1798504072.7568674
