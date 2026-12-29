@@ -1227,27 +1227,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9877,
+ "laeufe": 9878,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798503772.837203
+  ],
   "stunde": [
-   {
-    "dauer": 105.56951689720154,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "54bbLyqkgWm8dEHXqi5Dj6HVqLaRBMYfJ4phK98mpump",
-    "name": "Fluffalo Wings",
-    "sol": 0.19386483499999996,
-    "spaet": false,
-    "symbol": "FLUFFALO",
-    "t": 1798499873.7206526
-   },
-   {
-    "mint": "TGv6iLPtViMCRq4t87xeVJfYvc4K4Rx7fJavTysFAyA",
-    "spaet": true,
-    "t": 1798499905.178896
-   },
    {
     "mint": "2zxqLFWobhve8fBsAg93cCnUrVNVG6xLTE7CTNYgQyfK",
     "spaet": true,
@@ -1425,6 +1411,49 @@
     "mint": "2C9cq4rukTQixEkz8F54oY6oxyetRfsoCciUjLcbn3zX",
     "spaet": true,
     "t": 1798503459.6243377
+   },
+   {
+    "dauer": 199.35024118423462,
+    "ersteller_verkauft": false,
+    "kaeufer": 456,
+    "mint": "4CntWZjD2BEbqNuqAeVriTv8PhuRT3RQiQtVFhoTpump",
+    "name": "2027 will be our year",
+    "sol": 85.00536074799972,
+    "spaet": false,
+    "symbol": "AFFIRM",
+    "t": 1798503499.5762122
+   },
+   {
+    "mint": "FhdhrEwW7qkstXzqRFpgnDi9e7BNT9WtShqJRHM1pump",
+    "spaet": true,
+    "t": 1798503519.5403178
+   },
+   {
+    "dauer": 202.69657278060913,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "G8mjh7NLk95UH3Qv8AmFJAEXvpw15Xyu482WStcppump",
+    "name": "FRY HARD",
+    "sol": 0.36049930399999996,
+    "spaet": false,
+    "symbol": "FRY HARD",
+    "t": 1798503592.1366093
+   },
+   {
+    "dauer": 294.03044629096985,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "BQiEUyEJPrw91X9TV44YBmkxXybZd6DLZ4ZhuHPdpump",
+    "name": "MONEYY",
+    "sol": 0.04961644300000018,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1798503676.9597988
+   },
+   {
+    "mint": "679y1roP1hxTSM1B6LsjJtpe4vNi4oLVVXrgjT6GtaqH",
+    "spaet": true,
+    "t": 1798503745.9126408
    }
   ],
   "uebersicht": 1798500072.5069637
