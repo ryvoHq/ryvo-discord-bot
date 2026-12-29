@@ -1242,24 +1242,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10170,
+ "laeufe": 10171,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798584305.0807896
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 242.64843773841858,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "CCuzwE3XeoKe5GaphD99zQrWWj4TniadobQoyguxAyUE",
-    "name": "Royal Duck",
-    "sol": 1.2781733609999986,
-    "spaet": false,
-    "symbol": "ROYALDUC",
-    "t": 1798584277.9775183
-   },
    {
     "mint": "86kK2SiHzdLZST9XNafDm6TE1cmYDgoLT5kkgeE7pump",
     "spaet": true,
@@ -1350,6 +1337,22 @@
     "spaet": false,
     "symbol": "GROK",
     "t": 1798587690.9043283
+   },
+   {
+    "dauer": 116.91690945625305,
+    "ersteller_verkauft": true,
+    "kaeufer": 246,
+    "mint": "Hb6gRWSRr6wuk4Cq4fAYtwKTrxZPBQzSCo5S6AFUpump",
+    "name": "InsignificANT",
+    "sol": 87.60884626899995,
+    "spaet": false,
+    "symbol": "cANT",
+    "t": 1798587853.4439638
+   },
+   {
+    "mint": "8JEtEq7VFS5wugFPyZDeHTB9GVgDVWuCfdfcF716pump",
+    "spaet": true,
+    "t": 1798587876.4610462
    }
   ],
   "uebersicht": 1798584604.4887965
