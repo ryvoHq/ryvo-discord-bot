@@ -1238,24 +1238,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10026,
+ "laeufe": 10027,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798544659.9177656
+   1798544659.9177656,
+   1798545559.8820574
   ],
   "stunde": [
-   {
-    "dauer": 223.11954593658447,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "HefXMChuhgUMYbLxpvSdXw5SCJjrHK4ERKwBVojspump",
-    "name": "wE wUz nAtIvEs ",
-    "sol": 0.04228733500000026,
-    "spaet": false,
-    "symbol": "wE wUz ",
-    "t": 1798541739.1382668
-   },
    {
     "dauer": 286.32265424728394,
     "ersteller_verkauft": true,
@@ -1380,6 +1370,17 @@
     "mint": "7Moh1EJkd815JqZFBrg4nHVnhqWHWQbhSJxmaKSN4Ri",
     "spaet": true,
     "t": 1798545186.019577
+   },
+   {
+    "dauer": 529.414386510849,
+    "ersteller_verkauft": false,
+    "kaeufer": 684,
+    "mint": "8imdYLYrBWwxMQK1NzHw2nwUAC6FfvUSbRMaRJ2Tpump",
+    "name": "The Nietzschean Penguins",
+    "sol": 83.67787303899968,
+    "spaet": false,
+    "symbol": "PENGUINS",
+    "t": 1798545467.7971985
    }
   ],
   "uebersicht": 1798542518.350175
