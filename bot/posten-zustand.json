@@ -1233,24 +1233,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9928,
+ "laeufe": 9929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798517238.1327496
   ],
   "stunde": [
-   {
-    "dauer": 141.98440194129944,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "CsKasZDUrVZa2TSgkiw9xnx94xu5b16WqBaBXmSBoaA1",
-    "name": "Hornlotl",
-    "sol": 0.14807583999999996,
-    "spaet": false,
-    "symbol": "YELL",
-    "t": 1798514495.1642756
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1451,6 +1440,11 @@
     "spaet": false,
     "symbol": "talemo",
     "t": 1798517496.677987
+   },
+   {
+    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+    "spaet": true,
+    "t": 1798517886.0219967
    }
   ],
   "uebersicht": 1798515051.497893
