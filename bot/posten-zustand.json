@@ -1233,18 +1233,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9947,
+ "laeufe": 9948,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798522740.5867977
+   1798522740.5867977,
+   1798523341.0365593
   ],
   "stunde": [
-   {
-    "mint": "GRxGKkkDfuFjDsxX9VWXwdN8j25zKZJimQu7gowKpump",
-    "spaet": true,
-    "t": 1798519545.2530913
-   },
    {
     "mint": "9nUjQ6rYsS1ADzxW5UofU7RRTCoEEB8heD79ve2cpump",
     "spaet": true,
@@ -1308,9 +1304,53 @@
     "spaet": false,
     "symbol": "cap",
     "t": 1798522910.4448607
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "NajR7LMqdihUHanyYYeZDsey2go3CU6vj3F1JWapump",
+    "name": "Global Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOF",
+    "t": 1798523184.75135
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "irRbfvp95NjTfqWjAr9qoC8bRg77TXtoB4VMN7cpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798523286.7261934
+   },
+   {
+    "dauer": 577.3837733268738,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "8TZ1oxwjXdcJ4ib7B2KyqwrbnXq6JxtVWWcV9H7Ppump",
+    "name": "🇨🇺 CUBAPAZ COIN",
+    "sol": 23.56904256100001,
+    "spaet": false,
+    "symbol": "#NOWAR",
+    "t": 1798523309.078082
+   },
+   {
+    "dauer": 1425.1611239910126,
+    "ersteller_verkauft": true,
+    "kaeufer": 296,
+    "mint": "CdWbGkjZX1EUMBYrEJ4RPMpWZNkzNFKVUebTCWodpump",
+    "name": "Beast Bucks",
+    "sol": 93.06590428600005,
+    "spaet": false,
+    "symbol": "BEASTBUCKS",
+    "t": 1798523319.5197337
    }
   ],
-  "uebersicht": 1798519693.7914429
+  "uebersicht": 1798523341.0365593
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
