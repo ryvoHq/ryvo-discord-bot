@@ -1242,24 +1242,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10151,
+ "laeufe": 10152,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798577583.4439347
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 314.37298607826233,
-    "ersteller_verkauft": true,
-    "kaeufer": 278,
-    "mint": "HUNB3oaVGit75cwnQNrLsdYfWKwXsrpou6eT7RXdpump",
-    "name": "NYC",
-    "sol": 45.01406543,
-    "spaet": false,
-    "symbol": "NYC",
-    "t": 1798577510.182651
-   },
    {
     "mint": "7J1FmViJhF3yZidKJXtwZuSQsguAWsN4yMPhb4NNpump",
     "spaet": true,
@@ -1416,6 +1403,43 @@
     "spaet": false,
     "symbol": "RELINKED",
     "t": 1798580476.963325
+   },
+   {
+    "dauer": 250.39734077453613,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "xvoGeS2BaoiBAgbwvWew23d4tmTzD5uXYpu2TGApump",
+    "name": "retards",
+    "sol": 85.04075651399998,
+    "spaet": false,
+    "symbol": "RETARDS",
+    "t": 1798581022.080267
+   },
+   {
+    "mint": "3fKdMogLBQGdcMTdYT9ePwLiWMqPmZPMsKFobgsVpump",
+    "spaet": true,
+    "t": 1798581057.8664992
+   },
+   {
+    "dauer": 92.95287036895752,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "8topnRUjYg5uc51GerpYq3JNKAKcVVc2nXAFDgQEKWDi",
+    "name": "Glimuth Pegasus Auracoin",
+    "sol": 0.47330935200000007,
+    "spaet": false,
+    "symbol": "GLMTHPGS",
+    "t": 1798581094.990659
+   },
+   {
+    "mint": "3628qXQ79yZbgHpWxr1aQTNabCcpyMeqbRJkTd2fpump",
+    "spaet": true,
+    "t": 1798581202.6201725
+   },
+   {
+    "mint": "Huz7vmcc4tBF3dK1tVdvGwA1PYUCYX2zfP9hAuDNpump",
+    "spaet": true,
+    "t": 1798581222.6866977
    }
   ],
   "uebersicht": 1798580952.4788058
