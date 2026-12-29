@@ -1233,22 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9972,
+ "laeufe": 9973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 181.04580402374268,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "5Cjq18YpaoymvcMCtosp78q71ajjcp7DqnZYfjT6pump",
-    "name": "CUBAN LIBERTY",
-    "sol": 0.06556069900000004,
-    "spaet": false,
-    "symbol": "Cuba",
-    "t": 1798526570.547789
-   },
    {
     "mint": "CAzVXfpTDFwvSaESKW1F9bUmqLxYkc7vTboCwtEYfFnZ",
     "spaet": true,
@@ -1318,6 +1307,17 @@
     "mint": "9r47VWA3i84iajZcksXpA3csAxV1rfHRemmxL1d9pump",
     "spaet": true,
     "t": 1798529956.0973141
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FpZwmgGYXZe1dwQUYHoqaCLXHxr7qMMZQiS93ApNpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798530335.4268997
    }
   ],
   "uebersicht": 1798526990.4843905
