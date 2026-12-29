@@ -1238,10 +1238,12 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10023,
+ "laeufe": 10024,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798544659.9177656
+  ],
   "stunde": [
    {
     "dauer": 223.11954593658447,
@@ -1324,6 +1326,28 @@
     "spaet": false,
     "symbol": "YKS",
     "t": 1798544151.3310208
+   },
+   {
+    "dauer": 599.4088571071625,
+    "ersteller_verkauft": true,
+    "kaeufer": 783,
+    "mint": "CY2FQLV3Hus75bxb7LRGJmJBnusGdCKtXZFkYhUnpump",
+    "name": "Noggin",
+    "sol": 91.81583607899994,
+    "spaet": false,
+    "symbol": "Noggin",
+    "t": 1798544523.0344763
+   },
+   {
+    "dauer": 224.6099033355713,
+    "ersteller_verkauft": true,
+    "kaeufer": 29,
+    "mint": "BwkLrHoJmbqQ2A4ZitfkBQi9jTvZrHmsxoXDFFxkpump",
+    "name": "MONEYY",
+    "sol": 0.22943302799999635,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1798544570.201767
    }
   ],
   "uebersicht": 1798542518.350175
