@@ -1238,25 +1238,15 @@
  ],
  "indizes_tag": "2026-12-29",
  "krypto_tag": "2026-12-29",
- "lab_log_tag": "2026-12-28",
+ "lab_log_tag": "2026-12-29",
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10171,
+ "laeufe": 10172,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "86kK2SiHzdLZST9XNafDm6TE1cmYDgoLT5kkgeE7pump",
-    "spaet": true,
-    "t": 1798584664.6897726
-   },
-   {
-    "mint": "HEPSVgKAxrjX3mJcHZaPHW52dxM3CWLHoc4pjbCipump",
-    "spaet": true,
-    "t": 1798584774.2442193
-   },
    {
     "dauer": 57.06455945968628,
     "ersteller_verkauft": false,
@@ -1353,9 +1343,36 @@
     "mint": "8JEtEq7VFS5wugFPyZDeHTB9GVgDVWuCfdfcF716pump",
     "spaet": true,
     "t": 1798587876.4610462
+   },
+   {
+    "mint": "7METQZWR3Tdr5YPVd8womXqeLd6jyCosKK9Ry5apRPZe",
+    "spaet": true,
+    "t": 1798588090.1193552
+   },
+   {
+    "dauer": 493.1754231452942,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "9L9PXib18595acYmqkWiYAg8vMsJSCC4hVcDkJJo4vk1",
+    "name": "siren gill",
+    "sol": 0.03206525699999998,
+    "spaet": false,
+    "symbol": "RIBBIT",
+    "t": 1798588294.5531642
+   },
+   {
+    "dauer": 143.77714228630066,
+    "ersteller_verkauft": true,
+    "kaeufer": 273,
+    "mint": "3TkwGCp8gDNgivbbneWpq8kirT6s9BA2oVMbe9Qgpump",
+    "name": "SOLANO",
+    "sol": 80.43365086600011,
+    "spaet": false,
+    "symbol": "SOLANO",
+    "t": 1798588360.2870595
    }
   ],
-  "uebersicht": 1798584604.4887965
+  "uebersicht": 1798588380.0340436
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
