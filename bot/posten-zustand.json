@@ -1227,29 +1227,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9895,
+ "laeufe": 9896,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798505572.6138427
   ],
   "stunde": [
-   {
-    "dauer": 82.97364282608032,
-    "ersteller_verkauft": true,
-    "kaeufer": 56,
-    "mint": "6T8TBJEpYm2P8bFNx9NUbvKeTnNcBX9gBCYmweMJLR1L",
-    "name": "Near is for everyone",
-    "sol": 85.00535914799997,
-    "spaet": false,
-    "symbol": "NIFE",
-    "t": 1798505138.0770385
-   },
-   {
-    "mint": "5NJyq1PDUw7EGKY7crprHfeuTRc5Vz2PHWmvwYYvpump",
-    "spaet": true,
-    "t": 1798505138.0905054
-   },
    {
     "dauer": 441.3721432685852,
     "ersteller_verkauft": true,
@@ -1404,6 +1388,17 @@
     "mint": "nAmfrfH1dedvjddZZrB97R9xKkarArHFJVaK2uWpump",
     "spaet": true,
     "t": 1798508575.2938862
+   },
+   {
+    "dauer": 173.16359853744507,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "2DpBBaZkLW4axVQCtrMZT6jWanci9tKpt3WMm3Jhpump",
+    "name": "drunkpenguin",
+    "sol": 0.0006453670000001067,
+    "spaet": false,
+    "symbol": "$DPENG",
+    "t": 1798508917.2602422
    }
   ],
   "uebersicht": 1798507742.4367
