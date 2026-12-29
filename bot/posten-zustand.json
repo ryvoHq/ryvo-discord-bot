@@ -1242,7 +1242,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10138,
+ "laeufe": 10139,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1252,53 +1252,6 @@
    1798574840.4365072
   ],
   "stunde": [
-   {
-    "mint": "GyS6KKnkf8uru5tiRorAJ4DNS9xiEJ2GuZUYWMSTpump",
-    "spaet": true,
-    "t": 1798572788.421796
-   },
-   {
-    "mint": "9E1W8mVXDHremV2iCVvqPAzhNaaXmkSK7SNSa8dipump",
-    "spaet": true,
-    "t": 1798572846.0673633
-   },
-   {
-    "mint": "JAie4iuEfhGoMEF4sjZpGKfd3JuKTTky9omF6zn6pump",
-    "spaet": true,
-    "t": 1798572849.5468183
-   },
-   {
-    "mint": "9DnibLgYuHbswUwnYqe5hwzjrf1VUzFsru2FpQ55pump",
-    "spaet": true,
-    "t": 1798572873.7540066
-   },
-   {
-    "dauer": 1982.5317776203156,
-    "ersteller_verkauft": false,
-    "kaeufer": 5,
-    "mint": "DDXf2birGAMgfPzLnqxLfjUMawU9ya7Qepc7ruvmpump",
-    "name": "Recycled USDC",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "reUSDC",
-    "t": 1798572897.7772942
-   },
-   {
-    "mint": "5ie2HwBueD61CHJHSy7o6pW8441YSXEKai9pFDwLpump",
-    "spaet": true,
-    "t": 1798572981.710868
-   },
-   {
-    "dauer": 875.4208722114563,
-    "ersteller_verkauft": true,
-    "kaeufer": 298,
-    "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
-    "name": "Generative Intelligence",
-    "sol": 66.62229016699995,
-    "spaet": false,
-    "symbol": "GEN",
-    "t": 1798573020.24643
-   },
    {
     "mint": "Go9YanYGF4yqVsuRHVMvvZMjibLenDD13DXZRq3Qpump",
     "spaet": true,
@@ -1512,6 +1465,33 @@
     "spaet": false,
     "symbol": "BITCOINER",
     "t": 1798576253.2478437
+   },
+   {
+    "dauer": 30.577404737472534,
+    "ersteller_verkauft": true,
+    "kaeufer": 104,
+    "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+    "name": "mimbo",
+    "sol": 45.358922838999995,
+    "spaet": false,
+    "symbol": "mimbo",
+    "t": 1798576348.4082172
+   },
+   {
+    "mint": "4xgfSDkfnYuR5mGHvsysQzELEgUHBZeA72LvTVNkpump",
+    "spaet": true,
+    "t": 1798576357.3482816
+   },
+   {
+    "dauer": 231.45323371887207,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "XF8Mi4EQWou5w1i7nwZyEyjzybifZ4Av2gMxbt5pump",
+    "name": "Bitcoiner",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BITCOINER",
+    "t": 1798576402.861766
    }
   ],
   "uebersicht": 1798576341.187052
