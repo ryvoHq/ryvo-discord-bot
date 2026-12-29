@@ -1233,29 +1233,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9929,
+ "laeufe": 9930,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798517238.1327496
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump",
-    "name": "Cuban Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "CUPE",
-    "t": 1798514558.7955134
-   },
-   {
-    "mint": "Hca9PYkZzEdSdPz1S4qHUdCot4hdYkyXsqvmExyUpump",
-    "spaet": true,
-    "t": 1798514613.7311437
-   },
    {
     "dauer": 191.70463824272156,
     "ersteller_verkauft": false,
@@ -1445,6 +1429,17 @@
     "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
     "spaet": true,
     "t": 1798517886.0219967
+   },
+   {
+    "dauer": 61.2033166885376,
+    "ersteller_verkauft": true,
+    "kaeufer": 3,
+    "mint": "A7HaVQSKaipkXGS136B1NoJ3VwQVGf1DujSur2eepump",
+    "name": "Derp",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Derp",
+    "t": 1798518322.5434985
    }
   ],
   "uebersicht": 1798515051.497893
