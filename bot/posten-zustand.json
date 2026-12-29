@@ -1227,22 +1227,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9904,
+ "laeufe": 9905,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5qtDYgb1bKEBEhJiDARkvzjfynZmjoorxrvRjcWcpump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798507571.8300908
-   },
    {
     "mint": "8zC1ZxMUm7nk5PZJo3ugWm37HMWa5ipCJb48MxJNpump",
     "spaet": true,
@@ -1321,9 +1310,25 @@
     "mint": "8k2rVZQjafbFa4aKAXBNq4TW2k8EvWYbrdTehseYpump",
     "spaet": true,
     "t": 1798510499.406555
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
+    "name": "Wojak 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WOJAK27",
+    "t": 1798511147.9508073
+   },
+   {
+    "mint": "9F5Q9x1CrxCA8XipNTvY9XaCBf99Cg5YheikreFgsMiu",
+    "spaet": true,
+    "t": 1798511368.967162
    }
   ],
-  "uebersicht": 1798507742.4367
+  "uebersicht": 1798511398.0759482
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
