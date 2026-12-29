@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10046,
+ "laeufe": 10047,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,17 +1246,6 @@
    1798549204.721423
   ],
   "stunde": [
-   {
-    "dauer": 300.27925300598145,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "F6d4Vp1SbDgPg7M4ChYgAcC96Tcy6NjfVEPgQ1RK4Ze9",
-    "name": "ChimpshotMargin",
-    "sol": 0.03901053400000007,
-    "spaet": false,
-    "symbol": "CHM",
-    "t": 1798547267.610313
-   },
    {
     "dauer": 1172.0382328033447,
     "ersteller_verkauft": false,
@@ -1353,6 +1342,33 @@
     "mint": "79qRL6xyG6GKNSwCm2Ziy6hRV6xxMbpp6Eu3AjjBpump",
     "spaet": true,
     "t": 1798550749.024236
+   },
+   {
+    "mint": "BsFsPEcwbJ83dihrpJzc1PHMjHCdHQ1Wy48iwZXPpump",
+    "spaet": true,
+    "t": 1798550811.3060095
+   },
+   {
+    "dauer": 164.61482739448547,
+    "ersteller_verkauft": false,
+    "kaeufer": 47,
+    "mint": "2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump",
+    "name": "Shindo Kana",
+    "sol": 85.00535912599997,
+    "spaet": false,
+    "symbol": "新藤加菜",
+    "t": 1798550933.5129268
+   },
+   {
+    "dauer": 120.28853940963745,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "CDVyQFqpTESDtTrNr15RVGcivuXzcUwckstoHBFj6Dtp",
+    "name": "Anthropig",
+    "sol": 85.00535914999993,
+    "spaet": false,
+    "symbol": "Anthropig",
+    "t": 1798550970.01647
    }
   ],
   "uebersicht": 1798550453.3374197
