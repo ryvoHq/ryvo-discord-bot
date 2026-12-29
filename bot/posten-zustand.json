@@ -1238,30 +1238,15 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10034,
+ "laeufe": 10035,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798544659.9177656,
-   1798545559.8820574
+   1798545559.8820574,
+   1798547704.8366516
   ],
   "stunde": [
-   {
-    "mint": "4w9uC3UA2XKdH8C1vw8iVForuCDLga2gYVwKNU6Tpump",
-    "spaet": true,
-    "t": 1798543902.611218
-   },
-   {
-    "dauer": 196.21884274482727,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "9BJNPivNj7yjW57wjfHXbwn3eN9EY5Gu5EFowLU3pump",
-    "name": "MONEYY",
-    "sol": 0.29823740699999984,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1798543942.176922
-   },
    {
     "dauer": 543.0602519512177,
     "ersteller_verkauft": true,
@@ -1375,6 +1360,17 @@
     "spaet": false,
     "symbol": "CHM",
     "t": 1798547267.610313
+   },
+   {
+    "dauer": 1172.0382328033447,
+    "ersteller_verkauft": false,
+    "kaeufer": 874,
+    "mint": "2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump",
+    "name": "Whole Market",
+    "sol": 80.0952261839995,
+    "spaet": false,
+    "symbol": "WHOLE",
+    "t": 1798547658.5951934
    }
   ],
   "uebersicht": 1798546159.9651997
