@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10080,
+ "laeufe": 10081,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,27 +1246,6 @@
    1798560196.7370746
   ],
   "stunde": [
-   {
-    "mint": "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump",
-    "spaet": true,
-    "t": 1798556601.4508746
-   },
-   {
-    "mint": "nNiaQPy4ru9cJK6EvWmxxDoq1Aq6XWAucej98Eipump",
-    "spaet": true,
-    "t": 1798556696.8539932
-   },
-   {
-    "dauer": 194.20301413536072,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "RYdXkP9NC5x5bTbB5pMFbtjd44tJ3Zpv1aeXGFapump",
-    "name": "The Toad Cat",
-    "sol": 1.0081897749999997,
-    "spaet": false,
-    "symbol": "TOAD",
-    "t": 1798556699.8685663
-   },
    {
     "dauer": 111.45670557022095,
     "ersteller_verkauft": true,
@@ -1481,6 +1460,28 @@
     "mint": "CRhBb9KKS72qvZA6rmeARCrcUfZgHTapQBV4UxeHpump",
     "spaet": true,
     "t": 1798560150.1050913
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "V29wTMfxCQ6SE4QZCJZZ9q9awWiprxFS7yXt81jpump",
+    "name": "WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1798560291.146524
+   },
+   {
+    "dauer": 396.1042308807373,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "HFcrkV9aXC6Zt5Ei8pF1FDmjrTBYFRJrzA5ahwU6pump",
+    "name": "Infinite Capital Injection",
+    "sol": 0.13529276199999984,
+    "spaet": false,
+    "symbol": "ICI",
+    "t": 1798560418.6454856
    }
   ],
   "uebersicht": 1798557741.843098
@@ -1524,8 +1525,8 @@
    "zeit": 1798408876.4946892
   },
   "fvg:xyz:GOLD": {
-   "t": 1798542000000,
-   "zeit": 1798545858.9460726
+   "t": 1798556400000,
+   "zeit": 1798560496.100069
   },
   "fvg:xyz:SP500": {
    "t": 1798200000000,
