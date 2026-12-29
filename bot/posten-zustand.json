@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10067,
+ "laeufe": 10068,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1342,6 +1342,38 @@
     "spaet": false,
     "symbol": "UBC",
     "t": 1798556494.8931823
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9jHXuQS23x83GGR6VggnxXP9TdcE8deETTQZ356Xpump",
+    "name": "Hold Until 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798556583.8974369
+   },
+   {
+    "mint": "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump",
+    "spaet": true,
+    "t": 1798556601.4508746
+   },
+   {
+    "mint": "nNiaQPy4ru9cJK6EvWmxxDoq1Aq6XWAucej98Eipump",
+    "spaet": true,
+    "t": 1798556696.8539932
+   },
+   {
+    "dauer": 194.20301413536072,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "RYdXkP9NC5x5bTbB5pMFbtjd44tJ3Zpv1aeXGFapump",
+    "name": "The Toad Cat",
+    "sol": 1.0081897749999997,
+    "spaet": false,
+    "symbol": "TOAD",
+    "t": 1798556699.8685663
    }
   ],
   "uebersicht": 1798554101.2710736
