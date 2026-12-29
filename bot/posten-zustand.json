@@ -1227,16 +1227,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9906,
+ "laeufe": 9907,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "8zC1ZxMUm7nk5PZJo3ugWm37HMWa5ipCJb48MxJNpump",
-    "spaet": true,
-    "t": 1798508128.3144689
-   },
    {
     "mint": "nAmfrfH1dedvjddZZrB97R9xKkarArHFJVaK2uWpump",
     "spaet": true,
@@ -1347,6 +1342,33 @@
     "spaet": false,
     "symbol": "TUR",
     "t": 1798511524.5362766
+   },
+   {
+    "mint": "2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump",
+    "spaet": true,
+    "t": 1798511887.1801026
+   },
+   {
+    "dauer": 1444.6183698177338,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "FmWPcUG1mWiPotpdHoDiuHhnvmwzLqsj94ZxkXJFpump",
+    "name": "LOVE",
+    "sol": 1.0972710479999999,
+    "spaet": false,
+    "symbol": "LOVE",
+    "t": 1798511892.3559928
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GhEhtUFRxfu4jgfbZ2knobh8k9JuAT3qPcKbEco2pump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798511929.6506066
    }
   ],
   "uebersicht": 1798511398.0759482
