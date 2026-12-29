@@ -1233,49 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9970,
+ "laeufe": 9971,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 503.6795325279236,
-    "ersteller_verkauft": false,
-    "kaeufer": 28,
-    "mint": "AJwQNQmyTvBenPFzDdepjwbmANgxxKwzQFGpK3Ffpump",
-    "name": "CardPokes",
-    "sol": 0.012828648999999885,
-    "spaet": false,
-    "symbol": "HotCold",
-    "t": 1798525992.0498195
-   },
-   {
-    "dauer": 136.8892903327942,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "HG5t2iju6xK3hT6yK2AKu7LzvYxd7bEfPowbqFNbpump",
-    "name": "100000",
-    "sol": 0.15360603900000058,
-    "spaet": false,
-    "symbol": "100001",
-    "t": 1798526104.310841
-   },
-   {
-    "mint": "6jNUVuFTses6sthcjMtXpcHTLKX75zDSfRDE5ku8pump",
-    "spaet": true,
-    "t": 1798526104.9365213
-   },
-   {
-    "dauer": 395.438622713089,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "7SZNHRuubNA8h3cvLCLaRJbPBJsbo6HjUfgZxNAtpump",
-    "name": "Gang Gang",
-    "sol": 1.446014171000003,
-    "spaet": false,
-    "symbol": "GANG",
-    "t": 1798526133.1671805
-   },
    {
     "mint": "Cw3UCpL3iqapFeccJrXzmYn4fPha8aoYFRnkGHJTpump",
     "spaet": true,
@@ -1340,6 +1302,17 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798528719.316575
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GmhML3XbL29QJ35HDx4RbZNqChq4vpz9wpNmHAepump",
+    "name": "Digital Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOF",
+    "t": 1798529703.3772483
    }
   ],
   "uebersicht": 1798526990.4843905
