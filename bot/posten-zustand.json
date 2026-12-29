@@ -1242,25 +1242,16 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10127,
+ "laeufe": 10128,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798570227.7881234,
    1798570527.4824417,
-   1798573293.8892052
+   1798573293.8892052,
+   1798573594.062914
   ],
   "stunde": [
-   {
-    "mint": "9CnqJXctuu1mdr8uLu6tFtFZcezmyePATV3EjJT4pump",
-    "spaet": true,
-    "t": 1798569701.562584
-   },
-   {
-    "mint": "HkXoXsuRiZqTiGjYwoXGPVEJw3TQ8y65gKhAS1hPpump",
-    "spaet": true,
-    "t": 1798569893.0781455
-   },
    {
     "dauer": 73.62238883972168,
     "ersteller_verkauft": false,
@@ -1473,6 +1464,50 @@
     "mint": "Go9YanYGF4yqVsuRHVMvvZMjibLenDD13DXZRq3Qpump",
     "spaet": true,
     "t": 1798573231.6635048
+   },
+   {
+    "dauer": 165.87525486946106,
+    "ersteller_verkauft": true,
+    "kaeufer": 305,
+    "mint": "DKZWY6qkMyfBbMEbAKa69E5wFJdpg8sBTiwiaVcFpump",
+    "name": "Flossie",
+    "sol": 69.84284215699995,
+    "spaet": false,
+    "symbol": "FLOSSIE",
+    "t": 1798573324.1902454
+   },
+   {
+    "dauer": 1.4524800777435303,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "3syNzHvsPCnRrjB4XAe9s8JvtmLigfJHvfe9zG3Gpump",
+    "name": "Livework",
+    "sol": 85.005359079,
+    "spaet": false,
+    "symbol": "LIVEWORK",
+    "t": 1798573330.6687996
+   },
+   {
+    "dauer": 2074.1072261333466,
+    "ersteller_verkauft": false,
+    "kaeufer": 837,
+    "mint": "5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump",
+    "name": "The Longest Pumpfun Livestream",
+    "sol": 71.23525629099981,
+    "spaet": false,
+    "symbol": "PUMPATHON",
+    "t": 1798573493.0233562
+   },
+   {
+    "dauer": 274.7241048812866,
+    "ersteller_verkauft": true,
+    "kaeufer": 213,
+    "mint": "GEs6JT1eWCdTWVzZtmwskA25cCpGDjz19Wccn1P8pump",
+    "name": "Supertrump",
+    "sol": 63.39075294899993,
+    "spaet": false,
+    "symbol": "ST",
+    "t": 1798573501.0619557
    }
   ],
   "uebersicht": 1798572693.5097992
