@@ -1238,39 +1238,15 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10066,
+ "laeufe": 10067,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798553500.6836493,
-   1798554401.2016726
+   1798554401.2016726,
+   1798556541.6196463
   ],
   "stunde": [
-   {
-    "mint": "5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump",
-    "spaet": true,
-    "t": 1798552754.5744548
-   },
-   {
-    "mint": "9ijpX3htevPpnQvQ6s714e6dfbzKJGUX8tNg2mGy1vNh",
-    "spaet": true,
-    "t": 1798552828.374754
-   },
-   {
-    "mint": "BXY2zThnDUqJyEroy7ciTx3kMpYRW4ocuA1UCEwH7tho",
-    "spaet": true,
-    "t": 1798552837.6511946
-   },
-   {
-    "mint": "3RpWJaVeHJzNAiBPuzaTme8snE5Yhnk6EasvvLdVxg8C",
-    "spaet": true,
-    "t": 1798552858.1514573
-   },
-   {
-    "mint": "C1nVUSxvEjrQG1qhjMZpheMCzcSXWPcrqWgdC6RU9SnF",
-    "spaet": true,
-    "t": 1798552934.829975
-   },
    {
     "mint": "2GgKGgxyZyjyw2PTfgn5eHaVGPV9HBgJSMM1gWWtpump",
     "spaet": true,
@@ -1355,6 +1331,17 @@
     "spaet": false,
     "symbol": "gln",
     "t": 1798555929.9794872
+   },
+   {
+    "dauer": 190.2109248638153,
+    "ersteller_verkauft": true,
+    "kaeufer": 414,
+    "mint": "DoZ8u9aX4nqZUM4exXb1q5biuontUyjejXDVwLyipump",
+    "name": "Universal Basic Compute",
+    "sol": 83.72042057900006,
+    "spaet": false,
+    "symbol": "UBC",
+    "t": 1798556494.8931823
    }
   ],
   "uebersicht": 1798554101.2710736
