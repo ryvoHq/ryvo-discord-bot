@@ -1238,10 +1238,12 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10055,
+ "laeufe": 10056,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798553500.6836493
+  ],
   "stunde": [
    {
     "mint": "3vR9kPrpLCy1WrCvpbgwWEeXMpDtRNibNYWkp9zKM7T7",
@@ -1383,6 +1385,33 @@
     "mint": "C1nVUSxvEjrQG1qhjMZpheMCzcSXWPcrqWgdC6RU9SnF",
     "spaet": true,
     "t": 1798552934.829975
+   },
+   {
+    "mint": "2GgKGgxyZyjyw2PTfgn5eHaVGPV9HBgJSMM1gWWtpump",
+    "spaet": true,
+    "t": 1798553285.6555526
+   },
+   {
+    "dauer": 68.25309872627258,
+    "ersteller_verkauft": true,
+    "kaeufer": 44,
+    "mint": "3HixbArYCVtBqzi63s9DJyUAF7zgEARwtxatDHY56t7e",
+    "name": "#SOSCuba",
+    "sol": 84.48298961399999,
+    "spaet": false,
+    "symbol": "SosCuba",
+    "t": 1798553331.779795
+   },
+   {
+    "dauer": 221.66303968429565,
+    "ersteller_verkauft": false,
+    "kaeufer": 391,
+    "mint": "DGf8BsmfLPgytbbacofCDuvqgwBV6fpUoU1t9n49pump",
+    "name": "solly",
+    "sol": 57.60993869899998,
+    "spaet": false,
+    "symbol": "solly",
+    "t": 1798553395.4288719
    }
   ],
   "uebersicht": 1798550453.3374197
