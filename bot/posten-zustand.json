@@ -1238,25 +1238,16 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10113,
+ "laeufe": 10114,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798566283.8541903,
    1798566583.614071,
-   1798569027.686243
+   1798569027.686243,
+   1798569627.6707618
   ],
   "stunde": [
-   {
-    "mint": "9ypsFs6kykiNbM31dFKhfnN6svhdU3rPBkSSw2EvRSPE",
-    "spaet": true,
-    "t": 1798565819.203888
-   },
-   {
-    "mint": "6cZX2BJX8hgn6knm7nQJZtMqcqd23VWKpKVqLEu5pump",
-    "spaet": true,
-    "t": 1798565907.960081
-   },
    {
     "mint": "FAuodpuomg5Rx4TmAvHmf8Gkx53mYEWY3yZzj6ZQpump",
     "spaet": true,
@@ -1465,6 +1456,44 @@
     "mint": "knvyUQuSxMNwSPpNKv6M6fpAE3rSd1HBCF8Mk1rpump",
     "spaet": true,
     "t": 1798569304.4751172
+   },
+   {
+    "dauer": 210.03220891952515,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "pMJum711A5KUtizjbNutYBJWu6aigTQSixLAAAeMLTj",
+    "name": "DIKOO",
+    "sol": -0.052423056999999905,
+    "spaet": false,
+    "symbol": "Diko",
+    "t": 1798569345.5448654
+   },
+   {
+    "dauer": 283.3637592792511,
+    "ersteller_verkauft": true,
+    "kaeufer": 433,
+    "mint": "78SUoThKCPZtEDp1g5C42dnE3KpGziu1D7jiUFjupump",
+    "name": "droplet",
+    "sol": 88.8151294179999,
+    "spaet": false,
+    "symbol": "droplet",
+    "t": 1798569374.2672555
+   },
+   {
+    "dauer": 178.69550251960754,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "bR7HCiM69NLL7QcUyRmEkEEk33dXrriTuKiB9fVpump",
+    "name": "launchoor mayhem",
+    "sol": -0.47994308100000044,
+    "spaet": false,
+    "symbol": "mayhm",
+    "t": 1798569415.8423738
+   },
+   {
+    "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
+    "spaet": true,
+    "t": 1798569539.0228188
    }
   ],
   "uebersicht": 1798569027.686243
