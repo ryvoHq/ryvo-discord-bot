@@ -1233,40 +1233,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9925,
+ "laeufe": 9926,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798513851.753396
+   1798513851.753396,
+   1798517238.1327496
   ],
   "stunde": [
-   {
-    "mint": "AGzsXyxRBYF6QG4WdJ941zDdLjZBvSXJcVZP13VVpyQA",
-    "spaet": true,
-    "t": 1798513460.6318753
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "F9AteW9hpP2HrHu27mHb4dzJ8Uqha52kCoUpuwc3pump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798513523.3667707
-   },
-   {
-    "dauer": 1191.2445087432861,
-    "ersteller_verkauft": false,
-    "kaeufer": 617,
-    "mint": "6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump",
-    "name": "Mollop",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MOLLOP",
-    "t": 1798513584.260831
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1455,6 +1429,39 @@
     "spaet": false,
     "symbol": "FIDEL",
     "t": 1798516598.9523075
+   },
+   {
+    "dauer": 362.21110463142395,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "HkXDVEn3v8XZGhyk6PQ9d6hxNTHQnRujAViExsZYF2nG",
+    "name": "ELECTRON DOG",
+    "sol": 0.19700936900000052,
+    "spaet": false,
+    "symbol": "ELEC88",
+    "t": 1798516990.732129
+   },
+   {
+    "dauer": 1469.5861542224884,
+    "ersteller_verkauft": false,
+    "kaeufer": 308,
+    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+    "name": "Spoderman Fidel",
+    "sol": 101.86247828600024,
+    "spaet": false,
+    "symbol": "FIDEL",
+    "t": 1798517013.1577697
+   },
+   {
+    "dauer": 398.66041016578674,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "71b53eRvDHZoTvvMSBW5PfLX9pxb7ia4UtVunRCWpump",
+    "name": "Lily The Float Whale",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LTFW",
+    "t": 1798517092.2099562
    }
   ],
   "uebersicht": 1798515051.497893
