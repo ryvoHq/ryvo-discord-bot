@@ -1238,24 +1238,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10086,
+ "laeufe": 10087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798560196.7370746
   ],
   "stunde": [
-   {
-    "dauer": 57.240153074264526,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "DP4vAcEdUub13fvNnySq4hv3fBaCiFXb6rX3EJGHpump",
-    "name": "ギュられる",
-    "sol": 84.71425698099992,
-    "spaet": false,
-    "symbol": "Gyurareru",
-    "t": 1798558291.1380415
-   },
    {
     "dauer": 40.16071105003357,
     "ersteller_verkauft": false,
@@ -1438,6 +1427,11 @@
     "spaet": false,
     "symbol": "OTTER",
     "t": 1798561390.7965147
+   },
+   {
+    "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+    "spaet": true,
+    "t": 1798561976.0965686
    }
   ],
   "uebersicht": 1798561397.1536412
