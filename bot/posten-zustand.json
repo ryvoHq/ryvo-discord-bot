@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10032,
+ "laeufe": 10033,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,17 +1246,6 @@
    1798545559.8820574
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "XbGycQKcYcGQjZ4MDzETdFJgD5k92sEtZx9KMjnpump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1798543395.905426
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1386,6 +1375,17 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1798546371.2712638
+   },
+   {
+    "dauer": 210.46458959579468,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "B75nRARdxuub5PJV94ivBCmPYrGwuuXUqvSBhVhBpump",
+    "name": "Bamboza",
+    "sol": 0.16152315399999992,
+    "spaet": false,
+    "symbol": "bamboza",
+    "t": 1798546888.8439028
    }
   ],
   "uebersicht": 1798546159.9651997
