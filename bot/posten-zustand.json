@@ -1242,18 +1242,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10161,
+ "laeufe": 10162,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798581852.124386
   ],
   "stunde": [
-   {
-    "mint": "FkP2jbSx2yVfNppM7DBpddaJQsQmNwwEhPk2ph5Apump",
-    "spaet": true,
-    "t": 1798580312.9679585
-   },
    {
     "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
     "spaet": true,
@@ -1498,6 +1493,33 @@
     "mint": "DXzQpWoprhSk4Lxfg6PVdzMXQz5pvdeyFvBrEDCtZooM",
     "spaet": true,
     "t": 1798583546.993394
+   },
+   {
+    "dauer": 95.8667688369751,
+    "ersteller_verkauft": true,
+    "kaeufer": 107,
+    "mint": "3PDPFAFVXkuiqo4KvQUAX9FMxkgwtUpaRbaF4vKYpump",
+    "name": "Axel The Dog",
+    "sol": 22.253409182999988,
+    "spaet": false,
+    "symbol": "AXEL",
+    "t": 1798583789.2814171
+   },
+   {
+    "mint": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
+    "spaet": true,
+    "t": 1798583840.093154
+   },
+   {
+    "dauer": 207.11347675323486,
+    "ersteller_verkauft": false,
+    "kaeufer": 38,
+    "mint": "A4gnCL8YXHcHNHwGyL4W9RqAKn15Vc9MEkyYGGq7pump",
+    "name": "Moatcoin",
+    "sol": 84.58471350399995,
+    "spaet": false,
+    "symbol": "Moat",
+    "t": 1798583911.5066001
    }
   ],
   "uebersicht": 1798580952.4788058
