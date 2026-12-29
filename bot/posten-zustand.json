@@ -1242,29 +1242,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10143,
+ "laeufe": 10144,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798577583.4439347
   ],
   "stunde": [
-   {
-    "dauer": 94.95412635803223,
-    "ersteller_verkauft": true,
-    "kaeufer": 420,
-    "mint": "C5DfHg8ioPvHGtzK8ECxr7N8cXSATeX7P9vU7MpGpump",
-    "name": "M Combinator",
-    "sol": 69.67081641499976,
-    "spaet": false,
-    "symbol": "M",
-    "t": 1798575367.8469975
-   },
-   {
-    "mint": "8A6Zp6EXV9Ge9tUfB7h655J2NThs7g15uHS6z1tWMhUX",
-    "spaet": true,
-    "t": 1798575369.142819
-   },
    {
     "mint": "4sDtowUqCNSBnAzuonPKXWXJpVon1EciP1zpndteYcPn",
     "spaet": true,
@@ -1482,6 +1466,32 @@
     "mint": "9rYDpHx7DjTAGMryAJgaYKhVPjbqtgXyute3Me6Apump",
     "spaet": true,
     "t": 1798578657.2743983
+   },
+   {
+    "mint": "5UVfQeXdfGoYpqL2mbJPfvn9n7UfqcZumwuxEJDwpump",
+    "spaet": true,
+    "t": 1798578917.6524749
+   },
+   {
+    "mint": "EjT2P3nvRY7y6u3DmeZRX4ohWZ9EDTrY5qb4Qmvrpump",
+    "spaet": true,
+    "t": 1798579001.51549
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
+    "name": "Quantum Zcash",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "QZEC",
+    "t": 1798579027.7694983
+   },
+   {
+    "mint": "7GTpspjzyfzwWNbuo3opXRFpEbV6sbpzm8SqkAHhpump",
+    "spaet": true,
+    "t": 1798579081.0096316
    }
   ],
   "uebersicht": 1798576341.187052
