@@ -1233,23 +1233,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9984,
+ "laeufe": 9985,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798533395.9560082
   ],
   "stunde": [
-   {
-    "mint": "8Bbsi1cARCFsP4YQeMn3CbcY9DW5sTBVEaD7ot4Gpump",
-    "spaet": true,
-    "t": 1798529887.9142532
-   },
-   {
-    "mint": "9r47VWA3i84iajZcksXpA3csAxV1rfHRemmxL1d9pump",
-    "spaet": true,
-    "t": 1798529956.0973141
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1361,6 +1351,17 @@
     "spaet": false,
     "symbol": "SUMMIT",
     "t": 1798533360.8562362
+   },
+   {
+    "dauer": 2279.9822747707367,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "vmyEdr4fSC5eLX6NBEHDpfs3iKn8fEF3QzdaeVNdGD7",
+    "name": "Bonnie",
+    "sol": 84.24702915399996,
+    "spaet": false,
+    "symbol": "BONNIE",
+    "t": 1798533404.3693123
    }
   ],
   "uebersicht": 1798530644.1283672
