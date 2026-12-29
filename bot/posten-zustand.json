@@ -1238,21 +1238,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10022,
+ "laeufe": 10023,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "G4Ru1kGZPxMC29Cdv1q2ajvCaFBkVmgm17EfqKEapump",
-    "spaet": true,
-    "t": 1798540548.6994317
-   },
-   {
-    "mint": "8gTYjtjueiBqY4SAP9NwEFH7xnNowWSZggo2mVzSpump",
-    "spaet": true,
-    "t": 1798540757.6898105
-   },
    {
     "dauer": 223.11954593658447,
     "ersteller_verkauft": true,
@@ -1323,6 +1313,17 @@
     "spaet": false,
     "symbol": "MONY",
     "t": 1798543942.176922
+   },
+   {
+    "dauer": 543.0602519512177,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "A16p6Fue69Y3RNgTvC5dgWMH8mcY2318raHNjdLemF4A",
+    "name": "YikesTestaa",
+    "sol": 0.15882598099999962,
+    "spaet": false,
+    "symbol": "YKS",
+    "t": 1798544151.3310208
    }
   ],
   "uebersicht": 1798542518.350175
