@@ -1238,41 +1238,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10092,
+ "laeufe": 10093,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798560196.7370746,
    1798563539.4031312
   ],
   "stunde": [
-   {
-    "dauer": 877.862771987915,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "B7zK9M8fQnQPCcaaSUeA6M4zR3yHGPLjjU2acDhkpump",
-    "name": "Further castro ",
-    "sol": 0.089987661,
-    "spaet": false,
-    "symbol": "$FCASTRO",
-    "t": 1798560065.1732302
-   },
-   {
-    "dauer": 604.1170980930328,
-    "ersteller_verkauft": true,
-    "kaeufer": 504,
-    "mint": "52BASw1LZCdp3CX3J6Pjt7QfomHjMSNNQ8ixU8o2pump",
-    "name": "VI",
-    "sol": 68.72146653699983,
-    "spaet": false,
-    "symbol": "VI",
-    "t": 1798560108.2660751
-   },
-   {
-    "mint": "CRhBb9KKS72qvZA6rmeARCrcUfZgHTapQBV4UxeHpump",
-    "spaet": true,
-    "t": 1798560150.1050913
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1442,6 +1414,17 @@
     "spaet": false,
     "symbol": "PETUNIA",
     "t": 1798563534.3531306
+   },
+   {
+    "dauer": 682.4979569911957,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "8n8b5pU936YKCXnSiriDphgNrU8araWbpAwbrffFpump",
+    "name": "DICE",
+    "sol": -0.6901563919999997,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798563682.6745985
    }
   ],
   "uebersicht": 1798561397.1536412
@@ -1489,8 +1472,8 @@
    "zeit": 1798560496.100069
   },
   "fvg:xyz:SP500": {
-   "t": 1798200000000,
-   "zeit": 1798203793.5166278
+   "t": 1798560000000,
+   "zeit": 1798563838.5387266
   },
   "fvg:xyz:XYZ100": {
    "t": 1798538400000,
