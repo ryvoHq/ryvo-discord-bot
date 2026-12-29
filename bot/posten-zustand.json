@@ -1238,36 +1238,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10079,
+ "laeufe": 10080,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798556541.6196463,
-   1798558042.2703578
+   1798558042.2703578,
+   1798560196.7370746
   ],
   "stunde": [
-   {
-    "dauer": 190.2109248638153,
-    "ersteller_verkauft": true,
-    "kaeufer": 414,
-    "mint": "DoZ8u9aX4nqZUM4exXb1q5biuontUyjejXDVwLyipump",
-    "name": "Universal Basic Compute",
-    "sol": 83.72042057900006,
-    "spaet": false,
-    "symbol": "UBC",
-    "t": 1798556494.8931823
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9jHXuQS23x83GGR6VggnxXP9TdcE8deETTQZ356Xpump",
-    "name": "Hold Until 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798556583.8974369
-   },
    {
     "mint": "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump",
     "spaet": true,
@@ -1476,6 +1454,33 @@
     "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c",
     "spaet": true,
     "t": 1798559888.9007587
+   },
+   {
+    "dauer": 877.862771987915,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "B7zK9M8fQnQPCcaaSUeA6M4zR3yHGPLjjU2acDhkpump",
+    "name": "Further castro ",
+    "sol": 0.089987661,
+    "spaet": false,
+    "symbol": "$FCASTRO",
+    "t": 1798560065.1732302
+   },
+   {
+    "dauer": 604.1170980930328,
+    "ersteller_verkauft": true,
+    "kaeufer": 504,
+    "mint": "52BASw1LZCdp3CX3J6Pjt7QfomHjMSNNQ8ixU8o2pump",
+    "name": "VI",
+    "sol": 68.72146653699983,
+    "spaet": false,
+    "symbol": "VI",
+    "t": 1798560108.2660751
+   },
+   {
+    "mint": "CRhBb9KKS72qvZA6rmeARCrcUfZgHTapQBV4UxeHpump",
+    "spaet": true,
+    "t": 1798560150.1050913
    }
   ],
   "uebersicht": 1798557741.843098
