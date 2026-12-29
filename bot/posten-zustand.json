@@ -1242,31 +1242,15 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10126,
+ "laeufe": 10127,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798569627.6707618,
    1798570227.7881234,
-   1798570527.4824417
+   1798570527.4824417,
+   1798573293.8892052
   ],
   "stunde": [
-   {
-    "dauer": 178.69550251960754,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "bR7HCiM69NLL7QcUyRmEkEEk33dXrriTuKiB9fVpump",
-    "name": "launchoor mayhem",
-    "sol": -0.47994308100000044,
-    "spaet": false,
-    "symbol": "mayhm",
-    "t": 1798569415.8423738
-   },
-   {
-    "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
-    "spaet": true,
-    "t": 1798569539.0228188
-   },
    {
     "mint": "9CnqJXctuu1mdr8uLu6tFtFZcezmyePATV3EjJT4pump",
     "spaet": true,
@@ -1473,6 +1457,22 @@
     "mint": "5ie2HwBueD61CHJHSy7o6pW8441YSXEKai9pFDwLpump",
     "spaet": true,
     "t": 1798572981.710868
+   },
+   {
+    "dauer": 875.4208722114563,
+    "ersteller_verkauft": true,
+    "kaeufer": 298,
+    "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
+    "name": "Generative Intelligence",
+    "sol": 66.62229016699995,
+    "spaet": false,
+    "symbol": "GEN",
+    "t": 1798573020.24643
+   },
+   {
+    "mint": "Go9YanYGF4yqVsuRHVMvvZMjibLenDD13DXZRq3Qpump",
+    "spaet": true,
+    "t": 1798573231.6635048
    }
   ],
   "uebersicht": 1798572693.5097992
