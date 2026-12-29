@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10097,
+ "laeufe": 10098,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,28 +1246,6 @@
    1798564440.0963044
   ],
   "stunde": [
-   {
-    "dauer": 0.0018961429595947266,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "3xZaNVhGjYST2RHkZ7ViVxbkF8xwtUGB1HKfHeEZVrun",
-    "name": "RUNPAD",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "RUNPAD",
-    "t": 1798561235.2185948
-   },
-   {
-    "dauer": 1095.808345079422,
-    "ersteller_verkauft": true,
-    "kaeufer": 24,
-    "mint": "5243jvC3HG9XhNaGvAt87bE1swhEhkso5hiHe9s2pump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.5813256719999983,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1798561390.7965147
-   },
    {
     "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
     "spaet": true,
@@ -1414,6 +1392,11 @@
     "mint": "7EbQAerwkvRtRy6fYpjwbVQaHcByY5L1a8WGqevqpump",
     "spaet": true,
     "t": 1798564686.9167304
+   },
+   {
+    "mint": "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump",
+    "spaet": true,
+    "t": 1798564956.807192
    }
   ],
   "uebersicht": 1798561397.1536412
