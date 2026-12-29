@@ -1242,7 +1242,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10120,
+ "laeufe": 10121,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1252,33 +1252,6 @@
    1798570527.4824417
   ],
   "stunde": [
-   {
-    "dauer": 17.313984632492065,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VQ9ntBKMxJhi31WhNkyH4W39xhS4G4kbkg3CsxqsbYE",
-    "name": "soup",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "soup",
-    "t": 1798567688.9219322
-   },
-   {
-    "mint": "ggxcYUuvknBfMXQFfbBXqZdXUjVGawDMW2Ftkjwpump",
-    "spaet": true,
-    "t": 1798567730.6480489
-   },
-   {
-    "dauer": 3.786888599395752,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "A8AiyaRpbRdxpA2Ha3Y5GpD8XYg289wztkFQ5yk5UqM6",
-    "name": "blarp",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "blarp",
-    "t": 1798567796.8954406
-   },
    {
     "dauer": 213.0703136920929,
     "ersteller_verkauft": false,
@@ -1531,6 +1504,11 @@
     "spaet": false,
     "symbol": "1B",
     "t": 1798571169.0092106
+   },
+   {
+    "mint": "EFL4jAYWxrtsHM2foAkjgmsCQRTFAhuPivV9uxc7pump",
+    "spaet": true,
+    "t": 1798571236.865938
    }
   ],
   "uebersicht": 1798569027.686243
