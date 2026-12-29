@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-28",
+ "aktien_tag": "2026-12-29",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-29",
  "ebenen_krypto": "2026-12-29",
@@ -1242,26 +1242,14 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10140,
+ "laeufe": 10141,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798574540.9775977,
    1798574840.4365072,
    1798577583.4439347
   ],
   "stunde": [
-   {
-    "dauer": 308.59152483940125,
-    "ersteller_verkauft": true,
-    "kaeufer": 271,
-    "mint": "7F4SmCrgmiguiXbD3WZaurZgPRb6VX7Z2Bk2USerpump",
-    "name": "Dreamcoin",
-    "sol": 72.15537218900006,
-    "spaet": false,
-    "symbol": "Dreamcoin",
-    "t": 1798574516.8967524
-   },
    {
     "mint": "JEAwTwc2ysrHwypKMsHEuLCaV88AVHX67PtHxx3Ypump",
     "spaet": true,
@@ -1468,6 +1456,28 @@
     "mint": "7J1FmViJhF3yZidKJXtwZuSQsguAWsN4yMPhb4NNpump",
     "spaet": true,
     "t": 1798577660.3683066
+   },
+   {
+    "dauer": 166.6148681640625,
+    "ersteller_verkauft": true,
+    "kaeufer": 331,
+    "mint": "7ZTGtGqMJK7gBZTxPNahsALpYJwne1EEXdETbMvFpump",
+    "name": "Flossie",
+    "sol": 78.38854721099999,
+    "spaet": false,
+    "symbol": "FLOSSIE",
+    "t": 1798577970.3018894
+   },
+   {
+    "dauer": 163.45188641548157,
+    "ersteller_verkauft": false,
+    "kaeufer": 135,
+    "mint": "PNyezpFw4jDnxBp8wpAmeTzAS4w98cWdtK1z6Afpump",
+    "name": "jam.family",
+    "sol": 55.180255568999996,
+    "spaet": false,
+    "symbol": "jam",
+    "t": 1798578003.558393
    }
   ],
   "uebersicht": 1798576341.187052
