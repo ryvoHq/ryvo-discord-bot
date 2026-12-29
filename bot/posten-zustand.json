@@ -1233,16 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10003,
+ "laeufe": 10004,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "48M84hTFiYj1PUUTrWHjLz1uWm5BTSMEWqBN1gxDpump",
-    "spaet": true,
-    "t": 1798535446.6700761
-   },
    {
     "mint": "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump",
     "spaet": true,
@@ -1300,6 +1295,22 @@
     "spaet": false,
     "symbol": "GNTL",
     "t": 1798538512.4658794
+   },
+   {
+    "mint": "FSNVtWuWNVjapkbBmhoMRokZVNvyYpjPJHMqEdexpump",
+    "spaet": true,
+    "t": 1798539079.8057077
+   },
+   {
+    "dauer": 55.78611445426941,
+    "ersteller_verkauft": true,
+    "kaeufer": 203,
+    "mint": "ADzS8EyQhwBw4gJjae3RBb8DU4vLi5XfdDSEctoRpump",
+    "name": "ElonCoin",
+    "sol": 89.42082009800001,
+    "spaet": false,
+    "symbol": "Elon",
+    "t": 1798539128.8776267
    }
   ],
   "uebersicht": 1798538868.7907343
