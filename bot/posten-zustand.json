@@ -1233,24 +1233,13 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9986,
+ "laeufe": 9987,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798533395.9560082
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FpZwmgGYXZe1dwQUYHoqaCLXHxr7qMMZQiS93ApNpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798530335.4268997
-   },
    {
     "mint": "B9uwHVzU3F15qzPWjLDHWgzEnxj6A5jeq8dQ9RMSpump",
     "spaet": true,
@@ -1362,6 +1351,22 @@
     "spaet": false,
     "symbol": "BONNIE",
     "t": 1798533404.3693123
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6KuaYGAuMoRGngjSM7kdQ9u1npwd1mdYpL3xP7wEpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798534016.1861572
+   },
+   {
+    "mint": "4W8JePkDMgApxwfvmhW5DfD64TsgrpHcjXSioPMxpump",
+    "spaet": true,
+    "t": 1798534056.3504958
    }
   ],
   "uebersicht": 1798530644.1283672
