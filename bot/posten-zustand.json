@@ -1227,10 +1227,12 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9913,
+ "laeufe": 9914,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798513851.753396
+  ],
   "stunde": [
    {
     "dauer": 0.0,
@@ -1374,6 +1376,17 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798513523.3667707
+   },
+   {
+    "dauer": 1191.2445087432861,
+    "ersteller_verkauft": false,
+    "kaeufer": 617,
+    "mint": "6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump",
+    "name": "Mollop",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MOLLOP",
+    "t": 1798513584.260831
    }
   ],
   "uebersicht": 1798511398.0759482
