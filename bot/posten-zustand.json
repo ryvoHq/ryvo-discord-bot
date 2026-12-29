@@ -1233,22 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9975,
+ "laeufe": 9976,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "iHVa5GSgGKG3YxvsPLXdi99ZPxf9Ya4u5yqKWCvpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798527225.894753
-   },
    {
     "dauer": 45.75333118438721,
     "ersteller_verkauft": false,
@@ -1302,6 +1291,11 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798530335.4268997
+   },
+   {
+    "mint": "B9uwHVzU3F15qzPWjLDHWgzEnxj6A5jeq8dQ9RMSpump",
+    "spaet": true,
+    "t": 1798530739.8471742
    }
   ],
   "uebersicht": 1798530644.1283672
