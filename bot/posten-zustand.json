@@ -1227,27 +1227,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9911,
+ "laeufe": 9912,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "EPFCY5U42RiiiWtQcs4sPNCovvWWXgDiZTGBtgu7pump",
-    "spaet": true,
-    "t": 1798509394.2895887
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ZGUQ6zSNfFPn74Tb5XJZPct3cVimM2CQQzMVt2Vpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798509593.7167406
-   },
    {
     "mint": "3gKG5TH2Ns1APKubxcyrgH5MtzgCF5cDF1kfFMjSpump",
     "spaet": true,
@@ -1347,6 +1331,43 @@
     "mint": "4LoUJ87PUXiNMJfSK7UdMJrciWhTe4pHh9BkG7Ftpump",
     "spaet": true,
     "t": 1798512589.6556466
+   },
+   {
+    "mint": "free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV",
+    "spaet": true,
+    "t": 1798512996.7151484
+   },
+   {
+    "mint": "AtUfZY8pen4tLGznxZhrnaWJjymmBX6sgGUD3PJapump",
+    "spaet": true,
+    "t": 1798513044.9542274
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "mNb8uRPu6BfhDcYQBhX1h78FNE8kNNoai9SawCzpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798513074.2910693
+   },
+   {
+    "dauer": 149.56119847297668,
+    "ersteller_verkauft": false,
+    "kaeufer": 413,
+    "mint": "3Ut2j74AvLUhuXPYYvhiHCeWrUeqL9FRzftuCV8xpump",
+    "name": "Vexbolts mass unfollowing 2026",
+    "sol": 87.47634023599979,
+    "spaet": false,
+    "symbol": "Unfollow",
+    "t": 1798513087.6733108
+   },
+   {
+    "mint": "DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump",
+    "spaet": true,
+    "t": 1798513249.008585
    }
   ],
   "uebersicht": 1798511398.0759482
