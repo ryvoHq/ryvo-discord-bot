@@ -1238,7 +1238,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10033,
+ "laeufe": 10034,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1246,28 +1246,6 @@
    1798545559.8820574
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EMZC8DNWw4v79D6p5wK4TMiex9Z2jQ7osxwcNTcZpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798543658.35476
-   },
-   {
-    "dauer": 290.0440106391907,
-    "ersteller_verkauft": true,
-    "kaeufer": 27,
-    "mint": "DK36YKaXmPxmtuuLMCiKaUgPLg1AoDegohoMiiuepump",
-    "name": "MONEYY",
-    "sol": -0.11216396900000147,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1798543729.6647422
-   },
    {
     "mint": "4w9uC3UA2XKdH8C1vw8iVForuCDLga2gYVwKNU6Tpump",
     "spaet": true,
@@ -1386,6 +1364,17 @@
     "spaet": false,
     "symbol": "bamboza",
     "t": 1798546888.8439028
+   },
+   {
+    "dauer": 300.27925300598145,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "F6d4Vp1SbDgPg7M4ChYgAcC96Tcy6NjfVEPgQ1RK4Ze9",
+    "name": "ChimpshotMargin",
+    "sol": 0.03901053400000007,
+    "spaet": false,
+    "symbol": "CHM",
+    "t": 1798547267.610313
    }
   ],
   "uebersicht": 1798546159.9651997
