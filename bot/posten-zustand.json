@@ -1233,7 +1233,7 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9955,
+ "laeufe": 9956,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1241,11 +1241,6 @@
    1798523341.0365593
   ],
   "stunde": [
-   {
-    "mint": "8c1sNCd1xWDL7L37hVsPyedoDvSH5qE9tUYwCDuWpump",
-    "spaet": true,
-    "t": 1798521614.0451686
-   },
    {
     "dauer": 269.3137741088867,
     "ersteller_verkauft": false,
@@ -1390,6 +1385,33 @@
     "mint": "5dQVdHrNbhcqmFpyqxjQbxtfwWhULAH3Le66b6v8rsqE",
     "spaet": true,
     "t": 1798525099.7816482
+   },
+   {
+    "dauer": 252.41281938552856,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "BzwNtFmFktzCDgYbxGW1CMtXVLRyv16gq5tNS3dh7cfj",
+    "name": "Happy Rat",
+    "sol": 0.3472090549999999,
+    "spaet": false,
+    "symbol": "RAT",
+    "t": 1798525321.2257533
+   },
+   {
+    "dauer": 134.15588855743408,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "GhFwgjUnBnPT8mGhXHByFiV7ErFKD7bdngbxUqiGZdih",
+    "name": "Monkey King",
+    "sol": 1.131178968,
+    "spaet": false,
+    "symbol": "MONKEYKING",
+    "t": 1798525427.1759021
+   },
+   {
+    "mint": "AyWupBk82vV3dbQnrMfmGb1K89AAjtysvhnJ8JEKiyTd",
+    "spaet": true,
+    "t": 1798525448.258068
    }
   ],
   "uebersicht": 1798523341.0365593
