@@ -1238,24 +1238,15 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10101,
+ "laeufe": 10102,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798563539.4031312,
-   1798564440.0963044
+   1798564440.0963044,
+   1798566283.8541903
   ],
   "stunde": [
-   {
-    "mint": "BfrUw7cvFmT1JAsALhghPDpmPa1YbWZA4ebt7pmfpump",
-    "spaet": true,
-    "t": 1798562385.9031372
-   },
-   {
-    "mint": "LHpZHdFRFgNCdfwEtLXXafnnT5tCXrgohFgiSfUpump",
-    "spaet": true,
-    "t": 1798562514.7613893
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1435,6 +1426,33 @@
     "mint": "6cZX2BJX8hgn6knm7nQJZtMqcqd23VWKpKVqLEu5pump",
     "spaet": true,
     "t": 1798565907.960081
+   },
+   {
+    "mint": "FAuodpuomg5Rx4TmAvHmf8Gkx53mYEWY3yZzj6ZQpump",
+    "spaet": true,
+    "t": 1798566054.0674527
+   },
+   {
+    "dauer": 439.20086193084717,
+    "ersteller_verkauft": false,
+    "kaeufer": 500,
+    "mint": "GTBFUV7gVB2Egxt5kaFgtSX27tffB5p1gHjD8mHppump",
+    "name": "1 Billion Before 2027",
+    "sol": 65.09508725499994,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1798566054.4499614
+   },
+   {
+    "dauer": 257.8351402282715,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "9B9U1oiB6R4eN5BqLtUCF2X1LPNpzKJ7pY2EpSQtpump",
+    "name": "1 Billion mcap before 2027",
+    "sol": -1.608008070000001,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1798566187.952059
    }
   ],
   "uebersicht": 1798565383.7385843
@@ -1445,7 +1463,7 @@
   "DOGE": 1796424691.6215265,
   "ETH": 1797972127.6159823,
   "FARTCOIN": 1797506556.8184347,
-  "HYPE": 1797972127.6159823,
+  "HYPE": 1798566285.730443,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
   "POPCAT": 1796424691.6215265,
