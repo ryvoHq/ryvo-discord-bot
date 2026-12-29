@@ -1233,21 +1233,11 @@
  "lab_scan": "2026-12-29",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 9967,
+ "laeufe": 9968,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "XAiGFgW23CgFbACbd63wWcyoxsuqLh8LzeGtUsApump",
-    "spaet": true,
-    "t": 1798525007.4864771
-   },
-   {
-    "mint": "5dQVdHrNbhcqmFpyqxjQbxtfwWhULAH3Le66b6v8rsqE",
-    "spaet": true,
-    "t": 1798525099.7816482
-   },
    {
     "dauer": 252.41281938552856,
     "ersteller_verkauft": true,
@@ -1388,6 +1378,17 @@
     "spaet": false,
     "symbol": "PURRDOOM",
     "t": 1798527825.8958597
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7NqHhTzP5DdZX1sno3xWy427mFWcJi2TAeJgXDbFpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798528719.316575
    }
   ],
   "uebersicht": 1798526990.4843905
