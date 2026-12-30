@@ -1272,47 +1272,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10433,
+ "laeufe": 10434,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798662556.774361,
    1798663456.8140194,
-   1798664057.3089633
+   1798664057.3089633,
+   1798665906.6886814
   ],
   "stunde": [
-   {
-    "mint": "4Nrs7CusJG4TdpNzNTUzYbcdqq5W9PJKc3pZ3Uedpump",
-    "spaet": true,
-    "t": 1798662078.377353
-   },
-   {
-    "dauer": 59.75587248802185,
-    "ersteller_verkauft": false,
-    "kaeufer": 352,
-    "mint": "AVuMRhcFBsH79SahYSvDztDkxEdoL2s28FQe48dupump",
-    "name": "The white room",
-    "sol": 82.4017815050001,
-    "spaet": false,
-    "symbol": "ROOM",
-    "t": 1798662113.8006113
-   },
-   {
-    "mint": "FwxuKkLWwTd2DHYA3T8mAKHde3m1Z7igo8JtHqbRpump",
-    "spaet": true,
-    "t": 1798662279.437295
-   },
-   {
-    "dauer": 199.4439651966095,
-    "ersteller_verkauft": true,
-    "kaeufer": 341,
-    "mint": "DXbdr5wgvfddY5ebGoN2kSGrS3j3pBGbxvVVr95ppump",
-    "name": "Bunker",
-    "sol": 84.924894266,
-    "spaet": false,
-    "symbol": "Bunker",
-    "t": 1798662290.0002546
-   },
    {
     "dauer": 209.3440864086151,
     "ersteller_verkauft": true,
@@ -1625,6 +1594,28 @@
     "spaet": false,
     "symbol": "PLEDGE",
     "t": 1798665572.7991168
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5SdR6dT8sz4p1ov6q31ZnAHjaRcLwSu2PLegZXe5pump",
+    "name": "Pontifex Maximus",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "Max",
+    "t": 1798665774.2394905
+   },
+   {
+    "dauer": 732.8189132213593,
+    "ersteller_verkauft": false,
+    "kaeufer": 376,
+    "mint": "CH5yzqtw7snzHwPqsSEUy57o4HJNw41X442f4jaKpump",
+    "name": "The White Room Experiment",
+    "sol": 78.25410707200018,
+    "spaet": false,
+    "symbol": "ROOM",
+    "t": 1798665881.7226868
    }
   ],
   "uebersicht": 1798663756.7254577
