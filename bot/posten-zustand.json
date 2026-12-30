@@ -1267,35 +1267,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10421,
+ "laeufe": 10422,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798660069.9047782,
-   1798661270.0236447
+   1798661270.0236447,
+   1798662556.774361
   ],
   "stunde": [
-   {
-    "dauer": 295.768807888031,
-    "ersteller_verkauft": false,
-    "kaeufer": 30,
-    "mint": "8fKZGh6ycdeuMrrYGe6QGVrZsXBSgx7aTgvbdjM3pump",
-    "name": "Quota policy",
-    "sol": 2.7543267870000028,
-    "spaet": false,
-    "symbol": "Quota",
-    "t": 1798658717.993289
-   },
-   {
-    "mint": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
-    "spaet": true,
-    "t": 1798658892.5984037
-   },
-   {
-    "mint": "F1mgCDFHbfgqCLpR91yK5evFogsXRnq1migniLAMpump",
-    "spaet": true,
-    "t": 1798658934.3531833
-   },
    {
     "mint": "5dXvpLELogHC3bsCoruSU17eWqQe79KPi63TL2JZpump",
     "spaet": true,
@@ -1494,6 +1474,70 @@
     "spaet": false,
     "symbol": "ROOM",
     "t": 1798662113.8006113
+   },
+   {
+    "mint": "FwxuKkLWwTd2DHYA3T8mAKHde3m1Z7igo8JtHqbRpump",
+    "spaet": true,
+    "t": 1798662279.437295
+   },
+   {
+    "dauer": 199.4439651966095,
+    "ersteller_verkauft": true,
+    "kaeufer": 341,
+    "mint": "DXbdr5wgvfddY5ebGoN2kSGrS3j3pBGbxvVVr95ppump",
+    "name": "Bunker",
+    "sol": 84.924894266,
+    "spaet": false,
+    "symbol": "Bunker",
+    "t": 1798662290.0002546
+   },
+   {
+    "dauer": 209.3440864086151,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "4xr5snyk3wpKzToJYv5yeDBowEUjsmBANSDyst51pump",
+    "name": "Si Not a robot ",
+    "sol": 0.146258327,
+    "spaet": false,
+    "symbol": "Si",
+    "t": 1798662312.3624554
+   },
+   {
+    "mint": "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump",
+    "spaet": true,
+    "t": 1798662317.3138905
+   },
+   {
+    "dauer": 159.8286440372467,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "8q5AxhTeAaMfsKMtdSZc97AJ5VDiwaFfzzF627PWpump",
+    "name": "wE wUz kAnGz & sHeEiIt ",
+    "sol": 0.06760368900000004,
+    "spaet": false,
+    "symbol": "wuz",
+    "t": 1798662320.1644151
+   },
+   {
+    "mint": "HAASnSYBt72BzUqty9eJi3Uy7uPFkHm16hjPkFUipump",
+    "spaet": true,
+    "t": 1798662395.8198423
+   },
+   {
+    "dauer": 73.18952560424805,
+    "ersteller_verkauft": false,
+    "kaeufer": 53,
+    "mint": "MC9yDsxy3TVUvhFiHSLGovk3AAGjGWfKqbUxakBCxbm",
+    "name": "Speedrun To Highest Market Cap",
+    "sol": 61.391911687999965,
+    "spaet": false,
+    "symbol": "MC",
+    "t": 1798662414.0326169
+   },
+   {
+    "mint": "Gb3xAha9YNWe3Xjcs7EUN8cHAqXFZKKHNmXqk56xE8bS",
+    "spaet": true,
+    "t": 1798662433.9324646
    }
   ],
   "uebersicht": 1798660069.9047782
