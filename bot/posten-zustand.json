@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10305,
+ "laeufe": 10306,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1266,17 +1266,6 @@
    1798630083.8941057
   ],
   "stunde": [
-   {
-    "dauer": 962.2594425678253,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "EEbEqdJxBVKAFfEAmUKAsVgXL5NTvSC2QBXjUAbhpump",
-    "name": "gut says",
-    "sol": 85.00535915899998,
-    "spaet": false,
-    "symbol": "gut",
-    "t": 1798626662.5896275
-   },
    {
     "mint": "8VTDu4E2ZyLkRYthq8adLh4ViVNrJng5e6u6GKiSpump",
     "spaet": true,
@@ -1439,6 +1428,28 @@
     "spaet": false,
     "symbol": "GTAPF",
     "t": 1798629997.3371348
+   },
+   {
+    "dauer": 262.4839379787445,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "AxKeKyjy3mY2HGgPG8H5ymM9LmzWz8LF7ehgChTXE34Z",
+    "name": "HoodiezBro",
+    "sol": 0.3611577759999995,
+    "spaet": false,
+    "symbol": "HDZ",
+    "t": 1798630226.3547876
+   },
+   {
+    "dauer": 36.83693313598633,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "FcqKX22JzppPtwUqziE64LKPiGn2NbCdaWFQQUTEpump",
+    "name": "The Honse",
+    "sol": 85.14327103300005,
+    "spaet": false,
+    "symbol": "Mugi",
+    "t": 1798630347.9109943
    }
   ],
   "uebersicht": 1798629183.684153
