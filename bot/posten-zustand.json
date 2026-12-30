@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10263,
+ "laeufe": 10264,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,28 +1265,6 @@
    1798616984.4971552
   ],
   "stunde": [
-   {
-    "dauer": 216.67535257339478,
-    "ersteller_verkauft": true,
-    "kaeufer": 89,
-    "mint": "9Mf4ga6HfcCYSoJyCBDBTJYW2vRE5VKg85KFm9q5HcJX",
-    "name": "QUANTPERP",
-    "sol": 85.25114736500001,
-    "spaet": false,
-    "symbol": "QUANT",
-    "t": 1798615055.172751
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798615148.7724988
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1435,6 +1413,21 @@
     "mint": "HitAbugbuB8rBJMBCt5SJSTHsyedFL4hGRBB62qFUde2",
     "spaet": true,
     "t": 1798618463.329343
+   },
+   {
+    "mint": "4Kahjd3KGFqcrpVg7JbBiJqafqnp9dK4AxMMpH67ZWPY",
+    "spaet": true,
+    "t": 1798618609.6280324
+   },
+   {
+    "mint": "HDsAmRjk3op3Q7dduEwDmjrZrVsM49KeSdzJdSVVpump",
+    "spaet": true,
+    "t": 1798618620.8798814
+   },
+   {
+    "mint": "9z1MGn2wpMkBPCcSLV83UDGXoSQUFwMPS2N8La43pump",
+    "spaet": true,
+    "t": 1798618736.7543452
    }
   ],
   "uebersicht": 1798617584.2452316
