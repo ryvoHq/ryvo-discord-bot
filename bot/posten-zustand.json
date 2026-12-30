@@ -1272,72 +1272,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10455,
+ "laeufe": 10456,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798670455.935871,
-   1798670755.8240125
+   1798670755.8240125,
+   1798672002.5357492
   ],
   "stunde": [
-   {
-    "mint": "7CMmqMLwb4yEGauw8ck8qsBobG71MqXLrEhhdfKDawhk",
-    "spaet": true,
-    "t": 1798668174.6721776
-   },
-   {
-    "mint": "YN8uYddoFZutA3qr5EwqiaSucthKwgYkJYaviLYpump",
-    "spaet": true,
-    "t": 1798668187.509176
-   },
-   {
-    "mint": "5fQSS3pQK1EbC6bwaa5TS7b8FmPzFxWKz9drg621Zsez",
-    "spaet": true,
-    "t": 1798668192.859713
-   },
-   {
-    "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump",
-    "spaet": true,
-    "t": 1798668215.9020452
-   },
-   {
-    "dauer": 0.0026607513427734375,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "2Esbng9BEZBn9EEA7rAAdCSj8cddxqiaY5yAvN8uXPKT",
-    "name": "Packet",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPKT",
-    "t": 1798668234.5207613
-   },
-   {
-    "dauer": 178.10292863845825,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "2nxVwmMFkxSZenSkPwQzM8dDdekAXZwcKSjvLJw6pump",
-    "name": "BOSS",
-    "sol": 1.1768458969999995,
-    "spaet": false,
-    "symbol": "BOSS",
-    "t": 1798668247.2242475
-   },
-   {
-    "dauer": 97.96000599861145,
-    "ersteller_verkauft": true,
-    "kaeufer": 414,
-    "mint": "EjDqLSg8sqKdvmhQfU3e4py7NYmWgFZaTyrEksKn25jh",
-    "name": "Trump Accounts",
-    "sol": 65.96330966799975,
-    "spaet": false,
-    "symbol": "TA",
-    "t": 1798668254.2375576
-   },
-   {
-    "mint": "DH1cX1e8PMHHCMC77FCsschEH4TLYaNsBSCLXfp3hz5h",
-    "spaet": true,
-    "t": 1798668383.249168
-   },
    {
     "mint": "Fkaf93cNgmkcnthaA4jUau8uX6FMAbrHwXjoTWHuwSiK",
     "spaet": true,
@@ -1561,6 +1504,28 @@
     "mint": "4q7YxjYiAcvF51PHZEyrLnYXEKhZoQnvoRPpLs6ypump",
     "spaet": true,
     "t": 1798671499.3187602
+   },
+   {
+    "dauer": 132.19569969177246,
+    "ersteller_verkauft": true,
+    "kaeufer": 429,
+    "mint": "DgwrBNS9NKTdgYXYUrE3Gftrr2mFQbqpMAzS5387pump",
+    "name": "Doom Scroll",
+    "sol": 85.0053596069999,
+    "spaet": false,
+    "symbol": "DOOM",
+    "t": 1798671803.526856
+   },
+   {
+    "dauer": 364.9717025756836,
+    "ersteller_verkauft": true,
+    "kaeufer": 679,
+    "mint": "HJJ19HYd9BDBpJZmZhv63q9iBf8syt4hohBWFjhpump",
+    "name": "AI Hall",
+    "sol": 84.4707257369997,
+    "spaet": false,
+    "symbol": "aihall",
+    "t": 1798671948.142813
    }
   ],
   "uebersicht": 1798671055.8386765
