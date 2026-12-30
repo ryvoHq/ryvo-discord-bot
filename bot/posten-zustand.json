@@ -1257,26 +1257,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10256,
+ "laeufe": 10257,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798612992.0604935,
    1798614837.164993,
    1798615436.9555693
   ],
   "stunde": [
-   {
-    "dauer": 190.88722395896912,
-    "ersteller_verkauft": true,
-    "kaeufer": 502,
-    "mint": "5vwMtxsA5BuCVt3YCzrp2w2j5EbwEhQEUTJKwMKgpump",
-    "name": "Degen News Network",
-    "sol": 79.41067586899992,
-    "spaet": false,
-    "symbol": "DGNN",
-    "t": 1798612873.6021137
-   },
    {
     "mint": "7QbkYmzbdfDVzoR1NKwYEr5mQdQ3FoUMqw1ChUjeNDyR",
     "spaet": true,
@@ -1368,6 +1356,28 @@
     "spaet": false,
     "symbol": "WRDVC",
     "t": 1798615850.5548413
+   },
+   {
+    "dauer": 142.3684742450714,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "G7CyE6fSJtbHtnDtK4aUmNWnmqqXkiMSS8qJ7FR3pump",
+    "name": "Air Force One",
+    "sol": -1.5665649860000006,
+    "spaet": false,
+    "symbol": "AirForce1",
+    "t": 1798616566.7328844
+   },
+   {
+    "dauer": 323.38190174102783,
+    "ersteller_verkauft": false,
+    "kaeufer": 61,
+    "mint": "DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump",
+    "name": "A Gently Used 2021 Nissan GT-R",
+    "sol": 83.24937301599995,
+    "spaet": false,
+    "symbol": "USEDGTR",
+    "t": 1798616586.7924259
    }
   ],
   "uebersicht": 1798613938.2404954
