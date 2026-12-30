@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10250,
+ "laeufe": 10251,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1266,28 +1266,6 @@
    1798614837.164993
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8Q7T1YfN9S9zgT4J29j9g9NDnnRPL1EHgtWE5ZJppump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798611409.3654556
-   },
-   {
-    "dauer": 544.7301826477051,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "27xJHWptynSuRf2ncqudcrGaT6jYMmext8mcmE5dpump",
-    "name": "Snow Cat",
-    "sol": -0.06596373699999998,
-    "spaet": false,
-    "symbol": "SNO",
-    "t": 1798611500.6395273
-   },
    {
     "mint": "D7UmaKGPsVLit1tv2hAAFsK7gaTfcp3ew3KAfFnrpump",
     "spaet": true,
@@ -1357,6 +1335,17 @@
     "spaet": false,
     "symbol": "Dittmann",
     "t": 1798614784.1546953
+   },
+   {
+    "dauer": 216.67535257339478,
+    "ersteller_verkauft": true,
+    "kaeufer": 89,
+    "mint": "9Mf4ga6HfcCYSoJyCBDBTJYW2vRE5VKg85KFm9q5HcJX",
+    "name": "QUANTPERP",
+    "sol": 85.25114736500001,
+    "spaet": false,
+    "symbol": "QUANT",
+    "t": 1798615055.172751
    }
   ],
   "uebersicht": 1798613938.2404954
