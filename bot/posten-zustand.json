@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10391,
+ "laeufe": 10392,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1277,27 +1277,6 @@
    1798652685.9850953
   ],
   "stunde": [
-   {
-    "dauer": 123.90910935401917,
-    "ersteller_verkauft": true,
-    "kaeufer": 353,
-    "mint": "4oVLbzXJMjYCYb3titpE4f39G1VWY9vXLByQ62Umpump",
-    "name": "Super Inu",
-    "sol": 83.00414861299993,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798650483.423955
-   },
-   {
-    "mint": "2nFsF46SsCDf63b6ZBQmG5RpFfwCjdDdjFAqKpeppump",
-    "spaet": true,
-    "t": 1798650484.5203826
-   },
-   {
-    "mint": "46hNs8mxBgt9mN3aFJ2R94csoeYP5ZJgdQBsfhVkpump",
-    "spaet": true,
-    "t": 1798650641.069267
-   },
    {
     "mint": "SeTgMnAvCCYqzXdCwgFWX6u52vjwR9gCe8ccvNVpump",
     "spaet": true,
@@ -1577,6 +1556,37 @@
     "spaet": false,
     "symbol": "AINN",
     "t": 1798653953.512199
+   },
+   {
+    "mint": "4je6p3uZ7Gp7BrnbCJi94mASdDxhaY187PvvL8hGu5Bn",
+    "spaet": true,
+    "t": 1798653979.4027147
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "44bxoZeit7c2DJsXRSy9gHKZjjW5HsbRphHwXTg6pump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1798653985.6881022
+   },
+   {
+    "mint": "8rvFh6vdQhUZBcCkrZv1zMMJL5AZ6iHvz1g6HcXaTCxg",
+    "spaet": true,
+    "t": 1798654112.799774
+   },
+   {
+    "mint": "EDXnMEY7YiUCneYEyapTNpya8g3o14dSy6q8xhphpump",
+    "spaet": true,
+    "t": 1798654138.106253
+   },
+   {
+    "mint": "2E8NESnkkQDTvRzMAcmvJZwrqCpBGkwSef2EPD1apump",
+    "spaet": true,
+    "t": 1798654205.2741678
    }
   ],
   "uebersicht": 1798652085.5360198
