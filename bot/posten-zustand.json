@@ -1257,42 +1257,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10308,
+ "laeufe": 10309,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798627627.4027452,
    1798628227.3481119,
    1798630083.8941057
   ],
   "stunde": [
-   {
-    "dauer": 503.7864372730255,
-    "ersteller_verkauft": false,
-    "kaeufer": 646,
-    "mint": "H5794sRZFstJkfk7kZTeH75nWnfE4bUznTbTV2bhpump",
-    "name": "AI Broadcasting Corporation",
-    "sol": 82.09354536199967,
-    "spaet": false,
-    "symbol": "AIBC",
-    "t": 1798627516.9810076
-   },
-   {
-    "mint": "2fEqwnz77uYwwXRvLtTWZm8qVbejVt5ffM1m76qKpump",
-    "spaet": true,
-    "t": 1798627520.377447
-   },
-   {
-    "dauer": 125.94819688796997,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "Jbj4VXHFj7WbZD4XCtP4jTzxkLB7JJRhsHtktSfocrj",
-    "name": "looksmax.org",
-    "sol": 85.005359159,
-    "spaet": false,
-    "symbol": "LOOKSMAX",
-    "t": 1798627561.6038074
-   },
    {
     "dauer": 209.20683765411377,
     "ersteller_verkauft": false,
@@ -1472,6 +1444,22 @@
     "mint": "VncpGMS1mcftJnmLWT12aYKAY2uy1Jzbueps3GnLYrc",
     "spaet": true,
     "t": 1798630941.6962938
+   },
+   {
+    "mint": "7yX9Me69cFZZLVxGMzhm2Dv84hvkKVHwpsBsoobwpump",
+    "spaet": true,
+    "t": 1798631120.712591
+   },
+   {
+    "dauer": 99.74204850196838,
+    "ersteller_verkauft": true,
+    "kaeufer": 37,
+    "mint": "G9NbNpTNRN1h8mtB2aWmoKEe9fMRrq1MUZs6Lr2SrfsA",
+    "name": "Saves Untilita",
+    "sol": 3.8300792220000006,
+    "spaet": false,
+    "symbol": "SVSNTL",
+    "t": 1798631135.0419388
    }
   ],
   "uebersicht": 1798629183.684153
