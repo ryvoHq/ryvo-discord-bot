@@ -4,7 +4,7 @@
  "chart_tag": "2026-12-30",
  "ebenen_krypto": "2026-12-30",
  "ebenen_trad": "2026-12-30",
- "ezb_tag": "2026-12-29",
+ "ezb_tag": "2026-12-30",
  "gesehen": [
   "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
   "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10350,
+ "laeufe": 10351,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1423,6 +1423,38 @@
     "spaet": false,
     "symbol": "TAPED",
     "t": 1798642366.1441288
+   },
+   {
+    "mint": "CZL1ZQH5mQocz9UNTAuCZmjR9579Gyv6NscdDLU6pump",
+    "spaet": true,
+    "t": 1798642617.8166869
+   },
+   {
+    "mint": "4oYY6syDP4yr89guEXruyjCQCkHfGnKvy3DXfwqGRdpB",
+    "spaet": true,
+    "t": 1798642628.055334
+   },
+   {
+    "dauer": 747.0949954986572,
+    "ersteller_verkauft": true,
+    "kaeufer": 31,
+    "mint": "6FZvZgXhGD4yTGjnx4bTdEP3qwTsi4BzLMCtQeoRpump",
+    "name": "Worthless Coin",
+    "sol": 0.43953963000000085,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798642739.7989984
+   },
+   {
+    "dauer": 43.21957087516785,
+    "ersteller_verkauft": false,
+    "kaeufer": 115,
+    "mint": "5rUmzgy3BrYpPs2S3iRs6BYGKqNC8ykcFbmFi3FApump",
+    "name": "Koop",
+    "sol": 85.00535925099994,
+    "spaet": false,
+    "symbol": "KOOP",
+    "t": 1798642869.3019664
    }
   ],
   "uebersicht": 1798640162.949969
