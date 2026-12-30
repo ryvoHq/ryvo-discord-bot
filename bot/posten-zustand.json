@@ -1257,35 +1257,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10336,
+ "laeufe": 10337,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798635293.132877
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GJAoPKj6GzP5EWFMgz4Qx1iJpCQjPS6ZE646DNdgpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798635268.0969393
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BmRDmEjXPdjkSSsT1tXPksTk2k6WbgQnqkNx9cWfpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798635352.748111
-   },
    {
     "mint": "36h8e6Cz8EGTbggkafVmin8RbbA9kmF8vcz9pGC4EWLm",
     "spaet": true,
@@ -1375,6 +1351,17 @@
     "spaet": false,
     "symbol": "WORTHLESS",
     "t": 1798638633.7783957
+   },
+   {
+    "dauer": 169.3741648197174,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "EvF5eoqkvphMch2oQoKjrFu2qdhqCaoMNjfvjxpFpump",
+    "name": "1M Before 2027",
+    "sol": 0.4248483170000001,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798638888.5792832
    }
   ],
   "uebersicht": 1798636493.2516413
