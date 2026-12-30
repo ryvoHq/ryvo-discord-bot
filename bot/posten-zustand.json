@@ -1257,25 +1257,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10311,
+ "laeufe": 10312,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798628227.3481119,
    1798630083.8941057
   ],
   "stunde": [
-   {
-    "dauer": 608.3299911022186,
-    "ersteller_verkauft": true,
-    "kaeufer": 787,
-    "mint": "8oYkyaGfWJA9fLf7Qp4Yhceq6PZgCgauAzzSEHuTpump",
-    "name": "Trench News Network",
-    "sol": 85.26365645199985,
-    "spaet": false,
-    "symbol": "TNN",
-    "t": 1798628153.5631876
-   },
    {
     "mint": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
     "spaet": true,
@@ -1459,6 +1447,22 @@
     "spaet": false,
     "symbol": "Meme Win",
     "t": 1798631611.6899116
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BG5i6vQQ3mQMLVDWMTy5JPbzGaMDTJe7GG8ZRPeHpump",
+    "name": "Global Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOF",
+    "t": 1798631660.3510764
+   },
+   {
+    "mint": "4QFQPf9nJRmYFWMsgyuqW4TFGqT6tYEY7Yx6JQRADRgT",
+    "spaet": true,
+    "t": 1798631866.9664567
    }
   ],
   "uebersicht": 1798629183.684153
