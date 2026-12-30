@@ -1248,29 +1248,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10192,
+ "laeufe": 10193,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798596330.6813092
   ],
   "stunde": [
-   {
-    "mint": "BPtfGyuqH7XSLLq6zH1uU4ef8B8gA8zVzHEnn5uxfA4X",
-    "spaet": true,
-    "t": 1798595143.2353537
-   },
-   {
-    "dauer": 15.34986400604248,
-    "ersteller_verkauft": true,
-    "kaeufer": 135,
-    "mint": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
-    "name": "Elon Accounts",
-    "sol": 77.19978574500001,
-    "spaet": false,
-    "symbol": "EA",
-    "t": 1798595164.849768
-   },
    {
     "mint": "2hptVf6shwkJNraTZeXV1zUfy95YRhpKiYjWo1g3pump",
     "spaet": true,
@@ -1365,9 +1349,30 @@
     "mint": "E2woDtV7QMoz4hEN7CJ9eUJ7Mee63tofSqq1g1sb2RoP",
     "spaet": true,
     "t": 1798598292.8411527
+   },
+   {
+    "mint": "9CXkNLZuLMCtnuVRpAQ1apWiEYUAC8QSx3h7HGKopump",
+    "spaet": true,
+    "t": 1798598773.7339673
+   },
+   {
+    "mint": "HicAU3FuCo1fa1MmVsjb8ykjXV3QE67bB7DMt9Gqpump",
+    "spaet": true,
+    "t": 1798598913.400475
+   },
+   {
+    "dauer": 72.87993550300598,
+    "ersteller_verkauft": false,
+    "kaeufer": 185,
+    "mint": "6tg7kZtov8EVrF3ZVVSd4yG9NCATTRg9ckeVTPH3pump",
+    "name": "marlix",
+    "sol": 60.24778043499993,
+    "spaet": false,
+    "symbol": "marlix",
+    "t": 1798598946.8636355
    }
   ],
-  "uebersicht": 1798595131.037391
+  "uebersicht": 1798598982.8026993
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
