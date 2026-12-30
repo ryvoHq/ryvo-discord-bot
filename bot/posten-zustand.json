@@ -1267,21 +1267,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10362,
+ "laeufe": 10363,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "CZL1ZQH5mQocz9UNTAuCZmjR9579Gyv6NscdDLU6pump",
-    "spaet": true,
-    "t": 1798642617.8166869
-   },
-   {
-    "mint": "4oYY6syDP4yr89guEXruyjCQCkHfGnKvy3DXfwqGRdpB",
-    "spaet": true,
-    "t": 1798642628.055334
-   },
    {
     "dauer": 747.0949954986572,
     "ersteller_verkauft": true,
@@ -1480,6 +1470,49 @@
     "mint": "Fdh2qpPMjLgoXFzhni87unVfRiZj5mT1JHRYDb1Zpump",
     "spaet": true,
     "t": 1798645955.4681742
+   },
+   {
+    "mint": "Gv3QgP2CByLMvNRh2RNs1v176Zx8muTAp8pW5qKWpump",
+    "spaet": true,
+    "t": 1798646087.520842
+   },
+   {
+    "mint": "D6wrHjo9YnY8KmVbvcTf1Cz6uepqzE7fzJst3KkYuXYY",
+    "spaet": true,
+    "t": 1798646096.2746596
+   },
+   {
+    "dauer": 39.22281312942505,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "2DhQFsKZJb57iiNv9aFm967hAGjTL3hYrJcZAJxTpump",
+    "name": "DICE",
+    "sol": 4.048463463999999,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798646097.3406277
+   },
+   {
+    "dauer": 84.41273307800293,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump",
+    "name": "Felon Musk",
+    "sol": 84.64465044899998,
+    "spaet": false,
+    "symbol": "FELON",
+    "t": 1798646262.8543546
+   },
+   {
+    "dauer": 173.1446578502655,
+    "ersteller_verkauft": true,
+    "kaeufer": 174,
+    "mint": "7QquUqzW8XUN6DtpWRiEQLtidAzfocL21suzQQtUpump",
+    "name": "boxfish",
+    "sol": 85.93437433900002,
+    "spaet": false,
+    "symbol": "boxfish",
+    "t": 1798646271.0757184
    }
   ],
   "uebersicht": 1798644772.1463807
