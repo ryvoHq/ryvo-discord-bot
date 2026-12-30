@@ -1267,38 +1267,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10367,
+ "laeufe": 10368,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798647528.0436502
+  ],
   "stunde": [
-   {
-    "mint": "CbkLskJ3ZkMuyUyrzeR2FhbhDpYHcYGvrQTmRzPipump",
-    "spaet": true,
-    "t": 1798643810.8944497
-   },
-   {
-    "dauer": 133.1270203590393,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "gJSLfhKQYd8mbdXfF1xBGYhtM2EACxb22nxvcSypump",
-    "name": "mint",
-    "sol": 0.06834505800000049,
-    "spaet": false,
-    "symbol": "mint",
-    "t": 1798643828.5345106
-   },
-   {
-    "dauer": 0.08429956436157227,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU",
-    "name": "PONSCAT",
-    "sol": 85.005359064,
-    "spaet": false,
-    "symbol": "PONSCAT",
-    "t": 1798643883.219628
-   },
    {
     "mint": "2mHtmmKc6ScNPL2osRhd7kz5A7YTfJ6vxT87KyfUpump",
     "spaet": true,
@@ -1443,6 +1418,33 @@
     "spaet": false,
     "symbol": "boxfish",
     "t": 1798646271.0757184
+   },
+   {
+    "dauer": 444.111136674881,
+    "ersteller_verkauft": true,
+    "kaeufer": 345,
+    "mint": "7Yp4DXhnYBexitS7wqFWvR4tGSMH5Goi8VpKBH3Lpump",
+    "name": "Artec",
+    "sol": 87.04049271400004,
+    "spaet": false,
+    "symbol": "Artec",
+    "t": 1798647247.7496154
+   },
+   {
+    "dauer": 233.3319444656372,
+    "ersteller_verkauft": true,
+    "kaeufer": 60,
+    "mint": "J7H65Bn1qD4HeU7ev4BrSUDbnSK5hGmnR9hHU3vwLv7D",
+    "name": "Fomofamily | Official Team",
+    "sol": 78.69730431799996,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1798647283.7208204
+   },
+   {
+    "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
+    "spaet": true,
+    "t": 1798647409.492104
    }
   ],
   "uebersicht": 1798644772.1463807
