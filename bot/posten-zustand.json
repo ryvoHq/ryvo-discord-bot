@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10454,
+ "laeufe": 10455,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1280,11 +1280,6 @@
    1798670755.8240125
   ],
   "stunde": [
-   {
-    "mint": "4cjrmwr6dZ4DhkeRuLMMtbJvR6UVBSeUgN9ThxeZpump",
-    "spaet": true,
-    "t": 1798668071.7704387
-   },
    {
     "mint": "7CMmqMLwb4yEGauw8ck8qsBobG71MqXLrEhhdfKDawhk",
     "spaet": true,
@@ -1550,6 +1545,22 @@
     "mint": "51XNvpcnruRGVdJWat4vaedmbXEKo7Z7V5ficJGUpump",
     "spaet": true,
     "t": 1798671281.1264448
+   },
+   {
+    "dauer": 277.51888132095337,
+    "ersteller_verkauft": true,
+    "kaeufer": 100,
+    "mint": "14QkJ42cxDqNzgmSJqkz6vbMWfcFZ97pT99LXvmDpump",
+    "name": "AI News Network",
+    "sol": 85.00535942500002,
+    "spaet": false,
+    "symbol": "AINN",
+    "t": 1798671476.5466855
+   },
+   {
+    "mint": "4q7YxjYiAcvF51PHZEyrLnYXEKhZoQnvoRPpLs6ypump",
+    "spaet": true,
+    "t": 1798671499.3187602
    }
   ],
   "uebersicht": 1798671055.8386765
@@ -1581,8 +1592,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798610400000,
-   "zeit": 1798614236.0095015
+   "t": 1798668000000,
+   "zeit": 1798671701.5463376
   },
   "fvg:ETH": {
    "t": 1798610400000,
@@ -1605,8 +1616,8 @@
    "zeit": 1798650284.5897286
   },
   "smt:BTC:ETH": {
-   "t": 1798628400000,
-   "zeit": 1798632233.311514
+   "t": 1798668000000,
+   "zeit": 1798671701.5463376
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798563600000,
