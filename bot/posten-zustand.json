@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10461,
+ "laeufe": 10462,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,44 +1282,6 @@
    1798672303.296188
   ],
   "stunde": [
-   {
-    "mint": "4LmUzEYqi34TmiqKjxLjqi1AocKp3rRGu7GaTnJApump",
-    "spaet": true,
-    "t": 1798669973.6523407
-   },
-   {
-    "dauer": 36.77034521102905,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "ApnNvjHsbhtnpKWrRfjiALeDoacnY59WGcR7Cjvh4nEZ",
-    "name": "STACC",
-    "sol": 84.90758134100003,
-    "spaet": false,
-    "symbol": "STACC",
-    "t": 1798670109.138334
-   },
-   {
-    "dauer": 0.00017881393432617188,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AedmiNgGkEzfdf8aTvkyrR8hr2LKRijZXakugLeSpump",
-    "name": "PUMPLOYED",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "PUMPLOYED",
-    "t": 1798670198.2462366
-   },
-   {
-    "dauer": 205.76253461837769,
-    "ersteller_verkauft": true,
-    "kaeufer": 419,
-    "mint": "8xVezuxZaMzPxz24832yPixvXw4CYSHFZEwWW5Krpump",
-    "name": "WIPES",
-    "sol": 81.06873046799993,
-    "spaet": false,
-    "symbol": "WIPES",
-    "t": 1798670200.221079
-   },
    {
     "dauer": 307.71809458732605,
     "ersteller_verkauft": true,
@@ -1531,6 +1493,39 @@
     "spaet": false,
     "symbol": "LOOKSMAX",
     "t": 1798673466.6375504
+   },
+   {
+    "dauer": 235.52169752120972,
+    "ersteller_verkauft": false,
+    "kaeufer": 537,
+    "mint": "AreqLGVYvwQQ63QdrgBdCBaAS9nfSs5pnjhuu2Zvpump",
+    "name": "Potato",
+    "sol": 85.00536066499978,
+    "spaet": false,
+    "symbol": "土豆",
+    "t": 1798673559.8416271
+   },
+   {
+    "dauer": 145.35984635353088,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "gs2mywR6zRHVPaSbdHesdhYpQjJQB3DgizJND7Fpump",
+    "name": "DICE",
+    "sol": 0.34073307,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798673624.0275965
+   },
+   {
+    "dauer": 430.18166303634644,
+    "ersteller_verkauft": true,
+    "kaeufer": 24,
+    "mint": "AQu4RJYC7Vfg7dp8pBekDSFhfpx3ixhcDQCWovMD6kJk",
+    "name": "Spicy Nacho",
+    "sol": 0.40994637000000017,
+    "spaet": false,
+    "symbol": "NACHO",
+    "t": 1798673769.379574
    }
   ],
   "uebersicht": 1798671055.8386765
