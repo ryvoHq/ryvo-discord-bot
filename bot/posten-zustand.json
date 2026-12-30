@@ -1248,7 +1248,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10212,
+ "laeufe": 10213,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1256,22 +1256,6 @@
    1798603835.4002123
   ],
   "stunde": [
-   {
-    "dauer": 799.7047119140625,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "EN6hYWm7Nzeks4mG4yKNL92LfAsybGU6JoPXwqGTpump",
-    "name": "MAX",
-    "sol": -0.2099116029999998,
-    "spaet": false,
-    "symbol": "MAX",
-    "t": 1798600592.6723454
-   },
-   {
-    "mint": "8vm6RAFXkUuX52k5JQLeEqj69xocKx2u48xqxdvRpump",
-    "spaet": true,
-    "t": 1798600863.190212
-   },
    {
     "dauer": 76.98148441314697,
     "ersteller_verkauft": false,
@@ -1466,6 +1450,17 @@
     "mint": "6XpQJ7nxm8c6jXYpxiMy5unDpwXpeH9jLYiurtwfpump",
     "spaet": true,
     "t": 1798604033.232137
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "t44w8iVE2aETiYRYs2PgauXwMvmCvW4Duo49Sc4pump",
+    "name": "Eth Classic",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "ETHC",
+    "t": 1798604440.2916696
    }
   ],
   "uebersicht": 1798602634.861616
