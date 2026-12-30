@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10443,
+ "laeufe": 10444,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1281,17 +1281,6 @@
    1798667406.5798345
   ],
   "stunde": [
-   {
-    "dauer": 2395.239754676819,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GT8v64ZjrDEWdZsvcZ343uiQDWq767EyxWMRpsqXpump",
-    "name": "The white room",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "THEWHITEROOM",
-    "t": 1798664916.9418068
-   },
    {
     "mint": "Fa5iLEo2BZmhmbYK5tes7p7tU33GbBWxNtq12r4gpump",
     "spaet": true,
@@ -1556,6 +1545,43 @@
     "spaet": false,
     "symbol": "TA",
     "t": 1798668254.2375576
+   },
+   {
+    "mint": "DH1cX1e8PMHHCMC77FCsschEH4TLYaNsBSCLXfp3hz5h",
+    "spaet": true,
+    "t": 1798668383.249168
+   },
+   {
+    "mint": "Fkaf93cNgmkcnthaA4jUau8uX6FMAbrHwXjoTWHuwSiK",
+    "spaet": true,
+    "t": 1798668534.4491773
+   },
+   {
+    "dauer": 214.75452184677124,
+    "ersteller_verkauft": true,
+    "kaeufer": 173,
+    "mint": "9uPPCwY2gA2dBeKhaU2nVAPDpycTepurW3YQNsGmpump",
+    "name": "Supersonic Inu",
+    "sol": 42.32907252799996,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798668539.4321835
+   },
+   {
+    "dauer": 0.00012731552124023438,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "FECtJtWGgcnC6TrCjME5DnHhJ9UT6d8VyvMcKBEUpump",
+    "name": "Crypto News Network",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "CNN",
+    "t": 1798668576.7956085
+   },
+   {
+    "mint": "3pbemTY41A6u6h46eWDwE8uXQqNYMxuNTYrXcUaS9aHr",
+    "spaet": true,
+    "t": 1798668611.2063913
    }
   ],
   "uebersicht": 1798667406.5798345
