@@ -1257,27 +1257,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10271,
+ "laeufe": 10272,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "DBJfpzaqGUBQXBj1yCTHNCt6P1J7RV5rvoT5bEecpump",
-    "spaet": true,
-    "t": 1798617170.0201435
-   },
-   {
-    "dauer": 697.1161940097809,
-    "ersteller_verkauft": false,
-    "kaeufer": 230,
-    "mint": "4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump",
-    "name": "Bogd Gegeen",
-    "sol": 82.961605835,
-    "spaet": false,
-    "symbol": "BOGD",
-    "t": 1798617240.3512495
-   },
    {
     "mint": "HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
     "spaet": true,
@@ -1389,6 +1373,17 @@
     "mint": "C7p6c1G3pyCSDZY1jqAYBCMNaJ2je8eEBydKU3YZwqRt",
     "spaet": true,
     "t": 1798620275.1177015
+   },
+   {
+    "dauer": 175.5141944885254,
+    "ersteller_verkauft": true,
+    "kaeufer": 373,
+    "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
+    "name": "Worthless Coin",
+    "sol": 86.59694612899979,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798620747.5548909
    }
   ],
   "uebersicht": 1798617584.2452316
