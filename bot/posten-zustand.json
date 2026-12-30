@@ -1257,32 +1257,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10344,
+ "laeufe": 10345,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798641112.8403623,
+   1798641112.8403623
+  ],
   "stunde": [
-   {
-    "mint": "Hs2UqbwU8JH2dhrbsBX51m8jTT5xJLtGKN2HdZXGpxpo",
-    "spaet": true,
-    "t": 1798637229.5517278
-   },
-   {
-    "dauer": 0.020349740982055664,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "WNftggSSoaeYkpA3E3yiGL8qJLYGSD7RzKWhd8kpump",
-    "name": "Boyfriend Camera",
-    "sol": 43.824178739000004,
-    "spaet": false,
-    "symbol": "BFCAM",
-    "t": 1798637327.6747518
-   },
-   {
-    "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-    "spaet": true,
-    "t": 1798637474.831058
-   },
    {
     "mint": "4zkyTLQA8p5prodgzVxZ3G2UPZFQWu4dwcRdUmmfpump",
     "spaet": true,
@@ -1336,6 +1318,28 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798639903.5653837
+   },
+   {
+    "dauer": 235.1592297554016,
+    "ersteller_verkauft": true,
+    "kaeufer": 615,
+    "mint": "ADKGTNYomNeR3aXuVsH88JGaUfxwMFS7AixbzyvQpump",
+    "name": "Eve",
+    "sol": 81.02898785199999,
+    "spaet": false,
+    "symbol": "Eve",
+    "t": 1798640835.962242
+   },
+   {
+    "dauer": 236.91194033622742,
+    "ersteller_verkauft": true,
+    "kaeufer": 665,
+    "mint": "2ygXYv9rj4wJyABrEnPLU1JpfGZq3ez3ssHt3TLkpump",
+    "name": "Elon Trump Fart",
+    "sol": 85.1958157229997,
+    "spaet": false,
+    "symbol": "ETF",
+    "t": 1798640917.043612
    }
   ],
   "uebersicht": 1798640162.949969
