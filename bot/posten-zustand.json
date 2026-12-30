@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10436,
+ "laeufe": 10437,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,28 +1282,6 @@
    1798666207.4122174
   ],
   "stunde": [
-   {
-    "dauer": 498.48904299736023,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4uBGqm1JAcv3g9hbyGAErUAReuYyCqPXRgdT214spump",
-    "name": "The white room",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "THEWHITEROOM",
-    "t": 1798663020.7023268
-   },
-   {
-    "dauer": 682.9253380298615,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CA9qXKeZcEsKPFUUAFg2GyksiP116U9GHMCFgGq2pump",
-    "name": "The white room",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "THEWHITEROOM",
-    "t": 1798663197.7555804
-   },
    {
     "dauer": 219.21269297599792,
     "ersteller_verkauft": false,
@@ -1557,6 +1535,50 @@
     "spaet": false,
     "symbol": "Max",
     "t": 1798666473.0105844
+   },
+   {
+    "dauer": 303.6261601448059,
+    "ersteller_verkauft": true,
+    "kaeufer": 182,
+    "mint": "HdZ9Naj8ViKovz3mAYFSrgdcLYNocji2WXV8Hbsspump",
+    "name": "👀",
+    "sol": 86.55059977699993,
+    "spaet": false,
+    "symbol": "EYES",
+    "t": 1798666541.0721009
+   },
+   {
+    "dauer": 1583.1456379890442,
+    "ersteller_verkauft": true,
+    "kaeufer": 84,
+    "mint": "PF6g3DwLzdo7tQRd2Rf29Exh6tzpzbHifSW9P6upump",
+    "name": "Rings",
+    "sol": 85.31932721899996,
+    "spaet": false,
+    "symbol": "Rings",
+    "t": 1798666595.2788823
+   },
+   {
+    "dauer": 364.62931203842163,
+    "ersteller_verkauft": true,
+    "kaeufer": 781,
+    "mint": "Ct8QzpmVXueRG9b3HPut2uKwUtouidMm33hCjMFnpump",
+    "name": "World Record Burn",
+    "sol": 53.98953383699948,
+    "spaet": false,
+    "symbol": "BURN",
+    "t": 1798666614.077455
+   },
+   {
+    "dauer": 196.73244762420654,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Gxf8zFNPaexQ4V7BAjUQ5La3kA919JWM7EkTSoJmpump",
+    "name": "Dog Think",
+    "sol": 0.47798639699999945,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1798666751.0418477
    }
   ],
   "uebersicht": 1798663756.7254577
