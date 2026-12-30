@@ -1272,35 +1272,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10448,
+ "laeufe": 10449,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798667406.5798345
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump",
-    "name": "Pontifex Maximus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Max",
-    "t": 1798666473.0105844
-   },
-   {
-    "dauer": 303.6261601448059,
-    "ersteller_verkauft": true,
-    "kaeufer": 182,
-    "mint": "HdZ9Naj8ViKovz3mAYFSrgdcLYNocji2WXV8Hbsspump",
-    "name": "👀",
-    "sol": 86.55059977699993,
-    "spaet": false,
-    "symbol": "EYES",
-    "t": 1798666541.0721009
-   },
    {
     "dauer": 1583.1456379890442,
     "ersteller_verkauft": true,
@@ -1589,6 +1567,22 @@
     "mint": "E2TwtRk3U8HHZmFNxKwkz8SUzZXHUFngWcWoRkT2pump",
     "spaet": true,
     "t": 1798669795.8748255
+   },
+   {
+    "mint": "4LmUzEYqi34TmiqKjxLjqi1AocKp3rRGu7GaTnJApump",
+    "spaet": true,
+    "t": 1798669973.6523407
+   },
+   {
+    "dauer": 36.77034521102905,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "ApnNvjHsbhtnpKWrRfjiALeDoacnY59WGcR7Cjvh4nEZ",
+    "name": "STACC",
+    "sol": 84.90758134100003,
+    "spaet": false,
+    "symbol": "STACC",
+    "t": 1798670109.138334
    }
   ],
   "uebersicht": 1798667406.5798345
