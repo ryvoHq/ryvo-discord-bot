@@ -1267,49 +1267,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10384,
+ "laeufe": 10385,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798648728.6193175,
    1798650885.728255,
    1798651485.8371027,
    1798652085.5360198
   ],
   "stunde": [
-   {
-    "dauer": 466.04861187934875,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "Db6EZJNZQDP3JefaQrJp4wYafCFEBksyEUam2Dwvpump",
-    "name": "Chinese Inu",
-    "sol": -0.09772629099999974,
-    "spaet": false,
-    "symbol": "犬",
-    "t": 1798648508.6692157
-   },
-   {
-    "dauer": 765.7704432010651,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "F7xGxwPjgvu4JVWUki986Y1SchwZsGydPDhnfGmmpump",
-    "name": "Feral Specter",
-    "sol": 0.5341606950000004,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1798648529.4264283
-   },
-   {
-    "dauer": 1801.166550397873,
-    "ersteller_verkauft": false,
-    "kaeufer": 365,
-    "mint": "EzeUdn7BD9teiac3K4YMkZn82pg2tEEibYLfj9w1pump",
-    "name": "AI Trenches Network",
-    "sol": 36.95935364500006,
-    "spaet": false,
-    "symbol": "AITN",
-    "t": 1798648636.2546046
-   },
    {
     "dauer": 167.18836188316345,
     "ersteller_verkauft": false,
@@ -1538,6 +1504,22 @@
     "spaet": false,
     "symbol": "Serengueti",
     "t": 1798652052.9134297
+   },
+   {
+    "mint": "AwH8CfS56nqwxhBXgEPmS2dJweW1KDZthfSjZWPwDBHQ",
+    "spaet": true,
+    "t": 1798652320.523497
+   },
+   {
+    "dauer": 1268.3491678237915,
+    "ersteller_verkauft": true,
+    "kaeufer": 103,
+    "mint": "2UXA6ieZwUYdU5yRp9v9avC3aBV1jdAaVczEy4Z8pump",
+    "name": "New Year 2027",
+    "sol": 70.41935754299989,
+    "spaet": false,
+    "symbol": "NEWYEAR",
+    "t": 1798652364.470518
    }
   ],
   "uebersicht": 1798652085.5360198
