@@ -1257,19 +1257,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10304,
+ "laeufe": 10305,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798627627.4027452,
-   1798628227.3481119
+   1798628227.3481119,
+   1798630083.8941057
   ],
   "stunde": [
-   {
-    "mint": "C9HrwpGby3EPcKqU6FbAhgso7emMF1dgdjBZQ9Ytpump",
-    "spaet": true,
-    "t": 1798626201.596607
-   },
    {
     "dauer": 962.2594425678253,
     "ersteller_verkauft": false,
@@ -1399,6 +1395,50 @@
     "spaet": false,
     "symbol": "FROG",
     "t": 1798629541.559255
+   },
+   {
+    "dauer": 705.484249830246,
+    "ersteller_verkauft": true,
+    "kaeufer": 62,
+    "mint": "2gPsGpjE8xsf2E1BdL8JdsmQsYJKnXaLDoUQSfgJzEEX",
+    "name": "Fomofamily | Official Team",
+    "sol": 85.00674816500003,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1798629795.3080251
+   },
+   {
+    "dauer": 95.92701768875122,
+    "ersteller_verkauft": false,
+    "kaeufer": 28,
+    "mint": "2wWPVDQn7FAkWe8z9314KqtC3mUU99WnoCFNvtP8pump",
+    "name": "The Honse",
+    "sol": 85.00535909700005,
+    "spaet": false,
+    "symbol": "Mugi",
+    "t": 1798629811.9023411
+   },
+   {
+    "dauer": 95.43223190307617,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "2xPCRDmrWc14eFGHui1CZ2E7BYjoMUT4aNTMHjH6pump",
+    "name": "Opium Bird 2027",
+    "sol": 2.694170783,
+    "spaet": false,
+    "symbol": "OPIUM",
+    "t": 1798629910.498321
+   },
+   {
+    "dauer": 306.55221700668335,
+    "ersteller_verkauft": true,
+    "kaeufer": 533,
+    "mint": "4acJfjqD7eGPxm2QsRSpbr1WeeT5V3qX71eFawRtpump",
+    "name": "First GTA VI on PF",
+    "sol": 66.92139273899984,
+    "spaet": false,
+    "symbol": "GTAPF",
+    "t": 1798629997.3371348
    }
   ],
   "uebersicht": 1798629183.684153
