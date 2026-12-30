@@ -1257,11 +1257,12 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10297,
+ "laeufe": 10298,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798627627.4027452
+   1798627627.4027452,
+   1798628227.3481119
   ],
   "stunde": [
    {
@@ -1385,6 +1386,17 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1798627778.4440114
+   },
+   {
+    "dauer": 608.3299911022186,
+    "ersteller_verkauft": true,
+    "kaeufer": 787,
+    "mint": "8oYkyaGfWJA9fLf7Qp4Yhceq6PZgCgauAzzSEHuTpump",
+    "name": "Trench News Network",
+    "sol": 85.26365645199985,
+    "spaet": false,
+    "symbol": "TNN",
+    "t": 1798628153.5631876
    }
   ],
   "uebersicht": 1798624874.129889
