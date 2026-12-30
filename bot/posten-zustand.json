@@ -1248,67 +1248,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10207,
+ "laeufe": 10208,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798602634.861616
   ],
   "stunde": [
-   {
-    "mint": "FoRiAppeL1u7F822Z87hSnRsiQrj2fAzbBE6L4PZpump",
-    "spaet": true,
-    "t": 1798599454.0943427
-   },
-   {
-    "dauer": 129.78441953659058,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "ETFjm7EhSzp451kePm1oFdJs64pP7iMUP14KSsF8pump",
-    "name": "CATECOIN",
-    "sol": 0.6423697899999999,
-    "spaet": false,
-    "symbol": "$CAT",
-    "t": 1798599487.2815373
-   },
-   {
-    "dauer": 330.98569655418396,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "6iEoA24gJtKdKN323DF3fZafVJSRccdikyx2k4srpump",
-    "name": "Da Real Dill",
-    "sol": 0.11745747699999896,
-    "spaet": false,
-    "symbol": "PICKLE",
-    "t": 1798599519.0412455
-   },
-   {
-    "mint": "Adih5i6jsZgmkx65qpnz2J9oWDVto9Y9tB1Codkrpump",
-    "spaet": true,
-    "t": 1798599588.778718
-   },
-   {
-    "dauer": 8.760141611099243,
-    "ersteller_verkauft": true,
-    "kaeufer": 55,
-    "mint": "6LqS7kwfF8DibaDrbC9bBdxoNLWZShrSKrYgP8uAETCH",
-    "name": "PLAYSTATION 3S",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PS3S",
-    "t": 1798599589.1237752
-   },
-   {
-    "dauer": 25.319507360458374,
-    "ersteller_verkauft": true,
-    "kaeufer": 155,
-    "mint": "5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH",
-    "name": "PlayStation 3",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "PS3",
-    "t": 1798599602.3299866
-   },
    {
     "dauer": 43.745323181152344,
     "ersteller_verkauft": false,
@@ -1520,6 +1466,33 @@
     "mint": "4uraqLajEmREGJwtaA4QW4FuwzowR413wc5zJJB8crau",
     "spaet": true,
     "t": 1798602749.2197752
+   },
+   {
+    "dauer": 160.46355867385864,
+    "ersteller_verkauft": false,
+    "kaeufer": 60,
+    "mint": "4sjyRZnHYq2zN8NYi2qvjr5Lgah5qfKaaaV7MDrapump",
+    "name": "DRIPNODE",
+    "sol": 69.19321026899993,
+    "spaet": false,
+    "symbol": "DRIPNODE",
+    "t": 1798602987.032055
+   },
+   {
+    "mint": "H2VBMwgKJzgc5hzRcoCy28KiAQ27gKzy3BeyUqN9pump",
+    "spaet": true,
+    "t": 1798603001.587413
+   },
+   {
+    "dauer": 295.01449251174927,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "GdZpSzMr9BYFGS8hiKr5WmfaoKJxqHf8vFjtDFjtpump",
+    "name": "ape",
+    "sol": 0.16408753199999984,
+    "spaet": false,
+    "symbol": "ape",
+    "t": 1798603003.9961061
    }
   ],
   "uebersicht": 1798602634.861616
