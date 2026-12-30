@@ -1267,27 +1267,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10382,
+ "laeufe": 10383,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798648128.7198198,
    1798648728.6193175,
    1798650885.728255,
    1798651485.8371027
   ],
   "stunde": [
-   {
-    "dauer": 294.1293716430664,
-    "ersteller_verkauft": true,
-    "kaeufer": 349,
-    "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
-    "name": "Mort",
-    "sol": 50.978134866999945,
-    "spaet": false,
-    "symbol": "Mort",
-    "t": 1798647959.6079733
-   },
    {
     "dauer": 466.04861187934875,
     "ersteller_verkauft": false,
@@ -1506,6 +1494,22 @@
     "spaet": false,
     "symbol": "ASS",
     "t": 1798651380.6323602
+   },
+   {
+    "dauer": 707.1323869228363,
+    "ersteller_verkauft": false,
+    "kaeufer": 42,
+    "mint": "An89KP7TkD3aTnGFx1tds1DL5MJyJ7p7KuLALRD5pump",
+    "name": "2027 Coin",
+    "sol": 34.23594866200001,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798651544.3946111
+   },
+   {
+    "mint": "HTKbHAt5fMq2cAkAjebtB5EecGF2xeCTMWT4bpbpump",
+    "spaet": true,
+    "t": 1798651666.7730136
    }
   ],
   "uebersicht": 1798648428.5774057
