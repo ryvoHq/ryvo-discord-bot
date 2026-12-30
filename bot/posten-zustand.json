@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10356,
+ "laeufe": 10357,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1277,17 +1277,6 @@
    1798641712.6719003
   ],
   "stunde": [
-   {
-    "dauer": 235.1592297554016,
-    "ersteller_verkauft": true,
-    "kaeufer": 615,
-    "mint": "ADKGTNYomNeR3aXuVsH88JGaUfxwMFS7AixbzyvQpump",
-    "name": "Eve",
-    "sol": 81.02898785199999,
-    "spaet": false,
-    "symbol": "Eve",
-    "t": 1798640835.962242
-   },
    {
     "dauer": 236.91194033622742,
     "ersteller_verkauft": true,
@@ -1519,6 +1508,22 @@
     "spaet": false,
     "symbol": "PONSCAT",
     "t": 1798643883.219628
+   },
+   {
+    "mint": "2mHtmmKc6ScNPL2osRhd7kz5A7YTfJ6vxT87KyfUpump",
+    "spaet": true,
+    "t": 1798644282.7710276
+   },
+   {
+    "dauer": 45.00704646110535,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "8yHwDSaJR8H2Y8ugoXQUWqBJ1nRucanVZfYvra5cpump",
+    "name": "The Unhinged Penguin",
+    "sol": 85.00535909799999,
+    "spaet": false,
+    "symbol": "48",
+    "t": 1798644370.7621553
    }
   ],
   "uebersicht": 1798640162.949969
