@@ -1267,29 +1267,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10416,
+ "laeufe": 10417,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798660069.9047782
+   1798660069.9047782,
+   1798661270.0236447
   ],
   "stunde": [
-   {
-    "mint": "6kB76iKMyvJq9zgUarevRVcWzLsE1ek6WQ37StfRpump",
-    "spaet": true,
-    "t": 1798657431.1027954
-   },
-   {
-    "dauer": 148.32631134986877,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "6WDDX7v6pKhtaxwzHAwrfQWXFiVgsSMehAQUh1ANpump",
-    "name": "So Cuddly",
-    "sol": 0.1824869509999999,
-    "spaet": false,
-    "symbol": "GIBBS",
-    "t": 1798657537.2718196
-   },
    {
     "mint": "2FgSZbqMqyz6yWxeadKTcqgrjx2uMKrjhffPidbYpump",
     "spaet": true,
@@ -1521,6 +1506,39 @@
     "spaet": false,
     "symbol": "NVIDINU",
     "t": 1798660753.8392498
+   },
+   {
+    "dauer": 156.0153329372406,
+    "ersteller_verkauft": false,
+    "kaeufer": 32,
+    "mint": "3N4CjtBi8pQc2KR3zU78oR147qt3sK2rTrqGUK9npump",
+    "name": "2027 is the year…",
+    "sol": 35.980091091000034,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798660973.9089801
+   },
+   {
+    "dauer": 388.67260575294495,
+    "ersteller_verkauft": true,
+    "kaeufer": 496,
+    "mint": "HyWQV6CusVJtcpjobUyDvkHt8LakGJc99h6yH5s1pump",
+    "name": "y=0.6×eˣ",
+    "sol": 74.13600544099972,
+    "spaet": false,
+    "symbol": "y=0.6×eˣ",
+    "t": 1798661051.2762437
+   },
+   {
+    "dauer": 28.301823377609253,
+    "ersteller_verkauft": true,
+    "kaeufer": 252,
+    "mint": "G8cQ8D3X9bkHJdQQp8bvrqt8ErcE54bQNx4HUCbzpump",
+    "name": "two-sided bonding curve",
+    "sol": 73.1363680350001,
+    "spaet": false,
+    "symbol": "y=0.6×eˣ",
+    "t": 1798661262.5305917
    }
   ],
   "uebersicht": 1798660069.9047782
