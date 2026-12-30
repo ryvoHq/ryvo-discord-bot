@@ -1248,7 +1248,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10225,
+ "laeufe": 10226,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1256,17 +1256,6 @@
    1798605991.9461753
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "t44w8iVE2aETiYRYs2PgauXwMvmCvW4Duo49Sc4pump",
-    "name": "Eth Classic",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "ETHC",
-    "t": 1798604440.2916696
-   },
    {
     "dauer": 179.2800178527832,
     "ersteller_verkauft": false,
@@ -1416,6 +1405,22 @@
     "mint": "69QdxZBD6vSiz4gB7y6sAu1NFCFf3CCXKL2pMi62pump",
     "spaet": true,
     "t": 1798607494.6659963
+   },
+   {
+    "dauer": 0.45714831352233887,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump",
+    "name": "SPEEDRUN TO 1B BEFORE 2027",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "SPEEDRUN",
+    "t": 1798607921.7140596
+   },
+   {
+    "mint": "7TeqXzCkxNwKAraZp85EEcMA9M8M75gy5QV2H8d3pump",
+    "spaet": true,
+    "t": 1798607961.8838277
    }
   ],
   "uebersicht": 1798606292.008172
