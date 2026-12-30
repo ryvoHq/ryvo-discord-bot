@@ -1248,37 +1248,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10205,
+ "laeufe": 10206,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798602634.861616
+  ],
   "stunde": [
-   {
-    "mint": "9CXkNLZuLMCtnuVRpAQ1apWiEYUAC8QSx3h7HGKopump",
-    "spaet": true,
-    "t": 1798598773.7339673
-   },
-   {
-    "mint": "HicAU3FuCo1fa1MmVsjb8ykjXV3QE67bB7DMt9Gqpump",
-    "spaet": true,
-    "t": 1798598913.400475
-   },
-   {
-    "dauer": 72.87993550300598,
-    "ersteller_verkauft": false,
-    "kaeufer": 185,
-    "mint": "6tg7kZtov8EVrF3ZVVSd4yG9NCATTRg9ckeVTPH3pump",
-    "name": "marlix",
-    "sol": 60.24778043499993,
-    "spaet": false,
-    "symbol": "marlix",
-    "t": 1798598946.8636355
-   },
-   {
-    "mint": "4SMqNjq8Rg9WxMgeP8gVRCKYQdeybJG4eNuhMYNtpump",
-    "spaet": true,
-    "t": 1798599033.2728367
-   },
    {
     "dauer": 0.02949976921081543,
     "ersteller_verkauft": false,
@@ -1528,9 +1504,31 @@
     "spaet": false,
     "symbol": "FCR",
     "t": 1798602281.4973624
+   },
+   {
+    "dauer": 192.612868309021,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "EatCfkUj6BEME1TY7Yq9gm6JAMKtiUE2wDJmpcMcpump",
+    "name": "Gang Gang",
+    "sol": -0.04775782500000006,
+    "spaet": false,
+    "symbol": "GANG",
+    "t": 1798602373.5564125
+   },
+   {
+    "dauer": 602.489741563797,
+    "ersteller_verkauft": true,
+    "kaeufer": 588,
+    "mint": "A8R5jv7vewX14uSsqsK3scRdDpVxSkNntvdv9NjWpump",
+    "name": "0 to hero",
+    "sol": 77.42707464299993,
+    "spaet": false,
+    "symbol": "0",
+    "t": 1798602618.6723092
    }
   ],
-  "uebersicht": 1798598982.8026993
+  "uebersicht": 1798602634.861616
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
