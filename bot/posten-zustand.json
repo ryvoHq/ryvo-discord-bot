@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10313,
+ "laeufe": 10314,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,11 +1265,6 @@
    1798632238.901577
   ],
   "stunde": [
-   {
-    "mint": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
-    "spaet": true,
-    "t": 1798628793.82953
-   },
    {
     "dauer": 109.62972259521484,
     "ersteller_verkauft": true,
@@ -1497,6 +1492,60 @@
     "spaet": false,
     "symbol": "FAIDS",
     "t": 1798632129.144738
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798632257.8911197
+   },
+   {
+    "dauer": 249.28090167045593,
+    "ersteller_verkauft": true,
+    "kaeufer": 226,
+    "mint": "7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump",
+    "name": "Pepes Dog",
+    "sol": 85.01903893299992,
+    "spaet": false,
+    "symbol": "Zoie",
+    "t": 1798632281.2800758
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5KV7Huh13wYkCbbJaGGc3rEsbBbuXVHWDf7SSaEypump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798632330.1903126
+   },
+   {
+    "mint": "GtLMnysqisK5fU7PXandHSaiAyLyciJJdJmDEPqecGu",
+    "spaet": true,
+    "t": 1798632389.639539
+   },
+   {
+    "mint": "DjogZNkPkirfXWRwdi1MJk1hkKAe2yo6FihAheMspump",
+    "spaet": true,
+    "t": 1798632392.407226
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "587Qjqx6o2foV8SByuvknJRd5mV77J9GARLkZkzGpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798632468.3632667
    }
   ],
   "uebersicht": 1798629183.684153
