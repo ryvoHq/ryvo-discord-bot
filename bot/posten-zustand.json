@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-30",
  "ebenen_krypto": "2026-12-30",
- "ebenen_trad": "2026-12-29",
+ "ebenen_trad": "2026-12-30",
  "ezb_tag": "2026-12-29",
  "gesehen": [
   "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
@@ -1257,11 +1257,12 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10312,
+ "laeufe": 10313,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798630083.8941057
+   1798630083.8941057,
+   1798632238.901577
   ],
   "stunde": [
    {
@@ -1463,6 +1464,39 @@
     "mint": "4QFQPf9nJRmYFWMsgyuqW4TFGqT6tYEY7Yx6JQRADRgT",
     "spaet": true,
     "t": 1798631866.9664567
+   },
+   {
+    "dauer": 30.32643485069275,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "B4K2cAwV7rYz7ZkthsrPcZaimGBMCmB7QR61eV7FPA44",
+    "name": "Based Zipper",
+    "sol": 1.390385722,
+    "spaet": false,
+    "symbol": "BASEDZIP",
+    "t": 1798631981.7184827
+   },
+   {
+    "dauer": 683.0408344268799,
+    "ersteller_verkauft": false,
+    "kaeufer": 530,
+    "mint": "Cek3nCGzp74zvH45VAHxP1HU7Tfvwpm2waQaRFuPpump",
+    "name": "The Unhinged Penguin",
+    "sol": 52.235698570999894,
+    "spaet": false,
+    "symbol": "PENGUIN",
+    "t": 1798632129.1010914
+   },
+   {
+    "dauer": 157.10473203659058,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "A4USK7ZXaM5cUXCt7eu4ysatCKLLydKSqeEiL7rwpump",
+    "name": "Feline Aids ",
+    "sol": 0.07784159999999998,
+    "spaet": false,
+    "symbol": "FAIDS",
+    "t": 1798632129.144738
    }
   ],
   "uebersicht": 1798629183.684153
@@ -1518,8 +1552,8 @@
    "zeit": 1798614236.0095015
   },
   "smt:BTC:ETH": {
-   "t": 1798603200000,
-   "zeit": 1798606890.9126503
+   "t": 1798628400000,
+   "zeit": 1798632233.311514
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798563600000,
