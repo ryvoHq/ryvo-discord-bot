@@ -1266,13 +1266,11 @@
  ],
  "indizes_tag": "2026-12-30",
  "krypto_tag": "2026-12-30",
- "lab_log_tag": "2026-12-29",
+ "lab_log_tag": "2026-12-30",
  "lab_scan": "2026-12-30",
- "lab_tageslog": [
-  "Short Gold 00:13 UTC, open at 3,543.6"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10465,
+ "laeufe": 10466,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1280,22 +1278,6 @@
    1798672303.296188
   ],
   "stunde": [
-   {
-    "mint": "99LoWoXZuuiUeX9YYR1KT62eebaRG1EEFTQedmjeicsU",
-    "spaet": true,
-    "t": 1798671165.2276936
-   },
-   {
-    "dauer": 24.766215085983276,
-    "ersteller_verkauft": false,
-    "kaeufer": 243,
-    "mint": "329ETgdkXPcNSPtjKrYsHSB6T6RLVFMtnkb1Uhgupump",
-    "name": "Danny",
-    "sol": 85.00535972999998,
-    "spaet": false,
-    "symbol": "Danny",
-    "t": 1798671175.918724
-   },
    {
     "mint": "51XNvpcnruRGVdJWat4vaedmbXEKo7Z7V5ficJGUpump",
     "spaet": true,
@@ -1496,6 +1478,22 @@
     "spaet": false,
     "symbol": "MM",
     "t": 1798674341.8060224
+   },
+   {
+    "dauer": 38.41278624534607,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "gmNetqEsfqCuroYk3jtfCyNUZ8dULEK1zNVniESpump",
+    "name": "rat-sdk",
+    "sol": 26.65309615899999,
+    "spaet": false,
+    "symbol": "RAT",
+    "t": 1798674606.0346096
+   },
+   {
+    "mint": "3ncovMmTbzbHv2P9HYYuFpGHxyAG7My4b9cvSfDWSBjA",
+    "spaet": true,
+    "t": 1798674699.497723
    }
   ],
   "uebersicht": 1798671055.8386765
