@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10420,
+ "laeufe": 10421,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1275,27 +1275,6 @@
    1798661270.0236447
   ],
   "stunde": [
-   {
-    "mint": "5mBGLdrByWdisWhEGB1J5BSAoTBzVZk5VhwyqM3y9h4K",
-    "spaet": true,
-    "t": 1798658541.5775898
-   },
-   {
-    "dauer": 5.576897382736206,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HecLoJKY9EsZN663Ap6hqZVkeoERH969TRr8ywu81wi3",
-    "name": "gerger",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "gerger",
-    "t": 1798658587.6306467
-   },
-   {
-    "mint": "m5FEnRxb6TtvUTZtKvL6mPc3rYxESrfxh1LXVzwHRaE",
-    "spaet": true,
-    "t": 1798658607.135682
-   },
    {
     "dauer": 295.768807888031,
     "ersteller_verkauft": false,
@@ -1499,6 +1478,22 @@
     "spaet": false,
     "symbol": "RAMPAGE",
     "t": 1798661788.30828
+   },
+   {
+    "mint": "4Nrs7CusJG4TdpNzNTUzYbcdqq5W9PJKc3pZ3Uedpump",
+    "spaet": true,
+    "t": 1798662078.377353
+   },
+   {
+    "dauer": 59.75587248802185,
+    "ersteller_verkauft": false,
+    "kaeufer": 352,
+    "mint": "AVuMRhcFBsH79SahYSvDztDkxEdoL2s28FQe48dupump",
+    "name": "The white room",
+    "sol": 82.4017815050001,
+    "spaet": false,
+    "symbol": "ROOM",
+    "t": 1798662113.8006113
    }
   ],
   "uebersicht": 1798660069.9047782
