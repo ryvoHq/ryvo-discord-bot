@@ -1272,37 +1272,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10464,
+ "laeufe": 10465,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798670755.8240125,
    1798672002.5357492,
    1798672303.296188
   ],
   "stunde": [
-   {
-    "dauer": 1405.046320438385,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "CGM7gfrVzhm8njYR6Cx41cQXyApQaSvYcmk97QfZpump",
-    "name": "AURACOIN",
-    "sol": -0.12472441800000016,
-    "spaet": false,
-    "symbol": "$AURA",
-    "t": 1798670665.09004
-   },
-   {
-    "dauer": 164.44340419769287,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "GYFeybQkR9nw2MkCbq7WmeiNdwBTyGikAnPSvuT4pump",
-    "name": "Quantum Goo",
-    "sol": 85.00535911199998,
-    "spaet": false,
-    "symbol": "GOO",
-    "t": 1798670853.4063044
-   },
    {
     "mint": "99LoWoXZuuiUeX9YYR1KT62eebaRG1EEFTQedmjeicsU",
     "spaet": true,
@@ -1503,6 +1480,22 @@
     "spaet": false,
     "symbol": "NACHO",
     "t": 1798673769.379574
+   },
+   {
+    "mint": "oJ5zcMAQEVkPLQKMia3tKVPgPrhsBfCrJbLSdqWpump",
+    "spaet": true,
+    "t": 1798674224.4331877
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump",
+    "name": "Mrs. Market",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1798674341.8060224
    }
   ],
   "uebersicht": 1798671055.8386765
