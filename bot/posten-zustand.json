@@ -1248,25 +1248,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10226,
+ "laeufe": 10227,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798605991.9461753,
-   1798605991.9461753
+   1798605991.9461753,
+   1798608444.0912843
   ],
   "stunde": [
-   {
-    "dauer": 179.2800178527832,
-    "ersteller_verkauft": false,
-    "kaeufer": 279,
-    "mint": "DjQ2F1PJmDpFqeGUDJyjsJLW61u5A8RCcwZv33Zopump",
-    "name": "ps3minefun",
-    "sol": 71.69930979899998,
-    "spaet": false,
-    "symbol": "PS3",
-    "t": 1798604573.3290856
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1421,6 +1411,44 @@
     "mint": "7TeqXzCkxNwKAraZp85EEcMA9M8M75gy5QV2H8d3pump",
     "spaet": true,
     "t": 1798607961.8838277
+   },
+   {
+    "mint": "8TPMc296UTZtFTjXduskrbX9TVcW28Vxfcnxu5w8NWsb",
+    "spaet": true,
+    "t": 1798608335.9896722
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ieCt2gGJFjZ6sPkYB3HtXuG4tX9vr2zzxYbAPEbpump",
+    "name": "United States Quantum Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1798608370.6364088
+   },
+   {
+    "dauer": 232.45478296279907,
+    "ersteller_verkauft": false,
+    "kaeufer": 332,
+    "mint": "HyuMEh9fCYE6jGZFg27KnVTUcj9f5bAvU2dzRB2npump",
+    "name": "Mil before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MIL",
+    "t": 1798608376.9562433
+   },
+   {
+    "dauer": 267.5418939590454,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "2AeRgd8ANaL7T4jyn2pgTAJWoaNKd74PV2nG9YNkpump",
+    "name": "Bar~",
+    "sol": 0.39840926499999996,
+    "spaet": false,
+    "symbol": "Bar",
+    "t": 1798608388.921945
    }
   ],
   "uebersicht": 1798606292.008172
