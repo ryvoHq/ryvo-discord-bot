@@ -1267,22 +1267,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10360,
+ "laeufe": 10361,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 208.27791786193848,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "2czVzFXiZSrJopBnsTZAtHnRtxptfmAZxbmXpsSMpump",
-    "name": "Ara Eve Leo Rex Sal Carina",
-    "sol": 0.2667407199999996,
-    "spaet": false,
-    "symbol": "COMPANIONS",
-    "t": 1798641848.3846118
-   },
    {
     "dauer": 0.4257223606109619,
     "ersteller_verkauft": false,
@@ -1525,6 +1514,22 @@
     "mint": "4pLWVGFdkEkQWv71WTPG5Esg4PYrQZa17DJMPG5Zpump",
     "spaet": true,
     "t": 1798645251.6352122
+   },
+   {
+    "dauer": 118.37759828567505,
+    "ersteller_verkauft": false,
+    "kaeufer": 254,
+    "mint": "GJhEFGrZB6x5az4LNrjSFWU5D83RgCcvCkupVK8V9yEV",
+    "name": "ELONGATE",
+    "sol": 71.62836502299984,
+    "spaet": false,
+    "symbol": "ELONGATE",
+    "t": 1798645374.8753924
+   },
+   {
+    "mint": "FpC2NgWpM8zuKunav8CXfj5G5YGYbDperZgd8zdspump",
+    "spaet": true,
+    "t": 1798645386.7761154
    }
   ],
   "uebersicht": 1798644772.1463807
