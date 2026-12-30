@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10457,
+ "laeufe": 10458,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,16 +1282,6 @@
    1798672303.296188
   ],
   "stunde": [
-   {
-    "mint": "8pH8RJd3yF9RwWNoYST3jS7DmFhkHLJXJAUyf3Ffpump",
-    "spaet": true,
-    "t": 1798668760.0275998
-   },
-   {
-    "mint": "Gcm2aFY8r8cGpZZNRva6J7pUEiKyCifCkqVNqwBwpump",
-    "spaet": true,
-    "t": 1798668824.1947932
-   },
    {
     "mint": "E3TWBcUb467SZP7HTUttDyhBakqrzbz1PA9Lyp1vRkdm",
     "spaet": true,
@@ -1517,6 +1507,28 @@
     "spaet": false,
     "symbol": "柴犬",
     "t": 1798672134.4391708
+   },
+   {
+    "dauer": 352.62952971458435,
+    "ersteller_verkauft": false,
+    "kaeufer": 489,
+    "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump",
+    "name": "Cryptok",
+    "sol": 82.62879492999974,
+    "spaet": false,
+    "symbol": "CRYPTOK",
+    "t": 1798672397.3085418
+   },
+   {
+    "dauer": 333.24341225624084,
+    "ersteller_verkauft": true,
+    "kaeufer": 289,
+    "mint": "6g8DQJDobwYgCcx7msFuuNYqydMwNc26Rc99bruhpump",
+    "name": "Ship",
+    "sol": 85.14773149199998,
+    "spaet": false,
+    "symbol": "SHIP",
+    "t": 1798672549.7351954
    }
   ],
   "uebersicht": 1798671055.8386765
