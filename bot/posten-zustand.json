@@ -1257,20 +1257,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10251,
+ "laeufe": 10252,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798612391.6233454,
    1798612992.0604935,
-   1798614837.164993
+   1798614837.164993,
+   1798615436.9555693
   ],
   "stunde": [
-   {
-    "mint": "D7UmaKGPsVLit1tv2hAAFsK7gaTfcp3ew3KAfFnrpump",
-    "spaet": true,
-    "t": 1798611702.0184937
-   },
    {
     "dauer": 1596.9799115657806,
     "ersteller_verkauft": true,
@@ -1346,6 +1342,39 @@
     "spaet": false,
     "symbol": "QUANT",
     "t": 1798615055.172751
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798615148.7724988
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4cfya5iBCvuBhijhBMTY5aTfvNBqKnLPR7Uc2ZGkpump",
+    "name": "Federal Crypto Reserve ",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798615295.0778124
+   },
+   {
+    "dauer": 908.344473361969,
+    "ersteller_verkauft": true,
+    "kaeufer": 502,
+    "mint": "H6DxQog43ttA1fCwMEzXySuKhLkG9X8jgez3F2D4qo8Z",
+    "name": "לשחרר את פלסטין",
+    "sol": 92.25670568099999,
+    "spaet": false,
+    "symbol": "פלסטין",
+    "t": 1798615299.7404332
    }
   ],
   "uebersicht": 1798613938.2404954
