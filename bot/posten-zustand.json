@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10389,
+ "laeufe": 10390,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1277,32 +1277,6 @@
    1798652685.9850953
   ],
   "stunde": [
-   {
-    "mint": "Ggqj7DBRtB9QtTGbNtXNUhoeLWLkxfSrMEQeeqw3aY6i",
-    "spaet": true,
-    "t": 1798649790.5718555
-   },
-   {
-    "mint": "EELL1HhU5tnrNeNhZU8fQrGh17pM9mF1hYMHmZGcpump",
-    "spaet": true,
-    "t": 1798649800.8842208
-   },
-   {
-    "mint": "CnZG2Gh6wdYLmcaxAwJfZLuxn6SB2TC1Vsq7G2P7pump",
-    "spaet": true,
-    "t": 1798649824.947348
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Bmvg8C5p5fbML5ubmFJMzLNmZ4WBTSvgue8C5h7Zpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798649884.6369538
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1540,6 +1514,32 @@
     "mint": "D965Gn9K2WcAHvNjaWN6rWJiiC9GPztRX6TDgdnrpump",
     "spaet": true,
     "t": 1798653161.9811165
+   },
+   {
+    "mint": "CDwzKHz1FjDiVrC22BiDuTsS5NMYTotnvdjvUGNWiDK3",
+    "spaet": true,
+    "t": 1798653505.6625056
+   },
+   {
+    "mint": "8Qx6SJVkjyf7nn9CMdXPD1vDXsnYhZsQ2XffPQesZWTP",
+    "spaet": true,
+    "t": 1798653517.9425666
+   },
+   {
+    "dauer": 303.6585862636566,
+    "ersteller_verkauft": true,
+    "kaeufer": 540,
+    "mint": "83jY4Nt3aB89upDSMhv8CP5mEVaLoc3Pft9T5fT8pump",
+    "name": "Dan O’Dowd",
+    "sol": 90.59171225399999,
+    "spaet": false,
+    "symbol": "DAN",
+    "t": 1798653611.9849598
+   },
+   {
+    "mint": "DNQPY2kWnbqse2Hxw2sZgK6e7SFm2bcM4aLngkD3sTrh",
+    "spaet": true,
+    "t": 1798653623.0107052
    }
   ],
   "uebersicht": 1798652085.5360198
@@ -1583,8 +1583,8 @@
    "zeit": 1798614236.0095015
   },
   "fvg:xyz:GOLD": {
-   "t": 1798610400000,
-   "zeit": 1798614236.0095015
+   "t": 1798650000000,
+   "zeit": 1798653658.528995
   },
   "fvg:xyz:SP500": {
    "t": 1798646400000,
