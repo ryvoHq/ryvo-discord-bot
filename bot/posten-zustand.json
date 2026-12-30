@@ -1248,25 +1248,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10236,
+ "laeufe": 10237,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798608444.0912843,
    1798609043.9477034,
-   1798610891.9852057
+   1798610891.9852057,
+   1798611191.5621054
   ],
   "stunde": [
-   {
-    "mint": "LKwKntruW3b59tVSYQaC4iu5dJXqqqvdz9TWZYEpump",
-    "spaet": true,
-    "t": 1798607386.9434624
-   },
-   {
-    "mint": "69QdxZBD6vSiz4gB7y6sAu1NFCFf3CCXKL2pMi62pump",
-    "spaet": true,
-    "t": 1798607494.6659963
-   },
    {
     "dauer": 0.45714831352233887,
     "ersteller_verkauft": false,
@@ -1422,6 +1413,49 @@
     "spaet": false,
     "symbol": "Anthropig",
     "t": 1798610742.2812815
+   },
+   {
+    "mint": "hDpn6kRdqTn6AgdDc1UAgL6uhjjjfpXPJh7hLqnpump",
+    "spaet": true,
+    "t": 1798610916.6430712
+   },
+   {
+    "dauer": 480.7851507663727,
+    "ersteller_verkauft": true,
+    "kaeufer": 587,
+    "mint": "4jsoKVbHXgb2ywD9dnHUwwPXSGxTeSB81XmDSzx3pump",
+    "name": "22 Million In 3 Fucking Hours",
+    "sol": 90.84118730399975,
+    "spaet": false,
+    "symbol": "22M",
+    "t": 1798610998.994044
+   },
+   {
+    "dauer": 807.193606376648,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "CJftBtR5DnYFne7r4SignugAEvamrMDAqFSW87YGpump",
+    "name": "Retire Before 2027",
+    "sol": -0.4497425679999996,
+    "spaet": false,
+    "symbol": "RETIRE",
+    "t": 1798611084.289166
+   },
+   {
+    "dauer": 226.68321681022644,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "EiVGTwcuL1JC5nQ3xeqdhnjzvPgJnqQBf7hTRLtjpump",
+    "name": "EVILcoin",
+    "sol": 0.38159735200000156,
+    "spaet": false,
+    "symbol": "EVIL",
+    "t": 1798611131.5158603
+   },
+   {
+    "mint": "2c9P1qnDdtaQs14RVawFotDaJ5Rzv6KwpRdjKPRPpump",
+    "spaet": true,
+    "t": 1798611166.559507
    }
   ],
   "uebersicht": 1798609944.0308695
