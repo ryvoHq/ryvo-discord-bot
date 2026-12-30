@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10423,
+ "laeufe": 10424,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1276,49 +1276,6 @@
    1798662556.774361
   ],
   "stunde": [
-   {
-    "dauer": 34.363144874572754,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "EqvpDnJUoPSWoybVK3LcV2KJCUDjx1t8iypFVCPFpump",
-    "name": "MIST",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "MIST",
-    "t": 1798659261.9891622
-   },
-   {
-    "mint": "AXksVQ4XpoAK2WTmQWz4b95sM7iGYNz19HnvVjFMpump",
-    "spaet": true,
-    "t": 1798659277.0795195
-   },
-   {
-    "dauer": 43.86141276359558,
-    "ersteller_verkauft": true,
-    "kaeufer": 230,
-    "mint": "4kFjJc3v8whGETwUDBvakj8tKmrZbedMTTXL6mngpump",
-    "name": "SockCoin",
-    "sol": 75.11376314899991,
-    "spaet": false,
-    "symbol": "SOCK",
-    "t": 1798659355.7307055
-   },
-   {
-    "mint": "7H2BfQmW2w5ztWzedqqysgKF9jKGCg1GPE1V3HryV2Cj",
-    "spaet": true,
-    "t": 1798659508.4932225
-   },
-   {
-    "dauer": 28.60264563560486,
-    "ersteller_verkauft": false,
-    "kaeufer": 25,
-    "mint": "8brBgPwT48z4eyjHGpMhdDn6opCdCc1txigmv7spump",
-    "name": "SockCoin",
-    "sol": 84.65848946099996,
-    "spaet": false,
-    "symbol": "SOCK",
-    "t": 1798659516.6254046
-   },
    {
     "mint": "B72gdonxGFFZb9ckJVwcx44LmhAoRpkt679ubdFdpump",
     "spaet": true,
@@ -1561,6 +1518,17 @@
     "spaet": false,
     "symbol": "THEWHITEROOM",
     "t": 1798662835.7577481
+   },
+   {
+    "dauer": 498.48904299736023,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4uBGqm1JAcv3g9hbyGAErUAReuYyCqPXRgdT214spump",
+    "name": "The white room",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "THEWHITEROOM",
+    "t": 1798663020.7023268
    }
   ],
   "uebersicht": 1798660069.9047782
