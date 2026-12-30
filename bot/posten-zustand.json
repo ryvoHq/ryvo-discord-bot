@@ -1272,37 +1272,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10446,
+ "laeufe": 10447,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798665906.6886814,
    1798666207.4122174,
    1798667406.5798345
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5SdR6dT8sz4p1ov6q31ZnAHjaRcLwSu2PLegZXe5pump",
-    "name": "Pontifex Maximus",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "Max",
-    "t": 1798665774.2394905
-   },
-   {
-    "dauer": 732.8189132213593,
-    "ersteller_verkauft": false,
-    "kaeufer": 376,
-    "mint": "CH5yzqtw7snzHwPqsSEUy57o4HJNw41X442f4jaKpump",
-    "name": "The White Room Experiment",
-    "sol": 78.25410707200018,
-    "spaet": false,
-    "symbol": "ROOM",
-    "t": 1798665881.7226868
-   },
    {
     "dauer": 262.76753783226013,
     "ersteller_verkauft": true,
@@ -1576,6 +1553,38 @@
     "mint": "82LhPDbuk9qn3dnAaPTBwZnqZtCB2wwRHmB3rNX71EjH",
     "spaet": true,
     "t": 1798669124.9582505
+   },
+   {
+    "mint": "8sZTkLEUx2APXSMChNZREdKKmABPJ3bTr2aQum6oYqNj",
+    "spaet": true,
+    "t": 1798669328.0179548
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4mWvfyRxZsYtSH2RUzMCVCb456d5yfUYCzfnhtqviacs",
+    "name": "XMAS",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XMAS",
+    "t": 1798669390.5655136
+   },
+   {
+    "mint": "pacuiodP488zuq2nRCaunvZhnGGnPSaAUJTuxBCpump",
+    "spaet": true,
+    "t": 1798669412.0810523
+   },
+   {
+    "dauer": 475.05558013916016,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "FT3ut7T7ywnwFFHfbXuJsz9fBNA7jpEAwnvNtdu9pump",
+    "name": "Chief Nap Officer",
+    "sol": 0.9187778199999996,
+    "spaet": false,
+    "symbol": "NAPCEO",
+    "t": 1798669413.7881305
    }
   ],
   "uebersicht": 1798667406.5798345
