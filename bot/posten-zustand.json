@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10453,
+ "laeufe": 10454,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1280,28 +1280,6 @@
    1798670755.8240125
   ],
   "stunde": [
-   {
-    "dauer": 282.93776297569275,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Bqp3pucUxAMMDHjB1JA27xX6d1gRGU9H8DyL9vgwpump",
-    "name": "Pump Farm",
-    "sol": 0.05881879099999967,
-    "spaet": false,
-    "symbol": "Pump Farm",
-    "t": 1798667622.6758645
-   },
-   {
-    "dauer": 213.57888770103455,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "Cp6ZTj1MRAYNAbbfTxN9hvLTpHLgqzNSRyPvuQAJpump",
-    "name": "Doomed Yeti",
-    "sol": 0.2433300999999999,
-    "spaet": false,
-    "symbol": "DOOYET",
-    "t": 1798667680.766659
-   },
    {
     "mint": "4cjrmwr6dZ4DhkeRuLMMtbJvR6UVBSeUgN9ThxeZpump",
     "spaet": true,
@@ -1551,6 +1529,27 @@
     "spaet": false,
     "symbol": "GOO",
     "t": 1798670853.4063044
+   },
+   {
+    "mint": "99LoWoXZuuiUeX9YYR1KT62eebaRG1EEFTQedmjeicsU",
+    "spaet": true,
+    "t": 1798671165.2276936
+   },
+   {
+    "dauer": 24.766215085983276,
+    "ersteller_verkauft": false,
+    "kaeufer": 243,
+    "mint": "329ETgdkXPcNSPtjKrYsHSB6T6RLVFMtnkb1Uhgupump",
+    "name": "Danny",
+    "sol": 85.00535972999998,
+    "spaet": false,
+    "symbol": "Danny",
+    "t": 1798671175.918724
+   },
+   {
+    "mint": "51XNvpcnruRGVdJWat4vaedmbXEKo7Z7V5ficJGUpump",
+    "spaet": true,
+    "t": 1798671281.1264448
    }
   ],
   "uebersicht": 1798671055.8386765
