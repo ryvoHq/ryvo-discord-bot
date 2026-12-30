@@ -1257,26 +1257,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10242,
+ "laeufe": 10243,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798610891.9852057,
    1798611191.5621054,
-   1798612391.6233454
+   1798612391.6233454,
+   1798612992.0604935
   ],
   "stunde": [
-   {
-    "dauer": 1.5004236698150635,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "8H8kDNvzMnosKwNsbv1m7ce2AyZZucnWh4bJWfX2pump",
-    "name": "7M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "7M",
-    "t": 1798609364.4029775
-   },
    {
     "mint": "H9cqqSk6EWjtzNF5FGVQeDy94baG55138sdoMppxdifL",
     "spaet": true,
@@ -1421,6 +1411,17 @@
     "spaet": false,
     "symbol": "Leedsichthys",
     "t": 1798612286.97525
+   },
+   {
+    "dauer": 190.88722395896912,
+    "ersteller_verkauft": true,
+    "kaeufer": 502,
+    "mint": "5vwMtxsA5BuCVt3YCzrp2w2j5EbwEhQEUTJKwMKgpump",
+    "name": "Degen News Network",
+    "sol": 79.41067586899992,
+    "spaet": false,
+    "symbol": "DGNN",
+    "t": 1798612873.6021137
    }
   ],
   "uebersicht": 1798609944.0308695
