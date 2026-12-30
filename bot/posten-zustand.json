@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10405,
+ "laeufe": 10406,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1275,33 +1275,6 @@
    1798655159.2481177
   ],
   "stunde": [
-   {
-    "dauer": 0.0012328624725341797,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "9mwKVsx6KaEefydpVoK28q9mRJWY3VbNHZqPo4eZdoze",
-    "name": "Doze",
-    "sol": 85.005359066,
-    "spaet": false,
-    "symbol": "DOZE",
-    "t": 1798654378.8681912
-   },
-   {
-    "dauer": 319.14956545829773,
-    "ersteller_verkauft": true,
-    "kaeufer": 247,
-    "mint": "NFnFSTQGt6ya2sMpkmAndZVSF7uRtXdxccen2iPpump",
-    "name": "Quantum Goo",
-    "sol": 77.81046928400002,
-    "spaet": false,
-    "symbol": "GOO",
-    "t": 1798654465.0816605
-   },
-   {
-    "mint": "AbyrW8X4dvGL1Yd81QZRqb8dqJvY3eG5ojS1rh55JruL",
-    "spaet": true,
-    "t": 1798654582.608108
-   },
    {
     "dauer": 187.15429544448853,
     "ersteller_verkauft": false,
@@ -1564,6 +1537,43 @@
     "spaet": false,
     "symbol": "GIBBS",
     "t": 1798657537.2718196
+   },
+   {
+    "mint": "2FgSZbqMqyz6yWxeadKTcqgrjx2uMKrjhffPidbYpump",
+    "spaet": true,
+    "t": 1798657929.7582603
+   },
+   {
+    "mint": "FPmKgooWbMu2XUSrNPquzsxBTg7T8DeZ5ep5ucWRpump",
+    "spaet": true,
+    "t": 1798658004.5326834
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "B8e6gereA3j7dbwzdbGBavWtiXmT4Go5qxrEFjfXpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798658108.8309426
+   },
+   {
+    "dauer": 20.227146863937378,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7dB4fu5G6o64RCwG3ahDpWmnuQncotsCHDonfW9M3j8p",
+    "name": "zec",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "zec",
+    "t": 1798658160.8531997
+   },
+   {
+    "mint": "HrcRVebxVkZ33pDZBg5P8ejcUHRXc7yoY38DVkzR6vov",
+    "spaet": true,
+    "t": 1798658162.8255446
    }
   ],
   "uebersicht": 1798655759.8098865
