@@ -1257,29 +1257,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10335,
+ "laeufe": 10336,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798635293.132877
   ],
   "stunde": [
-   {
-    "dauer": 304.43838572502136,
-    "ersteller_verkauft": false,
-    "kaeufer": 373,
-    "mint": "uFJZak2xaesaWU7BnyfnuiaNBVpjifsnqhB2Z8jpump",
-    "name": "CorHealth",
-    "sol": 66.05739786799988,
-    "spaet": false,
-    "symbol": "CorHealth",
-    "t": 1798635010.0413215
-   },
-   {
-    "mint": "3gdBs5jom34ML4JaRcJrQ7BZd25aW3zvsBTtH5PmfDSo",
-    "spaet": true,
-    "t": 1798635014.266592
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1380,6 +1364,17 @@
     "spaet": false,
     "symbol": "Dawg",
     "t": 1798637846.0384276
+   },
+   {
+    "dauer": 223.7215178012848,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "3wKLXc5WvHrLBFdmW2r13j5TUSEGygmjM36h2fiKpump",
+    "name": "1M Before 2027",
+    "sol": 1.207931571000001,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798638633.7783957
    }
   ],
   "uebersicht": 1798636493.2516413
