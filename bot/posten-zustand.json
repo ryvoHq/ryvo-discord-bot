@@ -1248,29 +1248,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10194,
+ "laeufe": 10195,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798596330.6813092
   ],
   "stunde": [
-   {
-    "dauer": 484.174925327301,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "BkEZhKygy674emmurSuCmzRHDMzqkrCnR1RUy4QCE6gq",
-    "name": "Hippo",
-    "sol": -0.08753751699999998,
-    "spaet": false,
-    "symbol": "HIPPO",
-    "t": 1798595835.1623242
-   },
-   {
-    "mint": "6qVqJ69owCKmdUVz2w2wy1iaymdp1q8dbEjLSNmWH8au",
-    "spaet": true,
-    "t": 1798595856.081816
-   },
    {
     "dauer": 431.029146194458,
     "ersteller_verkauft": true,
@@ -1359,6 +1343,44 @@
     "mint": "4SMqNjq8Rg9WxMgeP8gVRCKYQdeybJG4eNuhMYNtpump",
     "spaet": true,
     "t": 1798599033.2728367
+   },
+   {
+    "dauer": 0.02949976921081543,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BwsPWgo1y7R5iGWobc1pdzd3tkW6bok1vdwK4jF8pump",
+    "name": "Pope Leo XIV Dog",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Max",
+    "t": 1798599331.3333604
+   },
+   {
+    "mint": "FoRiAppeL1u7F822Z87hSnRsiQrj2fAzbBE6L4PZpump",
+    "spaet": true,
+    "t": 1798599454.0943427
+   },
+   {
+    "dauer": 129.78441953659058,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "ETFjm7EhSzp451kePm1oFdJs64pP7iMUP14KSsF8pump",
+    "name": "CATECOIN",
+    "sol": 0.6423697899999999,
+    "spaet": false,
+    "symbol": "$CAT",
+    "t": 1798599487.2815373
+   },
+   {
+    "dauer": 330.98569655418396,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "6iEoA24gJtKdKN323DF3fZafVJSRccdikyx2k4srpump",
+    "name": "Da Real Dill",
+    "sol": 0.11745747699999896,
+    "spaet": false,
+    "symbol": "PICKLE",
+    "t": 1798599519.0412455
    }
   ],
   "uebersicht": 1798598982.8026993
