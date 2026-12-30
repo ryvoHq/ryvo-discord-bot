@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10285,
+ "laeufe": 10286,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,17 +1265,6 @@
    1798623074.1645415
   ],
   "stunde": [
-   {
-    "dauer": 958.1138656139374,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "3274hHjDLgztRZjq6GcsGCKZ1cyUrmjRgSoxY551pump",
-    "name": "Santa Mouse",
-    "sol": -1.0907146070000004,
-    "spaet": false,
-    "symbol": "$MOUSE",
-    "t": 1798621241.0177605
-   },
    {
     "mint": "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
     "spaet": true,
@@ -1360,9 +1349,30 @@
     "mint": "2n3HU3Cb35vQcCfrXi3iaTqFUGcR6tJyGJiBJkbWNo2U",
     "spaet": true,
     "t": 1798624302.460517
+   },
+   {
+    "mint": "AskxE2g3aXwpnbq4Q6HMUsX36TumbrdGu9WeMsevpump",
+    "spaet": true,
+    "t": 1798624636.1124048
+   },
+   {
+    "dauer": 121.35787343978882,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "9i7ZiFQYxNneitQmN45BYLXfJNieHXtwA2c6LqTUm7i1",
+    "name": "Anthropig",
+    "sol": 85.11240421299995,
+    "spaet": false,
+    "symbol": "Anthropig",
+    "t": 1798624751.0438309
+   },
+   {
+    "mint": "BDBF69xerFSnpnYqBmZcdsbpBXFv48JYfBB8BSrspump",
+    "spaet": true,
+    "t": 1798624868.5407069
    }
   ],
-  "uebersicht": 1798621229.6236844
+  "uebersicht": 1798624874.129889
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
