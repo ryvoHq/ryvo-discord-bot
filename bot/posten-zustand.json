@@ -1267,34 +1267,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10369,
+ "laeufe": 10370,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798647528.0436502
+   1798647528.0436502,
+   1798648128.7198198
   ],
   "stunde": [
-   {
-    "mint": "2mHtmmKc6ScNPL2osRhd7kz5A7YTfJ6vxT87KyfUpump",
-    "spaet": true,
-    "t": 1798644282.7710276
-   },
-   {
-    "dauer": 45.00704646110535,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "8yHwDSaJR8H2Y8ugoXQUWqBJ1nRucanVZfYvra5cpump",
-    "name": "The Unhinged Penguin",
-    "sol": 85.00535909799999,
-    "spaet": false,
-    "symbol": "48",
-    "t": 1798644370.7621553
-   },
-   {
-    "mint": "BYnDBhe7S6PwypBrwb5MMpfKy21GR1UAfvz21TcEpump",
-    "spaet": true,
-    "t": 1798644508.3814971
-   },
    {
     "dauer": 69.16272640228271,
     "ersteller_verkauft": false,
@@ -1455,6 +1435,17 @@
     "mint": "GVLgdNZD5s63FWv18Z2TEXCpWLuUXbmF1YmF2HHBpump",
     "spaet": true,
     "t": 1798647760.52742
+   },
+   {
+    "dauer": 294.1293716430664,
+    "ersteller_verkauft": true,
+    "kaeufer": 349,
+    "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
+    "name": "Mort",
+    "sol": 50.978134866999945,
+    "spaet": false,
+    "symbol": "Mort",
+    "t": 1798647959.6079733
    }
   ],
   "uebersicht": 1798644772.1463807
