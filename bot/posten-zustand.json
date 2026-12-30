@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10374,
+ "laeufe": 10375,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1276,22 +1276,6 @@
    1798648728.6193175
   ],
   "stunde": [
-   {
-    "dauer": 132.6806285381317,
-    "ersteller_verkauft": false,
-    "kaeufer": 272,
-    "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-    "name": "Neo Bank",
-    "sol": 71.84539661299999,
-    "spaet": false,
-    "symbol": "NEO",
-    "t": 1798645922.732179
-   },
-   {
-    "mint": "Fdh2qpPMjLgoXFzhni87unVfRiZj5mT1JHRYDb1Zpump",
-    "spaet": true,
-    "t": 1798645955.4681742
-   },
    {
     "mint": "Gv3QgP2CByLMvNRh2RNs1v176Zx8muTAp8pW5qKWpump",
     "spaet": true,
@@ -1469,6 +1453,11 @@
     "spaet": false,
     "symbol": "Baronpimtt",
     "t": 1798649204.5899894
+   },
+   {
+    "mint": "CW1ZtBytvagjwCcjcoogkHyfSmWtVhYsFkUvVhiapump",
+    "spaet": true,
+    "t": 1798649438.9141548
    }
   ],
   "uebersicht": 1798648428.5774057
