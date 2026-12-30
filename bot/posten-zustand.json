@@ -1257,12 +1257,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10257,
+ "laeufe": 10258,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798614837.164993,
-   1798615436.9555693
+   1798615436.9555693,
+   1798616984.4971552
   ],
   "stunde": [
    {
@@ -1378,6 +1379,22 @@
     "spaet": false,
     "symbol": "USEDGTR",
     "t": 1798616586.7924259
+   },
+   {
+    "dauer": 245.13602924346924,
+    "ersteller_verkauft": true,
+    "kaeufer": 400,
+    "mint": "FMHkARw5rswmBMGqCqxP47YkFU1K6ZFyP7meaHZMpump",
+    "name": "Liveslop",
+    "sol": 70.29381776199982,
+    "spaet": false,
+    "symbol": "Liveslop",
+    "t": 1798616755.912733
+   },
+   {
+    "mint": "4p5GLR4xjSx5PXgSFTfG2GXbFwH3Z23Wz3Hnzboa86q7",
+    "spaet": true,
+    "t": 1798616932.8437297
    }
   ],
   "uebersicht": 1798613938.2404954
