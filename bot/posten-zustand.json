@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10259,
+ "laeufe": 10260,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1411,9 +1411,35 @@
     "spaet": false,
     "symbol": "BOGD",
     "t": 1798617240.3512495
+   },
+   {
+    "mint": "HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
+    "spaet": true,
+    "t": 1798617330.7805884
+   },
+   {
+    "mint": "Ct662Re4jBjLUyc35Tb6Rj9hfe6k7yps3ejRpLZdpump",
+    "spaet": true,
+    "t": 1798617427.9004388
+   },
+   {
+    "mint": "8XpdzjgPoSvE2Hn9DHk1eVsWv76utEzh37WijHfapump",
+    "spaet": true,
+    "t": 1798617477.7687838
+   },
+   {
+    "dauer": 536.9579854011536,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "8ShgqtUBJKfhBx414QHX618GZ67qVPAkft8TgCdEpump",
+    "name": "Looksmax CATE",
+    "sol": 0.40041233100000023,
+    "spaet": false,
+    "symbol": "BPCATE",
+    "t": 1798617528.0004833
    }
   ],
-  "uebersicht": 1798613938.2404954
+  "uebersicht": 1798617584.2452316
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
