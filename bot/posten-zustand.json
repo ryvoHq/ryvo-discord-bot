@@ -1267,51 +1267,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10415,
+ "laeufe": 10416,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798660069.9047782
   ],
   "stunde": [
-   {
-    "dauer": 532.3995373249054,
-    "ersteller_verkauft": false,
-    "kaeufer": 207,
-    "mint": "2kpHm8AdDzFQyGviL5DqjiVCnquJoe4YjPAKHm7Hpump",
-    "name": "LunaCoin",
-    "sol": 62.45164365099984,
-    "spaet": false,
-    "symbol": "LUNA",
-    "t": 1798657094.994589
-   },
-   {
-    "mint": "BL53Fzij42dnBDYT8sGEtv8SdfQ9sRP9Y1jhMs1Epump",
-    "spaet": true,
-    "t": 1798657196.7499418
-   },
-   {
-    "dauer": 189.60918021202087,
-    "ersteller_verkauft": true,
-    "kaeufer": 137,
-    "mint": "CDfYwcZv6K289n9TmMRFs4nfdb9CrqmmVaRTx7Mnpump",
-    "name": "Punch",
-    "sol": 26.33665221500001,
-    "spaet": false,
-    "symbol": "PUNCH",
-    "t": 1798657226.4384902
-   },
-   {
-    "dauer": 165.91589164733887,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "HTZpKFnFLDgrZyhUsgiU9RHqfb8uLZ8wwQNZRtNspump",
-    "name": "Eye Blue",
-    "sol": -0.3042388850000005,
-    "spaet": false,
-    "symbol": "$EYB",
-    "t": 1798657270.488915
-   },
    {
     "mint": "6kB76iKMyvJq9zgUarevRVcWzLsE1ek6WQ37StfRpump",
     "spaet": true,
@@ -1548,6 +1510,17 @@
     "spaet": false,
     "symbol": "CHIP",
     "t": 1798660498.7157576
+   },
+   {
+    "dauer": 385.09059405326843,
+    "ersteller_verkauft": true,
+    "kaeufer": 147,
+    "mint": "GXjLKs7L9qjLPQDCWAfuQJih1BQDPTQss8hE2Ce6pump",
+    "name": "NVIDIANU",
+    "sol": 81.47833459099992,
+    "spaet": false,
+    "symbol": "NVIDINU",
+    "t": 1798660753.8392498
    }
   ],
   "uebersicht": 1798660069.9047782
