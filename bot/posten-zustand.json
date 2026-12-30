@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10402,
+ "laeufe": 10403,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1275,48 +1275,6 @@
    1798655159.2481177
   ],
   "stunde": [
-   {
-    "mint": "CDwzKHz1FjDiVrC22BiDuTsS5NMYTotnvdjvUGNWiDK3",
-    "spaet": true,
-    "t": 1798653505.6625056
-   },
-   {
-    "mint": "8Qx6SJVkjyf7nn9CMdXPD1vDXsnYhZsQ2XffPQesZWTP",
-    "spaet": true,
-    "t": 1798653517.9425666
-   },
-   {
-    "dauer": 303.6585862636566,
-    "ersteller_verkauft": true,
-    "kaeufer": 540,
-    "mint": "83jY4Nt3aB89upDSMhv8CP5mEVaLoc3Pft9T5fT8pump",
-    "name": "Dan O’Dowd",
-    "sol": 90.59171225399999,
-    "spaet": false,
-    "symbol": "DAN",
-    "t": 1798653611.9849598
-   },
-   {
-    "mint": "DNQPY2kWnbqse2Hxw2sZgK6e7SFm2bcM4aLngkD3sTrh",
-    "spaet": true,
-    "t": 1798653623.0107052
-   },
-   {
-    "mint": "3HQMdKzCzx9qyv5EvEcACt3Yov9ERzUY2RWeWcBapump",
-    "spaet": true,
-    "t": 1798653665.3996303
-   },
-   {
-    "dauer": 403.2456359863281,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "9tmSx7DmMoRbsmpoeTfhB3BJgLGgcNZtvZ5JNqUcpump",
-    "name": "AXCoin",
-    "sol": 0.15024134499999967,
-    "spaet": false,
-    "symbol": "AX",
-    "t": 1798653702.9561853
-   },
    {
     "mint": "GYgP3uEKCJswDa9KVc2rsiUdZmVo63RGtqZF3mkhpump",
     "spaet": true,
@@ -1615,6 +1573,44 @@
     "mint": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
     "spaet": true,
     "t": 1798656962.5933847
+   },
+   {
+    "dauer": 532.3995373249054,
+    "ersteller_verkauft": false,
+    "kaeufer": 207,
+    "mint": "2kpHm8AdDzFQyGviL5DqjiVCnquJoe4YjPAKHm7Hpump",
+    "name": "LunaCoin",
+    "sol": 62.45164365099984,
+    "spaet": false,
+    "symbol": "LUNA",
+    "t": 1798657094.994589
+   },
+   {
+    "mint": "BL53Fzij42dnBDYT8sGEtv8SdfQ9sRP9Y1jhMs1Epump",
+    "spaet": true,
+    "t": 1798657196.7499418
+   },
+   {
+    "dauer": 189.60918021202087,
+    "ersteller_verkauft": true,
+    "kaeufer": 137,
+    "mint": "CDfYwcZv6K289n9TmMRFs4nfdb9CrqmmVaRTx7Mnpump",
+    "name": "Punch",
+    "sol": 26.33665221500001,
+    "spaet": false,
+    "symbol": "PUNCH",
+    "t": 1798657226.4384902
+   },
+   {
+    "dauer": 165.91589164733887,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "HTZpKFnFLDgrZyhUsgiU9RHqfb8uLZ8wwQNZRtNspump",
+    "name": "Eye Blue",
+    "sol": -0.3042388850000005,
+    "spaet": false,
+    "symbol": "$EYB",
+    "t": 1798657270.488915
    }
   ],
   "uebersicht": 1798655759.8098865
@@ -1654,8 +1650,8 @@
    "zeit": 1798614236.0095015
   },
   "fvg:SOL": {
-   "t": 1798610400000,
-   "zeit": 1798614236.0095015
+   "t": 1798653600000,
+   "zeit": 1798657327.9772358
   },
   "fvg:xyz:GOLD": {
    "t": 1798650000000,
