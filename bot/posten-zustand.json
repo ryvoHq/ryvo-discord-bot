@@ -1257,29 +1257,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10292,
+ "laeufe": 10293,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798623074.1645415
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "mint": "7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump",
-    "spaet": true,
-    "t": 1798622898.4870005
-   },
-   {
-    "dauer": 418.36139464378357,
-    "ersteller_verkauft": true,
-    "kaeufer": 281,
-    "mint": "7EEFZdwwCQdJkeW6T9znQBHrk43avPvRaXeBkBx2pump",
-    "name": "Hinoki",
-    "sol": 83.90755719199994,
-    "spaet": false,
-    "symbol": "Hinoki",
-    "t": 1798622924.695591
-   },
    {
     "mint": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
     "spaet": true,
@@ -1378,6 +1360,17 @@
     "mint": "C9HrwpGby3EPcKqU6FbAhgso7emMF1dgdjBZQ9Ytpump",
     "spaet": true,
     "t": 1798626201.596607
+   },
+   {
+    "dauer": 962.2594425678253,
+    "ersteller_verkauft": false,
+    "kaeufer": 58,
+    "mint": "EEbEqdJxBVKAFfEAmUKAsVgXL5NTvSC2QBXjUAbhpump",
+    "name": "gut says",
+    "sol": 85.00535915899998,
+    "spaet": false,
+    "symbol": "gut",
+    "t": 1798626662.5896275
    }
   ],
   "uebersicht": 1798624874.129889
