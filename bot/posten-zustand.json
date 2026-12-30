@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10377,
+ "laeufe": 10378,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1441,6 +1441,17 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798649884.6369538
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798650231.0090206
    }
   ],
   "uebersicht": 1798648428.5774057
@@ -1488,12 +1499,12 @@
    "zeit": 1798614236.0095015
   },
   "fvg:xyz:SP500": {
-   "t": 1798560000000,
-   "zeit": 1798563838.5387266
+   "t": 1798646400000,
+   "zeit": 1798650284.5897286
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798610400000,
-   "zeit": 1798614236.0095015
+   "t": 1798646400000,
+   "zeit": 1798650284.5897286
   },
   "smt:BTC:ETH": {
    "t": 1798628400000,
