@@ -1248,31 +1248,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10203,
+ "laeufe": 10204,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "5r4VvtnAdQzn36AGz9yGt6wgQRLh6pHuWKM1Tngipump",
-    "spaet": true,
-    "t": 1798598148.5850942
-   },
-   {
-    "mint": "7Ht3iEvZk3CJ8YNMkj72M9nRe3NT7ddpxjbPQC42pump",
-    "spaet": true,
-    "t": 1798598175.2422543
-   },
-   {
-    "mint": "7z9wqVNdoSNDvvzsBLwvaeykELxGQxfYvnp6STnfpump",
-    "spaet": true,
-    "t": 1798598227.0347946
-   },
-   {
-    "mint": "E2woDtV7QMoz4hEN7CJ9eUJ7Mee63tofSqq1g1sb2RoP",
-    "spaet": true,
-    "t": 1798598292.8411527
-   },
    {
     "mint": "9CXkNLZuLMCtnuVRpAQ1apWiEYUAC8QSx3h7HGKopump",
     "spaet": true,
@@ -1526,6 +1506,17 @@
     "spaet": false,
     "symbol": "MAX",
     "t": 1798601641.7389724
+   },
+   {
+    "dauer": 0.027155637741088867,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump",
+    "name": "100M Before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1798602022.8841584
    }
   ],
   "uebersicht": 1798598982.8026993
