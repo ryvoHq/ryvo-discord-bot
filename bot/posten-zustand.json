@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10458,
+ "laeufe": 10459,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,16 +1282,6 @@
    1798672303.296188
   ],
   "stunde": [
-   {
-    "mint": "E3TWBcUb467SZP7HTUttDyhBakqrzbz1PA9Lyp1vRkdm",
-    "spaet": true,
-    "t": 1798669086.319276
-   },
-   {
-    "mint": "82LhPDbuk9qn3dnAaPTBwZnqZtCB2wwRHmB3rNX71EjH",
-    "spaet": true,
-    "t": 1798669124.9582505
-   },
    {
     "mint": "8sZTkLEUx2APXSMChNZREdKKmABPJ3bTr2aQum6oYqNj",
     "spaet": true,
@@ -1529,6 +1519,22 @@
     "spaet": false,
     "symbol": "SHIP",
     "t": 1798672549.7351954
+   },
+   {
+    "dauer": 1021.2617874145508,
+    "ersteller_verkauft": false,
+    "kaeufer": 221,
+    "mint": "4PZzHhLsLFJcskmVmqA3rED7Lfrft3kbaAQiVTRTpump",
+    "name": "NBA Finals 2027",
+    "sol": 84.76331420799995,
+    "spaet": false,
+    "symbol": "FINALS",
+    "t": 1798672649.3961275
+   },
+   {
+    "mint": "GpwDUGP3qEcuSR9h83w4KfXiKE97av4LemFLP6AFpump",
+    "spaet": true,
+    "t": 1798672810.2635717
    }
   ],
   "uebersicht": 1798671055.8386765
