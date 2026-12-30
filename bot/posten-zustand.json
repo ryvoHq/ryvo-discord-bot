@@ -1248,7 +1248,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10227,
+ "laeufe": 10228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1257,22 +1257,6 @@
    1798608444.0912843
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BeM4RgeUmozfb7owefopqTA58xbqDbriTxcqik6mpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798604922.223233
-   },
-   {
-    "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
-    "spaet": true,
-    "t": 1798604988.2110333
-   },
    {
     "dauer": 1080.4391996860504,
     "ersteller_verkauft": true,
@@ -1449,6 +1433,22 @@
     "spaet": false,
     "symbol": "Bar",
     "t": 1798608388.921945
+   },
+   {
+    "mint": "QELXueomDXyhxqS9xn7R7zAQhvzxta1t3yjenQFpump",
+    "spaet": true,
+    "t": 1798608486.3715587
+   },
+   {
+    "dauer": 499.02395033836365,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "FqiKxN63B63igz7e4pFHXaiFNUQWQez9i9rjx3xrpump",
+    "name": "Bar~",
+    "sol": 0.47440200999999943,
+    "spaet": false,
+    "symbol": "Bar",
+    "t": 1798608677.877325
    }
   ],
   "uebersicht": 1798606292.008172
