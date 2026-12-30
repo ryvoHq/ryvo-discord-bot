@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10314,
+ "laeufe": 10315,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,33 +1265,6 @@
    1798632238.901577
   ],
   "stunde": [
-   {
-    "dauer": 109.62972259521484,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "4SAujL9fdfm5CgAf1MGS6Spt5K9pyf8zKtsXZBobz3k2",
-    "name": "Crumbon",
-    "sol": 2.4792778039999974,
-    "spaet": false,
-    "symbol": "CRU59",
-    "t": 1798628979.8681998
-   },
-   {
-    "mint": "6vhc8Njf3zuq2xe6Jq2MXAZ4x5pvNZxnqHwpBEZapump",
-    "spaet": true,
-    "t": 1798629104.692305
-   },
-   {
-    "dauer": 100.95399880409241,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "3UxRUzasHMgBkgpe5oEssfSQtu112KFtpPGcCZ4kv1f4",
-    "name": "Fomofamily | Official Team",
-    "sol": 85.00535916099999,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1798629186.1443455
-   },
    {
     "dauer": 27.49436664581299,
     "ersteller_verkauft": true,
@@ -1546,9 +1519,30 @@
     "spaet": false,
     "symbol": "TENEO",
     "t": 1798632468.3632667
+   },
+   {
+    "dauer": 32.030420780181885,
+    "ersteller_verkauft": false,
+    "kaeufer": 8,
+    "mint": "3nhpFFAnSs6bwXJQhV9HWd2qVFibDMh3mWjpBbevCWQd",
+    "name": "Golden FoxV",
+    "sol": 0.07961231199999999,
+    "spaet": false,
+    "symbol": "FOXV",
+    "t": 1798632577.8219125
+   },
+   {
+    "mint": "CUvq7pEr8YUyvYKsqK92PkWZPdTkmjPy1jMKv6kvpump",
+    "spaet": true,
+    "t": 1798632794.79047
+   },
+   {
+    "mint": "Hj9GSf68jGzq3coAXUKCqVfGxMU9v6ZNzswXcvBcj3UZ",
+    "spaet": true,
+    "t": 1798632829.7403643
    }
   ],
-  "uebersicht": 1798629183.684153
+  "uebersicht": 1798632834.3972914
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
