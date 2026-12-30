@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10284,
+ "laeufe": 10285,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,17 +1265,6 @@
    1798623074.1645415
   ],
   "stunde": [
-   {
-    "dauer": 175.5141944885254,
-    "ersteller_verkauft": true,
-    "kaeufer": 373,
-    "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
-    "name": "Worthless Coin",
-    "sol": 86.59694612899979,
-    "spaet": false,
-    "symbol": "WORTHLESS",
-    "t": 1798620747.5548909
-   },
    {
     "dauer": 958.1138656139374,
     "ersteller_verkauft": true,
@@ -1356,6 +1345,21 @@
     "spaet": false,
     "symbol": "fomo",
     "t": 1798624212.6248758
+   },
+   {
+    "mint": "7bv4PDyoQaJFr4rK9mWjje9wqTHHxZRVZABSHqf5yKcY",
+    "spaet": true,
+    "t": 1798624295.7440898
+   },
+   {
+    "mint": "4hrNyuMTUQ2NrMH4octKgN2cCH4fLDWWxkwdH6g5iUmz",
+    "spaet": true,
+    "t": 1798624299.0562706
+   },
+   {
+    "mint": "2n3HU3Cb35vQcCfrXi3iaTqFUGcR6tJyGJiBJkbWNo2U",
+    "spaet": true,
+    "t": 1798624302.460517
    }
   ],
   "uebersicht": 1798621229.6236844
