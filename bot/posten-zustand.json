@@ -1267,27 +1267,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10425,
+ "laeufe": 10426,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798660069.9047782,
    1798661270.0236447,
    1798662556.774361,
    1798663456.8140194
   ],
   "stunde": [
-   {
-    "dauer": 215.06912326812744,
-    "ersteller_verkauft": true,
-    "kaeufer": 345,
-    "mint": "7CScXAQNh26TpYr92U9fKLwK9T2HsVWUuYGuhEhwpump",
-    "name": "bruv",
-    "sol": 33.063232806,
-    "spaet": false,
-    "symbol": "bruv",
-    "t": 1798660022.0164902
-   },
    {
     "mint": "2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump",
     "spaet": true,
@@ -1542,9 +1530,52 @@
     "spaet": false,
     "symbol": "MMM",
     "t": 1798663422.4509544
+   },
+   {
+    "dauer": 140.12088751792908,
+    "ersteller_verkauft": true,
+    "kaeufer": 85,
+    "mint": "V77t5YjMsyWABpFpeRuCn1onKvej2YgxFmPxEs7pump",
+    "name": "Pixel News Network",
+    "sol": 84.966575305,
+    "spaet": false,
+    "symbol": "PNN",
+    "t": 1798663472.903478
+   },
+   {
+    "mint": "7HSWckdVNB9FzuPvqjU5B35QP4SjkKZnVU9B2hVapump",
+    "spaet": true,
+    "t": 1798663473.209673
+   },
+   {
+    "dauer": 94.02480697631836,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "Dk9rBZBkTivNZk59vwLXxAwykLRheWexdGr4p1kCenry",
+    "name": "YARDLE TEACUP 54",
+    "sol": -0.06971357100000009,
+    "spaet": false,
+    "symbol": "YRDLTCP",
+    "t": 1798663603.1266499
+   },
+   {
+    "dauer": 1094.0267343521118,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2YEJ51znpSD5M4dfcKnANvWYgEWQexxBCGTv8Aqzpump",
+    "name": "The white room",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "THEWHITEROOM",
+    "t": 1798663616.5730758
+   },
+   {
+    "mint": "GWpLXKfUEjT9xZb9qKtcSwfvopvZVB66iGeVspHMpump",
+    "spaet": true,
+    "t": 1798663738.7248755
    }
   ],
-  "uebersicht": 1798660069.9047782
+  "uebersicht": 1798663756.7254577
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
