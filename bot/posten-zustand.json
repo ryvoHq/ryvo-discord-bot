@@ -1248,27 +1248,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10230,
+ "laeufe": 10231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798605991.9461753,
-   1798605991.9461753,
    1798608444.0912843,
    1798609043.9477034
   ],
   "stunde": [
-   {
-    "dauer": 77.22060537338257,
-    "ersteller_verkauft": false,
-    "kaeufer": 306,
-    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-    "name": "AI News Network",
-    "sol": 84.81935121300013,
-    "spaet": false,
-    "symbol": "AINN",
-    "t": 1798605951.2579844
-   },
    {
     "dauer": 156.93028140068054,
     "ersteller_verkauft": false,
@@ -1423,6 +1410,27 @@
     "spaet": false,
     "symbol": "SPARK",
     "t": 1798609020.1329215
+   },
+   {
+    "dauer": 1.5004236698150635,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "8H8kDNvzMnosKwNsbv1m7ce2AyZZucnWh4bJWfX2pump",
+    "name": "7M Before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "7M",
+    "t": 1798609364.4029775
+   },
+   {
+    "mint": "H9cqqSk6EWjtzNF5FGVQeDy94baG55138sdoMppxdifL",
+    "spaet": true,
+    "t": 1798609505.4862244
+   },
+   {
+    "mint": "JBtjJqSg7ZzLYGbtJCvNK4GGbaU9gw596tDZFgUgnkYn",
+    "spaet": true,
+    "t": 1798609555.0169442
    }
   ],
   "uebersicht": 1798606292.008172
