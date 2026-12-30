@@ -1248,7 +1248,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10220,
+ "laeufe": 10221,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1257,22 +1257,6 @@
    1798605991.9461753
   ],
   "stunde": [
-   {
-    "mint": "H2VBMwgKJzgc5hzRcoCy28KiAQ27gKzy3BeyUqN9pump",
-    "spaet": true,
-    "t": 1798603001.587413
-   },
-   {
-    "dauer": 295.01449251174927,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "GdZpSzMr9BYFGS8hiKr5WmfaoKJxqHf8vFjtDFjtpump",
-    "name": "ape",
-    "sol": 0.16408753199999984,
-    "spaet": false,
-    "symbol": "ape",
-    "t": 1798603003.9961061
-   },
    {
     "dauer": 222.2561719417572,
     "ersteller_verkauft": true,
@@ -1489,8 +1473,8 @@
    "zeit": 1798542217.0106342
   },
   "smt:BTC:ETH": {
-   "t": 1798549200000,
-   "zeit": 1798552899.7604504
+   "t": 1798603200000,
+   "zeit": 1798606890.9126503
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798563600000,
@@ -1501,5 +1485,5 @@
  "swing_tag": "2026-12-29",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-29"
+ "thread_tag": "2026-12-30"
 }
