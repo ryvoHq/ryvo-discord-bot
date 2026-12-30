@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10442,
+ "laeufe": 10443,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1281,17 +1281,6 @@
    1798667406.5798345
   ],
   "stunde": [
-   {
-    "dauer": 501.89082312583923,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7jdxWi3LLdtZwyb1tU56smRAcQBTVxpWk2qaW3p3pump",
-    "name": "Quantum Goo",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QUANTUMGOO",
-    "t": 1798664578.169924
-   },
    {
     "dauer": 2395.239754676819,
     "ersteller_verkauft": false,
@@ -1509,6 +1498,64 @@
     "spaet": false,
     "symbol": "DOOYET",
     "t": 1798667680.766659
+   },
+   {
+    "mint": "4cjrmwr6dZ4DhkeRuLMMtbJvR6UVBSeUgN9ThxeZpump",
+    "spaet": true,
+    "t": 1798668071.7704387
+   },
+   {
+    "mint": "7CMmqMLwb4yEGauw8ck8qsBobG71MqXLrEhhdfKDawhk",
+    "spaet": true,
+    "t": 1798668174.6721776
+   },
+   {
+    "mint": "YN8uYddoFZutA3qr5EwqiaSucthKwgYkJYaviLYpump",
+    "spaet": true,
+    "t": 1798668187.509176
+   },
+   {
+    "mint": "5fQSS3pQK1EbC6bwaa5TS7b8FmPzFxWKz9drg621Zsez",
+    "spaet": true,
+    "t": 1798668192.859713
+   },
+   {
+    "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump",
+    "spaet": true,
+    "t": 1798668215.9020452
+   },
+   {
+    "dauer": 0.0026607513427734375,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "2Esbng9BEZBn9EEA7rAAdCSj8cddxqiaY5yAvN8uXPKT",
+    "name": "Packet",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPKT",
+    "t": 1798668234.5207613
+   },
+   {
+    "dauer": 178.10292863845825,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "2nxVwmMFkxSZenSkPwQzM8dDdekAXZwcKSjvLJw6pump",
+    "name": "BOSS",
+    "sol": 1.1768458969999995,
+    "spaet": false,
+    "symbol": "BOSS",
+    "t": 1798668247.2242475
+   },
+   {
+    "dauer": 97.96000599861145,
+    "ersteller_verkauft": true,
+    "kaeufer": 414,
+    "mint": "EjDqLSg8sqKdvmhQfU3e4py7NYmWgFZaTyrEksKn25jh",
+    "name": "Trump Accounts",
+    "sol": 65.96330966799975,
+    "spaet": false,
+    "symbol": "TA",
+    "t": 1798668254.2375576
    }
   ],
   "uebersicht": 1798667406.5798345
