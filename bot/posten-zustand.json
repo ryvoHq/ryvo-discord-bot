@@ -1267,13 +1267,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10383,
+ "laeufe": 10384,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798648728.6193175,
    1798650885.728255,
-   1798651485.8371027
+   1798651485.8371027,
+   1798652085.5360198
   ],
   "stunde": [
    {
@@ -1510,9 +1511,36 @@
     "mint": "HTKbHAt5fMq2cAkAjebtB5EecGF2xeCTMWT4bpbpump",
     "spaet": true,
     "t": 1798651666.7730136
+   },
+   {
+    "mint": "5zJ2YBRxj83r8URfR6yeAvcycPBFJF9NSRE3LPLgfwYo",
+    "spaet": true,
+    "t": 1798651846.957314
+   },
+   {
+    "dauer": 233.18334412574768,
+    "ersteller_verkauft": true,
+    "kaeufer": 291,
+    "mint": "2KQujGGTqRJpQtUSBoszFp9fTuhgLpWdgCtRUA4Ypump",
+    "name": "Golden Idiot 2026",
+    "sol": 78.02539400699995,
+    "spaet": false,
+    "symbol": "TRUMP",
+    "t": 1798651962.5362773
+   },
+   {
+    "dauer": 259.4512269496918,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "G3AxyWz2xoseW86UM7sUUwtyg3F6HwJ7RUP32hRPpump",
+    "name": "Serengueti",
+    "sol": 85.00535910599997,
+    "spaet": false,
+    "symbol": "Serengueti",
+    "t": 1798652052.9134297
    }
   ],
-  "uebersicht": 1798648428.5774057
+  "uebersicht": 1798652085.5360198
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
