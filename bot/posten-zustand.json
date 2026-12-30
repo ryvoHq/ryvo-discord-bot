@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10324,
+ "laeufe": 10325,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1266,22 +1266,6 @@
    1798635293.132877
   ],
   "stunde": [
-   {
-    "mint": "4QFQPf9nJRmYFWMsgyuqW4TFGqT6tYEY7Yx6JQRADRgT",
-    "spaet": true,
-    "t": 1798631866.9664567
-   },
-   {
-    "dauer": 30.32643485069275,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "B4K2cAwV7rYz7ZkthsrPcZaimGBMCmB7QR61eV7FPA44",
-    "name": "Based Zipper",
-    "sol": 1.390385722,
-    "spaet": false,
-    "symbol": "BASEDZIP",
-    "t": 1798631981.7184827
-   },
    {
     "dauer": 683.0408344268799,
     "ersteller_verkauft": false,
@@ -1489,6 +1473,27 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798635268.0969393
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BmRDmEjXPdjkSSsT1tXPksTk2k6WbgQnqkNx9cWfpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798635352.748111
+   },
+   {
+    "mint": "36h8e6Cz8EGTbggkafVmin8RbbA9kmF8vcz9pGC4EWLm",
+    "spaet": true,
+    "t": 1798635484.0842936
+   },
+   {
+    "mint": "DiA6WwQCbKxokubpB8aa4tFsp9ysMGcsjrWouAgKpump",
+    "spaet": true,
+    "t": 1798635484.557377
    }
   ],
   "uebersicht": 1798632834.3972914
