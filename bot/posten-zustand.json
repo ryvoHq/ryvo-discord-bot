@@ -1267,42 +1267,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10385,
+ "laeufe": 10386,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798650885.728255,
    1798651485.8371027,
-   1798652085.5360198
+   1798652085.5360198,
+   1798652685.9850953
   ],
   "stunde": [
-   {
-    "dauer": 167.18836188316345,
-    "ersteller_verkauft": false,
-    "kaeufer": 9,
-    "mint": "3LbzH8m945EFxSYSZd2BZjcL2Cd56xKgikyKD2Uwpump",
-    "name": "Year of the Goat",
-    "sol": -0.9559151629999993,
-    "spaet": false,
-    "symbol": "山羊",
-    "t": 1798648826.0051386
-   },
-   {
-    "mint": "7xbEjhSgKS1gv1CAhYFBsQ91Q7cpqTnj43gB8CmHpump",
-    "spaet": true,
-    "t": 1798648875.1048021
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CR6yCpiMQkJMWRvNz6bw3DVnUcCNYGnu8rZhNTTEpump",
-    "name": "P27",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798649049.4286911
-   },
    {
     "dauer": 98.87068605422974,
     "ersteller_verkauft": true,
@@ -1520,6 +1494,27 @@
     "spaet": false,
     "symbol": "NEWYEAR",
     "t": 1798652364.470518
+   },
+   {
+    "mint": "3sBhvqxsK48EchRBe7DJqcTvYm3Wn96a1MTQQ5otSEbE",
+    "spaet": true,
+    "t": 1798652387.815374
+   },
+   {
+    "mint": "3oNEifVcxjBfUVZcCWqVFC5Kb5See9YX2RoLbPFpF5dV",
+    "spaet": true,
+    "t": 1798652431.4561417
+   },
+   {
+    "dauer": 199.4553062915802,
+    "ersteller_verkauft": true,
+    "kaeufer": 400,
+    "mint": "Cmajd1n544g9DyNM2zue1Ucw9yxbcKYBa3GLPQtfpump",
+    "name": "Kabbalah",
+    "sol": 81.06908929599993,
+    "spaet": false,
+    "symbol": "Kabbalah",
+    "t": 1798652569.3118343
    }
   ],
   "uebersicht": 1798652085.5360198
