@@ -1248,11 +1248,38 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10178,
+ "laeufe": 10179,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
-  "stunde": [],
+  "stunde": [
+   {
+    "mint": "G3Y5bAAwVAbwsQoQF2RqcNcTJr15ERsfmUwJVvP6pump",
+    "spaet": true,
+    "t": 1798594238.3226042
+   },
+   {
+    "dauer": 3.4856247901916504,
+    "ersteller_verkauft": false,
+    "kaeufer": 31,
+    "mint": "DLWJFFKAAZ9a6AeVz4UHKaGgLEPVpv8yJD5Lwt63pump",
+    "name": "Risk The White Bull",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RISKBETS",
+    "t": 1798594292.0870855
+   },
+   {
+    "mint": "8nibsiVFjr83MwCXe26xvwg1mZNCfh3P5Vq2MSytpump",
+    "spaet": true,
+    "t": 1798594403.4722009
+   },
+   {
+    "mint": "ExkLgkAb9VpoVUecoGpu2a7cfauAsR2PS3L8Xt5Upump",
+    "spaet": true,
+    "t": 1798594520.523749
+   }
+  ],
   "uebersicht": 1798588380.0340436
  },
  "momentum_sperre": {
