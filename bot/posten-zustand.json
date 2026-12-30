@@ -1267,16 +1267,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10411,
+ "laeufe": 10412,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "GBAsyR7FVPPvWB4SD9jtw3WGDss2VvTLFLPV9Arzpump",
-    "spaet": true,
-    "t": 1798655933.6896713
-   },
    {
     "mint": "HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump",
     "spaet": true,
@@ -1518,6 +1513,43 @@
     "spaet": false,
     "symbol": "SOCK",
     "t": 1798659355.7307055
+   },
+   {
+    "mint": "7H2BfQmW2w5ztWzedqqysgKF9jKGCg1GPE1V3HryV2Cj",
+    "spaet": true,
+    "t": 1798659508.4932225
+   },
+   {
+    "dauer": 28.60264563560486,
+    "ersteller_verkauft": false,
+    "kaeufer": 25,
+    "mint": "8brBgPwT48z4eyjHGpMhdDn6opCdCc1txigmv7spump",
+    "name": "SockCoin",
+    "sol": 84.65848946099996,
+    "spaet": false,
+    "symbol": "SOCK",
+    "t": 1798659516.6254046
+   },
+   {
+    "mint": "B72gdonxGFFZb9ckJVwcx44LmhAoRpkt679ubdFdpump",
+    "spaet": true,
+    "t": 1798659563.0314302
+   },
+   {
+    "mint": "DKsE81NAwafEh4xFdkpmFiopYDGe6nf6SMcPDGx2oK3B",
+    "spaet": true,
+    "t": 1798659649.270762
+   },
+   {
+    "dauer": 197.01299452781677,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "29PEXDymaGQapW3NrN8To6PnP7SKb5Mnbq4SRm9Apump",
+    "name": "pp",
+    "sol": -2.3998241259999986,
+    "spaet": false,
+    "symbol": "pp",
+    "t": 1798659693.5449233
    }
   ],
   "uebersicht": 1798655759.8098865
