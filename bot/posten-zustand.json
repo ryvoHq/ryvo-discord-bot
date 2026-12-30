@@ -1248,22 +1248,11 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10198,
+ "laeufe": 10199,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 695.5603272914886,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "GLSU1RdCbDT1DGcGCy9EZdheXeugfftvjibYHqoppump",
-    "name": "ENTITY",
-    "sol": 0.187810428,
-    "spaet": false,
-    "symbol": "ENTITY",
-    "t": 1798596904.1928854
-   },
    {
     "dauer": 199.77612495422363,
     "ersteller_verkauft": true,
@@ -1445,6 +1434,17 @@
     "spaet": false,
     "symbol": "FROM1$",
     "t": 1798600215.196154
+   },
+   {
+    "dauer": 799.7047119140625,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "EN6hYWm7Nzeks4mG4yKNL92LfAsybGU6JoPXwqGTpump",
+    "name": "MAX",
+    "sol": -0.2099116029999998,
+    "spaet": false,
+    "symbol": "MAX",
+    "t": 1798600592.6723454
    }
   ],
   "uebersicht": 1798598982.8026993
