@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10282,
+ "laeufe": 10283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,16 +1265,6 @@
    1798623074.1645415
   ],
   "stunde": [
-   {
-    "mint": "4JSB5jhw3BpRSUqSEZqTW1DiNA6bQvwxbAeyEEaDpump",
-    "spaet": true,
-    "t": 1798620198.3842866
-   },
-   {
-    "mint": "C7p6c1G3pyCSDZY1jqAYBCMNaJ2je8eEBydKU3YZwqRt",
-    "spaet": true,
-    "t": 1798620275.1177015
-   },
    {
     "dauer": 175.5141944885254,
     "ersteller_verkauft": true,
@@ -1333,6 +1323,17 @@
     "mint": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
     "spaet": true,
     "t": 1798623215.7115204
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yhZ4ZJLFrAB8ktQAuHJwSsJs4iTXzqVH3jBsqEnpump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1798623826.975962
    }
   ],
   "uebersicht": 1798621229.6236844
