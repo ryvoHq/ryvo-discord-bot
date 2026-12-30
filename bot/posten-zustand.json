@@ -1267,27 +1267,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10357,
+ "laeufe": 10358,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798641112.8403623,
-   1798641112.8403623,
    1798641712.6719003,
    1798641712.6719003
   ],
   "stunde": [
-   {
-    "dauer": 236.91194033622742,
-    "ersteller_verkauft": true,
-    "kaeufer": 665,
-    "mint": "2ygXYv9rj4wJyABrEnPLU1JpfGZq3ez3ssHt3TLkpump",
-    "name": "Elon Trump Fart",
-    "sol": 85.1958157229997,
-    "spaet": false,
-    "symbol": "ETF",
-    "t": 1798640917.043612
-   },
    {
     "dauer": 828.0319736003876,
     "ersteller_verkauft": false,
@@ -1524,9 +1511,14 @@
     "spaet": false,
     "symbol": "48",
     "t": 1798644370.7621553
+   },
+   {
+    "mint": "BYnDBhe7S6PwypBrwb5MMpfKy21GR1UAfvz21TcEpump",
+    "spaet": true,
+    "t": 1798644508.3814971
    }
   ],
-  "uebersicht": 1798640162.949969
+  "uebersicht": 1798644772.1463807
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
