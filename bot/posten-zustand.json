@@ -1267,36 +1267,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10424,
+ "laeufe": 10425,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798660069.9047782,
    1798661270.0236447,
-   1798662556.774361
+   1798662556.774361,
+   1798663456.8140194
   ],
   "stunde": [
-   {
-    "mint": "B72gdonxGFFZb9ckJVwcx44LmhAoRpkt679ubdFdpump",
-    "spaet": true,
-    "t": 1798659563.0314302
-   },
-   {
-    "mint": "DKsE81NAwafEh4xFdkpmFiopYDGe6nf6SMcPDGx2oK3B",
-    "spaet": true,
-    "t": 1798659649.270762
-   },
-   {
-    "dauer": 197.01299452781677,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "29PEXDymaGQapW3NrN8To6PnP7SKb5Mnbq4SRm9Apump",
-    "name": "pp",
-    "sol": -2.3998241259999986,
-    "spaet": false,
-    "symbol": "pp",
-    "t": 1798659693.5449233
-   },
    {
     "dauer": 215.06912326812744,
     "ersteller_verkauft": true,
@@ -1529,6 +1509,39 @@
     "spaet": false,
     "symbol": "THEWHITEROOM",
     "t": 1798663020.7023268
+   },
+   {
+    "dauer": 682.9253380298615,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CA9qXKeZcEsKPFUUAFg2GyksiP116U9GHMCFgGq2pump",
+    "name": "The white room",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "THEWHITEROOM",
+    "t": 1798663197.7555804
+   },
+   {
+    "dauer": 219.21269297599792,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "3iiStqkYSDDyqer4TQNTAeQTXF2ddpmDAfCbL9Qqpump",
+    "name": "dog wif cap",
+    "sol": 5.085485168000009,
+    "spaet": false,
+    "symbol": "cap",
+    "t": 1798663272.7149987
+   },
+   {
+    "dauer": 680.2139070034027,
+    "ersteller_verkauft": true,
+    "kaeufer": 741,
+    "mint": "6JWvPD3rbMn4eQBLePors7txtskdP3dpRUN3G1U3pump",
+    "name": "Market Making Minds",
+    "sol": 50.28762834799964,
+    "spaet": false,
+    "symbol": "MMM",
+    "t": 1798663422.4509544
    }
   ],
   "uebersicht": 1798660069.9047782
