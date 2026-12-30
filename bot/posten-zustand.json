@@ -1272,7 +1272,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10460,
+ "laeufe": 10461,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,16 +1282,6 @@
    1798672303.296188
   ],
   "stunde": [
-   {
-    "mint": "4jWBwWG6T4K99RbMtACWsXvmGVqsvSJmfDVBbF2Mpump",
-    "spaet": true,
-    "t": 1798669696.5396357
-   },
-   {
-    "mint": "E2TwtRk3U8HHZmFNxKwkz8SUzZXHUFngWcWoRkT2pump",
-    "spaet": true,
-    "t": 1798669795.8748255
-   },
    {
     "mint": "4LmUzEYqi34TmiqKjxLjqi1AocKp3rRGu7GaTnJApump",
     "spaet": true,
@@ -1497,6 +1487,50 @@
     "mint": "JBWbK21cZgChc11XH22EarBnQCizFSyPoCXZJ3M1pump",
     "spaet": true,
     "t": 1798672939.0916293
+   },
+   {
+    "dauer": 132.68676853179932,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "F33gHfKL2vvWPF6C11zZQPkySt5iduPBw4qn5qJ6n4z9",
+    "name": "Fluffy Shark",
+    "sol": 16.699799074000005,
+    "spaet": false,
+    "symbol": "FLUFFYSH",
+    "t": 1798673393.9504602
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "D57W9QYfU9vfKTh1L2pGp27quuiW8jm8Ekmu8Ek9pump",
+    "name": "Mrs. Market",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "MM",
+    "t": 1798673394.784529
+   },
+   {
+    "dauer": 132.98544549942017,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "HCE8y17dPhFtotZv1uufW46wZLXXNgRXAjYZm4boeCeD",
+    "name": "Pixel Thrum",
+    "sol": 0.3099702199999994,
+    "spaet": false,
+    "symbol": "THRUM",
+    "t": 1798673455.1485777
+   },
+   {
+    "dauer": 1397.9803805351257,
+    "ersteller_verkauft": true,
+    "kaeufer": 97,
+    "mint": "9C4k38fH285k2xQEUhWZY23rZtvNSWKQrmkfAV78nGhr",
+    "name": "looksmax.org",
+    "sol": 85.00535941499997,
+    "spaet": false,
+    "symbol": "LOOKSMAX",
+    "t": 1798673466.6375504
    }
   ],
   "uebersicht": 1798671055.8386765
