@@ -1267,20 +1267,16 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10426,
+ "laeufe": 10427,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798661270.0236447,
    1798662556.774361,
-   1798663456.8140194
+   1798663456.8140194,
+   1798664057.3089633
   ],
   "stunde": [
-   {
-    "mint": "2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump",
-    "spaet": true,
-    "t": 1798660307.0410712
-   },
    {
     "dauer": 163.48711347579956,
     "ersteller_verkauft": true,
@@ -1573,6 +1569,28 @@
     "mint": "GWpLXKfUEjT9xZb9qKtcSwfvopvZVB66iGeVspHMpump",
     "spaet": true,
     "t": 1798663738.7248755
+   },
+   {
+    "dauer": 1275.8259868621826,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8ztqqoejERKz7pSieu44QCQr5ErVXx6NB1nfXbq2pump",
+    "name": "The white room",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "THEWHITEROOM",
+    "t": 1798663797.3181386
+   },
+   {
+    "dauer": 317.3920135498047,
+    "ersteller_verkauft": false,
+    "kaeufer": 292,
+    "mint": "DUU9id33tAsH3WefSCioeZKXAKiw9eeqZwd2Jhoapump",
+    "name": "Xerox Holdings Corp",
+    "sol": 70.35787558799993,
+    "spaet": false,
+    "symbol": "XRX",
+    "t": 1798664050.5904164
    }
   ],
   "uebersicht": 1798663756.7254577
