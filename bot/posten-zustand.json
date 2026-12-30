@@ -1267,18 +1267,13 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10414,
+ "laeufe": 10415,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798660069.9047782
   ],
   "stunde": [
-   {
-    "mint": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
-    "spaet": true,
-    "t": 1798656962.5933847
-   },
    {
     "dauer": 532.3995373249054,
     "ersteller_verkauft": false,
@@ -1542,6 +1537,17 @@
     "mint": "2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump",
     "spaet": true,
     "t": 1798660307.0410712
+   },
+   {
+    "dauer": 163.48711347579956,
+    "ersteller_verkauft": true,
+    "kaeufer": 464,
+    "mint": "5yuRPa5KxJLPQWyW2PkoeFK2Qa7tJC1ZXc8xEhCGpump",
+    "name": "The Chip Heist",
+    "sol": 83.81171948599993,
+    "spaet": false,
+    "symbol": "CHIP",
+    "t": 1798660498.7157576
    }
   ],
   "uebersicht": 1798660069.9047782
