@@ -1272,25 +1272,15 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10450,
+ "laeufe": 10451,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798667406.5798345,
-   1798670455.935871
+   1798670455.935871,
+   1798670755.8240125
   ],
   "stunde": [
-   {
-    "dauer": 316.27241611480713,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "Gug9hFh8UqKsags3DzNXFGmtLe1e4SBbBA3YsnzNpump",
-    "name": "🔥",
-    "sol": 84.88065611099998,
-    "spaet": false,
-    "symbol": "🔥",
-    "t": 1798667125.2233858
-   },
    {
     "dauer": 222.70390462875366,
     "ersteller_verkauft": true,
@@ -1573,6 +1563,39 @@
     "spaet": false,
     "symbol": "WIPES",
     "t": 1798670200.221079
+   },
+   {
+    "dauer": 307.71809458732605,
+    "ersteller_verkauft": true,
+    "kaeufer": 664,
+    "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump",
+    "name": "Pumpfun news",
+    "sol": 65.1466480179996,
+    "spaet": false,
+    "symbol": "PFN",
+    "t": 1798670482.9166183
+   },
+   {
+    "dauer": 479.786283493042,
+    "ersteller_verkauft": true,
+    "kaeufer": 156,
+    "mint": "HqFd7VT3reivCS3eSpmaLQoL37ghwAUW6UFJvr4Npump",
+    "name": "Jack Sparrow",
+    "sol": 79.815884257,
+    "spaet": false,
+    "symbol": "SPARROW",
+    "t": 1798670514.6154494
+   },
+   {
+    "dauer": 1405.046320438385,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "CGM7gfrVzhm8njYR6Cx41cQXyApQaSvYcmk97QfZpump",
+    "name": "AURACOIN",
+    "sol": -0.12472441800000016,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1798670665.09004
    }
   ],
   "uebersicht": 1798667406.5798345
