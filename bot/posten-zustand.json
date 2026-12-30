@@ -1257,7 +1257,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10310,
+ "laeufe": 10311,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1265,28 +1265,6 @@
    1798630083.8941057
   ],
   "stunde": [
-   {
-    "dauer": 209.20683765411377,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "8f3Rm475LT4PfTjn6qLvWMZrYKkBQi1ePr3SMnPVpump",
-    "name": "JUMP COIN",
-    "sol": 0.27280801699999935,
-    "spaet": false,
-    "symbol": "JUMP",
-    "t": 1798627736.285751
-   },
-   {
-    "dauer": 311.2540271282196,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "5CLevPkZuDjo66ew8Fs8m3Sm6nXtxnrtL35P21MTpump",
-    "name": "chair",
-    "sol": 1.0631851269999988,
-    "spaet": false,
-    "symbol": "ch",
-    "t": 1798627778.4440114
-   },
    {
     "dauer": 608.3299911022186,
     "ersteller_verkauft": true,
@@ -1460,6 +1438,27 @@
     "spaet": false,
     "symbol": "SVSNTL",
     "t": 1798631135.0419388
+   },
+   {
+    "mint": "4GTiJCi9BwHeWboSTqEgbQ4o8M1kvTfkURPLgbaepump",
+    "spaet": true,
+    "t": 1798631390.9657493
+   },
+   {
+    "mint": "HZF1cTHXfLR9MKbDF43uWpHsbNM3gucFWtZhGLarpump",
+    "spaet": true,
+    "t": 1798631489.5656528
+   },
+   {
+    "dauer": 148.42211198806763,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "9b3dEFfBrpFw24CNa57o6VLkgyKB7KF4gLmBYmPcpump",
+    "name": "Meme Will Win",
+    "sol": 84.96394658400001,
+    "spaet": false,
+    "symbol": "Meme Win",
+    "t": 1798631611.6899116
    }
   ],
   "uebersicht": 1798629183.684153
