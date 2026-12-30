@@ -1248,10 +1248,12 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10184,
+ "laeufe": 10185,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798596330.6813092
+  ],
   "stunde": [
    {
     "mint": "G3Y5bAAwVAbwsQoQF2RqcNcTJr15ERsfmUwJVvP6pump",
@@ -1375,6 +1377,17 @@
     "mint": "6qVqJ69owCKmdUVz2w2wy1iaymdp1q8dbEjLSNmWH8au",
     "spaet": true,
     "t": 1798595856.081816
+   },
+   {
+    "dauer": 431.029146194458,
+    "ersteller_verkauft": true,
+    "kaeufer": 416,
+    "mint": "JSBXcWWtt2y4hJeMfgyyqXaeLPeycpYKSeL4bzTpump",
+    "name": "My Little Pony",
+    "sol": 55.628195683999984,
+    "spaet": false,
+    "symbol": "GUAPO",
+    "t": 1798596237.1261373
    }
   ],
   "uebersicht": 1798595131.037391
