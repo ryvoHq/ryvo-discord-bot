@@ -1248,7 +1248,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10216,
+ "laeufe": 10217,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1256,17 +1256,6 @@
    1798603835.4002123
   ],
   "stunde": [
-   {
-    "dauer": 0.027155637741088867,
-    "ersteller_verkauft": false,
-    "kaeufer": 8,
-    "mint": "9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump",
-    "name": "100M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798602022.8841584
-   },
    {
     "dauer": 884.4942226409912,
     "ersteller_verkauft": true,
@@ -1401,6 +1390,33 @@
     "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
     "spaet": true,
     "t": 1798604988.2110333
+   },
+   {
+    "dauer": 1080.4391996860504,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "ErdGPdZuHQvAo3J6S8GzSfWhM9JpFczzdy2YZurX7SNG",
+    "name": "Fomofamily | Official Team",
+    "sol": 84.99749436699997,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1798605440.5984213
+   },
+   {
+    "dauer": 809.0126082897186,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "EKAQZiQKh7FqNBfcpWDzfj6E9aBZASv2EZfHBLcppump",
+    "name": "Pill Bot",
+    "sol": 2.7506133989999997,
+    "spaet": false,
+    "symbol": "Pill",
+    "t": 1798605524.9035678
+   },
+   {
+    "mint": "BGkfbWA35ZfaQUyFWEXS1rbDYFYTZ6FCQXzEojkdpump",
+    "spaet": true,
+    "t": 1798605654.6759295
    }
   ],
   "uebersicht": 1798602634.861616
