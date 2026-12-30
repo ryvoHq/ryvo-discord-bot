@@ -1257,31 +1257,14 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10262,
+ "laeufe": 10263,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798614837.164993,
    1798615436.9555693,
    1798616984.4971552
   ],
   "stunde": [
-   {
-    "mint": "s9BcNAm8saG41gBTJJguMZHaghvHaiTg3YrT6tCpump",
-    "spaet": true,
-    "t": 1798614777.1033034
-   },
-   {
-    "dauer": 15.96591854095459,
-    "ersteller_verkauft": false,
-    "kaeufer": 35,
-    "mint": "8dww3nc5YnwPc81tXNx3s5Qz1svMjvc38YdRh8k63MpM",
-    "name": "Dittmann fund",
-    "sol": 49.12356110699998,
-    "spaet": false,
-    "symbol": "Dittmann",
-    "t": 1798614784.1546953
-   },
    {
     "dauer": 216.67535257339478,
     "ersteller_verkauft": true,
@@ -1447,6 +1430,11 @@
     "spaet": false,
     "symbol": "ThinkCap",
     "t": 1798617869.5469143
+   },
+   {
+    "mint": "HitAbugbuB8rBJMBCt5SJSTHsyedFL4hGRBB62qFUde2",
+    "spaet": true,
+    "t": 1798618463.329343
    }
   ],
   "uebersicht": 1798617584.2452316
