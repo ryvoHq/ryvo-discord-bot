@@ -1267,7 +1267,7 @@
   "Short Gold 00:13 UTC, open at 3,543.6"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10390,
+ "laeufe": 10391,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1277,17 +1277,6 @@
    1798652685.9850953
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798650231.0090206
-   },
    {
     "dauer": 123.90910935401917,
     "ersteller_verkauft": true,
@@ -1540,6 +1529,54 @@
     "mint": "DNQPY2kWnbqse2Hxw2sZgK6e7SFm2bcM4aLngkD3sTrh",
     "spaet": true,
     "t": 1798653623.0107052
+   },
+   {
+    "mint": "3HQMdKzCzx9qyv5EvEcACt3Yov9ERzUY2RWeWcBapump",
+    "spaet": true,
+    "t": 1798653665.3996303
+   },
+   {
+    "dauer": 403.2456359863281,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "9tmSx7DmMoRbsmpoeTfhB3BJgLGgcNZtvZ5JNqUcpump",
+    "name": "AXCoin",
+    "sol": 0.15024134499999967,
+    "spaet": false,
+    "symbol": "AX",
+    "t": 1798653702.9561853
+   },
+   {
+    "mint": "GYgP3uEKCJswDa9KVc2rsiUdZmVo63RGtqZF3mkhpump",
+    "spaet": true,
+    "t": 1798653848.0331018
+   },
+   {
+    "dauer": 81.77621364593506,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "Ev4mJW9uyZ2vKaVqg7gqWU9KzM27Ba88shqU15NUnd6P",
+    "name": "Pigeon",
+    "sol": -0.8359812429999997,
+    "spaet": false,
+    "symbol": "PIGEON",
+    "t": 1798653893.1230605
+   },
+   {
+    "mint": "HN3svFt3H4idQdkghimbQksB9DQosWaLoHb5qR6kSeFe",
+    "spaet": true,
+    "t": 1798653947.375364
+   },
+   {
+    "dauer": 222.9821901321411,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C1xEq7th7XEkQRZCwCMrEPAdPpyw4GBkWsrn7RhHskd9",
+    "name": "AI News Network",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AINN",
+    "t": 1798653953.512199
    }
   ],
   "uebersicht": 1798652085.5360198
