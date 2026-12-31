@@ -1272,7 +1272,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10479,
+ "laeufe": 10480,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,17 +1282,6 @@
    1798678130.0514395
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "91hzfmeyL4oNzMhi5rf8DfM2dwfxcVT4SZeEJSGgpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798674967.5545213
-   },
    {
     "dauer": 514.5990138053894,
     "ersteller_verkauft": false,
@@ -1465,6 +1454,17 @@
     "mint": "EYExcE7VVDWMuKLhRWpViEimLJpgmejGu1ZPCkYp4ucR",
     "spaet": true,
     "t": 1798678175.7538044
+   },
+   {
+    "dauer": 704.9258744716644,
+    "ersteller_verkauft": true,
+    "kaeufer": 644,
+    "mint": "WkoPpJWMB8V4TwTqg2G3g71VdanaqgGKnRgZRzrRXNN",
+    "name": "X News Network",
+    "sol": 76.01975360200004,
+    "spaet": false,
+    "symbol": "XNN ",
+    "t": 1798678494.4759789
    }
   ],
   "uebersicht": 1798675382.0084958
@@ -1473,7 +1473,7 @@
   "BRETT": 1796424691.6215265,
   "BTC": 1797972127.6159823,
   "DOGE": 1796424691.6215265,
-  "ETH": 1797972127.6159823,
+  "ETH": 1798678730.3996067,
   "FARTCOIN": 1797506556.8184347,
   "HYPE": 1798566285.730443,
   "MOODENG": 1796424691.6215265,
