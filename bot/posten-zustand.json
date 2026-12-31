@@ -1272,7 +1272,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10476,
+ "laeufe": 10477,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1281,11 +1281,6 @@
    1798676881.7037225
   ],
   "stunde": [
-   {
-    "mint": "oJ5zcMAQEVkPLQKMia3tKVPgPrhsBfCrJbLSdqWpump",
-    "spaet": true,
-    "t": 1798674224.4331877
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1458,6 +1453,28 @@
     "mint": "Dn1rZ15qQ9bM2e212MZBVFe6bXptZDThozVetkAE4E5b",
     "spaet": true,
     "t": 1798677510.475765
+   },
+   {
+    "dauer": 90.10306453704834,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "HSuFqzPG7NCh4v6GQrgsx1UfZQcZk8PexuKahgmspump",
+    "name": "Tren bear",
+    "sol": 0.26786161999999997,
+    "spaet": false,
+    "symbol": "TB",
+    "t": 1798677566.3565156
+   },
+   {
+    "dauer": 53.82934284210205,
+    "ersteller_verkauft": true,
+    "kaeufer": 358,
+    "mint": "EntoddcM8yhAzgxxQnm4sMenjDG2GYcHAVuhHPD9pump",
+    "name": "Pepe",
+    "sol": 84.42375711800004,
+    "spaet": false,
+    "symbol": "PEPE",
+    "t": 1798677745.9672709
    }
   ],
   "uebersicht": 1798675382.0084958
