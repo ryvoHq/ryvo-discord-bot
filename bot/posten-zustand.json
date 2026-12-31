@@ -1278,7 +1278,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10530,
+ "laeufe": 10531,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1288,22 +1288,6 @@
    1798692455.0323925
   ],
   "stunde": [
-   {
-    "mint": "4QLp1i6xyEZAC5Qsqm2mH6vqZDQZrs7ZPcJxSKvSpump",
-    "spaet": true,
-    "t": 1798688915.9875152
-   },
-   {
-    "dauer": 324.85934376716614,
-    "ersteller_verkauft": false,
-    "kaeufer": 425,
-    "mint": "23XgGKqjxoz67LdvFTLv8KR7wuESsssE67gZpBpZpump",
-    "name": "Milocoin",
-    "sol": 71.34572134399988,
-    "spaet": false,
-    "symbol": "MILO",
-    "t": 1798689142.4952233
-   },
    {
     "mint": "HhvUio4ogDrfGZWfokBQXCLTzgTPrStwMaGvfFDzpump",
     "spaet": true,
@@ -1476,6 +1460,33 @@
     "spaet": false,
     "symbol": "X",
     "t": 1798692441.0263817
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3L5BcwrbbZEFh5r3EnAJMdEYJazViof8NwMu68TMpump",
+    "name": "X News Network",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XNN",
+    "t": 1798692638.528025
+   },
+   {
+    "mint": "3eshZPBKD8RKK3pxX33L9LM6zTnLZWxBcRhEDkMZpump",
+    "spaet": true,
+    "t": 1798692665.2979448
+   },
+   {
+    "dauer": 91.65485429763794,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "2v5q1nWy81ujNEWMbvQbSRJptvJJa9hsGyaqNMdUTvKc",
+    "name": "Little Banana",
+    "sol": 0.396920815,
+    "spaet": false,
+    "symbol": "LITTLEBA",
+    "t": 1798692739.835047
    }
   ],
   "uebersicht": 1798690654.8760018
