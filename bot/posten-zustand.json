@@ -1277,24 +1277,13 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10493,
+ "laeufe": 10494,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798679929.627355
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3xZmbh8gThxBkNsbNKoXYzF96D9ozNBP4szzUgY8pump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798678903.9276702
-   },
    {
     "mint": "GzXReQbtjW7bVpEND2dwNj8T4bZYfYUs3Hz7Lemspump",
     "spaet": true,
@@ -1514,9 +1503,30 @@
     "mint": "BZ34XSj8Yt3wnZKCJHnPPUBzkf1MTJcmbQHrsa6Fpump",
     "spaet": true,
     "t": 1798682323.064886
+   },
+   {
+    "dauer": 75.12778854370117,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "5yZMVsSJ4rL3xQGJ1QpeLkDZiUogUByptrfiyYbipump",
+    "name": "WANTED",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "WANTED",
+    "t": 1798682400.699179
+   },
+   {
+    "mint": "C3vmMqFduZXDLtmi4zC9a5fpnGaJRzmEZEnsMaGupump",
+    "spaet": true,
+    "t": 1798682556.9091928
+   },
+   {
+    "mint": "9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump",
+    "spaet": true,
+    "t": 1798682558.4992301
    }
   ],
-  "uebersicht": 1798679029.6178873
+  "uebersicht": 1798682696.9642725
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1549,8 +1559,8 @@
    "zeit": 1798671701.5463376
   },
   "fvg:ETH": {
-   "t": 1798610400000,
-   "zeit": 1798614236.0095015
+   "t": 1798678800000,
+   "zeit": 1798682695.0702271
   },
   "fvg:SOL": {
    "t": 1798653600000,
