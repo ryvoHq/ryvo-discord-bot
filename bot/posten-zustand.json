@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10725,
+ "laeufe": 10726,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,28 +1298,6 @@
    1798746781.9727066
   ],
   "stunde": [
-   {
-    "dauer": 1340.828373670578,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "CQuYAPxtRnqkzemeYkRjN8Uq4mmJBSACbLobsjmcpump",
-    "name": "happy new year",
-    "sol": 1.0996393150000003,
-    "spaet": false,
-    "symbol": "hp27",
-    "t": 1798743244.2173176
-   },
-   {
-    "dauer": 246.6720688343048,
-    "ersteller_verkauft": true,
-    "kaeufer": 673,
-    "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
-    "name": "10 Million Before 2027",
-    "sol": 76.45592875199944,
-    "spaet": false,
-    "symbol": "10M",
-    "t": 1798743349.883685
-   },
    {
     "dauer": 966.3724002838135,
     "ersteller_verkauft": false,
@@ -1560,9 +1538,46 @@
     "mint": "8vPHi9Lg6omYDAmEKgvsNJwRVHwbJa2EoycF4Gixpump",
     "spaet": true,
     "t": 1798746771.7924929
+   },
+   {
+    "dauer": 37.35466241836548,
+    "ersteller_verkauft": false,
+    "kaeufer": 50,
+    "mint": "6nwot8KxFsgojwAwL91xqScoyT6duD4aRbxBArcGGurd",
+    "name": "Fomofamily | Official Team",
+    "sol": 86.59832307299997,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1798746911.2470644
+   },
+   {
+    "dauer": 65.70361113548279,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "DrzA89LL51HgbyZoWqQ5ufjxudseT3Tgc5pLxEibpump",
+    "name": "1B Before 2027",
+    "sol": 17.205460776000002,
+    "spaet": false,
+    "symbol": "1B",
+    "t": 1798746911.5966344
+   },
+   {
+    "mint": "4SrDwYMmLQERXYQgPErEhDtDssxwx6BZN9FrWMuZpump",
+    "spaet": true,
+    "t": 1798746979.3829896
+   },
+   {
+    "mint": "HfodyhVw9xfZ1M7n1dfy34cHXXJJ15eJyQJg3G6Gpump",
+    "spaet": true,
+    "t": 1798747006.6861014
+   },
+   {
+    "mint": "Doj7V1pRHkgMfmzqeKYWmHjWGs9HeWgMYcaojaafpump",
+    "spaet": true,
+    "t": 1798747054.2608988
    }
   ],
-  "uebersicht": 1798743442.2076592
+  "uebersicht": 1798747082.2871923
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
