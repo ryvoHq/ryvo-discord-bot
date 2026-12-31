@@ -1288,38 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10755,
+ "laeufe": 10756,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798751667.6800702,
    1798752567.4111123,
    1798753467.656958,
-   1798754414.807263
+   1798754414.807263,
+   1798755314.7780435
   ],
   "stunde": [
-   {
-    "dauer": 584.0714836120605,
-    "ersteller_verkauft": false,
-    "kaeufer": 501,
-    "mint": "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump",
-    "name": "TWOBOY",
-    "sol": 52.01036600399979,
-    "spaet": false,
-    "symbol": "TWOBOY",
-    "t": 1798751420.9624307
-   },
-   {
-    "dauer": 522.2886774539948,
-    "ersteller_verkauft": true,
-    "kaeufer": 6,
-    "mint": "9XA3LqW55UodwkqoshrLC9is4PmwKLmcBCiYHS39pump",
-    "name": "$1M MC in 10 hours.",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "1M",
-    "t": 1798751711.4725294
-   },
    {
     "mint": "9yE2NMjBAApvNcser8qkGcdQxy8RRa5vo6SCyLTgpump",
     "spaet": true,
@@ -1528,9 +1506,31 @@
     "spaet": false,
     "symbol": "SXSN",
     "t": 1798754959.0677543
+   },
+   {
+    "dauer": 117.10812163352966,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "3vcLY1ju6KX5VcbFvGsd7z4TZ3DcrubR93mT6MS2cqcD",
+    "name": "Lucky TigerV",
+    "sol": 5.623394878000007,
+    "spaet": false,
+    "symbol": "TIGERV",
+    "t": 1798755237.0562034
+   },
+   {
+    "dauer": 210.41633129119873,
+    "ersteller_verkauft": true,
+    "kaeufer": 387,
+    "mint": "9Vw8tXTzGmGBLFiVU6q8qJAKpbSmgUCuqkmbjurjpump",
+    "name": "Optimussy",
+    "sol": 83.80997701999996,
+    "spaet": false,
+    "symbol": "OPTIMUSSY",
+    "t": 1798755311.151538
    }
   ],
-  "uebersicht": 1798751667.6800702
+  "uebersicht": 1798755314.7780435
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
