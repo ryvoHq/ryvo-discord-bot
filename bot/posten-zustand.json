@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10599,
+ "laeufe": 10600,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1291,11 +1291,6 @@
    1798709908.8445098
   ],
   "stunde": [
-   {
-    "mint": "F1hdJRGcficWSTNM2iihNsqq6hQYpadD9VBxAEn4pump",
-    "spaet": true,
-    "t": 1798708293.7141938
-   },
    {
     "dauer": 428.2310130596161,
     "ersteller_verkauft": false,
@@ -1419,6 +1414,17 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1798711751.332627
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "zz5TV54e3tfRjBYZSepLqanSAsNnfuKQeATkYpypump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798711998.8438814
    }
   ],
   "uebersicht": 1798709608.7626123
