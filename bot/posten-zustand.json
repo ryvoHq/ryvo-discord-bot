@@ -1283,27 +1283,11 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10611,
+ "laeufe": 10612,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "J33b5uCL98eKCkyQnXkbEtkDfViPsE1e5UHcRdtGtN9Y",
-    "spaet": true,
-    "t": 1798711693.6743414
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "gadZRJoYo413Fod4iaT1v6tFfNGay97XUhf1cR2pump",
-    "name": "United States Quantum Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USQR",
-    "t": 1798711751.332627
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1421,6 +1405,28 @@
     "spaet": false,
     "symbol": "SHINYCAT",
     "t": 1798714905.60566
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VYE8kk4M9eVRyRmw11NvijaUTFvjPga9UrMVTGZpump",
+    "name": "United States Oil Ventures",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1798715251.076267
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7qjQKxAR5Hd2HgArXW6sKaZizLn6tGqcP62bZeHpump",
+    "name": "United States Power Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USPR",
+    "t": 1798715312.7712264
    }
   ],
   "uebersicht": 1798713256.4345756
