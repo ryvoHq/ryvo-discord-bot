@@ -1278,7 +1278,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10566,
+ "laeufe": 10567,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1286,22 +1286,6 @@
    1798701021.744727
   ],
   "stunde": [
-   {
-    "mint": "3yRNXm5LHHAvcBrBSxG3h525EWBudUHBTcrAcMmvpump",
-    "spaet": true,
-    "t": 1798699088.8687985
-   },
-   {
-    "dauer": 44.19214987754822,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "GnuEkEGCJuEBqvq7MezUkpvjzktBTVJAJ7jNgzBJpump",
-    "name": "LeBron",
-    "sol": 1.5006822459999993,
-    "spaet": false,
-    "symbol": "Sun",
-    "t": 1798699186.8117936
-   },
    {
     "mint": "8dxUfx6qXQLh2peZkiug17YU4sFjRpWxTNmJPLPxpump",
     "spaet": true,
@@ -1392,6 +1376,28 @@
     "mint": "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump",
     "spaet": true,
     "t": 1798702478.6033697
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "m7ovyDYe5zMMYqmDn3ouLAg9GpQ2MoBfQWc5Zatpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798702593.0440042
+   },
+   {
+    "dauer": 58.66578149795532,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "EhszFSNrRBDBYt9e6KgVPY5zCZ6HxGuGnFh5NupBMJLQ",
+    "name": "Little Balloon",
+    "sol": 0.8645976780000005,
+    "spaet": false,
+    "symbol": "LITTLEBA",
+    "t": 1798702626.1624913
    }
   ],
   "uebersicht": 1798701621.8396392
