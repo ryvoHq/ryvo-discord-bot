@@ -1288,26 +1288,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10693,
+ "laeufe": 10694,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798734606.6379936,
    1798736147.9936597,
-   1798737046.89115
+   1798737046.89115,
+   1798738247.6995459
   ],
   "stunde": [
-   {
-    "dauer": 861.5116386413574,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "FfWU1BB7XKnxFdQsS2atAhBG2967ffXaqmVhyzhdpump",
-    "name": "40RAcash",
-    "sol": 1.685496503000001,
-    "spaet": false,
-    "symbol": "40RA",
-    "t": 1798734499.5233588
-   },
    {
     "dauer": 471.36709928512573,
     "ersteller_verkauft": false,
@@ -1458,6 +1447,22 @@
     "mint": "6n9JeMRfo7LSCHSsAHH9dp4tajqVxPnVNKYeuNVz2HnT",
     "spaet": true,
     "t": 1798737689.8353572
+   },
+   {
+    "dauer": 214.32245635986328,
+    "ersteller_verkauft": false,
+    "kaeufer": 667,
+    "mint": "EBSikiCbbCD9gPwdWjk2ufUA9CGRX727FfZqVEwmpump",
+    "name": "The Focused Bobcat",
+    "sol": 84.9070991559995,
+    "spaet": false,
+    "symbol": "Bobcat",
+    "t": 1798738047.0138073
+   },
+   {
+    "mint": "8NrF5vJhxpnbBJdzSWxiXdkixjjHg9guhKE7nZaZX9Ns",
+    "spaet": true,
+    "t": 1798738095.348074
    }
   ],
   "uebersicht": 1798736147.9936597
