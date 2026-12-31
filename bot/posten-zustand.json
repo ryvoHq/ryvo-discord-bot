@@ -1278,12 +1278,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10535,
+ "laeufe": 10536,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798691254.7913778,
-   1798692455.0323925
+   1798692455.0323925,
+   1798694306.2340708
   ],
   "stunde": [
    {
@@ -1479,9 +1480,20 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798693904.600542
+   },
+   {
+    "dauer": 344.1264109611511,
+    "ersteller_verkauft": false,
+    "kaeufer": 529,
+    "mint": "4Spw9vY3LaQ9BDdamaKVp9dys9x3t79SPWTqLK5apump",
+    "name": "Year of the GOAT",
+    "sol": 81.53667604900012,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798694132.4554183
    }
   ],
-  "uebersicht": 1798690654.8760018
+  "uebersicht": 1798694306.2340708
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
