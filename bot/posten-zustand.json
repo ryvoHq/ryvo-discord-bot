@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10618,
+ "laeufe": 10619,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1292,11 +1292,6 @@
    1798716002.9748895
   ],
   "stunde": [
-   {
-    "mint": "7BcZn29T2e9YeosytSzbWmxKnQv6hC2h4DrFNvohpump",
-    "spaet": true,
-    "t": 1798713425.0840154
-   },
    {
     "mint": "9yyvfrvorCEvEWht9h6kNQAF24jpk4oVMPQvMupCJwMY",
     "spaet": true,
@@ -1520,6 +1515,17 @@
     "spaet": false,
     "symbol": "GOLD",
     "t": 1798716684.9217706
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ASyoF527cGK7qizCiWpRycNPqXKqqkNhe9ExQ9pXpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798717201.7092168
    }
   ],
   "uebersicht": 1798716903.273107
