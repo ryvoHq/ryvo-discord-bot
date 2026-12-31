@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10730,
+ "laeufe": 10731,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,11 +1298,6 @@
    1798747382.4684856
   ],
   "stunde": [
-   {
-    "mint": "BHfacaiDnY4fNmYPSw5Q76vdyecvjtFXNbuEXo6dpump",
-    "spaet": true,
-    "t": 1798744527.3566465
-   },
    {
     "dauer": 351.7832098007202,
     "ersteller_verkauft": false,
@@ -1576,6 +1571,44 @@
     "spaet": false,
     "symbol": "1M",
     "t": 1798747860.7010102
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
+    "name": "Federal Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798748045.7509491
+   },
+   {
+    "mint": "6gvupBxDPRXhgyzspA3a4Mw4JDoLuLTE5X9TbhNhpump",
+    "spaet": true,
+    "t": 1798748115.1375952
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HDHJsM8GWsnRkhX8wgvDknFs152rfUQhVet5YTKPpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798748163.101158
+   },
+   {
+    "dauer": 93.16527462005615,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "D9d1xsVCTtEEEs58WPNamGtyntcjfpqGpSm8pVgtpump",
+    "name": "BillionaireBoysClub",
+    "sol": 0.11348809499999997,
+    "spaet": false,
+    "symbol": "BBC",
+    "t": 1798748169.2875023
    }
   ],
   "uebersicht": 1798747082.2871923
