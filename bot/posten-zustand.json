@@ -1288,36 +1288,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10700,
+ "laeufe": 10701,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798737046.89115,
-   1798738247.6995459
+   1798738247.6995459,
+   1798740094.808241
   ],
   "stunde": [
-   {
-    "dauer": 203.6206066608429,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "HWVh8TDCYrhzSd46b3WjL8NJ3gKZ4WG7CEvvotwjpump",
-    "name": "cat cow",
-    "sol": 0.656782952,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1798736314.717216
-   },
-   {
-    "dauer": 219.8628454208374,
-    "ersteller_verkauft": false,
-    "kaeufer": 479,
-    "mint": "ABzQSuSNQexYYUVjnPVSCDqhh1Z8zwq7wq9gm3HXpump",
-    "name": "Evolutionary Virtual Extension",
-    "sol": 70.79643199799969,
-    "spaet": false,
-    "symbol": "EVE",
-    "t": 1798736415.3970778
-   },
    {
     "dauer": 282.27856254577637,
     "ersteller_verkauft": true,
@@ -1462,6 +1441,17 @@
     "mint": "8RQy9EaTna5hpPDYHWqbiMVosohaT4eWfbUweLdTpump",
     "spaet": true,
     "t": 1798739737.8075714
+   },
+   {
+    "dauer": 337.8262948989868,
+    "ersteller_verkauft": false,
+    "kaeufer": 304,
+    "mint": "FANDAGDS7ydEaL6Yx6cGR7PcmWcBtSMzKcxetoUopump",
+    "name": "GlowPad",
+    "sol": 79.95163008199992,
+    "spaet": false,
+    "symbol": "GPAD",
+    "t": 1798739965.5754552
    }
   ],
   "uebersicht": 1798739795.209486
