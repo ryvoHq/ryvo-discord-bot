@@ -1288,38 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10745,
+ "laeufe": 10746,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798748928.5341837,
    1798749828.9464831,
    1798750428.3701632,
-   1798751667.6800702
+   1798751667.6800702,
+   1798752567.4111123
   ],
   "stunde": [
-   {
-    "dauer": 1014.4615993499756,
-    "ersteller_verkauft": false,
-    "kaeufer": 693,
-    "mint": "4U7LbQ5PjhhcoV36nk4hnGHevwTaCWivYbtqMoCdpump",
-    "name": "Carry",
-    "sol": 84.27226242799993,
-    "spaet": false,
-    "symbol": "CARRY",
-    "t": 1798748781.2973142
-   },
-   {
-    "dauer": 844.9093940258026,
-    "ersteller_verkauft": true,
-    "kaeufer": 98,
-    "mint": "GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump",
-    "name": "NYC Countdown",
-    "sol": 85.04889651199997,
-    "spaet": false,
-    "symbol": "2027NYC",
-    "t": 1798748870.275208
-   },
    {
     "dauer": 1483.1236102581024,
     "ersteller_verkauft": true,
@@ -1550,6 +1528,39 @@
     "mint": "5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump",
     "spaet": true,
     "t": 1798752030.2207246
+   },
+   {
+    "dauer": 239.05843091011047,
+    "ersteller_verkauft": false,
+    "kaeufer": 508,
+    "mint": "FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump",
+    "name": "Buy and Hold",
+    "sol": 89.44303302299976,
+    "spaet": false,
+    "symbol": "BAH",
+    "t": 1798752272.657135
+   },
+   {
+    "dauer": 512.1144616603851,
+    "ersteller_verkauft": true,
+    "kaeufer": 565,
+    "mint": "EpCekFF7LwSLP1gwfAZjn4mzBg3TyTfKhsiE5xTMpump",
+    "name": "Original Inu",
+    "sol": 82.09198281900004,
+    "spaet": false,
+    "symbol": "OI",
+    "t": 1798752435.5580199
+   },
+   {
+    "dauer": 424.67986249923706,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "EUQW3s39Sf53CNbFTK3ya1HjFy7RBppRLPxQWu1xpump",
+    "name": "What if",
+    "sol": -0.0047913419999999485,
+    "spaet": false,
+    "symbol": "IF",
+    "t": 1798752533.509104
    }
   ],
   "uebersicht": 1798751667.6800702
