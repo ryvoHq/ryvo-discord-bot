@@ -1283,29 +1283,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10641,
+ "laeufe": 10642,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798722403.2526624
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ApTakKtThdVpUVJksBcqapF8TPyC4ghbViihUpWUpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798719779.728984
-   },
-   {
-    "mint": "3dfEFcgE8Bw3BiGqg6VB3yBUsHTE2RqwMtBzmiX4pump",
-    "spaet": true,
-    "t": 1798719875.7327075
-   },
    {
     "mint": "6xocpVu8xSReS9P51VrNeHh3pBfp98bWV9dM9CP1pump",
     "spaet": true,
@@ -1445,6 +1429,28 @@
     "mint": "2R5L7byVhqH5sUGCwqpFrbSG4vSGRRnhRAW5Fg76pump",
     "spaet": true,
     "t": 1798723352.9609494
+   },
+   {
+    "dauer": 136.80238342285156,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "DtYR23rHu8mHeg4wbsXS6Kg43ExKEbMf2SD1uq9Vpump",
+    "name": "LMAO",
+    "sol": 0.5781370780000016,
+    "spaet": false,
+    "symbol": "LMAO",
+    "t": 1798723580.3352451
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4QTM2q5ckPLFi3APjzF5f1ZikYb2doVsrkpM7s7Qpump",
+    "name": "WCSR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WCSR",
+    "t": 1798723587.3411996
    }
   ],
   "uebersicht": 1798721203.049443
