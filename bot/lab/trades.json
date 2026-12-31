@@ -461,7 +461,7 @@
   "grund": "Daily close 27,851 above the prior 20-day high 27,776 and above the 50-day average 27,025.",
   "status": "offen",
   "hoch": 28099.0,
-  "tief": 27262.0,
+  "tief": 27231.0,
   "nachricht": "1583638109575450775"
  },
  {
@@ -489,10 +489,15 @@
   "stop": 7265.439285714286,
   "ziel": 7728.521428571428,
   "grund": "Daily close 7,419.8 above the prior 20-day high 7,401.0 and above the 50-day average 7,287.3.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 7430.0,
-  "tief": 7271.3,
-  "nachricht": "1585812848192258141"
+  "tief": 7262.8,
+  "nachricht": "1585812848192258141",
+  "ausgang": "stop",
+  "ausstieg": 7262.8,
+  "geschlossen": "2026-12-31T15:39:25.426053+00:00",
+  "r": -1.07,
+  "lehre": "Stopped after 7 days; best point was +0.0R."
  },
  {
   "id": "2026-12-30-xyz:GOLD",

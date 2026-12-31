@@ -1280,10 +1280,11 @@
  "lab_scan": "2026-12-31",
  "lab_tageslog": [
   "Short Silver 00:13 UTC, open at 40.45",
-  "Short Silver closed, loss -1.05R"
+  "Short Silver closed, loss -1.05R",
+  "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10669,
+ "laeufe": 10670,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1441,6 +1442,27 @@
     "spaet": false,
     "symbol": "$LEANBOY",
     "t": 1798731044.1833642
+   },
+   {
+    "mint": "BEnqRyJt7T2Mf1G1f89bbFrtoYLgcrUqypxGP1oUpump",
+    "spaet": true,
+    "t": 1798731342.5895355
+   },
+   {
+    "dauer": 152.49978852272034,
+    "ersteller_verkauft": true,
+    "kaeufer": 205,
+    "mint": "GhxWLf8MCc7RZy9nbt6YmHjuqKkJZwtfLZiMTxDYpump",
+    "name": "IRANCOIN",
+    "sol": 83.45861257699993,
+    "spaet": false,
+    "symbol": "IRAN",
+    "t": 1798731493.7864313
+   },
+   {
+    "mint": "5c1tFcnaV4aB4zkPa5pG7cio8GinKRida4ULUhgGpump",
+    "spaet": true,
+    "t": 1798731527.3783512
    }
   ],
   "uebersicht": 1798728515.0359936
