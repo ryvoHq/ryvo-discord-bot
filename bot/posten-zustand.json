@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10734,
+ "laeufe": 10735,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,11 +1298,6 @@
    1798748928.5341837
   ],
   "stunde": [
-   {
-    "mint": "BCvV5knoLHaGH3CtpSfQDdRzqi4Wyn1pQ7e1nTNspump",
-    "spaet": true,
-    "t": 1798745666.7017066
-   },
    {
     "dauer": 184.58161520957947,
     "ersteller_verkauft": true,
@@ -1594,6 +1589,28 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798749124.7958262
+   },
+   {
+    "dauer": 214.7517809867859,
+    "ersteller_verkauft": false,
+    "kaeufer": 689,
+    "mint": "CzFWET18ktDPYZpEbJX5X7RnQojiU2uaeFgKQjjpump",
+    "name": "The Memecoin Awards",
+    "sol": 75.07766422099948,
+    "spaet": false,
+    "symbol": "2026",
+    "t": 1798749232.1959665
+   },
+   {
+    "dauer": 625.5985388755798,
+    "ersteller_verkauft": true,
+    "kaeufer": 638,
+    "mint": "3XMCeBgKApMDeQKJiZy4V5kLvJz5ftsgwRKNvxdCpump",
+    "name": "ZECUP",
+    "sol": 91.43083389499994,
+    "spaet": false,
+    "symbol": "ZECUP",
+    "t": 1798749292.0829804
    }
   ],
   "uebersicht": 1798747082.2871923
