@@ -1277,45 +1277,15 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10504,
+ "laeufe": 10505,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798684542.5128493
+   1798684542.5128493,
+   1798685743.3716698,
+   1798685743.3716698
   ],
   "stunde": [
-   {
-    "dauer": 973.1585972309113,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "3gU1cYiqQkLcAYPNqYKf4Hrg321KhiPaAfNj18vipump",
-    "name": "Gojo",
-    "sol": 0.23261701100000007,
-    "spaet": false,
-    "symbol": "GOJO",
-    "t": 1798682004.229224
-   },
-   {
-    "mint": "DN5Fianwws8vNvLNJRA6tm5p5ccR8aocbFjXt4Mppump",
-    "spaet": true,
-    "t": 1798682018.6172242
-   },
-   {
-    "mint": "EoWGqAMuabpQEVACSrPdafAXx5c5ME9kEdg5cN4bpump",
-    "spaet": true,
-    "t": 1798682022.5142992
-   },
-   {
-    "dauer": 264.62159538269043,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "FYyEzNUF7Rx1qeP89xQtYY7wrMdXKQLkxqKNh9GcUTY2",
-    "name": "Tiny Unicorn",
-    "sol": 0.16271383999999997,
-    "spaet": false,
-    "symbol": "UNICORN",
-    "t": 1798682044.9169748
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1524,6 +1494,28 @@
     "spaet": false,
     "symbol": "rklx",
     "t": 1798685237.5307066
+   },
+   {
+    "dauer": 291.2561762332916,
+    "ersteller_verkauft": true,
+    "kaeufer": 693,
+    "mint": "H4GKKuUfzN9kuWuoRSYSWmvrks97C74tDR5es5yLpump",
+    "name": "Lean reader",
+    "sol": 74.21642775799987,
+    "spaet": false,
+    "symbol": "READER",
+    "t": 1798685606.325846
+   },
+   {
+    "dauer": 2235.105686187744,
+    "ersteller_verkauft": false,
+    "kaeufer": 430,
+    "mint": "DhdiKyvVrFE49ZaYLUntXa8zGFTs6HjfJUZHNLCzpump",
+    "name": "Classic Bull",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BULL",
+    "t": 1798685682.146199
    }
   ],
   "uebersicht": 1798682696.9642725
