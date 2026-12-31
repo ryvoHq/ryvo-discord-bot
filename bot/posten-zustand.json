@@ -1272,7 +1272,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10484,
+ "laeufe": 10485,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1281,55 +1281,6 @@
    1798679929.627355
   ],
   "stunde": [
-   {
-    "dauer": 5.416231155395508,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "GwF3ciGyDJkXeQfE1kaG3DhrWPyYxnkXhGCBJLTmGXKH",
-    "name": "Ludlow Institute",
-    "sol": 16.449426247,
-    "spaet": false,
-    "symbol": "LUDLOW",
-    "t": 1798676331.0782013
-   },
-   {
-    "mint": "vE6joLEedq58feSREL45u7goFtMVpiymjdHZ23ypump",
-    "spaet": true,
-    "t": 1798676333.9261947
-   },
-   {
-    "dauer": 83.20652031898499,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "JBUtHrawxDZmXPfpxpuimmboCYX5B8XwstNSrhwEpump",
-    "name": "Ludlow Institute",
-    "sol": 84.99548254600002,
-    "spaet": false,
-    "symbol": "LUDLOW",
-    "t": 1798676432.2651289
-   },
-   {
-    "dauer": 114.0645079612732,
-    "ersteller_verkauft": false,
-    "kaeufer": 291,
-    "mint": "6wa3eE1xrroZQNHPbqfCpvN9vYJXqPt3TDvDdo4Dpump",
-    "name": "よつば",
-    "sol": 59.047010762999975,
-    "spaet": false,
-    "symbol": "YOTSUBA",
-    "t": 1798676539.7539837
-   },
-   {
-    "dauer": 183.79434204101562,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "DUFnrphoda7JRGvLbVLd8yfTmch1WLjD46YPnvZkpump",
-    "name": "La Misery",
-    "sol": 1.5159832390000005,
-    "spaet": false,
-    "symbol": "LaMisery",
-    "t": 1798676544.747758
-   },
    {
     "dauer": 376.1494109630585,
     "ersteller_verkauft": true,
@@ -1507,6 +1458,28 @@
     "spaet": false,
     "symbol": "UOAF",
     "t": 1798679741.8147752
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
+    "name": "AI New Year",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "AINY",
+    "t": 1798680031.090334
+   },
+   {
+    "dauer": 216.47623825073242,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "24qPEVwHvqQh2GC3N7DTLcgBJyhxZJRb4Q3c6QJNpump",
+    "name": "goat coin",
+    "sol": 0.41185977099999876,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1798680172.7352326
    }
   ],
   "uebersicht": 1798679029.6178873
