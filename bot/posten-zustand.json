@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10769,
+ "laeufe": 10770,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1304,38 +1304,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "mint": "Hbpg2x53v2M5RZ5FLQT4yiUBE42mCwjVjXZXELLXpump",
-    "spaet": true,
-    "t": 1798755441.004899
-   },
-   {
-    "mint": "G22cB7E5k6Ms2gwjRGDYpTyngAybJ9Evs8vq6hVvpump",
-    "spaet": true,
-    "t": 1798755504.9856913
-   },
-   {
-    "dauer": 111.31955814361572,
-    "ersteller_verkauft": true,
-    "kaeufer": 132,
-    "mint": "ERRe7QWXG15EFhTcExnLmzhqGS5S7ofUTJSdxCcpump",
-    "name": "justice for poppy",
-    "sol": 84.03328628499999,
-    "spaet": false,
-    "symbol": "POPPY",
-    "t": 1798755531.5875788
-   },
-   {
-    "dauer": 288.4019420146942,
-    "ersteller_verkauft": true,
-    "kaeufer": 543,
-    "mint": "book56dKh1bfwTrYVSseAYeQZmUVSLHTx8YyA5f6Yhb",
-    "name": "BookTapes",
-    "sol": 72.0718982339997,
-    "spaet": false,
-    "symbol": "BookTapes",
-    "t": 1798755642.4187074
-   },
    {
     "dauer": 45.9099600315094,
     "ersteller_verkauft": false,
@@ -1612,6 +1580,28 @@
     "spaet": false,
     "symbol": "100M",
     "t": 1798758578.2910676
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+    "name": "United Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOAF",
+    "t": 1798758993.7941537
+   },
+   {
+    "dauer": 258.1610207557678,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "DCY2FxFY658A8o4Wh3qMrhAr6VTWdDYi8n24Kzh5gVP3",
+    "name": "SquirrelV",
+    "sol": 1.3606610909999985,
+    "spaet": false,
+    "symbol": "SQUIRRELV",
+    "t": 1798759103.1327205
    }
   ],
   "uebersicht": 1798758955.6076267
