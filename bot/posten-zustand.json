@@ -1272,30 +1272,15 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10483,
+ "laeufe": 10484,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798676881.7037225,
-   1798678130.0514395
+   1798678130.0514395,
+   1798679929.627355
   ],
   "stunde": [
-   {
-    "dauer": 80.1085557937622,
-    "ersteller_verkauft": true,
-    "kaeufer": 8,
-    "mint": "4UUg6NgVJrdiDLccQ2zPD3QzbLxquyqRYF41e1iopump",
-    "name": "MONEYY",
-    "sol": 0.19208970200000008,
-    "spaet": false,
-    "symbol": "MONY",
-    "t": 1798676196.244086
-   },
-   {
-    "mint": "8PRjr3JR17AHhfJcpSDwBmTqN6xr6AEqN8pqRJXSpump",
-    "spaet": true,
-    "t": 1798676322.7464826
-   },
    {
     "dauer": 5.416231155395508,
     "ersteller_verkauft": true,
@@ -1500,6 +1485,28 @@
     "mint": "GnsyvvECHsFGeqjvvQxo6PZjRdCnJzFt5jVvefvCpump",
     "spaet": true,
     "t": 1798679483.3429267
+   },
+   {
+    "dauer": 244.78283667564392,
+    "ersteller_verkauft": false,
+    "kaeufer": 318,
+    "mint": "DLgPW34HWxcbsC7znfMRiNuhrjFqrcihY1s1B4Vvpump",
+    "name": "Viren",
+    "sol": 60.444497626999784,
+    "spaet": false,
+    "symbol": "Viren",
+    "t": 1798679683.9233406
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "njVqQebLr2waqd1J8S2MSd3wTqxLVRkC3sn2UCHpump",
+    "name": "United Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOAF",
+    "t": 1798679741.8147752
    }
   ],
   "uebersicht": 1798679029.6178873
