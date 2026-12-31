@@ -1283,38 +1283,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10589,
+ "laeufe": 10590,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798705648.5571177,
-   1798705648.5571177,
    1798707148.3011642,
    1798708708.9420435
   ],
   "stunde": [
-   {
-    "dauer": 657.0155665874481,
-    "ersteller_verkauft": false,
-    "kaeufer": 588,
-    "mint": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
-    "name": "Justice for Zolo",
-    "sol": 97.31221072199965,
-    "spaet": false,
-    "symbol": "ZOLO",
-    "t": 1798705561.5128706
-   },
-   {
-    "dauer": 297.2766070365906,
-    "ersteller_verkauft": false,
-    "kaeufer": 259,
-    "mint": "vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa",
-    "name": "Zolo The Cat",
-    "sol": 71.50023139000011,
-    "spaet": false,
-    "symbol": "ZNUT",
-    "t": 1798705639.523877
-   },
    {
     "dauer": 58.74361991882324,
     "ersteller_verkauft": false,
@@ -1410,6 +1386,22 @@
     "mint": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
     "spaet": true,
     "t": 1798708790.8997815
+   },
+   {
+    "mint": "GQLcWxGwk6nUf7kvsSDVZLoieiK3gwBvg5U8hzj8pump",
+    "spaet": true,
+    "t": 1798709059.4131217
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DDTq3771WPijo4WKjBEpiU3WFamUwjohVJQD3N26pump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798709166.3375778
    }
   ],
   "uebersicht": 1798705948.5920415
