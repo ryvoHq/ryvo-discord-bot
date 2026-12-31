@@ -1278,25 +1278,15 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10570,
+ "laeufe": 10571,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798701021.744727,
-   1798703474.8840768
+   1798703474.8840768,
+   1798704074.7966077
   ],
   "stunde": [
-   {
-    "dauer": 211.60835123062134,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "74K8rnr2wKGhNPHQP7b8CETe5ww6rBLd7VKMonH8hzor",
-    "name": "Mibli Pig",
-    "sol": 0.4224877379999994,
-    "spaet": false,
-    "symbol": "MIBLI",
-    "t": 1798700403.7555046
-   },
    {
     "dauer": 362.15310168266296,
     "ersteller_verkauft": false,
@@ -1399,6 +1389,17 @@
     "spaet": false,
     "symbol": "Bosz",
     "t": 1798703456.1626236
+   },
+   {
+    "dauer": 445.22648334503174,
+    "ersteller_verkauft": false,
+    "kaeufer": 418,
+    "mint": "C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump",
+    "name": "bob",
+    "sol": 86.30573691900017,
+    "spaet": false,
+    "symbol": "bob",
+    "t": 1798704008.1531847
    }
   ],
   "uebersicht": 1798701621.8396392
