@@ -1288,61 +1288,20 @@
  ],
  "indizes_tag": "2026-12-31",
  "krypto_tag": "2026-12-31",
- "lab_log_tag": "2026-12-30",
+ "lab_log_tag": "2026-12-31",
  "lab_scan": "2026-12-31",
- "lab_tageslog": [
-  "Short Silver 00:13 UTC, open at 40.45",
-  "Short Silver closed, loss -1.05R",
-  "Long S&P 500 closed, loss -1.07R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10776,
+ "laeufe": 10777,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798760541.9561186,
    1798760841.5081387,
-   1798760841.5081387
+   1798760841.5081387,
+   1798761141.506255
   ],
   "stunde": [
-   {
-    "mint": "Ba6XG9L2yegn5faedcDRA4Qad7reGZJVXt8o1YWvpump",
-    "spaet": true,
-    "t": 1798757266.676267
-   },
-   {
-    "dauer": 219.16587328910828,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "88pttxyZN1GBwtZk38wucJz7xibP6wHkAorzVMRMpump",
-    "name": "🐸 Moon Frog",
-    "sol": 2.142271003999999,
-    "spaet": false,
-    "symbol": "$MFRG",
-    "t": 1798757280.0072973
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5Ci7esgnsbQHPSpVvU5ArfnpejqhpyUHT738dxPtpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798757327.4800224
-   },
-   {
-    "dauer": 198.9695920944214,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "ETeeFTcXcCaE8KaQicNhvtoAvu6w9DJUSbgqkw93pump",
-    "name": "Holy Grisbi",
-    "sol": 0.2502671720000003,
-    "spaet": false,
-    "symbol": "MOG",
-    "t": 1798757415.7538595
-   },
    {
     "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump",
     "spaet": true,
@@ -1617,6 +1576,38 @@
     "spaet": false,
     "symbol": "AJAX",
     "t": 1798760767.304803
+   },
+   {
+    "mint": "2gPjPemuw4xmvRZt2WP9ofAkLoQHQjzKMHQYrYPXpump",
+    "spaet": true,
+    "t": 1798760852.5259542
+   },
+   {
+    "dauer": 246.9690260887146,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "FrC3UR7SBcQJaqgGwskN4iYXGvG2p8nKCscH7g69pump",
+    "name": "Swiss Inu",
+    "sol": 0.6533455700000005,
+    "spaet": false,
+    "symbol": "SI",
+    "t": 1798760857.5399225
+   },
+   {
+    "mint": "Ak1vWtusFxUCt2TsLLeLj5GnJtS2ErBzBMsJWwhrpump",
+    "spaet": true,
+    "t": 1798760988.3563738
+   },
+   {
+    "dauer": 874.3821184635162,
+    "ersteller_verkauft": false,
+    "kaeufer": 534,
+    "mint": "HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump",
+    "name": "Short",
+    "sol": 84.9517708879996,
+    "spaet": false,
+    "symbol": "SHORT",
+    "t": 1798761087.6916056
    }
   ],
   "uebersicht": 1798758955.6076267
