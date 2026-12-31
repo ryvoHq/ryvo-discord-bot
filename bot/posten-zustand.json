@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10621,
+ "laeufe": 10622,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1292,17 +1292,6 @@
    1798716002.9748895
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Zfz4NvzacZhxhkk6A9BLRmDLZqTyAG1hbhBytU8pump",
-    "name": "United Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOAF",
-    "t": 1798714393.8326206
-   },
    {
     "mint": "FeBG3gDpRWijuDKPpnDQAEeB9c9eJ7jAzqaxxH3vpump",
     "spaet": true,
@@ -1548,6 +1537,22 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798717797.3701408
+   },
+   {
+    "dauer": 345.5314748287201,
+    "ersteller_verkauft": true,
+    "kaeufer": 30,
+    "mint": "EYUCQbq3LTRXqXcvxLBWVSM1crLAq1Bz45H83MyjmdHo",
+    "name": "Elon's Hat",
+    "sol": 0.0351272810000006,
+    "spaet": false,
+    "symbol": "HAT",
+    "t": 1798717856.4832003
+   },
+   {
+    "mint": "5T4yNP1nBsRjFMZBZMUjkzFHk7JkgBN7iiv7RXgt1XrX",
+    "spaet": true,
+    "t": 1798717893.853057
    }
   ],
   "uebersicht": 1798716903.273107
