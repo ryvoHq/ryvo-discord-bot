@@ -1278,12 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10576,
+ "laeufe": 10577,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798703474.8840768,
-   1798704074.7966077
+   1798704074.7966077,
+   1798705648.5571177,
+   1798705648.5571177
   ],
   "stunde": [
    {
@@ -1393,6 +1395,28 @@
     "spaet": false,
     "symbol": "BBGRZ",
     "t": 1798705152.2238328
+   },
+   {
+    "dauer": 657.0155665874481,
+    "ersteller_verkauft": false,
+    "kaeufer": 588,
+    "mint": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
+    "name": "Justice for Zolo",
+    "sol": 97.31221072199965,
+    "spaet": false,
+    "symbol": "ZOLO",
+    "t": 1798705561.5128706
+   },
+   {
+    "dauer": 297.2766070365906,
+    "ersteller_verkauft": false,
+    "kaeufer": 259,
+    "mint": "vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa",
+    "name": "Zolo The Cat",
+    "sol": 71.50023139000011,
+    "spaet": false,
+    "symbol": "ZNUT",
+    "t": 1798705639.523877
    }
   ],
   "uebersicht": 1798701621.8396392
