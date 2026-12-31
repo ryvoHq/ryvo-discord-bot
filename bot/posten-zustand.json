@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10770,
+ "laeufe": 10771,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1304,28 +1304,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "dauer": 45.9099600315094,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "6P55WZhKZqKZ1aoKri76GuSioK9Twng2bUeigZYkpump",
-    "name": "laptop",
-    "sol": 0.7874913970000001,
-    "spaet": false,
-    "symbol": "lptp",
-    "t": 1798755853.0268476
-   },
-   {
-    "dauer": 1346.2045240402222,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "FtHLNW9At1iH34CTnBbePvNDThtY8fmAtdxUNg8Gpump",
-    "name": "BABY GOCASH",
-    "sol": 0.3188273959999998,
-    "spaet": false,
-    "symbol": "BABYGOCASH",
-    "t": 1798755883.722518
-   },
    {
     "dauer": 110.70327496528625,
     "ersteller_verkauft": true,
@@ -1602,6 +1580,27 @@
     "spaet": false,
     "symbol": "SQUIRRELV",
     "t": 1798759103.1327205
+   },
+   {
+    "mint": "2jBRexWBJqf6pmK8kgQSrXNBBuGaqPuMxAQSrqRnfA8o",
+    "spaet": true,
+    "t": 1798759288.7289116
+   },
+   {
+    "mint": "3n8J6QyfNh5VY47Q9EvB4Zfhz9ResdBqGf2zpCMapump",
+    "spaet": true,
+    "t": 1798759308.8496523
+   },
+   {
+    "dauer": 413.4609878063202,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "BCJQgDGwadQXihx5K9a735XW8C84mzn8HJVJMZn5pump",
+    "name": "goat coin",
+    "sol": 0.35395855099999995,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1798759390.8719928
    }
   ],
   "uebersicht": 1798758955.6076267
