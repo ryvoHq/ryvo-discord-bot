@@ -1277,25 +1277,15 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10524,
+ "laeufe": 10525,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798689385.8080468,
-   1798690355.0908113
+   1798690355.0908113,
+   1798691254.7913778
   ],
   "stunde": [
-   {
-    "dauer": 56.04580783843994,
-    "ersteller_verkauft": false,
-    "kaeufer": 23,
-    "mint": "78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump",
-    "name": "Person of the Year",
-    "sol": 85.07778711299999,
-    "spaet": false,
-    "symbol": "ELON",
-    "t": 1798687454.4507196
-   },
    {
     "mint": "4yv9iMed1ezoXkfVpvmpocZjHkz4HTEVFT8yg8bbJdHt",
     "spaet": true,
@@ -1429,6 +1419,17 @@
     "mint": "GfgQ9NwA5jmWbgjWu8r7VUdZhRKSXvRt5mzUtrH7pump",
     "spaet": true,
     "t": 1798690937.6176083
+   },
+   {
+    "dauer": 477.7030439376831,
+    "ersteller_verkauft": false,
+    "kaeufer": 525,
+    "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump",
+    "name": "The Final Coin",
+    "sol": 81.65867978799992,
+    "spaet": false,
+    "symbol": "COIN",
+    "t": 1798691106.5450811
    }
   ],
   "uebersicht": 1798690654.8760018
