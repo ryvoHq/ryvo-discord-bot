@@ -1278,24 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10549,
+ "laeufe": 10550,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798695206.2582378
+   1798695206.2582378,
+   1798698255.4719257
   ],
   "stunde": [
-   {
-    "dauer": 171.62122750282288,
-    "ersteller_verkauft": true,
-    "kaeufer": 444,
-    "mint": "CTBeQNqSekkBDU4hWHd3ohoaaMvovAF6bDt4kLNCpump",
-    "name": "Chungus the Squirrel",
-    "sol": 55.37215923399969,
-    "spaet": false,
-    "symbol": "Chungus",
-    "t": 1798694563.0702245
-   },
    {
     "dauer": 180.49349117279053,
     "ersteller_verkauft": true,
@@ -1363,6 +1353,17 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798697924.0199466
+   },
+   {
+    "dauer": 1043.9893851280212,
+    "ersteller_verkauft": false,
+    "kaeufer": 862,
+    "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+    "name": "self-replicating faucet",
+    "sol": 82.5403918119996,
+    "spaet": false,
+    "symbol": "faucet",
+    "t": 1798698031.167461
    }
   ],
   "uebersicht": 1798697955.2185886
