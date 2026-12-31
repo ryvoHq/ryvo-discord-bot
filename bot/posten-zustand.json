@@ -1272,26 +1272,14 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10481,
+ "laeufe": 10482,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798675681.319696,
    1798676881.7037225,
    1798678130.0514395
   ],
   "stunde": [
-   {
-    "dauer": 281.7377486228943,
-    "ersteller_verkauft": true,
-    "kaeufer": 308,
-    "mint": "FTxbtTeG3Vy1eniawtiYSULqQTRPJwyFGWUb2443pump",
-    "name": "Ludlow Institute",
-    "sol": 69.91749715099995,
-    "spaet": false,
-    "symbol": "LUDLOW",
-    "t": 1798675549.262075
-   },
    {
     "dauer": 80.1085557937622,
     "ersteller_verkauft": true,
@@ -1453,6 +1441,27 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798678903.9276702
+   },
+   {
+    "mint": "GzXReQbtjW7bVpEND2dwNj8T4bZYfYUs3Hz7Lemspump",
+    "spaet": true,
+    "t": 1798679105.7761528
+   },
+   {
+    "dauer": 363.4928922653198,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "nrfVTkgJy96HSDqSLk1Sv6AB5fMURDYVUW3W3h5pump",
+    "name": "Goodbye 2026",
+    "sol": 29.957576354999993,
+    "spaet": false,
+    "symbol": "BYE2026",
+    "t": 1798679272.6055164
+   },
+   {
+    "mint": "oYkrihp5Sx299Gck5jwBt3biNydtL2odFaAahAWpump",
+    "spaet": true,
+    "t": 1798679278.3365686
    }
   ],
   "uebersicht": 1798679029.6178873
