@@ -1277,18 +1277,13 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10502,
+ "laeufe": 10503,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798684542.5128493
   ],
   "stunde": [
-   {
-    "mint": "52qFQEZmevBR84953F4BWpHtBL8ckqoPPDnAuj7apump",
-    "spaet": true,
-    "t": 1798681336.791286
-   },
    {
     "mint": "9ZiYr8WAYi8aKioGi3GrJB4mz91644e3MaPqLWKGpump",
     "spaet": true,
@@ -1490,6 +1485,17 @@
     "mint": "J3aMpRmt7Q1jkSoHEPrhgmwv4gY39qkznNd9A83vHfU3",
     "spaet": true,
     "t": 1798684735.2574832
+   },
+   {
+    "dauer": 196.83516383171082,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "6mtEWGNfqePcrFMvSrFgCrnxbcSGaec4rNTGh4MXsUnt",
+    "name": "Feralita KITE",
+    "sol": 3.6873942690000003,
+    "spaet": false,
+    "symbol": "FK",
+    "t": 1798684965.217092
    }
   ],
   "uebersicht": 1798682696.9642725
