@@ -1288,27 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10726,
+ "laeufe": 10727,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798743742.2503388,
    1798745281.9193103,
    1798746182.3149748,
-   1798746781.9727066
+   1798746781.9727066,
+   1798747382.4684856
   ],
   "stunde": [
-   {
-    "dauer": 966.3724002838135,
-    "ersteller_verkauft": false,
-    "kaeufer": 856,
-    "mint": "AXciXSmQnPUo8ZyupZgHNV65eNdthY78tQzrVHGvpump",
-    "name": "ASI",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ASI",
-    "t": 1798743499.4275713
-   },
    {
     "mint": "BZ2VFqF2du51rpR1ZzvESsCYizCdr4g9wgxPHTdepump",
     "spaet": true,
@@ -1575,6 +1564,27 @@
     "mint": "Doj7V1pRHkgMfmzqeKYWmHjWGs9HeWgMYcaojaafpump",
     "spaet": true,
     "t": 1798747054.2608988
+   },
+   {
+    "mint": "8amZubsQxUhaTXrB9evTJc7srxFHRQ96F3UHUH8hpump",
+    "spaet": true,
+    "t": 1798747241.3733003
+   },
+   {
+    "dauer": 841.6302890777588,
+    "ersteller_verkauft": false,
+    "kaeufer": 558,
+    "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
+    "name": "Optimi",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Optimi",
+    "t": 1798747363.1111028
+   },
+   {
+    "mint": "3rTUKoiAWTaq8trnp3W1dfyLZPc4XKByd9UT1zpppump",
+    "spaet": true,
+    "t": 1798747379.712716
    }
   ],
   "uebersicht": 1798747082.2871923
