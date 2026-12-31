@@ -1284,25 +1284,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10679,
+ "laeufe": 10680,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798731862.872113,
-   1798733106.0615447
+   1798733106.0615447,
+   1798734305.3538518
   ],
   "stunde": [
-   {
-    "dauer": 179.71590495109558,
-    "ersteller_verkauft": false,
-    "kaeufer": 96,
-    "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-    "name": "leanboy",
-    "sol": 36.48020728199998,
-    "spaet": false,
-    "symbol": "$LEANBOY",
-    "t": 1798730472.9594562
-   },
    {
     "mint": "H2tYVyb6tgBdSEFpqYNiJbYTKh1MP9XaW16NPdBLpump",
     "spaet": true,
@@ -1505,6 +1495,17 @@
     "spaet": false,
     "symbol": "IRAN",
     "t": 1798733928.0275128
+   },
+   {
+    "dauer": 189.9861559867859,
+    "ersteller_verkauft": true,
+    "kaeufer": 281,
+    "mint": "J7AjYcmTZcFYZnUhgYuzLjUtpVfxAwfkwQpaPuuKpump",
+    "name": "Gold Inu",
+    "sol": 86.31965990299992,
+    "spaet": false,
+    "symbol": "GI",
+    "t": 1798734247.1177554
    }
   ],
   "uebersicht": 1798732163.0600734
