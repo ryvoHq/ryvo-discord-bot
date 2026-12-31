@@ -1283,11 +1283,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10613,
+ "laeufe": 10614,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798715703.336622
+   1798715703.336622,
+   1798716002.9748895,
+   1798716002.9748895
   ],
   "stunde": [
    {
@@ -1429,6 +1431,50 @@
     "spaet": false,
     "symbol": "SAM",
     "t": 1798715619.3899658
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "csEDdunbJxTajDmN6hVheA2mWjhgL5nGnKA9JmSpump",
+    "name": "United Global Oil Supply",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGOS",
+    "t": 1798715810.6785989
+   },
+   {
+    "dauer": 237.96105670928955,
+    "ersteller_verkauft": true,
+    "kaeufer": 476,
+    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+    "name": "Self Aware Meme",
+    "sol": 84.9560047129997,
+    "spaet": false,
+    "symbol": "SAM",
+    "t": 1798715896.283767
+   },
+   {
+    "dauer": 713.5213704109192,
+    "ersteller_verkauft": false,
+    "kaeufer": 529,
+    "mint": "MAKE1NxJWFJSPubvTfiyQyWyoSP8SbtWWAhdDCN184N",
+    "name": "Maker",
+    "sol": 85.0719480409997,
+    "spaet": false,
+    "symbol": "MAKER",
+    "t": 1798715941.6939123
+   },
+   {
+    "dauer": 1637.6906802654266,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "2CexLCPpVPXfcgn58wXQCkfHDT48qGmqDAUvnDN2pump",
+    "name": "SantaMausMelania",
+    "sol": 8.567559271999999,
+    "spaet": false,
+    "symbol": "wApe",
+    "t": 1798715946.0186942
    }
   ],
   "uebersicht": 1798713256.4345756
