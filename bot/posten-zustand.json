@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10703,
+ "laeufe": 10704,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1296,17 +1296,6 @@
    1798740094.808241
   ],
   "stunde": [
-   {
-    "dauer": 1307.8482620716095,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "AA9bSrgfLZiqUYP789KXB3iwsbM3JNu55L7QBTd5pump",
-    "name": "Feral Specter",
-    "sol": -0.10805097200000022,
-    "spaet": false,
-    "symbol": "FERSPE",
-    "t": 1798737103.7979214
-   },
    {
     "dauer": 869.442743062973,
     "ersteller_verkauft": false,
@@ -1461,6 +1450,27 @@
     "mint": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump",
     "spaet": true,
     "t": 1798740481.3569014
+   },
+   {
+    "mint": "BAUQ4AP5qgWivPoLEfm8E3wWFr1ZFEs1j8ZjbxuPpump",
+    "spaet": true,
+    "t": 1798740811.2321014
+   },
+   {
+    "mint": "GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump",
+    "spaet": true,
+    "t": 1798740844.4028912
+   },
+   {
+    "dauer": 32.301037549972534,
+    "ersteller_verkauft": false,
+    "kaeufer": 171,
+    "mint": "6TvAFjgB4fFYSSshs4kuEnjgUw25K8uiqZQUumk7pump",
+    "name": "100 Hours in Whiteroom",
+    "sol": 54.11682703499984,
+    "spaet": false,
+    "symbol": "WHITEROOM",
+    "t": 1798740939.0650952
    }
   ],
   "uebersicht": 1798739795.209486
