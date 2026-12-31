@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10646,
+ "laeufe": 10647,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1291,28 +1291,6 @@
    1798724573.2549458
   ],
   "stunde": [
-   {
-    "dauer": 161.04225540161133,
-    "ersteller_verkauft": false,
-    "kaeufer": 37,
-    "mint": "FmqoHuKuER7Yqa1LoSHzqQvjQMeyenGJymhyZjvUpump",
-    "name": "LUL",
-    "sol": 84.91734074399997,
-    "spaet": false,
-    "symbol": "LUL",
-    "t": 1798721380.9312103
-   },
-   {
-    "dauer": 107.64429497718811,
-    "ersteller_verkauft": false,
-    "kaeufer": 344,
-    "mint": "EK5koe6eXX7xj8k591UAZH7E1HEvHYP6Z7iuHbRapump",
-    "name": "Meme Broadcast Network",
-    "sol": 88.824765755,
-    "spaet": false,
-    "symbol": "MBN",
-    "t": 1798721522.7129152
-   },
    {
     "mint": "3hJH8gEaRnJ8upMUW9x9BdCbDp7FYYoDAMEhdmsopump",
     "spaet": true,
@@ -1487,6 +1465,17 @@
     "mint": "B58PtGyeVJdrjb1mRQHBz87pn7afrzS1TFdXcBW58szt",
     "spaet": true,
     "t": 1798724824.7227697
+   },
+   {
+    "dauer": 1259.309313774109,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "DV287FcLCe9uwNquuWYHiAbQ9UdbjRWEGpuhGFzLpump",
+    "name": "ULTRAMOON",
+    "sol": 0.26667149199999973,
+    "spaet": false,
+    "symbol": "MOON",
+    "t": 1798724923.8833375
    }
   ],
   "uebersicht": 1798724872.5913382
