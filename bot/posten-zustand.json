@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10736,
+ "laeufe": 10737,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,17 +1298,6 @@
    1798749828.9464831
   ],
   "stunde": [
-   {
-    "dauer": 165.00864362716675,
-    "ersteller_verkauft": true,
-    "kaeufer": 211,
-    "mint": "6FWP8rozrHkyKG3q7e5T6zmnUa8iudDgbUk4c3DFpump",
-    "name": "2027 Handshake",
-    "sol": 83.314049031,
-    "spaet": false,
-    "symbol": "2027HS",
-    "t": 1798746243.8917983
-   },
    {
     "dauer": 1026.741453409195,
     "ersteller_verkauft": true,
@@ -1595,6 +1584,28 @@
     "spaet": false,
     "symbol": "Nubo",
     "t": 1798749771.5957937
+   },
+   {
+    "dauer": 260.7864627838135,
+    "ersteller_verkauft": false,
+    "kaeufer": 390,
+    "mint": "8RuGP5UmF7JjPkKZWB9yvgVV5zr5CaA4GKrqkTG75fuS",
+    "name": "StreamPad",
+    "sol": 85.0053607689999,
+    "spaet": false,
+    "symbol": "STREAM",
+    "t": 1798750042.6046
+   },
+   {
+    "dauer": 647.8834626674652,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "J3XDV5jA3mGSixaKpZVPrdCkDLR9MA7gZQ1T4Gdhpump",
+    "name": "What if",
+    "sol": 0.2392892719999999,
+    "spaet": false,
+    "symbol": "IF",
+    "t": 1798750066.759506
    }
   ],
   "uebersicht": 1798747082.2871923
