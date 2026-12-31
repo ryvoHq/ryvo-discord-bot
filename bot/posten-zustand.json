@@ -1278,36 +1278,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10548,
+ "laeufe": 10549,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798694306.2340708,
    1798695206.2582378
   ],
   "stunde": [
-   {
-    "dauer": 344.1264109611511,
-    "ersteller_verkauft": false,
-    "kaeufer": 529,
-    "mint": "4Spw9vY3LaQ9BDdamaKVp9dys9x3t79SPWTqLK5apump",
-    "name": "Year of the GOAT",
-    "sol": 81.53667604900012,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798694132.4554183
-   },
-   {
-    "dauer": 270.8234968185425,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "61JCVC12f37fvafnfY5L55B8DdNS7zfWcPnBxPwnpump",
-    "name": "GainBro",
-    "sol": 2.215947147000005,
-    "spaet": false,
-    "symbol": "GNB",
-    "t": 1798694338.6889
-   },
    {
     "dauer": 171.62122750282288,
     "ersteller_verkauft": true,
@@ -1375,9 +1352,20 @@
     "mint": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
     "spaet": true,
     "t": 1798696776.2648036
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Dm8sWGeNHFk97yGnEFaYZdPRgZHzycvhpyqHrPwPpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798697924.0199466
    }
   ],
-  "uebersicht": 1798694306.2340708
+  "uebersicht": 1798697955.2185886
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
