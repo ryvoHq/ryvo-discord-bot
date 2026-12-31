@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10511,
+ "laeufe": 10512,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1287,32 +1287,6 @@
    1798686042.818355
   ],
   "stunde": [
-   {
-    "dauer": 131.15893507003784,
-    "ersteller_verkauft": true,
-    "kaeufer": 69,
-    "mint": "4jEPqQuM8ZTc4eLxxnsk3wTPPaetpXictfCA3tb6nPs5",
-    "name": "Near is for everyone",
-    "sol": 85.144589098,
-    "spaet": false,
-    "symbol": "NIFE",
-    "t": 1798683718.9800394
-   },
-   {
-    "mint": "5kHvtJxFEwsCTvNPTDAy7Gpa4vrcHY8prjQSwCNvpump",
-    "spaet": true,
-    "t": 1798683724.3100667
-   },
-   {
-    "mint": "EvXiy51MCeihhiqjk9CyNzNZ7RsJDSwLNZEP333rpump",
-    "spaet": true,
-    "t": 1798683777.9308326
-   },
-   {
-    "mint": "HCqB46RYLeCtpVMU94NzFhuRrMaghsR3VCzUEXMtpump",
-    "spaet": true,
-    "t": 1798683916.417744
-   },
    {
     "dauer": 79.35626268386841,
     "ersteller_verkauft": true,
@@ -1458,6 +1432,17 @@
     "spaet": false,
     "symbol": "SOLICUP",
     "t": 1798687064.9749365
+   },
+   {
+    "dauer": 56.04580783843994,
+    "ersteller_verkauft": false,
+    "kaeufer": 23,
+    "mint": "78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump",
+    "name": "Person of the Year",
+    "sol": 85.07778711299999,
+    "spaet": false,
+    "symbol": "ELON",
+    "t": 1798687454.4507196
    }
   ],
   "uebersicht": 1798686343.2062018
