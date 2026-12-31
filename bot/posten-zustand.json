@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10509,
+ "laeufe": 10510,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1287,39 +1287,6 @@
    1798686042.818355
   ],
   "stunde": [
-   {
-    "dauer": 9.858278512954712,
-    "ersteller_verkauft": false,
-    "kaeufer": 137,
-    "mint": "E8VdiLZNcV2dwkRZQ9m6hyj1cDxwbKKt61zDrkQ1pump",
-    "name": "Project Loria",
-    "sol": 85.00535927700001,
-    "spaet": false,
-    "symbol": "LORIA",
-    "t": 1798683192.2346857
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wbQHr3q7WQNHA5VJRnm8PKTfQMsTT43GLEYQVgepump",
-    "name": "Strategic Oil American Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOAR",
-    "t": 1798683208.0069096
-   },
-   {
-    "dauer": 1457.5049209594727,
-    "ersteller_verkauft": false,
-    "kaeufer": 217,
-    "mint": "4D9aFteDxe7p146RfzX5JyybudKN2kDHz9ZojAKSpump",
-    "name": "Priv/Acc",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Priv/Acc",
-    "t": 1798683277.755332
-   },
    {
     "dauer": 168.76901769638062,
     "ersteller_verkauft": false,
@@ -1486,6 +1453,11 @@
     "spaet": false,
     "symbol": "KOL",
     "t": 1798686614.104022
+   },
+   {
+    "mint": "Go3mUzAgxkEdg3nBaxn44HPzKScXL59oP6YrcNBMpump",
+    "spaet": true,
+    "t": 1798686932.2258904
    }
   ],
   "uebersicht": 1798686343.2062018
