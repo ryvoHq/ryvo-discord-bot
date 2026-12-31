@@ -1288,25 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10709,
+ "laeufe": 10710,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798740094.808241,
-   1798741641.842402
+   1798741641.842402,
+   1798742542.111383,
+   1798742542.111383
   ],
   "stunde": [
-   {
-    "dauer": 151.7614290714264,
-    "ersteller_verkauft": true,
-    "kaeufer": 158,
-    "mint": "8NGQpV1Yf37vrryhop6JBYvYwLW9woBkcnAViZodpump",
-    "name": "Stage Robot",
-    "sol": 58.86405135099999,
-    "spaet": false,
-    "symbol": "STAGEROBOT",
-    "t": 1798738728.471699
-   },
    {
     "mint": "4Vobiyq7iRuPQLKiPz44Rk7ByTiT6s1sRpq4eKHipump",
     "spaet": true,
@@ -1483,6 +1474,33 @@
     "mint": "E64pKHeDNESENnSvZAARKz2cxeW1h8PHDNVRqZm9pump",
     "spaet": true,
     "t": 1798742213.7103217
+   },
+   {
+    "dauer": 218.3842375278473,
+    "ersteller_verkauft": true,
+    "kaeufer": 522,
+    "mint": "3JGyLxpMUj6s1nfUvhmzdcrc3wpwfzbr5DMiYL9gpump",
+    "name": "Decembear",
+    "sol": 84.58801380200002,
+    "spaet": false,
+    "symbol": "Decembear",
+    "t": 1798742334.0123665
+   },
+   {
+    "mint": "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump",
+    "spaet": true,
+    "t": 1798742463.019949
+   },
+   {
+    "dauer": 742.8825471401215,
+    "ersteller_verkauft": false,
+    "kaeufer": 527,
+    "mint": "7S54UfgRUE5kJ8zs3nh9NBDzRGXtcvnh7kWgxmBapump",
+    "name": "FALCONPAD",
+    "sol": 90.8849837149992,
+    "spaet": false,
+    "symbol": "FALCONPAD",
+    "t": 1798742507.7754173
    }
   ],
   "uebersicht": 1798739795.209486
