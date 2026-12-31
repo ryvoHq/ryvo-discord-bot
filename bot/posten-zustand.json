@@ -1288,35 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10752,
+ "laeufe": 10753,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798751667.6800702,
    1798752567.4111123,
-   1798753467.656958
+   1798753467.656958,
+   1798754414.807263
   ],
   "stunde": [
-   {
-    "mint": "4PW3daKH5b1jifNsh3FUagEcoifzp9HsAamRxfyfpump",
-    "spaet": true,
-    "t": 1798750618.3825216
-   },
-   {
-    "mint": "Ahvdy72JjoKDCXN8mXraLUVbRHoYMcqe3akHPWiEixqE",
-    "spaet": true,
-    "t": 1798750641.833105
-   },
-   {
-    "mint": "HUHHN6i94gLjjbYYfFVbR5nGtgrCUuhkuR7BBshzpump",
-    "spaet": true,
-    "t": 1798750747.3618498
-   },
-   {
-    "mint": "4Voekoh8SpmfxrKyWEFKbNHnEY9prPvEh9k9EbUPpump",
-    "spaet": true,
-    "t": 1798750807.644847
-   },
    {
     "mint": "DvdquAUJUri4APpdeMupzSzQADFEQybzr5sKuPXtpump",
     "spaet": true,
@@ -1497,6 +1478,17 @@
     "spaet": false,
     "symbol": "MAX24",
     "t": 1798753997.718112
+   },
+   {
+    "dauer": 380.09432315826416,
+    "ersteller_verkauft": true,
+    "kaeufer": 514,
+    "mint": "Y67naaYXakap2grwqth2xEGsuEyckixagB62BXTpump",
+    "name": "Manbearpig",
+    "sol": 86.29704472399995,
+    "spaet": false,
+    "symbol": "Manbearpig",
+    "t": 1798754257.05668
    }
   ],
   "uebersicht": 1798751667.6800702
@@ -1561,7 +1553,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-30",
+ "swing_tag": "2026-12-31",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2026-12-31"
