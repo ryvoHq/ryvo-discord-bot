@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10712,
+ "laeufe": 10713,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,11 +1298,6 @@
    1798742542.111383
   ],
   "stunde": [
-   {
-    "mint": "8RQy9EaTna5hpPDYHWqbiMVosohaT4eWfbUweLdTpump",
-    "spaet": true,
-    "t": 1798739737.8075714
-   },
    {
     "dauer": 337.8262948989868,
     "ersteller_verkauft": false,
@@ -1491,9 +1486,31 @@
     "spaet": false,
     "symbol": "10M",
     "t": 1798742957.7641625
+   },
+   {
+    "dauer": 1340.828373670578,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "CQuYAPxtRnqkzemeYkRjN8Uq4mmJBSACbLobsjmcpump",
+    "name": "happy new year",
+    "sol": 1.0996393150000003,
+    "spaet": false,
+    "symbol": "hp27",
+    "t": 1798743244.2173176
+   },
+   {
+    "dauer": 246.6720688343048,
+    "ersteller_verkauft": true,
+    "kaeufer": 673,
+    "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
+    "name": "10 Million Before 2027",
+    "sol": 76.45592875199944,
+    "spaet": false,
+    "symbol": "10M",
+    "t": 1798743349.883685
    }
   ],
-  "uebersicht": 1798739795.209486
+  "uebersicht": 1798743442.2076592
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
