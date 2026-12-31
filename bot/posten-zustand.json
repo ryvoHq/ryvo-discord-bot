@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10772,
+ "laeufe": 10773,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1304,17 +1304,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "dauer": 110.70327496528625,
-    "ersteller_verkauft": true,
-    "kaeufer": 527,
-    "mint": "DCUbvtRct5Z7qU2kqkVCb7gYuPk8iGKwUk5Qj7azqiPt",
-    "name": "Ultora",
-    "sol": 85.15977586699975,
-    "spaet": false,
-    "symbol": "ULTORA",
-    "t": 1798756198.4892812
-   },
    {
     "dauer": 49.30117130279541,
     "ersteller_verkauft": false,
@@ -1601,6 +1590,37 @@
     "spaet": false,
     "symbol": "$GOAT",
     "t": 1798759390.8719928
+   },
+   {
+    "mint": "4FCY8eS1XmmMEVjd1pa1MTueZhVDjGfCqrA5UK7Bpump",
+    "spaet": true,
+    "t": 1798759660.5014346
+   },
+   {
+    "mint": "yC622SCGYJDY6LYBFR1gHBX8hBjsKDqMxJ1tsUUpump",
+    "spaet": true,
+    "t": 1798759696.0086892
+   },
+   {
+    "mint": "CGeyTjHDwmscNF8PgWHPyYY4hiF3Tz8LNu1X1YkNpump",
+    "spaet": true,
+    "t": 1798759703.7647095
+   },
+   {
+    "mint": "7WicpzM2HttUnBkMD7UXfnZjXVXyFo5yjx27pEgNpump",
+    "spaet": true,
+    "t": 1798759801.6993966
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7MdSrk5qEBmfLwnbxypMJWc93aYirPhQXXnQvc2dpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798759833.4810917
    }
   ],
   "uebersicht": 1798758955.6076267
