@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10489,
+ "laeufe": 10490,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1285,17 +1285,6 @@
    1798679929.627355
   ],
   "stunde": [
-   {
-    "dauer": 53.82934284210205,
-    "ersteller_verkauft": true,
-    "kaeufer": 358,
-    "mint": "EntoddcM8yhAzgxxQnm4sMenjDG2GYcHAVuhHPD9pump",
-    "name": "Pepe",
-    "sol": 84.42375711800004,
-    "spaet": false,
-    "symbol": "PEPE",
-    "t": 1798677745.9672709
-   },
    {
     "dauer": 552.9718129634857,
     "ersteller_verkauft": true,
@@ -1473,6 +1462,22 @@
     "spaet": false,
     "symbol": "Anthropig",
     "t": 1798680916.5463116
+   },
+   {
+    "dauer": 42.55756425857544,
+    "ersteller_verkauft": false,
+    "kaeufer": 149,
+    "mint": "3jZzL4EAyUv4qjG5q341GDAffBsUiTDYGU6DKqC4pump",
+    "name": "Rosie the Piglet",
+    "sol": 50.77654985799994,
+    "spaet": false,
+    "symbol": "ROSIE",
+    "t": 1798681208.6141834
+   },
+   {
+    "mint": "52qFQEZmevBR84953F4BWpHtBL8ckqoPPDnAuj7apump",
+    "spaet": true,
+    "t": 1798681336.791286
    }
   ],
   "uebersicht": 1798679029.6178873
