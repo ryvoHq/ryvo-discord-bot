@@ -1296,43 +1296,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10758,
+ "laeufe": 10759,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798752567.4111123,
    1798753467.656958,
    1798754414.807263,
    1798755314.7780435
   ],
   "stunde": [
-   {
-    "dauer": 512.1144616603851,
-    "ersteller_verkauft": true,
-    "kaeufer": 565,
-    "mint": "EpCekFF7LwSLP1gwfAZjn4mzBg3TyTfKhsiE5xTMpump",
-    "name": "Original Inu",
-    "sol": 82.09198281900004,
-    "spaet": false,
-    "symbol": "OI",
-    "t": 1798752435.5580199
-   },
-   {
-    "dauer": 424.67986249923706,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "EUQW3s39Sf53CNbFTK3ya1HjFy7RBppRLPxQWu1xpump",
-    "name": "What if",
-    "sol": -0.0047913419999999485,
-    "spaet": false,
-    "symbol": "IF",
-    "t": 1798752533.509104
-   },
-   {
-    "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump",
-    "spaet": true,
-    "t": 1798752570.2539363
-   },
    {
     "mint": "BT9DNkku4BhzwWFJQJ9wAZdDNSeaRf1BpTJ2qGg4pump",
     "spaet": true,
@@ -1542,6 +1514,17 @@
     "spaet": false,
     "symbol": "BABYGOCASH",
     "t": 1798755883.722518
+   },
+   {
+    "dauer": 110.70327496528625,
+    "ersteller_verkauft": true,
+    "kaeufer": 527,
+    "mint": "DCUbvtRct5Z7qU2kqkVCb7gYuPk8iGKwUk5Qj7azqiPt",
+    "name": "Ultora",
+    "sol": 85.15977586699975,
+    "spaet": false,
+    "symbol": "ULTORA",
+    "t": 1798756198.4892812
    }
   ],
   "uebersicht": 1798755314.7780435
