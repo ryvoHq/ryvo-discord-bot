@@ -1288,27 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10713,
+ "laeufe": 10714,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798740094.808241,
    1798741641.842402,
    1798742542.111383,
-   1798742542.111383
+   1798742542.111383,
+   1798743742.2503388
   ],
   "stunde": [
-   {
-    "dauer": 337.8262948989868,
-    "ersteller_verkauft": false,
-    "kaeufer": 304,
-    "mint": "FANDAGDS7ydEaL6Yx6cGR7PcmWcBtSMzKcxetoUopump",
-    "name": "GlowPad",
-    "sol": 79.95163008199992,
-    "spaet": false,
-    "symbol": "GPAD",
-    "t": 1798739965.5754552
-   },
    {
     "mint": "B7RAQ31w7ifXyiMZHe2uPPkpC7jzPavenSKh5bVppump",
     "spaet": true,
@@ -1508,6 +1497,17 @@
     "spaet": false,
     "symbol": "10M",
     "t": 1798743349.883685
+   },
+   {
+    "dauer": 966.3724002838135,
+    "ersteller_verkauft": false,
+    "kaeufer": 856,
+    "mint": "AXciXSmQnPUo8ZyupZgHNV65eNdthY78tQzrVHGvpump",
+    "name": "ASI",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ASI",
+    "t": 1798743499.4275713
    }
   ],
   "uebersicht": 1798743442.2076592
