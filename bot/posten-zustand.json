@@ -1296,27 +1296,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10765,
+ "laeufe": 10766,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798754414.807263,
    1798755314.7780435,
    1798757155.7747898,
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "dauer": 380.09432315826416,
-    "ersteller_verkauft": true,
-    "kaeufer": 514,
-    "mint": "Y67naaYXakap2grwqth2xEGsuEyckixagB62BXTpump",
-    "name": "Manbearpig",
-    "sol": 86.29704472399995,
-    "spaet": false,
-    "symbol": "Manbearpig",
-    "t": 1798754257.05668
-   },
    {
     "dauer": 103.94019770622253,
     "ersteller_verkauft": true,
@@ -1571,6 +1559,39 @@
     "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump",
     "spaet": true,
     "t": 1798757628.1988227
+   },
+   {
+    "dauer": 893.7249383926392,
+    "ersteller_verkauft": false,
+    "kaeufer": 225,
+    "mint": "H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump",
+    "name": "1 BILLION BEFORE 2027",
+    "sol": 91.89529769399991,
+    "spaet": false,
+    "symbol": "speedrun",
+    "t": 1798757837.676129
+   },
+   {
+    "dauer": 242.78416514396667,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "ATcAtK2Hq8gWY5NrrfDCiqR8sHmzMxxz95robgU91HNE",
+    "name": "Bot",
+    "sol": 0.7200400500000004,
+    "spaet": false,
+    "symbol": "BOT",
+    "t": 1798757955.9877846
+   },
+   {
+    "dauer": 1.7057576179504395,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "AdZZbTMjBaYZgDVgpHRTJ18M65JtHseMy1iYXpajpump",
+    "name": "100M Before 2027",
+    "sol": 85.005359073,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1798757977.2140753
    }
   ],
   "uebersicht": 1798755314.7780435
