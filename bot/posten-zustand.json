@@ -1278,18 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10555,
+ "laeufe": 10556,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798698255.4719257
+   1798698255.4719257,
+   1798699821.8277445
   ],
   "stunde": [
-   {
-    "mint": "BBgAtHmS6xjnUMdRTnNSnF3qwePLrQMVvEsEizUrpump",
-    "spaet": true,
-    "t": 1798696195.1851335
-   },
    {
     "mint": "DgaHQjqvJctomQzNZbJXJhVUqsMn3LE5tgneytkCpump",
     "spaet": true,
@@ -1368,6 +1364,33 @@
     "mint": "8dxUfx6qXQLh2peZkiug17YU4sFjRpWxTNmJPLPxpump",
     "spaet": true,
     "t": 1798699410.4680684
+   },
+   {
+    "dauer": 258.9370424747467,
+    "ersteller_verkauft": true,
+    "kaeufer": 500,
+    "mint": "3xQtisEp7AJCztgQzWyACy8sB8kXnYuthxmCg3uWGoaT",
+    "name": "Fire Goat",
+    "sol": 86.47333934600016,
+    "spaet": false,
+    "symbol": "火羊",
+    "t": 1798699570.8217413
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "12G1TULFiDwmG76Z9iJ2RHr4njYAUAS7oWgqzo83pump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798699649.9529815
+   },
+   {
+    "mint": "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn",
+    "spaet": true,
+    "t": 1798699797.1751645
    }
   ],
   "uebersicht": 1798697955.2185886
