@@ -1278,7 +1278,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10536,
+ "laeufe": 10537,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1287,11 +1287,6 @@
    1798694306.2340708
   ],
   "stunde": [
-   {
-    "mint": "GfgQ9NwA5jmWbgjWu8r7VUdZhRKSXvRt5mzUtrH7pump",
-    "spaet": true,
-    "t": 1798690937.6176083
-   },
    {
     "dauer": 477.7030439376831,
     "ersteller_verkauft": false,
@@ -1491,6 +1486,28 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1798694132.4554183
+   },
+   {
+    "dauer": 270.8234968185425,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "61JCVC12f37fvafnfY5L55B8DdNS7zfWcPnBxPwnpump",
+    "name": "GainBro",
+    "sol": 2.215947147000005,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1798694338.6889
+   },
+   {
+    "dauer": 171.62122750282288,
+    "ersteller_verkauft": true,
+    "kaeufer": 444,
+    "mint": "CTBeQNqSekkBDU4hWHd3ohoaaMvovAF6bDt4kLNCpump",
+    "name": "Chungus the Squirrel",
+    "sol": 55.37215923399969,
+    "spaet": false,
+    "symbol": "Chungus",
+    "t": 1798694563.0702245
    }
   ],
   "uebersicht": 1798694306.2340708
