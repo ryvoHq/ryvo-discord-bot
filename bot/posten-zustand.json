@@ -1288,38 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10719,
+ "laeufe": 10720,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798741641.842402,
    1798742542.111383,
    1798742542.111383,
-   1798743742.2503388
+   1798743742.2503388,
+   1798745281.9193103
   ],
   "stunde": [
-   {
-    "dauer": 5.9212563037872314,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "BUyApP7YYfUQJdGhvUYUcBFM5fdWoUo6vGmxDxx5pump",
-    "name": "Ape in Suit",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SUIT",
-    "t": 1798741387.9120848
-   },
-   {
-    "dauer": 256.7538344860077,
-    "ersteller_verkauft": true,
-    "kaeufer": 561,
-    "mint": "7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump",
-    "name": "The First Play",
-    "sol": 85.14654077699963,
-    "spaet": false,
-    "symbol": "1st",
-    "t": 1798741603.5759768
-   },
    {
     "dauer": 136.07718086242676,
     "ersteller_verkauft": true,
@@ -1512,6 +1490,55 @@
     "mint": "F8TisEEQvBDm26ko5w7QvTn2gYRgfWgPzRUqkrpdvYJ4",
     "spaet": true,
     "t": 1798744930.4436724
+   },
+   {
+    "dauer": 148.5280511379242,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "9ZoXsa8ueioPCZDeTr4de7LQ8asjqf61wjZ9HXR5pump",
+    "name": "HANS",
+    "sol": 0.3033725770000001,
+    "spaet": false,
+    "symbol": "HANS",
+    "t": 1798745013.486017
+   },
+   {
+    "dauer": 37.96531820297241,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Fh54pFr4QZvfH7rMVFyTKuSFrgB6tj79Vibz1xGVpump",
+    "name": "10 Million Before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "10MB2027",
+    "t": 1798745098.3544436
+   },
+   {
+    "dauer": 261.6387097835541,
+    "ersteller_verkauft": true,
+    "kaeufer": 526,
+    "mint": "2pNSLs8qiWfLdPTnKr6ue4hePzcuybZbhpUqaK4ipump",
+    "name": "Vatican Max",
+    "sol": 70.36018852799988,
+    "spaet": false,
+    "symbol": "VMAX",
+    "t": 1798745215.3436723
+   },
+   {
+    "mint": "8YA5LYLQ1emh241dfeayoQyEc5PXv2ntaT4hvnCopump",
+    "spaet": true,
+    "t": 1798745251.875452
+   },
+   {
+    "dauer": 208.19933795928955,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "EVqit3a7ZybRhw1YH4rexHiQx5fHAgAZ6hU7MVQXpump",
+    "name": "XAU/usdt",
+    "sol": -0.08715966599999996,
+    "spaet": false,
+    "symbol": "XADT",
+    "t": 1798745263.9401371
    }
   ],
   "uebersicht": 1798743442.2076592
