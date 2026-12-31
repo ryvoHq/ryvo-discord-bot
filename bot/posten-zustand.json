@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10743,
+ "laeufe": 10744,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,33 +1298,6 @@
    1798751667.6800702
   ],
   "stunde": [
-   {
-    "mint": "6gvupBxDPRXhgyzspA3a4Mw4JDoLuLTE5X9TbhNhpump",
-    "spaet": true,
-    "t": 1798748115.1375952
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HDHJsM8GWsnRkhX8wgvDknFs152rfUQhVet5YTKPpump",
-    "name": "United States Federal Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USFF",
-    "t": 1798748163.101158
-   },
-   {
-    "dauer": 93.16527462005615,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "D9d1xsVCTtEEEs58WPNamGtyntcjfpqGpSm8pVgtpump",
-    "name": "BillionaireBoysClub",
-    "sol": 0.11348809499999997,
-    "spaet": false,
-    "symbol": "BBC",
-    "t": 1798748169.2875023
-   },
    {
     "dauer": 274.17608070373535,
     "ersteller_verkauft": true,
@@ -1584,6 +1557,38 @@
     "spaet": false,
     "symbol": "TWOBOY",
     "t": 1798751420.9624307
+   },
+   {
+    "dauer": 522.2886774539948,
+    "ersteller_verkauft": true,
+    "kaeufer": 6,
+    "mint": "9XA3LqW55UodwkqoshrLC9is4PmwKLmcBCiYHS39pump",
+    "name": "$1M MC in 10 hours.",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "1M",
+    "t": 1798751711.4725294
+   },
+   {
+    "mint": "9yE2NMjBAApvNcser8qkGcdQxy8RRa5vo6SCyLTgpump",
+    "spaet": true,
+    "t": 1798751871.677243
+   },
+   {
+    "mint": "BVQFCt5Xc5TqpV2h9eJpFf8tRhBdCHig1tVC9rV3pump",
+    "spaet": true,
+    "t": 1798751907.6259673
+   },
+   {
+    "dauer": 415.5369017124176,
+    "ersteller_verkauft": true,
+    "kaeufer": 75,
+    "mint": "y3GFyvNW6pRKZhBgeHG1T2RnVxJSb8QdufzAgpPpump",
+    "name": "5280 Crystals",
+    "sol": 87.02818498,
+    "spaet": false,
+    "symbol": "5280",
+    "t": 1798751919.7877126
    }
   ],
   "uebersicht": 1798751667.6800702
