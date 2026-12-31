@@ -1288,31 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10686,
+ "laeufe": 10687,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798733106.0615447,
    1798734305.3538518,
-   1798734606.6379936
+   1798734606.6379936,
+   1798736147.9936597
   ],
   "stunde": [
-   {
-    "mint": "1RVasnEZqezFHVk4vHuGiUzeGWrkMKdPLSSfofkpump",
-    "spaet": true,
-    "t": 1798732327.4354053
-   },
-   {
-    "dauer": 17.31472945213318,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "De9ZP9zgUAbVT7wMFNvWmitN31GZmeWWTQLHTnKrpump",
-    "name": "Auda City",
-    "sol": 69.736898631,
-    "spaet": false,
-    "symbol": "AudaCity",
-    "t": 1798732477.1477852
-   },
    {
     "mint": "57mbshqT7outUuY3AesoMXEGAzzKhJEr9bYQsJ5upump",
     "spaet": true,
@@ -1496,9 +1481,25 @@
     "mint": "94wrpS9bMYguPRPuPZt8TmQN1YZ1avftpUvpE9m6pump",
     "spaet": true,
     "t": 1798735405.368903
+   },
+   {
+    "dauer": 610.2221426963806,
+    "ersteller_verkauft": true,
+    "kaeufer": 342,
+    "mint": "DJuEQZHdLVUtTsiSwv6EtxJCcP6fPutiiPd4xjippump",
+    "name": "gawt",
+    "sol": 87.62788893000011,
+    "spaet": false,
+    "symbol": "gawt",
+    "t": 1798735864.967217
+   },
+   {
+    "mint": "mC298SFeyG4qX7cnPwMn5mFWqELsCvGg3nuJRmdpump",
+    "spaet": true,
+    "t": 1798735975.6318643
    }
   ],
-  "uebersicht": 1798732163.0600734
+  "uebersicht": 1798736147.9936597
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
