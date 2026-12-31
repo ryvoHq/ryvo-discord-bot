@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10690,
+ "laeufe": 10691,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,28 +1298,6 @@
    1798737046.89115
   ],
   "stunde": [
-   {
-    "dauer": 172.14014506340027,
-    "ersteller_verkauft": false,
-    "kaeufer": 40,
-    "mint": "5D2k2qDJ2n158jKZR7z7vUAeRhxpVc92PzjLgpRmpump",
-    "name": "Auda City",
-    "sol": 85.18923155899992,
-    "spaet": false,
-    "symbol": "AudaCity",
-    "t": 1798733486.7749505
-   },
-   {
-    "dauer": 0.0012302398681640625,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "yt8Z58EBRv7wVKj7RvYD6RA7b786pXfRfwidoZUpump",
-    "name": "Don Tzu",
-    "sol": 85.00535905800002,
-    "spaet": false,
-    "symbol": "唐子兵法",
-    "t": 1798733492.3118181
-   },
    {
     "dauer": 230.30120515823364,
     "ersteller_verkauft": false,
@@ -1476,6 +1454,17 @@
     "spaet": false,
     "symbol": "1M",
     "t": 1798736813.962757
+   },
+   {
+    "dauer": 1307.8482620716095,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "AA9bSrgfLZiqUYP789KXB3iwsbM3JNu55L7QBTd5pump",
+    "name": "Feral Specter",
+    "sol": -0.10805097200000022,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1798737103.7979214
    }
   ],
   "uebersicht": 1798736147.9936597
