@@ -1296,19 +1296,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10774,
+ "laeufe": 10775,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798757155.7747898,
-   1798757155.7747898
+   1798757155.7747898,
+   1798760541.9561186
   ],
   "stunde": [
-   {
-    "mint": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump",
-    "spaet": true,
-    "t": 1798756792.5605567
-   },
    {
     "dauer": 245.44722151756287,
     "ersteller_verkauft": true,
@@ -1588,6 +1584,28 @@
     "mint": "a3JCDxHmvuNMpgqgPhfGPPmknLik8nxg4jMXwCypump",
     "spaet": true,
     "t": 1798759943.8204489
+   },
+   {
+    "dauer": 203.8870725631714,
+    "ersteller_verkauft": true,
+    "kaeufer": 523,
+    "mint": "8GT3hBBa2PwoPUZvkBsKo8LQ9W5gGYE13jgkPg2eMM1R",
+    "name": "AJAX",
+    "sol": 78.29970856899968,
+    "spaet": false,
+    "symbol": "AJAX",
+    "t": 1798760304.7624428
+   },
+   {
+    "dauer": 51.04599213600159,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "5LcjDmBn3sXJL92QSywGRcNaUvkuH23F41UL3Jiipump",
+    "name": "JUMP COIN",
+    "sol": 1.3378981579999998,
+    "spaet": false,
+    "symbol": "JUMP",
+    "t": 1798760494.8953016
    }
   ],
   "uebersicht": 1798758955.6076267
