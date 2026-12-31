@@ -1288,26 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10724,
+ "laeufe": 10725,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798743742.2503388,
    1798745281.9193103,
-   1798746182.3149748
+   1798746182.3149748,
+   1798746781.9727066
   ],
   "stunde": [
-   {
-    "dauer": 336.1983435153961,
-    "ersteller_verkauft": true,
-    "kaeufer": 748,
-    "mint": "3ZwWFFqcAPkdTuJDLX3zJCbmFqbkQouUY5wgs2aWpump",
-    "name": "10M Before 2027",
-    "sol": 74.70418814399956,
-    "spaet": false,
-    "symbol": "10M",
-    "t": 1798742957.7641625
-   },
    {
     "dauer": 1340.828373670578,
     "ersteller_verkauft": false,
@@ -1538,6 +1528,38 @@
     "spaet": false,
     "symbol": "2027HS",
     "t": 1798746243.8917983
+   },
+   {
+    "dauer": 1026.741453409195,
+    "ersteller_verkauft": true,
+    "kaeufer": 851,
+    "mint": "GV1UDtLyBeHhuhVTKqGf9VuQw3AgoVcVDJ2Q5xUFpump",
+    "name": "A New Beginning",
+    "sol": 69.1515314469996,
+    "spaet": false,
+    "symbol": "Q1",
+    "t": 1798746536.1464593
+   },
+   {
+    "dauer": 161.63392400741577,
+    "ersteller_verkauft": true,
+    "kaeufer": 107,
+    "mint": "Dh1y8jczdDH7PbH2CXeGcnuovwqfsuTp6ZtKFvwRpump",
+    "name": "HUMANITY'S LAST NYE",
+    "sol": 85.00535924699996,
+    "spaet": false,
+    "symbol": "HLN",
+    "t": 1798746631.1406434
+   },
+   {
+    "mint": "xBGbxiQ1k6wMw49rT5snphWrY8nkihy7qunmtHapump",
+    "spaet": true,
+    "t": 1798746713.692682
+   },
+   {
+    "mint": "8vPHi9Lg6omYDAmEKgvsNJwRVHwbJa2EoycF4Gixpump",
+    "spaet": true,
+    "t": 1798746771.7924929
    }
   ],
   "uebersicht": 1798743442.2076592
