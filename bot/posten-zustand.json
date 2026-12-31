@@ -1283,33 +1283,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10612,
+ "laeufe": 10613,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798715703.336622
+  ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "zz5TV54e3tfRjBYZSepLqanSAsNnfuKQeATkYpypump",
-    "name": "United Gold Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798711998.8438814
-   },
-   {
-    "dauer": 219.50056672096252,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "Abi7C7XWD2AUZfDuwy2WzfskBmwRc8Ur6BgEV5L1pump",
-    "name": "pepin",
-    "sol": -0.7766434030000003,
-    "spaet": false,
-    "symbol": "pepin",
-    "t": 1798712074.744395
-   },
    {
     "mint": "5SjmsjbzWzeEESVP3UCmjxZBm4mvdeyUXvB7PGcTpump",
     "spaet": true,
@@ -1427,6 +1407,28 @@
     "spaet": false,
     "symbol": "USPR",
     "t": 1798715312.7712264
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cUvrBVgbJavWpQDzMKeBhE2rRu7XKX2dqkb5fVspump",
+    "name": "Global Trust Fund System",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GTFS",
+    "t": 1798715416.7968545
+   },
+   {
+    "dauer": 613.7738151550293,
+    "ersteller_verkauft": true,
+    "kaeufer": 760,
+    "mint": "GYDZrHLa4zTqNAjKJtUKXYW78yL27dphHGJfbLWqpump",
+    "name": "Self Aware Meme",
+    "sol": 84.90378463399956,
+    "spaet": false,
+    "symbol": "SAM",
+    "t": 1798715619.3899658
    }
   ],
   "uebersicht": 1798713256.4345756
