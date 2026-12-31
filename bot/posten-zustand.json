@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10764,
+ "laeufe": 10765,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,22 +1306,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "mint": "3b8FifXNPsZWU6prjg8akA1q9dEo9wbuanaCX8rkX9e6",
-    "spaet": true,
-    "t": 1798753879.30219
-   },
-   {
-    "dauer": 179.21464443206787,
-    "ersteller_verkauft": true,
-    "kaeufer": 625,
-    "mint": "4RkkMJQZJ2NjXKCo7eqn4gqdcG5mjwHSUsJLBAoapump",
-    "name": "Max News",
-    "sol": 86.98547247199988,
-    "spaet": false,
-    "symbol": "MAX24",
-    "t": 1798753997.718112
-   },
    {
     "dauer": 380.09432315826416,
     "ersteller_verkauft": true,
@@ -1582,6 +1566,11 @@
     "spaet": false,
     "symbol": "MOG",
     "t": 1798757415.7538595
+   },
+   {
+    "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump",
+    "spaet": true,
+    "t": 1798757628.1988227
    }
   ],
   "uebersicht": 1798755314.7780435
