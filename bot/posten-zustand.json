@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10731,
+ "laeufe": 10732,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,33 +1298,6 @@
    1798747382.4684856
   ],
   "stunde": [
-   {
-    "dauer": 351.7832098007202,
-    "ersteller_verkauft": false,
-    "kaeufer": 397,
-    "mint": "AZWcnfzkEDrfMfGwM4RkuiDXN2Jr9jJSpzUizF1Tpump",
-    "name": "100m before 2027",
-    "sol": 29.41370509800003,
-    "spaet": false,
-    "symbol": "100m",
-    "t": 1798744919.7429166
-   },
-   {
-    "mint": "F8TisEEQvBDm26ko5w7QvTn2gYRgfWgPzRUqkrpdvYJ4",
-    "spaet": true,
-    "t": 1798744930.4436724
-   },
-   {
-    "dauer": 148.5280511379242,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "9ZoXsa8ueioPCZDeTr4de7LQ8asjqf61wjZ9HXR5pump",
-    "name": "HANS",
-    "sol": 0.3033725770000001,
-    "spaet": false,
-    "symbol": "HANS",
-    "t": 1798745013.486017
-   },
    {
     "dauer": 37.96531820297241,
     "ersteller_verkauft": false,
@@ -1609,6 +1582,61 @@
     "spaet": false,
     "symbol": "BBC",
     "t": 1798748169.2875023
+   },
+   {
+    "dauer": 274.17608070373535,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "HkjGZdEnSz55eNzM8TNHzMTZRV4nWGjtks5DvUXqpump",
+    "name": "FreakHouse",
+    "sol": 0.06484831199999992,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1798748398.2405994
+   },
+   {
+    "dauer": 6.778436183929443,
+    "ersteller_verkauft": true,
+    "kaeufer": 78,
+    "mint": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump",
+    "name": "100m MC Before 2027",
+    "sol": 66.88605332899998,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798748423.3354175
+   },
+   {
+    "dauer": 4.408780336380005,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "9ZFUViXi1Z9rxAXCuuN2DZ7r7YSYfyiXqnkDtAS5pump",
+    "name": "chutgpt",
+    "sol": 29.399566854,
+    "spaet": false,
+    "symbol": "chutgpt",
+    "t": 1798748467.2507002
+   },
+   {
+    "dauer": 142.07263565063477,
+    "ersteller_verkauft": true,
+    "kaeufer": 111,
+    "mint": "DBC6Pdcc1uENDVXmUCnmWRMydXhPFNS5eQxeh71Rpump",
+    "name": "Elon Musk Metacoin",
+    "sol": 78.10168478700014,
+    "spaet": false,
+    "symbol": "Rocketman",
+    "t": 1798748539.6661937
+   },
+   {
+    "dauer": 58.9494526386261,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "FfzaD6Uy4jBNvMcdUzz6kweLZYDj5KHbLtCHUEHApump",
+    "name": "1000x RHINO",
+    "sol": 0.42560118999999996,
+    "spaet": false,
+    "symbol": "1000xRHIN",
+    "t": 1798748568.966205
    }
   ],
   "uebersicht": 1798747082.2871923
