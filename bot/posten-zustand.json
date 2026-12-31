@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10708,
+ "laeufe": 10709,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1296,16 +1296,6 @@
    1798741641.842402
   ],
   "stunde": [
-   {
-    "mint": "HU6iKJsH7hLqGnMmfNdnEaeXee9tjy2yXD1JqRmfpump",
-    "spaet": true,
-    "t": 1798738578.0549526
-   },
-   {
-    "mint": "3nZNTM55g1pj6pvqQz4BNkdkuwMybuK9CZti5cdMpump",
-    "spaet": true,
-    "t": 1798738616.369268
-   },
    {
     "dauer": 151.7614290714264,
     "ersteller_verkauft": true,
@@ -1477,6 +1467,22 @@
     "spaet": false,
     "symbol": "Boy",
     "t": 1798741907.9827895
+   },
+   {
+    "dauer": 282.4302656650543,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "E6EkaU9fMxJtcPCEPLrSXU4mzeaq9BKoboXE138tpump",
+    "name": "green cat",
+    "sol": 0.1058565140000001,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1798741945.4339976
+   },
+   {
+    "mint": "E64pKHeDNESENnSvZAARKz2cxeW1h8PHDNVRqZm9pump",
+    "spaet": true,
+    "t": 1798742213.7103217
    }
   ],
   "uebersicht": 1798739795.209486
