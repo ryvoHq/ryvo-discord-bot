@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10624,
+ "laeufe": 10625,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,39 +1293,6 @@
    1798718450.7587042
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VYE8kk4M9eVRyRmw11NvijaUTFvjPga9UrMVTGZpump",
-    "name": "United States Oil Ventures",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1798715251.076267
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7qjQKxAR5Hd2HgArXW6sKaZizLn6tGqcP62bZeHpump",
-    "name": "United States Power Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USPR",
-    "t": 1798715312.7712264
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "cUvrBVgbJavWpQDzMKeBhE2rRu7XKX2dqkb5fVspump",
-    "name": "Global Trust Fund System",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1798715416.7968545
-   },
    {
     "dauer": 613.7738151550293,
     "ersteller_verkauft": true,
@@ -1511,6 +1478,17 @@
     "spaet": false,
     "symbol": "Zerebro",
     "t": 1798718326.4843943
+   },
+   {
+    "dauer": 54.81496334075928,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "GtUBQs8iJoNDj89xvNHwMkX1aMa99zyFpqMzVvjXrcV7",
+    "name": "Sunny Owl",
+    "sol": 0.11744162100000026,
+    "spaet": false,
+    "symbol": "OWL",
+    "t": 1798718939.5020032
    }
   ],
   "uebersicht": 1798716903.273107
