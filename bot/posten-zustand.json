@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10488,
+ "laeufe": 10489,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1285,22 +1285,6 @@
    1798679929.627355
   ],
   "stunde": [
-   {
-    "mint": "Dn1rZ15qQ9bM2e212MZBVFe6bXptZDThozVetkAE4E5b",
-    "spaet": true,
-    "t": 1798677510.475765
-   },
-   {
-    "dauer": 90.10306453704834,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "HSuFqzPG7NCh4v6GQrgsx1UfZQcZk8PexuKahgmspump",
-    "name": "Tren bear",
-    "sol": 0.26786161999999997,
-    "spaet": false,
-    "symbol": "TB",
-    "t": 1798677566.3565156
-   },
    {
     "dauer": 53.82934284210205,
     "ersteller_verkauft": true,
@@ -1478,6 +1462,17 @@
     "mint": "7foePXjsyhza3BQZSA1mKaxTdB9ZWQXJcHTRtHt5pump",
     "spaet": true,
     "t": 1798680520.078684
+   },
+   {
+    "dauer": 592.0850014686584,
+    "ersteller_verkauft": true,
+    "kaeufer": 70,
+    "mint": "6sEZY5wxHqs6qE4TygpvVUD6eMs7wNdH73PovzfNxtnZ",
+    "name": "Anthropig",
+    "sol": 27.544631036,
+    "spaet": false,
+    "symbol": "Anthropig",
+    "t": 1798680916.5463116
    }
   ],
   "uebersicht": 1798679029.6178873
