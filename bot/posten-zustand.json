@@ -1277,22 +1277,13 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10500,
+ "laeufe": 10501,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798684542.5128493
+  ],
   "stunde": [
-   {
-    "dauer": 592.0850014686584,
-    "ersteller_verkauft": true,
-    "kaeufer": 70,
-    "mint": "6sEZY5wxHqs6qE4TygpvVUD6eMs7wNdH73PovzfNxtnZ",
-    "name": "Anthropig",
-    "sol": 27.544631036,
-    "spaet": false,
-    "symbol": "Anthropig",
-    "t": 1798680916.5463116
-   },
    {
     "dauer": 42.55756425857544,
     "ersteller_verkauft": false,
@@ -1484,6 +1475,22 @@
     "spaet": false,
     "symbol": "ROBLOX",
     "t": 1798684214.0930264
+   },
+   {
+    "dauer": 418.8308880329132,
+    "ersteller_verkauft": false,
+    "kaeufer": 573,
+    "mint": "G1fGEQaqu6PeonauCqCJEvKSrwJUtmdngzL9Uxpmpump",
+    "name": "Pension Pete",
+    "sol": 88.83167925500001,
+    "spaet": false,
+    "symbol": "PETE",
+    "t": 1798684294.488499
+   },
+   {
+    "mint": "2YQqGbehWG1nHcTvNZQnBUAT5MWhcjjhB6LfdRvTpump",
+    "spaet": true,
+    "t": 1798684416.444454
    }
   ],
   "uebersicht": 1798682696.9642725
