@@ -3,7 +3,7 @@
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-31",
  "ebenen_krypto": "2026-12-31",
- "ebenen_trad": "2026-12-30",
+ "ebenen_trad": "2026-12-31",
  "ezb_tag": "2026-12-30",
  "gesehen": [
   "https://tribune.com.pk/story/2648273/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
@@ -1283,58 +1283,16 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10622,
+ "laeufe": 10623,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798715703.336622,
    1798716002.9748895,
-   1798716002.9748895
+   1798716002.9748895,
+   1798718450.7587042
   ],
   "stunde": [
-   {
-    "mint": "FeBG3gDpRWijuDKPpnDQAEeB9c9eJ7jAzqaxxH3vpump",
-    "spaet": true,
-    "t": 1798714602.0118523
-   },
-   {
-    "mint": "9sFAFgkWq3KUL6GY5J5PtrAeY32qEiT2PxiYGEqnL3LA",
-    "spaet": true,
-    "t": 1798714679.1028373
-   },
-   {
-    "dauer": 95.86846971511841,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "2gogrV7AQwK2bSxoBberJCTyoSNJYWFGHKT54ZsdBkfY",
-    "name": "Cosmic Routing",
-    "sol": 0.12020869599999984,
-    "spaet": false,
-    "symbol": "COSMICRO",
-    "t": 1798714687.708193
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "gyLxM7PXHQWv2euVF9GRWMbJAZzew7FoT27bExZpump",
-    "name": "Digital Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOF",
-    "t": 1798714727.5042698
-   },
-   {
-    "dauer": 67.76746964454651,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "29Q4U59qQ3ywuR4bgp9YRZf5GShAFKke8fLrNiGapump",
-    "name": "Year of the Sheep",
-    "sol": 0.6498193040000004,
-    "spaet": false,
-    "symbol": "Sheep",
-    "t": 1798714757.6209717
-   },
    {
     "dauer": 272.36925196647644,
     "ersteller_verkauft": true,
@@ -1553,6 +1511,17 @@
     "mint": "5T4yNP1nBsRjFMZBZMUjkzFHk7JkgBN7iiv7RXgt1XrX",
     "spaet": true,
     "t": 1798717893.853057
+   },
+   {
+    "dauer": 553.2696392536163,
+    "ersteller_verkauft": true,
+    "kaeufer": 411,
+    "mint": "6m6aN5YFrRK3H8q8RiB7pNM6kHJse14s7Cqmcf5Epump",
+    "name": "Zerebro",
+    "sol": 106.83573945499998,
+    "spaet": false,
+    "symbol": "Zerebro",
+    "t": 1798718326.4843943
    }
   ],
   "uebersicht": 1798716903.273107
