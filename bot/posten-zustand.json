@@ -1283,25 +1283,16 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10653,
+ "laeufe": 10654,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798724573.2549458,
    1798725473.3685932,
-   1798726072.9664936
+   1798726072.9664936,
+   1798727014.6643567
   ],
   "stunde": [
-   {
-    "mint": "AVSQruQzj8rnvHrSo4yPyMyThcLuHkKeoXCHys3xpump",
-    "spaet": true,
-    "t": 1798723221.7668655
-   },
-   {
-    "mint": "2R5L7byVhqH5sUGCwqpFrbSG4vSGRRnhRAW5Fg76pump",
-    "spaet": true,
-    "t": 1798723352.9609494
-   },
    {
     "dauer": 136.80238342285156,
     "ersteller_verkauft": true,
@@ -1484,6 +1475,28 @@
     "mint": "Gfq2qmbkrYahDe3QuKducYDMSsi4wzwE8AQBxwmmpump",
     "spaet": true,
     "t": 1798726384.8936112
+   },
+   {
+    "dauer": 755.8122079372406,
+    "ersteller_verkauft": true,
+    "kaeufer": 653,
+    "mint": "6YcKP3NMjUpGKZRDhCsf78YYYiMqM9qjXrcwrcQcSBQj",
+    "name": "Afterglow",
+    "sol": 74.83040847199983,
+    "spaet": false,
+    "symbol": "Afterglow",
+    "t": 1798726896.3586326
+   },
+   {
+    "dauer": 125.61617159843445,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "56HJzYegrcf9urnn3xUA4JToe58bq1VB9rwBkva8pump",
+    "name": "Dopagaki",
+    "sol": 85.00535910499997,
+    "spaet": false,
+    "symbol": "ドパガキ",
+    "t": 1798727000.182333
    }
   ],
   "uebersicht": 1798724872.5913382
