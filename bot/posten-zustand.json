@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10710,
+ "laeufe": 10711,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,22 +1298,6 @@
    1798742542.111383
   ],
   "stunde": [
-   {
-    "mint": "4Vobiyq7iRuPQLKiPz44Rk7ByTiT6s1sRpq4eKHipump",
-    "spaet": true,
-    "t": 1798739052.7825372
-   },
-   {
-    "dauer": 156.58515667915344,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "29R5KYHqAw1FnJ6bg68yyXXNnUU3gtiHHjKporUbpump",
-    "name": "BootyCoin",
-    "sol": 0.3556037619999998,
-    "spaet": false,
-    "symbol": "BOOTY",
-    "t": 1798739238.0317028
-   },
    {
     "dauer": 41.56222867965698,
     "ersteller_verkauft": false,
@@ -1501,6 +1485,28 @@
     "spaet": false,
     "symbol": "FALCONPAD",
     "t": 1798742507.7754173
+   },
+   {
+    "dauer": 153.35103964805603,
+    "ersteller_verkauft": true,
+    "kaeufer": 252,
+    "mint": "7wLsY1G1wLAtyN7gmGLtsZK8bbfCkh1mMacqRZthpump",
+    "name": "AI Chernobyl",
+    "sol": 87.64810440700005,
+    "spaet": false,
+    "symbol": "CHERNOBYL",
+    "t": 1798742617.775469
+   },
+   {
+    "dauer": 290.0551631450653,
+    "ersteller_verkauft": false,
+    "kaeufer": 549,
+    "mint": "BRqGSabX5JF67j2VgvmFq91rXjEn7dPDWrKoAWASpump",
+    "name": "Self-Improving Marker Maker",
+    "sol": 90.25400866399994,
+    "spaet": false,
+    "symbol": "SIMM",
+    "t": 1798742663.5040498
    }
   ],
   "uebersicht": 1798739795.209486
