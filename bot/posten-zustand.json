@@ -1272,7 +1272,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10478,
+ "laeufe": 10479,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1282,27 +1282,6 @@
    1798678130.0514395
   ],
   "stunde": [
-   {
-    "dauer": 38.41278624534607,
-    "ersteller_verkauft": false,
-    "kaeufer": 44,
-    "mint": "gmNetqEsfqCuroYk3jtfCyNUZ8dULEK1zNVniESpump",
-    "name": "rat-sdk",
-    "sol": 26.65309615899999,
-    "spaet": false,
-    "symbol": "RAT",
-    "t": 1798674606.0346096
-   },
-   {
-    "mint": "3ncovMmTbzbHv2P9HYYuFpGHxyAG7My4b9cvSfDWSBjA",
-    "spaet": true,
-    "t": 1798674699.497723
-   },
-   {
-    "mint": "678kQDx9TThjnEkgPWJvfDVZLAumzTvKHYJghadQpump",
-    "spaet": true,
-    "t": 1798674791.7406323
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1481,6 +1460,11 @@
     "mint": "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6",
     "spaet": true,
     "t": 1798678028.3323429
+   },
+   {
+    "mint": "EYExcE7VVDWMuKLhRWpViEimLJpgmejGu1ZPCkYp4ucR",
+    "spaet": true,
+    "t": 1798678175.7538044
    }
   ],
   "uebersicht": 1798675382.0084958
