@@ -1283,25 +1283,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10600,
+ "laeufe": 10601,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798708708.9420435,
    1798709908.8445098
   ],
   "stunde": [
-   {
-    "dauer": 428.2310130596161,
-    "ersteller_verkauft": false,
-    "kaeufer": 503,
-    "mint": "HCXbVAa4TxnDSJfiN3iUc82Ko6kNyu3JTciLVJfcpump",
-    "name": "First coin  in",
-    "sol": 51.63796308499968,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798708635.8422213
-   },
    {
     "mint": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
     "spaet": true,
@@ -1425,6 +1413,17 @@
     "spaet": false,
     "symbol": "UGR",
     "t": 1798711998.8438814
+   },
+   {
+    "dauer": 219.50056672096252,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "Abi7C7XWD2AUZfDuwy2WzfskBmwRc8Ur6BgEV5L1pump",
+    "name": "pepin",
+    "sol": -0.7766434030000003,
+    "spaet": false,
+    "symbol": "pepin",
+    "t": 1798712074.744395
    }
   ],
   "uebersicht": 1798709608.7626123
