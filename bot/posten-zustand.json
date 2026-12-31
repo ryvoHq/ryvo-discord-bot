@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10523,
+ "laeufe": 10524,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1285,17 +1285,6 @@
    1798690355.0908113
   ],
   "stunde": [
-   {
-    "dauer": 127.1491630077362,
-    "ersteller_verkauft": false,
-    "kaeufer": 58,
-    "mint": "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump",
-    "name": "SOLICUP",
-    "sol": 66.20074733899997,
-    "spaet": false,
-    "symbol": "SOLICUP",
-    "t": 1798687064.9749365
-   },
    {
     "dauer": 56.04580783843994,
     "ersteller_verkauft": false,
@@ -1435,6 +1424,11 @@
     "spaet": false,
     "symbol": "DAIZU",
     "t": 1798690108.430918
+   },
+   {
+    "mint": "GfgQ9NwA5jmWbgjWu8r7VUdZhRKSXvRt5mzUtrH7pump",
+    "spaet": true,
+    "t": 1798690937.6176083
    }
   ],
   "uebersicht": 1798690654.8760018
