@@ -1270,19 +1270,15 @@
  "lab_scan": "2026-12-30",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10467,
+ "laeufe": 10468,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798672002.5357492,
-   1798672303.296188
+   1798672303.296188,
+   1798675382.0084958
   ],
   "stunde": [
-   {
-    "mint": "4q7YxjYiAcvF51PHZEyrLnYXEKhZoQnvoRPpLs6ypump",
-    "spaet": true,
-    "t": 1798671499.3187602
-   },
    {
     "dauer": 132.19569969177246,
     "ersteller_verkauft": true,
@@ -1494,9 +1490,31 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798674967.5545213
+   },
+   {
+    "dauer": 514.5990138053894,
+    "ersteller_verkauft": false,
+    "kaeufer": 691,
+    "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump",
+    "name": "This will run & fly",
+    "sol": 57.536344333999715,
+    "spaet": false,
+    "symbol": "HORSEFLY",
+    "t": 1798675200.1900723
+   },
+   {
+    "dauer": 129.37221693992615,
+    "ersteller_verkauft": true,
+    "kaeufer": 83,
+    "mint": "4G4iBKnNYFf9JdVwHdLjQVjppPX5vEZ6bcwkMgwspump",
+    "name": "20267",
+    "sol": 76.058898788,
+    "spaet": false,
+    "symbol": "20267",
+    "t": 1798675269.2965937
    }
   ],
-  "uebersicht": 1798671055.8386765
+  "uebersicht": 1798675382.0084958
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
