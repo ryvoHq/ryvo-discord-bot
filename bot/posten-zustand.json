@@ -1283,25 +1283,15 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10591,
+ "laeufe": 10592,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798707148.3011642,
-   1798708708.9420435
+   1798708708.9420435,
+   1798709908.8445098
   ],
   "stunde": [
-   {
-    "dauer": 58.74361991882324,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "6uc53prMYe5eqJmaj6JmZ8fCoxNQfbg8QDtyZ4vQpump",
-    "name": "cat cow",
-    "sol": 1.256778574,
-    "spaet": false,
-    "symbol": "$CCOW",
-    "t": 1798706105.2598817
-   },
    {
     "mint": "4UcMRgd11tqiobPeKr7C25vKeV7nXs8CRfoX7u2opump",
     "spaet": true,
@@ -1413,6 +1403,39 @@
     "spaet": false,
     "symbol": "WHOSRIGHT",
     "t": 1798709531.414352
+   },
+   {
+    "dauer": 166.29786849021912,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "FXkEDPjW2aw5HkJL6X5YNyN2cPdLesmstYrqj3rRpump",
+    "name": "Savage Piranha",
+    "sol": 0.1578970739999998,
+    "spaet": false,
+    "symbol": "SAVPIR",
+    "t": 1798709636.2179525
+   },
+   {
+    "dauer": 1151.3393647670746,
+    "ersteller_verkauft": false,
+    "kaeufer": 433,
+    "mint": "9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq",
+    "name": "Pluto",
+    "sol": 76.0438791399999,
+    "spaet": false,
+    "symbol": "PLUTO",
+    "t": 1798709752.1240761
+   },
+   {
+    "dauer": 76.79387831687927,
+    "ersteller_verkauft": true,
+    "kaeufer": 84,
+    "mint": "4PKw5AiBCfaYanzeY5d2L1UvXUQJNL3a4N4tyqjApump",
+    "name": "Pope Leo XIV Horse",
+    "sol": 85.005359202,
+    "spaet": false,
+    "symbol": "Proton",
+    "t": 1798709845.4902422
    }
   ],
   "uebersicht": 1798709608.7626123
