@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10627,
+ "laeufe": 10628,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,17 +1293,6 @@
    1798719646.2890263
   ],
   "stunde": [
-   {
-    "dauer": 304.32500314712524,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "D2vZrEP9kTND8d9rodML8tfgQoKoRv6ekjLud6QBpump",
-    "name": "DICE",
-    "sol": 0.0024358809999999835,
-    "spaet": false,
-    "symbol": "DICE",
-    "t": 1798716191.4166322
-   },
    {
     "dauer": 53.05049514770508,
     "ersteller_verkauft": true,
@@ -1472,6 +1461,27 @@
     "spaet": false,
     "symbol": "GABL",
     "t": 1798719502.8756123
+   },
+   {
+    "mint": "GHqNQf6A3fucJKexoGEajW9eyxH5GEALJXAYV25adqHC",
+    "spaet": true,
+    "t": 1798719674.4293578
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ApTakKtThdVpUVJksBcqapF8TPyC4ghbViihUpWUpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798719779.728984
+   },
+   {
+    "mint": "3dfEFcgE8Bw3BiGqg6VB3yBUsHTE2RqwMtBzmiX4pump",
+    "spaet": true,
+    "t": 1798719875.7327075
    }
   ],
   "uebersicht": 1798716903.273107
