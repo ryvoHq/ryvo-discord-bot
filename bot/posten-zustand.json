@@ -1283,24 +1283,15 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10664,
+ "laeufe": 10665,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798727014.6643567,
-   1798728814.786829
+   1798728814.786829,
+   1798730063.174284
   ],
   "stunde": [
-   {
-    "mint": "9v3mpiuAcq3wo8xHb2bZCoZ2EM2szpH7ZcQLuKa8Y5KD",
-    "spaet": true,
-    "t": 1798726341.9134023
-   },
-   {
-    "mint": "Gfq2qmbkrYahDe3QuKducYDMSsi4wzwE8AQBxwmmpump",
-    "spaet": true,
-    "t": 1798726384.8936112
-   },
    {
     "dauer": 755.8122079372406,
     "ersteller_verkauft": true,
@@ -1439,6 +1430,22 @@
     "mint": "4eQXYgRvf62snzrZZuHXFsRenMhnexxj3VCgBf4mpump",
     "spaet": true,
     "t": 1798729753.2980144
+   },
+   {
+    "mint": "9peQAxrvx9EWNHEkTfC3YNFvpYcraoZybscbVgvTpump",
+    "spaet": true,
+    "t": 1798729785.6695287
+   },
+   {
+    "dauer": 213.3820083141327,
+    "ersteller_verkauft": false,
+    "kaeufer": 476,
+    "mint": "4UoxS8iDHjiLgwpvfKfrfb2obeKvuinCxCdYVTe4pump",
+    "name": "Booty Coin",
+    "sol": 68.48228657500003,
+    "spaet": false,
+    "symbol": "BOOTY",
+    "t": 1798729859.8218803
    }
   ],
   "uebersicht": 1798728515.0359936
