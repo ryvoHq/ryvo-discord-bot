@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10512,
+ "laeufe": 10513,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1287,17 +1287,6 @@
    1798686042.818355
   ],
   "stunde": [
-   {
-    "dauer": 79.35626268386841,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "7GsyX9w7X4Xmo7BNkJxZQQQ48roeyf9Ks4FfcH5Spump",
-    "name": "ROBLOX",
-    "sol": 0.9381353640000003,
-    "spaet": false,
-    "symbol": "ROBLOX",
-    "t": 1798684214.0930264
-   },
    {
     "dauer": 418.8308880329132,
     "ersteller_verkauft": false,
@@ -1443,6 +1432,33 @@
     "spaet": false,
     "symbol": "ELON",
     "t": 1798687454.4507196
+   },
+   {
+    "mint": "4yv9iMed1ezoXkfVpvmpocZjHkz4HTEVFT8yg8bbJdHt",
+    "spaet": true,
+    "t": 1798687679.9425714
+   },
+   {
+    "dauer": 75.48297786712646,
+    "ersteller_verkauft": false,
+    "kaeufer": 197,
+    "mint": "AhAgdFe9EA9Sz66WVEBjcbuwvvPLRVAPkaGaDQScpump",
+    "name": "Carl Brutananadilewski",
+    "sol": 63.871394478999946,
+    "spaet": false,
+    "symbol": "CARL",
+    "t": 1798687755.9338148
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Q2GxR8EqCRBtXQydsHYpZ41UpseasHX4tMX5XBppump",
+    "name": "Pepe2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "PEPE2027",
+    "t": 1798687798.652687
    }
   ],
   "uebersicht": 1798686343.2062018
