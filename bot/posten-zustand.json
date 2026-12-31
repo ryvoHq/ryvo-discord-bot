@@ -1284,27 +1284,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10673,
+ "laeufe": 10674,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798728814.786829,
    1798730063.174284,
    1798730363.0908315,
    1798731862.872113
   ],
   "stunde": [
-   {
-    "dauer": 447.0306715965271,
-    "ersteller_verkauft": false,
-    "kaeufer": 598,
-    "mint": "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump",
-    "name": "The Fog",
-    "sol": 73.2544145819998,
-    "spaet": false,
-    "symbol": "FOG",
-    "t": 1798728610.9660294
-   },
    {
     "dauer": 61.84906530380249,
     "ersteller_verkauft": false,
@@ -1490,6 +1478,22 @@
     "spaet": false,
     "symbol": "AudaCity",
     "t": 1798732159.4078948
+   },
+   {
+    "mint": "1RVasnEZqezFHVk4vHuGiUzeGWrkMKdPLSSfofkpump",
+    "spaet": true,
+    "t": 1798732327.4354053
+   },
+   {
+    "dauer": 17.31472945213318,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "De9ZP9zgUAbVT7wMFNvWmitN31GZmeWWTQLHTnKrpump",
+    "name": "Auda City",
+    "sol": 69.736898631,
+    "spaet": false,
+    "symbol": "AudaCity",
+    "t": 1798732477.1477852
    }
   ],
   "uebersicht": 1798732163.0600734
