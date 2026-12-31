@@ -1283,27 +1283,16 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10625,
+ "laeufe": 10626,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798715703.336622,
    1798716002.9748895,
    1798716002.9748895,
-   1798718450.7587042
+   1798718450.7587042,
+   1798719346.4084938
   ],
   "stunde": [
-   {
-    "dauer": 613.7738151550293,
-    "ersteller_verkauft": true,
-    "kaeufer": 760,
-    "mint": "GYDZrHLa4zTqNAjKJtUKXYW78yL27dphHGJfbLWqpump",
-    "name": "Self Aware Meme",
-    "sol": 84.90378463399956,
-    "spaet": false,
-    "symbol": "SAM",
-    "t": 1798715619.3899658
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1489,6 +1478,22 @@
     "spaet": false,
     "symbol": "OWL",
     "t": 1798718939.5020032
+   },
+   {
+    "mint": "9kotSH7PqAj5vFHCupuF7hC4x5WCCAxB2GqUG7tPpump",
+    "spaet": true,
+    "t": 1798719302.875646
+   },
+   {
+    "dauer": 628.1525511741638,
+    "ersteller_verkauft": true,
+    "kaeufer": 820,
+    "mint": "5EhtvHrCDcnvKDQNAjuLpR7vETabATV3F5a4kUqWpump",
+    "name": "Hold On for Dear Life",
+    "sol": 83.89328155799974,
+    "spaet": false,
+    "symbol": "HODL",
+    "t": 1798719302.9416344
    }
   ],
   "uebersicht": 1798716903.273107
