@@ -1277,24 +1277,11 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10497,
+ "laeufe": 10498,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798679929.627355
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
-    "name": "AI New Year",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "AINY",
-    "t": 1798680031.090334
-   },
    {
     "dauer": 216.47623825073242,
     "ersteller_verkauft": true,
@@ -1481,6 +1468,17 @@
     "spaet": false,
     "symbol": "Priv/Acc",
     "t": 1798683277.755332
+   },
+   {
+    "dauer": 168.76901769638062,
+    "ersteller_verkauft": false,
+    "kaeufer": 159,
+    "mint": "4RarT1G8oeQCvDqqd3v4wW1hhqaDKuuYAD8SE3kmpump",
+    "name": "Public Domain Pluto",
+    "sol": 15.830221991000005,
+    "spaet": false,
+    "symbol": "PLUTO",
+    "t": 1798683514.6551247
    }
   ],
   "uebersicht": 1798682696.9642725
