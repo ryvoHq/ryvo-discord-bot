@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10687,
+ "laeufe": 10688,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,11 +1298,6 @@
    1798736147.9936597
   ],
   "stunde": [
-   {
-    "mint": "57mbshqT7outUuY3AesoMXEGAzzKhJEr9bYQsJ5upump",
-    "spaet": true,
-    "t": 1798732708.1216085
-   },
    {
     "mint": "8J7UKuvCWLozBUR551XUEzYint69FBYuShLNe9wvpump",
     "spaet": true,
@@ -1497,6 +1492,28 @@
     "mint": "mC298SFeyG4qX7cnPwMn5mFWqELsCvGg3nuJRmdpump",
     "spaet": true,
     "t": 1798735975.6318643
+   },
+   {
+    "dauer": 203.6206066608429,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "HWVh8TDCYrhzSd46b3WjL8NJ3gKZ4WG7CEvvotwjpump",
+    "name": "cat cow",
+    "sol": 0.656782952,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1798736314.717216
+   },
+   {
+    "dauer": 219.8628454208374,
+    "ersteller_verkauft": false,
+    "kaeufer": 479,
+    "mint": "ABzQSuSNQexYYUVjnPVSCDqhh1Z8zwq7wq9gm3HXpump",
+    "name": "Evolutionary Virtual Extension",
+    "sol": 70.79643199799969,
+    "spaet": false,
+    "symbol": "EVE",
+    "t": 1798736415.3970778
    }
   ],
   "uebersicht": 1798736147.9936597
@@ -1528,12 +1545,12 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798668000000,
-   "zeit": 1798671701.5463376
+   "t": 1798732800000,
+   "zeit": 1798736446.1571612
   },
   "fvg:ETH": {
-   "t": 1798678800000,
-   "zeit": 1798682695.0702271
+   "t": 1798732800000,
+   "zeit": 1798736446.1571612
   },
   "fvg:SOL": {
    "t": 1798722000000,
@@ -1544,12 +1561,12 @@
    "zeit": 1798729461.4478977
   },
   "fvg:xyz:SP500": {
-   "t": 1798646400000,
-   "zeit": 1798650284.5897286
+   "t": 1798732800000,
+   "zeit": 1798736446.1571612
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798646400000,
-   "zeit": 1798650284.5897286
+   "t": 1798732800000,
+   "zeit": 1798736446.1571612
   },
   "smt:BTC:ETH": {
    "t": 1798668000000,
