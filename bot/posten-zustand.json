@@ -1284,7 +1284,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10682,
+ "laeufe": 10683,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1294,27 +1294,6 @@
    1798734606.6379936
   ],
   "stunde": [
-   {
-    "mint": "BEnqRyJt7T2Mf1G1f89bbFrtoYLgcrUqypxGP1oUpump",
-    "spaet": true,
-    "t": 1798731342.5895355
-   },
-   {
-    "dauer": 152.49978852272034,
-    "ersteller_verkauft": true,
-    "kaeufer": 205,
-    "mint": "GhxWLf8MCc7RZy9nbt6YmHjuqKkJZwtfLZiMTxDYpump",
-    "name": "IRANCOIN",
-    "sol": 83.45861257699993,
-    "spaet": false,
-    "symbol": "IRAN",
-    "t": 1798731493.7864313
-   },
-   {
-    "mint": "5c1tFcnaV4aB4zkPa5pG7cio8GinKRida4ULUhgGpump",
-    "spaet": true,
-    "t": 1798731527.3783512
-   },
    {
     "dauer": 352.7096152305603,
     "ersteller_verkauft": false,
@@ -1524,6 +1503,38 @@
     "spaet": false,
     "symbol": "INSYN",
     "t": 1798734696.7062466
+   },
+   {
+    "mint": "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
+    "spaet": true,
+    "t": 1798734922.4446967
+   },
+   {
+    "mint": "6f4DRWAmvhYvqiy53uNBQr329kzhapncM2QhPjFDpump",
+    "spaet": true,
+    "t": 1798734994.7121513
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8FUpBt5RqkbdJuXoiuSqtYKMawhARDT5nURcTJthpump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798735116.1467671
+   },
+   {
+    "dauer": 106.47018790245056,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "6FBcmcL2YDDLdxB2BSEmTpA7F9cmRabA2RK1Zs2Gpump",
+    "name": "WAKE UP ITS THE FIRST",
+    "sol": 0.026296886999999783,
+    "spaet": false,
+    "symbol": "wakeup",
+    "t": 1798735146.3178475
    }
   ],
   "uebersicht": 1798732163.0600734
