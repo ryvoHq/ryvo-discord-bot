@@ -1284,20 +1284,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10680,
+ "laeufe": 10681,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798731862.872113,
    1798733106.0615447,
-   1798734305.3538518
+   1798734305.3538518,
+   1798734606.6379936
   ],
   "stunde": [
-   {
-    "mint": "H2tYVyb6tgBdSEFpqYNiJbYTKh1MP9XaW16NPdBLpump",
-    "spaet": true,
-    "t": 1798730758.2437856
-   },
    {
     "dauer": 119.77278017997742,
     "ersteller_verkauft": false,
@@ -1506,6 +1502,28 @@
     "spaet": false,
     "symbol": "GI",
     "t": 1798734247.1177554
+   },
+   {
+    "dauer": 1063.6889996528625,
+    "ersteller_verkauft": true,
+    "kaeufer": 641,
+    "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
+    "name": "Self-Improving Replicator Mode",
+    "sol": 89.08582536799925,
+    "spaet": false,
+    "symbol": "SIRM",
+    "t": 1798734308.8311527
+   },
+   {
+    "dauer": 861.5116386413574,
+    "ersteller_verkauft": false,
+    "kaeufer": 21,
+    "mint": "FfWU1BB7XKnxFdQsS2atAhBG2967ffXaqmVhyzhdpump",
+    "name": "40RAcash",
+    "sol": 1.685496503000001,
+    "spaet": false,
+    "symbol": "40RA",
+    "t": 1798734499.5233588
    }
   ],
   "uebersicht": 1798732163.0600734
