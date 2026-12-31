@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10733,
+ "laeufe": 10734,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,50 +1298,6 @@
    1798748928.5341837
   ],
   "stunde": [
-   {
-    "dauer": 279.64356112480164,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EtgS1FhWnNmZsmnv6tiSNbrEf7nddZ3NGMV3Ds64pump",
-    "name": "10 Million Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "10MB2027",
-    "t": 1798745341.650341
-   },
-   {
-    "dauer": 398.4026210308075,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EJ5QqGqP254erHGTvtgYK6GkMMJTtY3A8QJF1LNspump",
-    "name": "10 Million Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "10MB2027",
-    "t": 1798745459.3167157
-   },
-   {
-    "dauer": 510.826290845871,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7iqeNMGfb6aZ89j3CHnHaCyPwGrUWG36Vd1WRHDrpump",
-    "name": "10 Million Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "10MB2027",
-    "t": 1798745571.6721373
-   },
-   {
-    "dauer": 31.44485306739807,
-    "ersteller_verkauft": false,
-    "kaeufer": 182,
-    "mint": "3az4o3xKsozgLHaCgarhnsEpG1aUJ58Nfm8sVoe5pump",
-    "name": "Mikol Streams Until Millions ",
-    "sol": 67.80489631300016,
-    "spaet": false,
-    "symbol": "Mikol",
-    "t": 1798745583.06163
-   },
    {
     "mint": "BCvV5knoLHaGH3CtpSfQDdRzqi4Wyn1pQ7e1nTNspump",
     "spaet": true,
@@ -1616,6 +1572,28 @@
     "spaet": false,
     "symbol": "2027NYC",
     "t": 1798748870.275208
+   },
+   {
+    "dauer": 1483.1236102581024,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "DbnWgniTD2VfeJy9L36AHgwMccvB5vi5kJroWoJrpump",
+    "name": "What if",
+    "sol": 0.044983719000000075,
+    "spaet": false,
+    "symbol": "IF",
+    "t": 1798749044.6839726
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CGkk1FGiasAzQpwX36kUhYQCjSFmrx4yfFHB8pEwpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798749124.7958262
    }
   ],
   "uebersicht": 1798747082.2871923
