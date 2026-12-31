@@ -1284,25 +1284,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10675,
+ "laeufe": 10676,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798730063.174284,
    1798730363.0908315,
-   1798731862.872113
+   1798731862.872113,
+   1798733106.0615447
   ],
   "stunde": [
-   {
-    "mint": "A3bBArxFACGPPrwg7oh4REBbJjMZtw97CYEXfpfsAXRH",
-    "spaet": true,
-    "t": 1798729331.2004318
-   },
-   {
-    "mint": "GFAUf2oad8N65wjiXAvix2iP9QtFxtdbAkecRAhEpump",
-    "spaet": true,
-    "t": 1798729348.6023927
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1488,6 +1479,22 @@
     "mint": "57mbshqT7outUuY3AesoMXEGAzzKhJEr9bYQsJ5upump",
     "spaet": true,
     "t": 1798732708.1216085
+   },
+   {
+    "mint": "8J7UKuvCWLozBUR551XUEzYint69FBYuShLNe9wvpump",
+    "spaet": true,
+    "t": 1798732992.047659
+   },
+   {
+    "dauer": 720.5940341949463,
+    "ersteller_verkauft": false,
+    "kaeufer": 611,
+    "mint": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
+    "name": "Year of the Goat",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798733049.1792815
    }
   ],
   "uebersicht": 1798732163.0600734
