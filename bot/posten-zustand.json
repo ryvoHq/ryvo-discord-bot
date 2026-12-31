@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10747,
+ "laeufe": 10748,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,17 +1298,6 @@
    1798752567.4111123
   ],
   "stunde": [
-   {
-    "dauer": 625.5985388755798,
-    "ersteller_verkauft": true,
-    "kaeufer": 638,
-    "mint": "3XMCeBgKApMDeQKJiZy4V5kLvJz5ftsgwRKNvxdCpump",
-    "name": "ZECUP",
-    "sol": 91.43083389499994,
-    "spaet": false,
-    "symbol": "ZECUP",
-    "t": 1798749292.0829804
-   },
    {
     "dauer": 1522.3669962882996,
     "ersteller_verkauft": false,
@@ -1533,6 +1522,22 @@
     "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump",
     "spaet": true,
     "t": 1798752570.2539363
+   },
+   {
+    "mint": "BT9DNkku4BhzwWFJQJ9wAZdDNSeaRf1BpTJ2qGg4pump",
+    "spaet": true,
+    "t": 1798753093.1625152
+   },
+   {
+    "dauer": 265.23289370536804,
+    "ersteller_verkauft": true,
+    "kaeufer": 565,
+    "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+    "name": "Automated Money Maker",
+    "sol": 87.1059761979999,
+    "spaet": false,
+    "symbol": "AMM",
+    "t": 1798753120.7304285
    }
   ],
   "uebersicht": 1798751667.6800702
