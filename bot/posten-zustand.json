@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10729,
+ "laeufe": 10730,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,21 +1298,6 @@
    1798747382.4684856
   ],
   "stunde": [
-   {
-    "mint": "FLJ6aGJH9HH9K3X8gfRsYLpnzoz9vpyLeQzmHFCfpump",
-    "spaet": true,
-    "t": 1798744278.399342
-   },
-   {
-    "mint": "CFFee8hEgpTwR9dAwFPvLmwqhajrjZ4GUduGLxtzpump",
-    "spaet": true,
-    "t": 1798744393.2495632
-   },
-   {
-    "mint": "DBDcA1GkYmujTMFhWcGmK7DVE9TdQd2e7oWSMip3pump",
-    "spaet": true,
-    "t": 1798744421.669699
-   },
    {
     "mint": "BHfacaiDnY4fNmYPSw5Q76vdyecvjtFXNbuEXo6dpump",
     "spaet": true,
@@ -1580,6 +1565,17 @@
     "mint": "Gtqkri5344XhrUT1uqni2FSo5Jhpy33Wgd41QM1Ypump",
     "spaet": true,
     "t": 1798747728.0275285
+   },
+   {
+    "dauer": 395.3522479534149,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "ANGt3Ce59tBxWccjHAxixs4hrTi7p8ShopTrxEYEpump",
+    "name": "1M before 2027",
+    "sol": -0.2641866090000007,
+    "spaet": false,
+    "symbol": "1M",
+    "t": 1798747860.7010102
    }
   ],
   "uebersicht": 1798747082.2871923
