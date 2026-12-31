@@ -1277,29 +1277,14 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10521,
+ "laeufe": 10522,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798689385.8080468
+   1798689385.8080468,
+   1798690355.0908113
   ],
   "stunde": [
-   {
-    "mint": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
-    "spaet": true,
-    "t": 1798686536.6882691
-   },
-   {
-    "dauer": 2.2760112285614014,
-    "ersteller_verkauft": false,
-    "kaeufer": 6,
-    "mint": "5N4MzH2fV4iFrKw2PvWMkYGozSAvdKdiyGnB3Xm7pump",
-    "name": "AI KOL",
-    "sol": 85.00535906100001,
-    "spaet": false,
-    "symbol": "KOL",
-    "t": 1798686614.104022
-   },
    {
     "mint": "Go3mUzAgxkEdg3nBaxn44HPzKScXL59oP6YrcNBMpump",
     "spaet": true,
@@ -1444,6 +1429,17 @@
     "spaet": false,
     "symbol": "MNN",
     "t": 1798690011.6320803
+   },
+   {
+    "dauer": 354.3518662452698,
+    "ersteller_verkauft": false,
+    "kaeufer": 346,
+    "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump",
+    "name": "Daizucoin",
+    "sol": 68.8360501090002,
+    "spaet": false,
+    "symbol": "DAIZU",
+    "t": 1798690108.430918
    }
   ],
   "uebersicht": 1798686343.2062018
