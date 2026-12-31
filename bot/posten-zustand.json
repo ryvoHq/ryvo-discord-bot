@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10750,
+ "laeufe": 10751,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,33 +1298,6 @@
    1798753467.656958
   ],
   "stunde": [
-   {
-    "dauer": 260.7864627838135,
-    "ersteller_verkauft": false,
-    "kaeufer": 390,
-    "mint": "8RuGP5UmF7JjPkKZWB9yvgVV5zr5CaA4GKrqkTG75fuS",
-    "name": "StreamPad",
-    "sol": 85.0053607689999,
-    "spaet": false,
-    "symbol": "STREAM",
-    "t": 1798750042.6046
-   },
-   {
-    "dauer": 647.8834626674652,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "J3XDV5jA3mGSixaKpZVPrdCkDLR9MA7gZQ1T4Gdhpump",
-    "name": "What if",
-    "sol": 0.2392892719999999,
-    "spaet": false,
-    "symbol": "IF",
-    "t": 1798750066.759506
-   },
-   {
-    "mint": "4Bcc5yd6sQd2dUNXVucqRgRzPLqfjBc4W4smzqpzpump",
-    "spaet": true,
-    "t": 1798750156.6080031
-   },
    {
     "dauer": 2007.3949823379517,
     "ersteller_verkauft": true,
@@ -1543,6 +1516,16 @@
     "spaet": false,
     "symbol": "AIRDROP",
     "t": 1798753391.0277314
+   },
+   {
+    "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump",
+    "spaet": true,
+    "t": 1798753651.5377536
+   },
+   {
+    "mint": "8psaDEc1itLM53QZ2uc2SS2uxY2PDVzfU1xyR6pSpump",
+    "spaet": true,
+    "t": 1798753716.4951894
    }
   ],
   "uebersicht": 1798751667.6800702
