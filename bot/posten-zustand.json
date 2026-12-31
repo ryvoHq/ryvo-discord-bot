@@ -1272,38 +1272,15 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10480,
+ "laeufe": 10481,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798675382.0084958,
    1798675681.319696,
    1798676881.7037225,
    1798678130.0514395
   ],
   "stunde": [
-   {
-    "dauer": 514.5990138053894,
-    "ersteller_verkauft": false,
-    "kaeufer": 691,
-    "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump",
-    "name": "This will run & fly",
-    "sol": 57.536344333999715,
-    "spaet": false,
-    "symbol": "HORSEFLY",
-    "t": 1798675200.1900723
-   },
-   {
-    "dauer": 129.37221693992615,
-    "ersteller_verkauft": true,
-    "kaeufer": 83,
-    "mint": "4G4iBKnNYFf9JdVwHdLjQVjppPX5vEZ6bcwkMgwspump",
-    "name": "20267",
-    "sol": 76.058898788,
-    "spaet": false,
-    "symbol": "20267",
-    "t": 1798675269.2965937
-   },
    {
     "dauer": 281.7377486228943,
     "ersteller_verkauft": true,
@@ -1465,9 +1442,20 @@
     "spaet": false,
     "symbol": "XNN ",
     "t": 1798678494.4759789
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3xZmbh8gThxBkNsbNKoXYzF96D9ozNBP4szzUgY8pump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798678903.9276702
    }
   ],
-  "uebersicht": 1798675382.0084958
+  "uebersicht": 1798679029.6178873
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
