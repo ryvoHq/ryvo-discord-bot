@@ -505,7 +505,7 @@
   "ziel": 3389.785714285714,
   "grund": "Daily close 3,544.2 below the prior 20-day low 3,571.0 and below the 50-day average 3,701.0.",
   "status": "offen",
-  "hoch": 3577.1,
+  "hoch": 3577.9,
   "tief": 3512.1,
   "nachricht": "1587624538428940568"
  },
@@ -519,9 +519,14 @@
   "stop": 42.118,
   "ziel": 37.123000000000005,
   "grund": "Daily close 40.45 below the prior 20-day low 40.73 and below the 50-day average 44.00.",
-  "status": "offen",
-  "hoch": 42.108,
+  "status": "zu",
+  "hoch": 42.169,
   "tief": 40.188,
-  "nachricht": "1587986934074974359"
+  "nachricht": "1587986934074974359",
+  "ausgang": "stop",
+  "ausstieg": 42.169,
+  "geschlossen": "2026-12-31T04:47:36.630161+00:00",
+  "r": -1.05,
+  "lehre": "Breakout failed within a day (best point +0.1R)."
  }
 ]
