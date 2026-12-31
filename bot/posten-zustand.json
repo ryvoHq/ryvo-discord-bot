@@ -1288,59 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10732,
+ "laeufe": 10733,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798745281.9193103,
    1798746182.3149748,
    1798746781.9727066,
-   1798747382.4684856
+   1798747382.4684856,
+   1798748928.5341837
   ],
   "stunde": [
-   {
-    "dauer": 37.96531820297241,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Fh54pFr4QZvfH7rMVFyTKuSFrgB6tj79Vibz1xGVpump",
-    "name": "10 Million Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "10MB2027",
-    "t": 1798745098.3544436
-   },
-   {
-    "dauer": 261.6387097835541,
-    "ersteller_verkauft": true,
-    "kaeufer": 526,
-    "mint": "2pNSLs8qiWfLdPTnKr6ue4hePzcuybZbhpUqaK4ipump",
-    "name": "Vatican Max",
-    "sol": 70.36018852799988,
-    "spaet": false,
-    "symbol": "VMAX",
-    "t": 1798745215.3436723
-   },
-   {
-    "mint": "8YA5LYLQ1emh241dfeayoQyEc5PXv2ntaT4hvnCopump",
-    "spaet": true,
-    "t": 1798745251.875452
-   },
-   {
-    "dauer": 208.19933795928955,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "EVqit3a7ZybRhw1YH4rexHiQx5fHAgAZ6hU7MVQXpump",
-    "name": "XAU/usdt",
-    "sol": -0.08715966599999996,
-    "spaet": false,
-    "symbol": "XADT",
-    "t": 1798745263.9401371
-   },
-   {
-    "mint": "29Q3PSHW582cAyohfu8Jsqha1moZ91TLbDZxardxpump",
-    "spaet": true,
-    "t": 1798745327.2476473
-   },
    {
     "dauer": 279.64356112480164,
     "ersteller_verkauft": false,
@@ -1637,6 +1594,28 @@
     "spaet": false,
     "symbol": "1000xRHIN",
     "t": 1798748568.966205
+   },
+   {
+    "dauer": 1014.4615993499756,
+    "ersteller_verkauft": false,
+    "kaeufer": 693,
+    "mint": "4U7LbQ5PjhhcoV36nk4hnGHevwTaCWivYbtqMoCdpump",
+    "name": "Carry",
+    "sol": 84.27226242799993,
+    "spaet": false,
+    "symbol": "CARRY",
+    "t": 1798748781.2973142
+   },
+   {
+    "dauer": 844.9093940258026,
+    "ersteller_verkauft": true,
+    "kaeufer": 98,
+    "mint": "GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump",
+    "name": "NYC Countdown",
+    "sol": 85.04889651199997,
+    "spaet": false,
+    "symbol": "2027NYC",
+    "t": 1798748870.275208
    }
   ],
   "uebersicht": 1798747082.2871923
