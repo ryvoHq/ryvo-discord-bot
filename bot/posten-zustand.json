@@ -1283,26 +1283,16 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10659,
+ "laeufe": 10660,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798725473.3685932,
    1798726072.9664936,
-   1798727014.6643567
+   1798727014.6643567,
+   1798728814.786829
   ],
   "stunde": [
-   {
-    "dauer": 1259.309313774109,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "DV287FcLCe9uwNquuWYHiAbQ9UdbjRWEGpuhGFzLpump",
-    "name": "ULTRAMOON",
-    "sol": 0.26667149199999973,
-    "spaet": false,
-    "symbol": "MOON",
-    "t": 1798724923.8833375
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1471,6 +1461,17 @@
     "mint": "JDwf31Yey1aDZMCPz9XzyXbU3LSKvKgEFH5ZytJjpump",
     "spaet": true,
     "t": 1798728460.1245358
+   },
+   {
+    "dauer": 447.0306715965271,
+    "ersteller_verkauft": false,
+    "kaeufer": 598,
+    "mint": "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump",
+    "name": "The Fog",
+    "sol": 73.2544145819998,
+    "spaet": false,
+    "symbol": "FOG",
+    "t": 1798728610.9660294
    }
   ],
   "uebersicht": 1798728515.0359936
