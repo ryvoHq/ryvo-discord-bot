@@ -1284,20 +1284,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10670,
+ "laeufe": 10671,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798728814.786829,
    1798730063.174284,
-   1798730363.0908315
+   1798730363.0908315,
+   1798731862.872113
   ],
   "stunde": [
-   {
-    "mint": "BUNuc2u8NuDLQKXs7jefQJdJ2c5UzmeSNwq8tpLQLRrc",
-    "spaet": true,
-    "t": 1798728138.3768327
-   },
    {
     "dauer": 84.60261297225952,
     "ersteller_verkauft": false,
@@ -1463,6 +1459,17 @@
     "mint": "5c1tFcnaV4aB4zkPa5pG7cio8GinKRida4ULUhgGpump",
     "spaet": true,
     "t": 1798731527.3783512
+   },
+   {
+    "dauer": 352.7096152305603,
+    "ersteller_verkauft": false,
+    "kaeufer": 447,
+    "mint": "Dpod6oAUdL2XtuPyiCBJbPf23mMZAekFvPriPKfspump",
+    "name": "Moonbase ",
+    "sol": 76.98280723699975,
+    "spaet": false,
+    "symbol": "Moonbase ",
+    "t": 1798731715.3140056
    }
   ],
   "uebersicht": 1798728515.0359936
