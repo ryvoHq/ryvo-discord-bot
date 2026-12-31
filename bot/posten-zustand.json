@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10578,
+ "laeufe": 10579,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,38 +1293,6 @@
    1798705648.5571177
   ],
   "stunde": [
-   {
-    "mint": "4UiSknfatGcmzCncXPmXLQsDif8JMmLmnK99rgK9pump",
-    "spaet": true,
-    "t": 1798702403.0527747
-   },
-   {
-    "mint": "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump",
-    "spaet": true,
-    "t": 1798702478.6033697
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "m7ovyDYe5zMMYqmDn3ouLAg9GpQ2MoBfQWc5Zatpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798702593.0440042
-   },
-   {
-    "dauer": 58.66578149795532,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "EhszFSNrRBDBYt9e6KgVPY5zCZ6HxGuGnFh5NupBMJLQ",
-    "name": "Little Balloon",
-    "sol": 0.8645976780000005,
-    "spaet": false,
-    "symbol": "LITTLEBA",
-    "t": 1798702626.1624913
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1422,6 +1390,17 @@
     "spaet": false,
     "symbol": "ZNUT",
     "t": 1798705639.523877
+   },
+   {
+    "dauer": 58.74361991882324,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "6uc53prMYe5eqJmaj6JmZ8fCoxNQfbg8QDtyZ4vQpump",
+    "name": "cat cow",
+    "sol": 1.256778574,
+    "spaet": false,
+    "symbol": "$CCOW",
+    "t": 1798706105.2598817
    }
   ],
   "uebersicht": 1798705948.5920415
