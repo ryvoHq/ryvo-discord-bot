@@ -1278,31 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10572,
+ "laeufe": 10573,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798701021.744727,
    1798703474.8840768,
    1798704074.7966077
   ],
   "stunde": [
-   {
-    "mint": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA",
-    "spaet": true,
-    "t": 1798700863.4931507
-   },
-   {
-    "dauer": 168.45403146743774,
-    "ersteller_verkauft": true,
-    "kaeufer": 31,
-    "mint": "32kGh32G3tzdC4RE4niKJXh6qUDrq7vdhCR3rjebpump",
-    "name": "$SAPE",
-    "sol": 1.4602971240000022,
-    "spaet": false,
-    "symbol": "$SAPE",
-    "t": 1798701001.0909197
-   },
    {
     "dauer": 99.70565414428711,
     "ersteller_verkauft": true,
@@ -1389,6 +1372,22 @@
     "spaet": false,
     "symbol": "bob",
     "t": 1798704008.1531847
+   },
+   {
+    "mint": "BjA4KvJCNLPatEN6YeYuX2wpPZLcB3PkdJfhKFgZpump",
+    "spaet": true,
+    "t": 1798704569.6902156
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AjfBxCAoJo5eJd7PE7CFgfSGgH9wsu24ta8EJ4UEpump",
+    "name": "United Gold Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UGR",
+    "t": 1798704576.876503
    }
   ],
   "uebersicht": 1798701621.8396392
