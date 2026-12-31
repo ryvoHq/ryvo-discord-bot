@@ -1283,12 +1283,13 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10647,
+ "laeufe": 10648,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798722403.2526624,
-   1798724573.2549458
+   1798724573.2549458,
+   1798725473.3685932
   ],
   "stunde": [
    {
@@ -1476,6 +1477,39 @@
     "spaet": false,
     "symbol": "MOON",
     "t": 1798724923.8833375
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "cd88Hxnk4NhkaLfbCd4WGrC85J9xn3S27c5yKaEpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798725309.812143
+   },
+   {
+    "dauer": 24.23922348022461,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "7ZR3V3GkuaktjbXTFJTJZefdXUbypQwtCTvdaDjmcVrG",
+    "name": "Snug Spoon",
+    "sol": 1.6087515549999996,
+    "spaet": false,
+    "symbol": "SNUGSPOO",
+    "t": 1798725347.4406254
+   },
+   {
+    "dauer": 771.9734358787537,
+    "ersteller_verkauft": false,
+    "kaeufer": 620,
+    "mint": "B4KRVyNGnQbnLqphChwqh9KUhuVEGz71VHWRGwWHpump",
+    "name": "Airtime",
+    "sol": 82.74910956399954,
+    "spaet": false,
+    "symbol": "AIRTIME",
+    "t": 1798725466.4647214
    }
   ],
   "uebersicht": 1798724872.5913382
