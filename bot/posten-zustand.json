@@ -1296,48 +1296,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10775,
+ "laeufe": 10776,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798757155.7747898,
-   1798757155.7747898,
-   1798760541.9561186
+   1798760541.9561186,
+   1798760841.5081387,
+   1798760841.5081387
   ],
   "stunde": [
-   {
-    "dauer": 245.44722151756287,
-    "ersteller_verkauft": true,
-    "kaeufer": 635,
-    "mint": "DhNDUZZvpce3Fug73cghuSYAV6sV6j3A4VLGkCw3pump",
-    "name": "Live Until 10M",
-    "sol": 84.36176245099956,
-    "spaet": false,
-    "symbol": "10M",
-    "t": 1798757049.2368972
-   },
-   {
-    "dauer": 488.45984625816345,
-    "ersteller_verkauft": true,
-    "kaeufer": 496,
-    "mint": "2PjKFRLmV6X5NMRg5PLjfj4nWMikpsAuUz7FRcHApump",
-    "name": "NOVA",
-    "sol": 85.00535995699975,
-    "spaet": false,
-    "symbol": "NOVA",
-    "t": 1798757108.9841058
-   },
-   {
-    "dauer": 134.3004128932953,
-    "ersteller_verkauft": true,
-    "kaeufer": 64,
-    "mint": "BRnaNRzeayVKmesj1p7CQvhUwJF8D6sEK6e9ghPRCCBn",
-    "name": "X Payments",
-    "sol": 84.96268932299998,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798757240.0476604
-   },
    {
     "mint": "Ba6XG9L2yegn5faedcDRA4Qad7reGZJVXt8o1YWvpump",
     "spaet": true,
@@ -1606,6 +1573,50 @@
     "spaet": false,
     "symbol": "JUMP",
     "t": 1798760494.8953016
+   },
+   {
+    "dauer": 448.6053788661957,
+    "ersteller_verkauft": false,
+    "kaeufer": 435,
+    "mint": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump",
+    "name": "First Coin to 10M in 2027",
+    "sol": 78.86135945799994,
+    "spaet": false,
+    "symbol": "10M",
+    "t": 1798760556.8210323
+   },
+   {
+    "dauer": 510.68631410598755,
+    "ersteller_verkauft": true,
+    "kaeufer": 418,
+    "mint": "8GbT2WdADhRb2DzkWJ91iZAVHcJu52SL1MzhEYVCpump",
+    "name": "3d Drawn GrokCat",
+    "sol": 85.32354346999999,
+    "spaet": false,
+    "symbol": "GrokCat",
+    "t": 1798760708.7523558
+   },
+   {
+    "dauer": 207.51540112495422,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "x1yJXwN6R21MZzooaGd5xqvr4X8zvgyMoDeY3rgpump",
+    "name": "PENNY",
+    "sol": -0.0502627559999999,
+    "spaet": false,
+    "symbol": "PENNY",
+    "t": 1798760763.9342012
+   },
+   {
+    "dauer": 256.2895596027374,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "HkD27qiFmfEmNiZcWZtD8A6YfFUNKNz4rk6ReyvTpump",
+    "name": "AJAX",
+    "sol": 0.049321151000000084,
+    "spaet": false,
+    "symbol": "AJAX",
+    "t": 1798760767.304803
    }
   ],
   "uebersicht": 1798758955.6076267
