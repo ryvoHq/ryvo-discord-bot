@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10655,
+ "laeufe": 10656,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1475,6 +1475,33 @@
     "spaet": false,
     "symbol": "ドパガキ",
     "t": 1798727000.182333
+   },
+   {
+    "mint": "ARLb6ko64C63L9ybTQRTvjTdVshp9r98oXLNFqiQpump",
+    "spaet": true,
+    "t": 1798727386.2196636
+   },
+   {
+    "dauer": 102.61072874069214,
+    "ersteller_verkauft": true,
+    "kaeufer": 207,
+    "mint": "EEeJgo43PdcxDqGcAQvcAKuZktaTDRu7WVnNvjdHpump",
+    "name": "The Last Coin",
+    "sol": 80.91464515499997,
+    "spaet": false,
+    "symbol": "Coin",
+    "t": 1798727543.6308713
+   },
+   {
+    "dauer": 251.67812204360962,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "FKCnzTsJUkdVFTUg3EV2XDYCj39dBhvh8P3yZQYWpump",
+    "name": "Z Force",
+    "sol": 0.6569659549999989,
+    "spaet": false,
+    "symbol": "ZF",
+    "t": 1798727561.0362308
    }
   ],
   "uebersicht": 1798724872.5913382
@@ -1500,7 +1527,7 @@
   "xyz:CL": 1798680897.752679,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1798641416.1395743,
-  "xyz:SILVER": 1798685444.8361423,
+  "xyz:SILVER": 1798727617.93223,
   "xyz:TSLA": 1798469123.9504056,
   "xyz:XYZ100": 1796913647.9270172
  },
