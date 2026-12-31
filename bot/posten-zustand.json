@@ -1284,7 +1284,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10676,
+ "laeufe": 10677,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1294,38 +1294,6 @@
    1798733106.0615447
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "EGwxEnXDaaywQpcJqEGwQpBBVQaGmcAzCHjUKTupump",
-    "name": "Global Oil Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "GOF",
-    "t": 1798729535.418497
-   },
-   {
-    "dauer": 140.4846818447113,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump",
-    "name": "365/365",
-    "sol": 84.39563227099998,
-    "spaet": false,
-    "symbol": "365",
-    "t": 1798729737.694048
-   },
-   {
-    "mint": "4eQXYgRvf62snzrZZuHXFsRenMhnexxj3VCgBf4mpump",
-    "spaet": true,
-    "t": 1798729753.2980144
-   },
-   {
-    "mint": "9peQAxrvx9EWNHEkTfC3YNFvpYcraoZybscbVgvTpump",
-    "spaet": true,
-    "t": 1798729785.6695287
-   },
    {
     "dauer": 213.3820083141327,
     "ersteller_verkauft": false,
@@ -1495,6 +1463,39 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798733049.1792815
+   },
+   {
+    "dauer": 61.820926666259766,
+    "ersteller_verkauft": false,
+    "kaeufer": 40,
+    "mint": "3JM2zdTSrYRrYEhHcEt7oj2s4JkqnDW3ZK9RuPVEpump",
+    "name": "IRANCOIN",
+    "sol": 85.05188216399996,
+    "spaet": false,
+    "symbol": "IRAN",
+    "t": 1798733151.0979936
+   },
+   {
+    "dauer": 362.15091490745544,
+    "ersteller_verkauft": false,
+    "kaeufer": 565,
+    "mint": "2JoDV5dfDCzUkweESMfA1WYfKbSWgAjJ78BdK5x2pump",
+    "name": "Year of the Goat",
+    "sol": 61.39025610699957,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798733350.0741527
+   },
+   {
+    "dauer": 225.2027463912964,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "14RDB3sP8VAidr62nm6ztqRDuVJ1MjGN6NDC9QwEpump",
+    "name": "Happy New Year Coin",
+    "sol": 79.72794045599997,
+    "spaet": false,
+    "symbol": "NewYear",
+    "t": 1798733395.9833777
    }
   ],
   "uebersicht": 1798732163.0600734
