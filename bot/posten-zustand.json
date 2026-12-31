@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10632,
+ "laeufe": 10633,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,17 +1293,6 @@
    1798719646.2890263
   ],
   "stunde": [
-   {
-    "dauer": 108.70740509033203,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "BeUEQ92PUnPmrYAC38XrT5raLW4WwGDNq1aSADhGpump",
-    "name": "Vaska",
-    "sol": 2.005520019,
-    "spaet": false,
-    "symbol": "Boy",
-    "t": 1798717508.550933
-   },
    {
     "mint": "4uRqhraxcZyKHM31Gge3un5QHTXztWzfLDVcANKupump",
     "spaet": true,
@@ -1437,9 +1426,25 @@
     "mint": "FrxjkRyheJkJwFPR81hf9KtQqEaan62s3QjMDVoneczN",
     "spaet": true,
     "t": 1798720814.733335
+   },
+   {
+    "dauer": 18.372024297714233,
+    "ersteller_verkauft": false,
+    "kaeufer": 62,
+    "mint": "HfcfN1VrK9FBYiomuWmE65tDq5FkYuKW7b8crep1pump",
+    "name": "1 Million In 10 Minutes",
+    "sol": 85.00535920399993,
+    "spaet": false,
+    "symbol": "1M",
+    "t": 1798720990.8798883
+   },
+   {
+    "mint": "5BiNZFKEQQUepYmoo5usenkLMNnXMcrxtmajM9V8pump",
+    "spaet": true,
+    "t": 1798721064.2306716
    }
   ],
-  "uebersicht": 1798716903.273107
+  "uebersicht": 1798721203.049443
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
