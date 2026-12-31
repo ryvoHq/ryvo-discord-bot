@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10723,
+ "laeufe": 10724,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1297,28 +1297,6 @@
    1798746182.3149748
   ],
   "stunde": [
-   {
-    "dauer": 153.35103964805603,
-    "ersteller_verkauft": true,
-    "kaeufer": 252,
-    "mint": "7wLsY1G1wLAtyN7gmGLtsZK8bbfCkh1mMacqRZthpump",
-    "name": "AI Chernobyl",
-    "sol": 87.64810440700005,
-    "spaet": false,
-    "symbol": "CHERNOBYL",
-    "t": 1798742617.775469
-   },
-   {
-    "dauer": 290.0551631450653,
-    "ersteller_verkauft": false,
-    "kaeufer": 549,
-    "mint": "BRqGSabX5JF67j2VgvmFq91rXjEn7dPDWrKoAWASpump",
-    "name": "Self-Improving Marker Maker",
-    "sol": 90.25400866399994,
-    "spaet": false,
-    "symbol": "SIMM",
-    "t": 1798742663.5040498
-   },
    {
     "dauer": 336.1983435153961,
     "ersteller_verkauft": true,
@@ -1544,6 +1522,22 @@
     "spaet": false,
     "symbol": "ch",
     "t": 1798746035.7284536
+   },
+   {
+    "mint": "4NNoYbr1D92TCoRnuBjJ29Mo1ZitmZXWD1T6CGcUpump",
+    "spaet": true,
+    "t": 1798746193.0906434
+   },
+   {
+    "dauer": 165.00864362716675,
+    "ersteller_verkauft": true,
+    "kaeufer": 211,
+    "mint": "6FWP8rozrHkyKG3q7e5T6zmnUa8iudDgbUk4c3DFpump",
+    "name": "2027 Handshake",
+    "sol": 83.314049031,
+    "spaet": false,
+    "symbol": "2027HS",
+    "t": 1798746243.8917983
    }
   ],
   "uebersicht": 1798743442.2076592
