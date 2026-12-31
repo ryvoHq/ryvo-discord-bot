@@ -1288,12 +1288,13 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10706,
+ "laeufe": 10707,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798738247.6995459,
-   1798740094.808241
+   1798740094.808241,
+   1798741641.842402
   ],
   "stunde": [
    {
@@ -1433,6 +1434,28 @@
     "spaet": false,
     "symbol": "WHITEROOM",
     "t": 1798740939.0650952
+   },
+   {
+    "dauer": 5.9212563037872314,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BUyApP7YYfUQJdGhvUYUcBFM5fdWoUo6vGmxDxx5pump",
+    "name": "Ape in Suit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SUIT",
+    "t": 1798741387.9120848
+   },
+   {
+    "dauer": 256.7538344860077,
+    "ersteller_verkauft": true,
+    "kaeufer": 561,
+    "mint": "7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump",
+    "name": "The First Play",
+    "sol": 85.14654077699963,
+    "spaet": false,
+    "symbol": "1st",
+    "t": 1798741603.5759768
    }
   ],
   "uebersicht": 1798739795.209486
