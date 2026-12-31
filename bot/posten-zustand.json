@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10633,
+ "laeufe": 10634,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,38 +1293,6 @@
    1798719646.2890263
   ],
   "stunde": [
-   {
-    "mint": "4uRqhraxcZyKHM31Gge3un5QHTXztWzfLDVcANKupump",
-    "spaet": true,
-    "t": 1798717718.2097058
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4fuyVL9NGHRemMBpacpJBCRxvrZGfSmajPV2m2Z4pump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798717797.3701408
-   },
-   {
-    "dauer": 345.5314748287201,
-    "ersteller_verkauft": true,
-    "kaeufer": 30,
-    "mint": "EYUCQbq3LTRXqXcvxLBWVSM1crLAq1Bz45H83MyjmdHo",
-    "name": "Elon's Hat",
-    "sol": 0.0351272810000006,
-    "spaet": false,
-    "symbol": "HAT",
-    "t": 1798717856.4832003
-   },
-   {
-    "mint": "5T4yNP1nBsRjFMZBZMUjkzFHk7JkgBN7iiv7RXgt1XrX",
-    "spaet": true,
-    "t": 1798717893.853057
-   },
    {
     "dauer": 553.2696392536163,
     "ersteller_verkauft": true,
@@ -1442,6 +1410,17 @@
     "mint": "5BiNZFKEQQUepYmoo5usenkLMNnXMcrxtmajM9V8pump",
     "spaet": true,
     "t": 1798721064.2306716
+   },
+   {
+    "dauer": 161.04225540161133,
+    "ersteller_verkauft": false,
+    "kaeufer": 37,
+    "mint": "FmqoHuKuER7Yqa1LoSHzqQvjQMeyenGJymhyZjvUpump",
+    "name": "LUL",
+    "sol": 84.91734074399997,
+    "spaet": false,
+    "symbol": "LUL",
+    "t": 1798721380.9312103
    }
   ],
   "uebersicht": 1798721203.049443
