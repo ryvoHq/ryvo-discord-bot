@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10757,
+ "laeufe": 10758,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,22 +1306,6 @@
    1798755314.7780435
   ],
   "stunde": [
-   {
-    "mint": "5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump",
-    "spaet": true,
-    "t": 1798752030.2207246
-   },
-   {
-    "dauer": 239.05843091011047,
-    "ersteller_verkauft": false,
-    "kaeufer": 508,
-    "mint": "FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump",
-    "name": "Buy and Hold",
-    "sol": 89.44303302299976,
-    "spaet": false,
-    "symbol": "BAH",
-    "t": 1798752272.657135
-   },
    {
     "dauer": 512.1144616603851,
     "ersteller_verkauft": true,
@@ -1525,6 +1509,39 @@
     "spaet": false,
     "symbol": "POPPY",
     "t": 1798755531.5875788
+   },
+   {
+    "dauer": 288.4019420146942,
+    "ersteller_verkauft": true,
+    "kaeufer": 543,
+    "mint": "book56dKh1bfwTrYVSseAYeQZmUVSLHTx8YyA5f6Yhb",
+    "name": "BookTapes",
+    "sol": 72.0718982339997,
+    "spaet": false,
+    "symbol": "BookTapes",
+    "t": 1798755642.4187074
+   },
+   {
+    "dauer": 45.9099600315094,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "6P55WZhKZqKZ1aoKri76GuSioK9Twng2bUeigZYkpump",
+    "name": "laptop",
+    "sol": 0.7874913970000001,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1798755853.0268476
+   },
+   {
+    "dauer": 1346.2045240402222,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "FtHLNW9At1iH34CTnBbePvNDThtY8fmAtdxUNg8Gpump",
+    "name": "BABY GOCASH",
+    "sol": 0.3188273959999998,
+    "spaet": false,
+    "symbol": "BABYGOCASH",
+    "t": 1798755883.722518
    }
   ],
   "uebersicht": 1798755314.7780435
