@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10662,
+ "laeufe": 10663,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1292,32 +1292,6 @@
    1798728814.786829
   ],
   "stunde": [
-   {
-    "mint": "EM3VWmgKHPpMefDK8pUg1cDHKAcdyKyt53BXmzjd2XhY",
-    "spaet": true,
-    "t": 1798725563.7959504
-   },
-   {
-    "mint": "H6YSxUKFxeTaNMeM1od6D8uure2sCzJD5gMDoAxeN7XW",
-    "spaet": true,
-    "t": 1798725589.514247
-   },
-   {
-    "mint": "EvW2BZZ4CHjkwBigYuqx6gWxvKQiVY2poWXdkyhNPzXv",
-    "spaet": true,
-    "t": 1798725743.1509464
-   },
-   {
-    "dauer": 202.85496830940247,
-    "ersteller_verkauft": false,
-    "kaeufer": 354,
-    "mint": "4fapQcJfinGf5ScBYpL12CPR7znPZ4ZpAQVF5Bbvpump",
-    "name": "Lumos Identity",
-    "sol": 84.24605011900005,
-    "spaet": false,
-    "symbol": "Lumos",
-    "t": 1798725821.5081615
-   },
    {
     "mint": "9v3mpiuAcq3wo8xHb2bZCoZ2EM2szpH7ZcQLuKa8Y5KD",
     "spaet": true,
@@ -1429,6 +1403,16 @@
     "spaet": false,
     "symbol": "Afterglow",
     "t": 1798728954.4726763
+   },
+   {
+    "mint": "A3bBArxFACGPPrwg7oh4REBbJjMZtw97CYEXfpfsAXRH",
+    "spaet": true,
+    "t": 1798729331.2004318
+   },
+   {
+    "mint": "GFAUf2oad8N65wjiXAvix2iP9QtFxtdbAkecRAhEpump",
+    "spaet": true,
+    "t": 1798729348.6023927
    }
   ],
   "uebersicht": 1798728515.0359936
@@ -1472,8 +1456,8 @@
    "zeit": 1798725772.0321834
   },
   "fvg:xyz:GOLD": {
-   "t": 1798686000000,
-   "zeit": 1798689754.3291986
+   "t": 1798725600000,
+   "zeit": 1798729461.4478977
   },
   "fvg:xyz:SP500": {
    "t": 1798646400000,
