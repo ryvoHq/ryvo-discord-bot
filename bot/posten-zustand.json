@@ -1277,7 +1277,7 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10508,
+ "laeufe": 10509,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1287,11 +1287,6 @@
    1798686042.818355
   ],
   "stunde": [
-   {
-    "mint": "Ht6YUSsVQdd3vfMXBPXETAPJB57JhhgYStXhg4YTpump",
-    "spaet": true,
-    "t": 1798683011.6301546
-   },
    {
     "dauer": 9.858278512954712,
     "ersteller_verkauft": false,
@@ -1475,6 +1470,22 @@
     "spaet": false,
     "symbol": "YUTO",
     "t": 1798685809.1447241
+   },
+   {
+    "mint": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
+    "spaet": true,
+    "t": 1798686536.6882691
+   },
+   {
+    "dauer": 2.2760112285614014,
+    "ersteller_verkauft": false,
+    "kaeufer": 6,
+    "mint": "5N4MzH2fV4iFrKw2PvWMkYGozSAvdKdiyGnB3Xm7pump",
+    "name": "AI KOL",
+    "sol": 85.00535906100001,
+    "spaet": false,
+    "symbol": "KOL",
+    "t": 1798686614.104022
    }
   ],
   "uebersicht": 1798686343.2062018
