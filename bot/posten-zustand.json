@@ -1278,30 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10568,
+ "laeufe": 10569,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798699821.8277445,
-   1798701021.744727
+   1798701021.744727,
+   1798703474.8840768
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "12G1TULFiDwmG76Z9iJ2RHr4njYAUAS7oWgqzo83pump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798699649.9529815
-   },
-   {
-    "mint": "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn",
-    "spaet": true,
-    "t": 1798699797.1751645
-   },
    {
     "dauer": 211.60835123062134,
     "ersteller_verkauft": true,
@@ -1393,6 +1377,28 @@
     "spaet": false,
     "symbol": "VAR",
     "t": 1798703094.919208
+   },
+   {
+    "dauer": 943.0357527732849,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "HCcMAHD3jnW8zDjChC2S8FqxMr6DMznuoKhAKPJYpump",
+    "name": "AzztroCoin",
+    "sol": 0.8203698519999992,
+    "spaet": false,
+    "symbol": "AZZ",
+    "t": 1798703290.8410184
+   },
+   {
+    "dauer": 1658.0747578144073,
+    "ersteller_verkauft": true,
+    "kaeufer": 611,
+    "mint": "28f3hcfHngoJN1KCKkYrpnKn3fyZ6q1vuMQXcyC2pump",
+    "name": "The Hiring Agent",
+    "sol": 75.86992746699971,
+    "spaet": false,
+    "symbol": "Bosz",
+    "t": 1798703456.1626236
    }
   ],
   "uebersicht": 1798701621.8396392
