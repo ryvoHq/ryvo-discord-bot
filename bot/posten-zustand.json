@@ -1272,26 +1272,16 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10477,
+ "laeufe": 10478,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798675382.0084958,
    1798675681.319696,
-   1798676881.7037225
+   1798676881.7037225,
+   1798678130.0514395
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump",
-    "name": "Mrs. Market",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "MM",
-    "t": 1798674341.8060224
-   },
    {
     "dauer": 38.41278624534607,
     "ersteller_verkauft": false,
@@ -1475,6 +1465,22 @@
     "spaet": false,
     "symbol": "PEPE",
     "t": 1798677745.9672709
+   },
+   {
+    "dauer": 552.9718129634857,
+    "ersteller_verkauft": true,
+    "kaeufer": 432,
+    "mint": "Fe1ZLparhc7GZ3bdiALCJuLQncDGpZUxHrVKUxvfpump",
+    "name": "3 words",
+    "sol": 38.087383170000024,
+    "spaet": false,
+    "symbol": "3words",
+    "t": 1798677919.4748588
+   },
+   {
+    "mint": "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6",
+    "spaet": true,
+    "t": 1798678028.3323429
    }
   ],
   "uebersicht": 1798675382.0084958
