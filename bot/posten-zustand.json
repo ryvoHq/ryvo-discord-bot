@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10746,
+ "laeufe": 10747,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,39 +1298,6 @@
    1798752567.4111123
   ],
   "stunde": [
-   {
-    "dauer": 1483.1236102581024,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "DbnWgniTD2VfeJy9L36AHgwMccvB5vi5kJroWoJrpump",
-    "name": "What if",
-    "sol": 0.044983719000000075,
-    "spaet": false,
-    "symbol": "IF",
-    "t": 1798749044.6839726
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CGkk1FGiasAzQpwX36kUhYQCjSFmrx4yfFHB8pEwpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798749124.7958262
-   },
-   {
-    "dauer": 214.7517809867859,
-    "ersteller_verkauft": false,
-    "kaeufer": 689,
-    "mint": "CzFWET18ktDPYZpEbJX5X7RnQojiU2uaeFgKQjjpump",
-    "name": "The Memecoin Awards",
-    "sol": 75.07766422099948,
-    "spaet": false,
-    "symbol": "2026",
-    "t": 1798749232.1959665
-   },
    {
     "dauer": 625.5985388755798,
     "ersteller_verkauft": true,
@@ -1561,6 +1528,11 @@
     "spaet": false,
     "symbol": "IF",
     "t": 1798752533.509104
+   },
+   {
+    "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump",
+    "spaet": true,
+    "t": 1798752570.2539363
    }
   ],
   "uebersicht": 1798751667.6800702
