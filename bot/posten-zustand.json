@@ -1288,38 +1288,15 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10692,
+ "laeufe": 10693,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798734305.3538518,
    1798734606.6379936,
    1798736147.9936597,
    1798737046.89115
   ],
   "stunde": [
-   {
-    "dauer": 189.9861559867859,
-    "ersteller_verkauft": true,
-    "kaeufer": 281,
-    "mint": "J7AjYcmTZcFYZnUhgYuzLjUtpVfxAwfkwQpaPuuKpump",
-    "name": "Gold Inu",
-    "sol": 86.31965990299992,
-    "spaet": false,
-    "symbol": "GI",
-    "t": 1798734247.1177554
-   },
-   {
-    "dauer": 1063.6889996528625,
-    "ersteller_verkauft": true,
-    "kaeufer": 641,
-    "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
-    "name": "Self-Improving Replicator Mode",
-    "sol": 89.08582536799925,
-    "spaet": false,
-    "symbol": "SIRM",
-    "t": 1798734308.8311527
-   },
    {
     "dauer": 861.5116386413574,
     "ersteller_verkauft": false,
@@ -1476,6 +1453,11 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798737577.0712068
+   },
+   {
+    "mint": "6n9JeMRfo7LSCHSsAHH9dp4tajqVxPnVNKYeuNVz2HnT",
+    "spaet": true,
+    "t": 1798737689.8353572
    }
   ],
   "uebersicht": 1798736147.9936597
