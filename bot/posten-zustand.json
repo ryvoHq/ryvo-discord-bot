@@ -1283,38 +1283,16 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10581,
+ "laeufe": 10582,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798703474.8840768,
    1798704074.7966077,
    1798705648.5571177,
-   1798705648.5571177
+   1798705648.5571177,
+   1798707148.3011642
   ],
   "stunde": [
-   {
-    "dauer": 943.0357527732849,
-    "ersteller_verkauft": false,
-    "kaeufer": 16,
-    "mint": "HCcMAHD3jnW8zDjChC2S8FqxMr6DMznuoKhAKPJYpump",
-    "name": "AzztroCoin",
-    "sol": 0.8203698519999992,
-    "spaet": false,
-    "symbol": "AZZ",
-    "t": 1798703290.8410184
-   },
-   {
-    "dauer": 1658.0747578144073,
-    "ersteller_verkauft": true,
-    "kaeufer": 611,
-    "mint": "28f3hcfHngoJN1KCKkYrpnKn3fyZ6q1vuMQXcyC2pump",
-    "name": "The Hiring Agent",
-    "sol": 75.86992746699971,
-    "spaet": false,
-    "symbol": "Bosz",
-    "t": 1798703456.1626236
-   },
    {
     "dauer": 445.22648334503174,
     "ersteller_verkauft": false,
@@ -1406,6 +1384,22 @@
     "spaet": false,
     "symbol": "MONY",
     "t": 1798706424.6719818
+   },
+   {
+    "mint": "GR2C2K1q8yzDZ6PpPpsm223Z976EHomLDJGRHM4jpump",
+    "spaet": true,
+    "t": 1798707126.1090724
+   },
+   {
+    "dauer": 436.29465651512146,
+    "ersteller_verkauft": true,
+    "kaeufer": 409,
+    "mint": "b1ubJ3C62TXSM8KLDGr2xzpG1r7JvGP47TH3axtpump",
+    "name": "The Pumpfun Airdrop",
+    "sol": 84.67774869800009,
+    "spaet": false,
+    "symbol": "Airdrop",
+    "t": 1798707127.1198392
    }
   ],
   "uebersicht": 1798705948.5920415
