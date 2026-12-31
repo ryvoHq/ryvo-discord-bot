@@ -1278,26 +1278,14 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10534,
+ "laeufe": 10535,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798690355.0908113,
    1798691254.7913778,
    1798692455.0323925
   ],
   "stunde": [
-   {
-    "dauer": 354.3518662452698,
-    "ersteller_verkauft": false,
-    "kaeufer": 346,
-    "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump",
-    "name": "Daizucoin",
-    "sol": 68.8360501090002,
-    "spaet": false,
-    "symbol": "DAIZU",
-    "t": 1798690108.430918
-   },
    {
     "mint": "GfgQ9NwA5jmWbgjWu8r7VUdZhRKSXvRt5mzUtrH7pump",
     "spaet": true,
@@ -1480,6 +1468,17 @@
     "mint": "A95Zsd6QtuEjHMbX1RzAAcYsyt4uUhCnbLkp5xWjpump",
     "spaet": true,
     "t": 1798693603.7070763
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "bfiP8FUmpZspy2y1XUo4modZA933JGAVYXhv1TKpump",
+    "name": "P27",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798693904.600542
    }
   ],
   "uebersicht": 1798690654.8760018
