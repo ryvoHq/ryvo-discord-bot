@@ -1288,26 +1288,14 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10702,
+ "laeufe": 10703,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798737046.89115,
    1798738247.6995459,
    1798740094.808241
   ],
   "stunde": [
-   {
-    "dauer": 282.27856254577637,
-    "ersteller_verkauft": true,
-    "kaeufer": 494,
-    "mint": "AnZSG29qNUyqzjVgC92ZyQM9Kjp6yyR8ALphBokvpump",
-    "name": "1M Before 2027",
-    "sol": 70.62543494299975,
-    "spaet": false,
-    "symbol": "1M",
-    "t": 1798736813.962757
-   },
    {
     "dauer": 1307.8482620716095,
     "ersteller_verkauft": true,
@@ -1457,6 +1445,22 @@
     "mint": "B7RAQ31w7ifXyiMZHe2uPPkpC7jzPavenSKh5bVppump",
     "spaet": true,
     "t": 1798740257.0358558
+   },
+   {
+    "dauer": 132.87117886543274,
+    "ersteller_verkauft": false,
+    "kaeufer": 239,
+    "mint": "2njPVPQk66ZXciwNELD5EZhSyTsB4g7kAYPpJPCJpump",
+    "name": "Parabola",
+    "sol": 87.82776806299997,
+    "spaet": false,
+    "symbol": "PRBL",
+    "t": 1798740434.4246662
+   },
+   {
+    "mint": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump",
+    "spaet": true,
+    "t": 1798740481.3569014
    }
   ],
   "uebersicht": 1798739795.209486
