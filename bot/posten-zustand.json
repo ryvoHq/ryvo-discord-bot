@@ -1288,37 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10742,
+ "laeufe": 10743,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798748928.5341837,
    1798749828.9464831,
-   1798750428.3701632
+   1798750428.3701632,
+   1798751667.6800702
   ],
   "stunde": [
-   {
-    "dauer": 395.3522479534149,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "ANGt3Ce59tBxWccjHAxixs4hrTi7p8ShopTrxEYEpump",
-    "name": "1M before 2027",
-    "sol": -0.2641866090000007,
-    "spaet": false,
-    "symbol": "1M",
-    "t": 1798747860.7010102
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798748045.7509491
-   },
    {
     "mint": "6gvupBxDPRXhgyzspA3a4Mw4JDoLuLTE5X9TbhNhpump",
     "spaet": true,
@@ -1594,9 +1573,20 @@
     "mint": "Gjg4Qcf45pL3Jk8aa6msuBsU1FxwvqxD1sfoykkVpump",
     "spaet": true,
     "t": 1798751134.664242
+   },
+   {
+    "dauer": 584.0714836120605,
+    "ersteller_verkauft": false,
+    "kaeufer": 501,
+    "mint": "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump",
+    "name": "TWOBOY",
+    "sol": 52.01036600399979,
+    "spaet": false,
+    "symbol": "TWOBOY",
+    "t": 1798751420.9624307
    }
   ],
-  "uebersicht": 1798747082.2871923
+  "uebersicht": 1798751667.6800702
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
