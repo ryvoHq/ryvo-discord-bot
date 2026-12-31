@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10744,
+ "laeufe": 10745,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,61 +1298,6 @@
    1798751667.6800702
   ],
   "stunde": [
-   {
-    "dauer": 274.17608070373535,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "HkjGZdEnSz55eNzM8TNHzMTZRV4nWGjtks5DvUXqpump",
-    "name": "FreakHouse",
-    "sol": 0.06484831199999992,
-    "spaet": false,
-    "symbol": "FHC",
-    "t": 1798748398.2405994
-   },
-   {
-    "dauer": 6.778436183929443,
-    "ersteller_verkauft": true,
-    "kaeufer": 78,
-    "mint": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump",
-    "name": "100m MC Before 2027",
-    "sol": 66.88605332899998,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798748423.3354175
-   },
-   {
-    "dauer": 4.408780336380005,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "9ZFUViXi1Z9rxAXCuuN2DZ7r7YSYfyiXqnkDtAS5pump",
-    "name": "chutgpt",
-    "sol": 29.399566854,
-    "spaet": false,
-    "symbol": "chutgpt",
-    "t": 1798748467.2507002
-   },
-   {
-    "dauer": 142.07263565063477,
-    "ersteller_verkauft": true,
-    "kaeufer": 111,
-    "mint": "DBC6Pdcc1uENDVXmUCnmWRMydXhPFNS5eQxeh71Rpump",
-    "name": "Elon Musk Metacoin",
-    "sol": 78.10168478700014,
-    "spaet": false,
-    "symbol": "Rocketman",
-    "t": 1798748539.6661937
-   },
-   {
-    "dauer": 58.9494526386261,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "FfzaD6Uy4jBNvMcdUzz6kweLZYDj5KHbLtCHUEHApump",
-    "name": "1000x RHINO",
-    "sol": 0.42560118999999996,
-    "spaet": false,
-    "symbol": "1000xRHIN",
-    "t": 1798748568.966205
-   },
    {
     "dauer": 1014.4615993499756,
     "ersteller_verkauft": false,
@@ -1589,6 +1534,22 @@
     "spaet": false,
     "symbol": "5280",
     "t": 1798751919.7877126
+   },
+   {
+    "dauer": 285.498428106308,
+    "ersteller_verkauft": false,
+    "kaeufer": 420,
+    "mint": "EV5FEAbD9Fj1riMhoN5duyQYQdtooABoQJBCdRSfpump",
+    "name": "Nothing Hit 1B in 2026",
+    "sol": 83.90576001800001,
+    "spaet": false,
+    "symbol": "NOTHING",
+    "t": 1798751974.4226549
+   },
+   {
+    "mint": "5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump",
+    "spaet": true,
+    "t": 1798752030.2207246
    }
   ],
   "uebersicht": 1798751667.6800702
