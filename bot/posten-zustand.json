@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10721,
+ "laeufe": 10722,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1298,11 +1298,6 @@
    1798745281.9193103
   ],
   "stunde": [
-   {
-    "mint": "E64pKHeDNESENnSvZAARKz2cxeW1h8PHDNVRqZm9pump",
-    "spaet": true,
-    "t": 1798742213.7103217
-   },
    {
     "dauer": 218.3842375278473,
     "ersteller_verkauft": true,
@@ -1528,6 +1523,22 @@
     "spaet": false,
     "symbol": "10MB2027",
     "t": 1798745571.6721373
+   },
+   {
+    "dauer": 31.44485306739807,
+    "ersteller_verkauft": false,
+    "kaeufer": 182,
+    "mint": "3az4o3xKsozgLHaCgarhnsEpG1aUJ58Nfm8sVoe5pump",
+    "name": "Mikol Streams Until Millions ",
+    "sol": 67.80489631300016,
+    "spaet": false,
+    "symbol": "Mikol",
+    "t": 1798745583.06163
+   },
+   {
+    "mint": "BCvV5knoLHaGH3CtpSfQDdRzqi4Wyn1pQ7e1nTNspump",
+    "spaet": true,
+    "t": 1798745666.7017066
    }
   ],
   "uebersicht": 1798743442.2076592
