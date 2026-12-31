@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10614,
+ "laeufe": 10615,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1292,16 +1292,6 @@
    1798716002.9748895
   ],
   "stunde": [
-   {
-    "mint": "5SjmsjbzWzeEESVP3UCmjxZBm4mvdeyUXvB7PGcTpump",
-    "spaet": true,
-    "t": 1798712648.663757
-   },
-   {
-    "mint": "6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump",
-    "spaet": true,
-    "t": 1798712687.8083344
-   },
    {
     "dauer": 166.37801718711853,
     "ersteller_verkauft": true,
@@ -1475,6 +1465,28 @@
     "spaet": false,
     "symbol": "wApe",
     "t": 1798715946.0186942
+   },
+   {
+    "dauer": 79.68033027648926,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "GRMT8DuqFX8eVhTJycvrYjdyjy94z1hXZbqTRjZk5K1u",
+    "name": "Quelozoth",
+    "sol": -0.2925568749999998,
+    "spaet": false,
+    "symbol": "QUELOZOTH",
+    "t": 1798716024.5163229
+   },
+   {
+    "dauer": 304.32500314712524,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "D2vZrEP9kTND8d9rodML8tfgQoKoRv6ekjLud6QBpump",
+    "name": "DICE",
+    "sol": 0.0024358809999999835,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798716191.4166322
    }
   ],
   "uebersicht": 1798713256.4345756
