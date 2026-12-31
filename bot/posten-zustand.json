@@ -1288,48 +1288,16 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10737,
+ "laeufe": 10738,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798746781.9727066,
    1798747382.4684856,
    1798748928.5341837,
-   1798749828.9464831
+   1798749828.9464831,
+   1798750428.3701632
   ],
   "stunde": [
-   {
-    "dauer": 1026.741453409195,
-    "ersteller_verkauft": true,
-    "kaeufer": 851,
-    "mint": "GV1UDtLyBeHhuhVTKqGf9VuQw3AgoVcVDJ2Q5xUFpump",
-    "name": "A New Beginning",
-    "sol": 69.1515314469996,
-    "spaet": false,
-    "symbol": "Q1",
-    "t": 1798746536.1464593
-   },
-   {
-    "dauer": 161.63392400741577,
-    "ersteller_verkauft": true,
-    "kaeufer": 107,
-    "mint": "Dh1y8jczdDH7PbH2CXeGcnuovwqfsuTp6ZtKFvwRpump",
-    "name": "HUMANITY'S LAST NYE",
-    "sol": 85.00535924699996,
-    "spaet": false,
-    "symbol": "HLN",
-    "t": 1798746631.1406434
-   },
-   {
-    "mint": "xBGbxiQ1k6wMw49rT5snphWrY8nkihy7qunmtHapump",
-    "spaet": true,
-    "t": 1798746713.692682
-   },
-   {
-    "mint": "8vPHi9Lg6omYDAmEKgvsNJwRVHwbJa2EoycF4Gixpump",
-    "spaet": true,
-    "t": 1798746771.7924929
-   },
    {
     "dauer": 37.35466241836548,
     "ersteller_verkauft": false,
@@ -1606,6 +1574,60 @@
     "spaet": false,
     "symbol": "IF",
     "t": 1798750066.759506
+   },
+   {
+    "mint": "4Bcc5yd6sQd2dUNXVucqRgRzPLqfjBc4W4smzqpzpump",
+    "spaet": true,
+    "t": 1798750156.6080031
+   },
+   {
+    "dauer": 2007.3949823379517,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "CreV1KoxnLySnKRzrzwvDgwkXGsrvV1zbkFeasWMpump",
+    "name": "Gucci Rick",
+    "sol": 0.43776780099999973,
+    "spaet": false,
+    "symbol": "RICK",
+    "t": 1798750221.1228473
+   },
+   {
+    "dauer": 184.2267074584961,
+    "ersteller_verkauft": true,
+    "kaeufer": 311,
+    "mint": "6Qg4fyspq2nWtsdqdpdQYzWKKsCz4c4gfm7kZ7jnpump",
+    "name": "Husothy",
+    "sol": 84.7467259599999,
+    "spaet": false,
+    "symbol": "PVE",
+    "t": 1798750398.3911202
+   },
+   {
+    "dauer": 706.4458782672882,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "ExfHWkSWno2LikZB6DjHiyG298sgyv6zf1qAjLvcpump",
+    "name": "FreakHouse",
+    "sol": 0.02054513299999993,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1798750401.5988977
+   },
+   {
+    "mint": "4uWSSx4o21bXQsyUFKimJxr7iLsrHFUscYoLMvepump",
+    "spaet": true,
+    "t": 1798750404.5238075
+   },
+   {
+    "dauer": 10.447021722793579,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "DeY3aiAj8aWv5DdqXAf3M9hirDCd7i6femPJCrjcpump",
+    "name": "$1M MC in 10 hours.",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "1M",
+    "t": 1798750422.792892
    }
   ],
   "uebersicht": 1798747082.2871923
