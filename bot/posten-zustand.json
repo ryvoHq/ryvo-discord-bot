@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10588,
+ "laeufe": 10589,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1293,17 +1293,6 @@
    1798708708.9420435
   ],
   "stunde": [
-   {
-    "dauer": 290.99987864494324,
-    "ersteller_verkauft": true,
-    "kaeufer": 22,
-    "mint": "BJLJjj5YXPXsnLNb7uRix3Bf9iEkBC2vDyaED1Pppump",
-    "name": "BaByGuRlZ",
-    "sol": -1.8954154559999992,
-    "spaet": false,
-    "symbol": "BBGRZ",
-    "t": 1798705152.2238328
-   },
    {
     "dauer": 657.0155665874481,
     "ersteller_verkauft": false,
@@ -1416,6 +1405,11 @@
     "spaet": false,
     "symbol": "2027",
     "t": 1798708635.8422213
+   },
+   {
+    "mint": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
+    "spaet": true,
+    "t": 1798708790.8997815
    }
   ],
   "uebersicht": 1798705948.5920415
