@@ -1288,7 +1288,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10696,
+ "laeufe": 10697,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1297,28 +1297,6 @@
    1798738247.6995459
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8FUpBt5RqkbdJuXoiuSqtYKMawhARDT5nURcTJthpump",
-    "name": "United Gold Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UGR",
-    "t": 1798735116.1467671
-   },
-   {
-    "dauer": 106.47018790245056,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "6FBcmcL2YDDLdxB2BSEmTpA7F9cmRabA2RK1Zs2Gpump",
-    "name": "WAKE UP ITS THE FIRST",
-    "sol": 0.026296886999999783,
-    "spaet": false,
-    "symbol": "wakeup",
-    "t": 1798735146.3178475
-   },
    {
     "mint": "H4xw8cDbN49vRpoxCtdgep2iQMmfFRB8U42Uk6YQpump",
     "spaet": true,
@@ -1447,6 +1425,22 @@
     "mint": "HU6iKJsH7hLqGnMmfNdnEaeXee9tjy2yXD1JqRmfpump",
     "spaet": true,
     "t": 1798738578.0549526
+   },
+   {
+    "mint": "3nZNTM55g1pj6pvqQz4BNkdkuwMybuK9CZti5cdMpump",
+    "spaet": true,
+    "t": 1798738616.369268
+   },
+   {
+    "dauer": 151.7614290714264,
+    "ersteller_verkauft": true,
+    "kaeufer": 158,
+    "mint": "8NGQpV1Yf37vrryhop6JBYvYwLW9woBkcnAViZodpump",
+    "name": "Stage Robot",
+    "sol": 58.86405135099999,
+    "spaet": false,
+    "symbol": "STAGEROBOT",
+    "t": 1798738728.471699
    }
   ],
   "uebersicht": 1798736147.9936597
