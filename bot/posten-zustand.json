@@ -1277,27 +1277,11 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10499,
+ "laeufe": 10500,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 38.31937885284424,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "AxZ1KfJTYpoRGXjk5YmRRDyRxom1JbyDJexvPTXapump",
-    "name": "HUSS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HUSS",
-    "t": 1798680449.8361528
-   },
-   {
-    "mint": "7foePXjsyhza3BQZSA1mKaxTdB9ZWQXJcHTRtHt5pump",
-    "spaet": true,
-    "t": 1798680520.078684
-   },
    {
     "dauer": 592.0850014686584,
     "ersteller_verkauft": true,
@@ -1489,6 +1473,17 @@
     "mint": "HCqB46RYLeCtpVMU94NzFhuRrMaghsR3VCzUEXMtpump",
     "spaet": true,
     "t": 1798683916.417744
+   },
+   {
+    "dauer": 79.35626268386841,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "7GsyX9w7X4Xmo7BNkJxZQQQ48roeyf9Ks4FfcH5Spump",
+    "name": "ROBLOX",
+    "sol": 0.9381353640000003,
+    "spaet": false,
+    "symbol": "ROBLOX",
+    "t": 1798684214.0930264
    }
   ],
   "uebersicht": 1798682696.9642725
