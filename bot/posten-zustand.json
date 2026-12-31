@@ -1283,7 +1283,7 @@
   "Short Silver closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10658,
+ "laeufe": 10659,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1292,16 +1292,6 @@
    1798727014.6643567
   ],
   "stunde": [
-   {
-    "mint": "tzQVLpP2BkQcEiCkvCeQB7JVSwEixeRVirZFUqUN8eV",
-    "spaet": true,
-    "t": 1798724737.9992297
-   },
-   {
-    "mint": "B58PtGyeVJdrjb1mRQHBz87pn7afrzS1TFdXcBW58szt",
-    "spaet": true,
-    "t": 1798724824.7227697
-   },
    {
     "dauer": 1259.309313774109,
     "ersteller_verkauft": false,
@@ -1460,9 +1450,30 @@
     "mint": "BUNuc2u8NuDLQKXs7jefQJdJ2c5UzmeSNwq8tpLQLRrc",
     "spaet": true,
     "t": 1798728138.3768327
+   },
+   {
+    "dauer": 84.60261297225952,
+    "ersteller_verkauft": false,
+    "kaeufer": 44,
+    "mint": "E1a7DBXuaffcFVPRetyNQbmtE51FtWyka81deMrpump",
+    "name": "Afterglow",
+    "sol": 85.00535911299998,
+    "spaet": false,
+    "symbol": "Afterglow",
+    "t": 1798728399.9422982
+   },
+   {
+    "mint": "GQcRo9gT2232tGBkAUyrMY7YX2e1doxUHdqrMDatpump",
+    "spaet": true,
+    "t": 1798728406.4583752
+   },
+   {
+    "mint": "JDwf31Yey1aDZMCPz9XzyXbU3LSKvKgEFH5ZytJjpump",
+    "spaet": true,
+    "t": 1798728460.1245358
    }
   ],
-  "uebersicht": 1798724872.5913382
+  "uebersicht": 1798728515.0359936
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
