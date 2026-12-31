@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10767,
+ "laeufe": 10768,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,55 +1305,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "dauer": 103.94019770622253,
-    "ersteller_verkauft": true,
-    "kaeufer": 297,
-    "mint": "3cBDimX2r3x1zHa36FU1WC8bZEo2rCwAsM7sYun1pump",
-    "name": "Lean Terminal",
-    "sol": 83.35926949100015,
-    "spaet": false,
-    "symbol": "LTERMINAL",
-    "t": 1798754771.0365138
-   },
-   {
-    "dauer": 302.1532373428345,
-    "ersteller_verkauft": false,
-    "kaeufer": 20,
-    "mint": "29ReE2UQMYewGE3aHxKjdp1K8j49zvTRyBsdveVspump",
-    "name": "#SayNoToAI",
-    "sol": 0.1535646579999999,
-    "spaet": false,
-    "symbol": "Ruby",
-    "t": 1798754799.3791049
-   },
-   {
-    "dauer": 183.01069808006287,
-    "ersteller_verkauft": true,
-    "kaeufer": 148,
-    "mint": "DCqchW1T9VwzEyDDkZecn6zJYwhp2cTxzib1hFAcpump",
-    "name": "Lingo",
-    "sol": 79.20424439999992,
-    "spaet": false,
-    "symbol": "Lingo",
-    "t": 1798754823.03261
-   },
-   {
-    "mint": "FUvwFVuWrpXqKWL4h19qATZ8WFPbh7LXw6B6avhdpump",
-    "spaet": true,
-    "t": 1798754887.4321675
-   },
-   {
-    "dauer": 94.35556030273438,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "3HRfoSdjgMRHks3om65hJu8fYogjRjQwtocVJ1Gapump",
-    "name": "67%",
-    "sol": 2.634660179999996,
-    "spaet": false,
-    "symbol": "SXSN",
-    "t": 1798754959.0677543
-   },
    {
     "dauer": 117.10812163352966,
     "ersteller_verkauft": true,
@@ -1646,6 +1597,44 @@
     "spaet": false,
     "symbol": "100M",
     "t": 1798758339.8337924
+   },
+   {
+    "dauer": 201.29638624191284,
+    "ersteller_verkauft": true,
+    "kaeufer": 200,
+    "mint": "HW7E2SFJp3FPRQyhHBztUxKV1Np3TJeWC8FeFtXJJhzX",
+    "name": "Fomofamily | Official Team",
+    "sol": 84.92047214500009,
+    "spaet": false,
+    "symbol": "fomo",
+    "t": 1798758378.0520706
+   },
+   {
+    "mint": "86CwEsukS9WoT9b1UekUVvMqVRxCZYYHiszx4PNpump",
+    "spaet": true,
+    "t": 1798758435.1910138
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5TW9vzwgW8tcFfuED4D5PrdopNmxrusRSF9JG1gkpump",
+    "name": "100M Before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1798758542.0223186
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ENG2qeYeEkHhga36pufP4JYQr3bV2XjWTbasTC9apump",
+    "name": "100M Before 2027",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1798758578.2910676
    }
   ],
   "uebersicht": 1798755314.7780435
