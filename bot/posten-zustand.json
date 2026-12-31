@@ -1277,18 +1277,13 @@
   "Short Silver 00:13 UTC, open at 40.45"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10503,
+ "laeufe": 10504,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798684542.5128493
   ],
   "stunde": [
-   {
-    "mint": "9ZiYr8WAYi8aKioGi3GrJB4mz91644e3MaPqLWKGpump",
-    "spaet": true,
-    "t": 1798681544.6359112
-   },
    {
     "dauer": 973.1585972309113,
     "ersteller_verkauft": false,
@@ -1496,6 +1491,39 @@
     "spaet": false,
     "symbol": "FK",
     "t": 1798684965.217092
+   },
+   {
+    "dauer": 96.05158114433289,
+    "ersteller_verkauft": true,
+    "kaeufer": 403,
+    "mint": "AiusrkbyTV3nh4kT49zraLYqpJf4Hhyvmc2vfmwPpump",
+    "name": "Saying Pumpfun Until 2027",
+    "sol": 74.90493279399985,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798685147.1047378
+   },
+   {
+    "dauer": 688.5136277675629,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "59rhEiJ8sxHApa7ckcivaXsbrReueFgePHtvTfyPpump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.418030707,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1798685204.3021765
+   },
+   {
+    "dauer": 157.20098972320557,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "4qQ6G8bjqUXmyRUq5Grx3mQ5v1SXSgzGPFCkcxpcPdYX",
+    "name": "rukilix",
+    "sol": 0.1716651060000006,
+    "spaet": false,
+    "symbol": "rklx",
+    "t": 1798685237.5307066
    }
   ],
   "uebersicht": 1798682696.9642725
@@ -1521,7 +1549,7 @@
   "xyz:CL": 1798680897.752679,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1798641416.1395743,
-  "xyz:SILVER": 1798422925.4477968,
+  "xyz:SILVER": 1798685444.8361423,
   "xyz:TSLA": 1798469123.9504056,
   "xyz:XYZ100": 1796913647.9270172
  },
