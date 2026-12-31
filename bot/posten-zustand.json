@@ -1296,7 +1296,7 @@
   "Long S&P 500 closed, loss -1.07R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10763,
+ "laeufe": 10764,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,21 +1306,6 @@
    1798757155.7747898
   ],
   "stunde": [
-   {
-    "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump",
-    "spaet": true,
-    "t": 1798753651.5377536
-   },
-   {
-    "mint": "8psaDEc1itLM53QZ2uc2SS2uxY2PDVzfU1xyR6pSpump",
-    "spaet": true,
-    "t": 1798753716.4951894
-   },
-   {
-    "mint": "AJwkZbmcFvs1JDoC1u9B54LyiqsEpcJa6AZkSu1Npump",
-    "spaet": true,
-    "t": 1798753816.6440933
-   },
    {
     "mint": "3b8FifXNPsZWU6prjg8akA1q9dEo9wbuanaCX8rkX9e6",
     "spaet": true,
@@ -1548,6 +1533,55 @@
     "spaet": false,
     "symbol": "NOVA",
     "t": 1798757108.9841058
+   },
+   {
+    "dauer": 134.3004128932953,
+    "ersteller_verkauft": true,
+    "kaeufer": 64,
+    "mint": "BRnaNRzeayVKmesj1p7CQvhUwJF8D6sEK6e9ghPRCCBn",
+    "name": "X Payments",
+    "sol": 84.96268932299998,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798757240.0476604
+   },
+   {
+    "mint": "Ba6XG9L2yegn5faedcDRA4Qad7reGZJVXt8o1YWvpump",
+    "spaet": true,
+    "t": 1798757266.676267
+   },
+   {
+    "dauer": 219.16587328910828,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "88pttxyZN1GBwtZk38wucJz7xibP6wHkAorzVMRMpump",
+    "name": "🐸 Moon Frog",
+    "sol": 2.142271003999999,
+    "spaet": false,
+    "symbol": "$MFRG",
+    "t": 1798757280.0072973
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5Ci7esgnsbQHPSpVvU5ArfnpejqhpyUHT738dxPtpump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798757327.4800224
+   },
+   {
+    "dauer": 198.9695920944214,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "ETeeFTcXcCaE8KaQicNhvtoAvu6w9DJUSbgqkw93pump",
+    "name": "Holy Grisbi",
+    "sol": 0.2502671720000003,
+    "spaet": false,
+    "symbol": "MOG",
+    "t": 1798757415.7538595
    }
   ],
   "uebersicht": 1798755314.7780435
