@@ -1299,12 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10878,
+ "laeufe": 10879,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798788047.0931244,
-   1798788647.6089876
+   1798788647.6089876,
+   1798789546.9847202,
+   1798789546.9847202
   ],
   "stunde": [
    {
@@ -1469,6 +1471,39 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798788625.486982
+   },
+   {
+    "dauer": 325.9318208694458,
+    "ersteller_verkauft": false,
+    "kaeufer": 586,
+    "mint": "7czGQ7tcUS8XyxJvdi6uTXNSEeKWPZNQf1MJQRyHpump",
+    "name": "Livestream",
+    "sol": 85.00536131300035,
+    "spaet": false,
+    "symbol": "Livestream",
+    "t": 1798789395.1723275
+   },
+   {
+    "dauer": 263.70741081237793,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "6V336nUpxknC7W8RqmsJRmzhrC3fnUbvXpnnBGMbxQCg",
+    "name": "DrapoFridge",
+    "sol": 0.047993569000000284,
+    "spaet": false,
+    "symbol": "$Drpfrdg",
+    "t": 1798789401.5516398
+   },
+   {
+    "dauer": 652.2525820732117,
+    "ersteller_verkauft": false,
+    "kaeufer": 495,
+    "mint": "H11S9ps6F5r832gh3nSfPC3WNaZTusndqCQRZrARpump",
+    "name": "superdream",
+    "sol": 83.29106341599966,
+    "spaet": false,
+    "symbol": "superdream",
+    "t": 1798789456.1724172
    }
   ],
   "uebersicht": 1798789247.0651696
