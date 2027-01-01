@@ -1300,24 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10922,
+ "laeufe": 10923,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "dauer": 720.5152971744537,
-    "ersteller_verkauft": false,
-    "kaeufer": 187,
-    "mint": "AcMfQbEJXYwNvB8n8gGoJc3CBsAommXmLXsottA6pump",
-    "name": "Habemus Canem",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "Canem",
-    "t": 1798798083.936434
-   },
    {
     "dauer": 243.07811617851257,
     "ersteller_verkauft": true,
@@ -1466,6 +1455,21 @@
     "spaet": false,
     "symbol": "r7hx",
     "t": 1798801429.6535108
+   },
+   {
+    "mint": "34oyMMVWeBrBa8enMAuKjA1x8a93FQnyhPFJewULpump",
+    "spaet": true,
+    "t": 1798801500.8680685
+   },
+   {
+    "mint": "DftkQ59XKTVAfPfaKNnCzisWntq5wTpmyvyFDUy2Xypy",
+    "spaet": true,
+    "t": 1798801580.431514
+   },
+   {
+    "mint": "6Mfz6rqctrNbtFESymbyEjDkGp921u9zpdxDWqBFpump",
+    "spaet": true,
+    "t": 1798801658.9260721
    }
   ],
   "uebersicht": 1798800833.053906
