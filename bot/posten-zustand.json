@@ -1301,36 +1301,13 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10960,
+ "laeufe": 10961,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798808452.642913,
    1798810896.8319983
   ],
   "stunde": [
-   {
-    "dauer": 752.4038093090057,
-    "ersteller_verkauft": true,
-    "kaeufer": 522,
-    "mint": "3LCv3Hr2AwECBqTxfRFPAyHZemCvvsLgRwh3JMu9pump",
-    "name": "OnchainGPT",
-    "sol": 85.09570038599983,
-    "spaet": false,
-    "symbol": "OGPT",
-    "t": 1798808395.9133697
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "dF7SsTk48JaGrKGA26XQRmd7Y4PBygyLCTBjVEzpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798808515.7848127
-   },
    {
     "mint": "9TR7Kt1g5tqRE7WzfEXQdGNYWrRtxkaTaLKmCT4Fpump",
     "spaet": true,
@@ -1496,6 +1473,17 @@
     "spaet": false,
     "symbol": "CINDERWAKE",
     "t": 1798811791.2392273
+   },
+   {
+    "dauer": 106.0186870098114,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "b3C7aAXoApp1ag8SEooCdvPZSsTyFvATYPy6g8ipump",
+    "name": "PURADA",
+    "sol": 63.784854284,
+    "spaet": false,
+    "symbol": "PURADA",
+    "t": 1798812021.4436677
    }
   ],
   "uebersicht": 1798808152.611928
