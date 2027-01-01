@@ -1297,23 +1297,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10802,
+ "laeufe": 10803,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798765695.2230892
+   1798765695.2230892,
+   1798768448.609151
   ],
   "stunde": [
-   {
-    "mint": "86Fd1PFtyihdpfLpETU81iZ3iybg2YWb2Q6ynGbmpump",
-    "spaet": true,
-    "t": 1798764556.3488047
-   },
-   {
-    "mint": "GgNT5pFhgpaxcWU9vNWJ8Qr53ovPgNqBAdVYCZJ7HjXq",
-    "spaet": true,
-    "t": 1798764578.8735266
-   },
    {
     "mint": "Gowohmcwkj6NxeNvabWfT49eN7iPRtsbz6i8JvNBpump",
     "spaet": true,
@@ -1571,6 +1562,28 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798767870.1920478
+   },
+   {
+    "dauer": 42.45828700065613,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "F9jqWtGY52LDZTHtLSgXt51kH6BEK2bkNXAXWeMCpump",
+    "name": "22M DOLLARS IN 3 FUCKING HOURS",
+    "sol": 6.004896523999998,
+    "spaet": false,
+    "symbol": "22M",
+    "t": 1798768210.9280477
+   },
+   {
+    "dauer": 2092.6188781261444,
+    "ersteller_verkauft": false,
+    "kaeufer": 803,
+    "mint": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
+    "name": "Grok Inu",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GI",
+    "t": 1798768340.707539
    }
   ],
   "uebersicht": 1798766948.6053238
