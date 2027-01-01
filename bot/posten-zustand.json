@@ -1299,36 +1299,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10902,
+ "laeufe": 10903,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798792889.3572726,
-   1798795044.0394409
+   1798795044.0394409,
+   1798796244.0206673,
+   1798796244.0206673
   ],
   "stunde": [
-   {
-    "dauer": 1312.6862049102783,
-    "ersteller_verkauft": true,
-    "kaeufer": 770,
-    "mint": "7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump",
-    "name": "The 2027 Flywheel",
-    "sol": 82.4378331979994,
-    "spaet": false,
-    "symbol": "Flywheel",
-    "t": 1798792596.461189
-   },
-   {
-    "dauer": 645.2216563224792,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "HU34bQF9U63nDzVkmxAKwaBuArHnsUamhSSB3riTpump",
-    "name": "Worthless Coin",
-    "sol": 0.6020981770000023,
-    "spaet": false,
-    "symbol": "WORTHLESS",
-    "t": 1798792608.3676362
-   },
    {
     "dauer": 1076.8966794013977,
     "ersteller_verkauft": false,
@@ -1435,6 +1415,28 @@
     "spaet": false,
     "symbol": "ALICU",
     "t": 1798795098.6207328
+   },
+   {
+    "dauer": 556.3463125228882,
+    "ersteller_verkauft": false,
+    "kaeufer": 634,
+    "mint": "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump",
+    "name": "Nurse Brenda",
+    "sol": 83.85514328900007,
+    "spaet": false,
+    "symbol": "BRENDA",
+    "t": 1798795955.1583002
+   },
+   {
+    "dauer": 228.22484064102173,
+    "ersteller_verkauft": false,
+    "kaeufer": 269,
+    "mint": "39grNk6NYnCH9uPDxyWBNtB7UW1gEzcuukJ99kK9pump",
+    "name": "Replicating-Network-Of-Agents",
+    "sol": 86.34435249400006,
+    "spaet": false,
+    "symbol": "R.N.A.",
+    "t": 1798796161.0241973
    }
   ],
   "uebersicht": 1798792889.3572726
