@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10887,
+ "laeufe": 10888,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,17 +1309,6 @@
    1798791689.8079548
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "y6Q8v9V3QawYtsxihwBEHgkjX7EMxVE417sio5Qpump",
-    "name": "Quantus",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QTC",
-    "t": 1798788384.9036026
-   },
    {
     "dauer": 61.981178760528564,
     "ersteller_verkauft": true,
@@ -1497,6 +1486,54 @@
     "spaet": false,
     "symbol": "SELF-REPLICAT",
     "t": 1798791624.8347838
+   },
+   {
+    "mint": "3jv3L7gMW6Hd2LTGZGU1AcXodfxYDLmoyBwVyPgU3XU2",
+    "spaet": true,
+    "t": 1798791703.2366343
+   },
+   {
+    "mint": "3Lo7tNgSFxZEcSm2q21AQZW6TW8S6xqXJzs69DHquXxr",
+    "spaet": true,
+    "t": 1798791711.123954
+   },
+   {
+    "dauer": 416.2661712169647,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3fQwnQcPt4FdGusXioKeXdxtmXHUAHDg1VWFcioepump",
+    "name": "self-replicating-snowball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELF-REPLICAT",
+    "t": 1798791751.528814
+   },
+   {
+    "mint": "8uZpqgztrY62QiNu4osPhRuNFtNTySh2GjBHi8hepump",
+    "spaet": true,
+    "t": 1798791838.4124873
+   },
+   {
+    "dauer": 533.8097968101501,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "25c9VV97ntfkaUHUx7mBGZ8T7R9zakj1UjeZ9crypump",
+    "name": "self-replicating-snowball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELF-REPLICAT",
+    "t": 1798791871.5503259
+   },
+   {
+    "dauer": 625.3612222671509,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FebtZ1FYsA86YfxWkL7SuHLvaQii9GWux5VTD97ipump",
+    "name": "self-replicating-snowball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELF-REPLICAT",
+    "t": 1798791963.3586686
    }
   ],
   "uebersicht": 1798789247.0651696
