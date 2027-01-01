@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10794,
+ "laeufe": 10795,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,28 +1305,6 @@
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "dauer": 653.6736364364624,
-    "ersteller_verkauft": false,
-    "kaeufer": 248,
-    "mint": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump",
-    "name": "The Final Coin",
-    "sol": 74.7202925369999,
-    "spaet": false,
-    "symbol": "FINAL",
-    "t": 1798762254.1801653
-   },
-   {
-    "dauer": 311.14406633377075,
-    "ersteller_verkauft": false,
-    "kaeufer": 54,
-    "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
-    "name": "Grok Manhattan Project",
-    "sol": 85.00535914500003,
-    "spaet": false,
-    "symbol": "GMP",
-    "t": 1798762287.2997663
-   },
    {
     "dauer": 259.7045900821686,
     "ersteller_verkauft": false,
@@ -1564,6 +1542,17 @@
     "spaet": false,
     "symbol": "$HEEHEE$",
     "t": 1798765677.6900532
+   },
+   {
+    "dauer": 31.729790925979614,
+    "ersteller_verkauft": true,
+    "kaeufer": 9,
+    "mint": "J4j6XxRMETUSQptoRmicNY7hfHFR1krggdKbCXW4FTaV",
+    "name": "Morobavy",
+    "sol": 17.242632732000004,
+    "spaet": false,
+    "symbol": "QUANTUM",
+    "t": 1798765853.13839
    }
   ],
   "uebersicht": 1798762641.2173069
