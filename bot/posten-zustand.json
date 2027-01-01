@@ -1300,18 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10920,
+ "laeufe": 10921,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "mint": "6fBvtr4oYmKfgRQM5hNPDVEsnkjvUdUUm5isSUfWpump",
-    "spaet": true,
-    "t": 1798797313.8316414
-   },
    {
     "dauer": 872.1356246471405,
     "ersteller_verkauft": false,
@@ -1435,6 +1430,17 @@
     "mint": "CmsVdvrm9ZSBt8bxAEmpUgiZbCw68N6BUhwbNrPFpump",
     "spaet": true,
     "t": 1798800400.1303537
+   },
+   {
+    "dauer": 107.71217346191406,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "7eEDpXvoPhtoDqEk12sWRQ8zMse34Cjxa67rCZY3pump",
+    "name": "farty bird",
+    "sol": 85.00535915599998,
+    "spaet": false,
+    "symbol": "FARTYBIRD",
+    "t": 1798801073.2365968
    }
   ],
   "uebersicht": 1798800833.053906
