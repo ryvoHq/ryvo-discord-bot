@@ -449,10 +449,15 @@
   "stop": 0.003551107142857143,
   "ziel": 0.004801785714285714,
   "grund": "Daily close 0.0040 above the prior 20-day high 0.0039 and above the 50-day average 0.0039.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 0.004281,
-  "tief": 0.003554,
-  "nachricht": "1583638087739777134"
+  "tief": 0.003548,
+  "nachricht": "1583638087739777134",
+  "ausgang": "stop",
+  "ausstieg": 0.003548,
+  "geschlossen": "2027-01-01T21:25:17.568614+00:00",
+  "r": -1.02,
+  "lehre": "Stopped after 14 days; best point was +0.7R."
  },
  {
   "id": "2026-12-19-xyz:XYZ100",
@@ -571,7 +576,7 @@
   "grund": "Daily close 0.0030 below the prior 20-day low 0.0030 and below the 50-day average 0.0034.",
   "status": "offen",
   "hoch": 0.003068,
-  "tief": 0.002956,
+  "tief": 0.002946,
   "nachricht": "1588349155385024655"
  },
  {

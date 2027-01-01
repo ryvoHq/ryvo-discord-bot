@@ -1300,29 +1300,18 @@
   "Long POPCAT 00:12 UTC, open at 0.0259",
   "Short SHIB 00:12 UTC, open at 0.0030",
   "Short EUR/USD 00:12 UTC, open at 1.0550",
-  "Long POPCAT closed, win +2.01R"
+  "Long POPCAT closed, win +2.01R",
+  "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11054,
+ "laeufe": 11055,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798835060.7156425,
    1798835660.5508769,
    1798837814.989007
   ],
   "stunde": [
-   {
-    "dauer": 547.5629527568817,
-    "ersteller_verkauft": false,
-    "kaeufer": 499,
-    "mint": "8BVd6XVwu18MdLGYBUvt1ccnosa5tY3NZzT8Bf8jpump",
-    "name": "Parasite Unit Mass Propagation",
-    "sol": 55.15280277499988,
-    "spaet": false,
-    "symbol": "PUMP",
-    "t": 1798834950.42114
-   },
    {
     "mint": "GNZ2hQrauRygBK7xi7oyw2mpq5qvafi4zyVPHkddpump",
     "spaet": true,
@@ -1546,6 +1535,11 @@
     "mint": "28Qn2kHXi4JQp3g5B35gfQWweMEGUFnUteHeYUmtpump",
     "spaet": true,
     "t": 1798838350.0143332
+   },
+   {
+    "mint": "9GX2ZkdmELHb1BTbuBtEK8tcRuicSK5GzLsahfG2pump",
+    "spaet": true,
+    "t": 1798838631.3190503
    }
   ],
   "uebersicht": 1798835660.5508769
