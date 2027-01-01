@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10852,
+ "laeufe": 10853,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798781943.1664493
   ],
   "stunde": [
-   {
-    "dauer": 95.38241267204285,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "3Mo917hNoq4hYKqy5BLEpScwbTWvDawNm33Lj9v31hJS",
-    "name": "Lucky Zebra",
-    "sol": -0.029894512999999533,
-    "spaet": false,
-    "symbol": "ZEBRA",
-    "t": 1798778499.4278152
-   },
    {
     "dauer": 1.493934154510498,
     "ersteller_verkauft": false,
@@ -1475,6 +1464,22 @@
     "spaet": false,
     "symbol": "BILLY",
     "t": 1798781935.4802089
+   },
+   {
+    "mint": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
+    "spaet": true,
+    "t": 1798782189.719674
+   },
+   {
+    "dauer": 51.80643033981323,
+    "ersteller_verkauft": false,
+    "kaeufer": 10,
+    "mint": "4L7ZXq5o1wahPs1imqhCQ5inALd3VHFVhApYyGjCpump",
+    "name": "balls drop",
+    "sol": 4.559665911,
+    "spaet": false,
+    "symbol": "ballsdrop",
+    "t": 1798782229.240388
    }
   ],
   "uebersicht": 1798781943.1664493
