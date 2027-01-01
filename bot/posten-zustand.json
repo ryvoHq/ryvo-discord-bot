@@ -1299,36 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10839,
+ "laeufe": 10840,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798774864.4143722,
    1798776423.1735578,
    1798777923.1973238
   ],
   "stunde": [
-   {
-    "dauer": 275.535432100296,
-    "ersteller_verkauft": false,
-    "kaeufer": 536,
-    "mint": "5UZAg2ruqBFPHsdMHjrAWn2hWz8NeHX6wRA1iZR5XD36",
-    "name": "2027",
-    "sol": 81.19403605400008,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798774668.8448877
-   },
-   {
-    "mint": "29NdgFqy96VKBuVb73RMB6t5NmQ5ZioqTcCYQrK9pump",
-    "spaet": true,
-    "t": 1798774745.9850473
-   },
-   {
-    "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump",
-    "spaet": true,
-    "t": 1798774960.9522176
-   },
    {
     "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
     "spaet": true,
@@ -1451,6 +1429,17 @@
     "mint": "9HGUSZsao3BtxY4uPdcXjCPTpKo8pNvExqjy3o7apump",
     "spaet": true,
     "t": 1798778179.9179282
+   },
+   {
+    "dauer": 95.38241267204285,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "3Mo917hNoq4hYKqy5BLEpScwbTWvDawNm33Lj9v31hJS",
+    "name": "Lucky Zebra",
+    "sol": -0.029894512999999533,
+    "spaet": false,
+    "symbol": "ZEBRA",
+    "t": 1798778499.4278152
    }
   ],
   "uebersicht": 1798777923.1973238
