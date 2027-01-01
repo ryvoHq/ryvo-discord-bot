@@ -1297,74 +1297,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10801,
+ "laeufe": 10802,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798764494.3370993,
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "dauer": 285.0934467315674,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "AM3z2KDR3BrzjiCy7MVGjpBiweYehK9ps8PG9muEpump",
-    "name": "DRIP CAT",
-    "sol": 0.35709755199999993,
-    "spaet": false,
-    "symbol": "$DRIP",
-    "t": 1798764283.5032005
-   },
-   {
-    "dauer": 47.48378586769104,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "A2L2SgxBpz6Qtaedvbfnx4VN5Nhe3Sd6GvUrYgLcpump",
-    "name": "Sockcoin",
-    "sol": 8.568099842,
-    "spaet": false,
-    "symbol": "SS",
-    "t": 1798764400.3315053
-   },
-   {
-    "dauer": 188.6799612045288,
-    "ersteller_verkauft": false,
-    "kaeufer": 561,
-    "mint": "C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump",
-    "name": "RIP Pirinolo",
-    "sol": 87.05191466899983,
-    "spaet": false,
-    "symbol": "Pirinolo",
-    "t": 1798764404.8960743
-   },
-   {
-    "mint": "DAbAthPJKBFxEDvfbYrTELRhmhPP5x7Qu75nhifFpump",
-    "spaet": true,
-    "t": 1798764438.488207
-   },
-   {
-    "dauer": 119.26224637031555,
-    "ersteller_verkauft": true,
-    "kaeufer": 410,
-    "mint": "FPdNZVXYRqNcbkDuNVKvYxHwRUec6heYYn9jjuuvpump",
-    "name": "FLYING COCAINE ELEPHANT",
-    "sol": 83.64501131099995,
-    "spaet": false,
-    "symbol": "Pirinolo",
-    "t": 1798764495.2330685
-   },
-   {
-    "dauer": 171.61066699028015,
-    "ersteller_verkauft": false,
-    "kaeufer": 527,
-    "mint": "G4UK2ggA83Ty7RXoJVEh8Bu4euNPpDaXhSdj1ycj8PLT",
-    "name": "FLYING COCAINE ELEPHANT",
-    "sol": 84.90573426299991,
-    "spaet": false,
-    "symbol": "Pirinolo",
-    "t": 1798764516.8190644
-   },
    {
     "mint": "86Fd1PFtyihdpfLpETU81iZ3iybg2YWb2Q6ynGbmpump",
     "spaet": true,
@@ -1621,6 +1560,17 @@
     "mint": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
     "spaet": true,
     "t": 1798767805.5200162
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VRupYDkiWKKu3v27SzaDMAWoY6QVK9dd2DRjzCQpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798767870.1920478
    }
   ],
   "uebersicht": 1798766948.6053238
