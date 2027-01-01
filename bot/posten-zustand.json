@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10866,
+ "laeufe": 10867,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,11 +1309,6 @@
    1798785584.6172044
   ],
   "stunde": [
-   {
-    "mint": "AcXD8t7azvjDekmxciJBd9cyxZtJsJgRpMKKyH4Qpump",
-    "spaet": true,
-    "t": 1798782525.9594717
-   },
    {
     "dauer": 397.37081265449524,
     "ersteller_verkauft": false,
@@ -1416,6 +1411,28 @@
     "mint": "B3DZtvjco3DjwgvjQgkfLtscD5HTMYBSVR9Vnnocpump",
     "spaet": true,
     "t": 1798785509.7820926
+   },
+   {
+    "dauer": 380.6151828765869,
+    "ersteller_verkauft": false,
+    "kaeufer": 676,
+    "mint": "7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump",
+    "name": "Rest in peace Dex",
+    "sol": 86.24380863199976,
+    "spaet": false,
+    "symbol": "Dex",
+    "t": 1798785990.3337839
+   },
+   {
+    "dauer": 339.20885396003723,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "FpUYfpzottYbpw2hBD1ZYdPA8H1DM5pKLdCnCRAVpump",
+    "name": "KEITH",
+    "sol": 0.07687937900000034,
+    "spaet": false,
+    "symbol": "KEITH",
+    "t": 1798786015.0106196
    }
   ],
   "uebersicht": 1798785584.6172044
