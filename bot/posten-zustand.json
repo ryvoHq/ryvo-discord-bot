@@ -1299,54 +1299,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10886,
+ "laeufe": 10887,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798788047.0931244,
    1798788647.6089876,
    1798789546.9847202,
-   1798789546.9847202
+   1798789546.9847202,
+   1798791689.8079548
   ],
   "stunde": [
-   {
-    "mint": "CnJ2gtw4v4hPFXN82oTKFGpXtazJUF8cakY2TrGqpump",
-    "spaet": true,
-    "t": 1798787814.0098398
-   },
-   {
-    "dauer": 324.48816871643066,
-    "ersteller_verkauft": true,
-    "kaeufer": 34,
-    "mint": "4Zgdg9qc1Q9CKeL9etCBaz3kz68FWNKrSwA98WqDpump",
-    "name": "Dog Think",
-    "sol": 0.19998204299995703,
-    "spaet": false,
-    "symbol": "Dog Think",
-    "t": 1798787865.5357406
-   },
-   {
-    "dauer": 479.25447392463684,
-    "ersteller_verkauft": true,
-    "kaeufer": 678,
-    "mint": "DfAr3G6HV6mLN8CwShqrtYXtVuwGQ83TVDhyHQnUpump",
-    "name": "apewifplague",
-    "sol": 84.17804821499998,
-    "spaet": false,
-    "symbol": "plague",
-    "t": 1798787890.4877958
-   },
-   {
-    "dauer": 191.84378957748413,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "7SC17hiLTFsX1T8f44w2E1wRrLXc4ckeGocN2v8qpump",
-    "name": "DERPCAT",
-    "sol": 0.9815777249999994,
-    "spaet": false,
-    "symbol": "DERP",
-    "t": 1798788051.904132
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1502,6 +1464,39 @@
     "spaet": false,
     "symbol": "SELF-REPLICAT",
     "t": 1798791359.71529
+   },
+   {
+    "dauer": 345.26074719429016,
+    "ersteller_verkauft": false,
+    "kaeufer": 497,
+    "mint": "BDNTHystfZsb28irpUcwmyumcqgmsaLZYYUWFBZhpump",
+    "name": "艾克",
+    "sol": 86.07472648500001,
+    "spaet": false,
+    "symbol": "Ekko",
+    "t": 1798791509.9834938
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "7rUWRBX6WA6pGadcJdqps9JBpe8XMksxWNqkLgZpump",
+    "name": "United States Federal Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USFF",
+    "t": 1798791564.6490462
+   },
+   {
+    "dauer": 289.8221380710602,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FcxdAFpELmHbq48QfehWL7yQAqLq4RRsvUXQbuBXpump",
+    "name": "self-replicating-snowball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELF-REPLICAT",
+    "t": 1798791624.8347838
    }
   ],
   "uebersicht": 1798789247.0651696
