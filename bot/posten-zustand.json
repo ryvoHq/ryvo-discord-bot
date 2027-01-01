@@ -1301,36 +1301,13 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10982,
+ "laeufe": 10983,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798814540.902827,
    1798817601.3815453
   ],
   "stunde": [
-   {
-    "dauer": 281.6480088233948,
-    "ersteller_verkauft": true,
-    "kaeufer": 204,
-    "mint": "5A8QNFfNTNwgn3EzoqE3FQoEeA4jDgKxxPDRkFKeYmk4",
-    "name": "leanboy",
-    "sol": 40.237379482,
-    "spaet": false,
-    "symbol": "$LEANBOY",
-    "t": 1798814368.8889208
-   },
-   {
-    "dauer": 291.6841118335724,
-    "ersteller_verkauft": false,
-    "kaeufer": 311,
-    "mint": "Bjvj89VwtM2RDyB5UEFEs4gkBBDZStLnUYJpoQbppump",
-    "name": "Tradermark",
-    "sol": 85.97635647099989,
-    "spaet": false,
-    "symbol": "TMARK",
-    "t": 1798814437.6783028
-   },
    {
     "dauer": 322.68426871299744,
     "ersteller_verkauft": false,
@@ -1590,6 +1567,22 @@
     "spaet": false,
     "symbol": "SEALS",
     "t": 1798817922.9926789
+   },
+   {
+    "mint": "rn1CdGkrJj2PGoCvpBC8veaT8DLT5sQZr6TTUh4pump",
+    "spaet": true,
+    "t": 1798818059.1713088
+   },
+   {
+    "dauer": 69.65151882171631,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "FiVEDV4k3pFSXXtTDeKUrvimi1x8YvXQjbTnvWcNvr8p",
+    "name": "The 5 Hour Experiment",
+    "sol": 84.95412144399994,
+    "spaet": false,
+    "symbol": "FIVE",
+    "t": 1798818144.078231
    }
   ],
   "uebersicht": 1798816401.4227457
