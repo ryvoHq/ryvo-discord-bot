@@ -1299,30 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10844,
+ "laeufe": 10845,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798776423.1735578,
-   1798777923.1973238
+   1798777923.1973238,
+   1798780068.1854587
   ],
   "stunde": [
-   {
-    "mint": "4J2zvJAgLyXGzsE53cFcPpzi5tXEHvUKhRM2j8GPpump",
-    "spaet": true,
-    "t": 1798776207.1324024
-   },
-   {
-    "dauer": 684.5758857727051,
-    "ersteller_verkauft": false,
-    "kaeufer": 771,
-    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
-    "name": "Agent-4",
-    "sol": 89.06167223499949,
-    "spaet": false,
-    "symbol": "AGENT4",
-    "t": 1798776271.9686594
-   },
    {
     "dauer": 645.9439017772675,
     "ersteller_verkauft": true,
@@ -1458,6 +1442,22 @@
     "spaet": false,
     "symbol": "HORSMEN",
     "t": 1798779612.7600555
+   },
+   {
+    "dauer": 196.89509177207947,
+    "ersteller_verkauft": false,
+    "kaeufer": 438,
+    "mint": "CnAiUrBTYmUXSKzU7YyrFLFztZHt8xU6ud1npj8Zpump",
+    "name": "2027",
+    "sol": 82.84250643199992,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798779799.4404452
+   },
+   {
+    "mint": "99VoRTbFKqkH6rk79wSnsBMFYFP5C3n9EiKbskVzpump",
+    "spaet": true,
+    "t": 1798780018.0413334
    }
   ],
   "uebersicht": 1798777923.1973238
