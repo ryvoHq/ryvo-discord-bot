@@ -1300,18 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10939,
+ "laeufe": 10940,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798804200.0925453
   ],
   "stunde": [
-   {
-    "mint": "12nDRw44LHFbKEUQptZhsoS7XYcibxkyQtvp54o4pump",
-    "spaet": true,
-    "t": 1798802598.590493
-   },
    {
     "dauer": 55.5188672542572,
     "ersteller_verkauft": false,
@@ -1484,6 +1479,32 @@
     "mint": "GQdiBxxGKELUGM91xnyWBXSfsT6n7rmGaWamVUsgnwxS",
     "spaet": true,
     "t": 1798805833.058416
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "FUCxzSzGWZhfLWDvxdfhTTFLWdMrtVgD6gbb4V8tpump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798806096.2752078
+   },
+   {
+    "mint": "9PxHHNVWsk3L6KWF6jV58trHrQ9GSvQk2vk6e5M8mv2F",
+    "spaet": true,
+    "t": 1798806200.7371733
+   },
+   {
+    "mint": "FzanLTfSas1mMhLTmS8MJvop8gL1n7TGoYKJF26bpump",
+    "spaet": true,
+    "t": 1798806235.1321423
+   },
+   {
+    "mint": "8qhncbyPqQFDWdiJcyydAn8DWMU17Hd1bnxpKvQgPs86",
+    "spaet": true,
+    "t": 1798806276.5305917
    }
   ],
   "uebersicht": 1798804499.7045481
