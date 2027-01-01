@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10885,
+ "laeufe": 10886,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,17 +1309,6 @@
    1798789546.9847202
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "CpX2BiCECeraWV4DpQmhXHrTvZzrcqrD3H39Y4GVpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798787595.985957
-   },
    {
     "mint": "CnJ2gtw4v4hPFXN82oTKFGpXtazJUF8cakY2TrGqpump",
     "spaet": true,
@@ -1481,6 +1470,38 @@
     "mint": "GSbPoK6uGeM26vueMVgyiWkisgJZPxT4QXX7rNbHpump",
     "spaet": true,
     "t": 1798790740.6630445
+   },
+   {
+    "mint": "7qN4CXDnJFWvyo92YjDdMcBBwdbSRn77P4ThrZ4ypump",
+    "spaet": true,
+    "t": 1798791108.3321636
+   },
+   {
+    "dauer": 891.3151574134827,
+    "ersteller_verkauft": false,
+    "kaeufer": 451,
+    "mint": "5y1bsMyYqbAHYyGi12Ud1iH35ncjRnMVBtWeEPYxHZAu",
+    "name": "ACCELERATION",
+    "sol": 84.71654998299985,
+    "spaet": false,
+    "symbol": "ACC",
+    "t": 1798791217.2153103
+   },
+   {
+    "mint": "7Xu9VQHNauyR1GdCYvJrbKsqCP6Wg52z38ohtK55pump",
+    "spaet": true,
+    "t": 1798791264.1710439
+   },
+   {
+    "dauer": 25.498542308807373,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "R1BMDMowMjvQyKPUYRZehrjX9JJNKvPjVYTPhg5pump",
+    "name": "self-replicating-snowball",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SELF-REPLICAT",
+    "t": 1798791359.71529
    }
   ],
   "uebersicht": 1798789247.0651696
