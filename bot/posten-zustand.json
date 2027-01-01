@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10786,
+ "laeufe": 10787,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1545,6 +1545,17 @@
     "spaet": false,
     "symbol": "RENZO",
     "t": 1798763559.523229
+   },
+   {
+    "dauer": 212.12595868110657,
+    "ersteller_verkauft": true,
+    "kaeufer": 340,
+    "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT",
+    "name": "Mintable",
+    "sol": 87.66959724799982,
+    "spaet": false,
+    "symbol": "MINT",
+    "t": 1798763631.3236165
    }
   ],
   "uebersicht": 1798762641.2173069
