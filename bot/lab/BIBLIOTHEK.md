@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 01.01.2027 13:06 UTC · 24 abgeschlossen · 4 Gewinner · Summe -13.67R · 7 offen
+**Stand:** 01.01.2027 13:11 UTC · 25 abgeschlossen · 5 Gewinner · Summe -11.66R · 6 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -35,6 +35,6 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 26 | S&P 500 | long | 2026-12-25T00:14 | 7,419.8 | 7,265.4 | 7,728.5 | zu (stop) | 7,262.8 | -1.07 | Stopped after 7 days; best point was +0.0R. |
 | 27 | Gold | short | 2026-12-30T00:13 | 3,543.6 | 3,620.5 | 3,389.8 | offen | – | – |  |
 | 28 | Silver | short | 2026-12-31T00:13 | 40.45 | 42.12 | 37.12 | zu (stop) | 42.17 | -1.05 | Breakout failed within a day (best point +0.1R). |
-| 29 | POPCAT | long | 2027-01-01T00:12 | 0.0259 | 0.0231 | 0.0316 | offen | – | – |  |
+| 29 | POPCAT | long | 2027-01-01T00:12 | 0.0259 | 0.0231 | 0.0316 | zu (target) | 0.0316 | +2.01 | Breakout carried to 2R in 1 days. |
 | 30 | SHIB | short | 2027-01-01T00:12 | 0.0030 | 0.0032 | 0.0025 | offen | – | – |  |
 | 31 | EUR/USD | short | 2027-01-01T00:12 | 1.0550 | 1.0615 | 1.0419 | offen | – | – |  |

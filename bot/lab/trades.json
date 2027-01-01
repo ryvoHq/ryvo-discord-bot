@@ -549,10 +549,15 @@
   "stop": 0.023065214285714286,
   "ziel": 0.031569571428571426,
   "grund": "Daily close 0.0260 above the prior 20-day high 0.0259 and above the 50-day average 0.0254.",
-  "status": "offen",
-  "hoch": 0.030887,
+  "status": "zu",
+  "hoch": 0.03163,
   "tief": 0.025342,
-  "nachricht": "1588349147784675490"
+  "nachricht": "1588349147784675490",
+  "ausgang": "target",
+  "ausstieg": 0.03163,
+  "geschlossen": "2027-01-01T13:11:38.998942+00:00",
+  "r": 2.01,
+  "lehre": "Breakout carried to 2R in 1 days."
  },
  {
   "id": "2027-01-01-kSHIB",

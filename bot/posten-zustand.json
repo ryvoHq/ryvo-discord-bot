@@ -1297,10 +1297,11 @@
   "Short EUR/USD closed, win +1.12R",
   "Long POPCAT 00:12 UTC, open at 0.0259",
   "Short SHIB 00:12 UTC, open at 0.0030",
-  "Short EUR/USD 00:12 UTC, open at 1.0550"
+  "Short EUR/USD 00:12 UTC, open at 1.0550",
+  "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10949,
+ "laeufe": 10950,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,17 +1311,6 @@
    1798808452.642913
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "148P8bto3UABtciJTq5hNvrhVvGGcKqKm8g2t1Wbpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798805210.1471376
-   },
    {
     "mint": "G4Q64Zj9XvTBzWMWBB4gppLhzjaP7EUNLE2jbprdUodK",
     "spaet": true,
@@ -1505,6 +1495,22 @@
     "mint": "65mNfrxr9KKVFW3CELXWmytsFBbSPoUtZD1oUK82pump",
     "spaet": true,
     "t": 1798808701.9457796
+   },
+   {
+    "mint": "5kytCrknVgsASHT9ru4XfC7ucyi5qAS7NMXsnXyDpump",
+    "spaet": true,
+    "t": 1798808842.9212239
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UPbnDbiQXM39ZKdWc7UpgR2yErxZY8rUwdubn89pump",
+    "name": "Digital Oil Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "DOR",
+    "t": 1798808923.0516658
    }
   ],
   "uebersicht": 1798808152.611928
