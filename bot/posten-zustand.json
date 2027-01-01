@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10824,
+ "laeufe": 10825,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798774264.5771847
   ],
   "stunde": [
-   {
-    "dauer": 165.6240782737732,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "AYmWQndk27ZEjJ3zkUdXE7WsL8WTLS2xU2ApiTjLQhaa",
-    "name": "UNHINGEDTOAD",
-    "sol": 1.6788861449999992,
-    "spaet": false,
-    "symbol": "TOADUNHING",
-    "t": 1798770707.2391937
-   },
    {
     "dauer": 40.46759390830994,
     "ersteller_verkauft": true,
@@ -1438,6 +1427,11 @@
     "spaet": false,
     "symbol": "FREE",
     "t": 1798774250.313746
+   },
+   {
+    "mint": "7Dtb4LYL13asELFvPdtZemYnixa9ex5oPPFjC4n1pump",
+    "spaet": true,
+    "t": 1798774400.654706
    }
   ],
   "uebersicht": 1798774264.5771847
