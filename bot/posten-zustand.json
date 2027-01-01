@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10797,
+ "laeufe": 10798,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,27 +1305,6 @@
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "mint": "2U99jsKstoCF2A2FySYaciAMQKjLCAt87tY8X5GKpump",
-    "spaet": true,
-    "t": 1798763074.4772773
-   },
-   {
-    "mint": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
-    "spaet": true,
-    "t": 1798763100.5268424
-   },
-   {
-    "dauer": 181.0693793296814,
-    "ersteller_verkauft": true,
-    "kaeufer": 294,
-    "mint": "EzhSG2BQEspx7mbQ3WAXMxDRWtiGGMxmZvXNbEAhpump",
-    "name": "Solana prediction markets",
-    "sol": 78.98293031700001,
-    "spaet": false,
-    "symbol": "SOLYMARKET",
-    "t": 1798763224.334833
-   },
    {
     "mint": "HCYcEpwUieoiZYnWdiQMNmtKbLjGGWQwkan8nXYHpump",
     "spaet": true,
@@ -1616,9 +1595,20 @@
     "spaet": false,
     "symbol": "LUDLOW",
     "t": 1798766610.8882046
+   },
+   {
+    "dauer": 28.24824547767639,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "Crmot8kUBRQRQpu6NFbwdTEgcV5UzKJvDgu3CV9voipc",
+    "name": "Vexozovy Galaxy",
+    "sol": 13.588941949000008,
+    "spaet": false,
+    "symbol": "VXZVYG",
+    "t": 1798766664.926288
    }
   ],
-  "uebersicht": 1798762641.2173069
+  "uebersicht": 1798766948.6053238
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
