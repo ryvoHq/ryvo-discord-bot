@@ -1297,41 +1297,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10789,
+ "laeufe": 10790,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798761141.506255,
    1798764494.3370993
   ],
   "stunde": [
-   {
-    "mint": "Ak1vWtusFxUCt2TsLLeLj5GnJtS2ErBzBMsJWwhrpump",
-    "spaet": true,
-    "t": 1798760988.3563738
-   },
-   {
-    "dauer": 874.3821184635162,
-    "ersteller_verkauft": false,
-    "kaeufer": 534,
-    "mint": "HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump",
-    "name": "Short",
-    "sol": 84.9517708879996,
-    "spaet": false,
-    "symbol": "SHORT",
-    "t": 1798761087.6916056
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GGmC6jX4Wo2mTScfCHK8KkcPBhPGCHr6c2sXvPsypump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798761182.0575283
-   },
    {
     "dauer": 305.8181121349335,
     "ersteller_verkauft": false,
@@ -1521,6 +1493,38 @@
     "mint": "DAbAthPJKBFxEDvfbYrTELRhmhPP5x7Qu75nhifFpump",
     "spaet": true,
     "t": 1798764438.488207
+   },
+   {
+    "dauer": 119.26224637031555,
+    "ersteller_verkauft": true,
+    "kaeufer": 410,
+    "mint": "FPdNZVXYRqNcbkDuNVKvYxHwRUec6heYYn9jjuuvpump",
+    "name": "FLYING COCAINE ELEPHANT",
+    "sol": 83.64501131099995,
+    "spaet": false,
+    "symbol": "Pirinolo",
+    "t": 1798764495.2330685
+   },
+   {
+    "dauer": 171.61066699028015,
+    "ersteller_verkauft": false,
+    "kaeufer": 527,
+    "mint": "G4UK2ggA83Ty7RXoJVEh8Bu4euNPpDaXhSdj1ycj8PLT",
+    "name": "FLYING COCAINE ELEPHANT",
+    "sol": 84.90573426299991,
+    "spaet": false,
+    "symbol": "Pirinolo",
+    "t": 1798764516.8190644
+   },
+   {
+    "mint": "86Fd1PFtyihdpfLpETU81iZ3iybg2YWb2Q6ynGbmpump",
+    "spaet": true,
+    "t": 1798764556.3488047
+   },
+   {
+    "mint": "GgNT5pFhgpaxcWU9vNWJ8Qr53ovPgNqBAdVYCZJ7HjXq",
+    "spaet": true,
+    "t": 1798764578.8735266
    }
   ],
   "uebersicht": 1798762641.2173069
