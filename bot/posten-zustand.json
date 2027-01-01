@@ -6,6 +6,8 @@
  "ebenen_trad": "2026-12-31",
  "ezb_tag": "2026-12-31",
  "gesehen": [
+  "https://www.deutschlandfunk.de/washington-krypto-vermoegen-mit-verbindung-zu-iran-beschlagnahmt-106.html",
+  "https://www.afr.com/policy/economy/migration-cuts-stoke-inflation-warns-big-hospitality-20270101-p61per",
   "https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12",
   "https://www.morningstar.com/news/dow-jones/202612313583/soybean-futures-rise-as-crude-oil-jumps-daily-grain-highlights",
   "https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk",
@@ -1297,26 +1299,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10814,
+ "laeufe": 10815,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798768448.609151,
    1798769422.4941857,
-   1798769722.4348028
+   1798769722.4348028,
+   1798771822.4735513
   ],
   "stunde": [
-   {
-    "dauer": 42.45828700065613,
-    "ersteller_verkauft": false,
-    "kaeufer": 12,
-    "mint": "F9jqWtGY52LDZTHtLSgXt51kH6BEK2bkNXAXWeMCpump",
-    "name": "22M DOLLARS IN 3 FUCKING HOURS",
-    "sol": 6.004896523999998,
-    "spaet": false,
-    "symbol": "22M",
-    "t": 1798768210.9280477
-   },
    {
     "dauer": 2092.6188781261444,
     "ersteller_verkauft": false,
@@ -1425,6 +1417,44 @@
     "spaet": false,
     "symbol": "PHO25",
     "t": 1798771046.539693
+   },
+   {
+    "dauer": 533.7741453647614,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "GXeNS7NfvZExGRsbT6ppqPKkPVQgcr9LW1EwZusFpump",
+    "name": "UNHINGEDTOAD",
+    "sol": 3.1719764170000007,
+    "spaet": false,
+    "symbol": "TOADUNHING",
+    "t": 1798771586.0634067
+   },
+   {
+    "dauer": 1021.4132826328278,
+    "ersteller_verkauft": true,
+    "kaeufer": 110,
+    "mint": "HKpSq9E8bJiv6zZ27gSUMjAam9FJiYMRHxDfW33pump",
+    "name": "Samsung Trench",
+    "sol": 85.00535935099992,
+    "spaet": false,
+    "symbol": "Samsung",
+    "t": 1798771595.5401363
+   },
+   {
+    "mint": "8p8q5U8XoZvGYfWg4Sh26yz1araWMVrw63Trxovopump",
+    "spaet": true,
+    "t": 1798771634.8120956
+   },
+   {
+    "dauer": 226.65543007850647,
+    "ersteller_verkauft": false,
+    "kaeufer": 556,
+    "mint": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump",
+    "name": "First Girl Coin of 2027",
+    "sol": 82.654666705,
+    "spaet": false,
+    "symbol": "GIRL",
+    "t": 1798771774.890922
    }
   ],
   "uebersicht": 1798770622.298811
