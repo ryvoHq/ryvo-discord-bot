@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10795,
+ "laeufe": 10796,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,17 +1305,6 @@
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "dauer": 259.7045900821686,
-    "ersteller_verkauft": false,
-    "kaeufer": 17,
-    "mint": "HbdVBSr8gskRqrbQ3RnEapRGs9LPvAhkdy6dbV9N6HSq",
-    "name": "Octopus",
-    "sol": 0.18190431899999993,
-    "spaet": false,
-    "symbol": "OCTOPUS",
-    "t": 1798762566.1016438
-   },
    {
     "mint": "4dXQF7zooTT94euqM63p39Wrr2CaQR7VyFT6Fs7Npump",
     "spaet": true,
@@ -1553,6 +1542,38 @@
     "spaet": false,
     "symbol": "QUANTUM",
     "t": 1798765853.13839
+   },
+   {
+    "mint": "65vBDJQagwDVTu2ZTrQhSY68897TDSUEuh3DjBJBpump",
+    "spaet": true,
+    "t": 1798766227.4686134
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump",
+    "name": "United Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOAF",
+    "t": 1798766270.4358776
+   },
+   {
+    "mint": "AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump",
+    "spaet": true,
+    "t": 1798766285.2074468
+   },
+   {
+    "dauer": 64.40054988861084,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "2fSh2pXMfayiRmpePoYiyidyNRoRvyuY8Cq4kYV3K4Qw",
+    "name": "CapsuleBlue",
+    "sol": 16.166441914000007,
+    "spaet": false,
+    "symbol": "Capsul39",
+    "t": 1798766339.35165
    }
   ],
   "uebersicht": 1798762641.2173069
