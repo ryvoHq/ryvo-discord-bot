@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10805,
+ "laeufe": 10806,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,28 +1305,6 @@
    1798768448.609151
   ],
   "stunde": [
-   {
-    "dauer": 208.5258960723877,
-    "ersteller_verkauft": true,
-    "kaeufer": 15,
-    "mint": "H3VBrCrXjZZDgF4398RRSX3vXdEg81PHdSZsfKeQpump",
-    "name": "2027?",
-    "sol": 0.08560177400000002,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798765295.7107008
-   },
-   {
-    "dauer": 1518.4551079273224,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "BHhFHbNXpAYve3AqxDDF3VoyMqwy4Mcj35kdSQc7pump",
-    "name": "NACHOCOIN 2.0",
-    "sol": 0.0042605279999998885,
-    "spaet": false,
-    "symbol": "NACHO2.0",
-    "t": 1798765424.5082405
-   },
    {
     "dauer": 247.13348174095154,
     "ersteller_verkauft": true,
@@ -1546,6 +1524,11 @@
     "spaet": false,
     "symbol": "GI",
     "t": 1798768340.707539
+   },
+   {
+    "mint": "DrjNergPdELqmrdBt9MzKU97W3uB7LnGZup8NkQyiJLe",
+    "spaet": true,
+    "t": 1798768999.214497
    }
   ],
   "uebersicht": 1798766948.6053238
