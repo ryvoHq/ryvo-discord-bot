@@ -1300,7 +1300,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10915,
+ "laeufe": 10916,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798796244.0206673
   ],
   "stunde": [
-   {
-    "dauer": 556.3463125228882,
-    "ersteller_verkauft": false,
-    "kaeufer": 634,
-    "mint": "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump",
-    "name": "Nurse Brenda",
-    "sol": 83.85514328900007,
-    "spaet": false,
-    "symbol": "BRENDA",
-    "t": 1798795955.1583002
-   },
    {
     "dauer": 228.22484064102173,
     "ersteller_verkauft": false,
@@ -1405,6 +1394,16 @@
     "spaet": false,
     "symbol": "FOLIO",
     "t": 1798799236.3676972
+   },
+   {
+    "mint": "5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump",
+    "spaet": true,
+    "t": 1798799375.2705946
+   },
+   {
+    "mint": "9e74BdoSpTgaTi4DdBD5sRo6QaPRWww3EfKuhEvcpump",
+    "spaet": true,
+    "t": 1798799506.186576
    }
   ],
   "uebersicht": 1798797194.1333244
