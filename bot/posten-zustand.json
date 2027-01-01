@@ -1300,38 +1300,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10942,
+ "laeufe": 10943,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798804200.0925453
+   1798804200.0925453,
+   1798807252.885122
   ],
   "stunde": [
-   {
-    "mint": "8VyzjJ5Dzi8g9BCbi5BkiHtZz6D7FeQDbhpJoYxXpump",
-    "spaet": true,
-    "t": 1798803404.5080857
-   },
-   {
-    "mint": "C2Sy6b3Y3Y2mWzAFVuUgnoXsb2LxNaT5mSy9B2iEgoU7",
-    "spaet": true,
-    "t": 1798803581.8478694
-   },
-   {
-    "mint": "9WGnBXfHo2GSHMHKn5KXjwe21hrT8ABBrYNh2moQqkLG",
-    "spaet": true,
-    "t": 1798803590.82462
-   },
-   {
-    "mint": "9tNNTaAVJHn8y87YnzXBbsx8zVL9PucWHodVv7CB5TMx",
-    "spaet": true,
-    "t": 1798803593.3573275
-   },
-   {
-    "mint": "ADhwA2je3xhSNK415hw7N6G2A5cMkEY4vsXM4h3hRXBV",
-    "spaet": true,
-    "t": 1798803595.04956
-   },
    {
     "mint": "4UyJ5ZaLEiJKjJhQyaaffAjLEekMui3AH1mQYeFRofsk",
     "spaet": true,
@@ -1487,6 +1463,33 @@
     "mint": "4C5ecvG4swDg9Q4H4h7qZJBGXvGCLHe35K1pg3Ejpump",
     "spaet": true,
     "t": 1798806928.6349206
+   },
+   {
+    "dauer": 533.2409112453461,
+    "ersteller_verkauft": false,
+    "kaeufer": 291,
+    "mint": "HVLFGmJTHLqPdQXxRKTmU6fV5M5kx5F9FdoCY311pump",
+    "name": "OSAI Defence",
+    "sol": 100.9873153579999,
+    "spaet": false,
+    "symbol": "OSAI",
+    "t": 1798806966.1302233
+   },
+   {
+    "dauer": 57.31303882598877,
+    "ersteller_verkauft": true,
+    "kaeufer": 27,
+    "mint": "248i3afNUSfo5Roqsr77U9qd3W1mFYaupyZwE4bJbFvr",
+    "name": "Little Dog",
+    "sol": 0.6489999370000001,
+    "spaet": false,
+    "symbol": "LITTLEDO",
+    "t": 1798807204.268636
+   },
+   {
+    "mint": "3JyoEzWEAgYm9MhD3SzXSQ1b66Yd8wQhiSuuMKScpump",
+    "spaet": true,
+    "t": 1798807237.4450445
    }
   ],
   "uebersicht": 1798804499.7045481
