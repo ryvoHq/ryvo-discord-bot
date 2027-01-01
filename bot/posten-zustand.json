@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11000,
+ "laeufe": 11001,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,17 +1311,6 @@
    1798821895.88868
   ],
   "stunde": [
-   {
-    "dauer": 533.2497742176056,
-    "ersteller_verkauft": true,
-    "kaeufer": 465,
-    "mint": "CNq2Cnd6TrsNUn35zHwHHENuT8PnHiUmTBTEetBPpump",
-    "name": "Legends Skyreach",
-    "sol": 96.2506581919996,
-    "spaet": false,
-    "symbol": "POKEMON",
-    "t": 1798819785.6220753
-   },
    {
     "dauer": 84.13909864425659,
     "ersteller_verkauft": false,
@@ -1525,6 +1514,11 @@
     "spaet": false,
     "symbol": "NewYear",
     "t": 1798823063.2244964
+   },
+   {
+    "mint": "C8mW1i1YjHLsakL3nSpKSUXRGCxmnyHYemcWnRRspump",
+    "spaet": true,
+    "t": 1798823097.045675
    }
   ],
   "uebersicht": 1798820045.5765889
