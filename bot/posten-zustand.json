@@ -1300,24 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10921,
+ "laeufe": 10922,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "dauer": 872.1356246471405,
-    "ersteller_verkauft": false,
-    "kaeufer": 19,
-    "mint": "FdaH3fBwzdcmN7DELrhKY4G49qT1fDEvv6b42ytMpump",
-    "name": "Worthless Coin",
-    "sol": 0.0953594830000005,
-    "spaet": false,
-    "symbol": "WORTHLESS",
-    "t": 1798797572.708169
-   },
    {
     "dauer": 720.5152971744537,
     "ersteller_verkauft": false,
@@ -1441,6 +1430,42 @@
     "spaet": false,
     "symbol": "FARTYBIRD",
     "t": 1798801073.2365968
+   },
+   {
+    "mint": "B1V3wQejNx57LHAqztEvTwGeasKKn6UX4BnA8EHWpump",
+    "spaet": true,
+    "t": 1798801153.9819818
+   },
+   {
+    "mint": "84BX7X5NWY56Sgt7FqLDeDwtJ3km2Edv7P5HU7Be5qvY",
+    "spaet": true,
+    "t": 1798801173.1575558
+   },
+   {
+    "mint": "7iDo8oSYNfnZUaS1hjoS5zianYhyrfxee8ZmTxfi7J5",
+    "spaet": true,
+    "t": 1798801186.0549169
+   },
+   {
+    "mint": "ATzjtDCat1WEjTfaQVTuGK7DUUfDNB3vZ9hXjr5HbN8e",
+    "spaet": true,
+    "t": 1798801232.7270257
+   },
+   {
+    "mint": "6wPcK41mMZzKkGrCDPrqioSBfKi1kYeZmGVBJm2fQEXa",
+    "spaet": true,
+    "t": 1798801327.792203
+   },
+   {
+    "dauer": 510.78390073776245,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "53ks2jLVyciVVFVQGrtLCLsEzRLi8ZLiCPM2vCtjgcgM",
+    "name": "r7hxw3eR",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "r7hx",
+    "t": 1798801429.6535108
    }
   ],
   "uebersicht": 1798800833.053906
@@ -1476,8 +1501,8 @@
    "zeit": 1798736446.1571612
   },
   "fvg:ETH": {
-   "t": 1798732800000,
-   "zeit": 1798736446.1571612
+   "t": 1798797600000,
+   "zeit": 1798801431.253564
   },
   "fvg:SOL": {
    "t": 1798722000000,
