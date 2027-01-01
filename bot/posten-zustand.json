@@ -1300,10 +1300,12 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10917,
+ "laeufe": 10918,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798800232.555214
+  ],
   "stunde": [
    {
     "dauer": 0.0,
@@ -1417,6 +1419,33 @@
     "mint": "8seWzotysCcevv8stoQUVrPVjH6XXdzQ5puFJy7a5rs3",
     "spaet": true,
     "t": 1798799816.2249544
+   },
+   {
+    "dauer": 354.5745391845703,
+    "ersteller_verkauft": true,
+    "kaeufer": 553,
+    "mint": "4LmG6kCZeoAfJCgSPoD3xk77m63wrk6csajdndQYpump",
+    "name": "Self-Optimising Lifeform",
+    "sol": 95.65641953699996,
+    "spaet": false,
+    "symbol": "SOL",
+    "t": 1798799943.1965916
+   },
+   {
+    "dauer": 552.2675347328186,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "GMDondj2tpBX5HbV7BuJ2DfzxjRDvy7NEnquHuNFpump",
+    "name": "Freaky ah",
+    "sol": 0.2252521459999999,
+    "spaet": false,
+    "symbol": "kittylick",
+    "t": 1798799944.192912
+   },
+   {
+    "mint": "DqgdvVFFwN9wdses6dX8yYbBvT2t1EtY7aV966znpump",
+    "spaet": true,
+    "t": 1798800172.246578
    }
   ],
   "uebersicht": 1798797194.1333244
