@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10800,
+ "laeufe": 10801,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,17 +1305,6 @@
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "dauer": 531.740837097168,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "6k2ihjvRL1hCdW2NDABnE8jrbqCoeHAyM7D9w5iipump",
-    "name": "INUYEAR",
-    "sol": -0.16986052100000013,
-    "spaet": false,
-    "symbol": "$INUYEAR",
-    "t": 1798764063.1568842
-   },
    {
     "dauer": 285.0934467315674,
     "ersteller_verkauft": true,
@@ -1617,6 +1606,21 @@
     "spaet": false,
     "symbol": "Suit",
     "t": 1798767436.7953055
+   },
+   {
+    "mint": "5vgBtxiHrh8MSJjDXL7wbT1Yzx7nR1o1CERUXiVWeCsq",
+    "spaet": true,
+    "t": 1798767560.1282918
+   },
+   {
+    "mint": "5ocLj1veKCtuUMf9SXrTp5eSjbVGWBUvAqfyTBNKpump",
+    "spaet": true,
+    "t": 1798767778.2520719
+   },
+   {
+    "mint": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
+    "spaet": true,
+    "t": 1798767805.5200162
    }
   ],
   "uebersicht": 1798766948.6053238
