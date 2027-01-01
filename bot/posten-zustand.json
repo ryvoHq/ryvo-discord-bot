@@ -1300,35 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10918,
+ "laeufe": 10919,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "T3wrDqCecKiZa239Dhj1aoNpxyzhapuPu1RV2xPpump",
-    "name": "GTFS",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "GTFS",
-    "t": 1798796677.25596
-   },
-   {
-    "dauer": 394.83487939834595,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "EorKjp2F7MtNX4tsqEQGjMQAnEr3UcBbMe4Y2oEepump",
-    "name": "OTTERPRENEUR",
-    "sol": 0.080204544,
-    "spaet": false,
-    "symbol": "OTTER",
-    "t": 1798796689.2266378
-   },
    {
     "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
     "spaet": true,
@@ -1446,6 +1424,22 @@
     "mint": "DqgdvVFFwN9wdses6dX8yYbBvT2t1EtY7aV966znpump",
     "spaet": true,
     "t": 1798800172.246578
+   },
+   {
+    "dauer": 96.13093376159668,
+    "ersteller_verkauft": false,
+    "kaeufer": 48,
+    "mint": "GEmb8LS9JWfKTdkxPb2m4at9bD2kJGoU8pmAGgQ5pump",
+    "name": "Godzilla",
+    "sol": 86.72633303600001,
+    "spaet": false,
+    "symbol": "Godzilla",
+    "t": 1798800346.776954
+   },
+   {
+    "mint": "CmsVdvrm9ZSBt8bxAEmpUgiZbCw68N6BUhwbNrPFpump",
+    "spaet": true,
+    "t": 1798800400.1303537
    }
   ],
   "uebersicht": 1798797194.1333244
