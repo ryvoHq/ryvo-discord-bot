@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11005,
+ "laeufe": 11006,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,28 +1309,6 @@
    1798821895.88868
   ],
   "stunde": [
-   {
-    "dauer": 77.7995822429657,
-    "ersteller_verkauft": true,
-    "kaeufer": 65,
-    "mint": "FhoCESpE9R24fwZyx8m58Hswy4uesZsLYxhytkU1wnta",
-    "name": "Anthropic | Official Team",
-    "sol": 85.04331854799995,
-    "spaet": false,
-    "symbol": "Anthropic",
-    "t": 1798821107.351566
-   },
-   {
-    "dauer": 95.90530061721802,
-    "ersteller_verkauft": true,
-    "kaeufer": 85,
-    "mint": "5fjTNTnukS8if1qXBeM9ushkK467qGBxXed8hCiipump",
-    "name": "1 SOL & A DREAM",
-    "sol": 91.49984733699999,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798821322.9622984
-   },
    {
     "dauer": 13.158121347427368,
     "ersteller_verkauft": false,
@@ -1460,6 +1438,11 @@
     "spaet": false,
     "symbol": "Shibcat",
     "t": 1798824545.1866481
+   },
+   {
+    "mint": "Cc9jqLwxEBrDBq8RYQdsQA5UrQ2LteTHpC7QWeZoqhKU",
+    "spaet": true,
+    "t": 1798824928.255388
    }
   ],
   "uebersicht": 1798823696.0299246
