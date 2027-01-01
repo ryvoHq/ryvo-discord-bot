@@ -1303,29 +1303,15 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11051,
+ "laeufe": 11052,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798835060.7156425,
-   1798835660.5508769
+   1798835660.5508769,
+   1798837814.989007
   ],
   "stunde": [
-   {
-    "mint": "DJD7p5wnDnsg9v45YygNLtKYMZoydEDkrFviG8wppump",
-    "spaet": true,
-    "t": 1798834060.7850273
-   },
-   {
-    "mint": "2Phzcm3WDVkLujAukN7a2RCpgxJqyZa7VHw1EL6FnBFR",
-    "spaet": true,
-    "t": 1798834112.184598
-   },
-   {
-    "mint": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
-    "spaet": true,
-    "t": 1798834160.611063
-   },
    {
     "mint": "DXgDsjkbn7Ljg8Gi4bEJFWYtXPAuJRPoJWBjXjrRpump",
     "spaet": true,
@@ -1512,6 +1498,55 @@
     "spaet": false,
     "symbol": "inu",
     "t": 1798837259.8557184
+   },
+   {
+    "mint": "GUTMYVbwfa5nb7K2536RKeuGCrEPSX9ovEMzM6HCbesu",
+    "spaet": true,
+    "t": 1798837543.4616458
+   },
+   {
+    "dauer": 65.82039189338684,
+    "ersteller_verkauft": true,
+    "kaeufer": 306,
+    "mint": "t2HCnBCZTCYXix9AtjTMBNALoi9TuhJRLnhQeWDpump",
+    "name": "Official Decu Coin",
+    "sol": 81.02166779499979,
+    "spaet": false,
+    "symbol": "DECU",
+    "t": 1798837544.1668522
+   },
+   {
+    "dauer": 5.23724627494812,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4npgHKSLGpCzbT9mCb1KP96w3aSCVdTuVtMfFR6Esm1W",
+    "name": "Slop",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SLOP",
+    "t": 1798837697.984086
+   },
+   {
+    "dauer": 188.0027859210968,
+    "ersteller_verkauft": true,
+    "kaeufer": 370,
+    "mint": "8QMjSMNUbPoBTvcN4RiLrV5T7dBaGSRyAwRLQvqPpump",
+    "name": "Tweet.app",
+    "sol": 73.7747458289999,
+    "spaet": false,
+    "symbol": "TWEET",
+    "t": 1798837772.86185
+   },
+   {
+    "dauer": 4.007345676422119,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9xyiVnZNaBMrijGwBTMbJTCV6tSp2JCaz2XGZ6UNCD5Z",
+    "name": "Print",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Print",
+    "t": 1798837787.3842869
    }
   ],
   "uebersicht": 1798835660.5508769
