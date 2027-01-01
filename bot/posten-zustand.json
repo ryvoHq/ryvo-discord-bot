@@ -1301,36 +1301,15 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10989,
+ "laeufe": 10990,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798817601.3815453,
-   1798820045.5765889
+   1798820045.5765889,
+   1798820345.0796697
   ],
   "stunde": [
-   {
-    "dauer": 144.42053198814392,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "E2PsDVRcmeHmo8yB4fWLYdZosbodReTZGJbXq8Jep3h6",
-    "name": "VEXELOWEX IMP",
-    "sol": 0.1801948800000001,
-    "spaet": false,
-    "symbol": "VEXELOWEX",
-    "t": 1798816518.1646676
-   },
-   {
-    "dauer": 410.3793308734894,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "DrSmV3ogZ1eoWdhsRBVgvipiC2RhxcNm6v7jM1FXpump",
-    "name": "NULLVEIL",
-    "sol": 0.1311371989999999,
-    "spaet": false,
-    "symbol": "NVL",
-    "t": 1798816716.3890755
-   },
    {
     "dauer": 130.1263346672058,
     "ersteller_verkauft": true,
@@ -1631,6 +1610,27 @@
     "mint": "DFFZsiwwbRLdW665wavkEF1j7UFKYV8N7JbQdBeRpump",
     "spaet": true,
     "t": 1798819984.0467403
+   },
+   {
+    "mint": "GcVnX8fZTeAi5dZDEUMqykmm6wUGiFg8fSdrkL6y4Y95",
+    "spaet": true,
+    "t": 1798820046.5267177
+   },
+   {
+    "dauer": 248.56373262405396,
+    "ersteller_verkauft": false,
+    "kaeufer": 541,
+    "mint": "ATw9623FG3m8WoPruYteWHQEkdrbaLboAeiZDHtDpump",
+    "name": "Marty",
+    "sol": 85.49139529499982,
+    "spaet": false,
+    "symbol": "Marty",
+    "t": 1798820183.007262
+   },
+   {
+    "mint": "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW",
+    "spaet": true,
+    "t": 1798820251.7537594
    }
   ],
   "uebersicht": 1798820045.5765889
@@ -1644,7 +1644,7 @@
   "HYPE": 1798566285.730443,
   "MOODENG": 1796424691.6215265,
   "PENGU": 1796424691.6215265,
-  "POPCAT": 1798804502.8375866,
+  "POPCAT": 1798820348.459922,
   "SOL": 1797972127.6159823,
   "SPX": 1796424393.6692154,
   "TRUMP": 1796424691.6215265,
