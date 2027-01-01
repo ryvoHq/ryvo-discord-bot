@@ -1300,29 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10927,
+ "laeufe": 10928,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7ZYEM9jHZnWEcG9ZPkvMs4PntYVCaAtgiAoPyodMpump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798799236.3676972
-   },
-   {
-    "mint": "5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump",
-    "spaet": true,
-    "t": 1798799375.2705946
-   },
    {
     "mint": "9e74BdoSpTgaTi4DdBD5sRo6QaPRWww3EfKuhEvcpump",
     "spaet": true,
@@ -1502,6 +1486,17 @@
     "mint": "12nDRw44LHFbKEUQptZhsoS7XYcibxkyQtvp54o4pump",
     "spaet": true,
     "t": 1798802598.590493
+   },
+   {
+    "dauer": 55.5188672542572,
+    "ersteller_verkauft": false,
+    "kaeufer": 41,
+    "mint": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
+    "name": "farty bird",
+    "sol": 85.00535912299999,
+    "spaet": false,
+    "symbol": "FARTYBIRD",
+    "t": 1798802771.3088586
    }
   ],
   "uebersicht": 1798800833.053906
