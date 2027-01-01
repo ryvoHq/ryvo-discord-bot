@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10809,
+ "laeufe": 10810,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,64 +1306,6 @@
    1798769722.4348028
   ],
   "stunde": [
-   {
-    "mint": "DgrreEp6zqvmpQTPC4awiFdSHoLP8uLGRnJ81pQbykHQ",
-    "spaet": true,
-    "t": 1798766435.3364613
-   },
-   {
-    "mint": "HE7s4NfE3TV2Gj2gEeSrEiz7DURugpq2GG2AT4P1NxiN",
-    "spaet": true,
-    "t": 1798766459.848816
-   },
-   {
-    "mint": "6K9vWRRSM3SJCQh9asrSJdbCTP15rdtPSuRTeUKgy5pr",
-    "spaet": true,
-    "t": 1798766482.3753219
-   },
-   {
-    "mint": "3H4CrKKjQ84zYN5py4Ew7Ty1J2g2ZZ4yM1c4iJRG6D1B",
-    "spaet": true,
-    "t": 1798766542.2764552
-   },
-   {
-    "mint": "Ej3vmwy9CtXAyQNJ1zjQSMuX8ZahUmgTFqXyuVSptCyV",
-    "spaet": true,
-    "t": 1798766578.9264858
-   },
-   {
-    "dauer": 118.94153118133545,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "4isUK8dRVmwKRGh2bkdFXPaJtF8h7XTRZFDpP6jVpump",
-    "name": "COGE",
-    "sol": 17.143357323000004,
-    "spaet": false,
-    "symbol": "COGE",
-    "t": 1798766609.1303556
-   },
-   {
-    "dauer": 85.01544189453125,
-    "ersteller_verkauft": true,
-    "kaeufer": 473,
-    "mint": "3UShGMuiTotcEB39pK7fFoFmG6tDGUrk1DhG9UXC7i8C",
-    "name": "Ludlow Institute",
-    "sol": 86.34522658900019,
-    "spaet": false,
-    "symbol": "LUDLOW",
-    "t": 1798766610.8882046
-   },
-   {
-    "dauer": 28.24824547767639,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "Crmot8kUBRQRQpu6NFbwdTEgcV5UzKJvDgu3CV9voipc",
-    "name": "Vexozovy Galaxy",
-    "sol": 13.588941949000008,
-    "spaet": false,
-    "symbol": "VXZVYG",
-    "t": 1798766664.926288
-   },
    {
     "mint": "BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump",
     "spaet": true,
@@ -1487,6 +1429,17 @@
     "spaet": false,
     "symbol": "SNSQLM",
     "t": 1798769668.324639
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yihcWqgW9XzDnCFHWS9UpmsvveVv5u3RR7WGdcRpump",
+    "name": "USQR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USQR",
+    "t": 1798770247.6477878
    }
   ],
   "uebersicht": 1798766948.6053238
