@@ -1300,7 +1300,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10912,
+ "laeufe": 10913,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798796244.0206673
   ],
   "stunde": [
-   {
-    "dauer": 73.49229884147644,
-    "ersteller_verkauft": false,
-    "kaeufer": 27,
-    "mint": "AVxkFcRWAjA2pngesZFheHzQU8KyJzwmFygMn7R6pump",
-    "name": "ALIEN CAT CUY",
-    "sol": 0.0077818469999995175,
-    "spaet": false,
-    "symbol": "ALICU",
-    "t": 1798795098.6207328
-   },
    {
     "dauer": 556.3463125228882,
     "ersteller_verkauft": false,
@@ -1394,6 +1383,17 @@
     "spaet": false,
     "symbol": "Canem",
     "t": 1798798083.936434
+   },
+   {
+    "dauer": 243.07811617851257,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "93uioxWNvKHKR4jij3F7MZBCNHAHhzTqFWDuuEmPpump",
+    "name": "Trending",
+    "sol": 0.21127352100000016,
+    "spaet": false,
+    "symbol": "TREND",
+    "t": 1798798836.0985408
    }
   ],
   "uebersicht": 1798797194.1333244
