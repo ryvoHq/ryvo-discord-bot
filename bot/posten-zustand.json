@@ -1299,27 +1299,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10864,
+ "laeufe": 10865,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798781943.1664493,
    1798783142.9916825,
    1798783743.4776258,
-   1798784684.8829718
+   1798784684.8829718,
+   1798785584.6172044
   ],
   "stunde": [
-   {
-    "dauer": 244.45920300483704,
-    "ersteller_verkauft": false,
-    "kaeufer": 394,
-    "mint": "FJTVW1ExKJmgQ4dBkBimLiq1SiiRMFP3qbH3f175cgx7",
-    "name": "BILLY",
-    "sol": 73.56235912599969,
-    "spaet": false,
-    "symbol": "BILLY",
-    "t": 1798781935.4802089
-   },
    {
     "mint": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
     "spaet": true,
@@ -1427,9 +1416,25 @@
     "spaet": false,
     "symbol": "GNB",
     "t": 1798785126.8379178
+   },
+   {
+    "dauer": 354.0785319805145,
+    "ersteller_verkauft": true,
+    "kaeufer": 543,
+    "mint": "HVpADas4YcsZ4YhSQTsK9ZiTYSzCxYPp8J1uftJspump",
+    "name": "KEITH",
+    "sol": 65.24645644799982,
+    "spaet": false,
+    "symbol": "KEITH",
+    "t": 1798785443.0532887
+   },
+   {
+    "mint": "B3DZtvjco3DjwgvjQgkfLtscD5HTMYBSVR9Vnnocpump",
+    "spaet": true,
+    "t": 1798785509.7820926
    }
   ],
-  "uebersicht": 1798781943.1664493
+  "uebersicht": 1798785584.6172044
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
