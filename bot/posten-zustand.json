@@ -1304,7 +1304,7 @@
   "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11062,
+ "laeufe": 11063,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,39 +1313,6 @@
    1798840283.2570572
   ],
   "stunde": [
-   {
-    "dauer": 177.8912000656128,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "4xPEPXCCBfeUq71o6YZqFPvgrGMhJ48k3rff8h9npump",
-    "name": "2026-7",
-    "sol": 0.399372438,
-    "spaet": false,
-    "symbol": "$2026-7",
-    "t": 1798837012.9121816
-   },
-   {
-    "dauer": 63.7402081489563,
-    "ersteller_verkauft": true,
-    "kaeufer": 325,
-    "mint": "EwY986cHJLUg3L7qLrDfJAb3pHcgiZuseE9VyfD1pump",
-    "name": "dead-internet accelerator",
-    "sol": 70.52235061999961,
-    "spaet": false,
-    "symbol": "DIA",
-    "t": 1798837030.2857065
-   },
-   {
-    "dauer": 157.74507236480713,
-    "ersteller_verkauft": true,
-    "kaeufer": 245,
-    "mint": "2vavpQm21z8hev37yZhzg4jshjsyWrXMvC3jeHVZpump",
-    "name": "i nuke u",
-    "sol": 53.35374352300001,
-    "spaet": false,
-    "symbol": "inu",
-    "t": 1798837259.8557184
-   },
    {
     "mint": "GUTMYVbwfa5nb7K2536RKeuGCrEPSX9ovEMzM6HCbesu",
     "spaet": true,
@@ -1603,6 +1570,28 @@
     "spaet": false,
     "symbol": "Giko",
     "t": 1798840358.1671004
+   },
+   {
+    "dauer": 0.0028848648071289062,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump",
+    "name": "Large Pepe",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "LP",
+    "t": 1798840763.5433009
+   },
+   {
+    "dauer": 156.69985604286194,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "ERcRjg2C3BnmvLRbcxmpVsfsqiUZ3y4ZDmAxoWXbpump",
+    "name": "Megan Fox",
+    "sol": 4.647927190000001,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1798840781.6292465
    }
   ],
   "uebersicht": 1798839314.986348
@@ -1646,8 +1635,8 @@
    "zeit": 1798725772.0321834
   },
   "fvg:xyz:GOLD": {
-   "t": 1798725600000,
-   "zeit": 1798729461.4478977
+   "t": 1798837200000,
+   "zeit": 1798840882.0909598
   },
   "fvg:xyz:SP500": {
    "t": 1798732800000,
@@ -1667,7 +1656,7 @@
   }
  },
  "status_nachricht": "1575110333385801839",
- "swing_tag": "2026-12-31",
+ "swing_tag": "2027-01-01",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
  "thread_tag": "2027-01-01"
