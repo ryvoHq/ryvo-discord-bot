@@ -1301,35 +1301,13 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10986,
+ "laeufe": 10987,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798817601.3815453
   ],
   "stunde": [
-   {
-    "dauer": 0.019923925399780273,
-    "ersteller_verkauft": false,
-    "kaeufer": 7,
-    "mint": "4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow",
-    "name": "New Year New Me",
-    "sol": 85.00535906500001,
-    "spaet": false,
-    "symbol": "NYNM",
-    "t": 1798815618.1474297
-   },
-   {
-    "dauer": 0.020090579986572266,
-    "ersteller_verkauft": false,
-    "kaeufer": 22,
-    "mint": "GK8aaHQ4vbtVkHSKUxRC1vbLyT7VW9GMz4zBEABpump",
-    "name": "Make Veto Great Again",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "VETO",
-    "t": 1798815827.549297
-   },
    {
     "dauer": 782.8693056106567,
     "ersteller_verkauft": false,
@@ -1604,6 +1582,38 @@
     "spaet": false,
     "symbol": "WEEVIL",
     "t": 1798819031.5391288
+   },
+   {
+    "mint": "pduW5aerppGUUaNeQ5Td53jCpc5woJDUjEau8xqpump",
+    "spaet": true,
+    "t": 1798819279.1153142
+   },
+   {
+    "dauer": 0.01371908187866211,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "W6tBsKarPcM3dQ4JYZyfccq7KBpypxNLfLjX1Vdpump",
+    "name": "Make Veto Great Again",
+    "sol": 43.82411234400001,
+    "spaet": false,
+    "symbol": "VETO",
+    "t": 1798819287.7917297
+   },
+   {
+    "dauer": 123.94577240943909,
+    "ersteller_verkauft": true,
+    "kaeufer": 173,
+    "mint": "7gWY2DgQHyG9faixawk2HmMsdpGwbbGU5w19ruy9pump",
+    "name": "Kali",
+    "sol": 81.80936312499998,
+    "spaet": false,
+    "symbol": "KALI",
+    "t": 1798819293.4376636
+   },
+   {
+    "mint": "97xX4VpNzXgPMaUWmoq3xwpQJC3zBwL95egRCwVHpump",
+    "spaet": true,
+    "t": 1798819316.4702158
    }
   ],
   "uebersicht": 1798816401.4227457
@@ -1635,8 +1645,8 @@
  },
  "signale": {
   "fvg:BTC": {
-   "t": 1798732800000,
-   "zeit": 1798736446.1571612
+   "t": 1798815600000,
+   "zeit": 1798819444.1471584
   },
   "fvg:ETH": {
    "t": 1798797600000,
