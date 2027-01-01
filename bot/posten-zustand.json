@@ -1,5 +1,5 @@
 {
- "aktien_tag": "2026-12-31",
+ "aktien_tag": "2027-01-01",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2027-01-01",
  "ebenen_krypto": "2027-01-01",
@@ -1303,7 +1303,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11049,
+ "laeufe": 11050,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,16 +1311,6 @@
    1798835660.5508769
   ],
   "stunde": [
-   {
-    "mint": "GBcXL8wVv2rpXQC7jtpco3wESHSpXVqZHxXUbrKapump",
-    "spaet": true,
-    "t": 1798833572.1152086
-   },
-   {
-    "mint": "7Ein6h1SQUVjJd2DJ4iSGNWDEYRpLGkTdZBtr47Zpump",
-    "spaet": true,
-    "t": 1798833601.5732317
-   },
    {
     "mint": "DJD7p5wnDnsg9v45YygNLtKYMZoydEDkrFviG8wppump",
     "spaet": true,
@@ -1489,6 +1479,28 @@
     "spaet": false,
     "symbol": "SII",
     "t": 1798836792.7311368
+   },
+   {
+    "dauer": 177.8912000656128,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "4xPEPXCCBfeUq71o6YZqFPvgrGMhJ48k3rff8h9npump",
+    "name": "2026-7",
+    "sol": 0.399372438,
+    "spaet": false,
+    "symbol": "$2026-7",
+    "t": 1798837012.9121816
+   },
+   {
+    "dauer": 63.7402081489563,
+    "ersteller_verkauft": true,
+    "kaeufer": 325,
+    "mint": "EwY986cHJLUg3L7qLrDfJAb3pHcgiZuseE9VyfD1pump",
+    "name": "dead-internet accelerator",
+    "sol": 70.52235061999961,
+    "spaet": false,
+    "symbol": "DIA",
+    "t": 1798837030.2857065
    }
   ],
   "uebersicht": 1798835660.5508769
@@ -1548,8 +1560,8 @@
    "zeit": 1798815799.5128868
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798704000000,
-   "zeit": 1798707747.7021248
+   "t": 1798833600000,
+   "zeit": 1798837214.2341857
   }
  },
  "status_nachricht": "1575110333385801839",
