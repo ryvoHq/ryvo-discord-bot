@@ -1301,29 +1301,14 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10962,
+ "laeufe": 10963,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798810896.8319983
+   1798810896.8319983,
+   1798812741.1017933
   ],
   "stunde": [
-   {
-    "mint": "5kytCrknVgsASHT9ru4XfC7ucyi5qAS7NMXsnXyDpump",
-    "spaet": true,
-    "t": 1798808842.9212239
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "UPbnDbiQXM39ZKdWc7UpgR2yErxZY8rUwdubn89pump",
-    "name": "Digital Oil Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "DOR",
-    "t": 1798808923.0516658
-   },
    {
     "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump",
     "spaet": true,
@@ -1490,9 +1475,31 @@
     "spaet": false,
     "symbol": "CINDERWAKE",
     "t": 1798812376.4362888
+   },
+   {
+    "dauer": 179.74652194976807,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "842C9TSEhgr1VxcEhaJEXCXUJwMhH2gehS6bjLXkpump",
+    "name": "Feral Specter",
+    "sol": 0.9214311230000002,
+    "spaet": false,
+    "symbol": "FERSPE",
+    "t": 1798812646.3663337
+   },
+   {
+    "dauer": 654.6548018455505,
+    "ersteller_verkauft": true,
+    "kaeufer": 786,
+    "mint": "FYhEZmCWvvap18dhSnSwEKc6C9AYf7wuLWovQ9QGpump",
+    "name": "Rig",
+    "sol": 84.40393594699954,
+    "spaet": false,
+    "symbol": "Rig",
+    "t": 1798812670.2549694
    }
   ],
-  "uebersicht": 1798808152.611928
+  "uebersicht": 1798812741.1017933
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
