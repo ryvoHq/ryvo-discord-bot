@@ -1299,41 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10823,
+ "laeufe": 10824,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798771822.4735513,
-   1798773664.005381
+   1798773664.005381,
+   1798774264.5771847
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "T8WS5kyWoLBJfsjR197WjpzuBgazEMpbmsmK8s2pump",
-    "name": "USOV",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "USOV",
-    "t": 1798770456.211988
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "wjXhWB1Fvjej1W7KzE3MBouxfbGFGnnAHQhCnfEpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798770459.287314
-   },
-   {
-    "mint": "29Q6FFkxCzMAoSx7dGMiDCnjS1uspmL8LUnwo4Skpump",
-    "spaet": true,
-    "t": 1798770529.6945026
-   },
    {
     "dauer": 165.6240782737732,
     "ersteller_verkauft": true,
@@ -1420,9 +1394,53 @@
     "mint": "EXY5PjVBnPc3cRu3v7LjUQVMo1odbY5Ust48cg5kpump",
     "spaet": true,
     "t": 1798773404.4121199
+   },
+   {
+    "dauer": 90.38128399848938,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "DoXTFwzZ4SMLwze7H3fL3ej7dCRmPeEHB9hrYGRKpump",
+    "name": "EARTHGOATSUPREME",
+    "sol": 0.11862639200000043,
+    "spaet": false,
+    "symbol": "EGoaT$",
+    "t": 1798774043.548344
+   },
+   {
+    "dauer": 140.7923653125763,
+    "ersteller_verkauft": false,
+    "kaeufer": 71,
+    "mint": "45sApn1CuSJpUzPkXJUVGK6Yq7XEucGuRVrxDbAnpump",
+    "name": "HORSMEN",
+    "sol": 85.00535921100008,
+    "spaet": false,
+    "symbol": "HORSMEN",
+    "t": 1798774214.526999
+   },
+   {
+    "dauer": 278.0428831577301,
+    "ersteller_verkauft": false,
+    "kaeufer": 666,
+    "mint": "62BH61d8LZCPFHqxugWs5W2dEQFdawoQDP5TZtHXpump",
+    "name": "Dogefather",
+    "sol": 90.65915039399968,
+    "spaet": false,
+    "symbol": "DOGEFATHER",
+    "t": 1798774230.1360354
+   },
+   {
+    "dauer": 92.27261853218079,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "61hP2otdWwdgvtAGCDeUiz5zzW4ca9Fdzmg1FwYBpump",
+    "name": "the curse is lifted",
+    "sol": 0.8345002159999997,
+    "spaet": false,
+    "symbol": "FREE",
+    "t": 1798774250.313746
    }
   ],
-  "uebersicht": 1798770622.298811
+  "uebersicht": 1798774264.5771847
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
