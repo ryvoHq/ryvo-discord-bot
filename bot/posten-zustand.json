@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10840,
+ "laeufe": 10841,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,11 +1307,6 @@
    1798777923.1973238
   ],
   "stunde": [
-   {
-    "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
-    "spaet": true,
-    "t": 1798775067.4493523
-   },
    {
     "dauer": 272.8729202747345,
     "ersteller_verkauft": true,
@@ -1440,6 +1435,33 @@
     "spaet": false,
     "symbol": "ZEBRA",
     "t": 1798778499.4278152
+   },
+   {
+    "dauer": 1.493934154510498,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "Eo563UQ59qeHVv4R5PGHgkBUdwxwrKqEZf5HiTvCpump",
+    "name": "First Coin To 100M In 2027",
+    "sol": 85.00535908200001,
+    "spaet": false,
+    "symbol": "100M",
+    "t": 1798778743.2119715
+   },
+   {
+    "dauer": 122.75851774215698,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "91DxEefhABnz5dTw1kk2PDkmYStL1RzVdrGf25UNpump",
+    "name": "HORSMEN",
+    "sol": 85.00535918500006,
+    "spaet": false,
+    "symbol": "HORSMEN",
+    "t": 1798778800.6420596
+   },
+   {
+    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+    "spaet": true,
+    "t": 1798778853.9206681
    }
   ],
   "uebersicht": 1798777923.1973238
