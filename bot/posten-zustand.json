@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10843,
+ "laeufe": 10844,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,17 +1307,6 @@
    1798777923.1973238
   ],
   "stunde": [
-   {
-    "dauer": 118.70442390441895,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "4Ls5s5YnCeqj11517wJn7dn7P6G79qsrUei8L6kkpump",
-    "name": "Degen CapitalLLC",
-    "sol": 0.09398054599999979,
-    "spaet": false,
-    "symbol": "$Degen",
-    "t": 1798776109.785168
-   },
    {
     "mint": "4J2zvJAgLyXGzsE53cFcPpzi5tXEHvUKhRM2j8GPpump",
     "spaet": true,
@@ -1447,6 +1436,28 @@
     "mint": "GK6Y6dHkmAGghxuFvP7yDGA9yBoEuPSG7zAqHEJypump",
     "spaet": true,
     "t": 1798779383.6190312
+   },
+   {
+    "dauer": 322.9088258743286,
+    "ersteller_verkauft": false,
+    "kaeufer": 12,
+    "mint": "YRk6G6RXUqz7YsriCQUSbByNTRLP6mNU5wZjn1Epump",
+    "name": "New Year 2027",
+    "sol": 3.3141657019999977,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798779496.488661
+   },
+   {
+    "dauer": 113.40105032920837,
+    "ersteller_verkauft": false,
+    "kaeufer": 45,
+    "mint": "639SYeVC6HKWSysPV2taZf2MUnRLUXM81UVL7NaCpump",
+    "name": "HORSMEN",
+    "sol": 85.00535916099996,
+    "spaet": false,
+    "symbol": "HORSMEN",
+    "t": 1798779612.7600555
    }
   ],
   "uebersicht": 1798777923.1973238
@@ -1514,5 +1525,5 @@
  "swing_tag": "2026-12-31",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2026-12-31"
+ "thread_tag": "2027-01-01"
 }
