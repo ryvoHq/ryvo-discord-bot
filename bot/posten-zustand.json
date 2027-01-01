@@ -1299,26 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10874,
+ "laeufe": 10875,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798784684.8829718,
    1798785584.6172044,
    1798788047.0931244
   ],
   "stunde": [
-   {
-    "dauer": 297.78324580192566,
-    "ersteller_verkauft": true,
-    "kaeufer": 554,
-    "mint": "CVVfXnYcXEZs8uY8t7XrAtrDfcWK6y4CqtNb971FWXVE",
-    "name": "HERPESCOIN",
-    "sol": 93.6065274959999,
-    "spaet": false,
-    "symbol": "HERPES",
-    "t": 1798784684.582814
-   },
    {
     "dauer": 888.7718150615692,
     "ersteller_verkauft": false,
@@ -1442,6 +1430,17 @@
     "spaet": false,
     "symbol": "plague",
     "t": 1798787890.4877958
+   },
+   {
+    "dauer": 191.84378957748413,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "7SC17hiLTFsX1T8f44w2E1wRrLXc4ckeGocN2v8qpump",
+    "name": "DERPCAT",
+    "sol": 0.9815777249999994,
+    "spaet": false,
+    "symbol": "DERP",
+    "t": 1798788051.904132
    }
   ],
   "uebersicht": 1798785584.6172044
