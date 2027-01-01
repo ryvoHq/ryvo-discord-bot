@@ -1299,26 +1299,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10825,
+ "laeufe": 10826,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798771822.4735513,
    1798773664.005381,
-   1798774264.5771847
+   1798774264.5771847,
+   1798774864.4143722
   ],
   "stunde": [
-   {
-    "dauer": 40.46759390830994,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "HYKRoE8oP39jGr6WUHSfNss6ZXfiSTdbJow3Tp7m3Qpp",
-    "name": "PHOTONX",
-    "sol": 2.3849043900000004,
-    "spaet": false,
-    "symbol": "PHO25",
-    "t": 1798771046.539693
-   },
    {
     "dauer": 533.7741453647614,
     "ersteller_verkauft": true,
@@ -1432,6 +1422,22 @@
     "mint": "7Dtb4LYL13asELFvPdtZemYnixa9ex5oPPFjC4n1pump",
     "spaet": true,
     "t": 1798774400.654706
+   },
+   {
+    "dauer": 275.535432100296,
+    "ersteller_verkauft": false,
+    "kaeufer": 536,
+    "mint": "5UZAg2ruqBFPHsdMHjrAWn2hWz8NeHX6wRA1iZR5XD36",
+    "name": "2027",
+    "sol": 81.19403605400008,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798774668.8448877
+   },
+   {
+    "mint": "29NdgFqy96VKBuVb73RMB6t5NmQ5ZioqTcCYQrK9pump",
+    "spaet": true,
+    "t": 1798774745.9850473
    }
   ],
   "uebersicht": 1798774264.5771847
