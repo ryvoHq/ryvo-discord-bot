@@ -1297,24 +1297,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10790,
+ "laeufe": 10791,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798764494.3370993
   ],
   "stunde": [
-   {
-    "dauer": 305.8181121349335,
-    "ersteller_verkauft": false,
-    "kaeufer": 587,
-    "mint": "8Wa5FLfybAhcQjvQkzxKEu9QQ62w2beANtDkR9Mxpump",
-    "name": "neko",
-    "sol": 84.3438254469998,
-    "spaet": false,
-    "symbol": "neko",
-    "t": 1798761198.1252856
-   },
    {
     "dauer": 121.43567848205566,
     "ersteller_verkauft": true,
@@ -1525,6 +1514,33 @@
     "mint": "GgNT5pFhgpaxcWU9vNWJ8Qr53ovPgNqBAdVYCZJ7HjXq",
     "spaet": true,
     "t": 1798764578.8735266
+   },
+   {
+    "mint": "Gowohmcwkj6NxeNvabWfT49eN7iPRtsbz6i8JvNBpump",
+    "spaet": true,
+    "t": 1798764904.1614683
+   },
+   {
+    "dauer": 172.3703989982605,
+    "ersteller_verkauft": true,
+    "kaeufer": 487,
+    "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump",
+    "name": "2027",
+    "sol": 89.4261036829998,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798765008.3757534
+   },
+   {
+    "dauer": 300.2156653404236,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "D2TeRRHsDEPdsEW6ikvzHiBcTeBXVTnYayBbh5Pykj9Z",
+    "name": "Justiceium 863",
+    "sol": 0.1336641930000062,
+    "spaet": false,
+    "symbol": "JUSTIC26",
+    "t": 1798765041.836314
    }
   ],
   "uebersicht": 1798762641.2173069
