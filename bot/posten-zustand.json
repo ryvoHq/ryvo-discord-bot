@@ -1299,26 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10850,
+ "laeufe": 10851,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798777923.1973238,
    1798780068.1854587,
    1798780668.2028651
   ],
   "stunde": [
-   {
-    "dauer": 549.5854272842407,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "BfaNgr6q9gweowkcwDhVmdYR5ZBG7ASMECMcMteGpump",
-    "name": "Gireumee",
-    "sol": 0.09530286399999989,
-    "spaet": false,
-    "symbol": "Gireumee",
-    "t": 1798777826.8303568
-   },
    {
     "mint": "9HGUSZsao3BtxY4uPdcXjCPTpKo8pNvExqjy3o7apump",
     "spaet": true,
@@ -1464,6 +1452,22 @@
     "spaet": false,
     "symbol": "KGOAT$",
     "t": 1798780564.1061463
+   },
+   {
+    "dauer": 73.16375470161438,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "5iqvCKXCUhpc3bn4q1QKhhVV6GfN2FGgeM7qJVYQpump",
+    "name": "MMXXVII",
+    "sol": 0.19619909400000074,
+    "spaet": false,
+    "symbol": "MMXXVII",
+    "t": 1798781344.1165967
+   },
+   {
+    "mint": "EqdNVhdP4JihNCAVZtzUqcgKF1iD3qoLyfpC1VjQpump",
+    "spaet": true,
+    "t": 1798781428.9702518
    }
   ],
   "uebersicht": 1798777923.1973238
