@@ -1303,7 +1303,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11040,
+ "laeufe": 11041,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,16 +1313,6 @@
    1798833206.0444462
   ],
   "stunde": [
-   {
-    "mint": "9BTgq3yhrcUBH91sbidK8TZiHNbg4WbV3Tu7PGmazEkH",
-    "spaet": true,
-    "t": 1798831006.2952695
-   },
-   {
-    "mint": "EENs3s4sVz57TNrJeh24K1zTknLLqEkx1c2ozeFnpump",
-    "spaet": true,
-    "t": 1798831091.1881046
-   },
    {
     "dauer": 257.4796395301819,
     "ersteller_verkauft": false,
@@ -1575,6 +1565,33 @@
     "mint": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
     "spaet": true,
     "t": 1798834160.611063
+   },
+   {
+    "mint": "DXgDsjkbn7Ljg8Gi4bEJFWYtXPAuJRPoJWBjXjrRpump",
+    "spaet": true,
+    "t": 1798834580.2314577
+   },
+   {
+    "dauer": 47.682029724121094,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Dg2XkstxzToQ2xGbVNuRy3AxTJr3e2FYd39LN7ALpump",
+    "name": "FROBERT",
+    "sol": 0.6660099829999996,
+    "spaet": false,
+    "symbol": "FROBERT",
+    "t": 1798834724.1465557
+   },
+   {
+    "dauer": 341.2592761516571,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "8tnNPJqSqh2SHG9g8qWrrhymt1d92yFmTo8PLZXppump",
+    "name": "TWITCH TIGER",
+    "sol": -1.4611044869999996,
+    "spaet": false,
+    "symbol": "TIGER",
+    "t": 1798834757.242244
    }
   ],
   "uebersicht": 1798832005.8469632
