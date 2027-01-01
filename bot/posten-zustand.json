@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10810,
+ "laeufe": 10811,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,33 +1306,6 @@
    1798769722.4348028
   ],
   "stunde": [
-   {
-    "mint": "BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump",
-    "spaet": true,
-    "t": 1798766961.496764
-   },
-   {
-    "dauer": 760.3577306270599,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "BoM1woF28UL83o4vdrUMeUycUPjdeFW6KxyoVFeNtzeU",
-    "name": "Balebo Globe Cow",
-    "sol": 0.3991946970000039,
-    "spaet": false,
-    "symbol": "BGC",
-    "t": 1798767007.6199079
-   },
-   {
-    "dauer": 308.42149567604065,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "D9diJzCWJsrQrzhP3JeatJhWbrihLnmH1SZ7WMFHpump",
-    "name": "molly",
-    "sol": -0.04852116799999916,
-    "spaet": false,
-    "symbol": "molly",
-    "t": 1798767016.6718557
-   },
    {
     "dauer": 95.05866432189941,
     "ersteller_verkauft": true,
@@ -1440,9 +1413,36 @@
     "spaet": false,
     "symbol": "USQR",
     "t": 1798770247.6477878
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "T8WS5kyWoLBJfsjR197WjpzuBgazEMpbmsmK8s2pump",
+    "name": "USOV",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "USOV",
+    "t": 1798770456.211988
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "wjXhWB1Fvjej1W7KzE3MBouxfbGFGnnAHQhCnfEpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798770459.287314
+   },
+   {
+    "mint": "29Q6FFkxCzMAoSx7dGMiDCnjS1uspmL8LUnwo4Skpump",
+    "spaet": true,
+    "t": 1798770529.6945026
    }
   ],
-  "uebersicht": 1798766948.6053238
+  "uebersicht": 1798770622.298811
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
