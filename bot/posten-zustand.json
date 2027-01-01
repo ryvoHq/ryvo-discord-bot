@@ -1299,25 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10846,
+ "laeufe": 10847,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798777923.1973238,
-   1798780068.1854587
+   1798780068.1854587,
+   1798780668.2028651
   ],
   "stunde": [
-   {
-    "dauer": 104.2289400100708,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "Ga6nNkZKN8egNnYqJ1wjhNJpA1qcCvv691nurNpHpump",
-    "name": "9 to 5",
-    "sol": 0.21003579699999986,
-    "spaet": false,
-    "symbol": "9TO5",
-    "t": 1798776803.2780256
-   },
    {
     "dauer": 322.47018098831177,
     "ersteller_verkauft": true,
@@ -1447,6 +1437,44 @@
     "spaet": false,
     "symbol": "TeslaCoil",
     "t": 1798780099.807212
+   },
+   {
+    "mint": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump",
+    "spaet": true,
+    "t": 1798780408.9551847
+   },
+   {
+    "dauer": 829.1382908821106,
+    "ersteller_verkauft": true,
+    "kaeufer": 796,
+    "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
+    "name": "The First Coin Of 2027",
+    "sol": 104.36528350399949,
+    "spaet": false,
+    "symbol": "FIRST2027",
+    "t": 1798780458.3892303
+   },
+   {
+    "dauer": 1678.9687614440918,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "9VacGFrqLUMsZ4FWbhsujxh3RUt3QXFbxojCGi4gpump",
+    "name": "Worthless Coin",
+    "sol": 0.20615694499999915,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798780484.2094584
+   },
+   {
+    "dauer": 112.09962463378906,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "8fNUCmPn4bAcGyBjhn765mz3NeLXKDfNFcMZvWecpump",
+    "name": "KlitschGOAT",
+    "sol": 0.18679135200000008,
+    "spaet": false,
+    "symbol": "KGOAT$",
+    "t": 1798780564.1061463
    }
   ],
   "uebersicht": 1798777923.1973238
