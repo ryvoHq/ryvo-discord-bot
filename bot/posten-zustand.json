@@ -1300,7 +1300,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10948,
+ "laeufe": 10949,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1484,6 +1484,27 @@
     "spaet": false,
     "symbol": "OGPT",
     "t": 1798808395.9133697
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "dF7SsTk48JaGrKGA26XQRmd7Y4PBygyLCTBjVEzpump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1798808515.7848127
+   },
+   {
+    "mint": "9TR7Kt1g5tqRE7WzfEXQdGNYWrRtxkaTaLKmCT4Fpump",
+    "spaet": true,
+    "t": 1798808545.9010832
+   },
+   {
+    "mint": "65mNfrxr9KKVFW3CELXWmytsFBbSPoUtZD1oUK82pump",
+    "spaet": true,
+    "t": 1798808701.9457796
    }
   ],
   "uebersicht": 1798808152.611928
