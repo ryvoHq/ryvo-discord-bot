@@ -1301,29 +1301,13 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10984,
+ "laeufe": 10985,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798817601.3815453
   ],
   "stunde": [
-   {
-    "dauer": 322.68426871299744,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "HWyh5GraYF3onYNQtsGpyzDtSxTkigtRaTHyUHjqpump",
-    "name": "NULLVEIL",
-    "sol": 0.18248735599999943,
-    "spaet": false,
-    "symbol": "NVL",
-    "t": 1798814982.0771854
-   },
-   {
-    "mint": "AecaPAmB9r6hRaLV44sVCjLo5vdzpXC5vuJXs2Fhpump",
-    "spaet": true,
-    "t": 1798815043.4975023
-   },
    {
     "dauer": 141.3044891357422,
     "ersteller_verkauft": true,
@@ -1604,6 +1588,28 @@
     "spaet": false,
     "symbol": "BUY",
     "t": 1798818377.813616
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "M1P8V15oQEUGqMroTp4Z9SNL45kjgCPHhLHWa6xpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798818592.7281923
+   },
+   {
+    "dauer": 316.51512813568115,
+    "ersteller_verkauft": true,
+    "kaeufer": 121,
+    "mint": "5ua34DEZAe7gYeSzC4kHNJ3EiakMfPfzaK7iT48Hpump",
+    "name": "Self Duplication Protocol",
+    "sol": 75.63417145699995,
+    "spaet": false,
+    "symbol": "DUPE",
+    "t": 1798818804.9862318
    }
   ],
   "uebersicht": 1798816401.4227457
