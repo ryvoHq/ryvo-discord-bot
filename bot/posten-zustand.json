@@ -1289,7 +1289,7 @@
   "https://www.theglobeandmail.com/business/technology/article-operation-niagara-cryptocurrency-fraud-scams-law-enforcement/",
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
- "indizes_tag": "2026-12-31",
+ "indizes_tag": "2027-01-01",
  "krypto_tag": "2027-01-01",
  "lab_log_tag": "2026-12-31",
  "lab_scan": "2027-01-01",
@@ -1300,20 +1300,16 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10946,
+ "laeufe": 10947,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798807252.885122,
    1798807553.727436,
-   1798808152.611928
+   1798808152.611928,
+   1798808452.642913
   ],
   "stunde": [
-   {
-    "mint": "Ao1kgWjSWLBEPwiXjvkvAnHtY3pHqAP8H4gjKAa6pump",
-    "spaet": true,
-    "t": 1798804834.0575936
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1477,6 +1473,17 @@
     "spaet": false,
     "symbol": "SRF",
     "t": 1798808075.0676866
+   },
+   {
+    "dauer": 752.4038093090057,
+    "ersteller_verkauft": true,
+    "kaeufer": 522,
+    "mint": "3LCv3Hr2AwECBqTxfRFPAyHZemCvvsLgRwh3JMu9pump",
+    "name": "OnchainGPT",
+    "sol": 85.09570038599983,
+    "spaet": false,
+    "symbol": "OGPT",
+    "t": 1798808395.9133697
    }
   ],
   "uebersicht": 1798808152.611928
