@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10972,
+ "laeufe": 10973,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,17 +1311,6 @@
    1798814540.902827
   ],
   "stunde": [
-   {
-    "dauer": 212.40785264968872,
-    "ersteller_verkauft": false,
-    "kaeufer": 55,
-    "mint": "6Lpk1a53aphqd2qPwT2U3WumYLY3Ro9wrcwFNnsopump",
-    "name": "Cinderwake",
-    "sol": 84.90072450599995,
-    "spaet": false,
-    "symbol": "CINDERWAKE",
-    "t": 1798811791.2392273
-   },
    {
     "dauer": 106.0186870098114,
     "ersteller_verkauft": false,
@@ -1488,6 +1477,28 @@
     "mint": "AecaPAmB9r6hRaLV44sVCjLo5vdzpXC5vuJXs2Fhpump",
     "spaet": true,
     "t": 1798815043.4975023
+   },
+   {
+    "dauer": 141.3044891357422,
+    "ersteller_verkauft": true,
+    "kaeufer": 641,
+    "mint": "4b3vFhAwwufDfkdTZYLxAYfHag2dRDsXp68ZhE3Wpump",
+    "name": "Terminus Times",
+    "sol": 85.00595700500006,
+    "spaet": false,
+    "symbol": "TERMINUS",
+    "t": 1798815366.438814
+   },
+   {
+    "dauer": 123.4302875995636,
+    "ersteller_verkauft": true,
+    "kaeufer": 349,
+    "mint": "8aznfd6zhZbitUbs5Ffj3DdQgbqT1LbUUkPWbUaipump",
+    "name": "Meme Street",
+    "sol": 83.59410653300002,
+    "spaet": false,
+    "symbol": "MemeST",
+    "t": 1798815396.886028
    }
   ],
   "uebersicht": 1798812741.1017933
