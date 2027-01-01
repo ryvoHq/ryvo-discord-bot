@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10785,
+ "laeufe": 10786,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,37 +1307,6 @@
    1798761141.506255
   ],
   "stunde": [
-   {
-    "mint": "yC622SCGYJDY6LYBFR1gHBX8hBjsKDqMxJ1tsUUpump",
-    "spaet": true,
-    "t": 1798759696.0086892
-   },
-   {
-    "mint": "CGeyTjHDwmscNF8PgWHPyYY4hiF3Tz8LNu1X1YkNpump",
-    "spaet": true,
-    "t": 1798759703.7647095
-   },
-   {
-    "mint": "7WicpzM2HttUnBkMD7UXfnZjXVXyFo5yjx27pEgNpump",
-    "spaet": true,
-    "t": 1798759801.6993966
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7MdSrk5qEBmfLwnbxypMJWc93aYirPhQXXnQvc2dpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798759833.4810917
-   },
-   {
-    "mint": "a3JCDxHmvuNMpgqgPhfGPPmknLik8nxg4jMXwCypump",
-    "spaet": true,
-    "t": 1798759943.8204489
-   },
    {
     "dauer": 203.8870725631714,
     "ersteller_verkauft": true,
@@ -1560,6 +1529,22 @@
     "spaet": false,
     "symbol": "SOLYMARKET",
     "t": 1798763224.334833
+   },
+   {
+    "mint": "HCYcEpwUieoiZYnWdiQMNmtKbLjGGWQwkan8nXYHpump",
+    "spaet": true,
+    "t": 1798763394.7730622
+   },
+   {
+    "dauer": 166.6957552433014,
+    "ersteller_verkauft": true,
+    "kaeufer": 248,
+    "mint": "3KBpj8fAzswMso5KDXrRNqYa2QNjsvNZoETov1cspump",
+    "name": "Renzo",
+    "sol": 84.24293948100009,
+    "spaet": false,
+    "symbol": "RENZO",
+    "t": 1798763559.523229
    }
   ],
   "uebersicht": 1798762641.2173069
