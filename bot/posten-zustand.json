@@ -1301,35 +1301,16 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10964,
+ "laeufe": 10965,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798810896.8319983,
-   1798812741.1017933
+   1798812741.1017933,
+   1798813341.158467,
+   1798813341.158467
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "PmDva5uVyBHWyuLX6rro1yCJaa3wwo7cTkH2yTNpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798809531.1300077
-   },
-   {
-    "mint": "veEt1EaMZtJK8qPi1kRSQbD6jqV71RRQU7Gw1eCZN67",
-    "spaet": true,
-    "t": 1798809535.548621
-   },
-   {
-    "mint": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
-    "spaet": true,
-    "t": 1798809738.838023
-   },
    {
     "dauer": 680.1539318561554,
     "ersteller_verkauft": false,
@@ -1492,6 +1473,44 @@
     "mint": "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump",
     "spaet": true,
     "t": 1798812853.907816
+   },
+   {
+    "dauer": 135.81474137306213,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "51CTFMQesbGFvHgAm29YzcT5X6eKY1UvvCtqPAFDpump",
+    "name": "DIABLO on Grok5",
+    "sol": -0.12523089300000007,
+    "spaet": false,
+    "symbol": "DIABLO",
+    "t": 1798813149.1634178
+   },
+   {
+    "mint": "YpvpVMzApZrXJDDubTNTR6VdYhupRY4SUmqeM2SgxAL",
+    "spaet": true,
+    "t": 1798813242.1773214
+   },
+   {
+    "dauer": 266.26098251342773,
+    "ersteller_verkauft": false,
+    "kaeufer": 646,
+    "mint": "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump",
+    "name": "The Solana Grandpa",
+    "sol": 74.60102906099986,
+    "spaet": false,
+    "symbol": "Grandpa",
+    "t": 1798813247.979352
+   },
+   {
+    "dauer": 363.63879013061523,
+    "ersteller_verkauft": true,
+    "kaeufer": 420,
+    "mint": "6yVh6aKLqAUgE1nCCf3SktRu1W2Lz3w6WvxFoQBPpump",
+    "name": "Rig",
+    "sol": 75.4507416609998,
+    "spaet": false,
+    "symbol": "Rig",
+    "t": 1798813257.647104
    }
   ],
   "uebersicht": 1798812741.1017933
