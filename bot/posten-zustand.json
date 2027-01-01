@@ -1304,18 +1304,15 @@
   "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11083,
+ "laeufe": 11084,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798846060.606177
+   1798846060.606177,
+   1798846660.5625124,
+   1798846660.5625124
   ],
   "stunde": [
-   {
-    "mint": "8mvrCspmTJKkxLy6aoZx3ZpDL4vzEzd8tAjzk8J9pump",
-    "spaet": true,
-    "t": 1798842860.6971574
-   },
    {
     "dauer": 39.99595928192139,
     "ersteller_verkauft": false,
@@ -1425,6 +1422,39 @@
     "spaet": false,
     "symbol": "GOATLON",
     "t": 1798845838.3891854
+   },
+   {
+    "dauer": 421.08227133750916,
+    "ersteller_verkauft": true,
+    "kaeufer": 144,
+    "mint": "4uzru6XGYMduVfmmYwrnguNrnT3Vb5bcyPVy7FFBpump",
+    "name": "Flying Fentanyl Drone",
+    "sol": 74.17164367299999,
+    "spaet": false,
+    "symbol": "FFD",
+    "t": 1798846548.5628386
+   },
+   {
+    "dauer": 534.9266610145569,
+    "ersteller_verkauft": false,
+    "kaeufer": 317,
+    "mint": "Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump",
+    "name": "Flying Fentanyl Drone",
+    "sol": 29.95714741200002,
+    "spaet": false,
+    "symbol": "FFD",
+    "t": 1798846609.913309
+   },
+   {
+    "dauer": 726.4715757369995,
+    "ersteller_verkauft": true,
+    "kaeufer": 1003,
+    "mint": "6FuF6daoMU6EH18nA39c2UJfHQ2e4sPQRvYDRGBi5evH",
+    "name": "World Peace",
+    "sol": 54.331841094999284,
+    "spaet": false,
+    "symbol": "Peace",
+    "t": 1798846627.696026
    }
   ],
   "uebersicht": 1798843622.4410396
