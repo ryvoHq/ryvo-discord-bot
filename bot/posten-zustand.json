@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10781,
+ "laeufe": 10782,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,17 +1307,6 @@
    1798761141.506255
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
-    "name": "United Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOAF",
-    "t": 1798758993.7941537
-   },
    {
     "dauer": 258.1610207557678,
     "ersteller_verkauft": true,
@@ -1571,9 +1560,20 @@
     "spaet": false,
     "symbol": "GMP",
     "t": 1798762287.2997663
+   },
+   {
+    "dauer": 259.7045900821686,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "HbdVBSr8gskRqrbQ3RnEapRGs9LPvAhkdy6dbV9N6HSq",
+    "name": "Octopus",
+    "sol": 0.18190431899999993,
+    "spaet": false,
+    "symbol": "OCTOPUS",
+    "t": 1798762566.1016438
    }
   ],
-  "uebersicht": 1798758955.6076267
+  "uebersicht": 1798762641.2173069
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
