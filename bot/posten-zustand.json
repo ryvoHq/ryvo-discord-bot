@@ -1303,7 +1303,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11022,
+ "laeufe": 11023,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,39 +1311,6 @@
    1798829537.571591
   ],
   "stunde": [
-   {
-    "dauer": 511.1554870605469,
-    "ersteller_verkauft": true,
-    "kaeufer": 67,
-    "mint": "6e9RFzK6EtWYX3kwu4PVT9Fav8fK1yXdN344Ro4opump",
-    "name": "Grok5",
-    "sol": 80.09984648199996,
-    "spaet": false,
-    "symbol": "GROK5",
-    "t": 1798825938.6469007
-   },
-   {
-    "dauer": 208.13530445098877,
-    "ersteller_verkauft": false,
-    "kaeufer": 29,
-    "mint": "HouJuQNBgwp7HBQAr64x6dZG7zoqEvDYKCNjoig7pump",
-    "name": "Marty",
-    "sol": 86.10693611499997,
-    "spaet": false,
-    "symbol": "Marty",
-    "t": 1798826109.3224251
-   },
-   {
-    "dauer": 925.737318277359,
-    "ersteller_verkauft": true,
-    "kaeufer": 103,
-    "mint": "JZ2Rwm2Zr1xoqkayCdrUUTab7v6tiFbMoZRFzzppump",
-    "name": "5280 Crystals",
-    "sol": 85.64191546399998,
-    "spaet": false,
-    "symbol": "2027NYC",
-    "t": 1798826112.3871214
-   },
    {
     "dauer": 248.33949995040894,
     "ersteller_verkauft": false,
@@ -1628,6 +1595,33 @@
     "spaet": false,
     "symbol": "cryptokoin",
     "t": 1798829533.1014888
+   },
+   {
+    "mint": "DyPfFRtSqEVpw3DNzbRtWLxHNw8842bu4BHbfGBApump",
+    "spaet": true,
+    "t": 1798829624.5928304
+   },
+   {
+    "dauer": 127.97835898399353,
+    "ersteller_verkauft": false,
+    "kaeufer": 39,
+    "mint": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump",
+    "name": "Nemotron",
+    "sol": 85.22811856699998,
+    "spaet": false,
+    "symbol": "NEMOTRON",
+    "t": 1798829742.2018025
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "3qQXbjR1uqXVyewu2NfacR2n3Lgmua2uw9TN9RZXpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798829776.512415
    }
   ],
   "uebersicht": 1798828337.8855767
