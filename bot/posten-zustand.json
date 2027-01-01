@@ -1304,7 +1304,7 @@
   "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11061,
+ "laeufe": 11062,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,17 +1313,6 @@
    1798840283.2570572
   ],
   "stunde": [
-   {
-    "dauer": 0.0001342296600341797,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "BoXy6RYTMj7zhStCMFDECJqpV3oqbH3wzACCo7Uzpump",
-    "name": "Self Improving Idiot",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SII",
-    "t": 1798836792.7311368
-   },
    {
     "dauer": 177.8912000656128,
     "ersteller_verkauft": true,
@@ -1598,6 +1587,22 @@
     "spaet": false,
     "symbol": "FOCUS",
     "t": 1798840228.2714937
+   },
+   {
+    "mint": "HEaeLSEGLkshoN3C3GXnNNndt4jz7p1rSZFo6EtUpump",
+    "spaet": true,
+    "t": 1798840338.1563072
+   },
+   {
+    "dauer": 87.86402344703674,
+    "ersteller_verkauft": true,
+    "kaeufer": 499,
+    "mint": "gikoxRzHvtRa7eYjWCqpDFuV163He9e12JD4rBqhu9x",
+    "name": "Giko",
+    "sol": 83.99209714800006,
+    "spaet": false,
+    "symbol": "Giko",
+    "t": 1798840358.1671004
    }
   ],
   "uebersicht": 1798839314.986348
