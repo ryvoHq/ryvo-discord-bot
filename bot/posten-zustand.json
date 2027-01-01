@@ -1297,25 +1297,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10807,
+ "laeufe": 10808,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798768448.609151,
-   1798769422.4941857
+   1798769422.4941857,
+   1798769722.4348028
   ],
   "stunde": [
-   {
-    "dauer": 31.729790925979614,
-    "ersteller_verkauft": true,
-    "kaeufer": 9,
-    "mint": "J4j6XxRMETUSQptoRmicNY7hfHFR1krggdKbCXW4FTaV",
-    "name": "Morobavy",
-    "sol": 17.242632732000004,
-    "spaet": false,
-    "symbol": "QUANTUM",
-    "t": 1798765853.13839
-   },
    {
     "mint": "65vBDJQagwDVTu2ZTrQhSY68897TDSUEuh3DjBJBpump",
     "spaet": true,
@@ -1507,6 +1497,28 @@
     "spaet": false,
     "symbol": "HOLDERS",
     "t": 1798769415.4681308
+   },
+   {
+    "dauer": 530.4774649143219,
+    "ersteller_verkauft": false,
+    "kaeufer": 516,
+    "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+    "name": "the curse is lifted",
+    "sol": 85.20289263399997,
+    "spaet": false,
+    "symbol": "free",
+    "t": 1798769610.7053638
+   },
+   {
+    "dauer": 444.4082214832306,
+    "ersteller_verkauft": false,
+    "kaeufer": 20,
+    "mint": "CT3FEacT3yv3oWYxrzeraFW1JyoEvWBEFodqSa9gezzp",
+    "name": "Sensei Quelmo",
+    "sol": 0.09171564600000036,
+    "spaet": false,
+    "symbol": "SNSQLM",
+    "t": 1798769668.324639
    }
   ],
   "uebersicht": 1798766948.6053238
