@@ -1303,32 +1303,15 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11042,
+ "laeufe": 11043,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798831706.2084243,
    1798832306.0784838,
    1798833206.0444462,
    1798835060.7156425
   ],
   "stunde": [
-   {
-    "dauer": 247.03105187416077,
-    "ersteller_verkauft": false,
-    "kaeufer": 521,
-    "mint": "Hc9uQbJBdnWwdTat9ShmhKrzWWsmBPfVzb6hD3VDpump",
-    "name": "eCash2",
-    "sol": 98.30672197500004,
-    "spaet": false,
-    "symbol": "E2",
-    "t": 1798831470.4398386
-   },
-   {
-    "mint": "CFWyQZJovrasDT5p5yUyiZmuQ9QyeWUSd1xkF2sepump",
-    "spaet": true,
-    "t": 1798831706.928235
-   },
    {
     "dauer": 263.1896982192993,
     "ersteller_verkauft": false,
@@ -1587,6 +1570,11 @@
     "spaet": false,
     "symbol": "PUMP",
     "t": 1798834950.42114
+   },
+   {
+    "mint": "GNZ2hQrauRygBK7xi7oyw2mpq5qvafi4zyVPHkddpump",
+    "spaet": true,
+    "t": 1798835327.5104806
    }
   ],
   "uebersicht": 1798832005.8469632
