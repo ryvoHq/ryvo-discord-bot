@@ -1299,60 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10888,
+ "laeufe": 10889,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798788647.6089876,
    1798789546.9847202,
    1798789546.9847202,
    1798791689.8079548
   ],
   "stunde": [
-   {
-    "dauer": 61.981178760528564,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "AVxhMzyFBLLoitn6srz7rGnPoS7EYTLrL3GckdMxkFYm",
-    "name": "Agent World",
-    "sol": 0.146967423,
-    "spaet": false,
-    "symbol": "AGENTWOR",
-    "t": 1798788419.7588303
-   },
-   {
-    "dauer": 307.5960030555725,
-    "ersteller_verkauft": false,
-    "kaeufer": 552,
-    "mint": "GE1wCtpPXT2MfKfU6w5padjHUSw59Was1757NGGaf5RC",
-    "name": "abiogenesis",
-    "sol": 87.27688787599988,
-    "spaet": false,
-    "symbol": "ABIO",
-    "t": 1798788442.3048828
-   },
-   {
-    "dauer": 43.92322492599487,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "AJDoagMDSB2XdFed1aEDM2koVFYJA6Cao7pF4WZWpump",
-    "name": "HORMUZ",
-    "sol": 0.2659389170000002,
-    "spaet": false,
-    "symbol": "HORMUZ",
-    "t": 1798788465.1972632
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "312Lt4DRPyEtwJZCuKqWTBrcFeCHQvRXMnZ6natZpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798788625.486982
-   },
    {
     "dauer": 325.9318208694458,
     "ersteller_verkauft": false,
@@ -1534,6 +1489,43 @@
     "spaet": false,
     "symbol": "SELF-REPLICAT",
     "t": 1798791963.3586686
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "RiqQwZTsS8ZtvUkpzKQbai7u55hGpwjhgsS4PSWpump",
+    "name": "GOTF",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOTF",
+    "t": 1798792000.2418933
+   },
+   {
+    "dauer": 215.93596148490906,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "9V2VxUDZrbUF5MPSiKzvw6tsgYtbmtcEZVUY83G1pump",
+    "name": "Alien Shiba Inux",
+    "sol": 0.2164524280000007,
+    "spaet": false,
+    "symbol": "INUX",
+    "t": 1798792147.9727104
+   },
+   {
+    "mint": "41JJKbnbCtCkhcaTpPQrAFd17Tjabw8HLBxwmgWkE6zP",
+    "spaet": true,
+    "t": 1798792228.0375552
+   },
+   {
+    "mint": "6RUi2B4PYdFA5bMER2ENZ98xsvLFYiCncvAkm3id5F7k",
+    "spaet": true,
+    "t": 1798792236.2074013
+   },
+   {
+    "mint": "9RarzTh6VAWqQiHAiYkLhhABXSkfxBusvB8cJ26SDPs1",
+    "spaet": true,
+    "t": 1798792245.7304797
    }
   ],
   "uebersicht": 1798789247.0651696
