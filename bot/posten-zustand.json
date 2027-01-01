@@ -2,7 +2,7 @@
  "aktien_tag": "2026-12-31",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2026-12-31",
- "ebenen_krypto": "2026-12-31",
+ "ebenen_krypto": "2027-01-01",
  "ebenen_trad": "2026-12-31",
  "ezb_tag": "2026-12-31",
  "gesehen": [
@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10856,
+ "laeufe": 10857,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,28 +1309,6 @@
    1798783142.9916825
   ],
   "stunde": [
-   {
-    "dauer": 113.40105032920837,
-    "ersteller_verkauft": false,
-    "kaeufer": 45,
-    "mint": "639SYeVC6HKWSysPV2taZf2MUnRLUXM81UVL7NaCpump",
-    "name": "HORSMEN",
-    "sol": 85.00535916099996,
-    "spaet": false,
-    "symbol": "HORSMEN",
-    "t": 1798779612.7600555
-   },
-   {
-    "dauer": 196.89509177207947,
-    "ersteller_verkauft": false,
-    "kaeufer": 438,
-    "mint": "CnAiUrBTYmUXSKzU7YyrFLFztZHt8xU6ud1npj8Zpump",
-    "name": "2027",
-    "sol": 82.84250643199992,
-    "spaet": false,
-    "symbol": "2027",
-    "t": 1798779799.4404452
-   },
    {
     "mint": "99VoRTbFKqkH6rk79wSnsBMFYFP5C3n9EiKbskVzpump",
     "spaet": true,
@@ -1443,6 +1421,11 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1798782999.7693167
+   },
+   {
+    "mint": "4UbZBevqqnXUNm2ECEgrzkVck6aqYqPpLsWVxJkzpump",
+    "spaet": true,
+    "t": 1798783422.182851
    }
   ],
   "uebersicht": 1798781943.1664493
