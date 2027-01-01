@@ -1303,7 +1303,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11036,
+ "laeufe": 11037,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,28 +1313,6 @@
    1798833206.0444462
   ],
   "stunde": [
-   {
-    "dauer": 127.97835898399353,
-    "ersteller_verkauft": false,
-    "kaeufer": 39,
-    "mint": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump",
-    "name": "Nemotron",
-    "sol": 85.22811856699998,
-    "spaet": false,
-    "symbol": "NEMOTRON",
-    "t": 1798829742.2018025
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3qQXbjR1uqXVyewu2NfacR2n3Lgmua2uw9TN9RZXpump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798829776.512415
-   },
    {
     "dauer": 2.318699836730957,
     "ersteller_verkauft": false,
@@ -1652,6 +1630,11 @@
     "spaet": false,
     "symbol": "DUCK",
     "t": 1798833190.0571325
+   },
+   {
+    "mint": "3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump",
+    "spaet": true,
+    "t": 1798833310.5334525
    }
   ],
   "uebersicht": 1798832005.8469632
