@@ -1297,64 +1297,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10788,
+ "laeufe": 10789,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798760841.5081387,
-   1798760841.5081387,
-   1798761141.506255
+   1798761141.506255,
+   1798764494.3370993
   ],
   "stunde": [
-   {
-    "dauer": 510.68631410598755,
-    "ersteller_verkauft": true,
-    "kaeufer": 418,
-    "mint": "8GbT2WdADhRb2DzkWJ91iZAVHcJu52SL1MzhEYVCpump",
-    "name": "3d Drawn GrokCat",
-    "sol": 85.32354346999999,
-    "spaet": false,
-    "symbol": "GrokCat",
-    "t": 1798760708.7523558
-   },
-   {
-    "dauer": 207.51540112495422,
-    "ersteller_verkauft": true,
-    "kaeufer": 10,
-    "mint": "x1yJXwN6R21MZzooaGd5xqvr4X8zvgyMoDeY3rgpump",
-    "name": "PENNY",
-    "sol": -0.0502627559999999,
-    "spaet": false,
-    "symbol": "PENNY",
-    "t": 1798760763.9342012
-   },
-   {
-    "dauer": 256.2895596027374,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "HkD27qiFmfEmNiZcWZtD8A6YfFUNKNz4rk6ReyvTpump",
-    "name": "AJAX",
-    "sol": 0.049321151000000084,
-    "spaet": false,
-    "symbol": "AJAX",
-    "t": 1798760767.304803
-   },
-   {
-    "mint": "2gPjPemuw4xmvRZt2WP9ofAkLoQHQjzKMHQYrYPXpump",
-    "spaet": true,
-    "t": 1798760852.5259542
-   },
-   {
-    "dauer": 246.9690260887146,
-    "ersteller_verkauft": true,
-    "kaeufer": 12,
-    "mint": "FrC3UR7SBcQJaqgGwskN4iYXGvG2p8nKCscH7g69pump",
-    "name": "Swiss Inu",
-    "sol": 0.6533455700000005,
-    "spaet": false,
-    "symbol": "SI",
-    "t": 1798760857.5399225
-   },
    {
     "mint": "Ak1vWtusFxUCt2TsLLeLj5GnJtS2ErBzBMsJWwhrpump",
     "spaet": true,
@@ -1533,6 +1483,44 @@
     "spaet": false,
     "symbol": "$INUYEAR",
     "t": 1798764063.1568842
+   },
+   {
+    "dauer": 285.0934467315674,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "AM3z2KDR3BrzjiCy7MVGjpBiweYehK9ps8PG9muEpump",
+    "name": "DRIP CAT",
+    "sol": 0.35709755199999993,
+    "spaet": false,
+    "symbol": "$DRIP",
+    "t": 1798764283.5032005
+   },
+   {
+    "dauer": 47.48378586769104,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "A2L2SgxBpz6Qtaedvbfnx4VN5Nhe3Sd6GvUrYgLcpump",
+    "name": "Sockcoin",
+    "sol": 8.568099842,
+    "spaet": false,
+    "symbol": "SS",
+    "t": 1798764400.3315053
+   },
+   {
+    "dauer": 188.6799612045288,
+    "ersteller_verkauft": false,
+    "kaeufer": 561,
+    "mint": "C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump",
+    "name": "RIP Pirinolo",
+    "sol": 87.05191466899983,
+    "spaet": false,
+    "symbol": "Pirinolo",
+    "t": 1798764404.8960743
+   },
+   {
+    "mint": "DAbAthPJKBFxEDvfbYrTELRhmhPP5x7Qu75nhifFpump",
+    "spaet": true,
+    "t": 1798764438.488207
    }
   ],
   "uebersicht": 1798762641.2173069
