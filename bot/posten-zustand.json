@@ -1301,35 +1301,16 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10995,
+ "laeufe": 10996,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798820045.5765889,
-   1798820345.0796697
+   1798820345.0796697,
+   1798821895.88868,
+   1798821895.88868
   ],
   "stunde": [
-   {
-    "mint": "rn1CdGkrJj2PGoCvpBC8veaT8DLT5sQZr6TTUh4pump",
-    "spaet": true,
-    "t": 1798818059.1713088
-   },
-   {
-    "dauer": 69.65151882171631,
-    "ersteller_verkauft": false,
-    "kaeufer": 24,
-    "mint": "FiVEDV4k3pFSXXtTDeKUrvimi1x8YvXQjbTnvWcNvr8p",
-    "name": "The 5 Hour Experiment",
-    "sol": 84.95412144399994,
-    "spaet": false,
-    "symbol": "FIVE",
-    "t": 1798818144.078231
-   },
-   {
-    "mint": "Eyg1MrTywYi7otEr44foNKu4D5KDtJr6LTzbbfYKTd5N",
-    "spaet": true,
-    "t": 1798818254.8422256
-   },
    {
     "mint": "GXU1E7JvyvrYxCEaAVu3kf6YmqH9uxZ1rCVLNzXapump",
     "spaet": true,
@@ -1564,6 +1545,39 @@
     "mint": "B39U6aXmHChxjqdbBg3mDVhioUvNv18z7TcUb46Cpump",
     "spaet": true,
     "t": 1798821362.6073942
+   },
+   {
+    "dauer": 239.8131959438324,
+    "ersteller_verkauft": true,
+    "kaeufer": 360,
+    "mint": "6d6pCva2WXFW7ap52dVqERfX5PhfmB5jWZSruzAGpump",
+    "name": "Lovey and Dovey",
+    "sol": 81.64938767100008,
+    "spaet": false,
+    "symbol": "L&D",
+    "t": 1798821612.6462755
+   },
+   {
+    "dauer": 653.8283271789551,
+    "ersteller_verkauft": true,
+    "kaeufer": 12,
+    "mint": "9X1ZUAZYD1J5iwpeB5otiuN7Luoivco9iZb8SvAcpump",
+    "name": "DICE",
+    "sol": 0.40477502200000004,
+    "spaet": false,
+    "symbol": "DICE",
+    "t": 1798821644.7910693
+   },
+   {
+    "dauer": 362.87760066986084,
+    "ersteller_verkauft": true,
+    "kaeufer": 672,
+    "mint": "81PVZDz6GGA833oB7bznfx9AVu6Za9hkDmv2yBY5pump",
+    "name": "Cogecoin",
+    "sol": 82.91882961899994,
+    "spaet": false,
+    "symbol": "COGE",
+    "t": 1798821758.916589
    }
   ],
   "uebersicht": 1798820045.5765889
