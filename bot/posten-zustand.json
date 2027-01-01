@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10992,
+ "laeufe": 10993,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,39 +1310,6 @@
    1798820345.0796697
   ],
   "stunde": [
-   {
-    "dauer": 238.62456464767456,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "W3uGizXGVjyBph4DWcjkHfLWFtBrWt5e9BcZho5Eqbo",
-    "name": "New Year New Me",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NYNM",
-    "t": 1798817116.3299544
-   },
-   {
-    "dauer": 105.86168479919434,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "CqWTdsaVGrWy1AjXubSSDTqAG8az6cy16J7hTxPopump",
-    "name": "Golden Dragon",
-    "sol": 0.3007891530000003,
-    "spaet": false,
-    "symbol": "Dragon",
-    "t": 1798817207.6257806
-   },
-   {
-    "dauer": 121.12811398506165,
-    "ersteller_verkauft": false,
-    "kaeufer": 11,
-    "mint": "HSTuNtRi7YeXdPUKUB2NirCdkj3Aop8rMmdsSNLspump",
-    "name": "Sam",
-    "sol": 0.35413687399999993,
-    "spaet": false,
-    "symbol": "Sam",
-    "t": 1798817289.917706
-   },
    {
     "dauer": 142.42911028862,
     "ersteller_verkauft": false,
@@ -1636,6 +1603,11 @@
     "spaet": false,
     "symbol": "SPCX",
     "t": 1798820600.4639547
+   },
+   {
+    "mint": "5F1rwaxgg4L8gCsFUdD5AzfS6g1VymHdNKfq1byvpump",
+    "spaet": true,
+    "t": 1798820967.0568318
    }
   ],
   "uebersicht": 1798820045.5765889
