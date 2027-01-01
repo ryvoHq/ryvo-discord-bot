@@ -1299,27 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10860,
+ "laeufe": 10861,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798780668.2028651,
    1798781943.1664493,
    1798783142.9916825,
    1798783743.4776258
   ],
   "stunde": [
-   {
-    "dauer": 112.09962463378906,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "8fNUCmPn4bAcGyBjhn765mz3NeLXKDfNFcMZvWecpump",
-    "name": "KlitschGOAT",
-    "sol": 0.18679135200000008,
-    "spaet": false,
-    "symbol": "KGOAT$",
-    "t": 1798780564.1061463
-   },
    {
     "dauer": 73.16375470161438,
     "ersteller_verkauft": true,
@@ -1427,6 +1415,11 @@
     "spaet": false,
     "symbol": "HORSMEN",
     "t": 1798783971.643873
+   },
+   {
+    "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+    "spaet": true,
+    "t": 1798784108.744053
    }
   ],
   "uebersicht": 1798781943.1664493
