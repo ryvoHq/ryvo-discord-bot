@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10784,
+ "laeufe": 10785,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,11 +1307,6 @@
    1798761141.506255
   ],
   "stunde": [
-   {
-    "mint": "4FCY8eS1XmmMEVjd1pa1MTueZhVDjGfCqrA5UK7Bpump",
-    "spaet": true,
-    "t": 1798759660.5014346
-   },
    {
     "mint": "yC622SCGYJDY6LYBFR1gHBX8hBjsKDqMxJ1tsUUpump",
     "spaet": true,
@@ -1544,6 +1539,27 @@
     "mint": "4dXQF7zooTT94euqM63p39Wrr2CaQR7VyFT6Fs7Npump",
     "spaet": true,
     "t": 1798762832.4415421
+   },
+   {
+    "mint": "2U99jsKstoCF2A2FySYaciAMQKjLCAt87tY8X5GKpump",
+    "spaet": true,
+    "t": 1798763074.4772773
+   },
+   {
+    "mint": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
+    "spaet": true,
+    "t": 1798763100.5268424
+   },
+   {
+    "dauer": 181.0693793296814,
+    "ersteller_verkauft": true,
+    "kaeufer": 294,
+    "mint": "EzhSG2BQEspx7mbQ3WAXMxDRWtiGGMxmZvXNbEAhpump",
+    "name": "Solana prediction markets",
+    "sol": 78.98293031700001,
+    "spaet": false,
+    "symbol": "SOLYMARKET",
+    "t": 1798763224.334833
    }
   ],
   "uebersicht": 1798762641.2173069
