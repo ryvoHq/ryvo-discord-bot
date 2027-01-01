@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10830,
+ "laeufe": 10831,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798774864.4143722
   ],
   "stunde": [
-   {
-    "dauer": 121.92535424232483,
-    "ersteller_verkauft": false,
-    "kaeufer": 397,
-    "mint": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump",
-    "name": "XerisPad",
-    "sol": 85.00535984600019,
-    "spaet": false,
-    "symbol": "XRS",
-    "t": 1798772223.158146
-   },
    {
     "dauer": 402.64124488830566,
     "ersteller_verkauft": false,
@@ -1440,6 +1429,17 @@
     "mint": "BfgqyvFSVKr6ie85evyQC5KNoYqNHCuqvusA5CkDQM41",
     "spaet": true,
     "t": 1798775685.2379305
+   },
+   {
+    "dauer": 118.70442390441895,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "4Ls5s5YnCeqj11517wJn7dn7P6G79qsrUei8L6kkpump",
+    "name": "Degen CapitalLLC",
+    "sol": 0.09398054599999979,
+    "spaet": false,
+    "symbol": "$Degen",
+    "t": 1798776109.785168
    }
   ],
   "uebersicht": 1798774264.5771847
