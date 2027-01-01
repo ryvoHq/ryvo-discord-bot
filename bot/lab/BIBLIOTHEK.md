@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 01.01.2027 00:07 UTC · 23 abgeschlossen · 3 Gewinner · Summe -14.79R · 5 offen
+**Stand:** 01.01.2027 00:12 UTC · 24 abgeschlossen · 4 Gewinner · Summe -13.67R · 7 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -28,10 +28,13 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 19 | WIF | short | 2026-12-16T00:11 | 0.0988 | 0.1157 | 0.0648 | zu (stop) | 0.1158 | -1.01 | Stopped after 2 days; best point was +0.0R. |
 | 20 | S&P 500 | short | 2026-12-16T00:11 | 6,869.3 | 7,042.2 | 6,523.4 | zu (stop) | 7,043.2 | -1.05 | Stopped after 1 days; best point was +0.0R. |
 | 21 | NVDA | short | 2026-12-16T00:11 | 117.8 | 130.5 | 92.34 | zu (stop) | 132.0 | -1.13 | Stopped after 2 days; best point was +0.0R. |
-| 22 | EUR/USD | short | 2026-12-17T00:11 | 1.0680 | 1.0787 | 1.0467 | offen | – | – |  |
+| 22 | EUR/USD | short | 2026-12-17T00:11 | 1.0680 | 1.0787 | 1.0467 | zu (time) | 1.0550 | +1.12 | No follow-through in 15 days (best point +1.2R). |
 | 23 | PEPE | long | 2026-12-19T00:12 | 0.0040 | 0.0036 | 0.0048 | offen | – | – |  |
 | 24 | Nasdaq 100 | long | 2026-12-19T00:12 | 27,860 | 26,844 | 29,891 | offen | – | – |  |
 | 25 | HYPE | long | 2026-12-23T00:11 | 67.93 | 61.84 | 80.11 | offen | – | – |  |
 | 26 | S&P 500 | long | 2026-12-25T00:14 | 7,419.8 | 7,265.4 | 7,728.5 | zu (stop) | 7,262.8 | -1.07 | Stopped after 7 days; best point was +0.0R. |
 | 27 | Gold | short | 2026-12-30T00:13 | 3,543.6 | 3,620.5 | 3,389.8 | offen | – | – |  |
 | 28 | Silver | short | 2026-12-31T00:13 | 40.45 | 42.12 | 37.12 | zu (stop) | 42.17 | -1.05 | Breakout failed within a day (best point +0.1R). |
+| 29 | POPCAT | long | 2027-01-01T00:12 | 0.0259 | 0.0231 | 0.0316 | offen | – | – |  |
+| 30 | SHIB | short | 2027-01-01T00:12 | 0.0030 | 0.0032 | 0.0025 | offen | – | – |  |
+| 31 | EUR/USD | short | 2027-01-01T00:12 | 1.0550 | 1.0615 | 1.0419 | offen | – | – |  |

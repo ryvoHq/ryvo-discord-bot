@@ -1289,10 +1289,15 @@
  "indizes_tag": "2026-12-31",
  "krypto_tag": "2026-12-31",
  "lab_log_tag": "2026-12-31",
- "lab_scan": "2026-12-31",
- "lab_tageslog": [],
+ "lab_scan": "2027-01-01",
+ "lab_tageslog": [
+  "Short EUR/USD closed, win +1.12R",
+  "Long POPCAT 00:12 UTC, open at 0.0259",
+  "Short SHIB 00:12 UTC, open at 0.0030",
+  "Short EUR/USD 00:12 UTC, open at 1.0550"
+ ],
  "lab_woche": "2026-W52",
- "laeufe": 10780,
+ "laeufe": 10781,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1302,28 +1307,6 @@
    1798761141.506255
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5TW9vzwgW8tcFfuED4D5PrdopNmxrusRSF9JG1gkpump",
-    "name": "100M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798758542.0223186
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ENG2qeYeEkHhga36pufP4JYQr3bV2XjWTbasTC9apump",
-    "name": "100M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798758578.2910676
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1566,6 +1549,28 @@
     "spaet": false,
     "symbol": "STD",
     "t": 1798761822.5339546
+   },
+   {
+    "dauer": 653.6736364364624,
+    "ersteller_verkauft": false,
+    "kaeufer": 248,
+    "mint": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump",
+    "name": "The Final Coin",
+    "sol": 74.7202925369999,
+    "spaet": false,
+    "symbol": "FINAL",
+    "t": 1798762254.1801653
+   },
+   {
+    "dauer": 311.14406633377075,
+    "ersteller_verkauft": false,
+    "kaeufer": 54,
+    "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
+    "name": "Grok Manhattan Project",
+    "sol": 85.00535914500003,
+    "spaet": false,
+    "symbol": "GMP",
+    "t": 1798762287.2997663
    }
   ],
   "uebersicht": 1798758955.6076267

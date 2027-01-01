@@ -429,10 +429,15 @@
   "stop": 1.0786607142857143,
   "ziel": 1.0466785714285716,
   "grund": "Daily close 1.0677 below the prior 20-day low 1.0726 and below the 50-day average 1.0983.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 1.0748,
   "tief": 1.0542,
-  "nachricht": "1582913069489594479"
+  "nachricht": "1582913069489594479",
+  "ausgang": "time",
+  "ausstieg": 1.055,
+  "geschlossen": "2027-01-01T00:12:24.175456+00:00",
+  "r": 1.12,
+  "lehre": "No follow-through in 15 days (best point +1.2R)."
  },
  {
   "id": "2026-12-19-kPEPE",
@@ -533,5 +538,50 @@
   "geschlossen": "2026-12-31T04:47:36.630161+00:00",
   "r": -1.05,
   "lehre": "Breakout failed within a day (best point +0.1R)."
+ },
+ {
+  "id": "2027-01-01-POPCAT",
+  "coin": "POPCAT",
+  "name": "POPCAT",
+  "seite": "long",
+  "eroeffnet": "2027-01-01T00:12:26.465519+00:00",
+  "einstieg": 0.0259,
+  "stop": 0.023065214285714286,
+  "ziel": 0.031569571428571426,
+  "grund": "Daily close 0.0260 above the prior 20-day high 0.0259 and above the 50-day average 0.0254.",
+  "status": "offen",
+  "hoch": 0.0259,
+  "tief": 0.0259,
+  "nachricht": "1588349147784675490"
+ },
+ {
+  "id": "2027-01-01-kSHIB",
+  "coin": "kSHIB",
+  "name": "SHIB",
+  "seite": "short",
+  "eroeffnet": "2027-01-01T00:12:28.236480+00:00",
+  "einstieg": 0.002966,
+  "stop": 0.0031747142857142855,
+  "ziel": 0.0025485714285714287,
+  "grund": "Daily close 0.0030 below the prior 20-day low 0.0030 and below the 50-day average 0.0034.",
+  "status": "offen",
+  "hoch": 0.002966,
+  "tief": 0.002966,
+  "nachricht": "1588349155385024655"
+ },
+ {
+  "id": "2027-01-01-xyz:EUR",
+  "coin": "xyz:EUR",
+  "name": "EUR/USD",
+  "seite": "short",
+  "eroeffnet": "2027-01-01T00:12:29.665537+00:00",
+  "einstieg": 1.055,
+  "stop": 1.0615357142857142,
+  "ziel": 1.0419285714285713,
+  "grund": "Daily close 1.0546 below the prior 20-day low 1.0599 and below the 50-day average 1.0833.",
+  "status": "offen",
+  "hoch": 1.055,
+  "tief": 1.055,
+  "nachricht": "1588349161328091258"
  }
 ]
