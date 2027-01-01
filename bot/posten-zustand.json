@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-01",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11087,
+ "laeufe": 11088,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,11 +1308,6 @@
    1798846960.5416267
   ],
   "stunde": [
-   {
-    "mint": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
-    "spaet": true,
-    "t": 1798843977.5450602
-   },
    {
     "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump",
     "spaet": true,
@@ -1462,6 +1457,28 @@
     "spaet": false,
     "symbol": "WIF",
     "t": 1798847405.8076952
+   },
+   {
+    "dauer": 52.1022253036499,
+    "ersteller_verkauft": true,
+    "kaeufer": 10,
+    "mint": "7Ti51SvXDqcDPwyMEEcjehMe73UVd6WWXErzaMvupump",
+    "name": "Soljack",
+    "sol": 0.13095476499999995,
+    "spaet": false,
+    "symbol": "$SLJK",
+    "t": 1798847567.9146876
+   },
+   {
+    "dauer": 1443.9663195610046,
+    "ersteller_verkauft": false,
+    "kaeufer": 486,
+    "mint": "ELYmzgGTpgvVexnvZD5AEJ7GxL5qZVcrXw5cWMbBNgDC",
+    "name": "wallahi im finished",
+    "sol": 78.96682228999956,
+    "spaet": false,
+    "symbol": "WIF",
+    "t": 1798847780.6775646
    }
   ],
   "uebersicht": 1798847261.1434975
