@@ -1297,7 +1297,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10796,
+ "laeufe": 10797,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1305,11 +1305,6 @@
    1798765695.2230892
   ],
   "stunde": [
-   {
-    "mint": "4dXQF7zooTT94euqM63p39Wrr2CaQR7VyFT6Fs7Npump",
-    "spaet": true,
-    "t": 1798762832.4415421
-   },
    {
     "mint": "2U99jsKstoCF2A2FySYaciAMQKjLCAt87tY8X5GKpump",
     "spaet": true,
@@ -1574,6 +1569,53 @@
     "spaet": false,
     "symbol": "Capsul39",
     "t": 1798766339.35165
+   },
+   {
+    "mint": "DgrreEp6zqvmpQTPC4awiFdSHoLP8uLGRnJ81pQbykHQ",
+    "spaet": true,
+    "t": 1798766435.3364613
+   },
+   {
+    "mint": "HE7s4NfE3TV2Gj2gEeSrEiz7DURugpq2GG2AT4P1NxiN",
+    "spaet": true,
+    "t": 1798766459.848816
+   },
+   {
+    "mint": "6K9vWRRSM3SJCQh9asrSJdbCTP15rdtPSuRTeUKgy5pr",
+    "spaet": true,
+    "t": 1798766482.3753219
+   },
+   {
+    "mint": "3H4CrKKjQ84zYN5py4Ew7Ty1J2g2ZZ4yM1c4iJRG6D1B",
+    "spaet": true,
+    "t": 1798766542.2764552
+   },
+   {
+    "mint": "Ej3vmwy9CtXAyQNJ1zjQSMuX8ZahUmgTFqXyuVSptCyV",
+    "spaet": true,
+    "t": 1798766578.9264858
+   },
+   {
+    "dauer": 118.94153118133545,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "4isUK8dRVmwKRGh2bkdFXPaJtF8h7XTRZFDpP6jVpump",
+    "name": "COGE",
+    "sol": 17.143357323000004,
+    "spaet": false,
+    "symbol": "COGE",
+    "t": 1798766609.1303556
+   },
+   {
+    "dauer": 85.01544189453125,
+    "ersteller_verkauft": true,
+    "kaeufer": 473,
+    "mint": "3UShGMuiTotcEB39pK7fFoFmG6tDGUrk1DhG9UXC7i8C",
+    "name": "Ludlow Institute",
+    "sol": 86.34522658900019,
+    "spaet": false,
+    "symbol": "LUDLOW",
+    "t": 1798766610.8882046
    }
   ],
   "uebersicht": 1798762641.2173069
