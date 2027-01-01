@@ -1303,31 +1303,14 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11048,
+ "laeufe": 11049,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798833206.0444462,
    1798835060.7156425,
    1798835660.5508769
   ],
   "stunde": [
-   {
-    "dauer": 321.57222604751587,
-    "ersteller_verkauft": true,
-    "kaeufer": 521,
-    "mint": "Fr6tZWDh5obLxakyCzrZqtEKX6zAtcgUGhygKsjpump",
-    "name": "FREE DUCK",
-    "sol": 79.95280038799993,
-    "spaet": false,
-    "symbol": "DUCK",
-    "t": 1798833190.0571325
-   },
-   {
-    "mint": "3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump",
-    "spaet": true,
-    "t": 1798833310.5334525
-   },
    {
     "mint": "GBcXL8wVv2rpXQC7jtpco3wESHSpXVqZHxXUbrKapump",
     "spaet": true,
@@ -1490,6 +1473,22 @@
     "mint": "GNSHqzxRzyQ3a5sxceQSdeMhwU2hHfa4x3daG8zBpump",
     "spaet": true,
     "t": 1798836563.1471887
+   },
+   {
+    "mint": "CbYMGPjuU8v6T2PioioXT7JRQNsU26H4DBjCT12Fpump",
+    "spaet": true,
+    "t": 1798836634.1518257
+   },
+   {
+    "dauer": 0.0001342296600341797,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "BoXy6RYTMj7zhStCMFDECJqpV3oqbH3wzACCo7Uzpump",
+    "name": "Self Improving Idiot",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "SII",
+    "t": 1798836792.7311368
    }
   ],
   "uebersicht": 1798835660.5508769
@@ -1512,7 +1511,7 @@
   "kBONK": 1796424691.6215265,
   "kPEPE": 1797641593.0449376,
   "kSHIB": 1796424691.6215265,
-  "xyz:CL": 1798680897.752679,
+  "xyz:CL": 1798836917.6666613,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1798641416.1395743,
   "xyz:SILVER": 1798727617.93223,
