@@ -1300,28 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10935,
+ "laeufe": 10936,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798804200.0925453
   ],
   "stunde": [
-   {
-    "mint": "34oyMMVWeBrBa8enMAuKjA1x8a93FQnyhPFJewULpump",
-    "spaet": true,
-    "t": 1798801500.8680685
-   },
-   {
-    "mint": "DftkQ59XKTVAfPfaKNnCzisWntq5wTpmyvyFDUy2Xypy",
-    "spaet": true,
-    "t": 1798801580.431514
-   },
-   {
-    "mint": "6Mfz6rqctrNbtFESymbyEjDkGp921u9zpdxDWqBFpump",
-    "spaet": true,
-    "t": 1798801658.9260721
-   },
    {
     "mint": "2C6jCZrnBkH5eW5Y49UAh8XEGQCevGPNFdVM72UWpump",
     "spaet": true,
@@ -1506,6 +1491,17 @@
     "mint": "Ao1kgWjSWLBEPwiXjvkvAnHtY3pHqAP8H4gjKAa6pump",
     "spaet": true,
     "t": 1798804834.0575936
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "148P8bto3UABtciJTq5hNvrhVvGGcKqKm8g2t1Wbpump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798805210.1471376
    }
   ],
   "uebersicht": 1798804499.7045481
