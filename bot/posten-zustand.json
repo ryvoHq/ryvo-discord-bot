@@ -1299,37 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10871,
+ "laeufe": 10872,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798783743.4776258,
    1798784684.8829718,
    1798785584.6172044
   ],
   "stunde": [
-   {
-    "dauer": 687.8283154964447,
-    "ersteller_verkauft": false,
-    "kaeufer": 475,
-    "mint": "7Mu5CMEnTSqezhUuYqJzyfXxiLvrVjsZLMoaTR1VdhbS",
-    "name": "New Year New Me",
-    "sol": 87.7759799979998,
-    "spaet": false,
-    "symbol": "NYNM",
-    "t": 1798783550.9782689
-   },
-   {
-    "dauer": 381.7411847114563,
-    "ersteller_verkauft": false,
-    "kaeufer": 553,
-    "mint": "EVKWrSB2YN3ZQCHv7JdCsd2bqPsgeLhHoR8BMTyGpump",
-    "name": "justgoafk.xyz",
-    "sol": 83.71170040799984,
-    "spaet": false,
-    "symbol": "AFK",
-    "t": 1798783743.5093572
-   },
    {
     "dauer": 223.61433029174805,
     "ersteller_verkauft": true,
@@ -1448,6 +1425,11 @@
     "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
     "spaet": true,
     "t": 1798786744.8185549
+   },
+   {
+    "mint": "VtYNidCNxn2uRDUVCr53D6GWL5kAZdgm63YVLZd4p1U",
+    "spaet": true,
+    "t": 1798787406.1528893
    }
   ],
   "uebersicht": 1798785584.6172044
