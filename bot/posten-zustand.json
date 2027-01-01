@@ -1304,20 +1304,16 @@
   "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11065,
+ "laeufe": 11066,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798839015.0528467,
    1798840283.2570572,
-   1798841482.7009776
+   1798841482.7009776,
+   1798841782.582843
   ],
   "stunde": [
-   {
-    "mint": "6vvCfjRJUiSeLQXVVGtYRkrbmU8Fe57bbpxoBRaapump",
-    "spaet": true,
-    "t": 1798838064.0506084
-   },
    {
     "dauer": 64.64933013916016,
     "ersteller_verkauft": true,
@@ -1619,6 +1615,33 @@
     "spaet": false,
     "symbol": "$AURA",
     "t": 1798841370.95282
+   },
+   {
+    "dauer": 415.5805666446686,
+    "ersteller_verkauft": true,
+    "kaeufer": 396,
+    "mint": "7d9m7BchY8JE2QxgbE7JRtizwy3YPnNvE5fHuapMpump",
+    "name": "smoke-free UK",
+    "sol": 26.221263915000016,
+    "spaet": false,
+    "symbol": "SMOKEFREE",
+    "t": 1798841540.5292883
+   },
+   {
+    "mint": "81CWpPJ7uqX5EX5Eyoj1Za5piJRyafntSBjngp36pump",
+    "spaet": true,
+    "t": 1798841566.4254162
+   },
+   {
+    "dauer": 5.125999450683594e-05,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "6W9VjW84VfS9zmBNwvUUdi27gp4FgbeN9uUBRYJUpump",
+    "name": "Replicating Super Doge",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "RSD",
+    "t": 1798841583.9283679
    }
   ],
   "uebersicht": 1798839314.986348
