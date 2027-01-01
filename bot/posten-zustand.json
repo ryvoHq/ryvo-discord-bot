@@ -1300,29 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10928,
+ "laeufe": 10929,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798800232.555214
   ],
   "stunde": [
-   {
-    "mint": "9e74BdoSpTgaTi4DdBD5sRo6QaPRWww3EfKuhEvcpump",
-    "spaet": true,
-    "t": 1798799506.186576
-   },
-   {
-    "dauer": 35.103557109832764,
-    "ersteller_verkauft": false,
-    "kaeufer": 43,
-    "mint": "49G6xQrGqF4tKfH6FNAkJqbUAPJdPfwfQxS4bHPWpump",
-    "name": "Godzilla",
-    "sol": 85.00535912699993,
-    "spaet": false,
-    "symbol": "Godzilla",
-    "t": 1798799695.848494
-   },
    {
     "dauer": 358.3733797073364,
     "ersteller_verkauft": true,
@@ -1497,6 +1481,17 @@
     "spaet": false,
     "symbol": "FARTYBIRD",
     "t": 1798802771.3088586
+   },
+   {
+    "dauer": 62.81170296669006,
+    "ersteller_verkauft": true,
+    "kaeufer": 261,
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "name": "Opiumbird",
+    "sol": 78.46951727000004,
+    "spaet": false,
+    "symbol": "Opium",
+    "t": 1798803168.209647
    }
   ],
   "uebersicht": 1798800833.053906
