@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10897,
+ "laeufe": 10898,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,11 +1307,6 @@
    1798792889.3572726
   ],
   "stunde": [
-   {
-    "mint": "7qN4CXDnJFWvyo92YjDdMcBBwdbSRn77P4ThrZ4ypump",
-    "spaet": true,
-    "t": 1798791108.3321636
-   },
    {
     "dauer": 891.3151574134827,
     "ersteller_verkauft": false,
@@ -1541,6 +1536,28 @@
     "mint": "5guZggqHSGkWt9hFfDHhTvmvbsdp3urjBGH8MMtUe4Qx",
     "spaet": true,
     "t": 1798793868.1254349
+   },
+   {
+    "dauer": 239.75259566307068,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "Bddqa27bKpQf9iGD2b1q1UYZtJb7Rtt3Cv8ancRJpump",
+    "name": "Worthless Coin",
+    "sol": 0.26574058400000006,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798794510.2375174
+   },
+   {
+    "dauer": 26.597983360290527,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "HuEov4PtKLhtYPHkUkYFsEq3KKmw4hhdrgiTHctGpump",
+    "name": "MAYHAM",
+    "sol": 0.3959878460000001,
+    "spaet": false,
+    "symbol": "HAM",
+    "t": 1798794718.824756
    }
   ],
   "uebersicht": 1798792889.3572726
