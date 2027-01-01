@@ -1299,12 +1299,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10873,
+ "laeufe": 10874,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798784684.8829718,
-   1798785584.6172044
+   1798785584.6172044,
+   1798788047.0931244
   ],
   "stunde": [
    {
@@ -1414,6 +1415,33 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798787595.985957
+   },
+   {
+    "mint": "CnJ2gtw4v4hPFXN82oTKFGpXtazJUF8cakY2TrGqpump",
+    "spaet": true,
+    "t": 1798787814.0098398
+   },
+   {
+    "dauer": 324.48816871643066,
+    "ersteller_verkauft": true,
+    "kaeufer": 34,
+    "mint": "4Zgdg9qc1Q9CKeL9etCBaz3kz68FWNKrSwA98WqDpump",
+    "name": "Dog Think",
+    "sol": 0.19998204299995703,
+    "spaet": false,
+    "symbol": "Dog Think",
+    "t": 1798787865.5357406
+   },
+   {
+    "dauer": 479.25447392463684,
+    "ersteller_verkauft": true,
+    "kaeufer": 678,
+    "mint": "DfAr3G6HV6mLN8CwShqrtYXtVuwGQ83TVDhyHQnUpump",
+    "name": "apewifplague",
+    "sol": 84.17804821499998,
+    "spaet": false,
+    "symbol": "plague",
+    "t": 1798787890.4877958
    }
   ],
   "uebersicht": 1798785584.6172044
