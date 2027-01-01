@@ -1299,13 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10831,
+ "laeufe": 10832,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798773664.005381,
    1798774264.5771847,
-   1798774864.4143722
+   1798774864.4143722,
+   1798776423.1735578
   ],
   "stunde": [
    {
@@ -1440,6 +1441,22 @@
     "spaet": false,
     "symbol": "$Degen",
     "t": 1798776109.785168
+   },
+   {
+    "mint": "4J2zvJAgLyXGzsE53cFcPpzi5tXEHvUKhRM2j8GPpump",
+    "spaet": true,
+    "t": 1798776207.1324024
+   },
+   {
+    "dauer": 684.5758857727051,
+    "ersteller_verkauft": false,
+    "kaeufer": 771,
+    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+    "name": "Agent-4",
+    "sol": 89.06167223499949,
+    "spaet": false,
+    "symbol": "AGENT4",
+    "t": 1798776271.9686594
    }
   ],
   "uebersicht": 1798774264.5771847
