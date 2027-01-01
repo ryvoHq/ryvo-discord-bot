@@ -1301,10 +1301,12 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11012,
+ "laeufe": 11013,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798827054.744745
+  ],
   "stunde": [
    {
     "dauer": 149.5344614982605,
@@ -1538,6 +1540,39 @@
     "spaet": false,
     "symbol": "LARGEMEME",
     "t": 1798826753.5691457
+   },
+   {
+    "dauer": 163.4711253643036,
+    "ersteller_verkauft": false,
+    "kaeufer": 42,
+    "mint": "J7qAaHruypLdFUJzViWqvNL8NdRr8SBhsNRCFWyNpump",
+    "name": "LARGE MODEL",
+    "sol": 85.965354544,
+    "spaet": false,
+    "symbol": "LM",
+    "t": 1798826872.580142
+   },
+   {
+    "dauer": 343.27733278274536,
+    "ersteller_verkauft": false,
+    "kaeufer": 258,
+    "mint": "GqfKcCqbKLZ9mMw5iqLMXT8UkjNQp4oSHixAZv5kpump",
+    "name": "PivotCoin",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PIVOT",
+    "t": 1798826967.643426
+   },
+   {
+    "dauer": 1866.0573451519012,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "8p7TeJbG9uJATJRaUcTWDMKEtJwzQhNwaEsNifbBpump",
+    "name": "song coin",
+    "sol": 5.032051556000002,
+    "spaet": false,
+    "symbol": "song",
+    "t": 1798827052.7170255
    }
   ],
   "uebersicht": 1798823696.0299246
