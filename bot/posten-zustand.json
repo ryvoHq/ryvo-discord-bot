@@ -1299,41 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10898,
+ "laeufe": 10899,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798791689.8079548,
-   1798792889.3572726
+   1798792889.3572726,
+   1798795044.0394409
   ],
   "stunde": [
-   {
-    "dauer": 891.3151574134827,
-    "ersteller_verkauft": false,
-    "kaeufer": 451,
-    "mint": "5y1bsMyYqbAHYyGi12Ud1iH35ncjRnMVBtWeEPYxHZAu",
-    "name": "ACCELERATION",
-    "sol": 84.71654998299985,
-    "spaet": false,
-    "symbol": "ACC",
-    "t": 1798791217.2153103
-   },
-   {
-    "mint": "7Xu9VQHNauyR1GdCYvJrbKsqCP6Wg52z38ohtK55pump",
-    "spaet": true,
-    "t": 1798791264.1710439
-   },
-   {
-    "dauer": 25.498542308807373,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "R1BMDMowMjvQyKPUYRZehrjX9JJNKvPjVYTPhg5pump",
-    "name": "self-replicating-snowball",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "SELF-REPLICAT",
-    "t": 1798791359.71529
-   },
    {
     "dauer": 345.26074719429016,
     "ersteller_verkauft": false,
@@ -1558,6 +1532,17 @@
     "spaet": false,
     "symbol": "HAM",
     "t": 1798794718.824756
+   },
+   {
+    "dauer": 1419.7204220294952,
+    "ersteller_verkauft": true,
+    "kaeufer": 396,
+    "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT",
+    "name": "NFTPad",
+    "sol": 78.42720425399985,
+    "spaet": false,
+    "symbol": "NFT",
+    "t": 1798794902.3595266
    }
   ],
   "uebersicht": 1798792889.3572726
