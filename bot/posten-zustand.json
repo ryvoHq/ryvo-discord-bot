@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10973,
+ "laeufe": 10974,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,17 +1311,6 @@
    1798814540.902827
   ],
   "stunde": [
-   {
-    "dauer": 106.0186870098114,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "b3C7aAXoApp1ag8SEooCdvPZSsTyFvATYPy6g8ipump",
-    "name": "PURADA",
-    "sol": 63.784854284,
-    "spaet": false,
-    "symbol": "PURADA",
-    "t": 1798812021.4436677
-   },
    {
     "mint": "Baunzy5DsYznw8zjZCTHMdAKTKnt2QA4NzR3pGGGpump",
     "spaet": true,
@@ -1499,6 +1488,28 @@
     "spaet": false,
     "symbol": "MemeST",
     "t": 1798815396.886028
+   },
+   {
+    "dauer": 308.0932049751282,
+    "ersteller_verkauft": true,
+    "kaeufer": 74,
+    "mint": "9hua9i4X5k4p9E8M5sc4aCQXvNW3dU8Six4HxNvXdLCs",
+    "name": "AI News Network",
+    "sol": 85.20516771399994,
+    "spaet": false,
+    "symbol": "AINN",
+    "t": 1798815531.7214344
+   },
+   {
+    "dauer": 0.019923925399780273,
+    "ersteller_verkauft": false,
+    "kaeufer": 7,
+    "mint": "4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow",
+    "name": "New Year New Me",
+    "sol": 85.00535906500001,
+    "spaet": false,
+    "symbol": "NYNM",
+    "t": 1798815618.1474297
    }
   ],
   "uebersicht": 1798812741.1017933
@@ -1554,8 +1565,8 @@
    "zeit": 1798736446.1571612
   },
   "smt:BTC:ETH": {
-   "t": 1798668000000,
-   "zeit": 1798671701.5463376
+   "t": 1798812000000,
+   "zeit": 1798815799.5128868
   },
   "smt:xyz:SP500:xyz:XYZ100": {
    "t": 1798704000000,
