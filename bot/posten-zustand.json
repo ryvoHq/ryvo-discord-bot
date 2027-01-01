@@ -1299,13 +1299,14 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10890,
+ "laeufe": 10891,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798789546.9847202,
    1798789546.9847202,
-   1798791689.8079548
+   1798791689.8079548,
+   1798792889.3572726
   ],
   "stunde": [
    {
@@ -1526,9 +1527,42 @@
     "mint": "9RarzTh6VAWqQiHAiYkLhhABXSkfxBusvB8cJ26SDPs1",
     "spaet": true,
     "t": 1798792245.7304797
+   },
+   {
+    "dauer": 1312.6862049102783,
+    "ersteller_verkauft": true,
+    "kaeufer": 770,
+    "mint": "7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump",
+    "name": "The 2027 Flywheel",
+    "sol": 82.4378331979994,
+    "spaet": false,
+    "symbol": "Flywheel",
+    "t": 1798792596.461189
+   },
+   {
+    "dauer": 645.2216563224792,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "HU34bQF9U63nDzVkmxAKwaBuArHnsUamhSSB3riTpump",
+    "name": "Worthless Coin",
+    "sol": 0.6020981770000023,
+    "spaet": false,
+    "symbol": "WORTHLESS",
+    "t": 1798792608.3676362
+   },
+   {
+    "dauer": 1076.8966794013977,
+    "ersteller_verkauft": false,
+    "kaeufer": 545,
+    "mint": "H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump",
+    "name": "齐夏",
+    "sol": 87.46423604199933,
+    "spaet": false,
+    "symbol": "齐夏",
+    "t": 1798792805.6112876
    }
   ],
-  "uebersicht": 1798789247.0651696
+  "uebersicht": 1798792889.3572726
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
