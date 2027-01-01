@@ -1300,25 +1300,11 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10916,
+ "laeufe": 10917,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798796244.0206673,
-   1798796244.0206673
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 228.22484064102173,
-    "ersteller_verkauft": false,
-    "kaeufer": 269,
-    "mint": "39grNk6NYnCH9uPDxyWBNtB7UW1gEzcuukJ99kK9pump",
-    "name": "Replicating-Network-Of-Agents",
-    "sol": 86.34435249400006,
-    "spaet": false,
-    "symbol": "R.N.A.",
-    "t": 1798796161.0241973
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1404,6 +1390,33 @@
     "mint": "9e74BdoSpTgaTi4DdBD5sRo6QaPRWww3EfKuhEvcpump",
     "spaet": true,
     "t": 1798799506.186576
+   },
+   {
+    "dauer": 35.103557109832764,
+    "ersteller_verkauft": false,
+    "kaeufer": 43,
+    "mint": "49G6xQrGqF4tKfH6FNAkJqbUAPJdPfwfQxS4bHPWpump",
+    "name": "Godzilla",
+    "sol": 85.00535912699993,
+    "spaet": false,
+    "symbol": "Godzilla",
+    "t": 1798799695.848494
+   },
+   {
+    "dauer": 358.3733797073364,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "4mqqyTVHVVrpbyxnQvXaMATXnqLYMp9xQPTg1rR69ake",
+    "name": "HUXUNK",
+    "sol": -0.06693716699999971,
+    "spaet": false,
+    "symbol": "HUXUNK",
+    "t": 1798799746.2046452
+   },
+   {
+    "mint": "8seWzotysCcevv8stoQUVrPVjH6XXdzQ5puFJy7a5rs3",
+    "spaet": true,
+    "t": 1798799816.2249544
    }
   ],
   "uebersicht": 1798797194.1333244
