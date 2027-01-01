@@ -1304,7 +1304,7 @@
   "Long PEPE closed, loss -1.02R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11058,
+ "laeufe": 11059,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,17 +1312,6 @@
    1798839015.0528467
   ],
   "stunde": [
-   {
-    "dauer": 0.00011730194091796875,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "CVUkpv5MBQgopPutZGcujM9TbjV17Ae5teU2x4Aypump",
-    "name": "Large Pepe",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "LP",
-    "t": 1798835807.9259224
-   },
    {
     "mint": "H7zTx64s265Z2LhPJ6xyTT6hDxa2X8FEQNoGMeAtpump",
     "spaet": true,
@@ -1574,15 +1563,47 @@
     "spaet": false,
     "symbol": "ALIEN",
     "t": 1798839311.77494
+   },
+   {
+    "mint": "GTLrEA155mbAnhgHhs6pd1YEZuubn7yKG2rec5Rapump",
+    "spaet": true,
+    "t": 1798839529.6151521
+   },
+   {
+    "dauer": 32.139724016189575,
+    "ersteller_verkauft": false,
+    "kaeufer": 290,
+    "mint": "2V4HFhsR29XhAKT4xfPutv7VwKLn6ZZemJ4ShN9Gpump",
+    "name": "ECCoin",
+    "sol": 84.87460682300001,
+    "spaet": false,
+    "symbol": "ECC",
+    "t": 1798839546.5097628
+   },
+   {
+    "mint": "6gLLK9bzdsvQWTCkJUYBRDRdzDGjFBjbGuxhrszNvBmq",
+    "spaet": true,
+    "t": 1798839565.6188493
+   },
+   {
+    "dauer": 0.0017580986022949219,
+    "ersteller_verkauft": false,
+    "kaeufer": 2,
+    "mint": "6cv78dDwqFLwzzfPCmbj3jHqKyg9CXBSxrgA8DYKpump",
+    "name": "Large Pepe",
+    "sol": 85.00535905699999,
+    "spaet": false,
+    "symbol": "LP",
+    "t": 1798839571.981644
    }
   ],
   "uebersicht": 1798839314.986348
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
-  "BTC": 1797972127.6159823,
+  "BTC": 1798839683.7113366,
   "DOGE": 1796424691.6215265,
-  "ETH": 1798678730.3996067,
+  "ETH": 1798839683.7113366,
   "FARTCOIN": 1798811200.1188755,
   "HYPE": 1798566285.730443,
   "MOODENG": 1796424691.6215265,
