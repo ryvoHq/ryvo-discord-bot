@@ -1299,27 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10868,
+ "laeufe": 10869,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798783142.9916825,
    1798783743.4776258,
    1798784684.8829718,
    1798785584.6172044
   ],
   "stunde": [
-   {
-    "dauer": 397.37081265449524,
-    "ersteller_verkauft": false,
-    "kaeufer": 669,
-    "mint": "CzSwvBJSu3CPZj76rBXgx7eUwcFu4BUe2eADuZhpump",
-    "name": "Goatcoin",
-    "sol": 39.94962086199919,
-    "spaet": false,
-    "symbol": "GOAT",
-    "t": 1798782999.7693167
-   },
    {
     "mint": "4UbZBevqqnXUNm2ECEgrzkVck6aqYqPpLsWVxJkzpump",
     "spaet": true,
@@ -1438,6 +1426,33 @@
     "mint": "8G427xYnt8gsVQMVB5bgGAHoeZ8REC9TCEcaavzfpump",
     "spaet": true,
     "t": 1798786339.0883148
+   },
+   {
+    "dauer": 858.8515927791595,
+    "ersteller_verkauft": false,
+    "kaeufer": 242,
+    "mint": "6WMwcPwMJ57pfBLDxAyDHc9euNn16ySQp1Jn19Yqpump",
+    "name": "Mano",
+    "sol": 84.740818362,
+    "spaet": false,
+    "symbol": "MANO",
+    "t": 1798786603.4533782
+   },
+   {
+    "dauer": 55.76433277130127,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "7eqgwkmBt1tNTp4pwX3NbCnbqgJwDBSKGVkBXBTQpump",
+    "name": "34percent",
+    "sol": 0.6513613309999999,
+    "spaet": false,
+    "symbol": "34%",
+    "t": 1798786732.0438921
+   },
+   {
+    "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
+    "spaet": true,
+    "t": 1798786744.8185549
    }
   ],
   "uebersicht": 1798785584.6172044
