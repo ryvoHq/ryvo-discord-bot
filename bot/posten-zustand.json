@@ -1299,12 +1299,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10875,
+ "laeufe": 10876,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798785584.6172044,
-   1798788047.0931244
+   1798788047.0931244,
+   1798788647.6089876
   ],
   "stunde": [
    {
@@ -1441,6 +1442,61 @@
     "spaet": false,
     "symbol": "DERP",
     "t": 1798788051.904132
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "y6Q8v9V3QawYtsxihwBEHgkjX7EMxVE417sio5Qpump",
+    "name": "Quantus",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "QTC",
+    "t": 1798788384.9036026
+   },
+   {
+    "dauer": 61.981178760528564,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "AVxhMzyFBLLoitn6srz7rGnPoS7EYTLrL3GckdMxkFYm",
+    "name": "Agent World",
+    "sol": 0.146967423,
+    "spaet": false,
+    "symbol": "AGENTWOR",
+    "t": 1798788419.7588303
+   },
+   {
+    "dauer": 307.5960030555725,
+    "ersteller_verkauft": false,
+    "kaeufer": 552,
+    "mint": "GE1wCtpPXT2MfKfU6w5padjHUSw59Was1757NGGaf5RC",
+    "name": "abiogenesis",
+    "sol": 87.27688787599988,
+    "spaet": false,
+    "symbol": "ABIO",
+    "t": 1798788442.3048828
+   },
+   {
+    "dauer": 43.92322492599487,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "AJDoagMDSB2XdFed1aEDM2koVFYJA6Cao7pF4WZWpump",
+    "name": "HORMUZ",
+    "sol": 0.2659389170000002,
+    "spaet": false,
+    "symbol": "HORMUZ",
+    "t": 1798788465.1972632
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "312Lt4DRPyEtwJZCuKqWTBrcFeCHQvRXMnZ6natZpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798788625.486982
    }
   ],
   "uebersicht": 1798785584.6172044
