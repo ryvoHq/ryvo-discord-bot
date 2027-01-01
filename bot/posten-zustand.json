@@ -1294,18 +1294,11 @@
  ],
  "indizes_tag": "2027-01-01",
  "krypto_tag": "2027-01-01",
- "lab_log_tag": "2026-12-31",
+ "lab_log_tag": "2027-01-01",
  "lab_scan": "2027-01-01",
- "lab_tageslog": [
-  "Short EUR/USD closed, win +1.12R",
-  "Long POPCAT 00:12 UTC, open at 0.0259",
-  "Short SHIB 00:12 UTC, open at 0.0030",
-  "Short EUR/USD 00:12 UTC, open at 1.0550",
-  "Long POPCAT closed, win +2.01R",
-  "Long PEPE closed, loss -1.02R"
- ],
+ "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11086,
+ "laeufe": 11087,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1315,11 +1308,6 @@
    1798846960.5416267
   ],
   "stunde": [
-   {
-    "mint": "5wy2mdShWaMXBAir1t9puH4VhxJ9KLT6tf7u51jVR8kr",
-    "spaet": true,
-    "t": 1798843775.9892747
-   },
    {
     "mint": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
     "spaet": true,
@@ -1458,6 +1446,22 @@
     "spaet": false,
     "symbol": "GROKBOT5",
     "t": 1798847230.2481701
+   },
+   {
+    "mint": "6HFKN2Q75CNPkfTTjVEMYQRTEqDXbEGHywJ8hq1Ppump",
+    "spaet": true,
+    "t": 1798847404.2231116
+   },
+   {
+    "dauer": 224.7980613708496,
+    "ersteller_verkauft": true,
+    "kaeufer": 168,
+    "mint": "7YsDXgFz7mMtiTfz385VPpErvWTjfE43thGdz4tzpump",
+    "name": "1m Views In 30min",
+    "sol": 75.44906601099994,
+    "spaet": false,
+    "symbol": "WIF",
+    "t": 1798847405.8076952
    }
   ],
   "uebersicht": 1798847261.1434975
