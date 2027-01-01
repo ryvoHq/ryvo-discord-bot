@@ -1300,55 +1300,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10943,
+ "laeufe": 10944,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798804200.0925453,
-   1798807252.885122
+   1798807252.885122,
+   1798807553.727436
   ],
   "stunde": [
-   {
-    "mint": "4UyJ5ZaLEiJKjJhQyaaffAjLEekMui3AH1mQYeFRofsk",
-    "spaet": true,
-    "t": 1798803707.5532284
-   },
-   {
-    "mint": "Fetdw6nPdiaW9yPN526itPK7aB5bccAi8rHU44QgSjWj",
-    "spaet": true,
-    "t": 1798803767.67274
-   },
-   {
-    "mint": "DUsJrMESDkPbtoFRP46ozgjRNvBvT6den4mqHmxFiMaU",
-    "spaet": true,
-    "t": 1798803774.2178576
-   },
-   {
-    "mint": "6wa5WdYense1Tmwsn4tWqBQWy4wfWDYiczMnP2XwQEut",
-    "spaet": true,
-    "t": 1798803779.481579
-   },
-   {
-    "mint": "HGtGVXLEtGpmD7da5Yu3wpWzZ3RsRDF6uKw83WsLThVY",
-    "spaet": true,
-    "t": 1798803787.5261264
-   },
-   {
-    "mint": "2Cig8svpMNym4DLUYibDFWCwzDt3Xp9LBo9PyQ5iL1c3",
-    "spaet": true,
-    "t": 1798803799.7934592
-   },
-   {
-    "dauer": 161.6960859298706,
-    "ersteller_verkauft": false,
-    "kaeufer": 21,
-    "mint": "Fd7NYyNczvCifQLnff3m1R8tWBWcqAECZU2vfc9zpump",
-    "name": "Megan Fox",
-    "sol": 5.361746998999996,
-    "spaet": false,
-    "symbol": "Fox",
-    "t": 1798803861.9387681
-   },
    {
     "mint": "HdVYHbhnMfJPgRGu5rSFyVmUBh9CxDHVDro6RbLbpump",
     "spaet": true,
@@ -1490,6 +1450,49 @@
     "mint": "3JyoEzWEAgYm9MhD3SzXSQ1b66Yd8wQhiSuuMKScpump",
     "spaet": true,
     "t": 1798807237.4450445
+   },
+   {
+    "mint": "4Ax4qEJWYhzNkM3vSX4cjhNPb2gCgpS67dWJ5mfspump",
+    "spaet": true,
+    "t": 1798807270.1780334
+   },
+   {
+    "dauer": 890.2804980278015,
+    "ersteller_verkauft": true,
+    "kaeufer": 598,
+    "mint": "AkQUjQMEnSD8ninDJ1n3Gtyj2iSCJFUutaY7RaY3pump",
+    "name": "Callout-Oriented Replicator",
+    "sol": 78.45813244299981,
+    "spaet": false,
+    "symbol": "COR",
+    "t": 1798807303.2694714
+   },
+   {
+    "mint": "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump",
+    "spaet": true,
+    "t": 1798807424.0235054
+   },
+   {
+    "dauer": 89.850594997406,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "GNfDYrryAJ4BFRxrALqVems9m7qFUa7GbQFEz2zSJTkZ",
+    "name": "Cosmic Robot",
+    "sol": 0.2835830569999999,
+    "spaet": false,
+    "symbol": "ROBOT",
+    "t": 1798807435.7403905
+   },
+   {
+    "dauer": 38.56797194480896,
+    "ersteller_verkauft": true,
+    "kaeufer": 22,
+    "mint": "2JcqhuSR9mf15bFm1Xxgsc22ndj5AkmHQesciAhADk8g",
+    "name": "Sleepy Cat",
+    "sol": 0.5192124499999996,
+    "spaet": false,
+    "symbol": "CAT",
+    "t": 1798807450.1248126
    }
   ],
   "uebersicht": 1798804499.7045481
