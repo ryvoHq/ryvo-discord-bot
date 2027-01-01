@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10863,
+ "laeufe": 10864,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1309,11 +1309,6 @@
    1798784684.8829718
   ],
   "stunde": [
-   {
-    "mint": "EqdNVhdP4JihNCAVZtzUqcgKF1iD3qoLyfpC1VjQpump",
-    "spaet": true,
-    "t": 1798781428.9702518
-   },
    {
     "dauer": 244.45920300483704,
     "ersteller_verkauft": false,
@@ -1421,6 +1416,17 @@
     "spaet": false,
     "symbol": "HERPES",
     "t": 1798784684.582814
+   },
+   {
+    "dauer": 888.7718150615692,
+    "ersteller_verkauft": false,
+    "kaeufer": 9,
+    "mint": "9bVHBpXYzYvKBPuFvAwSTgtYB2mTEYuxqunf8Aaapump",
+    "name": "GainBro",
+    "sol": 0.038934373999999945,
+    "spaet": false,
+    "symbol": "GNB",
+    "t": 1798785126.8379178
    }
   ],
   "uebersicht": 1798781943.1664493
