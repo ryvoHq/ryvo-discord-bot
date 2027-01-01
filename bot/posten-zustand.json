@@ -1301,7 +1301,7 @@
   "Long POPCAT closed, win +2.01R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10966,
+ "laeufe": 10967,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,22 +1311,6 @@
    1798813341.158467
   ],
   "stunde": [
-   {
-    "mint": "2jTE6KmzzCWTj3ocn8mdQbfmZS4qNZ2dz32syzXF2WRD",
-    "spaet": true,
-    "t": 1798810245.0068514
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "B8765AoPXLrEPj6XMdE4uwbMyuobRaFtS5QWrHCpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798810316.8476288
-   },
    {
     "dauer": 822.18319439888,
     "ersteller_verkauft": false,
@@ -1489,6 +1473,22 @@
     "spaet": false,
     "symbol": "Rig",
     "t": 1798813257.647104
+   },
+   {
+    "dauer": 390.668466091156,
+    "ersteller_verkauft": false,
+    "kaeufer": 64,
+    "mint": "6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump",
+    "name": "SF RACING",
+    "sol": 86.82428556300002,
+    "spaet": false,
+    "symbol": "SF",
+    "t": 1798813670.4823837
+   },
+   {
+    "mint": "8vTwtkcvWpZn4sp9575Bj7SJVaV7WApEHip3EGcopump",
+    "spaet": true,
+    "t": 1798813799.0180411
    }
   ],
   "uebersicht": 1798812741.1017933
