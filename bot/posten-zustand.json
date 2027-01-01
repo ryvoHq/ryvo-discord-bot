@@ -1299,7 +1299,7 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10872,
+ "laeufe": 10873,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,33 +1307,6 @@
    1798785584.6172044
   ],
   "stunde": [
-   {
-    "dauer": 223.61433029174805,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "32fHfQgVo5BdqFKMTepd3i14FdR5Ymu2g9HcbwXApump",
-    "name": "ROCKET CAT",
-    "sol": 0.185972599,
-    "spaet": false,
-    "symbol": "$ROCKET$",
-    "t": 1798783877.1892176
-   },
-   {
-    "dauer": 219.37407040596008,
-    "ersteller_verkauft": false,
-    "kaeufer": 63,
-    "mint": "1389M27UqJ5KqKTdyXYfrB8F5BiH3FPLcDsWUVqmpump",
-    "name": "HORSMEN",
-    "sol": 84.76584329800002,
-    "spaet": false,
-    "symbol": "HORSMEN",
-    "t": 1798783971.643873
-   },
-   {
-    "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-    "spaet": true,
-    "t": 1798784108.744053
-   },
    {
     "dauer": 297.78324580192566,
     "ersteller_verkauft": true,
@@ -1430,6 +1403,17 @@
     "mint": "VtYNidCNxn2uRDUVCr53D6GWL5kAZdgm63YVLZd4p1U",
     "spaet": true,
     "t": 1798787406.1528893
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CpX2BiCECeraWV4DpQmhXHrTvZzrcqrD3H39Y4GVpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798787595.985957
    }
   ],
   "uebersicht": 1798785584.6172044
