@@ -1300,12 +1300,13 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10945,
+ "laeufe": 10946,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798807252.885122,
-   1798807553.727436
+   1798807553.727436,
+   1798808152.611928
   ],
   "stunde": [
    {
@@ -1454,9 +1455,31 @@
     "spaet": false,
     "symbol": "CAT",
     "t": 1798807450.1248126
+   },
+   {
+    "dauer": 135.42190432548523,
+    "ersteller_verkauft": true,
+    "kaeufer": 23,
+    "mint": "A9ERpPiMFHacEJ6quAaLVoR67Tk9kmPGZmLX82e6pump",
+    "name": "Megan Fox",
+    "sol": 0.08840511099999988,
+    "spaet": false,
+    "symbol": "Fox",
+    "t": 1798808055.5944254
+   },
+   {
+    "dauer": 472.9723515510559,
+    "ersteller_verkauft": false,
+    "kaeufer": 675,
+    "mint": "7faZHtqsLvbAzMZaHM6Yi4qXrKQEAU5eMjBt4Ftrpump",
+    "name": "Self-Replicating Fly",
+    "sol": 83.65231231499945,
+    "spaet": false,
+    "symbol": "SRF",
+    "t": 1798808075.0676866
    }
   ],
-  "uebersicht": 1798804499.7045481
+  "uebersicht": 1798808152.611928
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
