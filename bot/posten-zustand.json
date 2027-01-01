@@ -1292,7 +1292,7 @@
  "lab_scan": "2026-12-31",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 10779,
+ "laeufe": 10780,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1302,65 +1302,6 @@
    1798761141.506255
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Nhg6yPrqvaBm2FvyZpyZamSU9ZVFa36fsZwvCEypump",
-    "name": "xpayllc",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "XPAY",
-    "t": 1798758210.4091895
-   },
-   {
-    "mint": "zJmMjJjnvCg8GxfkU3EiGn2MoXFVK9Aki7nrJdKpump",
-    "spaet": true,
-    "t": 1798758210.4854853
-   },
-   {
-    "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump",
-    "spaet": true,
-    "t": 1798758223.4073298
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "FYK1LW8rP8zSXujE1sVpC7irWma3EXZpE145hDr265eH",
-    "name": "100M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798758242.3440235
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "BGhkpPz1gxA7vZf3cUy4X9cL6y3AxAhSyee473WtXm8J",
-    "name": "100M Before 2027",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "100M",
-    "t": 1798758339.8337924
-   },
-   {
-    "dauer": 201.29638624191284,
-    "ersteller_verkauft": true,
-    "kaeufer": 200,
-    "mint": "HW7E2SFJp3FPRQyhHBztUxKV1Np3TJeWC8FeFtXJJhzX",
-    "name": "Fomofamily | Official Team",
-    "sol": 84.92047214500009,
-    "spaet": false,
-    "symbol": "fomo",
-    "t": 1798758378.0520706
-   },
-   {
-    "mint": "86CwEsukS9WoT9b1UekUVvMqVRxCZYYHiszx4PNpump",
-    "spaet": true,
-    "t": 1798758435.1910138
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1592,6 +1533,39 @@
     "spaet": false,
     "symbol": "ENERGY",
     "t": 1798761523.5858157
+   },
+   {
+    "dauer": 143.68827843666077,
+    "ersteller_verkauft": false,
+    "kaeufer": 736,
+    "mint": "G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T",
+    "name": "2027",
+    "sol": 82.32629851699976,
+    "spaet": false,
+    "symbol": "2027",
+    "t": 1798761755.9577918
+   },
+   {
+    "dauer": 128.0510663986206,
+    "ersteller_verkauft": true,
+    "kaeufer": 378,
+    "mint": "7Mz7c4LdLVXsa2PsoXtEmNR7zJQ1krgwAyPDdgYhpump",
+    "name": "2027LANA",
+    "sol": 85.005359576,
+    "spaet": false,
+    "symbol": "2027LANA",
+    "t": 1798761820.145564
+   },
+   {
+    "dauer": 2131.584408521652,
+    "ersteller_verkauft": true,
+    "kaeufer": 968,
+    "mint": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw",
+    "name": "Self-Transmitting Disease",
+    "sol": 74.42836202499929,
+    "spaet": false,
+    "symbol": "STD",
+    "t": 1798761822.5339546
    }
   ],
   "uebersicht": 1798758955.6076267
