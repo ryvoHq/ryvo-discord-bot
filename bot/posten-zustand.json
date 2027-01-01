@@ -1299,32 +1299,15 @@
   "Short EUR/USD 00:12 UTC, open at 1.0550"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 10828,
+ "laeufe": 10829,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798771822.4735513,
    1798773664.005381,
    1798774264.5771847,
    1798774864.4143722
   ],
   "stunde": [
-   {
-    "mint": "8p8q5U8XoZvGYfWg4Sh26yz1araWMVrw63Trxovopump",
-    "spaet": true,
-    "t": 1798771634.8120956
-   },
-   {
-    "dauer": 226.65543007850647,
-    "ersteller_verkauft": false,
-    "kaeufer": 556,
-    "mint": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump",
-    "name": "First Girl Coin of 2027",
-    "sol": 82.654666705,
-    "spaet": false,
-    "symbol": "GIRL",
-    "t": 1798771774.890922
-   },
    {
     "dauer": 121.92535424232483,
     "ersteller_verkauft": false,
@@ -1426,6 +1409,17 @@
     "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
     "spaet": true,
     "t": 1798775067.4493523
+   },
+   {
+    "dauer": 272.8729202747345,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "4Hv2bcZdwrRcAwpGnZYpbwp9qTDMdQsDaerg9qpKpump",
+    "name": "Degen CapitalLLC",
+    "sol": 0.4748430310000006,
+    "spaet": false,
+    "symbol": "$Degen",
+    "t": 1798775508.901186
    }
   ],
   "uebersicht": 1798774264.5771847
