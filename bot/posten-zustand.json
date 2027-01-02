@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11126,
+ "laeufe": 11127,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1466,9 +1466,36 @@
     "spaet": false,
     "symbol": "APE",
     "t": 1798858415.1513088
+   },
+   {
+    "dauer": 88.63779044151306,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "4EtNjUMf6ZTZfQvX6Vx5X7qM6uzPJCbWkN8r6Kwqpump",
+    "name": "AURACOIN",
+    "sol": 0.12905861899999985,
+    "spaet": false,
+    "symbol": "$AURA",
+    "t": 1798858749.6293256
+   },
+   {
+    "mint": "6qGHfdsTVU9KKhqwp5GzxYXBYwCXN4uPP6FPmmSmpump",
+    "spaet": true,
+    "t": 1798858901.543597
+   },
+   {
+    "dauer": 38.458683013916016,
+    "ersteller_verkauft": false,
+    "kaeufer": 137,
+    "mint": "85jVHF5L3GZjt7pQeQsgWh1XXryPUJZUQiiXttFSpump",
+    "name": "World War 3 (2027)",
+    "sol": 68.22832624699994,
+    "spaet": false,
+    "symbol": "WW3",
+    "t": 1798858944.5725293
    }
   ],
-  "uebersicht": 1798854635.6065192
+  "uebersicht": 1798858949.1642132
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
