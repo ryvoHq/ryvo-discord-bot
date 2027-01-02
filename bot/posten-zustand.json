@@ -2,7 +2,7 @@
  "aktien_tag": "2027-01-01",
  "board_nachricht": "1575119657957064872",
  "chart_tag": "2027-01-01",
- "ebenen_krypto": "2027-01-01",
+ "ebenen_krypto": "2027-01-02",
  "ebenen_trad": "2027-01-01",
  "ezb_tag": "2026-12-31",
  "gesehen": [
@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11165,
+ "laeufe": 11166,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,17 +1312,6 @@
    1798867154.8642902
   ],
   "stunde": [
-   {
-    "dauer": 1191.1696863174438,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "FnwCZCTpiuZEVd8jdzDY1VKz5eQwKM2rzKxANACqpump",
-    "name": "Mr.Bounty Ghalibaf",
-    "sol": 0.37625521800000006,
-    "spaet": false,
-    "symbol": "MBG",
-    "t": 1798866275.717741
-   },
    {
     "mint": "HtezJHTt7fothepPZt4wpjscA2bqvD97Y9T21aBxpump",
     "spaet": true,
@@ -1478,7 +1467,7 @@
     "t": 1798869435.0086467
    }
   ],
-  "uebersicht": 1798866254.730581
+  "uebersicht": 1798869902.9289355
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1531,12 +1520,12 @@
    "zeit": 1798848160.4175963
   },
   "smt:BTC:ETH": {
-   "t": 1798812000000,
-   "zeit": 1798815799.5128868
+   "t": 1798866000000,
+   "zeit": 1798869896.2741013
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798833600000,
-   "zeit": 1798837214.2341857
+   "t": 1798866000000,
+   "zeit": 1798869896.2741013
   }
  },
  "status_nachricht": "1575110333385801839",
