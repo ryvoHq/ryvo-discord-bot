@@ -1304,30 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11205,
+ "laeufe": 11206,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798877275.3249495,
    1798877575.1793244
   ],
   "stunde": [
-   {
-    "mint": "6A5PQ2hkXDtbRU6eCiXTCzYRWjLLnTEarrzJbu3Qpump",
-    "spaet": true,
-    "t": 1798877083.479835
-   },
-   {
-    "dauer": 206.34669709205627,
-    "ersteller_verkauft": true,
-    "kaeufer": 449,
-    "mint": "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump",
-    "name": "OpenGrok",
-    "sol": 85.58534444399957,
-    "spaet": false,
-    "symbol": "OpenGrok",
-    "t": 1798877200.705218
-   },
    {
     "dauer": 509.10172748565674,
     "ersteller_verkauft": false,
@@ -1428,6 +1411,17 @@
     "mint": "VEwDrPgckR5zjtf6MFzivrKexMED7cEUtuth2S6pump",
     "spaet": true,
     "t": 1798880341.9650872
+   },
+   {
+    "dauer": 243.5755832195282,
+    "ersteller_verkauft": true,
+    "kaeufer": 26,
+    "mint": "D3o6WBZQdkKjmcggKASLgnWU7mdEAUpNudKqo8ShCC3n",
+    "name": "Lucky Goat",
+    "sol": 4.52011571500001,
+    "spaet": false,
+    "symbol": "GOAT",
+    "t": 1798880634.349694
    }
   ],
   "uebersicht": 1798877875.238662
