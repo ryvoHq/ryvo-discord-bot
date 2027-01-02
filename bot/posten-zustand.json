@@ -1304,16 +1304,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11212,
+ "laeufe": 11213,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "Gqq1hZEos3VWpincKmrMugfnymHybHfMXswS3H67pump",
-    "spaet": true,
-    "t": 1798879160.053375
-   },
    {
     "mint": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
     "spaet": true,
@@ -1485,6 +1480,22 @@
     "spaet": false,
     "symbol": "Bridge",
     "t": 1798882260.1114528
+   },
+   {
+    "mint": "67Qt9FgPFkt2MVhr7h7Y5tALvbD48uxhJBdiEDwpump",
+    "spaet": true,
+    "t": 1798882710.2800088
+   },
+   {
+    "dauer": 157.16865301132202,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "4ZR8Fao3Byc5rssTim92C5EgTfu6mHz8hvhfMuSvpump",
+    "name": "SOLMOOM",
+    "sol": 0.1101488719999998,
+    "spaet": false,
+    "symbol": "SM",
+    "t": 1798882755.978256
    }
   ],
   "uebersicht": 1798881515.9040482
