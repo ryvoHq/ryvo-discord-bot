@@ -1308,41 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11240,
+ "laeufe": 11241,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798887031.1396222,
    1798887931.1348379
   ],
   "stunde": [
-   {
-    "mint": "9PdmPteN7cV3WSC49shNoouQ2wfsQiNaWf1cdJo1gpES",
-    "spaet": true,
-    "t": 1798886770.8599532
-   },
-   {
-    "dauer": 685.3243811130524,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "D7MBkfGpiCGWBtib8MvcW4HNE21VdKiHqWxKx7cHpump",
-    "name": "United  Nation",
-    "sol": 0.05971105799999995,
-    "spaet": false,
-    "symbol": "UN",
-    "t": 1798886925.664883
-   },
-   {
-    "dauer": 277.44710874557495,
-    "ersteller_verkauft": true,
-    "kaeufer": 565,
-    "mint": "4zd7Q1f2t1vcEP84EMrTNtJgd2KdYi7wNeJtZmVrpump",
-    "name": "Krillion.io",
-    "sol": 85.95122753099993,
-    "spaet": false,
-    "symbol": "Krillion",
-    "t": 1798886974.0371644
-   },
    {
     "dauer": 2.1929805278778076,
     "ersteller_verkauft": false,
@@ -1956,6 +1928,88 @@
     "mint": "ExgeWvgC9KfwsiD2GkML8hoKxocpuWudntyrwsALpump",
     "spaet": true,
     "t": 1798890177.5242896
+   },
+   {
+    "dauer": 1.782818078994751,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5iaTSwsKJP9LayMT6yoQL33DmXGKJS4UswyECwY4pump",
+    "name": "Rainmaker",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RAIN",
+    "t": 1798890527.3574958
+   },
+   {
+    "dauer": 1.143139362335205,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C6H8XJSdur68kyRUxXSiDuFVwsvrb3vp2E4pr5tTpump",
+    "name": "Pilly",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PILLY",
+    "t": 1798890537.5655687
+   },
+   {
+    "dauer": 1.2558050155639648,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ChLzN42V9yrL84TxHZqfcAzuKAcCNv5DqHaE1iyrpump",
+    "name": "DIABLO by Grok5",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "DIABLO",
+    "t": 1798890548.1031344
+   },
+   {
+    "dauer": 1.189835786819458,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "xaXe85rind8yNK9Sbzqy7ByGCt9xr9FGEsNkhZppump",
+    "name": "leanboy",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LEANBOY",
+    "t": 1798890556.4714336
+   },
+   {
+    "dauer": 0.92037034034729,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "UCQCmqwSSK4NWDXirz2x2sMuCuz3aKfTnWH2AvBpump",
+    "name": "SX3protocol",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SX3",
+    "t": 1798890625.1212425
+   },
+   {
+    "mint": "6BfGuxJJHkj1SazgY9kuB482WtHzo1hj3rzZQLcxpump",
+    "spaet": true,
+    "t": 1798890651.291412
+   },
+   {
+    "dauer": 1.1385138034820557,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EiintVEmZMvoz5emMwehhVtz5jjeuWR1dJYaooJDpump",
+    "name": "Instar",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "INSTAR",
+    "t": 1798890654.959487
+   },
+   {
+    "dauer": 4.618074178695679,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Aqsh4NpzmiHmGtGWXpeJzX9SrVrnimUgK5Kqvnoapump",
+    "name": "Blood Client",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BLOOD",
+    "t": 1798890668.3299057
    }
   ],
   "uebersicht": 1798889469.5843368
