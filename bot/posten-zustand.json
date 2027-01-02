@@ -1308,16 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11246,
+ "laeufe": 11247,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "42cmKP3EUmE5sTjSLG9243EWrrWpZubzdivi2SAFpump",
-    "spaet": true,
-    "t": 1798888523.9520433
-   },
    {
     "dauer": 3.9411237239837646,
     "ersteller_verkauft": false,
@@ -1929,6 +1924,33 @@
     "mint": "DWK1xSG3hmn6Ep5tzd3gTUqAGrW2f8Xxe5civoBvG5Nq",
     "spaet": true,
     "t": 1798891908.0834174
+   },
+   {
+    "mint": "6mQxgyF9Q17GgPBUc1TF1GNbvjjMt77BrEyEYXZednkK",
+    "spaet": true,
+    "t": 1798892010.1604464
+   },
+   {
+    "dauer": 82.54938912391663,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump",
+    "name": "mumunch",
+    "sol": 75.68619460599999,
+    "spaet": false,
+    "symbol": "mumunch",
+    "t": 1798892048.0176947
+   },
+   {
+    "dauer": 37.981494188308716,
+    "ersteller_verkauft": false,
+    "kaeufer": 19,
+    "mint": "DB6v6xgdAdPcY2gY238CubG5Ca62WebmKh4orAhJpump",
+    "name": "Chunky Bot",
+    "sol": 84.07576347599995,
+    "spaet": false,
+    "symbol": "Grok5",
+    "t": 1798892111.657693
    }
   ],
   "uebersicht": 1798889469.5843368
