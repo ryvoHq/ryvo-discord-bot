@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11119,
+ "laeufe": 11120,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1307,22 +1307,6 @@
    1798856178.752681
   ],
   "stunde": [
-   {
-    "mint": "DCarmZHMNRHrYiKM6QhJg23W2bYNbHLWn43W6iJopump",
-    "spaet": true,
-    "t": 1798853353.699717
-   },
-   {
-    "dauer": 0.0037071704864501953,
-    "ersteller_verkauft": false,
-    "kaeufer": 3,
-    "mint": "BfrwZRwUNgo9QxPV2VsB14UNEZw67ipvJPc3dZcmpump",
-    "name": "The Drowned Reliquary",
-    "sol": 85.005359058,
-    "spaet": false,
-    "symbol": "RELIQUARY",
-    "t": 1798853393.427165
-   },
    {
     "dauer": 83.54455375671387,
     "ersteller_verkauft": true,
@@ -1507,6 +1491,22 @@
     "spaet": false,
     "symbol": "Night",
     "t": 1798856698.559443
+   },
+   {
+    "mint": "Ekou6qVGhUrVpQx3LfPEanw9z4iRqqaKCQDGszH1pump",
+    "spaet": true,
+    "t": 1798856781.6925719
+   },
+   {
+    "dauer": 306.0306897163391,
+    "ersteller_verkauft": false,
+    "kaeufer": 133,
+    "mint": "D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump",
+    "name": "AFK Studios",
+    "sol": 42.83526278999998,
+    "spaet": false,
+    "symbol": "AFK",
+    "t": 1798856807.4224339
    }
   ],
   "uebersicht": 1798854635.6065192
