@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11221,
+ "laeufe": 11222,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,98 +1313,6 @@
    1798884587.7383416
   ],
   "stunde": [
-   {
-    "dauer": 90.82446122169495,
-    "ersteller_verkauft": true,
-    "kaeufer": 25,
-    "mint": "7AFQGPzY3MnvZHFRQFdxEbfsTFePJicPK4QtVYP5hNNe",
-    "name": "TibmpKraken",
-    "sol": 0.23904314200000001,
-    "spaet": false,
-    "symbol": "TBMPK",
-    "t": 1798881605.3205333
-   },
-   {
-    "mint": "8ny8nACHP1DereJx5nANMHtLswCAkn9sRvKgXfnMpump",
-    "spaet": true,
-    "t": 1798881619.280531
-   },
-   {
-    "mint": "5oyULsi1zCSTefjRGupFbjrggSsTkfWiDCTr59DXpump",
-    "spaet": true,
-    "t": 1798881654.8980029
-   },
-   {
-    "dauer": 204.05447721481323,
-    "ersteller_verkauft": true,
-    "kaeufer": 68,
-    "mint": "DWq3G5K6R34dPaGavMXr9UTjPAnYCgUPUvy88kXBpump",
-    "name": "The Drowned Reliquary",
-    "sol": 85.00535914499999,
-    "spaet": false,
-    "symbol": "RELIQUARY",
-    "t": 1798881703.2326443
-   },
-   {
-    "dauer": 1.1461536884307861,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DdRdZrbdxTFtaedEmRjJyDUUQX2vuT91HRmHTcePpump",
-    "name": "Boreal Grid",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "BORGR",
-    "t": 1798881808.7919028
-   },
-   {
-    "dauer": 2.427790403366089,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AW5wBJYeNvvsRZgavgMSPRXjkkon2FZMAsB775CEpump",
-    "name": "Tidal Ledger",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TDLDG",
-    "t": 1798881821.432172
-   },
-   {
-    "dauer": 0.5158228874206543,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2SGiFJRZefRjg4ywVpFzXp9BSUDekfMdw5bsefhfpump",
-    "name": "Amber Relay",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AMBRL",
-    "t": 1798881833.7606864
-   },
-   {
-    "dauer": 2.7224063873291016,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "ydvgm71J6hja1t6J9Kqr7536nC8V3noMRmuPKr4pump",
-    "name": "Quartz Beacon",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "QRTZB",
-    "t": 1798881850.5406134
-   },
-   {
-    "mint": "5YRsp3HvcjYo1L8463VbYXFnENjU4ezzZTSAjtpEpump",
-    "spaet": true,
-    "t": 1798881866.2370028
-   },
-   {
-    "dauer": 1.9159696102142334,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "7PK3Ph9A5nFtKGw4Pm97mVfYjirSEXbCygNNeN2Upump",
-    "name": "Harbor Loom",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "HRBLM",
-    "t": 1798881874.0876691
-   },
    {
     "dauer": 2.4018619060516357,
     "ersteller_verkauft": false,
@@ -1577,6 +1485,22 @@
     "spaet": false,
     "symbol": "JAMIL",
     "t": 1798885123.354119
+   },
+   {
+    "mint": "DszEmqMCErspj94gJqCGbc1c8aPs7Fc4AuwKPh3Apump",
+    "spaet": true,
+    "t": 1798885188.0924542
+   },
+   {
+    "dauer": 168.61653447151184,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "4VkHxbkHpDqbKiiGJG68W42g9ubTevdY4MESrLK6pump",
+    "name": "VégétCoins",
+    "sol": 0.2773275500000001,
+    "spaet": false,
+    "symbol": "VGS",
+    "t": 1798885291.7588952
    }
   ],
   "uebersicht": 1798885187.538398
