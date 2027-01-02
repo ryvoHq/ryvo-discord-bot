@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11106,
+ "laeufe": 11107,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,33 +1306,6 @@
    1798853135.380868
   ],
   "stunde": [
-   {
-    "dauer": 151.05128383636475,
-    "ersteller_verkauft": false,
-    "kaeufer": 207,
-    "mint": "8taR3GgLYq2wdqBbb6EBptNVdmQxPvY3cM61JHn4pump",
-    "name": "New Year, New Memes",
-    "sol": 60.78073811399994,
-    "spaet": false,
-    "symbol": "NYNM",
-    "t": 1798849594.0660388
-   },
-   {
-    "mint": "7s9woXEwuNCeDbfwmaBvG1nNQKE9ZXzQVGuxQByUpump",
-    "spaet": true,
-    "t": 1798849683.2495012
-   },
-   {
-    "dauer": 42.29128098487854,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "AnRyZUdC3pa7SESWC8C1BExsa9qasnWKEcw1rKYrpump",
-    "name": "The Zombie Platform",
-    "sol": 36.56943863800001,
-    "spaet": false,
-    "symbol": "X",
-    "t": 1798849700.5805671
-   },
    {
     "mint": "FmztPEzKv4uXgMHw3QfyiAJuPrwHhnjs8at6MNgCpump",
     "spaet": true,
@@ -1546,6 +1519,22 @@
     "spaet": false,
     "symbol": "RELIQUARY",
     "t": 1798852952.5656166
+   },
+   {
+    "mint": "DCarmZHMNRHrYiKM6QhJg23W2bYNbHLWn43W6iJopump",
+    "spaet": true,
+    "t": 1798853353.699717
+   },
+   {
+    "dauer": 0.0037071704864501953,
+    "ersteller_verkauft": false,
+    "kaeufer": 3,
+    "mint": "BfrwZRwUNgo9QxPV2VsB14UNEZw67ipvJPc3dZcmpump",
+    "name": "The Drowned Reliquary",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "RELIQUARY",
+    "t": 1798853393.427165
    }
   ],
   "uebersicht": 1798850908.0234601
