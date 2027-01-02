@@ -1304,43 +1304,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11208,
+ "laeufe": 11209,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "br4aorNZ4bFfyDSc9KLfeskUdUo2jt8kkEF2PWNpump",
-    "name": "Trump Account Crytpo Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798877936.0581605
-   },
-   {
-    "mint": "HAjk8J7EqjEXhfdcR3tbgfNWyaeK6gmws96kcRwdkMob",
-    "spaet": true,
-    "t": 1798877977.2454507
-   },
-   {
-    "mint": "7u677bP3kTtBYUmVd16zK7JN3p8tFGTaJKFEGtn7pump",
-    "spaet": true,
-    "t": 1798878106.142554
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "AC4nA3kJwJHEygX7LSquCxvYRoSmm96Pdak7yaKpump",
-    "name": "Strategic Oil American Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "SOAR",
-    "t": 1798878137.8475173
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1398,6 +1366,49 @@
     "spaet": false,
     "symbol": "FHC",
     "t": 1798881463.9720564
+   },
+   {
+    "dauer": 90.82446122169495,
+    "ersteller_verkauft": true,
+    "kaeufer": 25,
+    "mint": "7AFQGPzY3MnvZHFRQFdxEbfsTFePJicPK4QtVYP5hNNe",
+    "name": "TibmpKraken",
+    "sol": 0.23904314200000001,
+    "spaet": false,
+    "symbol": "TBMPK",
+    "t": 1798881605.3205333
+   },
+   {
+    "mint": "8ny8nACHP1DereJx5nANMHtLswCAkn9sRvKgXfnMpump",
+    "spaet": true,
+    "t": 1798881619.280531
+   },
+   {
+    "mint": "5oyULsi1zCSTefjRGupFbjrggSsTkfWiDCTr59DXpump",
+    "spaet": true,
+    "t": 1798881654.8980029
+   },
+   {
+    "dauer": 204.05447721481323,
+    "ersteller_verkauft": true,
+    "kaeufer": 68,
+    "mint": "DWq3G5K6R34dPaGavMXr9UTjPAnYCgUPUvy88kXBpump",
+    "name": "The Drowned Reliquary",
+    "sol": 85.00535914499999,
+    "spaet": false,
+    "symbol": "RELIQUARY",
+    "t": 1798881703.2326443
+   },
+   {
+    "dauer": 1.1461536884307861,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DdRdZrbdxTFtaedEmRjJyDUUQX2vuT91HRmHTcePpump",
+    "name": "Boreal Grid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BORGR",
+    "t": 1798881808.7919028
    }
   ],
   "uebersicht": 1798881515.9040482
