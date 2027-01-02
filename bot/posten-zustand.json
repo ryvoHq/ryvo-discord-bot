@@ -1308,22 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11292,
+ "laeufe": 11293,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 57.8275191783905,
-    "ersteller_verkauft": false,
-    "kaeufer": 33,
-    "mint": "B2NPfxmygkwJM8hMqerjt1Wr8y2fbGFRgpFGg26Npump",
-    "name": "HOLY",
-    "sol": 2.5040865010000006,
-    "spaet": false,
-    "symbol": "MOLY",
-    "t": 1798901119.5101354
-   },
    {
     "mint": "N6ZhKxZWPCLu7t6tgVzTuf7y99mjj6RRzLRfaAYpump",
     "spaet": true,
@@ -1504,6 +1493,33 @@
     "spaet": false,
     "symbol": "XGames",
     "t": 1798904547.037565
+   },
+   {
+    "dauer": 183.7644808292389,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "2hBzbN78B2azniLVHibT7mU9cseNrSXA5ByGVMCmpump",
+    "name": "AJAX",
+    "sol": 0.27875973400000004,
+    "spaet": false,
+    "symbol": "AJAX",
+    "t": 1798904756.46995
+   },
+   {
+    "mint": "4w5LZHR6Ckxr5PgApiD4Z5aG5KZi5F1dni9FZZ4Hpump",
+    "spaet": true,
+    "t": 1798904791.7438755
+   },
+   {
+    "dauer": 40.84560012817383,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "2FxemJk4xfamwG323zBLPD6F2cMBhtyWaXqAnB3mpump",
+    "name": "AJAX",
+    "sol": 0.6950743909999995,
+    "spaet": false,
+    "symbol": "AJAX",
+    "t": 1798904829.163559
    }
   ],
   "uebersicht": 1798904701.8094554
