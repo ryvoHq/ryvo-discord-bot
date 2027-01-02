@@ -1302,26 +1302,14 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11152,
+ "laeufe": 11153,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798862619.763485,
    1798863519.6266406,
    1798864119.3208623
   ],
   "stunde": [
-   {
-    "dauer": 314.24324226379395,
-    "ersteller_verkauft": false,
-    "kaeufer": 594,
-    "mint": "GpNxUUm5Qzh1yHW9AmMo5fLD7angNBXehHQtYDTUpump",
-    "name": "Self-Improving Fly",
-    "sol": 60.69734063499935,
-    "spaet": false,
-    "symbol": "SIF",
-    "t": 1798862482.6592152
-   },
    {
     "mint": "DfDWekT6zTUvYAeRy4pFQD43ckq9pyJdTaG2LB4Epump",
     "spaet": true,
@@ -1470,9 +1458,20 @@
     "spaet": false,
     "symbol": "Normie",
     "t": 1798865847.150002
+   },
+   {
+    "dauer": 149.30704712867737,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "Dksvx2ZApCeHKT4ivWJJVsRyW98nugL6TBUk2w8Epump",
+    "name": "goat coin",
+    "sol": -0.013587048999999995,
+    "spaet": false,
+    "symbol": "$GOAT",
+    "t": 1798865981.2946951
    }
   ],
-  "uebersicht": 1798862619.763485
+  "uebersicht": 1798866254.730581
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1537,5 +1536,5 @@
  "swing_tag": "2027-01-01",
  "terminal_hash": "72856675800e8502de88b236d805b27f772946d10f8dadee5d8b4d4ee94fdc2e",
  "terminal_notiz_zeit": 1795608189.1678889,
- "thread_tag": "2027-01-01"
+ "thread_tag": "2027-01-02"
 }
