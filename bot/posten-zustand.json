@@ -1308,26 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11294,
+ "laeufe": 11295,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "mint": "9QLhTdnmkh6ejkreVFu6LFuYQSAaCA9eTrni5WkNpump",
-    "spaet": true,
-    "t": 1798901754.3916895
-   },
-   {
-    "mint": "4hwyuSKowbswJTtkmHfrYke52DCAz1juuPrbKaWMpump",
-    "spaet": true,
-    "t": 1798901958.9639492
-   },
-   {
-    "mint": "Ame6TgGv6N5CjhmddvY48WdWK7aHAUxzhHWQeEFqpump",
-    "spaet": true,
-    "t": 1798901975.4149406
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1526,6 +1511,33 @@
     "spaet": false,
     "symbol": "DELUSIONAL",
     "t": 1798905132.4725585
+   },
+   {
+    "mint": "DL1A9PWQRdLp6LWGbnE9ummmtZ6nrr5tPm8Qx7dzpump",
+    "spaet": true,
+    "t": 1798905306.0878196
+   },
+   {
+    "dauer": 183.31947112083435,
+    "ersteller_verkauft": true,
+    "kaeufer": 100,
+    "mint": "GUZ7BjVd8eAUmoEx9bTMpsh595awwpbimbBJiPiSpump",
+    "name": "us chip law",
+    "sol": 74.30933199899998,
+    "spaet": false,
+    "symbol": "UCL",
+    "t": 1798905496.1341553
+   },
+   {
+    "dauer": 13.750542163848877,
+    "ersteller_verkauft": false,
+    "kaeufer": 16,
+    "mint": "G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump",
+    "name": "Grok League of Legends",
+    "sol": 84.573606601,
+    "spaet": false,
+    "symbol": "League",
+    "t": 1798905549.3671672
    }
   ],
   "uebersicht": 1798904701.8094554
@@ -1561,8 +1573,8 @@
    "zeit": 1798844521.2913435
   },
   "fvg:ETH": {
-   "t": 1798840800000,
-   "zeit": 1798844521.2913435
+   "t": 1798902000000,
+   "zeit": 1798905600.0289366
   },
   "fvg:SOL": {
    "t": 1798840800000,
