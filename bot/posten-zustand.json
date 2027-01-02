@@ -1308,7 +1308,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11235,
+ "laeufe": 11236,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1316,17 +1316,6 @@
    1798887931.1348379
   ],
   "stunde": [
-   {
-    "dauer": 168.61653447151184,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "4VkHxbkHpDqbKiiGJG68W42g9ubTevdY4MESrLK6pump",
-    "name": "VégétCoins",
-    "sol": 0.2773275500000001,
-    "spaet": false,
-    "symbol": "VGS",
-    "t": 1798885291.7588952
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1942,6 +1931,17 @@
     "mint": "785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump",
     "spaet": true,
     "t": 1798888835.7664514
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "MfSHX9gsZiLJZou9hCY6LXoUGhVi9N5qMzdb1mYpump",
+    "name": "TACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TACR",
+    "t": 1798889099.207371
    }
   ],
   "uebersicht": 1798885187.538398
