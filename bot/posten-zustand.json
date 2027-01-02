@@ -1295,10 +1295,10 @@
  "indizes_tag": "2027-01-01",
  "krypto_tag": "2027-01-01",
  "lab_log_tag": "2027-01-01",
- "lab_scan": "2027-01-01",
+ "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11091,
+ "laeufe": 11092,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798846960.5416267
   ],
   "stunde": [
-   {
-    "dauer": 3.266334533691406e-05,
-    "ersteller_verkauft": false,
-    "kaeufer": 2,
-    "mint": "EuQZPPtT52pJmUcFavyLVwFsZFJK9oy7fHNqbQj7pump",
-    "name": "Self Aware NPC",
-    "sol": 85.00535905699999,
-    "spaet": false,
-    "symbol": "SAN",
-    "t": 1798845153.0590177
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1497,6 +1486,47 @@
     "spaet": false,
     "symbol": "BEGINNING",
     "t": 1798848370.2467034
+   },
+   {
+    "mint": "5hdy7LZ4ASA7F4vPZUhAf8LFx9M7xmtRMAqobaEhMVKx",
+    "spaet": true,
+    "t": 1798848514.2959569
+   },
+   {
+    "mint": "6qhPs12x3uXKgpitr8QoFhN9QAMgaFs7fSsn9eKjpump",
+    "spaet": true,
+    "t": 1798848545.7236824
+   },
+   {
+    "mint": "DU2a1cgeVvR26nxDi82S7xwa16odYudbPm3zTdsjSMCq",
+    "spaet": true,
+    "t": 1798848567.156178
+   },
+   {
+    "mint": "FvMs3vnVUNFAd4vMqZ2T8GM1JBUhJJSRHrzi8hYfD2MK",
+    "spaet": true,
+    "t": 1798848614.1017764
+   },
+   {
+    "mint": "BvH9wqux99okouKvhz253QEb8knwYufNJ8c38Lec1rHm",
+    "spaet": true,
+    "t": 1798848633.1742334
+   },
+   {
+    "dauer": 16.74550986289978,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "Ao38R6j7cbFgbSSWv8vyZLfWyBg6x1uSYzLCmtRspump",
+    "name": "Warcoin",
+    "sol": 85.05595953099996,
+    "spaet": false,
+    "symbol": "WAR",
+    "t": 1798848736.6770515
+   },
+   {
+    "mint": "BgUcpbKsKazFAT52WLZVDEmqbzUBJbKw9ervtMQqHbQQ",
+    "spaet": true,
+    "t": 1798848774.6007552
    }
   ],
   "uebersicht": 1798847261.1434975
