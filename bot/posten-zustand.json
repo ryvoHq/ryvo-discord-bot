@@ -1304,11 +1304,12 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11215,
+ "laeufe": 11216,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798883087.577413
+   1798883087.577413,
+   1798883687.5107474
   ],
   "stunde": [
    {
@@ -1521,6 +1522,33 @@
     "spaet": false,
     "symbol": "FROSTYBU",
     "t": 1798883124.707329
+   },
+   {
+    "dauer": 945.3443417549133,
+    "ersteller_verkauft": false,
+    "kaeufer": 493,
+    "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+    "name": "America on Hold",
+    "sol": 82.82577154800005,
+    "spaet": false,
+    "symbol": "AOH",
+    "t": 1798883529.8161802
+   },
+   {
+    "mint": "6jT5nLCgN2CsduUsvBB9bPAALvSK5qLQJutkh63gpump",
+    "spaet": true,
+    "t": 1798883541.313025
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DtKamNVH9oZtWRFz75CAordGJRbcMHWYm1Q6dqyypump",
+    "name": "Folio",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FOLIO",
+    "t": 1798883634.7820942
    }
   ],
   "uebersicht": 1798881515.9040482
