@@ -1308,35 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11251,
+ "laeufe": 11252,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798892814.7548892
   ],
   "stunde": [
-   {
-    "dauer": 52.08087158203125,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "F7nBpoJDfbDkadxcjtzUUnDvXDVRAVezuTtNXwKpump",
-    "name": "Koko The Goat",
-    "sol": 85.005359097,
-    "spaet": false,
-    "symbol": "Koko",
-    "t": 1798889909.959223
-   },
-   {
-    "dauer": 1.2232236862182617,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DSUmzPhr37MZ5S7dibzHiQmWMY3xHLaeq8UAu59npump",
-    "name": "AgenC",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "AGENC",
-    "t": 1798889956.189891
-   },
    {
     "dauer": 0.8730165958404541,
     "ersteller_verkauft": false,
@@ -1892,6 +1870,22 @@
     "spaet": false,
     "symbol": "Baybuhh!!",
     "t": 1798893134.7161539
+   },
+   {
+    "dauer": 53.29430890083313,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "BLKZt22MTEV8bLxSDkBfPjYtCEWm67R4fK9CYpXowvqA",
+    "name": "Golden Crab",
+    "sol": 0.08294400100000002,
+    "spaet": false,
+    "symbol": "GOLDENCR",
+    "t": 1798893502.3180606
+   },
+   {
+    "mint": "DodtSGbTWYNnGxM6xzYcPaq6rC35LL6iw25Fb7Rapump",
+    "spaet": true,
+    "t": 1798893573.4102888
    }
   ],
   "uebersicht": 1798893114.6972885
