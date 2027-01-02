@@ -1308,33 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11262,
+ "laeufe": 11263,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798896757.40849
+  ],
   "stunde": [
-   {
-    "dauer": 38.76694893836975,
-    "ersteller_verkauft": true,
-    "kaeufer": 14,
-    "mint": "8EK3wPdgWaB7shtPFYk7KXuhBDSDX1anQUc3uN7spump",
-    "name": "SPEEDCOIN",
-    "sol": 0.2798441230000001,
-    "spaet": false,
-    "symbol": "SPEED",
-    "t": 1798893124.605506
-   },
-   {
-    "dauer": 197.76915287971497,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "2LdQqp2yKe7SzrywWYz52965E3P3jawTkvQTkD5Fpump",
-    "name": "AllHailBaby",
-    "sol": 0.7389621170000007,
-    "spaet": false,
-    "symbol": "Baybuhh!!",
-    "t": 1798893134.7161539
-   },
    {
     "dauer": 53.29430890083313,
     "ersteller_verkauft": true,
@@ -1435,9 +1415,20 @@
     "mint": "7ZgjZidKCMJqroggSbnmtgHtWWNiMLXVxUTActT9pump",
     "spaet": true,
     "t": 1798896177.8493345
+   },
+   {
+    "dauer": 504.6907169818878,
+    "ersteller_verkauft": false,
+    "kaeufer": 538,
+    "mint": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+    "name": "XGames",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "XGames",
+    "t": 1798896619.9120977
    }
   ],
-  "uebersicht": 1798893114.6972885
+  "uebersicht": 1798896757.40849
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
