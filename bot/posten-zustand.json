@@ -1304,18 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11176,
+ "laeufe": 11177,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798871743.653769
   ],
   "stunde": [
-   {
-    "mint": "4XXL8PQ2r2fRC2HMNAGSiwVjaH6YJkBnYnPGZaN9pump",
-    "spaet": true,
-    "t": 1798869249.2975736
-   },
    {
     "mint": "5GopVcL7yF5xwntDMkb6GPdP6ECUHfwsMBfNSEebpump",
     "spaet": true,
@@ -1428,6 +1423,22 @@
     "spaet": false,
     "symbol": "WNN",
     "t": 1798872546.7331328
+   },
+   {
+    "dauer": 148.40801572799683,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "9CrA3NCpjxmAXRpccKSA2bJVqTvBCssPA8Qcd1czNUrZ",
+    "name": "Garvi Bear",
+    "sol": 0.023359272999999733,
+    "spaet": false,
+    "symbol": "GARVI",
+    "t": 1798872665.8519926
+   },
+   {
+    "mint": "7S6DBGaG5tjRTehaPN4124BDQuaVDnqrko7WsJj1pump",
+    "spaet": true,
+    "t": 1798872691.4927886
    }
   ],
   "uebersicht": 1798869902.9289355
