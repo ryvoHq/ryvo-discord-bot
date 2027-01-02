@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11204,
+ "laeufe": 11205,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,33 +1312,6 @@
    1798877575.1793244
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "12RBjWSJUWS5MqgicLY7k4Gjg4wZwkwuo1Tb7rZNpump",
-    "name": "United Oil Asset Fund",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "UOAF",
-    "t": 1798876784.396225
-   },
-   {
-    "mint": "4nCAoWv9areFZ6fgPhyHWS3YYd2PCV9fD5qsYYU9pump",
-    "spaet": true,
-    "t": 1798876825.7072184
-   },
-   {
-    "dauer": 102.6779510974884,
-    "ersteller_verkauft": true,
-    "kaeufer": 11,
-    "mint": "29X8Tq8HkfqJ1RpTd4eiZMCq3jRShHNcgfHZ4boxpump",
-    "name": "SELLOUT",
-    "sol": 0.7848615669999994,
-    "spaet": false,
-    "symbol": "SELLOUT",
-    "t": 1798876924.2603183
-   },
    {
     "mint": "6A5PQ2hkXDtbRU6eCiXTCzYRWjLLnTEarrzJbu3Qpump",
     "spaet": true,
@@ -1450,6 +1423,11 @@
     "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
     "spaet": true,
     "t": 1798879761.929002
+   },
+   {
+    "mint": "VEwDrPgckR5zjtf6MFzivrKexMED7cEUtuth2S6pump",
+    "spaet": true,
+    "t": 1798880341.9650872
    }
   ],
   "uebersicht": 1798877875.238662
