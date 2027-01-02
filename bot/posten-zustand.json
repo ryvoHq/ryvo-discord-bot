@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-01",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11088,
+ "laeufe": 11089,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1479,6 +1479,17 @@
     "spaet": false,
     "symbol": "WIF",
     "t": 1798847780.6775646
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AWPnehJqaR83m4Gy3JDQyBL2ijMmLusZr17uEm5dpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798848070.7961469
    }
   ],
   "uebersicht": 1798847261.1434975
@@ -1526,12 +1537,12 @@
    "zeit": 1798840882.0909598
   },
   "fvg:xyz:SP500": {
-   "t": 1798732800000,
-   "zeit": 1798736446.1571612
+   "t": 1798844400000,
+   "zeit": 1798848160.4175963
   },
   "fvg:xyz:XYZ100": {
-   "t": 1798732800000,
-   "zeit": 1798736446.1571612
+   "t": 1798844400000,
+   "zeit": 1798848160.4175963
   },
   "smt:BTC:ETH": {
    "t": 1798812000000,
