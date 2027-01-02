@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11220,
+ "laeufe": 11221,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,22 +1313,6 @@
    1798884587.7383416
   ],
   "stunde": [
-   {
-    "mint": "GXhU2zyAogGbgy9rmmwJPKTLq62GoyR7k5wQQkJJ7Vo6",
-    "spaet": true,
-    "t": 1798881350.5260258
-   },
-   {
-    "dauer": 204.87767386436462,
-    "ersteller_verkauft": true,
-    "kaeufer": 18,
-    "mint": "9mC8XNqcf3qfa94ESEDvC8iCAGyrwdJWj5bJ3dAEpump",
-    "name": "FreakHouse",
-    "sol": 0.04000091600000021,
-    "spaet": false,
-    "symbol": "FHC",
-    "t": 1798881463.9720564
-   },
    {
     "dauer": 90.82446122169495,
     "ersteller_verkauft": true,
@@ -1560,9 +1544,42 @@
     "mint": "BdzBc6qmcyYT8iKkQetcjFPcQCmZWfLst7wtqBTpump",
     "spaet": true,
     "t": 1798884731.8542275
+   },
+   {
+    "dauer": 1.6630373001098633,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8XW7PiP3GhWwHMFW5Pjn6SfUMw2CE26kBtSuUqxepump",
+    "name": "Gabor Hollbeck",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "GABORH",
+    "t": 1798885117.6942542
+   },
+   {
+    "dauer": 4.581161022186279,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Gjwe6LTUhxGyCVJDYwKcUW1qWjNW4LjwikarNUCSpump",
+    "name": "Peter Kim",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PETER",
+    "t": 1798885120.6147485
+   },
+   {
+    "dauer": 7.317253828048706,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6ui8CZaJa65bQhbh7CpAgUjeKKd11noa8KTt8u3Zpump",
+    "name": "Jamil XT",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "JAMIL",
+    "t": 1798885123.354119
    }
   ],
-  "uebersicht": 1798881515.9040482
+  "uebersicht": 1798885187.538398
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
