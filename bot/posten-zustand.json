@@ -1308,51 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11282,
+ "laeufe": 11283,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798899798.5523412
   ],
   "stunde": [
-   {
-    "dauer": 151.66598987579346,
-    "ersteller_verkauft": true,
-    "kaeufer": 144,
-    "mint": "FTj24hpwArW8KLZa4chDd6NV9HvtR9H4F3fY2yrYpump",
-    "name": "99%",
-    "sol": 69.16069600600002,
-    "spaet": false,
-    "symbol": "99%",
-    "t": 1798898384.8152459
-   },
-   {
-    "dauer": 435.22664856910706,
-    "ersteller_verkauft": true,
-    "kaeufer": 89,
-    "mint": "2tQWJQK7gQ37682kp9GZkhYGVSSLyEpaSr5hEu2Lkmur",
-    "name": "Warcoin",
-    "sol": 87.51742704699996,
-    "spaet": false,
-    "symbol": "WAR",
-    "t": 1798898455.5845532
-   },
-   {
-    "mint": "DbB2SFNGRTpgLugYnDcCxGd1EAuNuMCXgwgixqUtpump",
-    "spaet": true,
-    "t": 1798898496.2163296
-   },
-   {
-    "dauer": 39.59601449966431,
-    "ersteller_verkauft": false,
-    "kaeufer": 34,
-    "mint": "8THDc9SK8AsLWfgUDVzvHp21TB4YestnaxEdrLV9pump",
-    "name": "Magic Carpet Flight",
-    "sol": 84.61940948099995,
-    "spaet": false,
-    "symbol": "MCF",
-    "t": 1798898622.2006812
-   },
    {
     "dauer": 104.63859438896179,
     "ersteller_verkauft": true,
@@ -1526,6 +1488,38 @@
     "mint": "9QLhTdnmkh6ejkreVFu6LFuYQSAaCA9eTrni5WkNpump",
     "spaet": true,
     "t": 1798901754.3916895
+   },
+   {
+    "mint": "4hwyuSKowbswJTtkmHfrYke52DCAz1juuPrbKaWMpump",
+    "spaet": true,
+    "t": 1798901958.9639492
+   },
+   {
+    "mint": "Ame6TgGv6N5CjhmddvY48WdWK7aHAUxzhHWQeEFqpump",
+    "spaet": true,
+    "t": 1798901975.4149406
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Gr6KsXB962Y6eg41TbCj45M1RQhhuUUy87BhuSC4pump",
+    "name": "Trump Account Crytpo Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TACR",
+    "t": 1798902019.6369536
+   },
+   {
+    "dauer": 17.915600776672363,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "7apEMuwbKQ4otJ1YLfxd5A4m2pxsGkDAqzijc41zpump",
+    "name": "rocket cheating",
+    "sol": 2.581844813,
+    "spaet": false,
+    "symbol": "nvidiaho",
+    "t": 1798902189.1485894
    }
   ],
   "uebersicht": 1798900398.8814623
@@ -1581,12 +1575,12 @@
    "zeit": 1798848160.4175963
   },
   "smt:BTC:ETH": {
-   "t": 1798866000000,
-   "zeit": 1798869896.2741013
+   "t": 1798898400000,
+   "zeit": 1798902237.6090355
   },
   "smt:xyz:SP500:xyz:XYZ100": {
-   "t": 1798866000000,
-   "zeit": 1798869896.2741013
+   "t": 1798898400000,
+   "zeit": 1798902237.6090355
   }
  },
  "status_nachricht": "1575110333385801839",
