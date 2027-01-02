@@ -1308,60 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11291,
+ "laeufe": 11292,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 64.41264486312866,
-    "ersteller_verkauft": true,
-    "kaeufer": 56,
-    "mint": "77a1R2bZpg8af9r4tMCnDQstxnajHzTnjvdT8NFppump",
-    "name": "appol",
-    "sol": 85.91649463399996,
-    "spaet": false,
-    "symbol": "Appol",
-    "t": 1798900808.2224238
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "9DBbQw8dUwRbrHMJP1ifDfmWcgRJ5KHsNHGH8g7Xpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798900811.9073868
-   },
-   {
-    "mint": "49GySFEHuS5UhmDnffpt2jjwsQdZs8DHAfosC3r8pump",
-    "spaet": true,
-    "t": 1798900870.8719683
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "VMgqd9Xp7zNJgLcwj5KwsqqR9UdtLbJwgnJZZrBpump",
-    "name": "National Banking Currency",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "NBC",
-    "t": 1798900960.9859006
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "2YX2b1hBvq8WrcEovgAW15pndy52vc9fHywvktVapump",
-    "name": "Variational",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "VAR",
-    "t": 1798901084.797802
-   },
    {
     "dauer": 57.8275191783905,
     "ersteller_verkauft": false,
@@ -1531,9 +1482,31 @@
     "mint": "2fqMuP9XbScdetRbVBnWzrjdKnpyzXwKRHnitrqXgrok",
     "spaet": true,
     "t": 1798904233.3470187
+   },
+   {
+    "dauer": 61.66721510887146,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "29YCAvaEYd4DAUVuGdQj54ND4d9AwRLgFthU9QUFpump",
+    "name": "ONIT5000",
+    "sol": 0.4821302070000003,
+    "spaet": false,
+    "symbol": "ONIT5000",
+    "t": 1798904515.7121406
+   },
+   {
+    "dauer": 651.6883773803711,
+    "ersteller_verkauft": true,
+    "kaeufer": 54,
+    "mint": "FNW23Bc4VeAcqoRd4vk5ZY7UJ9YmTm5G7pNVPpJYQPBa",
+    "name": "XGames",
+    "sol": 26.33738995400001,
+    "spaet": false,
+    "symbol": "XGames",
+    "t": 1798904547.037565
    }
   ],
-  "uebersicht": 1798900398.8814623
+  "uebersicht": 1798904701.8094554
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
