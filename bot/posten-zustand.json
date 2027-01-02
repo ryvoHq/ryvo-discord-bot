@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11114,
+ "laeufe": 11115,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1584,6 +1584,27 @@
     "spaet": false,
     "symbol": "WI",
     "t": 1798854788.6986125
+   },
+   {
+    "mint": "2RH5KkDJ4mUMkHKRzqLZFFRX8JX53CiGFSSEbTd5pump",
+    "spaet": true,
+    "t": 1798855418.0428002
+   },
+   {
+    "dauer": 4.373825311660767,
+    "ersteller_verkauft": false,
+    "kaeufer": 13,
+    "mint": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
+    "name": "War Inu",
+    "sol": 84.126835348,
+    "spaet": false,
+    "symbol": "WI",
+    "t": 1798855443.3832018
+   },
+   {
+    "mint": "98Pk96yBNFKTgkk5BRWocqwagZh5Dt3Unhr9QFGZpump",
+    "spaet": true,
+    "t": 1798855458.4028773
    }
   ],
   "uebersicht": 1798854635.6065192
@@ -1627,8 +1648,8 @@
    "zeit": 1798844521.2913435
   },
   "fvg:xyz:GOLD": {
-   "t": 1798837200000,
-   "zeit": 1798840882.0909598
+   "t": 1798851600000,
+   "zeit": 1798855578.1572921
   },
   "fvg:xyz:SP500": {
    "t": 1798844400000,
