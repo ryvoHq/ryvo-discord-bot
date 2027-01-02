@@ -1304,16 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11213,
+ "laeufe": 11214,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798883087.577413
+  ],
   "stunde": [
-   {
-    "mint": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
-    "spaet": true,
-    "t": 1798879469.7668467
-   },
    {
     "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
     "spaet": true,
@@ -1496,6 +1493,17 @@
     "spaet": false,
     "symbol": "SM",
     "t": 1798882755.978256
+   },
+   {
+    "dauer": 463.8487150669098,
+    "ersteller_verkauft": true,
+    "kaeufer": 592,
+    "mint": "EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P",
+    "name": "True Eve",
+    "sol": 85.00536114399968,
+    "spaet": false,
+    "symbol": "EVE",
+    "t": 1798883059.8439465
    }
   ],
   "uebersicht": 1798881515.9040482
