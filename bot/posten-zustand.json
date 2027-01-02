@@ -1304,18 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11214,
+ "laeufe": 11215,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798883087.577413
   ],
   "stunde": [
-   {
-    "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
-    "spaet": true,
-    "t": 1798879761.929002
-   },
    {
     "mint": "VEwDrPgckR5zjtf6MFzivrKexMED7cEUtuth2S6pump",
     "spaet": true,
@@ -1504,6 +1499,28 @@
     "spaet": false,
     "symbol": "EVE",
     "t": 1798883059.8439465
+   },
+   {
+    "dauer": 142.27772903442383,
+    "ersteller_verkauft": true,
+    "kaeufer": 67,
+    "mint": "H7VDGvhZ2DJ3N8RV3LjNXEcv23KNwpEd2Gsz5NMdAJbR",
+    "name": "Oblit",
+    "sol": 85.08948519599996,
+    "spaet": false,
+    "symbol": "OBLIT",
+    "t": 1798883092.931534
+   },
+   {
+    "dauer": 244.62957620620728,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "3cT9XV2d1qUGs6Dz1dJo7RU9GHNS1t7YnXmTEnuVy5G3",
+    "name": "Frosty Burger",
+    "sol": 0.16036999200000007,
+    "spaet": false,
+    "symbol": "FROSTYBU",
+    "t": 1798883124.707329
    }
   ],
   "uebersicht": 1798881515.9040482
