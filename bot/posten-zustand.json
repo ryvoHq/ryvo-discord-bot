@@ -1308,57 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11243,
+ "laeufe": 11244,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798887931.1348379
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 1.9299342632293701,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Byt9SDM7JocinMho2Y6ptVEkfjJJJCtAgRCqSH5tpump",
-    "name": "NyxEdge",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "NYXEDGE",
-    "t": 1798887678.7421973
-   },
-   {
-    "dauer": 3.4334402084350586,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Gd59KL1VCgzBCrhcQerVHkAKFiXPCjNKJfaYB5hzpump",
-    "name": "TachyonCast",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "TACHCAST",
-    "t": 1798887680.249169
-   },
-   {
-    "dauer": 1.1094207763671875,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "5i2427ux1cD4spN89L8XroQYVYfvPa2giM9LbrSQpump",
-    "name": "ZeroHub",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "ZEROHUB",
-    "t": 1798887690.764411
-   },
-   {
-    "dauer": 829.6284158229828,
-    "ersteller_verkauft": true,
-    "kaeufer": 522,
-    "mint": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump",
-    "name": "Bool",
-    "sol": 83.94269637199974,
-    "spaet": false,
-    "symbol": "Bool",
-    "t": 1798887711.1149676
-   },
    {
     "mint": "42cmKP3EUmE5sTjSLG9243EWrrWpZubzdivi2SAFpump",
     "spaet": true,
@@ -1691,6 +1645,16 @@
     "spaet": false,
     "symbol": "USE",
     "t": 1798891241.6383798
+   },
+   {
+    "mint": "xFKXtvzpc5f8uiih9PPLdBMs6oqVVWJ8cnShxeuB6dY",
+    "spaet": true,
+    "t": 1798891394.3353782
+   },
+   {
+    "mint": "D4dN4BTTxzhjrVqLpju5wa45Q4izp7yo3DWqtou4pump",
+    "spaet": true,
+    "t": 1798891396.350144
    }
   ],
   "uebersicht": 1798889469.5843368
