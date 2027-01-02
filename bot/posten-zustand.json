@@ -1308,30 +1308,15 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11230,
+ "laeufe": 11231,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798884587.7383416,
-   1798887031.1396222
+   1798887031.1396222,
+   1798887931.1348379
   ],
   "stunde": [
-   {
-    "mint": "7iB9mGJmfdERBRkKR6BNseg5UhSq3yDvCtHk19NYpump",
-    "spaet": true,
-    "t": 1798884032.3000412
-   },
-   {
-    "dauer": 352.20712661743164,
-    "ersteller_verkauft": true,
-    "kaeufer": 446,
-    "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
-    "name": "Monstead",
-    "sol": 85.24873353199987,
-    "spaet": false,
-    "symbol": "MONSTEAD",
-    "t": 1798884305.609699
-   },
    {
     "mint": "Cu7UpLih1WowA8jvfXKJoFQvE6BRfhdyB2eVka7Wpump",
     "spaet": true,
@@ -1820,6 +1805,83 @@
     "mint": "9FW5mEkCnv11H2s3uKCB4THi3nqkiFr5Cde2c3zfVuvz",
     "spaet": true,
     "t": 1798887481.2071078
+   },
+   {
+    "dauer": 2.041320562362671,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Amqot5JZFxqaazBMoNsrKFCdA8d5tRVWxFuYcXshpump",
+    "name": "MantisNode",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MANTNODE",
+    "t": 1798887636.1364195
+   },
+   {
+    "dauer": 3.6106882095336914,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8ET9JuwWjXzJPPwsCEtS5yXwZkAndvTb2wxSXZaZpump",
+    "name": "ViperKit",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "VIPEKIT",
+    "t": 1798887637.7058718
+   },
+   {
+    "dauer": 4.901257038116455,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "G37XthgXkujhqzNAzHy4WLitRp7U7yUTdC9aqF9tpump",
+    "name": "SpectraHub",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SPECHUB",
+    "t": 1798887638.9965148
+   },
+   {
+    "dauer": 1.9299342632293701,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Byt9SDM7JocinMho2Y6ptVEkfjJJJCtAgRCqSH5tpump",
+    "name": "NyxEdge",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NYXEDGE",
+    "t": 1798887678.7421973
+   },
+   {
+    "dauer": 3.4334402084350586,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Gd59KL1VCgzBCrhcQerVHkAKFiXPCjNKJfaYB5hzpump",
+    "name": "TachyonCast",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "TACHCAST",
+    "t": 1798887680.249169
+   },
+   {
+    "dauer": 1.1094207763671875,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5i2427ux1cD4spN89L8XroQYVYfvPa2giM9LbrSQpump",
+    "name": "ZeroHub",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "ZEROHUB",
+    "t": 1798887690.764411
+   },
+   {
+    "dauer": 829.6284158229828,
+    "ersteller_verkauft": true,
+    "kaeufer": 522,
+    "mint": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump",
+    "name": "Bool",
+    "sol": 83.94269637199974,
+    "spaet": false,
+    "symbol": "Bool",
+    "t": 1798887711.1149676
    }
   ],
   "uebersicht": 1798885187.538398
