@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11202,
+ "laeufe": 11203,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,17 +1312,6 @@
    1798877575.1793244
   ],
   "stunde": [
-   {
-    "dauer": 137.64138746261597,
-    "ersteller_verkauft": false,
-    "kaeufer": 14,
-    "mint": "6oP4b1ZSxGJ3gaupJiMaQbwhETPWMJYu8wvWxwKxpump",
-    "name": "Kenneth DIE",
-    "sol": 0.2743312160000001,
-    "spaet": false,
-    "symbol": "DIE",
-    "t": 1798876198.8051631
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1467,6 +1456,11 @@
     "mint": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
     "spaet": true,
     "t": 1798879469.7668467
+   },
+   {
+    "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
+    "spaet": true,
+    "t": 1798879761.929002
    }
   ],
   "uebersicht": 1798877875.238662
