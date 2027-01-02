@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11223,
+ "laeufe": 11224,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1313,22 +1313,6 @@
    1798884587.7383416
   ],
   "stunde": [
-   {
-    "mint": "8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump",
-    "spaet": true,
-    "t": 1798881981.6045222
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "TpkzbEB7Gxm6njeDGhkWEqem4SFKjGoTCUEn7xBpump",
-    "name": "Trump Account Crytpo Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798882014.54543
-   },
    {
     "dauer": 180.11619639396667,
     "ersteller_verkauft": false,
@@ -1490,6 +1474,22 @@
     "spaet": false,
     "symbol": "VGS",
     "t": 1798885291.7588952
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "yXW2rUPREHhaLL1h5g6fWG6tbJDQh5Vuuz9FD3qpump",
+    "name": "TACR",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TACR",
+    "t": 1798885572.9397442
+   },
+   {
+    "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
+    "spaet": true,
+    "t": 1798885695.3425126
    }
   ],
   "uebersicht": 1798885187.538398
