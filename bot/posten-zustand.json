@@ -1304,34 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11180,
+ "laeufe": 11181,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798871743.653769
   ],
   "stunde": [
-   {
-    "mint": "HbVToNGytNpsvx1pec1B91cUs8awnNDoeUAi5BUJpump",
-    "spaet": true,
-    "t": 1798870103.0486171
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "KK2aUvGyNKjv4yvuY2ZUhfJHeZXao3QG9JrjJf2pump",
-    "name": "TACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798870120.9585352
-   },
-   {
-    "mint": "4ZPbNAawgPg5smRREXyYTQEaxZ8K4YbPgoHWQvHLpump",
-    "spaet": true,
-    "t": 1798870152.1882882
-   },
    {
     "mint": "26pRuE3LcstwbCVDySYPMtgKksHriWHSvUjGi8Xmpump",
     "spaet": true,
@@ -1461,6 +1440,33 @@
     "spaet": false,
     "symbol": "DOGE",
     "t": 1798873569.1450286
+   },
+   {
+    "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump",
+    "spaet": true,
+    "t": 1798873635.5700328
+   },
+   {
+    "dauer": 154.55390119552612,
+    "ersteller_verkauft": true,
+    "kaeufer": 28,
+    "mint": "7RQTJTaM8xZDp59nphfhrPm1RRHd8tbUGGL3EwDbFjEZ",
+    "name": "Tiny Koala",
+    "sol": 0.1657648359999998,
+    "spaet": false,
+    "symbol": "KOALA",
+    "t": 1798873738.414997
+   },
+   {
+    "dauer": 126.28876686096191,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "CJ8M6btJEkA9WvqNGj8Lb2ja63aEwTnbfR3F5pK6pump",
+    "name": "ROCKET CAT",
+    "sol": -0.07633576899999997,
+    "spaet": false,
+    "symbol": "$ROCKET$",
+    "t": 1798873780.1844952
    }
   ],
   "uebersicht": 1798869902.9289355
