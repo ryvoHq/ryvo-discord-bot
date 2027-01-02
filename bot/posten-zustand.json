@@ -1,7 +1,7 @@
 {
  "aktien_tag": "2027-01-01",
  "board_nachricht": "1575119657957064872",
- "chart_tag": "2027-01-01",
+ "chart_tag": "2027-01-02",
  "ebenen_krypto": "2027-01-02",
  "ebenen_trad": "2027-01-01",
  "ezb_tag": "2026-12-31",
@@ -1297,25 +1297,20 @@
   "https://www.thenationalnews.com/news/mena/2026/11/24/iraqs-pm-orders-federal-takeover-of-kurdistan-oil-exports-border-crossings-and-oilfields-in-disputed-areas/"
  ],
  "indizes_tag": "2027-01-01",
- "krypto_tag": "2027-01-01",
+ "krypto_tag": "2027-01-02",
  "lab_log_tag": "2027-01-01",
  "lab_scan": "2027-01-02",
  "lab_tageslog": [
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11177,
+ "laeufe": 11178,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798871743.653769
   ],
   "stunde": [
-   {
-    "mint": "5GopVcL7yF5xwntDMkb6GPdP6ECUHfwsMBfNSEebpump",
-    "spaet": true,
-    "t": 1798869435.0086467
-   },
    {
     "dauer": 229.80168795585632,
     "ersteller_verkauft": false,
@@ -1439,6 +1434,17 @@
     "mint": "7S6DBGaG5tjRTehaPN4124BDQuaVDnqrko7WsJj1pump",
     "spaet": true,
     "t": 1798872691.4927886
+   },
+   {
+    "dauer": 61.484073638916016,
+    "ersteller_verkauft": true,
+    "kaeufer": 17,
+    "mint": "3iALKcRrEHnD6jzj4Bn2gsrftR9p72TjypQzy5Jymh7G",
+    "name": "SharkV",
+    "sol": 0.7712184310000001,
+    "spaet": false,
+    "symbol": "SHARKV",
+    "t": 1798873110.380278
    }
   ],
   "uebersicht": 1798869902.9289355
