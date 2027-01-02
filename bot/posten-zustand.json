@@ -6,6 +6,10 @@
  "ebenen_trad": "2027-01-01",
  "ezb_tag": "2026-12-31",
  "gesehen": [
+  "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+  "https://www.moneycontrol.com/news/business/economy/oil-prices-face-fresh-upside-risk-after-us-israel-strikes-on-iran-14115287.html",
+  "https://www.livemint.com/money/personal-finance/cbic-revises-gold-silver-and-edible-oil-import-tariff-values-from-1-january-2027-what-it-means-for-your-pocket-11798876727108.html",
   "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
   "https://www.livemint.com/money/personal-finance/sukanya-samriddhi-yojana-2027-8-2-interest-rate-retained-for-jan-mar-2027-check-deposit-withdrawal-and-tax-benefits-11798855631533.html",
   "https://www.morningstar.com/news/marketwatch/20270101112/oil-prices-climb-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran",
@@ -1304,42 +1308,14 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11228,
+ "laeufe": 11229,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798883687.5107474,
    1798884587.7383416,
    1798887031.1396222
   ],
   "stunde": [
-   {
-    "dauer": 945.3443417549133,
-    "ersteller_verkauft": false,
-    "kaeufer": 493,
-    "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
-    "name": "America on Hold",
-    "sol": 82.82577154800005,
-    "spaet": false,
-    "symbol": "AOH",
-    "t": 1798883529.8161802
-   },
-   {
-    "mint": "6jT5nLCgN2CsduUsvBB9bPAALvSK5qLQJutkh63gpump",
-    "spaet": true,
-    "t": 1798883541.313025
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "DtKamNVH9oZtWRFz75CAordGJRbcMHWYm1Q6dqyypump",
-    "name": "Folio",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FOLIO",
-    "t": 1798883634.7820942
-   },
    {
     "mint": "7iB9mGJmfdERBRkKR6BNseg5UhSq3yDvCtHk19NYpump",
     "spaet": true,
@@ -1509,6 +1485,171 @@
     "spaet": false,
     "symbol": "Krillion",
     "t": 1798886974.0371644
+   },
+   {
+    "dauer": 2.1929805278778076,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6ckhb3NoLfNFMzpFWBnd74LDQHmz7H3rLe4pxM8cpump",
+    "name": "FluxCore",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "FLUXCORE",
+    "t": 1798887267.8951678
+   },
+   {
+    "dauer": 3.9214539527893066,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4MSEe2CR1T7QXK6HAWnM3BedgtqpvtgL6UnBb5E2pump",
+    "name": "AegisRun",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AEGIRUN",
+    "t": 1798887269.6267273
+   },
+   {
+    "dauer": 5.99250340461731,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ErncRQAaJX1gZ1QrbSwrqb5XgnofHkcrwET7mYBGpump",
+    "name": "AegisGrid",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AEGIGRID",
+    "t": 1798887271.697862
+   },
+   {
+    "dauer": 1.7702739238739014,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "EbaS4yv4guxR55ZwoV4NQmKrUQhD5P446fQxqvaRpump",
+    "name": "VortexPulse",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "VORTPULS",
+    "t": 1798887283.8465588
+   },
+   {
+    "dauer": 3.875779628753662,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4d4omFXNQ1Q2r5o6ptLxNd3VtsrT7TFhbHusZQrRpump",
+    "name": "SpectraMesh",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "SPECMESH",
+    "t": 1798887285.952279
+   },
+   {
+    "dauer": 5.466500520706177,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "5oMpsDTLZYtYyJ66NaiKCfeGa1GhjRjRbLUoJnjSpump",
+    "name": "AegisPay",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AEGIPAY",
+    "t": 1798887287.5458865
+   },
+   {
+    "dauer": 2.239851236343384,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ACxfxBmXAs1CrLsyH5YDpQSqHdjwnipRefZcTsAUpump",
+    "name": "VeloxOps",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "VELOOPS",
+    "t": 1798887299.6458192
+   },
+   {
+    "dauer": 3.872758150100708,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2TugFWGoYCaxtXgogJfodSRboY6y96yH1d7f1WVrpump",
+    "name": "BorealNet",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "BORENET",
+    "t": 1798887301.2802904
+   },
+   {
+    "dauer": 6.329740047454834,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "JBytArP5simqE2V8FJPpRws5MatPeYCgAArEUwAnpump",
+    "name": "NyxFlow",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NYXFLOW",
+    "t": 1798887303.7390115
+   },
+   {
+    "dauer": 1.2140743732452393,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "6G9NcdFZLP6oEqxkEj4Dcv1NbSGeNj8agSQXgHRkpump",
+    "name": "HelioSwap",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "HELISWAP",
+    "t": 1798887314.5131047
+   },
+   {
+    "dauer": 3.0093843936920166,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "BQJH4F86KLis2gt65eRYWkfjFeebGCrftGb2Gbkzpump",
+    "name": "NyxLab",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "NYXLAB",
+    "t": 1798887316.3139477
+   },
+   {
+    "dauer": 4.199914216995239,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "HNmhNBEdenT1p2GCwBH2rn7rBovzK4LiCnzAfBjDpump",
+    "name": "PulsarVM",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "PULSVM",
+    "t": 1798887317.509299
+   },
+   {
+    "dauer": 0.8241844177246094,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9EZTNMeBod1bnJFbZA7YwkmaVKiP2R9Ui8cRbCAYpump",
+    "name": "ApexNode",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "APEXNODE",
+    "t": 1798887326.0923584
+   },
+   {
+    "dauer": 1.9843425750732422,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GrfrLigYV6W95RUWrpmWfrhqXMvSUQQvcKQjTU1Upump",
+    "name": "LumenEdge",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "LUMEEDGE",
+    "t": 1798887327.254857
+   },
+   {
+    "dauer": 3.203864336013794,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "CawQbpt6aD4JNLmcmUU1gXonJ9zaYgqMrwV7fg7Spump",
+    "name": "AegisVM",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AEGIVM",
+    "t": 1798887328.4771643
    }
   ],
   "uebersicht": 1798885187.538398
