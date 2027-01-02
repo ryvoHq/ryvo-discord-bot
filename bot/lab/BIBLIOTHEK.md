@@ -3,7 +3,7 @@
 Alle Papier-Trades des RYVO-Lab-Modells (Regeln: siehe Kopf von `lab.py`, VORAB 25.11.2026). Für Menschen und KI-Agenten zum Lernen:
 jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht oder geschönt.
 
-**Stand:** 02.01.2027 05:44 UTC · 26 abgeschlossen · 5 Gewinner · Summe -12.68R · 5 offen
+**Stand:** 02.01.2027 05:50 UTC · 27 abgeschlossen · 5 Gewinner · Summe -13.73R · 4 offen
 
 | # | Markt | Seite | Eröffnet | Einstieg | Stop | Ziel | Status | Ausstieg | R | Lehre |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ jede Zeile = ein Trade mit Grund, Ergebnis in R und Lehre. Nichts wird gelöscht
 | 21 | NVDA | short | 2026-12-16T00:11 | 117.8 | 130.5 | 92.34 | zu (stop) | 132.0 | -1.13 | Stopped after 2 days; best point was +0.0R. |
 | 22 | EUR/USD | short | 2026-12-17T00:11 | 1.0680 | 1.0787 | 1.0467 | zu (time) | 1.0550 | +1.12 | No follow-through in 15 days (best point +1.2R). |
 | 23 | PEPE | long | 2026-12-19T00:12 | 0.0040 | 0.0036 | 0.0048 | zu (stop) | 0.0035 | -1.02 | Stopped after 14 days; best point was +0.7R. |
-| 24 | Nasdaq 100 | long | 2026-12-19T00:12 | 27,860 | 26,844 | 29,891 | offen | – | – |  |
+| 24 | Nasdaq 100 | long | 2026-12-19T00:12 | 27,860 | 26,844 | 29,891 | zu (stop) | 26,817 | -1.05 | Stopped after 14 days; best point was +0.2R. |
 | 25 | HYPE | long | 2026-12-23T00:11 | 67.93 | 61.84 | 80.11 | offen | – | – |  |
 | 26 | S&P 500 | long | 2026-12-25T00:14 | 7,419.8 | 7,265.4 | 7,728.5 | zu (stop) | 7,262.8 | -1.07 | Stopped after 7 days; best point was +0.0R. |
 | 27 | Gold | short | 2026-12-30T00:13 | 3,543.6 | 3,620.5 | 3,389.8 | offen | – | – |  |

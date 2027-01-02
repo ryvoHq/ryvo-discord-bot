@@ -469,10 +469,15 @@
   "stop": 26844.285714285714,
   "ziel": 29891.428571428572,
   "grund": "Daily close 27,851 above the prior 20-day high 27,776 and above the 50-day average 27,025.",
-  "status": "offen",
+  "status": "zu",
   "hoch": 28099.0,
-  "tief": 26845.0,
-  "nachricht": "1583638109575450775"
+  "tief": 26817.0,
+  "nachricht": "1583638109575450775",
+  "ausgang": "stop",
+  "ausstieg": 26817.0,
+  "geschlossen": "2027-01-02T05:49:59.307458+00:00",
+  "r": -1.05,
+  "lehre": "Stopped after 14 days; best point was +0.2R."
  },
  {
   "id": "2026-12-23-HYPE",
