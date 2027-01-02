@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11107,
+ "laeufe": 11108,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,11 +1306,6 @@
    1798853135.380868
   ],
   "stunde": [
-   {
-    "mint": "FmztPEzKv4uXgMHw3QfyiAJuPrwHhnjs8at6MNgCpump",
-    "spaet": true,
-    "t": 1798850062.0765579
-   },
    {
     "mint": "2Qqh9vSHY3y8SRAhM2p7aDNthk78T4mR26kqfh3Mpump",
     "spaet": true,
@@ -1535,6 +1530,28 @@
     "spaet": false,
     "symbol": "RELIQUARY",
     "t": 1798853393.427165
+   },
+   {
+    "dauer": 83.54455375671387,
+    "ersteller_verkauft": true,
+    "kaeufer": 20,
+    "mint": "AefdhjtNDb95rSyLYEZSKEdTVik7KXeKq5Gc3J52n7hu",
+    "name": "gumball",
+    "sol": 0.3312771420000006,
+    "spaet": false,
+    "symbol": "gmbll",
+    "t": 1798853532.2993875
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cwe5SHLiytJbMd3H7xpJFnbGnFTR8YcnqaDDA9tpump",
+    "name": "Federal Crypto Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "FCR",
+    "t": 1798853663.4778194
    }
   ],
   "uebersicht": 1798850908.0234601
