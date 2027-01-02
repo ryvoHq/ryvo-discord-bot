@@ -1304,22 +1304,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11210,
+ "laeufe": 11211,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "vZ2SQ5MSsUVSitsULn6ccrUfTucYXbKPVE3KSUcpump",
-    "name": "Trump Account Crytpo Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798878567.841642
-   },
    {
     "mint": "Gqq1hZEos3VWpincKmrMugfnymHybHfMXswS3H67pump",
     "spaet": true,
@@ -1485,6 +1474,17 @@
     "spaet": false,
     "symbol": "TACR",
     "t": 1798882014.54543
+   },
+   {
+    "dauer": 180.11619639396667,
+    "ersteller_verkauft": false,
+    "kaeufer": 24,
+    "mint": "D2pPKJPrY718g8mwTmcn1WB8Ur1Yd717ZGQy6oKapump",
+    "name": "Golden Gate",
+    "sol": 0.35120521499999857,
+    "spaet": false,
+    "symbol": "Bridge",
+    "t": 1798882260.1114528
    }
   ],
   "uebersicht": 1798881515.9040482
