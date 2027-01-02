@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11207,
+ "laeufe": 11208,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
@@ -1382,9 +1382,25 @@
     "spaet": false,
     "symbol": "GOAT",
     "t": 1798880634.349694
+   },
+   {
+    "mint": "GXhU2zyAogGbgy9rmmwJPKTLq62GoyR7k5wQQkJJ7Vo6",
+    "spaet": true,
+    "t": 1798881350.5260258
+   },
+   {
+    "dauer": 204.87767386436462,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "9mC8XNqcf3qfa94ESEDvC8iCAGyrwdJWj5bJ3dAEpump",
+    "name": "FreakHouse",
+    "sol": 0.04000091600000021,
+    "spaet": false,
+    "symbol": "FHC",
+    "t": 1798881463.9720564
    }
   ],
-  "uebersicht": 1798877875.238662
+  "uebersicht": 1798881515.9040482
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
