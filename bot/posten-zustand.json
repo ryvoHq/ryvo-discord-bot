@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11110,
+ "laeufe": 11111,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,21 +1308,6 @@
    1798854035.3834767
   ],
   "stunde": [
-   {
-    "mint": "7qs32JLywuBLu2tieogjSXQ6MfjtRHBjDsVT6aT4pump",
-    "spaet": true,
-    "t": 1798850743.9555762
-   },
-   {
-    "mint": "Hur2cuyyAijKn7nHDf9Zcp4kPPAnbxBAYip4M1mFpump",
-    "spaet": true,
-    "t": 1798850850.656216
-   },
-   {
-    "mint": "FFrhQzoiZMajC6nkvC4dzD8qVAeKHGowHD3TGfxApump",
-    "spaet": true,
-    "t": 1798850921.0365167
-   },
    {
     "mint": "2bcpSRU8vV3VJsx6bynELM51C2UptyT2RGMhTE4XPQ8C",
     "spaet": true,
@@ -1593,9 +1578,31 @@
     "mint": "BUCcBtr52B9vpbs3veeQPBsi8AYfTtr8cRyjnE6ipump",
     "spaet": true,
     "t": 1798854197.6815732
+   },
+   {
+    "dauer": 1.4746272563934326,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "ByvyEa6Rugwq5cLtzejPShsJbWh9AwWQ5VaA195pz6Un",
+    "name": "MONEYY",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "MONY",
+    "t": 1798854495.403401
+   },
+   {
+    "dauer": 0.9756696224212646,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8Xth87jzEFZKgf2SvPUhvAyRQR66KWSVys7NihA37sh3",
+    "name": "World Peace",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "Peace",
+    "t": 1798854500.3086276
    }
   ],
-  "uebersicht": 1798850908.0234601
+  "uebersicht": 1798854635.6065192
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
