@@ -1308,18 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11270,
+ "laeufe": 11271,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798896757.40849
   ],
   "stunde": [
-   {
-    "mint": "8aVqsvd5aV7WAtpZLZ5mcLJpa97PfvWFHmA1JWSpEXMZ",
-    "spaet": true,
-    "t": 1798895215.301688
-   },
    {
     "dauer": 153.79164147377014,
     "ersteller_verkauft": false,
@@ -1608,6 +1603,28 @@
     "mint": "DbB2SFNGRTpgLugYnDcCxGd1EAuNuMCXgwgixqUtpump",
     "spaet": true,
     "t": 1798898496.2163296
+   },
+   {
+    "dauer": 39.59601449966431,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "8THDc9SK8AsLWfgUDVzvHp21TB4YestnaxEdrLV9pump",
+    "name": "Magic Carpet Flight",
+    "sol": 84.61940948099995,
+    "spaet": false,
+    "symbol": "MCF",
+    "t": 1798898622.2006812
+   },
+   {
+    "dauer": 104.63859438896179,
+    "ersteller_verkauft": true,
+    "kaeufer": 18,
+    "mint": "G3uk81Ndzoz3X69oyXXdormgxfuhsGnPbLkjhmYipump",
+    "name": "Weird Cat",
+    "sol": 0.5676073580000003,
+    "spaet": false,
+    "symbol": "WEIRDCAT",
+    "t": 1798898802.4374526
    }
   ],
   "uebersicht": 1798896757.40849
