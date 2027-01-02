@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11127,
+ "laeufe": 11128,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,27 +1306,6 @@
    1798857378.6168556
   ],
   "stunde": [
-   {
-    "mint": "2RH5KkDJ4mUMkHKRzqLZFFRX8JX53CiGFSSEbTd5pump",
-    "spaet": true,
-    "t": 1798855418.0428002
-   },
-   {
-    "dauer": 4.373825311660767,
-    "ersteller_verkauft": false,
-    "kaeufer": 13,
-    "mint": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
-    "name": "War Inu",
-    "sol": 84.126835348,
-    "spaet": false,
-    "symbol": "WI",
-    "t": 1798855443.3832018
-   },
-   {
-    "mint": "98Pk96yBNFKTgkk5BRWocqwagZh5Dt3Unhr9QFGZpump",
-    "spaet": true,
-    "t": 1798855458.4028773
-   },
    {
     "dauer": 403.15101408958435,
     "ersteller_verkauft": false,
@@ -1493,6 +1472,17 @@
     "spaet": false,
     "symbol": "WW3",
     "t": 1798858944.5725293
+   },
+   {
+    "dauer": 257.37071347236633,
+    "ersteller_verkauft": true,
+    "kaeufer": 65,
+    "mint": "FBGNuMxvS4ypRFvuM1r9G6iMdAmxGok8VTHmLzEH2xxA",
+    "name": "War Inu",
+    "sol": 83.00866811800003,
+    "spaet": false,
+    "symbol": "WI",
+    "t": 1798858996.1722188
    }
   ],
   "uebersicht": 1798858949.1642132
