@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11141,
+ "laeufe": 11142,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,17 +1311,6 @@
    1798862619.763485
   ],
   "stunde": [
-   {
-    "dauer": 259.30825996398926,
-    "ersteller_verkauft": false,
-    "kaeufer": 65,
-    "mint": "ComahiLxregWuHBiNmMqWCowkhvr8q6LHm5qnMGXpump",
-    "name": "PURADA",
-    "sol": 47.72991871899999,
-    "spaet": false,
-    "symbol": "PURADA",
-    "t": 1798859613.0115485
-   },
    {
     "dauer": 471.9378733634949,
     "ersteller_verkauft": true,
@@ -1558,6 +1547,11 @@
     "mint": "DfDWekT6zTUvYAeRy4pFQD43ckq9pyJdTaG2LB4Epump",
     "spaet": true,
     "t": 1798862892.6414118
+   },
+   {
+    "mint": "65GrseARwux5JbRcx6KhQEDrKS6qRWq7Gj9Z51Fgpump",
+    "spaet": true,
+    "t": 1798863202.0903628
    }
   ],
   "uebersicht": 1798862619.763485
