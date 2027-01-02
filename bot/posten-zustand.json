@@ -1304,43 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11192,
+ "laeufe": 11193,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798877275.3249495
+  ],
   "stunde": [
-   {
-    "dauer": 88.67388343811035,
-    "ersteller_verkauft": true,
-    "kaeufer": 38,
-    "mint": "CkJktgoyL22aaLwtJ8TRpAwCxA6PAmfnR5836rToBX6o",
-    "name": "Happy Bear",
-    "sol": 0.25777151400000253,
-    "spaet": false,
-    "symbol": "BEAR",
-    "t": 1798873447.743995
-   },
-   {
-    "mint": "4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump",
-    "spaet": true,
-    "t": 1798873499.4893053
-   },
-   {
-    "dauer": 172.88071656227112,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "4632GAG1CdYjukvgYHCBh36GAAjP6dHGwNuh5stMpump",
-    "name": "DOGE",
-    "sol": 0.47935451700000153,
-    "spaet": false,
-    "symbol": "DOGE",
-    "t": 1798873569.1450286
-   },
-   {
-    "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump",
-    "spaet": true,
-    "t": 1798873635.5700328
-   },
    {
     "dauer": 154.55390119552612,
     "ersteller_verkauft": true,
@@ -1524,6 +1494,22 @@
     "spaet": false,
     "symbol": "SELLOUT",
     "t": 1798876924.2603183
+   },
+   {
+    "mint": "6A5PQ2hkXDtbRU6eCiXTCzYRWjLLnTEarrzJbu3Qpump",
+    "spaet": true,
+    "t": 1798877083.479835
+   },
+   {
+    "dauer": 206.34669709205627,
+    "ersteller_verkauft": true,
+    "kaeufer": 449,
+    "mint": "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump",
+    "name": "OpenGrok",
+    "sol": 85.58534444399957,
+    "spaet": false,
+    "symbol": "OpenGrok",
+    "t": 1798877200.705218
    }
   ],
   "uebersicht": 1798874203.928915
