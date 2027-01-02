@@ -1308,29 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11284,
+ "laeufe": 11285,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798899798.5523412
   ],
   "stunde": [
-   {
-    "dauer": 104.79744148254395,
-    "ersteller_verkauft": true,
-    "kaeufer": 26,
-    "mint": "6tJ55qQxojbkF74jy14CGKLUB365Ytar7d6QuJospump",
-    "name": "BOT Launchongrok",
-    "sol": 0.11106192500000002,
-    "spaet": false,
-    "symbol": "GROKBOT",
-    "t": 1798898960.3965182
-   },
-   {
-    "mint": "6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump",
-    "spaet": true,
-    "t": 1798899208.7779727
-   },
    {
     "dauer": 82.59351754188538,
     "ersteller_verkauft": false,
@@ -1558,6 +1542,27 @@
     "mint": "7VUuYGGda71JQeEn65HPaXPvXQekVNN5q2bTJxs7pump",
     "spaet": true,
     "t": 1798902520.6241605
+   },
+   {
+    "mint": "FqZemnneyofYmD2Zj9oRfNTYRVDeYAqqVvt4P1Swpump",
+    "spaet": true,
+    "t": 1798902631.7396529
+   },
+   {
+    "dauer": 36.99828553199768,
+    "ersteller_verkauft": true,
+    "kaeufer": 14,
+    "mint": "BDLvj3Dt861B7c5VKdktT8wSPm3XBVeR12PyKhLpump",
+    "name": "laptop",
+    "sol": 1.6824910289999995,
+    "spaet": false,
+    "symbol": "lptp",
+    "t": 1798902666.4602091
+   },
+   {
+    "mint": "9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump",
+    "spaet": true,
+    "t": 1798902718.5721464
    }
   ],
   "uebersicht": 1798900398.8814623
