@@ -1304,21 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11172,
+ "laeufe": 11173,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798871743.653769
+  ],
   "stunde": [
-   {
-    "mint": "CpHYySufL2DZiS8EEvHUg2sXCRJ32NDHfgYu5eF8pump",
-    "spaet": true,
-    "t": 1798868010.9455495
-   },
-   {
-    "mint": "6oVjV5chf94Y7ZwucpwzDXxpNBSz1T4MyM95vV7qpump",
-    "spaet": true,
-    "t": 1798868019.6116035
-   },
    {
     "mint": "G38DtwArCJ1usYM5tsdyLazoCAHTMsGgz22Gqy24pump",
     "spaet": true,
@@ -1430,6 +1422,28 @@
     "spaet": false,
     "symbol": "TACR",
     "t": 1798870998.425145
+   },
+   {
+    "dauer": 716.1063151359558,
+    "ersteller_verkauft": true,
+    "kaeufer": 662,
+    "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
+    "name": "Infinite Pump Glitch",
+    "sol": 74.05773206699985,
+    "spaet": false,
+    "symbol": "IPG",
+    "t": 1798871504.3697386
+   },
+   {
+    "dauer": 87.95090842247009,
+    "ersteller_verkauft": true,
+    "kaeufer": 19,
+    "mint": "29WZssi6Kpg1KYhHkkQFv53cmB5NxPEMHbe2PDK8pump",
+    "name": "moldy burger",
+    "sol": -0.05519067499999814,
+    "spaet": false,
+    "symbol": "mold",
+    "t": 1798871517.5769928
    }
   ],
   "uebersicht": 1798869902.9289355
