@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11149,
+ "laeufe": 11150,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1311,38 +1311,6 @@
    1798864119.3208623
   ],
   "stunde": [
-   {
-    "dauer": 87.71848654747009,
-    "ersteller_verkauft": false,
-    "kaeufer": 15,
-    "mint": "G7KFmevp3sMYu1R1y79Zaq6RHUNzMaPDn5oirxaMpump",
-    "name": "DRONE FX",
-    "sol": 0.2537554739999998,
-    "spaet": false,
-    "symbol": "DRONFX",
-    "t": 1798861466.4597323
-   },
-   {
-    "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
-    "spaet": true,
-    "t": 1798861626.186814
-   },
-   {
-    "dauer": 27.121516704559326,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump",
-    "name": "Quantum Shinobi",
-    "sol": 64.090666879,
-    "spaet": false,
-    "symbol": "QHINOBI",
-    "t": 1798861651.3393369
-   },
-   {
-    "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-    "spaet": true,
-    "t": 1798861736.2826684
-   },
    {
     "mint": "HTVVaerHMb91pQbqMWHZe59s3qinXNUzsmdcooevpump",
     "spaet": true,
@@ -1510,6 +1478,32 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798864933.95515
+   },
+   {
+    "mint": "7ZhrHYZekxv6jb5MgQfZUrHYnc6tEnZp6gTybY1pump",
+    "spaet": true,
+    "t": 1798865102.1313353
+   },
+   {
+    "dauer": 173.96216297149658,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "EwZnZpkvsSboddhdqSr3aFyW6JqooweN1whwFP9CXRZk",
+    "name": "IRAN VS USA",
+    "sol": 84.88203070999997,
+    "spaet": false,
+    "symbol": "US VS IRAN",
+    "t": 1798865195.6499104
+   },
+   {
+    "mint": "6g8QjkbzqWLBWrakLwcEXRgNvQnoBedcQnEDAFNtSVVh",
+    "spaet": true,
+    "t": 1798865263.97511
+   },
+   {
+    "mint": "spKkSboogiKfA9Ci82JGjpv37mZVEHxwnufWWQJpump",
+    "spaet": true,
+    "t": 1798865291.6273665
    }
   ],
   "uebersicht": 1798862619.763485
