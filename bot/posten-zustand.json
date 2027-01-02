@@ -1308,35 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11279,
+ "laeufe": 11280,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798899798.5523412
   ],
   "stunde": [
-   {
-    "dauer": 384.4821779727936,
-    "ersteller_verkauft": false,
-    "kaeufer": 66,
-    "mint": "Bgy6SJkjXFwk55JcHvk3NKA6wYK6AHf6Sv9hvwnNVMXY",
-    "name": "Greg",
-    "sol": 84.87014631699999,
-    "spaet": false,
-    "symbol": "Greg",
-    "t": 1798897526.1136036
-   },
-   {
-    "dauer": 319.62018036842346,
-    "ersteller_verkauft": true,
-    "kaeufer": 13,
-    "mint": "FhukDCxJsFLBJ6nE45CMpNsVuYE7ukLQ9sYv2TBQpump",
-    "name": "hideworldofX",
-    "sol": 0.8615987029999999,
-    "spaet": false,
-    "symbol": "$hidworlX",
-    "t": 1798897543.6278348
-   },
    {
     "mint": "DHEzTnkUAsBCGCyW4daKwAqx81xzR8wg4ZdK3d7Mpump",
     "spaet": true,
@@ -1649,6 +1627,28 @@
     "spaet": false,
     "symbol": "NBC",
     "t": 1798900960.9859006
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "2YX2b1hBvq8WrcEovgAW15pndy52vc9fHywvktVapump",
+    "name": "Variational",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "VAR",
+    "t": 1798901084.797802
+   },
+   {
+    "dauer": 57.8275191783905,
+    "ersteller_verkauft": false,
+    "kaeufer": 33,
+    "mint": "B2NPfxmygkwJM8hMqerjt1Wr8y2fbGFRgpFGg26Npump",
+    "name": "HOLY",
+    "sol": 2.5040865010000006,
+    "spaet": false,
+    "symbol": "MOLY",
+    "t": 1798901119.5101354
    }
   ],
   "uebersicht": 1798900398.8814623
