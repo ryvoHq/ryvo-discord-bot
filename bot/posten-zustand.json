@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11153,
+ "laeufe": 11154,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,11 +1310,6 @@
    1798864119.3208623
   ],
   "stunde": [
-   {
-    "mint": "DfDWekT6zTUvYAeRy4pFQD43ckq9pyJdTaG2LB4Epump",
-    "spaet": true,
-    "t": 1798862892.6414118
-   },
    {
     "mint": "65GrseARwux5JbRcx6KhQEDrKS6qRWq7Gj9Z51Fgpump",
     "spaet": true,
@@ -1469,6 +1464,33 @@
     "spaet": false,
     "symbol": "$GOAT",
     "t": 1798865981.2946951
+   },
+   {
+    "dauer": 1191.1696863174438,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "FnwCZCTpiuZEVd8jdzDY1VKz5eQwKM2rzKxANACqpump",
+    "name": "Mr.Bounty Ghalibaf",
+    "sol": 0.37625521800000006,
+    "spaet": false,
+    "symbol": "MBG",
+    "t": 1798866275.717741
+   },
+   {
+    "mint": "HtezJHTt7fothepPZt4wpjscA2bqvD97Y9T21aBxpump",
+    "spaet": true,
+    "t": 1798866495.3797941
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "C96uxz4MWZKVvttpFvEYkJocQQnRezqAeAWmUPapump",
+    "name": "PROJECT 2027",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "P27",
+    "t": 1798866505.3445609
    }
   ],
   "uebersicht": 1798866254.730581
