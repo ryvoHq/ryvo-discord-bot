@@ -1304,45 +1304,14 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11193,
+ "laeufe": 11194,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798877275.3249495
+   1798877275.3249495,
+   1798877575.1793244
   ],
   "stunde": [
-   {
-    "dauer": 154.55390119552612,
-    "ersteller_verkauft": true,
-    "kaeufer": 28,
-    "mint": "7RQTJTaM8xZDp59nphfhrPm1RRHd8tbUGGL3EwDbFjEZ",
-    "name": "Tiny Koala",
-    "sol": 0.1657648359999998,
-    "spaet": false,
-    "symbol": "KOALA",
-    "t": 1798873738.414997
-   },
-   {
-    "dauer": 126.28876686096191,
-    "ersteller_verkauft": true,
-    "kaeufer": 21,
-    "mint": "CJ8M6btJEkA9WvqNGj8Lb2ja63aEwTnbfR3F5pK6pump",
-    "name": "ROCKET CAT",
-    "sol": -0.07633576899999997,
-    "spaet": false,
-    "symbol": "$ROCKET$",
-    "t": 1798873780.1844952
-   },
-   {
-    "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump",
-    "spaet": true,
-    "t": 1798873910.5380821
-   },
-   {
-    "mint": "J2ML6uqrbGiUf8pHyye39rxTdvHMU1HhP8L1CrTmrGub",
-    "spaet": true,
-    "t": 1798873940.691298
-   },
    {
     "dauer": 343.10844898223877,
     "ersteller_verkauft": true,
@@ -1510,6 +1479,44 @@
     "spaet": false,
     "symbol": "OpenGrok",
     "t": 1798877200.705218
+   },
+   {
+    "dauer": 509.10172748565674,
+    "ersteller_verkauft": false,
+    "kaeufer": 530,
+    "mint": "7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump",
+    "name": "Airborne Fentanyl",
+    "sol": 85.58270131900028,
+    "spaet": false,
+    "symbol": "AF",
+    "t": 1798877422.1295462
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "8q6JPsQ6E6iqeGbrth3WagpyKzV8MuGKDAecnGbpump",
+    "name": "Global Oil Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "GOF",
+    "t": 1798877494.3400545
+   },
+   {
+    "mint": "8JxQpynPEh434eDoqdbmib4MH4hs9jqaEXZGW3Fypump",
+    "spaet": true,
+    "t": 1798877545.6735592
+   },
+   {
+    "dauer": 54.49908709526062,
+    "ersteller_verkauft": false,
+    "kaeufer": 195,
+    "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+    "name": "Greg",
+    "sol": 78.10260381600003,
+    "spaet": false,
+    "symbol": "Greg",
+    "t": 1798877570.637275
    }
   ],
   "uebersicht": 1798874203.928915
