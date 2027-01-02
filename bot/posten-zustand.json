@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11136,
+ "laeufe": 11137,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,32 +1310,6 @@
    1798860449.22702
   ],
   "stunde": [
-   {
-    "mint": "76tyKmtD88Z6z5Ys8J2sj1hbL42dAJE5xwu8BjJGpump",
-    "spaet": true,
-    "t": 1798857827.6137679
-   },
-   {
-    "dauer": 682.0494160652161,
-    "ersteller_verkauft": false,
-    "kaeufer": 18,
-    "mint": "VUhjcyyWDesej8vuwNqZUbaZBZ5HMVpw9UPtPUtg2uu",
-    "name": "Golden Devil",
-    "sol": 0.7283563580000001,
-    "spaet": false,
-    "symbol": "DEVIL",
-    "t": 1798857850.9862392
-   },
-   {
-    "mint": "BpUQ7jGpxEuUdDPGARPeqYdUCjwDq7LXTmHVrtxPpump",
-    "spaet": true,
-    "t": 1798857967.0622582
-   },
-   {
-    "mint": "A4j8XKvPV5nC4VPzJZh64J8SqwRdTAGvtJvXUvHQx89B",
-    "spaet": true,
-    "t": 1798858096.8202457
-   },
    {
     "dauer": 215.66768288612366,
     "ersteller_verkauft": false,
@@ -1524,6 +1498,33 @@
     "mint": "CB7Dn7aDfzpRMEm4q5aGwX7FznjmJWNnkjiTcZ1ypump",
     "spaet": true,
     "t": 1798861396.0228746
+   },
+   {
+    "dauer": 87.71848654747009,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "G7KFmevp3sMYu1R1y79Zaq6RHUNzMaPDn5oirxaMpump",
+    "name": "DRONE FX",
+    "sol": 0.2537554739999998,
+    "spaet": false,
+    "symbol": "DRONFX",
+    "t": 1798861466.4597323
+   },
+   {
+    "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+    "spaet": true,
+    "t": 1798861626.186814
+   },
+   {
+    "dauer": 27.121516704559326,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump",
+    "name": "Quantum Shinobi",
+    "sol": 64.090666879,
+    "spaet": false,
+    "symbol": "QHINOBI",
+    "t": 1798861651.3393369
    }
   ],
   "uebersicht": 1798858949.1642132
