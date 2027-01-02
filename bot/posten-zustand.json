@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11201,
+ "laeufe": 11202,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,17 +1312,6 @@
    1798877575.1793244
   ],
   "stunde": [
-   {
-    "dauer": 295.69612097740173,
-    "ersteller_verkauft": true,
-    "kaeufer": 16,
-    "mint": "Cx6h9Vm5RipYSeMk8EYA7mMEM989uhxyHTovdauApump",
-    "name": "Trash King",
-    "sol": -0.1405959630000001,
-    "spaet": false,
-    "symbol": "$TRASH",
-    "t": 1798875962.0668554
-   },
    {
     "dauer": 137.64138746261597,
     "ersteller_verkauft": false,
@@ -1473,6 +1462,11 @@
     "mint": "Gqq1hZEos3VWpincKmrMugfnymHybHfMXswS3H67pump",
     "spaet": true,
     "t": 1798879160.053375
+   },
+   {
+    "mint": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
+    "spaet": true,
+    "t": 1798879469.7668467
    }
   ],
   "uebersicht": 1798877875.238662
