@@ -1308,18 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11278,
+ "laeufe": 11279,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798899798.5523412
   ],
   "stunde": [
-   {
-    "mint": "E5hSh5Lc8unFuCQDKQfbEB1GbPqfa6FesHnfcLB7QvgR",
-    "spaet": true,
-    "t": 1798897407.6027825
-   },
    {
     "dauer": 384.4821779727936,
     "ersteller_verkauft": false,
@@ -1616,6 +1611,44 @@
     "spaet": false,
     "symbol": "GROKMAXXING",
     "t": 1798900585.1960313
+   },
+   {
+    "dauer": 64.41264486312866,
+    "ersteller_verkauft": true,
+    "kaeufer": 56,
+    "mint": "77a1R2bZpg8af9r4tMCnDQstxnajHzTnjvdT8NFppump",
+    "name": "appol",
+    "sol": 85.91649463399996,
+    "spaet": false,
+    "symbol": "Appol",
+    "t": 1798900808.2224238
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "9DBbQw8dUwRbrHMJP1ifDfmWcgRJ5KHsNHGH8g7Xpump",
+    "name": "Teneo Protocol",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TENEO",
+    "t": 1798900811.9073868
+   },
+   {
+    "mint": "49GySFEHuS5UhmDnffpt2jjwsQdZs8DHAfosC3r8pump",
+    "spaet": true,
+    "t": 1798900870.8719683
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "VMgqd9Xp7zNJgLcwj5KwsqqR9UdtLbJwgnJZZrBpump",
+    "name": "National Banking Currency",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "NBC",
+    "t": 1798900960.9859006
    }
   ],
   "uebersicht": 1798900398.8814623
