@@ -1304,12 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11227,
+ "laeufe": 11228,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798883687.5107474,
-   1798884587.7383416
+   1798884587.7383416,
+   1798887031.1396222
   ],
   "stunde": [
    {
@@ -1460,6 +1461,54 @@
     "mint": "F6zsp1iTjQGZDK5sVPfHpNMpN22UvY9vxii4S37vax2v",
     "spaet": true,
     "t": 1798886717.129619
+   },
+   {
+    "mint": "Gi5tvLPj78ReLpAWqPSwZSVkACdZj7WgwD1Y8tLhJ2RA",
+    "spaet": true,
+    "t": 1798886751.6405778
+   },
+   {
+    "mint": "53F1uH31wZzJFrtaoCyhhmHuFQnpSA2EoWhBJH1VPgpq",
+    "spaet": true,
+    "t": 1798886757.8262806
+   },
+   {
+    "dauer": 2.7497599124908447,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "GQSmLuKWHjG1UN6Z6uR2fquA5smF9fezBMEMrqh5pump",
+    "name": "Agent Memory",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AGENT",
+    "t": 1798886759.8333435
+   },
+   {
+    "mint": "9PdmPteN7cV3WSC49shNoouQ2wfsQiNaWf1cdJo1gpES",
+    "spaet": true,
+    "t": 1798886770.8599532
+   },
+   {
+    "dauer": 685.3243811130524,
+    "ersteller_verkauft": true,
+    "kaeufer": 16,
+    "mint": "D7MBkfGpiCGWBtib8MvcW4HNE21VdKiHqWxKx7cHpump",
+    "name": "United  Nation",
+    "sol": 0.05971105799999995,
+    "spaet": false,
+    "symbol": "UN",
+    "t": 1798886925.664883
+   },
+   {
+    "dauer": 277.44710874557495,
+    "ersteller_verkauft": true,
+    "kaeufer": 565,
+    "mint": "4zd7Q1f2t1vcEP84EMrTNtJgd2KdYi7wNeJtZmVrpump",
+    "name": "Krillion.io",
+    "sol": 85.95122753099993,
+    "spaet": false,
+    "symbol": "Krillion",
+    "t": 1798886974.0371644
    }
   ],
   "uebersicht": 1798885187.538398
