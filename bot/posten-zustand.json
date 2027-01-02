@@ -1298,43 +1298,13 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11103,
+ "laeufe": 11104,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [],
+  "sofort": [
+   1798852535.7918763
+  ],
   "stunde": [
-   {
-    "dauer": 16.74550986289978,
-    "ersteller_verkauft": false,
-    "kaeufer": 26,
-    "mint": "Ao38R6j7cbFgbSSWv8vyZLfWyBg6x1uSYzLCmtRspump",
-    "name": "Warcoin",
-    "sol": 85.05595953099996,
-    "spaet": false,
-    "symbol": "WAR",
-    "t": 1798848736.6770515
-   },
-   {
-    "mint": "BgUcpbKsKazFAT52WLZVDEmqbzUBJbKw9ervtMQqHbQQ",
-    "spaet": true,
-    "t": 1798848774.6007552
-   },
-   {
-    "dauer": 203.33029437065125,
-    "ersteller_verkauft": true,
-    "kaeufer": 142,
-    "mint": "V5Bcfnn9o1hZkK4Kv8zyhSTqmPNmv8LTYFW2Bn4pump",
-    "name": "trumpedo",
-    "sol": 32.000528587,
-    "spaet": false,
-    "symbol": "TRUMPEDO",
-    "t": 1798848896.1450188
-   },
-   {
-    "mint": "DNbghx79BRP7poh5qY21Si1CT5cs2TTKtHQaX7b9pump",
-    "spaet": true,
-    "t": 1798848923.325668
-   },
    {
     "dauer": 94.57023501396179,
     "ersteller_verkauft": true,
@@ -1477,6 +1447,49 @@
     "spaet": false,
     "symbol": "TRENCH",
     "t": 1798852030.613237
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "rvomMs8k7nkhM7uMBeaujS614UMnG6zX8HAEv4bpump",
+    "name": "Warcoin",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "WAR",
+    "t": 1798852367.3382754
+   },
+   {
+    "dauer": 70.65738940238953,
+    "ersteller_verkauft": true,
+    "kaeufer": 339,
+    "mint": "9k6RpUXt4PqJofzQjj8wc8q1PPTvw4udfAyxAA7dpump",
+    "name": "WWIII",
+    "sol": 82.4600514629999,
+    "spaet": false,
+    "symbol": "WWIII",
+    "t": 1798852370.4351442
+   },
+   {
+    "dauer": 312.4211926460266,
+    "ersteller_verkauft": false,
+    "kaeufer": 399,
+    "mint": "5gijx6VFq9fCQgAwXgHVxZpoQKSQz3v4rPXmkWFhpump",
+    "name": "Self-Improving Trader",
+    "sol": 63.246089155999854,
+    "spaet": false,
+    "symbol": "SIT",
+    "t": 1798852453.8079102
+   },
+   {
+    "mint": "tyv1rGRnHuAMWwQDyasjXjX9WdbXSVNCK8RPJWspump",
+    "spaet": true,
+    "t": 1798852509.951337
+   },
+   {
+    "mint": "AqgzHop7WJTANE39GndPxcRHjdZgAqWZidgvY1A4pump",
+    "spaet": true,
+    "t": 1798852531.9295716
    }
   ],
   "uebersicht": 1798850908.0234601
