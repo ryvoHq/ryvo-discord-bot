@@ -1298,37 +1298,16 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11120,
+ "laeufe": 11121,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798854035.3834767,
    1798854035.3834767,
-   1798856178.752681
+   1798856178.752681,
+   1798857378.6168556
   ],
   "stunde": [
-   {
-    "dauer": 83.54455375671387,
-    "ersteller_verkauft": true,
-    "kaeufer": 20,
-    "mint": "AefdhjtNDb95rSyLYEZSKEdTVik7KXeKq5Gc3J52n7hu",
-    "name": "gumball",
-    "sol": 0.3312771420000006,
-    "spaet": false,
-    "symbol": "gmbll",
-    "t": 1798853532.2993875
-   },
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "Cwe5SHLiytJbMd3H7xpJFnbGnFTR8YcnqaDDA9tpump",
-    "name": "Federal Crypto Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "FCR",
-    "t": 1798853663.4778194
-   },
    {
     "dauer": 72.16787099838257,
     "ersteller_verkauft": true,
@@ -1507,6 +1486,33 @@
     "spaet": false,
     "symbol": "AFK",
     "t": 1798856807.4224339
+   },
+   {
+    "mint": "6jdh3aXau6HskLQ6eByiNp2siDne9y25wY84FhiEpump",
+    "spaet": true,
+    "t": 1798857102.4264464
+   },
+   {
+    "dauer": 695.6139407157898,
+    "ersteller_verkauft": false,
+    "kaeufer": 349,
+    "mint": "F9WFXc5YNTAktPEdqj2aSuFqAq4P1aaRo1eMrRtLpump",
+    "name": "blub",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "blub",
+    "t": 1798857109.987838
+   },
+   {
+    "dauer": 334.0264904499054,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "Cv9aR1Sc5MVgboRak7rxV3h39gAwh5KFFSKc8NkDpump",
+    "name": "Hinge",
+    "sol": 0.556314076,
+    "spaet": false,
+    "symbol": "HNGE",
+    "t": 1798857121.2081807
    }
   ],
   "uebersicht": 1798854635.6065192
