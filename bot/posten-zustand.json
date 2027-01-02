@@ -1302,36 +1302,15 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11155,
+ "laeufe": 11156,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798863519.6266406,
-   1798864119.3208623
+   1798864119.3208623,
+   1798867154.8642902,
+   1798867154.8642902
   ],
   "stunde": [
-   {
-    "dauer": 337.2635061740875,
-    "ersteller_verkauft": false,
-    "kaeufer": 580,
-    "mint": "49TmU8xfnVjvLbKPtKQR6gfTpQQ6KUzZbJ7aPRF2pump",
-    "name": "Ghuntley Labs",
-    "sol": 51.342288700999376,
-    "spaet": false,
-    "symbol": "GL",
-    "t": 1798863262.8239968
-   },
-   {
-    "dauer": 63.53875160217285,
-    "ersteller_verkauft": false,
-    "kaeufer": 213,
-    "mint": "6ERP3jX2QN6XEEW1xy2xayqhhup27DK43i5dP9HApump",
-    "name": "Rung",
-    "sol": 64.35748230799985,
-    "spaet": false,
-    "symbol": "RUNG",
-    "t": 1798863492.8168359
-   },
    {
     "mint": "GAeXAz1THwwvYqbWrzRcPBQFE1JrYmkQ2aSYDcpspump",
     "spaet": true,
@@ -1519,6 +1498,28 @@
     "spaet": false,
     "symbol": "GrenCAT",
     "t": 1798866836.2728448
+   },
+   {
+    "dauer": 2584.9732966423035,
+    "ersteller_verkauft": true,
+    "kaeufer": 878,
+    "mint": "5N2MgRwDbxFMgmZMS86g55pDjzR6U6414CSTgcVtpump",
+    "name": "World Peace Coin",
+    "sol": 33.689405734999575,
+    "spaet": false,
+    "symbol": "Peace",
+    "t": 1798866945.2620907
+   },
+   {
+    "dauer": 1381.1086599826813,
+    "ersteller_verkauft": false,
+    "kaeufer": 551,
+    "mint": "Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump",
+    "name": "Artificial Evolution",
+    "sol": 78.83358230199958,
+    "spaet": false,
+    "symbol": "AEVO",
+    "t": 1798866953.4204218
    }
   ],
   "uebersicht": 1798866254.730581
