@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11111,
+ "laeufe": 11112,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,11 +1308,6 @@
    1798854035.3834767
   ],
   "stunde": [
-   {
-    "mint": "2bcpSRU8vV3VJsx6bynELM51C2UptyT2RGMhTE4XPQ8C",
-    "spaet": true,
-    "t": 1798851121.4050236
-   },
    {
     "dauer": 35.025163412094116,
     "ersteller_verkauft": false,
@@ -1600,6 +1595,17 @@
     "spaet": false,
     "symbol": "Peace",
     "t": 1798854500.3086276
+   },
+   {
+    "dauer": 262.656044960022,
+    "ersteller_verkauft": false,
+    "kaeufer": 35,
+    "mint": "F2pq5TsWfxYyMX9bMjGXRtAYUweSQEGWHgkDL1kQpump",
+    "name": "War Inu",
+    "sol": 85.06587749499992,
+    "spaet": false,
+    "symbol": "WI",
+    "t": 1798854788.6986125
    }
   ],
   "uebersicht": 1798854635.6065192
