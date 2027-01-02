@@ -1304,22 +1304,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11191,
+ "laeufe": 11192,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 61.484073638916016,
-    "ersteller_verkauft": true,
-    "kaeufer": 17,
-    "mint": "3iALKcRrEHnD6jzj4Bn2gsrftR9p72TjypQzy5Jymh7G",
-    "name": "SharkV",
-    "sol": 0.7712184310000001,
-    "spaet": false,
-    "symbol": "SHARKV",
-    "t": 1798873110.380278
-   },
    {
     "dauer": 88.67388343811035,
     "ersteller_verkauft": true,
@@ -1508,6 +1497,33 @@
     "spaet": false,
     "symbol": "TACR",
     "t": 1798876646.9789526
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "12RBjWSJUWS5MqgicLY7k4Gjg4wZwkwuo1Tb7rZNpump",
+    "name": "United Oil Asset Fund",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "UOAF",
+    "t": 1798876784.396225
+   },
+   {
+    "mint": "4nCAoWv9areFZ6fgPhyHWS3YYd2PCV9fD5qsYYU9pump",
+    "spaet": true,
+    "t": 1798876825.7072184
+   },
+   {
+    "dauer": 102.6779510974884,
+    "ersteller_verkauft": true,
+    "kaeufer": 11,
+    "mint": "29X8Tq8HkfqJ1RpTd4eiZMCq3jRShHNcgfHZ4boxpump",
+    "name": "SELLOUT",
+    "sol": 0.7848615669999994,
+    "spaet": false,
+    "symbol": "SELLOUT",
+    "t": 1798876924.2603183
    }
   ],
   "uebersicht": 1798874203.928915
