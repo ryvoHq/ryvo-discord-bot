@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11195,
+ "laeufe": 11196,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1312,11 +1312,6 @@
    1798877575.1793244
   ],
   "stunde": [
-   {
-    "mint": "637p9n6uSESTPR2hNyzTghLiiTeJ5qHEo2xFZmmUpump",
-    "spaet": true,
-    "t": 1798874330.9859798
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1479,6 +1474,38 @@
     "spaet": false,
     "symbol": "Greg",
     "t": 1798877570.637275
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "br4aorNZ4bFfyDSc9KLfeskUdUo2jt8kkEF2PWNpump",
+    "name": "Trump Account Crytpo Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TACR",
+    "t": 1798877936.0581605
+   },
+   {
+    "mint": "HAjk8J7EqjEXhfdcR3tbgfNWyaeK6gmws96kcRwdkMob",
+    "spaet": true,
+    "t": 1798877977.2454507
+   },
+   {
+    "mint": "7u677bP3kTtBYUmVd16zK7JN3p8tFGTaJKFEGtn7pump",
+    "spaet": true,
+    "t": 1798878106.142554
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "AC4nA3kJwJHEygX7LSquCxvYRoSmm96Pdak7yaKpump",
+    "name": "Strategic Oil American Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "SOAR",
+    "t": 1798878137.8475173
    }
   ],
   "uebersicht": 1798877875.238662
