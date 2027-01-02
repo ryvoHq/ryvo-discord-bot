@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11154,
+ "laeufe": 11155,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,11 +1310,6 @@
    1798864119.3208623
   ],
   "stunde": [
-   {
-    "mint": "65GrseARwux5JbRcx6KhQEDrKS6qRWq7Gj9Z51Fgpump",
-    "spaet": true,
-    "t": 1798863202.0903628
-   },
    {
     "dauer": 337.2635061740875,
     "ersteller_verkauft": false,
@@ -1491,6 +1486,39 @@
     "spaet": false,
     "symbol": "P27",
     "t": 1798866505.3445609
+   },
+   {
+    "dauer": 192.79608011245728,
+    "ersteller_verkauft": false,
+    "kaeufer": 17,
+    "mint": "3jZT6av1MA8Vm5R3h9UMpBtbVWebzJ1Z7egtYspPpump",
+    "name": "Phoenix Rising",
+    "sol": 0.6760938899999993,
+    "spaet": false,
+    "symbol": "RICH",
+    "t": 1798866610.624708
+   },
+   {
+    "dauer": 70.98376965522766,
+    "ersteller_verkauft": false,
+    "kaeufer": 15,
+    "mint": "HR1MJWA8EssEWmcL38vJud5tY7TMqyuEcP75CqFLpump",
+    "name": "Drain the swamp",
+    "sol": 0.01960542199999997,
+    "spaet": false,
+    "symbol": "Tesla",
+    "t": 1798866805.5199373
+   },
+   {
+    "dauer": 336.99090337753296,
+    "ersteller_verkauft": true,
+    "kaeufer": 13,
+    "mint": "3THAFwyuJwU7WhV619NAaLuNQbsawCNBKdUaspdopump",
+    "name": "green cat",
+    "sol": 0.18088092200000003,
+    "spaet": false,
+    "symbol": "GrenCAT",
+    "t": 1798866836.2728448
    }
   ],
   "uebersicht": 1798866254.730581
