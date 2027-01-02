@@ -1298,11 +1298,12 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11105,
+ "laeufe": 11106,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798852535.7918763
+   1798852535.7918763,
+   1798853135.380868
   ],
   "stunde": [
    {
@@ -1523,6 +1524,28 @@
     "spaet": false,
     "symbol": "KRMPLDD",
     "t": 1798852656.3543577
+   },
+   {
+    "dauer": 263.6880373954773,
+    "ersteller_verkauft": false,
+    "kaeufer": 418,
+    "mint": "87xpq85DhzwwJ6Hg4NDAUxKnYERsg9uJQvCfmmjopump",
+    "name": "War TV",
+    "sol": 77.46258614399993,
+    "spaet": false,
+    "symbol": "WARTV",
+    "t": 1798852857.557274
+   },
+   {
+    "dauer": 67.8638265132904,
+    "ersteller_verkauft": true,
+    "kaeufer": 160,
+    "mint": "4emkvbZEAqyjCCE38SSrduArgkQUKGMQfY7yjNMxpump",
+    "name": "The Drowned Reliquary",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "RELIQUARY",
+    "t": 1798852952.5656166
    }
   ],
   "uebersicht": 1798850908.0234601
