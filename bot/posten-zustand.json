@@ -1308,7 +1308,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11236,
+ "laeufe": 11237,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1316,22 +1316,6 @@
    1798887931.1348379
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "yXW2rUPREHhaLL1h5g6fWG6tbJDQh5Vuuz9FD3qpump",
-    "name": "TACR",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798885572.9397442
-   },
-   {
-    "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
-    "spaet": true,
-    "t": 1798885695.3425126
-   },
    {
     "mint": "4KH8zPoTdWGXFNJfKUU9RXqfiEHr66M6Mf3RuNWvpump",
     "spaet": true,
@@ -1942,9 +1926,31 @@
     "spaet": false,
     "symbol": "TACR",
     "t": 1798889099.207371
+   },
+   {
+    "dauer": 31.253509283065796,
+    "ersteller_verkauft": false,
+    "kaeufer": 30,
+    "mint": "CXnxvuskWMr2NogxTWZFCNAvChydZmN1N9cFfPLSpump",
+    "name": "Koko The Goat",
+    "sol": 85.00535909599998,
+    "spaet": false,
+    "symbol": "Koko",
+    "t": 1798889380.6016304
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Cnu9B1aBYmsEoLaXynesBjPkdgY3J1XMougCoS3Lpump",
+    "name": "xpayllc",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "XPAY",
+    "t": 1798889462.4042437
    }
   ],
-  "uebersicht": 1798885187.538398
+  "uebersicht": 1798889469.5843368
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
@@ -1964,7 +1970,7 @@
   "kBONK": 1796424691.6215265,
   "kPEPE": 1797641593.0449376,
   "kSHIB": 1796424691.6215265,
-  "xyz:CL": 1798868698.6047714,
+  "xyz:CL": 1798889472.9907174,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1798641416.1395743,
   "xyz:SILVER": 1798727617.93223,
