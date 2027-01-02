@@ -1308,7 +1308,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11238,
+ "laeufe": 11239,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1316,17 +1316,6 @@
    1798887931.1348379
   ],
   "stunde": [
-   {
-    "dauer": 183.04423308372498,
-    "ersteller_verkauft": true,
-    "kaeufer": 23,
-    "mint": "7Pa9r4w8XiuEgpbvBXFkpbGGpnLQufrDBpmFoYUopump",
-    "name": "flash cat",
-    "sol": 0.04343218199999971,
-    "spaet": false,
-    "symbol": "bang",
-    "t": 1798886346.499216
-   },
    {
     "mint": "Ecobufcr2Lw8rLTLgwovzVKi4nxPjkptwHsfT61NbCWU",
     "spaet": true,
@@ -1943,6 +1932,28 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798889462.4042437
+   },
+   {
+    "dauer": 52.08087158203125,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "F7nBpoJDfbDkadxcjtzUUnDvXDVRAVezuTtNXwKpump",
+    "name": "Koko The Goat",
+    "sol": 85.005359097,
+    "spaet": false,
+    "symbol": "Koko",
+    "t": 1798889909.959223
+   },
+   {
+    "dauer": 1.2232236862182617,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "DSUmzPhr37MZ5S7dibzHiQmWMY3xHLaeq8UAu59npump",
+    "name": "AgenC",
+    "sol": 0.0,
+    "spaet": false,
+    "symbol": "AGENC",
+    "t": 1798889956.189891
    }
   ],
   "uebersicht": 1798889469.5843368
