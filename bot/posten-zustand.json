@@ -1304,24 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11179,
+ "laeufe": 11180,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798871743.653769
   ],
   "stunde": [
-   {
-    "dauer": 229.80168795585632,
-    "ersteller_verkauft": false,
-    "kaeufer": 48,
-    "mint": "bGRoNFXqhZ8WugRoddrrbALBZgEcXVCGrVJPLCfpump",
-    "name": "LiveWar",
-    "sol": 29.86294220299999,
-    "spaet": false,
-    "symbol": "LiveWar",
-    "t": 1798869964.8884535
-   },
    {
     "mint": "HbVToNGytNpsvx1pec1B91cUs8awnNDoeUAi5BUJpump",
     "spaet": true,
@@ -1445,6 +1434,33 @@
     "spaet": false,
     "symbol": "SHARKV",
     "t": 1798873110.380278
+   },
+   {
+    "dauer": 88.67388343811035,
+    "ersteller_verkauft": true,
+    "kaeufer": 38,
+    "mint": "CkJktgoyL22aaLwtJ8TRpAwCxA6PAmfnR5836rToBX6o",
+    "name": "Happy Bear",
+    "sol": 0.25777151400000253,
+    "spaet": false,
+    "symbol": "BEAR",
+    "t": 1798873447.743995
+   },
+   {
+    "mint": "4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump",
+    "spaet": true,
+    "t": 1798873499.4893053
+   },
+   {
+    "dauer": 172.88071656227112,
+    "ersteller_verkauft": false,
+    "kaeufer": 26,
+    "mint": "4632GAG1CdYjukvgYHCBh36GAAjP6dHGwNuh5stMpump",
+    "name": "DOGE",
+    "sol": 0.47935451700000153,
+    "spaet": false,
+    "symbol": "DOGE",
+    "t": 1798873569.1450286
    }
   ],
   "uebersicht": 1798869902.9289355
