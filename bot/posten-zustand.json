@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11092,
+ "laeufe": 11093,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,17 +1308,6 @@
    1798846960.5416267
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "8ZgGtJ9B6Kz4xRKMTNYTyK2H7VLVAXALHjr4kH2Gpump",
-    "name": "Teneo Protocol",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TENEO",
-    "t": 1798845404.7818112
-   },
    {
     "mint": "DDvp1R3mUvvTn5HVCMcvWmEr3TZZRCE5HaTapymzpump",
     "spaet": true,
@@ -1527,6 +1516,38 @@
     "mint": "BgUcpbKsKazFAT52WLZVDEmqbzUBJbKw9ervtMQqHbQQ",
     "spaet": true,
     "t": 1798848774.6007552
+   },
+   {
+    "dauer": 203.33029437065125,
+    "ersteller_verkauft": true,
+    "kaeufer": 142,
+    "mint": "V5Bcfnn9o1hZkK4Kv8zyhSTqmPNmv8LTYFW2Bn4pump",
+    "name": "trumpedo",
+    "sol": 32.000528587,
+    "spaet": false,
+    "symbol": "TRUMPEDO",
+    "t": 1798848896.1450188
+   },
+   {
+    "mint": "DNbghx79BRP7poh5qY21Si1CT5cs2TTKtHQaX7b9pump",
+    "spaet": true,
+    "t": 1798848923.325668
+   },
+   {
+    "dauer": 94.57023501396179,
+    "ersteller_verkauft": true,
+    "kaeufer": 193,
+    "mint": "9eZmpHDMNLSxHH3VCW1mEg32Zhi9UZbiu68aBfaZpump",
+    "name": "World War III",
+    "sol": 71.718093681,
+    "spaet": false,
+    "symbol": "WWIII",
+    "t": 1798849007.1442633
+   },
+   {
+    "mint": "5xKVYeTawh6TCNtMJXTHeUnbJrirMW64SvVY4nCkpump",
+    "spaet": true,
+    "t": 1798849026.879039
    }
   ],
   "uebersicht": 1798847261.1434975
