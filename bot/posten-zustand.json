@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11130,
+ "laeufe": 11131,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1306,28 +1306,6 @@
    1798859849.1199443
   ],
   "stunde": [
-   {
-    "dauer": 17.978740453720093,
-    "ersteller_verkauft": false,
-    "kaeufer": 111,
-    "mint": "4g61XeMHDL3XW5x9qLzVurSvV4XLPuBHbA94P8C6bnYD",
-    "name": "blub",
-    "sol": 85.00535932299998,
-    "spaet": false,
-    "symbol": "blub",
-    "t": 1798856406.0909352
-   },
-   {
-    "dauer": 41.2870979309082,
-    "ersteller_verkauft": true,
-    "kaeufer": 181,
-    "mint": "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump",
-    "name": "blub",
-    "sol": 66.79805741999994,
-    "spaet": false,
-    "symbol": "blub",
-    "t": 1798856442.7319758
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1504,6 +1482,37 @@
     "mint": "56UxFTmTPJi3jUHV3BP5ek8z38pTibhpukjpcpgipump",
     "spaet": true,
     "t": 1798859825.877888
+   },
+   {
+    "mint": "2A69T9gSh8ujFMedtQuB1iQscvp6xw1CHbEcsJCupump",
+    "spaet": true,
+    "t": 1798859969.8753734
+   },
+   {
+    "dauer": 1202.0017173290253,
+    "ersteller_verkauft": false,
+    "kaeufer": 11,
+    "mint": "7vBTzega15FU9XtiMdyt5PPJQfZHdf3HrGuepUnFpump",
+    "name": "Chess Rock ",
+    "sol": -0.040104942999999976,
+    "spaet": false,
+    "symbol": "ChessRock",
+    "t": 1798859987.3521178
+   },
+   {
+    "mint": "FXo5jxoLgubH8FmjkGpTcUhYkLFcrrWxtM6saei2pump",
+    "spaet": true,
+    "t": 1798859994.5798495
+   },
+   {
+    "mint": "45AnCwE7hdjaktBgwbkmQAeTGLjG1einB8LzDH7Dpump",
+    "spaet": true,
+    "t": 1798860086.4576561
+   },
+   {
+    "mint": "FqAozFERG5Xhn4MEB1QEgVf8mkerV3drNDngSJ9Tpump",
+    "spaet": true,
+    "t": 1798860126.3383818
    }
   ],
   "uebersicht": 1798858949.1642132
