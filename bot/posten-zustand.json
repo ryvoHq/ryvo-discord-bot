@@ -1302,7 +1302,7 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11161,
+ "laeufe": 11162,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1310,17 +1310,6 @@
    1798867154.8642902
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "oo81TLgSTmVkB4bWgF1WXh1G3xP57Sa4yC1FMdbpump",
-    "name": "PROJECT 2027",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "P27",
-    "t": 1798864933.95515
-   },
    {
     "mint": "7ZhrHYZekxv6jb5MgQfZUrHYnc6tEnZp6gTybY1pump",
     "spaet": true,
@@ -1511,6 +1500,33 @@
     "spaet": false,
     "symbol": "mmrich",
     "t": 1798868257.5507956
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "Xw5KBx6XLTbjkGeJrKfSqP6GEAwvpz2u5wFTbrBpump",
+    "name": "Trump Account Crytpo Reserve",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "TACR",
+    "t": 1798868485.3503919
+   },
+   {
+    "mint": "37stknGVEN7UyVfTET5wBfWWZ6wmgzX6CQLHmDonSD9P",
+    "spaet": true,
+    "t": 1798868662.6435003
+   },
+   {
+    "dauer": 111.38487577438354,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "8i44an6DZef5kBkjDzxU5ZVc7YU7fnyjEeFe7jhrpump",
+    "name": "BetOnBlack",
+    "sol": 0.19086321199999987,
+    "spaet": false,
+    "symbol": "BetOnBlak",
+    "t": 1798868668.611204
    }
   ],
   "uebersicht": 1798866254.730581
@@ -1533,7 +1549,7 @@
   "kBONK": 1796424691.6215265,
   "kPEPE": 1797641593.0449376,
   "kSHIB": 1796424691.6215265,
-  "xyz:CL": 1798836917.6666613,
+  "xyz:CL": 1798868698.6047714,
   "xyz:GOLD": 1796867243.2429347,
   "xyz:NVDA": 1798641416.1395743,
   "xyz:SILVER": 1798727617.93223,
