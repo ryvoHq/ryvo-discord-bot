@@ -1308,22 +1308,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11287,
+ "laeufe": 11288,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [],
   "stunde": [
-   {
-    "dauer": 83.55277514457703,
-    "ersteller_verkauft": false,
-    "kaeufer": 45,
-    "mint": "2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump",
-    "name": "Magic Carpet Flight",
-    "sol": 84.66830936299998,
-    "spaet": false,
-    "symbol": "MCF",
-    "t": 1798899980.8464246
-   },
    {
     "dauer": 284.6815068721771,
     "ersteller_verkauft": false,
@@ -1506,6 +1495,38 @@
     "mint": "9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump",
     "spaet": true,
     "t": 1798902718.5721464
+   },
+   {
+    "dauer": 196.65786242485046,
+    "ersteller_verkauft": false,
+    "kaeufer": 14,
+    "mint": "CcJVLGdWQtyATVvy1Cqt71JzzkZmtmHN5GvCFG9pump",
+    "name": "Geekd",
+    "sol": 0.10925524600000013,
+    "spaet": false,
+    "symbol": "GKD",
+    "t": 1798903445.3697574
+   },
+   {
+    "mint": "JBh4xZytkdD78q7PZVY9gtiaWjXFicDGuckQLzYZpump",
+    "spaet": true,
+    "t": 1798903479.7787418
+   },
+   {
+    "mint": "3Pg8vrVZpWZcFKG9Z8EkRuWab8bsfPKYLHLsw1qVpump",
+    "spaet": true,
+    "t": 1798903625.6910148
+   },
+   {
+    "dauer": 157.81282329559326,
+    "ersteller_verkauft": false,
+    "kaeufer": 320,
+    "mint": "7X27cU7aQRNGN5o2MZugYenqzvAJrDbt7enJLLbqpump",
+    "name": "Self-Improving Buyback",
+    "sol": 59.47852058699989,
+    "spaet": false,
+    "symbol": "SIB",
+    "t": 1798903699.4992397
    }
   ],
   "uebersicht": 1798900398.8814623
