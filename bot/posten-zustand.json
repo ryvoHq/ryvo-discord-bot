@@ -1298,25 +1298,14 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11129,
+ "laeufe": 11130,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798856178.752681,
-   1798857378.6168556
+   1798857378.6168556,
+   1798859849.1199443
   ],
   "stunde": [
-   {
-    "dauer": 403.15101408958435,
-    "ersteller_verkauft": false,
-    "kaeufer": 485,
-    "mint": "HjBnngtcQbuTGRqFr1Yeaqs3WvYNJppKxuiHowF8pump",
-    "name": "Airborne Fent",
-    "sol": 92.30366564699996,
-    "spaet": false,
-    "symbol": "FENT",
-    "t": 1798855972.0396771
-   },
    {
     "dauer": 17.978740453720093,
     "ersteller_verkauft": false,
@@ -1483,6 +1472,38 @@
     "spaet": false,
     "symbol": "WI",
     "t": 1798858996.1722188
+   },
+   {
+    "dauer": 259.30825996398926,
+    "ersteller_verkauft": false,
+    "kaeufer": 65,
+    "mint": "ComahiLxregWuHBiNmMqWCowkhvr8q6LHm5qnMGXpump",
+    "name": "PURADA",
+    "sol": 47.72991871899999,
+    "spaet": false,
+    "symbol": "PURADA",
+    "t": 1798859613.0115485
+   },
+   {
+    "dauer": 471.9378733634949,
+    "ersteller_verkauft": true,
+    "kaeufer": 362,
+    "mint": "1u4EoRTGb919QkojzvpiPyNrEHjZ7crWy5c1c7zpump",
+    "name": "World War 3 (2027)",
+    "sol": 47.193970286999765,
+    "spaet": false,
+    "symbol": "WW3",
+    "t": 1798859674.668576
+   },
+   {
+    "mint": "4ja11CMUVKV6FmnXznZvfnjGe2N9yLsJbh4m3oqZpump",
+    "spaet": true,
+    "t": 1798859781.4591804
+   },
+   {
+    "mint": "56UxFTmTPJi3jUHV3BP5ek8z38pTibhpukjpcpgipump",
+    "spaet": true,
+    "t": 1798859825.877888
    }
   ],
   "uebersicht": 1798858949.1642132
