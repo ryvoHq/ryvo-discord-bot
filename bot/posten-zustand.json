@@ -1304,7 +1304,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11181,
+ "laeufe": 11182,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1467,9 +1467,19 @@
     "spaet": false,
     "symbol": "$ROCKET$",
     "t": 1798873780.1844952
+   },
+   {
+    "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump",
+    "spaet": true,
+    "t": 1798873910.5380821
+   },
+   {
+    "mint": "J2ML6uqrbGiUf8pHyye39rxTdvHMU1HhP8L1CrTmrGub",
+    "spaet": true,
+    "t": 1798873940.691298
    }
   ],
-  "uebersicht": 1798869902.9289355
+  "uebersicht": 1798874203.928915
  },
  "momentum_sperre": {
   "BRETT": 1796424691.6215265,
