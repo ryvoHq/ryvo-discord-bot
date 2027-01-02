@@ -1298,7 +1298,7 @@
  "lab_scan": "2027-01-01",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11089,
+ "laeufe": 11090,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1308,21 +1308,6 @@
    1798846960.5416267
   ],
   "stunde": [
-   {
-    "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump",
-    "spaet": true,
-    "t": 1798844587.6183472
-   },
-   {
-    "mint": "WkTxsMh1zpeK12F4KhUTnYdiL6NwSTKmx4LJuqxpump",
-    "spaet": true,
-    "t": 1798844676.4537618
-   },
-   {
-    "mint": "2qkJ3GQKgpY3S4G6FFJEbtBEu5nuHAzbsKfX5sWbpump",
-    "spaet": true,
-    "t": 1798844804.1998312
-   },
    {
     "dauer": 3.266334533691406e-05,
     "ersteller_verkauft": false,
@@ -1490,6 +1475,28 @@
     "spaet": false,
     "symbol": "XPAY",
     "t": 1798848070.7961469
+   },
+   {
+    "dauer": 891.9216163158417,
+    "ersteller_verkauft": false,
+    "kaeufer": 18,
+    "mint": "3vuHFAB6kQXbAyw4tpANbvqWCStpPa9pQ71ept2upump",
+    "name": "Nopi",
+    "sol": 1.073300562000001,
+    "spaet": false,
+    "symbol": "NOPI",
+    "t": 1798848205.8263113
+   },
+   {
+    "dauer": 105.12652730941772,
+    "ersteller_verkauft": true,
+    "kaeufer": 291,
+    "mint": "A2CnTJa5EZ4kyCjVXcijSQNaDKnmKTaHEn9nz7G6pump",
+    "name": "Just the Beginning",
+    "sol": 83.53080886299993,
+    "spaet": false,
+    "symbol": "BEGINNING",
+    "t": 1798848370.2467034
    }
   ],
   "uebersicht": 1798847261.1434975
