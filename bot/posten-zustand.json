@@ -1298,52 +1298,15 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11131,
+ "laeufe": 11132,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798857378.6168556,
-   1798859849.1199443
+   1798859849.1199443,
+   1798860449.22702
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "4fN95GcmrKykvTNvvvtNGiAN2VQA6EA49Yhf8ta1pump",
-    "name": "blub",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "blub",
-    "t": 1798856569.7967222
-   },
-   {
-    "dauer": 1558.075849533081,
-    "ersteller_verkauft": false,
-    "kaeufer": 232,
-    "mint": "69HJXrWTysA7YHWR8C4R4syuFpUBQK3R7Fn8nTSLpump",
-    "name": "The Bloody Night",
-    "sol": 84.12702007500005,
-    "spaet": false,
-    "symbol": "Night",
-    "t": 1798856698.559443
-   },
-   {
-    "mint": "Ekou6qVGhUrVpQx3LfPEanw9z4iRqqaKCQDGszH1pump",
-    "spaet": true,
-    "t": 1798856781.6925719
-   },
-   {
-    "dauer": 306.0306897163391,
-    "ersteller_verkauft": false,
-    "kaeufer": 133,
-    "mint": "D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump",
-    "name": "AFK Studios",
-    "sol": 42.83526278999998,
-    "spaet": false,
-    "symbol": "AFK",
-    "t": 1798856807.4224339
-   },
    {
     "mint": "6jdh3aXau6HskLQ6eByiNp2siDne9y25wY84FhiEpump",
     "spaet": true,
@@ -1513,6 +1476,42 @@
     "mint": "FqAozFERG5Xhn4MEB1QEgVf8mkerV3drNDngSJ9Tpump",
     "spaet": true,
     "t": 1798860126.3383818
+   },
+   {
+    "mint": "AT1PxtmWuEG9hqVxfyuo4aLsb2PXWMHwHLE7Pw5he6Xh",
+    "spaet": true,
+    "t": 1798860196.7894776
+   },
+   {
+    "mint": "APS2mbyYGcEmrCzEiEvi3PnLbhDr4ygMXYtvX48WQVqJ",
+    "spaet": true,
+    "t": 1798860213.9555094
+   },
+   {
+    "mint": "141LLUvgZinV8dFzerTRZBdDoxNq6ThTyp1qMm9ipump",
+    "spaet": true,
+    "t": 1798860260.353091
+   },
+   {
+    "mint": "EQHK1nL1vhcFrxRH3TUK74jkUZ1KqbCGCHpuMfPRpump",
+    "spaet": true,
+    "t": 1798860303.9701529
+   },
+   {
+    "mint": "9idWFQLYs5NA3mXbh4m4q9Q9wPi3kth8emRi93oFpump",
+    "spaet": true,
+    "t": 1798860328.4768639
+   },
+   {
+    "dauer": 825.7380630970001,
+    "ersteller_verkauft": true,
+    "kaeufer": 472,
+    "mint": "4fjH8FrELqCXS3nTWgLvbaXMv1hqEUdDkPG3Hw29pump",
+    "name": "Nocturne",
+    "sol": 70.24669149499964,
+    "spaet": false,
+    "symbol": "NOCTURNE",
+    "t": 1798860342.2374425
    }
   ],
   "uebersicht": 1798858949.1642132
