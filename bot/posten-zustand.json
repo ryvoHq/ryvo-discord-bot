@@ -1304,12 +1304,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11218,
+ "laeufe": 11219,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798883087.577413,
-   1798883687.5107474
+   1798883687.5107474,
+   1798884587.7383416
   ],
   "stunde": [
    {
@@ -1538,6 +1539,22 @@
     "mint": "7iB9mGJmfdERBRkKR6BNseg5UhSq3yDvCtHk19NYpump",
     "spaet": true,
     "t": 1798884032.3000412
+   },
+   {
+    "dauer": 352.20712661743164,
+    "ersteller_verkauft": true,
+    "kaeufer": 446,
+    "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+    "name": "Monstead",
+    "sol": 85.24873353199987,
+    "spaet": false,
+    "symbol": "MONSTEAD",
+    "t": 1798884305.609699
+   },
+   {
+    "mint": "Cu7UpLih1WowA8jvfXKJoFQvE6BRfhdyB2eVka7Wpump",
+    "spaet": true,
+    "t": 1798884403.808697
    }
   ],
   "uebersicht": 1798881515.9040482
