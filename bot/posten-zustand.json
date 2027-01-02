@@ -1298,27 +1298,15 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11118,
+ "laeufe": 11119,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798853135.380868,
    1798854035.3834767,
    1798854035.3834767,
    1798856178.752681
   ],
   "stunde": [
-   {
-    "dauer": 67.8638265132904,
-    "ersteller_verkauft": true,
-    "kaeufer": 160,
-    "mint": "4emkvbZEAqyjCCE38SSrduArgkQUKGMQfY7yjNMxpump",
-    "name": "The Drowned Reliquary",
-    "sol": 0.0,
-    "spaet": false,
-    "symbol": "RELIQUARY",
-    "t": 1798852952.5656166
-   },
    {
     "mint": "DCarmZHMNRHrYiKM6QhJg23W2bYNbHLWn43W6iJopump",
     "spaet": true,
@@ -1497,6 +1485,28 @@
     "spaet": false,
     "symbol": "blub",
     "t": 1798856442.7319758
+   },
+   {
+    "dauer": 0.0,
+    "ersteller_verkauft": false,
+    "kaeufer": 1,
+    "mint": "4fN95GcmrKykvTNvvvtNGiAN2VQA6EA49Yhf8ta1pump",
+    "name": "blub",
+    "sol": 85.005359057,
+    "spaet": false,
+    "symbol": "blub",
+    "t": 1798856569.7967222
+   },
+   {
+    "dauer": 1558.075849533081,
+    "ersteller_verkauft": false,
+    "kaeufer": 232,
+    "mint": "69HJXrWTysA7YHWR8C4R4syuFpUBQK3R7Fn8nTSLpump",
+    "name": "The Bloody Night",
+    "sol": 84.12702007500005,
+    "spaet": false,
+    "symbol": "Night",
+    "t": 1798856698.559443
    }
   ],
   "uebersicht": 1798854635.6065192
