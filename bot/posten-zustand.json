@@ -1308,7 +1308,7 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11272,
+ "laeufe": 11273,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
@@ -1636,6 +1636,33 @@
     "spaet": false,
     "symbol": "GROKBOT",
     "t": 1798898960.3965182
+   },
+   {
+    "mint": "6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump",
+    "spaet": true,
+    "t": 1798899208.7779727
+   },
+   {
+    "dauer": 82.59351754188538,
+    "ersteller_verkauft": false,
+    "kaeufer": 34,
+    "mint": "2hgDtLn2vZ9uDPQiHqqmeXVNAXtmJqY9zpvzfPXdpump",
+    "name": "Magic Carpet Flight",
+    "sol": 85.212963272,
+    "spaet": false,
+    "symbol": "MCF",
+    "t": 1798899318.9106557
+   },
+   {
+    "dauer": 130.18719625473022,
+    "ersteller_verkauft": true,
+    "kaeufer": 15,
+    "mint": "HtUUHAizHTsmdo2FaMDk9cy3tUmTHYGxNFKkTayspump",
+    "name": "trench life",
+    "sol": 0.9010334659999997,
+    "spaet": false,
+    "symbol": "trench",
+    "t": 1798899399.7416303
    }
   ],
   "uebersicht": 1798896757.40849
