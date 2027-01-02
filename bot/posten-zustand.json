@@ -1302,41 +1302,15 @@
  "lab_scan": "2027-01-02",
  "lab_tageslog": [],
  "lab_woche": "2026-W52",
- "laeufe": 11144,
+ "laeufe": 11145,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
-   1798860449.22702,
    1798862619.763485,
-   1798863519.6266406
+   1798863519.6266406,
+   1798864119.3208623
   ],
   "stunde": [
-   {
-    "mint": "141LLUvgZinV8dFzerTRZBdDoxNq6ThTyp1qMm9ipump",
-    "spaet": true,
-    "t": 1798860260.353091
-   },
-   {
-    "mint": "EQHK1nL1vhcFrxRH3TUK74jkUZ1KqbCGCHpuMfPRpump",
-    "spaet": true,
-    "t": 1798860303.9701529
-   },
-   {
-    "mint": "9idWFQLYs5NA3mXbh4m4q9Q9wPi3kth8emRi93oFpump",
-    "spaet": true,
-    "t": 1798860328.4768639
-   },
-   {
-    "dauer": 825.7380630970001,
-    "ersteller_verkauft": true,
-    "kaeufer": 472,
-    "mint": "4fjH8FrELqCXS3nTWgLvbaXMv1hqEUdDkPG3Hw29pump",
-    "name": "Nocturne",
-    "sol": 70.24669149499964,
-    "spaet": false,
-    "symbol": "NOCTURNE",
-    "t": 1798860342.2374425
-   },
    {
     "mint": "b92SRDKHHje8TcyRqTCSpT9TKobrEGT4CnotBuPVhYK",
     "spaet": true,
@@ -1528,6 +1502,39 @@
     "spaet": false,
     "symbol": "LP",
     "t": 1798863818.1763568
+   },
+   {
+    "dauer": 1223.5600218772888,
+    "ersteller_verkauft": true,
+    "kaeufer": 548,
+    "mint": "3wQ58LW9VYCDnwkcYmBS8kpQSWUEgtcSn9kHgHhopump",
+    "name": "Live until 4/20/2027",
+    "sol": 62.49155093600012,
+    "spaet": false,
+    "symbol": "HIGHER",
+    "t": 1798863828.7746599
+   },
+   {
+    "dauer": 162.08185291290283,
+    "ersteller_verkauft": true,
+    "kaeufer": 21,
+    "mint": "3mGAwB9quDG1ZBytyN8DNguLsABPPVm48iuMZ5x4Dhn8",
+    "name": "Based SabertoothCat",
+    "sol": -0.30692614400000073,
+    "spaet": false,
+    "symbol": "SABERTOOTH",
+    "t": 1798863829.8218493
+   },
+   {
+    "dauer": 0.002410888671875,
+    "ersteller_verkauft": false,
+    "kaeufer": 22,
+    "mint": "PgcH5Jj2EUV92fBVBWphGNEFeaWkudM5vtNUxAqpump",
+    "name": "Make Veto Great Again",
+    "sol": 85.005359058,
+    "spaet": false,
+    "symbol": "VETO",
+    "t": 1798863926.7043288
    }
   ],
   "uebersicht": 1798862619.763485
