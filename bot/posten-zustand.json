@@ -1304,29 +1304,11 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11185,
+ "laeufe": 11186,
  "lagebrief_stand": 1796182200,
  "meme": {
-  "sofort": [
-   1798871743.653769
-  ],
+  "sofort": [],
   "stunde": [
-   {
-    "dauer": 87.95090842247009,
-    "ersteller_verkauft": true,
-    "kaeufer": 19,
-    "mint": "29WZssi6Kpg1KYhHkkQFv53cmB5NxPEMHbe2PDK8pump",
-    "name": "moldy burger",
-    "sol": -0.05519067499999814,
-    "spaet": false,
-    "symbol": "mold",
-    "t": 1798871517.5769928
-   },
-   {
-    "mint": "CSj9YWGx1Zt9EtYksxSEB4ej91mgkguXNwd4fdP3pump",
-    "spaet": true,
-    "t": 1798871748.670363
-   },
    {
     "dauer": 0.0,
     "ersteller_verkauft": false,
@@ -1515,6 +1497,22 @@
     "spaet": false,
     "symbol": "MAYHEM",
     "t": 1798875011.3277183
+   },
+   {
+    "mint": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump",
+    "spaet": true,
+    "t": 1798875271.9275653
+   },
+   {
+    "dauer": 303.7962956428528,
+    "ersteller_verkauft": true,
+    "kaeufer": 57,
+    "mint": "3D6GuSeiMBVPvQbWgETDsDdoEit5NCy8phdPTCsEWakY",
+    "name": "Grok Boy",
+    "sol": 84.35404386199993,
+    "spaet": false,
+    "symbol": "GROKBOY",
+    "t": 1798875393.7473965
    }
   ],
   "uebersicht": 1798874203.928915
