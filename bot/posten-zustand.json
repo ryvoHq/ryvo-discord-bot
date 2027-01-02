@@ -1308,24 +1308,13 @@
   "Long Nasdaq 100 closed, loss -1.05R"
  ],
  "lab_woche": "2026-W52",
- "laeufe": 11269,
+ "laeufe": 11270,
  "lagebrief_stand": 1796182200,
  "meme": {
   "sofort": [
    1798896757.40849
   ],
   "stunde": [
-   {
-    "dauer": 0.0,
-    "ersteller_verkauft": false,
-    "kaeufer": 1,
-    "mint": "3GNWXPdzypBeY28vCmUWd35VLWMBmWvp2r1D7nEFpump",
-    "name": "Trump Account Crytpo Reserve",
-    "sol": 85.005359057,
-    "spaet": false,
-    "symbol": "TACR",
-    "t": 1798894708.743152
-   },
    {
     "mint": "8aVqsvd5aV7WAtpZLZ5mcLJpa97PfvWFHmA1JWSpEXMZ",
     "spaet": true,
@@ -1592,6 +1581,33 @@
     "mint": "2z2UBnVdDJATpxswq3uMxBz8TJSJcxXsdMwvywRopump",
     "spaet": true,
     "t": 1798898148.920725
+   },
+   {
+    "dauer": 151.66598987579346,
+    "ersteller_verkauft": true,
+    "kaeufer": 144,
+    "mint": "FTj24hpwArW8KLZa4chDd6NV9HvtR9H4F3fY2yrYpump",
+    "name": "99%",
+    "sol": 69.16069600600002,
+    "spaet": false,
+    "symbol": "99%",
+    "t": 1798898384.8152459
+   },
+   {
+    "dauer": 435.22664856910706,
+    "ersteller_verkauft": true,
+    "kaeufer": 89,
+    "mint": "2tQWJQK7gQ37682kp9GZkhYGVSSLyEpaSr5hEu2Lkmur",
+    "name": "Warcoin",
+    "sol": 87.51742704699996,
+    "spaet": false,
+    "symbol": "WAR",
+    "t": 1798898455.5845532
+   },
+   {
+    "mint": "DbB2SFNGRTpgLugYnDcCxGd1EAuNuMCXgwgixqUtpump",
+    "spaet": true,
+    "t": 1798898496.2163296
    }
   ],
   "uebersicht": 1798896757.40849
